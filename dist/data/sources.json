@@ -202,5 +202,30 @@
     "section": "Anatomy and Physiology 2e, 1.6 · Anatomical position and directional terms",
     "use": "Factual cross-reference for body-relative left and right; no text or images reproduced",
     "accessed": "2026-10-20"
+  },
+  {
+    "id": "hra-knee",
+    "title": "HRA / HuBMAP · Knee Female Left v1.1",
+    "url": "https://doi.org/10.48539/HBM445.ZKHR.632",
+    "section": "Original 3D reference organ metadata dated 6 May 2022; exact GLB from pinned release v1.3",
+    "use": "Eight selected objects retain original positions, normals and triangles. Regional bones, grouped menisci and attachment patches remain explicit; no complete ligament bodies are supplied.",
+    "accessed": "2026-10-20",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "aaos-knee",
+    "title": "AAOS OrthoInfo · Anterior Cruciate Ligament (ACL) Injuries",
+    "url": "https://www.orthoinfo.org/diseases--conditions/anterior-cruciate-ligament-acl-injuries/",
+    "section": "Anatomy: bones, articular cartilage, menisci and ligaments",
+    "use": "Fact-checking only: kneecap position and distinction between cartilage, menisci and ligaments. No injury treatment guidance, images or source passages reproduced.",
+    "accessed": "2026-10-20"
+  },
+  {
+    "id": "aaos-meniscus",
+    "title": "AAOS OrthoInfo · Meniscus Tears",
+    "url": "https://www.orthoinfo.org/diseases--conditions/meniscus-tears/",
+    "section": "Anatomy: two fibrocartilaginous menisci between femur and tibia",
+    "use": "Foundational anatomy fact-check, not treatment advice. No source images or passages reproduced.",
+    "accessed": "2026-10-20"
   }
 ]

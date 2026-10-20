@@ -1,6 +1,7 @@
 import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { kneeMeshVisible, KNEE_COLOURS, DEFAULT_KNEE_TISSUES } from './knee.js';
 
 export class AtlasViewer {
   constructor(container, { onPick, onOrientation, onReady, assets }) {
@@ -87,13 +88,14 @@ export class AtlasViewer {
     });
   }
 
-  async load({ body, layer, scene }) {
+  async load({ body, layer, scene, tissues }) {
     const ticket=++this.generation;
     this.body=body;this.layer=layer;this.mode=scene;this.isolated=false;this.selected=null;
+    this.tissues=tissues||DEFAULT_KNEE_TISSUES;
     this.cutaway=false;
     this.landmarkPin.visible=false;
     const started=performance.now();
-    const filename=scene==='eye'?'eye-sample':scene==='lower-body'?'female-lower-body':scene==='bones'?'male-bones':`${body}-${layer}`;
+    const filename=scene==='eye'?'eye-sample':scene==='lower-body'?'female-lower-body':scene==='bones'?'male-bones':scene==='knee'?'female-knee':`${body}-${layer}`;
     const loader=new GLTFLoader();
     const paths=[filename];
     if(scene==='body'&&body==='female'&&layer==='skeleton') paths.push('female-skin');
@@ -117,6 +119,7 @@ export class AtlasViewer {
         if(o.geometry.attributes.color)o.geometry.deleteAttribute('color');
         const old=Array.isArray(o.material)?o.material:[o.material];old.forEach(m=>m.dispose());
         let color = layer==='skin'?0xc5b7a1:0xd8c7a7;
+        if(scene==='knee')color=KNEE_COLOURS[o.userData.tissue]||color;
         if(scene==='eye') color={
           'eye-cornea':0xa7c9c5,'eye-sclera':0xe1ddd0,'eye-lens':0xacc6ba,
           'eye-retina':0xcba37d,'eye-iris':0x6e9484,'eye-choroid':0xb58272,
@@ -138,7 +141,7 @@ export class AtlasViewer {
     this.root.updateMatrixWorld(true);
     this.height=size.y;
     this.size=size;
-    this.controls.minDistance=scene==='eye'?.002:.06;
+    this.controls.minDistance=['eye','knee'].includes(scene)?.002:.06;
     this.controls.maxDistance=scene==='eye'?.5:8;
     if(scene==='eye')this.setCutaway(true);
     this.reset();
@@ -162,7 +165,8 @@ export class AtlasViewer {
   reset() {
     this.isolated=false;
     this.applySelection();
-    this.fitBox(new THREE.Box3().setFromObject(this.root),this.mode==='eye'?new THREE.Vector3(1.2,.2,2):new THREE.Vector3(0,0,1),1.18);
+    if(this.mode==='knee')this.frameKnee();
+    else this.fitBox(new THREE.Box3().setFromObject(this.root),this.mode==='eye'?new THREE.Vector3(1.2,.2,2):new THREE.Vector3(0,0,1),1.18);
     this.reportOrientation();
   }
 
@@ -175,7 +179,7 @@ export class AtlasViewer {
   reportOrientation() {
     const d=this.camera.position.clone().sub(this.controls.target).normalize();
     const label=d.z>.92?'ANTERIOR VIEW':d.z<-.92?'POSTERIOR VIEW':d.x>.92?'LEFT LATERAL VIEW':d.x<-.92?'RIGHT LATERAL VIEW':'OBLIQUE VIEW';
-    this.callbacks.onOrientation?.(this.mode==='eye'?'ISOLATED LEFT EYE':label);
+    this.callbacks.onOrientation?.(this.mode==='eye'?'ISOLATED LEFT EYE':this.mode==='knee'?(d.z>.92?'SOURCE-FRAME FRONT':d.z<-.92?'SOURCE-FRAME BACK':'SOURCE-FRAME OBLIQUE'):label);
   }
 
   zoom(factor) {
@@ -186,6 +190,16 @@ export class AtlasViewer {
   }
 
   select(id) { this.selected=id;this.applySelection(); }
+
+  setTissues(tissues) { this.tissues=tissues;this.applySelection(); }
+
+  frameKnee(all=false) {
+    if(this.mode!=='knee')return;
+    this.isolated=false;this.applySelection();
+    const box=new THREE.Box3();
+    this.meshes.filter(m=>all||['cartilage','meniscus'].includes(m.userData.tissue)).forEach(m=>box.expandByObject(m));
+    if(!box.isEmpty())this.fitBox(box,new THREE.Vector3(0,0,1),all?1.18:1.9);
+  }
 
   setLandmark(point,{focus=false}={}) {
     this.landmarkPin.visible=!!point&&this.mode==='lower-body';
@@ -204,7 +218,7 @@ export class AtlasViewer {
     this.root.traverse(o=>{
       if(!o.isMesh)return;
       const chosen=o.userData.atlasId===this.selected;
-      o.visible=!this.isolated||chosen;
+      o.visible=(!this.isolated||chosen)&&(this.mode!=='knee'||kneeMeshVisible(o.userData.tissue,this.tissues));
       if(o.userData.ghost&&this.isolated)o.visible=false;
       o.material.color.setHex(chosen?0x7ca898:o.userData.baseColor);
       o.material.emissive.setHex(chosen?0x224639:0x000000);
@@ -214,7 +228,7 @@ export class AtlasViewer {
   }
 
   focus() {
-    const selected=this.meshes.filter(m=>m.userData.atlasId===this.selected);
+    const selected=this.meshes.filter(m=>m.userData.atlasId===this.selected&&m.visible);
     if(!selected.length)return;
     const box=new THREE.Box3();selected.forEach(m=>box.expandByObject(m));
     this.fitBox(box,this.camera.position.clone().sub(this.controls.target),1.55);

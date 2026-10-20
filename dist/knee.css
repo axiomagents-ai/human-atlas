@@ -1,0 +1,13 @@
+.sidebar{overflow-y:auto}
+.sidebar > :not(.structure-list){flex-shrink:0}
+.knee-controls{margin:14px 0 8px;border:1px solid var(--line);border-radius:8px;padding:12px}
+.knee-controls fieldset{border:0;margin:0;padding:0;min-width:0}
+.knee-controls legend{font-size:10px;letter-spacing:.12em;color:var(--muted);margin-bottom:8px}
+.knee-tissue{display:flex;align-items:flex-start;gap:9px;font-size:12px;line-height:1.4;padding:6px 0;cursor:pointer}
+.knee-tissue input{accent-color:#527d6a;flex:none;margin:3px 0 0}
+.knee-tissue small{display:block;font-size:10px;color:var(--muted)}
+.knee-controls .small-note{font-size:10px;line-height:1.6;margin:9px 0 0}
+.knee-gaps{background:#f5eee6;border-left:3px solid #ad805b;border-radius:3px;padding:14px 16px;margin:22px 0;font-size:12px;line-height:1.65;color:#625441}
+.knee-gaps p{margin:7px 0 0}
+.knee-entry[aria-pressed=true]{border-color:#527d6a;background:#eef3ee}
+.hidden-group-badge{display:block;color:var(--muted);font-size:10px;margin-top:3px}

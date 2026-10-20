@@ -1,0 +1,413 @@
+[
+  {
+    "id": "knee-femur",
+    "name": "Femur \u00b7 regional reference",
+    "sourceName": "VH_F_femur_L",
+    "sourceNodeIndex": 3,
+    "sourceConcept": "FMA:24475",
+    "sourceMetadata": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFLeftKnee",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "Left femur",
+      "ontologyid": "FMA:24475",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_24475",
+      "glb_file_of_single_organs": "VH_F_Knee_L&lf;"
+    },
+    "tissue": "bone",
+    "region": "Bones \u00b7 regional",
+    "side": "left",
+    "body": "female",
+    "layer": "skeleton",
+    "synonyms": [
+      "thigh bone"
+    ],
+    "summary": "Regional HRA femur object. Only the supplied geometry is shown; this is not a complete whole-body femur selection.",
+    "coverage": "Regional bone mesh; whole-bone completeness is not established.",
+    "sources": [
+      "hra-knee",
+      "leg"
+    ],
+    "representation": "source-derived regional reconstruction",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.4.1",
+    "vertices": 4517,
+    "triangles": 8916,
+    "bounds": [
+      [
+        0.06780898571014404,
+        -0.3820740878582001,
+        -0.1023898646235466
+      ],
+      [
+        0.16589145362377167,
+        0.03872933238744736,
+        -0.0373162217438221
+      ]
+    ],
+    "positionSHA256": "6c6fc00fa6dcbc6acbbf04946494440276dd0aed4b5fbade54d991872e4c9795",
+    "normalSHA256": "14dd2f84e6fa73bbc0f28a5acaa7a36e76ce7822ced7b9b46862adb6afd0cf96",
+    "indexSHA256": "849e339e8acece41fce8f175365395afdb82672a5524beef8edc3153c226c8a1"
+  },
+  {
+    "id": "knee-tibia",
+    "name": "Tibia \u00b7 regional reference",
+    "sourceName": "VH_F_tibia_L",
+    "sourceNodeIndex": 20,
+    "sourceConcept": "FMA:24478",
+    "sourceMetadata": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFLeftKnee",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "Left tibia",
+      "ontologyid": "FMA:24478",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_24478",
+      "glb_file_of_single_organs": "VH_F_Knee_L&lf;"
+    },
+    "tissue": "bone",
+    "region": "Bones \u00b7 regional",
+    "side": "left",
+    "body": "female",
+    "layer": "skeleton",
+    "synonyms": [
+      "shinbone"
+    ],
+    "summary": "Regional HRA tibia object in its source position. It is not used to fill the missing whole-body tibia.",
+    "coverage": "Regional bone mesh; whole-bone completeness is not established.",
+    "sources": [
+      "hra-knee",
+      "leg"
+    ],
+    "representation": "source-derived regional reconstruction",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.4.1",
+    "vertices": 1747,
+    "triangles": 3490,
+    "bounds": [
+      [
+        0.0790586769580841,
+        -0.7206317186355591,
+        -0.11188650131225586
+      ],
+      [
+        0.15814825892448425,
+        -0.3771602213382721,
+        -0.04947439208626747
+      ]
+    ],
+    "positionSHA256": "032871476aaa0ff253feaf76836c0537804c04abbd68d456f274431a6a1207ff",
+    "normalSHA256": "9ad982be42d4fa25f0f4401e68c64ba15364dc764a911cf60ad93c035bb69c41",
+    "indexSHA256": "7786ae711d2e90406410a7410fb4d60ab1cb4f2095a16fc5207f80d129fc09f3"
+  },
+  {
+    "id": "knee-fibula",
+    "name": "Fibula \u00b7 regional reference",
+    "sourceName": "VH_F_fibula_L",
+    "sourceNodeIndex": 21,
+    "sourceConcept": "FMA:24481",
+    "sourceMetadata": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFLeftKnee",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "Left fibula",
+      "ontologyid": "FMA:24481",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_24481",
+      "glb_file_of_single_organs": "VH_F_Knee_L&lf;"
+    },
+    "tissue": "bone",
+    "region": "Bones \u00b7 regional",
+    "side": "left",
+    "body": "female",
+    "layer": "skeleton",
+    "synonyms": [],
+    "summary": "Regional HRA fibula object, retained in the same coordinate frame as the other knee objects. Whole-bone coverage is not asserted.",
+    "coverage": "Regional bone mesh; whole-bone completeness is not established.",
+    "sources": [
+      "hra-knee",
+      "leg"
+    ],
+    "representation": "source-derived regional reconstruction",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.4.1",
+    "vertices": 607,
+    "triangles": 1210,
+    "bounds": [
+      [
+        0.1411627233028412,
+        -0.7330566048622131,
+        -0.1232696920633316
+      ],
+      [
+        0.16944772005081177,
+        -0.3958285450935364,
+        -0.09149804711341858
+      ]
+    ],
+    "positionSHA256": "0951671682129d80f25775eefeb28027e468ad27908f88c4ad9665686684bc73",
+    "normalSHA256": "c2a0923cfae266b8965b4d8b11beef85ed45ded9f5214246e626edee11405228",
+    "indexSHA256": "55a2867c19a91b305259c017ead67b34341a850e1adbbf39251aaf60d1a9fe50"
+  },
+  {
+    "id": "knee-patella",
+    "name": "Patella",
+    "sourceName": "VH_F_patella_L",
+    "sourceNodeIndex": 19,
+    "sourceConcept": "FMA:24487",
+    "sourceMetadata": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFLeftKnee",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "Left patella",
+      "ontologyid": "FMA:24487",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_24487",
+      "glb_file_of_single_organs": "VH_F_Knee_L&lf;"
+    },
+    "tissue": "bone",
+    "region": "Bones \u00b7 regional",
+    "side": "left",
+    "body": "female",
+    "layer": "skeleton",
+    "synonyms": [
+      "kneecap"
+    ],
+    "summary": "The patella, or kneecap, lies in front of the knee. This packet includes its bone mesh, but no separate patellar articular-cartilage mesh.",
+    "coverage": "One source patella object; patellar cartilage is absent from this packet.",
+    "sources": [
+      "hra-knee",
+      "aaos-knee"
+    ],
+    "representation": "source-derived regional reconstruction",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.4.1",
+    "vertices": 209,
+    "triangles": 414,
+    "bounds": [
+      [
+        0.10342688113451004,
+        -0.3774386942386627,
+        -0.03895149007439613
+      ],
+      [
+        0.14896923303604126,
+        -0.3302624523639679,
+        -0.012792162597179413
+      ]
+    ],
+    "positionSHA256": "c0b7957da615b9732f5134e2a6dfba4dc699e780708e7282dbd0d1c541bd39cd",
+    "normalSHA256": "8e318b504207aaf71c394b62bd8f3f0fe3825fca54557033922584518d19db06",
+    "indexSHA256": "f817447fd9429ac5b21966e8efad9b48d5fb85c7d7c88ab2c97c3e30a2673df1"
+  },
+  {
+    "id": "knee-femoral-cartilage",
+    "name": "Femoral articular cartilage",
+    "sourceName": "VH_F_articular_cartilage_of_knee_L",
+    "sourceNodeIndex": 12,
+    "sourceConcept": "FMA:33190",
+    "sourceMetadata": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFLeftKnee",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "Articular cartilage of distal epiphysis of left femur",
+      "ontologyid": "FMA:33190",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_33190",
+      "glb_file_of_single_organs": "VH_F_Knee_L&lf;"
+    },
+    "tissue": "cartilage",
+    "region": "Articular cartilage",
+    "side": "left",
+    "body": "female",
+    "layer": "skeleton",
+    "synonyms": [],
+    "summary": "Articular cartilage covers articulating bone surfaces in the knee. The source identifies this object as cartilage of the distal left femur; it does not include all knee cartilage.",
+    "coverage": "Femoral source object only; tibial and patellar cartilage are not modelled here.",
+    "sources": [
+      "hra-knee",
+      "aaos-knee"
+    ],
+    "representation": "source-derived regional reconstruction",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.4.1",
+    "vertices": 278,
+    "triangles": 328,
+    "bounds": [
+      [
+        0.07319479435682297,
+        -0.3850472569465637,
+        -0.09939233213663101
+      ],
+      [
+        0.15248794853687286,
+        -0.3408546447753906,
+        -0.0383940264582634
+      ]
+    ],
+    "positionSHA256": "a4187c0f7beedf28fed9074b7271c56212900e2a11a9bdca9fdffe0efed24b57",
+    "normalSHA256": "e4ab08465db2ec042cade41b9a84d1eb01fef600f85169a1fb426bb6b36d7078",
+    "indexSHA256": "5c7d3f0fd6d803b13dbd0bed6dc010eb9b30191cd6bd3eeaf6c0d8a8e6beeda3"
+  },
+  {
+    "id": "knee-menisci",
+    "name": "Menisci \u00b7 grouped source object",
+    "sourceName": "VH_F_meniscus_L",
+    "sourceNodeIndex": 1,
+    "sourceConcept": "FMA64019",
+    "sourceMetadata": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFLeftKnee",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "Articular disk of knee joint",
+      "ontologyid": "FMA64019",
+      "representation_of": "http://purl.org/sig/ont/fma/fma64019",
+      "glb_file_of_single_organs": "VH_F_Knee_L&lf;"
+    },
+    "tissue": "meniscus",
+    "region": "Menisci",
+    "side": "left",
+    "body": "female",
+    "layer": "skeleton",
+    "synonyms": [
+      "meniscus",
+      "fibrocartilage"
+    ],
+    "summary": "The knee has two fibrocartilaginous menisci between the femur and tibia. HRA supplies one grouped object here; medial and lateral menisci cannot be selected separately.",
+    "coverage": "One grouped source mesh, not two independently labelled meniscus segments.",
+    "sources": [
+      "hra-knee",
+      "aaos-meniscus"
+    ],
+    "representation": "source-derived regional reconstruction",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.4.1",
+    "vertices": 1196,
+    "triangles": 2384,
+    "bounds": [
+      [
+        0.08132635056972504,
+        -0.39527013897895813,
+        -0.11137118935585022
+      ],
+      [
+        0.1542430967092514,
+        -0.37523096799850464,
+        -0.052417244762182236
+      ]
+    ],
+    "positionSHA256": "efb2837acd9d93644ac56846b88dee1e66c35657bb51ecf5594d81af9553eb40",
+    "normalSHA256": "de78b9f26de818b017743d004978b7cc440b69f45b4361c0ecf6ad7a877cfedb",
+    "indexSHA256": "36de30a779cefa2fe4c3d919bd52cea4a1b02da68220b12fd908f7d754ab51aa"
+  },
+  {
+    "id": "knee-anterior-cruciate-enthesis",
+    "name": "Anterior cruciate enthesis \u00b7 source patch",
+    "sourceName": "VH_F_anterior_cruciate_enthesis_L",
+    "sourceNodeIndex": 5,
+    "sourceConcept": null,
+    "sourceMetadata": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "-",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "-",
+      "ontologyid": "-",
+      "representation_of": "-",
+      "glb_file_of_single_organs": "VH_F_Knee_L&lf;"
+    },
+    "tissue": "attachment",
+    "region": "Attachment annotations",
+    "side": "left",
+    "body": "female",
+    "layer": "skeleton",
+    "synonyms": [
+      "ACL attachment"
+    ],
+    "summary": "HRA names this small surface object \u201canterior_cruciate_enthesis\u201d. It is an attachment annotation patch on the femur, not an anterior cruciate ligament body. Its upstream label and ontology fields are blank.",
+    "coverage": "Source-named surface annotation only; complete ACL geometry is absent.",
+    "sources": [
+      "hra-knee"
+    ],
+    "representation": "source annotation patch; not a ligament",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.4.1",
+    "vertices": 53,
+    "triangles": 78,
+    "bounds": [
+      [
+        0.11581555008888245,
+        -0.3733150064945221,
+        -0.09814786911010742
+      ],
+      [
+        0.12604771554470062,
+        -0.3463212847709656,
+        -0.078395776450634
+      ]
+    ],
+    "positionSHA256": "eb13cb952e67d9f1db143a368ca60a9cbcca074674866fd29114a99eb54b4fd3",
+    "normalSHA256": "ff56d51ca5f171a805bbe0be1c04462792efb188ab8cfab39f5dfe907a8f7dde",
+    "indexSHA256": "299f4113ceb9724d91d71cb03a0cfd8db474a9eb350f04143f018a74061b7ec6"
+  },
+  {
+    "id": "knee-posterior-cruciate-enthesis",
+    "name": "Posterior cruciate enthesis \u00b7 source patch",
+    "sourceName": "VH_F_posterior_cruciate_enthesis_L",
+    "sourceNodeIndex": 6,
+    "sourceConcept": null,
+    "sourceMetadata": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "-",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "-",
+      "ontologyid": "-",
+      "representation_of": "-",
+      "glb_file_of_single_organs": "VH_F_Knee_L&lf;"
+    },
+    "tissue": "attachment",
+    "region": "Attachment annotations",
+    "side": "left",
+    "body": "female",
+    "layer": "skeleton",
+    "synonyms": [
+      "PCL attachment"
+    ],
+    "summary": "HRA names this small surface object \u201cposterior_cruciate_enthesis\u201d. It is an attachment annotation patch on the femur, not a posterior cruciate ligament body. Its upstream label and ontology fields are blank.",
+    "coverage": "Source-named surface annotation only; complete PCL geometry is absent.",
+    "sources": [
+      "hra-knee"
+    ],
+    "representation": "source annotation patch; not a ligament",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.4.1",
+    "vertices": 55,
+    "triangles": 80,
+    "bounds": [
+      [
+        0.10221628844738007,
+        -0.37577536702156067,
+        -0.08833873271942139
+      ],
+      [
+        0.1220669150352478,
+        -0.34689798951148987,
+        -0.07578439265489578
+      ]
+    ],
+    "positionSHA256": "29f5547edeba86eafbcf88d76eeb1e4550c0a3a680b9be79c9561f0db04eaa3b",
+    "normalSHA256": "bc8c8dde2171daf40336ad5aa2f9637589a836e780f5bcc0545c0377d507fe31",
+    "indexSHA256": "15a7d7958a8e6ecf212379f8b5e3d33f3bfc4122504615e954d22b95cbf248c1"
+  }
+]

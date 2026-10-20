@@ -94,3 +94,11 @@ its 63 source meshes, constructed symmetry, 29 mapped landmarks or 20 withheld
 points. The next runnable Phase 3 module is one source-derived joint with
 identifiable cartilage/ligaments and explicit regional bone coverage. Expert
 and real-device acceptance remain unfulfilled for both bone references.
+
+## Later checkpoint: 0.4.1
+
+A separate partial HRA left-knee scene is implemented; see `phase-3-knee.md`.
+It includes femoral cartilage and grouped menisci, but only annotation patches
+for the cruciate entheses, not ligament bodies. Complete ligament geometry and
+all qualified acceptance remain open. This does not change BMFToolkit geometry,
+landmarks, constructed symmetry or whole-body female coverage.

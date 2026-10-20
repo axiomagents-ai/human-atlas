@@ -1,4 +1,4 @@
-# Human Atlas — private research prototype 0.4.0
+# Human Atlas — private research prototype 0.4.1
 
 The first implementation of the 20 October 2026 production roadmap. The user's goal is a university-quality visual atlas, from whole body to molecular structures. This version starts the source audit and engineering foundation. It is **not a medically approved atlas or a completed Phase 1**.
 
@@ -11,6 +11,7 @@ The first implementation of the 20 October 2026 production roadmap. The user's g
 - A coverage register, versioned provenance, checksums, optimization record and open review gates.
 - Searchable missing entries in each whole-body reference, explicit gap pages, a modelled-only filter and selected-name preservation when switching reference bodies. Missing geometry never selects a substitute mesh.
 - A lazy-loaded individual male skeletal scene with 201 source entries: individual vertebrae, ribs, hand and foot bones, plus explicitly distinguished sternum parts; source/group links, bookmarks, search, focus and isolation.
+- A separate partial female left-knee sample with four regional bone objects, femoral cartilage, grouped menisci and two explicitly labelled attachment patches; tissue visibility and missing ligament geometry remain explicit.
 - A linked eye → retinal tissue → rod cell → rhodopsin research-complex pathway, including 10 selectable retinal layers and 7 rod compartments.
 - Original human confocal and electron microscopy figures, with preserved scale bars, attribution, species and specimen context.
 - A rod schematic incorporating the accessory inner segment described by Lewis et al. (2025); the proposed mechanical-support role is explicitly distinguished from observation.
@@ -89,8 +90,8 @@ Reproduce the coverage evidence after the other importers with
 The checker exercises all 100 body/entry combinations against actual model
 identifiers and preserves all earlier molecular, mesh and landmark checks.
 Browser interactions and Mac/iPad acceptance remain unverified; no independent
-medical approval or phase acceptance has been obtained. The next runnable
-implementation is the source-identified individual male skeletal inventory.
+medical approval or phase acceptance has been obtained. The individual male
+inventory below is now implemented; this records the earlier navigation checkpoint.
 
 ## Individual male skeletal inventory (0.4.0)
 
@@ -112,5 +113,46 @@ The separate original-source checker compared 283,091 vertices and 511,968
 triangles. The full atlas checker also validates every individual/scoped route,
 actual source identity/geometry ownership and prior modules. CPU asset
 projections were inspected; browser/Safari/iPad testing and independent anatomy
-review remain open. No phase is accepted. The next runnable implementation is
-a source-derived selected knee or hip module with clearly identified tissues.
+review remain open. No phase is accepted. The following partial joint milestone
+does not close the full joint-tissue requirement.
+
+## Partial female left-knee sample (0.4.1)
+
+Open **Female left knee · tissues & gaps** in the sidebar. The lazy-loaded HRA
+sample retains eight objects: four regional bone meshes, femoral cartilage,
+one grouped meniscus object and two source-named cruciate enthesis patches.
+These patches are **not ligament bodies**; their upstream ontology and label
+fields are blank. Twelve other overlapping annotations are withheld. All 8,662
+source positions/normals and 16,900 ordered triangles are retained. The final
+GLB is 417,556 bytes. No tissue completion, motion or registration is added.
+
+Visibility is part of the view URL. Hiding a selected group clears selection;
+selecting a hidden entry reveals its group. Knee framing and fitting all source
+geometry change only the camera. Regional femur/tibia/fibula selections do not
+change whole-body coverage. Bookmarks remain browser-local.
+
+Kristen Browne and Heidi Schlehlein (2022), *3D Reference Organ for Knee, Female,
+Left v1.1*, HuBMAP / NLM Visible Human Female, CC BY 4.0, DOI
+https://doi.org/10.48539/HBM445.ZKHR.632. Exact GLB/metadata/vocabulary snapshots
+and version distinctions are retained. Anatomy text was checked against AAOS
+OrthoInfo on 20 October 2026. See `docs/phase-3-knee.md` and
+`dist/data/knee-evidence.json`.
+
+```sh
+python scripts/prepare-knee.py /absolute/checkout/dist/sources/hra-knee
+node scripts/check-knee-source.mjs
+node scripts/prepare-coverage-evidence.mjs
+node scripts/check.mjs
+python scripts/render-knee.py
+```
+
+Exact source comparison, 128 selection/subset routes, actual Three.js CPU
+visibility/ray-picking tests and prior-module regressions pass. CPU projections
+were inspected. These are not browser, WebGL, Safari or iPad tests. No phase is
+accepted and no expert approval exists.
+
+Next unfinished joint requirement: accessible licensed complete ligament
+geometry. ACL/PCL/MCL/LCL, tibial/patellar cartilage and other joint tissues
+are absent. Open Knee(s) is promising, but its standard download route requires
+unavailable SimTK login; no restriction was bypassed. Independent Phase 4 draft
+work may proceed only with that earlier blocker recorded, per continuation.
