@@ -1,0 +1,100 @@
+{
+  "version": "0.9.0",
+  "accessed": "2026-10-20",
+  "reviewStatus": "draft",
+  "expertReviewer": null,
+  "expertReviewedAt": null,
+  "medicalApproval": false,
+  "browserTested": false,
+  "asset": {
+    "file": "assets/male-shoulder.glb",
+    "sha256": "87ab1b84431d73add14d86bda77697b5ed63717e436d01cc8cce9ad63d4b3aed",
+    "bytes": 1562396,
+    "triangles": 55174,
+    "objects": 21,
+    "bounds": [
+      [
+        -0.2795349955558777,
+        0.8051729798316956,
+        -0.005082750227302313
+      ],
+      [
+        -0.009661650285124779,
+        1.3554400205612183,
+        0.14694799482822418
+      ]
+    ],
+    "source": "bodyparts3d-4.0-isa"
+  },
+  "reference": "BodyParts3D 4.0 adult male; upstream 99% polygon-reduction IS-A release",
+  "license": "CC BY 4.0",
+  "licenseURL": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+  "credit": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "legacyNotice": "Original OBJ headers retain the older CC BY-SA 2.1 Japan notice. The current official licence, updated 27 February 2025, states CC BY 4.0.",
+  "inputs": [
+    {
+      "file": "isa_BP3D_4.0_obj_99.zip",
+      "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_BP3D_4.0_obj_99.zip",
+      "sha256": "40665852c49f218326590e204db91064a1ecfc3c6f8cbd7bbbcaac62c7cd409e",
+      "bytes": 142903898
+    },
+    {
+      "file": "sources/bp3d-detail/isa_element_parts.txt",
+      "sha256": "ff0df5b446ab3cf5e6f7edeff2ee6ec181bee18ec6e71c0e964c7d72681e8761"
+    }
+  ],
+  "counts": {
+    "deltoid": 3,
+    "cuff": 4,
+    "other": 1,
+    "anterior": 4,
+    "posterior": 4,
+    "bone": 5
+  },
+  "namedMuscles": 11,
+  "identity": "Exact singleton IS-A concept/name/file identities, with source classes checked independently: muscle organ FMA5022, muscle-organ zone FMA10474, muscle head FMA85453, bone organ FMA5018. Teaching groups do not change these identities.",
+  "transformations": [
+    "(x,y,z) millimetres becomes (x,z,-y)/1000 metres, matching the existing male skeleton.",
+    "Every original vertex and ordered triangle retained, with Float32 coordinates and recalculated shading normals.",
+    "New IDs, GLB packaging and teaching colours only. Whole-scene display recentering preserves relative positions.",
+    "No per-object displacement, mirroring, artificial attachment patches, new tendon segmentation, additional decimation, mechanics or motion."
+  ],
+  "crossReference": "All five context bones have byte-identical position/index payloads to the existing detailed male skeleton after the same conversion.",
+  "sourceContext": "The construction paper describes an MRI foundation supplemented and edited with anatomical references. The model is a reconstruction, not a raw scan or universal normal anatomy.",
+  "claimSources": [
+    {
+      "source": "uams-upper-limb",
+      "location": "Muscles of the Upper Limb table: deltoid, cuff muscles, teres major, biceps, brachialis, coracobrachialis, triceps and anconeus rows",
+      "scope": "Short original action and group notes; no table, illustration or passage reproduced."
+    },
+    {
+      "source": "openstax-upper-limb",
+      "location": "Anatomy and Physiology 2e §11.5: Muscles That Move the Humerus / Forearm; Figures 11.23–11.26",
+      "scope": "Independent factual cross-check for muscle actions, biceps heads, brachialis depth and rotator-cuff membership; no art or prose reproduced."
+    },
+    {
+      "source": "aaos-rotator-cuff",
+      "location": "Rotator Cuff Tears: Anatomy",
+      "scope": "Four-muscle cuff and tendon context; no tears, treatment or diagnostic representation."
+    },
+    {
+      "source": "triceps-anatomy",
+      "location": "Introduction; Structure and Function",
+      "scope": "Three triceps heads, medial depth and the long-head shoulder crossing."
+    },
+    {
+      "source": "bp3d-construction",
+      "location": "Construction process of BodyParts3D",
+      "scope": "MRI foundation, reference-driven modelling and source interpretation."
+    }
+  ],
+  "coverage": [
+    "16 muscle/part/head entries correspond to 11 named muscles; they are not 16 separate muscles or complete regional coverage.",
+    "Four cuff muscle objects are present. Tendon insertion footprints, entheses, capsule, labrum, bursae, cartilage and ligament geometry are not separately resolved.",
+    "Anconeus and complete radius/ulna objects provide elbow/forearm context. Fit all frames full supplied geometry. Study framing changes only the camera.",
+    "Deltoid parts and biceps/triceps heads remain separate selectable source objects with links to their sibling parts.",
+    "Pectoral-girdle stabilisers, pectoralis major, latissimus dorsi, forearm muscles, nerves, vessels, fascia and skin are outside this bounded packet.",
+    "One male source reference; no claim of female correspondence, anatomical universality, motion, contraction, force or muscle-specific functional isolation.",
+    "Independent anatomy/illustration and actual browser/Mac/iPad acceptance remain open."
+  ]
+}

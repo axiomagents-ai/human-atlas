@@ -198,5 +198,25 @@
       ]
     ],
     "source": "open3d-lower-limb"
+  },
+  {
+    "file": "assets/male-shoulder.glb",
+    "sha256": "87ab1b84431d73add14d86bda77697b5ed63717e436d01cc8cce9ad63d4b3aed",
+    "bytes": 1562396,
+    "triangles": 55174,
+    "objects": 21,
+    "bounds": [
+      [
+        -0.2795349955558777,
+        0.8051729798316956,
+        -0.005082750227302313
+      ],
+      [
+        -0.009661650285124779,
+        1.3554400205612183,
+        0.14694799482822418
+      ]
+    ],
+    "source": "bodyparts3d-4.0-isa"
   }
 ]

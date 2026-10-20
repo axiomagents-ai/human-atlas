@@ -1,5 +1,29 @@
 # Change log
 
+## 0.9.0 — 20 October 2026
+
+- Added a right shoulder/upper-arm study with 21 selections: 16 muscle/part/
+  head entries corresponding to 11 named muscles, plus clavicle, scapula,
+  humerus, radius and ulna from the same BodyParts3D frame.
+- Retained all 36,809 original positions and 55,174 ordered triangles after
+  the established unit/axis conversion. No added decimation, per-object moves,
+  mirroring or invented attachments. The five bone payloads match the detailed
+  skeleton exactly. Regional GLB is 1,562,396 bytes.
+- Added rotator-cuff, anterior/deep-anterior and posterior/deep-posterior study
+  views, sibling links for the three deltoid parts, two biceps heads and three
+  triceps heads, source-specific bone links, search, hide/reveal, focus/isolate,
+  browser-local bookmarks and URL visibility/framing state. Complete supplied
+  bone geometry remains available through Fit all; no motion is simulated.
+- Recorded exact IS-A identity/class membership and original source files,
+  current CC BY 4.0 versus retained legacy notices, and source-linked original
+  action notes. Tendon footprints, complete joint tissues, nerves, vessels and
+  wider pectoral/forearm muscles remain outside the bounded study.
+- Original-source comparison, all 11,264 state routes, 1,344 actual mesh
+  visibility cases, 42 triangle/hidden-picking cases, 16 framing cases, five
+  bone-payload matches and existing-module regression checks passed. Offline
+  source projections were inspected. Scientific and browser/device approval
+  remain open; no phase is formally accepted.
+
 ## 0.8.0 — 20 October 2026
 
 - Added the Phase 3 representative bone-to-tissue pathway in `bone.html`:

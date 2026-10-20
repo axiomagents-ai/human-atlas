@@ -1,0 +1,51 @@
+[
+  {
+    "id": "bodyparts3d",
+    "title": "BodyParts3D 4.0 · DBCLS",
+    "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+    "section": "Official licence, updated 27 February 2025",
+    "license": "CC BY 4.0",
+    "use": "Reconstructed adult male reference meshes and structure mappings",
+    "accessed": "2026-10-20"
+  },
+  {
+    "id": "bp3d-construction",
+    "title": "Mitsuhashi et al. — BodyParts3D construction",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2686534/",
+    "section": "Nucleic Acids Research 37, D782–D785; Construction process",
+    "use": "An MRI-based framework supplemented and edited with anatomical references. Source-derived reconstruction is distinct from a raw scan.",
+    "accessed": "2026-10-20"
+  },
+  {
+    "id": "uams-upper-limb",
+    "title": "UAMS · Muscles of the Upper Limb",
+    "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/muscle-tables/muscles-of-the-upper-limb/",
+    "section": "Human Structure Module · selected shoulder/arm muscle rows",
+    "use": "Factual reference for original short muscle-action notes and part relationships. No UAMS table, images or passages reproduced.",
+    "accessed": "2026-10-20"
+  },
+  {
+    "id": "openstax-upper-limb",
+    "title": "OpenStax · Pectoral girdle and upper-limb muscles",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
+    "section": "Anatomy and Physiology 2e §11.5 · humerus and forearm muscle discussion",
+    "use": "Independent factual cross-check for actions, cuff membership, biceps heads and brachialis depth. No textbook illustration, table or prose reproduced.",
+    "accessed": "2026-10-20"
+  },
+  {
+    "id": "aaos-rotator-cuff",
+    "title": "AAOS · Rotator cuff anatomy",
+    "url": "https://www.orthoinfo.org/diseases--conditions/rotator-cuff-tears/",
+    "section": "Rotator Cuff Tears · Anatomy",
+    "use": "Factual cross-check of the four-muscle cuff and its tendon context. No clinical recommendations or artwork reproduced.",
+    "accessed": "2026-10-20"
+  },
+  {
+    "id": "triceps-anatomy",
+    "title": "StatPearls · Triceps muscle anatomy",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK536996/",
+    "section": "Introduction; Structure and Function",
+    "use": "Factual corroboration for three triceps heads, the deeper medial head, and the long head crossing shoulder and elbow. No article prose or artwork reproduced.",
+    "accessed": "2026-10-20"
+  }
+]

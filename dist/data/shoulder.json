@@ -1,0 +1,1115 @@
+[
+  {
+    "id": "shoulder-fma34680",
+    "name": "Clavicular part of right deltoid",
+    "sourceName": "clavicular part of right deltoid",
+    "sourceConcept": "FMA34680",
+    "sourceMeshes": [
+      "FJ1468"
+    ],
+    "sourceSHA256": "09eebb4a8d72c91936b0bfde7f35829a58f56103ac158f559186698458bcc616",
+    "sourceClass": "FMA10474",
+    "sourceClassName": "zone of muscle organ",
+    "group": "deltoid",
+    "kind": "muscle part",
+    "parentMuscle": "Right deltoid",
+    "side": "right",
+    "reference": "BodyParts3D male 4.0",
+    "summary": "The anterior source-defined part of the deltoid. Three selections belong to one muscle.",
+    "synonyms": [
+      "anterior",
+      "deltoid",
+      "shoulder",
+      "cap"
+    ],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction",
+      "uams-upper-limb",
+      "openstax-upper-limb"
+    ],
+    "representation": "source-derived anatomical reconstruction",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.9.0",
+    "vertices": 2592,
+    "triangles": 2206,
+    "bounds": [
+      [
+        -0.20361900329589844,
+        1.2038500308990479,
+        0.07512520253658295
+      ],
+      [
+        -0.0885550007224083,
+        1.355389952659607,
+        0.12133099883794785
+      ]
+    ],
+    "positionSHA256": "6a611eed5333696cfcfd892db0c2daecb5155eff4871c750725de1335570ee1e",
+    "indexSHA256": "758448562cbf229bf276dcb4b6f36bed035aab45751de2c245fd9bed5be6825f",
+    "relatedParts": [
+      "shoulder-fma34682",
+      "shoulder-fma34684"
+    ]
+  },
+  {
+    "id": "shoulder-fma34682",
+    "name": "Acromial part of right deltoid",
+    "sourceName": "acromial part of right deltoid",
+    "sourceConcept": "FMA34682",
+    "sourceMeshes": [
+      "FJ1467"
+    ],
+    "sourceSHA256": "2f69f1a13c836539abca85d9b77f55f96319ad3fdd75c62f498eabe49b266bfe",
+    "sourceClass": "FMA10474",
+    "sourceClassName": "zone of muscle organ",
+    "group": "deltoid",
+    "kind": "muscle part",
+    "parentMuscle": "Right deltoid",
+    "side": "right",
+    "reference": "BodyParts3D male 4.0",
+    "summary": "The middle source-defined part of the deltoid. The deltoid helps lift the arm away from the body.",
+    "synonyms": [
+      "middle",
+      "lateral",
+      "deltoid",
+      "abduction"
+    ],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction",
+      "uams-upper-limb",
+      "openstax-upper-limb"
+    ],
+    "representation": "source-derived anatomical reconstruction",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.9.0",
+    "vertices": 916,
+    "triangles": 1300,
+    "bounds": [
+      [
+        -0.22722800076007843,
+        1.205090045928955,
+        0.04083710163831711
+      ],
+      [
+        -0.14658600091934204,
+        1.3492200374603271,
+        0.10333800315856934
+      ]
+    ],
+    "positionSHA256": "1aabde8cf8708a927ad7f5f59b94c78649c707b3e74558d23de166c4f6182633",
+    "indexSHA256": "b8ebea1ced8c29a8b640096a533ed10852b4dd34d435f94e0ef37fa07c9d78db",
+    "relatedParts": [
+      "shoulder-fma34680",
+      "shoulder-fma34684"
+    ]
+  },
+  {
+    "id": "shoulder-fma34684",
+    "name": "Spinal part of right deltoid",
+    "sourceName": "spinal part of right deltoid",
+    "sourceConcept": "FMA34684",
+    "sourceMeshes": [
+      "FJ1513"
+    ],
+    "sourceSHA256": "ef8308c92fd0d01d8c0d7ffd9238305eefc2f28710d7bb58f451512abdc08e99",
+    "sourceClass": "FMA10474",
+    "sourceClassName": "zone of muscle organ",
+    "group": "deltoid",
+    "kind": "muscle part",
+    "parentMuscle": "Right deltoid",
+    "side": "right",
+    "reference": "BodyParts3D male 4.0",
+    "summary": "The posterior source-defined part of the deltoid, named for the scapular spine.",
+    "synonyms": [
+      "posterior",
+      "rear",
+      "deltoid"
+    ],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction",
+      "uams-upper-limb",
+      "openstax-upper-limb"
+    ],
+    "representation": "source-derived anatomical reconstruction",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.9.0",
+    "vertices": 1665,
+    "triangles": 1900,
+    "bounds": [
+      [
+        -0.21917100250720978,
+        1.187749981880188,
+        0.00272511993534863
+      ],
+      [
+        -0.08283410221338272,
+        1.339840054512024,
+        0.07925300300121307
+      ]
+    ],
+    "positionSHA256": "817f013780ca7a53f3479a0c90cbe04b90645bb7ab2272785a51a45614e24ae1",
+    "indexSHA256": "2026620e856df05b770e2af3ee4099ab8f6fcb14fc8b30ed6431e17f6a13558f",
+    "relatedParts": [
+      "shoulder-fma34680",
+      "shoulder-fma34682"
+    ]
+  },
+  {
+    "id": "shoulder-fma32544",
+    "name": "Right supraspinatus",
+    "sourceName": "right supraspinatus",
+    "sourceConcept": "FMA32544",
+    "sourceMeshes": [
+      "FJ1506"
+    ],
+    "sourceSHA256": "793771eceb64385269ddeeb09245e8c53b67499194f6fa98049b5e17aafa8e0c",
+    "sourceClass": "FMA5022",
+    "sourceClassName": "muscle organ",
+    "group": "cuff",
+    "kind": "muscle",
+    "parentMuscle": "Right supraspinatus",
+    "side": "right",
+    "reference": "BodyParts3D male 4.0",
+    "summary": "A rotator-cuff muscle above the scapular spine. It contributes to arm abduction and shoulder stability.",
+    "synonyms": [
+      "rotator",
+      "cuff",
+      "SITS",
+      "abduction"
+    ],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction",
+      "uams-upper-limb",
+      "openstax-upper-limb",
+      "aaos-rotator-cuff"
+    ],
+    "representation": "source-derived anatomical reconstruction",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.9.0",
+    "vertices": 843,
+    "triangles": 878,
+    "bounds": [
+      [
+        -0.18844300508499146,
+        1.3073400259017944,
+        0.01296130008995533
+      ],
+      [
+        -0.06387600302696228,
+        1.342360019683838,
+        0.09190130233764648
+      ]
+    ],
+    "positionSHA256": "344cf50d1058945855b32ecd813bb8d9df55b3a8d149480a67afd8dad85d2e15",
+    "indexSHA256": "4545fb837fea5861098f740877478d643ea63555a701f3ff934b6c8d50afaca6",
+    "relatedParts": []
+  },
+  {
+    "id": "shoulder-fma32547",
+    "name": "Right infraspinatus muscle",
+    "sourceName": "right infraspinatus muscle",
+    "sourceConcept": "FMA32547",
+    "sourceMeshes": [
+      "FJ1500"
+    ],
+    "sourceSHA256": "28f61376a3a88a28d14c44e1c20e9b7a34129772c130afa003daceac801455b1",
+    "sourceClass": "FMA5022",
+    "sourceClassName": "muscle organ",
+    "group": "cuff",
+    "kind": "muscle",
+    "parentMuscle": "Right infraspinatus",
+    "side": "right",
+    "reference": "BodyParts3D male 4.0",
+    "summary": "A rotator-cuff muscle below the scapular spine. It contributes to lateral rotation of the arm.",
+    "synonyms": [
+      "rotator",
+      "cuff",
+      "SITS",
+      "external",
+      "rotation"
+    ],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction",
+      "uams-upper-limb",
+      "openstax-upper-limb",
+      "aaos-rotator-cuff"
+    ],
+    "representation": "source-derived anatomical reconstruction",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.9.0",
+    "vertices": 743,
+    "triangles": 866,
+    "bounds": [
+      [
+        -0.18905000388622284,
+        1.206529974937439,
+        -0.003666129894554615
+      ],
+      [
+        -0.060258399695158005,
+        1.330970048904419,
+        0.07708700001239777
+      ]
+    ],
+    "positionSHA256": "b365a71f575803fb73cd9bbed0a4f3d3e1be07dfd42a5cbbecb560f983cff5d4",
+    "indexSHA256": "c09c44559531a753583781a6336393b523bfba7821f92f907adec0a1fea10d83",
+    "relatedParts": []
+  },
+  {
+    "id": "shoulder-fma13414",
+    "name": "Right subscapularis",
+    "sourceName": "right subscapularis",
+    "sourceConcept": "FMA13414",
+    "sourceMeshes": [
+      "FJ1504"
+    ],
+    "sourceSHA256": "fdcbfd01f93e2d24bd73f5cb259a311c9f9e90de08c41573439844eef5f605dd",
+    "sourceClass": "FMA5022",
+    "sourceClassName": "muscle organ",
+    "group": "cuff",
+    "kind": "muscle",
+    "parentMuscle": "Right subscapularis",
+    "side": "right",
+    "reference": "BodyParts3D male 4.0",
+    "summary": "A rotator-cuff muscle on the anterior scapula. It contributes to medial rotation of the arm.",
+    "synonyms": [
+      "rotator",
+      "cuff",
+      "SITS",
+      "internal",
+      "rotation"
+    ],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction",
+      "uams-upper-limb",
+      "openstax-upper-limb",
+      "aaos-rotator-cuff"
+    ],
+    "representation": "source-derived anatomical reconstruction",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.9.0",
+    "vertices": 2775,
+    "triangles": 2092,
+    "bounds": [
+      [
+        -0.16611699759960175,
+        1.1951600313186646,
+        0.0027578300796449184
+      ],
+      [
+        -0.06318219751119614,
+        1.3248000144958496,
+        0.09995470196008682
+      ]
+    ],
+    "positionSHA256": "af81bc442e8bff32381531ae4ab9c8b455b37c1e19eb5536d5c24b807c308359",
+    "indexSHA256": "3f248902b5b36698bdc1d4e0991bf114333bbee2786c0b5dab667705f8b219cf",
+    "relatedParts": []
+  },
+  {
+    "id": "shoulder-fma32553",
+    "name": "Right teres minor",
+    "sourceName": "right teres minor",
+    "sourceConcept": "FMA32553",
+    "sourceMeshes": [
+      "FJ1508"
+    ],
+    "sourceSHA256": "f56e595b86cea659891664706cd4443acddd8dc69e4e5bb3855445eef302641a",
+    "sourceClass": "FMA5022",
+    "sourceClassName": "muscle organ",
+    "group": "cuff",
+    "kind": "muscle",
+    "parentMuscle": "Right teres minor",
+    "side": "right",
+    "reference": "BodyParts3D male 4.0",
+    "summary": "A rotator-cuff muscle that contributes to lateral rotation of the arm.",
+    "synonyms": [
+      "rotator",
+      "cuff",
+      "SITS",
+      "external",
+      "rotation"
+    ],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction",
+      "uams-upper-limb",
+      "openstax-upper-limb",
+      "aaos-rotator-cuff"
+    ],
+    "representation": "source-derived anatomical reconstruction",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.9.0",
+    "vertices": 392,
+    "triangles": 506,
+    "bounds": [
+      [
+        -0.19055399298667908,
+        1.2205599546432495,
+        0.012406200170516968
+      ],
+      [
+        -0.10540899634361267,
+        1.3169200420379639,
+        0.08031059801578522
+      ]
+    ],
+    "positionSHA256": "c8ab52137f83163131c7b0f096f8206a0f240fdc931706a1ad595398575b75d0",
+    "indexSHA256": "c579cd6bf8b5fe56034e0e4324baee9b46fe1b183cf9d65869c8a8c88022ccf7",
+    "relatedParts": []
+  },
+  {
+    "id": "shoulder-fma32551",
+    "name": "Right teres major",
+    "sourceName": "right teres major",
+    "sourceConcept": "FMA32551",
+    "sourceMeshes": [
+      "FJ1507"
+    ],
+    "sourceSHA256": "217aa2d39fdaa682998c8a1a1ffe9c8b37fed881edbbeb8ed5c633fa1541eaac",
+    "sourceClass": "FMA5022",
+    "sourceClassName": "muscle organ",
+    "group": "other",
+    "kind": "muscle",
+    "parentMuscle": "Right teres major",
+    "side": "right",
+    "reference": "BodyParts3D male 4.0",
+    "summary": "Helps extend, adduct and medially rotate the arm. Teres major is not one of the four rotator-cuff muscles.",
+    "synonyms": [
+      "internal",
+      "rotation",
+      "adduction",
+      "extension"
+    ],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction",
+      "uams-upper-limb",
+      "openstax-upper-limb",
+      "aaos-rotator-cuff"
+    ],
+    "representation": "source-derived anatomical reconstruction",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.9.0",
+    "vertices": 1044,
+    "triangles": 1042,
+    "bounds": [
+      [
+        -0.1722089946269989,
+        1.189650058746338,
+        -0.0015556500293314457
+      ],
+      [
+        -0.08614250272512436,
+        1.28534996509552,
+        0.0795568972826004
+      ]
+    ],
+    "positionSHA256": "30b1fb6cc4555c272029d9fe93e1bfa619847d58d99db934364e407590e4bb9c",
+    "indexSHA256": "86ce9f6d0c469201d90f50e4274892112748144b243d72bbd1c19f59f8467aeb",
+    "relatedParts": []
+  },
+  {
+    "id": "shoulder-fma37684",
+    "name": "Short head of right biceps brachii",
+    "sourceName": "short head of right biceps brachii",
+    "sourceConcept": "FMA37684",
+    "sourceMeshes": [
+      "FJ1512"
+    ],
+    "sourceSHA256": "2173b7cce29f11036907b80e068e9bd6c16f22359d6e7994af9684454b99b4d5",
+    "sourceClass": "FMA85453",
+    "sourceClassName": "head of muscle organ",
+    "group": "anterior",
+    "kind": "muscle head",
+    "parentMuscle": "Right biceps brachii",
+    "side": "right",
+    "reference": "BodyParts3D male 4.0",
+    "summary": "One of two selected biceps brachii heads. The muscle contributes to elbow flexion and forearm supination.",
+    "synonyms": [
+      "short",
+      "biceps",
+      "head",
+      "flexion",
+      "supination"
+    ],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction",
+      "uams-upper-limb",
+      "openstax-upper-limb"
+    ],
+    "representation": "source-derived anatomical reconstruction",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.9.0",
+    "vertices": 1739,
+    "triangles": 1856,
+    "bounds": [
+      [
+        -0.2123900055885315,
+        1.0652199983596802,
+        0.07595810294151306
+      ],
+      [
+        -0.13523699343204498,
+        1.3277599811553955,
+        0.10910099744796753
+      ]
+    ],
+    "positionSHA256": "abce52987c58b3123935b58d10b17b682c3ff13eb062f72a82cfc8e3f6c1a0e7",
+    "indexSHA256": "d6af94034f103439bff99adc68e8ce75a1834c9f0441ad7fc5acbc8bb9eb6245",
+    "relatedParts": [
+      "shoulder-fma37686"
+    ]
+  },
+  {
+    "id": "shoulder-fma37686",
+    "name": "Long head of right biceps brachii",
+    "sourceName": "long head of right biceps brachii",
+    "sourceConcept": "FMA37686",
+    "sourceMeshes": [
+      "FJ1478"
+    ],
+    "sourceSHA256": "2442d2b5ac30c5da42e72eeff83d143df51c7617001cbc6552096a504f29bc07",
+    "sourceClass": "FMA85453",
+    "sourceClassName": "head of muscle organ",
+    "group": "anterior",
+    "kind": "muscle head",
+    "parentMuscle": "Right biceps brachii",
+    "side": "right",
+    "reference": "BodyParts3D male 4.0",
+    "summary": "The other selected biceps brachii head. Both heads belong to one named muscle, not two muscles.",
+    "synonyms": [
+      "long",
+      "biceps",
+      "head",
+      "flexion",
+      "supination"
+    ],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction",
+      "uams-upper-limb",
+      "openstax-upper-limb"
+    ],
+    "representation": "source-derived anatomical reconstruction",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.9.0",
+    "vertices": 1053,
+    "triangles": 1426,
+    "bounds": [
+      [
+        -0.22985999286174774,
+        0.9940720200538635,
+        0.06780889630317688
+      ],
+      [
+        -0.13526800274848938,
+        1.339419960975647,
+        0.10929200053215027
+      ]
+    ],
+    "positionSHA256": "208086c4d5f6813a5f17a82d43d0f28b96821fdc51e927a3efcf3a92399db8e7",
+    "indexSHA256": "0885431b35a1438c6df3ac9aacd0fa84d8a88b70f366fdffd81e86d0eecbcd27",
+    "relatedParts": [
+      "shoulder-fma37684"
+    ]
+  },
+  {
+    "id": "shoulder-fma37665",
+    "name": "Right coracobrachialis",
+    "sourceName": "right coracobrachialis",
+    "sourceConcept": "FMA37665",
+    "sourceMeshes": [
+      "FJ1488"
+    ],
+    "sourceSHA256": "7eb9835056883a0e35954d39ff930c4c8c32d41db000e9f0d656e3c663401e56",
+    "sourceClass": "FMA5022",
+    "sourceClassName": "muscle organ",
+    "group": "anterior",
+    "kind": "muscle",
+    "parentMuscle": "Right coracobrachialis",
+    "side": "right",
+    "reference": "BodyParts3D male 4.0",
+    "summary": "An anterior-arm muscle that contributes to flexion and adduction at the shoulder.",
+    "synonyms": [
+      "coracobrachialis",
+      "flexion",
+      "adduction"
+    ],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction",
+      "uams-upper-limb",
+      "openstax-upper-limb"
+    ],
+    "representation": "source-derived anatomical reconstruction",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.9.0",
+    "vertices": 451,
+    "triangles": 444,
+    "bounds": [
+      [
+        -0.1894260048866272,
+        1.1701300144195557,
+        0.06686049699783325
+      ],
+      [
+        -0.13015100359916687,
+        1.3278700113296509,
+        0.106174997985363
+      ]
+    ],
+    "positionSHA256": "f7e14cd1fe0dfb1e972558c0e25463ec572c23a2204a87155de78d8744833717",
+    "indexSHA256": "9932255b07999dc0037fea261e7611308fdcd816b2eea3aaecea03a2d0622e98",
+    "relatedParts": []
+  },
+  {
+    "id": "shoulder-fma37668",
+    "name": "Right brachialis",
+    "sourceName": "right brachialis",
+    "sourceConcept": "FMA37668",
+    "sourceMeshes": [
+      "FJ1486"
+    ],
+    "sourceSHA256": "be5f40b153fd6ce0c8c274eb4c26be8d1a29b4bbe75dd0e4a0dfe5c4d251fa03",
+    "sourceClass": "FMA5022",
+    "sourceClassName": "muscle organ",
+    "group": "anterior",
+    "kind": "muscle",
+    "parentMuscle": "Right brachialis",
+    "side": "right",
+    "reference": "BodyParts3D male 4.0",
+    "summary": "An elbow flexor lying deep to biceps brachii. Hide the biceps heads to inspect its source geometry.",
+    "synonyms": [
+      "deep",
+      "elbow",
+      "flexor",
+      "brachialis"
+    ],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction",
+      "uams-upper-limb",
+      "openstax-upper-limb"
+    ],
+    "representation": "source-derived anatomical reconstruction",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.9.0",
+    "vertices": 1266,
+    "triangles": 1746,
+    "bounds": [
+      [
+        -0.2351209968328476,
+        0.9953609704971313,
+        0.060569699853658676
+      ],
+      [
+        -0.17638500034809113,
+        1.2201999425888062,
+        0.0863960012793541
+      ]
+    ],
+    "positionSHA256": "8ec7b858c7489a8f929d4d9fdac52c3c7b33b52dd187ba7076d5ca68d0e51dc8",
+    "indexSHA256": "aa0521d9eb3b45a01ea7a3104a23a3e4676cc77012106c7d7ca26b93c80751a4",
+    "relatedParts": []
+  },
+  {
+    "id": "shoulder-fma37695",
+    "name": "Medial head of right triceps brachii",
+    "sourceName": "medial head of right triceps brachii",
+    "sourceConcept": "FMA37695",
+    "sourceMeshes": [
+      "FJ1480"
+    ],
+    "sourceSHA256": "1ea653667afa5ff0bf0e01d71ac648819655241c130e8dd1778ed2f9561c34c5",
+    "sourceClass": "FMA85453",
+    "sourceClassName": "head of muscle organ",
+    "group": "posterior",
+    "kind": "muscle head",
+    "parentMuscle": "Right triceps brachii",
+    "side": "right",
+    "reference": "BodyParts3D male 4.0",
+    "summary": "A deeper source-defined head of triceps brachii. The muscle contributes to elbow extension.",
+    "synonyms": [
+      "medial",
+      "triceps",
+      "head",
+      "deep",
+      "elbow",
+      "extension"
+    ],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction",
+      "uams-upper-limb",
+      "openstax-upper-limb",
+      "triceps-anatomy"
+    ],
+    "representation": "source-derived anatomical reconstruction",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.9.0",
+    "vertices": 620,
+    "triangles": 832,
+    "bounds": [
+      [
+        -0.22696299850940704,
+        1.0293500423431396,
+        0.0463172011077404
+      ],
+      [
+        -0.16737300157546997,
+        1.2560399770736694,
+        0.07187990099191666
+      ]
+    ],
+    "positionSHA256": "81c33377b9687f34bfb837eca67388ac6c77a9f8a75860538dd32aabaa25bdd9",
+    "indexSHA256": "85a0631cbe7ce47825fcd3da3468b24ff7e9b2ee705f6b2ac06c83ebd814f870",
+    "relatedParts": [
+      "shoulder-fma37697",
+      "shoulder-fma37699"
+    ]
+  },
+  {
+    "id": "shoulder-fma37697",
+    "name": "Lateral head of right triceps brachii",
+    "sourceName": "lateral head of right triceps brachii",
+    "sourceConcept": "FMA37697",
+    "sourceMeshes": [
+      "FJ1477"
+    ],
+    "sourceSHA256": "1d1c3b42eec0dffe696bd25cffa81784c87c15f16c9605050fdf1cb2f47698dd",
+    "sourceClass": "FMA85453",
+    "sourceClassName": "head of muscle organ",
+    "group": "posterior",
+    "kind": "muscle head",
+    "parentMuscle": "Right triceps brachii",
+    "side": "right",
+    "reference": "BodyParts3D male 4.0",
+    "summary": "One of the three selected heads of triceps brachii, on the posterior arm.",
+    "synonyms": [
+      "lateral",
+      "triceps",
+      "head",
+      "elbow",
+      "extension"
+    ],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction",
+      "uams-upper-limb",
+      "openstax-upper-limb",
+      "triceps-anatomy"
+    ],
+    "representation": "source-derived anatomical reconstruction",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.9.0",
+    "vertices": 1678,
+    "triangles": 2606,
+    "bounds": [
+      [
+        -0.22800500690937042,
+        1.0359699726104736,
+        0.02008420042693615
+      ],
+      [
+        -0.17445600032806396,
+        1.2921299934387207,
+        0.0687967985868454
+      ]
+    ],
+    "positionSHA256": "ffd53b2186ac74242679b8ec70850a25b8cbb437bdafef4de6e8baf03c153627",
+    "indexSHA256": "bab216b35340b23885d9f6d926ba16ab65055a8811057d4bf04d7f5233937c93",
+    "relatedParts": [
+      "shoulder-fma37695",
+      "shoulder-fma37699"
+    ]
+  },
+  {
+    "id": "shoulder-fma37699",
+    "name": "Long head of right triceps brachii",
+    "sourceName": "long head of right triceps brachii",
+    "sourceConcept": "FMA37699",
+    "sourceMeshes": [
+      "FJ1479"
+    ],
+    "sourceSHA256": "acc48f746bd07a117357a9c49a1a9850c96b85d7c63cf90a662a45717875a315",
+    "sourceClass": "FMA85453",
+    "sourceClassName": "head of muscle organ",
+    "group": "posterior",
+    "kind": "muscle head",
+    "parentMuscle": "Right triceps brachii",
+    "side": "right",
+    "reference": "BodyParts3D male 4.0",
+    "summary": "The triceps head arising from the scapula; it crosses the shoulder as well as the elbow.",
+    "synonyms": [
+      "long",
+      "triceps",
+      "head",
+      "elbow",
+      "extension"
+    ],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction",
+      "uams-upper-limb",
+      "openstax-upper-limb",
+      "triceps-anatomy"
+    ],
+    "representation": "source-derived anatomical reconstruction",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.9.0",
+    "vertices": 1105,
+    "triangles": 1588,
+    "bounds": [
+      [
+        -0.21646200120449066,
+        1.0352400541305542,
+        0.018759500235319138
+      ],
+      [
+        -0.1346909999847412,
+        1.3007500171661377,
+        0.06410209834575653
+      ]
+    ],
+    "positionSHA256": "3f318c8652b1717c90abc875144b7c6b9073d4c41645534a1f61f50663823102",
+    "indexSHA256": "f25718661b866aaea45b1462b3ae62c67f00f67bff4b7798f02937ac21a833f7",
+    "relatedParts": [
+      "shoulder-fma37695",
+      "shoulder-fma37697"
+    ]
+  },
+  {
+    "id": "shoulder-fma37705",
+    "name": "Right anconeus",
+    "sourceName": "right anconeus",
+    "sourceConcept": "FMA37705",
+    "sourceMeshes": [
+      "FJ1485"
+    ],
+    "sourceSHA256": "5c2e838a39547c4cdbb799cd5a54258d4ff76ab54b2859aecbfae2ba4588c5d4",
+    "sourceClass": "FMA5022",
+    "sourceClassName": "muscle organ",
+    "group": "posterior",
+    "kind": "muscle",
+    "parentMuscle": "Right anconeus",
+    "side": "right",
+    "reference": "BodyParts3D male 4.0",
+    "summary": "A small posterior elbow muscle that assists extension. Included as elbow context for the arm study.",
+    "synonyms": [
+      "anconeus",
+      "elbow",
+      "extensor"
+    ],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction",
+      "uams-upper-limb",
+      "openstax-upper-limb"
+    ],
+    "representation": "source-derived anatomical reconstruction",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.9.0",
+    "vertices": 1105,
+    "triangles": 1278,
+    "bounds": [
+      [
+        -0.22930799424648285,
+        0.9595329761505127,
+        0.041822098195552826
+      ],
+      [
+        -0.20633600652217865,
+        1.0608899593353271,
+        0.06701800227165222
+      ]
+    ],
+    "positionSHA256": "dbc21fe34abddec5f957a9ecb59d2a92a35e27c7d18a28bc3c78d67c82939f37",
+    "indexSHA256": "69d15a5665d8e62b005a36f99dd116b143f407a8e80df73c465b70c86c5c680f",
+    "relatedParts": []
+  },
+  {
+    "id": "shoulder-fma13322",
+    "name": "Right clavicle",
+    "sourceName": "right clavicle",
+    "sourceConcept": "FMA13322",
+    "sourceMeshes": [
+      "FJ3362"
+    ],
+    "sourceSHA256": "9a111cac8351e79dd1315aea90108fe56f78e4bf0159473e6ad727ba91b60e6d",
+    "sourceClass": "FMA5018",
+    "sourceClassName": "bone organ",
+    "group": "bone",
+    "kind": "bone",
+    "parentMuscle": null,
+    "side": "right",
+    "reference": "BodyParts3D male 4.0",
+    "summary": "Skeletal context from the same BodyParts3D reference. The complete supplied bone is retained.",
+    "synonyms": [
+      "right-clavicle"
+    ],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction"
+    ],
+    "representation": "source-derived anatomical reconstruction",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.9.0",
+    "vertices": 583,
+    "triangles": 1146,
+    "bounds": [
+      [
+        -0.1452769935131073,
+        1.3086199760437012,
+        0.05441249907016754
+      ],
+      [
+        -0.009661650285124779,
+        1.3554400205612183,
+        0.14694799482822418
+      ]
+    ],
+    "positionSHA256": "9e417608e0fe169b471ff4849a695ccba19e44a46a727095e93b4cb79c3a9fae",
+    "indexSHA256": "90fcb1ba2becedcfb032c308f3dde4ab4692241845874f9adfe0aed470c04966",
+    "boneId": "bone-fma13322",
+    "overviewId": "right-clavicle",
+    "relatedParts": []
+  },
+  {
+    "id": "shoulder-fma13395",
+    "name": "Right scapula",
+    "sourceName": "right scapula",
+    "sourceConcept": "FMA13395",
+    "sourceMeshes": [
+      "FJ3384"
+    ],
+    "sourceSHA256": "1641b04e55f9d75bdd6f1f4f07ea596e5dea0a8cb6b348bff47281b8a0bc6e5d",
+    "sourceClass": "FMA5018",
+    "sourceClassName": "bone organ",
+    "group": "bone",
+    "kind": "bone",
+    "parentMuscle": null,
+    "side": "right",
+    "reference": "BodyParts3D male 4.0",
+    "summary": "Skeletal context from the same BodyParts3D reference. The complete supplied bone is retained.",
+    "synonyms": [
+      "right-scapula"
+    ],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction"
+    ],
+    "representation": "source-derived anatomical reconstruction",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.9.0",
+    "vertices": 13118,
+    "triangles": 26172,
+    "bounds": [
+      [
+        -0.16646400094032288,
+        1.1839599609375,
+        -0.005082750227302313
+      ],
+      [
+        -0.05705380067229271,
+        1.3498599529266357,
+        0.10285600274801254
+      ]
+    ],
+    "positionSHA256": "c3a08c54a74552c6890770220b1143767de4be32f0445791674d797f79ea0b30",
+    "indexSHA256": "dee8c9e84928720fcb43b4c1e5863371fd57fafa98cea9f986379161590d960f",
+    "boneId": "bone-fma13395",
+    "overviewId": "right-scapula",
+    "relatedParts": []
+  },
+  {
+    "id": "shoulder-fma23130",
+    "name": "Right humerus",
+    "sourceName": "right humerus",
+    "sourceConcept": "FMA23130",
+    "sourceMeshes": [
+      "FJ3368"
+    ],
+    "sourceSHA256": "85f5445a11ecb029b027db0b9b34933982836d442b19ff531d1ca35a3bc3a237",
+    "sourceClass": "FMA5018",
+    "sourceClassName": "bone organ",
+    "group": "bone",
+    "kind": "bone",
+    "parentMuscle": null,
+    "side": "right",
+    "reference": "BodyParts3D male 4.0",
+    "summary": "Skeletal context from the same BodyParts3D reference. The complete supplied bone is retained.",
+    "synonyms": [
+      "right-humerus"
+    ],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction"
+    ],
+    "representation": "source-derived anatomical reconstruction",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.9.0",
+    "vertices": 2233,
+    "triangles": 3784,
+    "bounds": [
+      [
+        -0.24084100127220154,
+        1.0291999578475952,
+        0.05103909969329834
+      ],
+      [
+        -0.1400900036096573,
+        1.3365399837493896,
+        0.1002189964056015
+      ]
+    ],
+    "positionSHA256": "9b57da299a886c1350b9d95a6d5aa73b6f7a2b1a5f257f670e22c574806f1d11",
+    "indexSHA256": "e08a8de8f2246c8fbb3dd71db9dcfad39f91e2b3ef4c2ad0d2d5ef11e76091a4",
+    "boneId": "bone-fma23130",
+    "overviewId": "right-humerus",
+    "relatedParts": []
+  },
+  {
+    "id": "shoulder-fma23464",
+    "name": "Right radius",
+    "sourceName": "right radius",
+    "sourceConcept": "FMA23464",
+    "sourceMeshes": [
+      "FJ3349"
+    ],
+    "sourceSHA256": "0f824e639b13ea02959734a0d9bd8d7ca67d0b51f531a138d769e1d3b22e0c98",
+    "sourceClass": "FMA5018",
+    "sourceClassName": "bone organ",
+    "group": "bone",
+    "kind": "bone",
+    "parentMuscle": null,
+    "side": "right",
+    "reference": "BodyParts3D male 4.0",
+    "summary": "Skeletal context from the same BodyParts3D reference. The complete supplied bone is retained.",
+    "synonyms": [
+      "right-radius"
+    ],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction"
+    ],
+    "representation": "source-derived anatomical reconstruction",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.9.0",
+    "vertices": 388,
+    "triangles": 672,
+    "bounds": [
+      [
+        -0.2795349955558777,
+        0.8058350086212158,
+        0.061102598905563354
+      ],
+      [
+        -0.21983300149440765,
+        1.0350500345230103,
+        0.12690800428390503
+      ]
+    ],
+    "positionSHA256": "d56ca525e45bbe2f24dd92945bced429a483b071acae4258dea55dde85cf8fd8",
+    "indexSHA256": "11cf860a392bbacae1dd82c02b17db09a44a92fb4f6048d446fefbfe5a2d148b",
+    "boneId": "bone-fma23464",
+    "overviewId": "right-radius",
+    "relatedParts": []
+  },
+  {
+    "id": "shoulder-fma23467",
+    "name": "Right ulna",
+    "sourceName": "right ulna",
+    "sourceConcept": "FMA23467",
+    "sourceMeshes": [
+      "FJ3391"
+    ],
+    "sourceSHA256": "0aad73148e036c980ab24dfa675fcc1f109e5c60d82c12f3696420cf93cb4a98",
+    "sourceClass": "FMA5018",
+    "sourceClassName": "bone organ",
+    "group": "bone",
+    "kind": "bone",
+    "parentMuscle": null,
+    "side": "right",
+    "reference": "BodyParts3D male 4.0",
+    "summary": "Skeletal context from the same BodyParts3D reference. The complete supplied bone is retained.",
+    "synonyms": [
+      "right-ulna"
+    ],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction"
+    ],
+    "representation": "source-derived anatomical reconstruction",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.9.0",
+    "vertices": 500,
+    "triangles": 834,
+    "bounds": [
+      [
+        -0.24717900156974792,
+        0.8051729798316956,
+        0.04479920119047165
+      ],
+      [
+        -0.1968809962272644,
+        1.0524499416351318,
+        0.12349399924278259
+      ]
+    ],
+    "positionSHA256": "abb6b8c47c4db2344b7e19858131ee59d85660b382dd5d9244daf2a85bff3cec",
+    "indexSHA256": "28686b6377a1d65ee24487dc7ee73466048d10b78d27a782bf48d9ae2ff72552",
+    "boneId": "bone-fma23467",
+    "overviewId": "right-ulna",
+    "relatedParts": []
+  }
+]

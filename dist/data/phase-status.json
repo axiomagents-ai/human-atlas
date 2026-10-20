@@ -1,5 +1,5 @@
 {
-  "release": "0.8.0",
+  "release": "0.9.0",
   "asOf": "2026-10-20",
   "acceptedPhases": [],
   "medicalApproval": false,
@@ -71,7 +71,8 @@
       "status": "partial_prototype",
       "remaining": [
         "This bounded regional lesson is not complete muscular, connective, neural, vascular or skin coverage.",
-        "Qualified scientific and supported browser/Mac/iPad acceptance remain open."
+        "Qualified scientific and supported browser/Mac/iPad acceptance remain open.",
+        "Shoulder/upper-arm packet remains partial: selected major vessels, nerve geometry, wider pectoral/forearm muscles and complete joint tissues are not supplied. Independent source interpretation and final browser/device acceptance remain open."
       ],
       "acceptance": "Source-derived selected systems with grounded labels, relationships and appropriate layer controls.",
       "implemented": [
@@ -79,7 +80,8 @@
         "Group visibility, individual hiding, deeper-view preset, search, selection, isolation, browser-local bookmarks and selection/visibility links.",
         "Twelve additional same-reference vessel objects: five arteries and seven veins, with selected educational continuation/drainage links and explicit source-extent notes.",
         "Arteries/veins/vessels presets retain bone context. All 31 regional objects preserve source coordinates and ordered triangles; muscle-based framing and full-source fitting remain distinct.",
-        "Separate original-right Open3DModel study with 12 nerve/segment/branch entries, eight muscle/head entries, five bones and four vessel objects. Source coordinates, decoded normals and triangles retained; no registration to earlier references."
+        "Separate original-right Open3DModel study with 12 nerve/segment/branch entries, eight muscle/head entries, five bones and four vessel objects. Source coordinates, decoded normals and triangles retained; no registration to earlier references.",
+        "Right shoulder/upper-arm muscle study: 16 muscle/part/head entries (11 named muscles), five exact same-source bones, rotator-cuff and deep-arm visibility presets, sibling part/head links and source-specific bone navigation."
       ]
     },
     {
@@ -139,21 +141,21 @@
     }
   ],
   "lastImplementationMilestone": {
-    "phase": 3,
-    "title": "Representative bone → tissue → osteocyte pathway with human evidence",
+    "phase": 4,
+    "title": "Source-preserving right shoulder and upper-arm muscle study",
     "status": "implemented_integrity_checked",
-    "release": "0.8.0",
-    "evidence": "data/bone-tissue-evidence.json",
+    "release": "0.9.0",
+    "evidence": "data/shoulder-evidence.json",
     "browserTested": false,
     "expertApproved": false
   },
   "nextRunnable": {
     "phase": 4,
-    "requirement": "Audit and build a source-backed shoulder/upper-arm muscle study, expanding anatomy beyond the lower limb. Preserve the source coordinate frame and exact identities; reuse hide/reveal, focus, isolation, bookmarks and source-specific navigation. Do not fabricate missing nerve geometry, attachment footprints or mechanics.",
+    "requirement": "Audit and add selected major arteries and veins around the shoulder/upper arm from the same reference. Retain full source extents, exact identities and explicit missing branches; do not fabricate vessel joins or nerve geometry. Preserve all existing modules.",
     "earlierOpenGates": [
-      "Complete female whole-body source coverage and lumbar numbering",
-      "Complete selected-joint coverage and interpretation; MCL/capsular overlays remain withheld",
-      "Independent scientific and medical-illustration review, including the new bone pathway",
+      "Complete female whole-body coverage and lumbar numbering",
+      "Complete joint coverage and source-overlay interpretation",
+      "Independent anatomy, histology and medical-illustration approval",
       "Supported browser and Mac/iPad acceptance"
     ]
   },

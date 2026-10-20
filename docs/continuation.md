@@ -8,7 +8,7 @@ audience, or claim medical approval. Explain material choices and uncertainty.
 ## Resume from durable source
 
 This repository is the authoritative checkpoint. The Site is
-`appgprj_6ad6f22ed1848191a7fa4d669f5bd1d1`, currently at research edition 0.8.0.
+`appgprj_6ad6f22ed1848191a7fa4d669f5bd1d1`, currently at research edition 0.9.0.
 Use Sites `get_site` and a fresh write credential, then the supported Sites
 source helper before editing. Never rely on scratch paths from a prior run.
 Read README, CHANGELOG, the phase documents, `dist/data/phase-status.json` and
@@ -27,7 +27,29 @@ another session owns uncommitted changes, do not overwrite them: leave that run
 undisturbed and report deferred work. Never force-push to resolve concurrent
 changes. Re-read newer checkpoints and reconcile through the supported helper.
 
-## Current bone-to-tissue checkpoint (0.8.0)
+## Current shoulder/arm checkpoint (0.9.0)
+
+Read `docs/phase-4-shoulder.md`. The new `shoulder.html` supplies 21 selections:
+16 muscle/part/head entries (11 named muscles) and five bones in the same
+BodyParts3D male frame. All 36,809 vertices and 55,174 ordered triangles are
+preserved; five bone payloads match the detailed skeleton exactly. The 1.56 MB
+regional GLB has source/class/family records and original OBJ files.
+
+Rotator-cuff and deep-arm presets, part/head sibling links, visibility, source
+links, focus/isolation, bookmarks and URL state are implemented. CPU source/
+geometry/route checks and offline projections are not browser/device or expert
+approval. The source's pre-reduction limits remain visible. Shoulder-joint
+soft tissues, nerves, vessels and wider pectoral/forearm muscles are outside
+this packet. Preserve all earlier modules, including the bone pathway.
+
+The next runnable Phase 4 task is a selected shoulder/upper-arm artery and vein
+study in the same source reference, following exact identity and whole-extent
+rules already used in the thigh. Audit the catalogue and source before import;
+do not invent missing branches, joins or nerves. All earlier phase acceptance,
+female coverage, joint interpretation, expert and actual device gates remain
+open.
+
+## Retained bone-to-tissue checkpoint (0.8.0)
 
 Read `docs/phase-3-bone-tissue.md`. The representative Phase 3 bone-to-tissue
 pathway is implemented in `bone.html`: three original schematic maps with
@@ -39,10 +61,8 @@ existing femur surfaces. Six source-specific return links, two explanation
 levels and browser-local saved views are implemented. Data/route/asset checks
 and offline SVG inspection do not replace scientific or browser/device review.
 
-The next runnable Phase 4 task is a source-backed shoulder/upper-arm muscle
-study, expanding anatomical coverage beyond the lower limb. Audit primary
-source identities, rights and coordinates before importing. Preserve all
-earlier whole-body, bones, eye, knee, thigh, nerve and bone-pathway modules.
+The shoulder/upper-arm task identified here is implemented in 0.9.0 above.
+Preserve all earlier whole-body, bones, eye, knee, thigh, nerve and bone-pathway modules.
 Complete female coverage, joint interpretation, independent approval and
 actual browser/device acceptance remain open; no phases are accepted.
 
