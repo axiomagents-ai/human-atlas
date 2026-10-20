@@ -1,5 +1,13 @@
 # Change log
 
+## 0.3.1 — 20 October 2026
+
+- Made all 50 whole-body candidate entries searchable in both references; the 39 female geometry gaps now open explicit coverage pages instead of disappearing from search. Added a modelled-only filter.
+- Preserved the selected name/layer across whole-body reference changes, with no mesh selection for unavailable anatomy. Added direct same-side links from six female long-bone gaps to the separately identified, symmetrized BMFToolkit reference.
+- Linked female coverage-table cells to the corresponding reference or gap; kept stable IDs and bookmarks intact.
+- Added a reproducible coverage/source-link evidence packet and checks for all 100 entry/reference combinations, actual mesh availability, canonical links and rejection of cross-scene selections. Existing anatomy, microscopy, molecular and landmark checks pass.
+- No geometry changed. Complete female coverage, supported browser/device testing and independent scientific review remain open; no phase has been accepted.
+
 ## 0.3.0 — 20 October 2026
 
 - Added a separately identified female lower-body reference: 63 selectable source

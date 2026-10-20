@@ -1,5 +1,5 @@
 {
-  "release": "0.3.0",
+  "release": "0.3.1",
   "state": "private-research-prototype",
   "medical_approval": false,
   "reviewer_appointments": [],
@@ -80,6 +80,14 @@
       "reviewer": null,
       "state": "open",
       "evidence_needed": "Inspect all 63 BMFToolkit meshes, constructed bilateral symmetry, neutral pose, 29 source-vertex landmarks and final browser render. Resolve the 20 withheld source points separately; never reinstate misleading fibular medial-malleolus labels without correction and evidence."
+    },
+    {
+      "id": "G10",
+      "name": "Reference navigation and missing-coverage presentation",
+      "owner_role": "Engineering, product owner and anatomist",
+      "reviewer": null,
+      "state": "open",
+      "evidence_needed": "Review final browser journeys: missing female humerus, female femur to separate male/BMFToolkit references, preserved side and selected name, no highlight/focus/isolation for missing meshes, bookmarks, modelled-only filter and stable gap URLs. Integrity checks pass; rendered browser/device journeys and expert acceptance are unverified."
     }
   ],
   "asset_gaps": [
@@ -128,14 +136,25 @@
   ],
   "next_actions": [
     "Work through docs/continuation.md and data/phase-status.json in order; distinguish runnable engineering from externally blocked acceptance.",
+    "Next runnable implementation: Phase 3 individual male skeletal inventory; preserve overview IDs, IS-A membership, mesh ownership and explicit missing sesamoids. Phase 1/2 external acceptance remains open.",
     "Complete independent geometry and content review, including the three reference datasets and the eye pathway.",
     "Secure complete lawful female skeleton assets and resolve HRA lumbar numbering.",
     "Use supported browser QA when available, then test the actual Mac and iPad."
   ],
   "verification": {
-    "automated": "Data, assets, GLB and mmCIF integrity; claims/source references; route normalization and selection mappings.",
+    "automated": "Data, assets, GLB and mmCIF integrity; claims/source references; route normalization and selection mappings. Coverage snapshots, 100 whole-body entry/reference route combinations, actual GLB availability, no model selection for absent geometry, cross-scene ID rejection and ten same-side reference correspondences.",
     "visual": "CPU render inspection of the two SVG schematics; original research figures visually inspected. This is not a browser render test. CPU mesh projections of the lower body, right femur and foot inspected; marker positions checked against source vertices.",
     "browser": "Not performed: supported browser QA capability unavailable in this environment. No alternative browser-control path was used.",
     "scientific": "No independent expert sign-off."
-  }
+  },
+  "implementation_milestones": [
+    {
+      "release": "0.3.1",
+      "phase": 1,
+      "status": "implemented_integrity_checked",
+      "record": "data/coverage-evidence.json",
+      "medical_approval": false,
+      "browser_tested": false
+    }
+  ]
 }

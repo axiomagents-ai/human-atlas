@@ -8,7 +8,7 @@ audience, or claim medical approval. Explain material choices and uncertainty.
 ## Resume from durable source
 
 This repository is the authoritative checkpoint. The Site is
-`appgprj_6ad6f22ed1848191a7fa4d669f5bd1d1`, currently at research edition 0.3.0.
+`appgprj_6ad6f22ed1848191a7fa4d669f5bd1d1`, currently at research edition 0.3.1.
 Use Sites `get_site` and a fresh write credential, then the supported Sites
 source helper before editing. Never rely on scratch paths from a prior run.
 Read README, CHANGELOG, the phase documents, `dist/data/phase-status.json` and
@@ -26,6 +26,17 @@ Before editing, confirm the current source head and clean working tree. If
 another session owns uncommitted changes, do not overwrite them: leave that run
 undisturbed and report deferred work. Never force-push to resolve concurrent
 changes. Re-read newer checkpoints and reconcile through the supported helper.
+
+## Latest completed engineering milestone
+
+Research edition 0.3.1 implements source-aware Phase 1 gap navigation. Read
+`docs/phase-1-navigation.md`: all 50 entries are searchable per body, female
+11/50 coverage remains explicit, and cross-reference links never substitute
+meshes or imply registration. The integrity checker exercises all 100 entry /
+body combinations. Browser and expert acceptance remain open. Do not re-create
+this milestone. The next independent implementation is queue item 3 below
+(individual male bones), after recording that items 1/2 still need source,
+reviewer and supported browser/device acceptance.
 
 ## Ordered task queue
 
@@ -97,7 +108,7 @@ Static buildless HTML/JS in `dist`, vendored Three.js r180 and Mol* 5.7.0.
 `node scripts/check.mjs` is the meaningful integrity/route/asset check. Extend
 checks for new scientific transformations and regression risks, not trivial
 implementation mirrors. Keep single static objects below the hosting limit.
-Run `git diff --check`. Browser testing requires the supported control-browser
+Run `git diff --check`. Run `node scripts/prepare-coverage-evidence.mjs` after any source manifest/importer changes to refresh the coverage snapshot without changing anatomy. Browser testing requires the supported control-browser
 skill in managed Linux; when unavailable, skip browser QA and say so. Do not
 start a server, install a browser or substitute another browser-control path.
 

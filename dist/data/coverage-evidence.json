@@ -1,0 +1,225 @@
+{
+  "version": "0.3.1",
+  "accessed": "2026-10-20",
+  "reviewStatus": "draft",
+  "expertReviewer": null,
+  "expertReviewedAt": null,
+  "scope": "Phase 1 source-aware navigation. Coverage counts apply only to the 50-entry curriculum and pinned packaged references, not to all HRA releases or the number of human bones.",
+  "coverage": {
+    "male": {
+      "modelled": 50,
+      "missing": 0,
+      "total": 50
+    },
+    "female": {
+      "modelled": 11,
+      "missing": 39,
+      "total": 50
+    }
+  },
+  "missingFemaleIds": [
+    "frontal",
+    "occipital",
+    "sphenoid",
+    "ethmoid",
+    "mandible",
+    "hyoid",
+    "left-parietal",
+    "right-parietal",
+    "left-temporal",
+    "right-temporal",
+    "left-maxilla",
+    "right-maxilla",
+    "left-zygomatic",
+    "right-zygomatic",
+    "left-nasal",
+    "right-nasal",
+    "sternum",
+    "left-ribs",
+    "left-clavicle",
+    "left-scapula",
+    "left-humerus",
+    "left-radius",
+    "left-ulna",
+    "left-hand",
+    "left-femur",
+    "left-tibia",
+    "left-fibula",
+    "left-foot",
+    "right-ribs",
+    "right-clavicle",
+    "right-scapula",
+    "right-humerus",
+    "right-radius",
+    "right-ulna",
+    "right-hand",
+    "right-femur",
+    "right-tibia",
+    "right-fibula",
+    "right-foot"
+  ],
+  "regionalLinks": [
+    {
+      "entry": "left-hip",
+      "target": "lower-pelvisl",
+      "side": "left"
+    },
+    {
+      "entry": "left-femur",
+      "target": "lower-femurl",
+      "side": "left"
+    },
+    {
+      "entry": "left-patella",
+      "target": "lower-patellal",
+      "side": "left"
+    },
+    {
+      "entry": "left-tibia",
+      "target": "lower-tibial",
+      "side": "left"
+    },
+    {
+      "entry": "left-fibula",
+      "target": "lower-fibulal",
+      "side": "left"
+    },
+    {
+      "entry": "right-hip",
+      "target": "lower-pelvisr",
+      "side": "right"
+    },
+    {
+      "entry": "right-femur",
+      "target": "lower-femurr",
+      "side": "right"
+    },
+    {
+      "entry": "right-patella",
+      "target": "lower-patellar",
+      "side": "right"
+    },
+    {
+      "entry": "right-tibia",
+      "target": "lower-tibiar",
+      "side": "right"
+    },
+    {
+      "entry": "right-fibula",
+      "target": "lower-fibular",
+      "side": "right"
+    }
+  ],
+  "referenceLinkMeaning": "A matching named structure and side in a separately identified source. This is a semantic navigation link, not a spatial registration, a same-donor correspondence or geometrical interchangeability.",
+  "transformations": "No geometry, source coordinates, mesh labels, microscopy or molecular payloads changed. Search, missing-coverage pages, reference switching and links were added. Existing source transformations remain in their original evidence records.",
+  "claims": [
+    {
+      "id": "COV01",
+      "claim": "The pinned female whole-body scene maps 11 of 50 candidate entries; 39 have no mapped geometry here.",
+      "evidence": [
+        "data/structures.json",
+        "data/assets.json",
+        "assets/female-skeleton.glb",
+        "assets/female-skin.glb"
+      ],
+      "verification": "Availability checked against actual GLB picking identifiers. This is an implementation coverage audit, not a medical claim that a bone is absent."
+    },
+    {
+      "id": "COV02",
+      "claim": "Left and right are relative to the reference body, including when changing views.",
+      "sources": [
+        "terminology"
+      ],
+      "section": "1.6 · Anatomical position and directional terms; Figure 1.13 description",
+      "checked": "2026-10-20"
+    },
+    {
+      "id": "COV03",
+      "claim": "The regional links distinguish hip bone, femur, patella, tibia and fibula and preserve side.",
+      "sources": [
+        "pelvis",
+        "leg"
+      ],
+      "evidence": [
+        "data/structures.json",
+        "data/lower-body.json"
+      ],
+      "section": "OpenStax 2e 8.3 · Hip bone; 8.4 · Femur, Patella, Tibia, Fibula",
+      "checked": "2026-10-20",
+      "limitation": "Matching metadata and terminology do not independently approve the final geometry or laterality."
+    },
+    {
+      "id": "COV04",
+      "claim": "BMFToolkit is a separate symmetrized female lower-body reconstruction, not a replacement registered onto HRA.",
+      "sources": [
+        "bmf2018",
+        "bmftoolkit",
+        "hra"
+      ],
+      "evidence": [
+        "data/lower-body-evidence.json",
+        "sources/BMFToolkit-README.txt",
+        "sources/3d-vh-f-united.md"
+      ],
+      "verification": "Existing pinned source packet retained. Author transformations and limitations remain unchanged; no independent expert approval."
+    }
+  ],
+  "freshAuthorityChecks": [
+    {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology",
+      "accessed": "2026-10-20",
+      "result": "Retrieved authoritative text; reference-body directional terminology verified."
+    },
+    {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-3-the-pelvic-girdle-and-pelvis",
+      "accessed": "2026-10-20",
+      "result": "Retrieved authoritative hip-bone reference."
+    },
+    {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+      "accessed": "2026-10-20",
+      "result": "Retrieved authoritative distinctions between femur, patella, tibia and fibula."
+    },
+    {
+      "url": "https://humanatlas.io/3d-reference-library",
+      "accessed": "2026-10-20",
+      "result": "Primary provider identifies separately versioned reference objects. The current portal release is not imported or equated with the pinned v1.3 scene."
+    }
+  ],
+  "inputSnapshots": [
+    {
+      "file": "data/structures.json",
+      "sha256": "9b20d8871b4f353f7d2a91b2461d43d247f4778bacfdd305e387145b52ea4a55"
+    },
+    {
+      "file": "data/lower-body.json",
+      "sha256": "4fc40d195782a4f1f6a76351f19662e1599651a3c9e0347f8b55544542c6458d"
+    },
+    {
+      "file": "data/lower-body-evidence.json",
+      "sha256": "7ea17633d9a19ff8fc73d761f7824bd9901edfe18d1b53772b7c99c0e4b74f4f"
+    },
+    {
+      "file": "data/assets.json",
+      "sha256": "ba05aa38a1786ca7e6dd00c6f40d974e30128c4cd06d73c3f7f411896e331f3e"
+    },
+    {
+      "file": "data/provenance.json",
+      "sha256": "21100f085b43b33e8bf3e3f3e1c83cd9d708a79edfa68d79caadc1a32da209b2"
+    },
+    {
+      "file": "sources/3d-vh-f-united.md",
+      "sha256": "ad7566a1ba3e0fc361601eadf66e9471c6d6240d7de77ab23bf0da4f1ec4b811"
+    },
+    {
+      "file": "data/sources.json",
+      "sha256": "fd2c3c98886765c95f2bc153aaef75147d865d0ce22caff9a8a770785594e5e8"
+    }
+  ],
+  "limitations": [
+    "No additional anatomy is supplied by this milestone; the female whole-body coverage gap remains open.",
+    "Independent scientific review, HRA lumbar numbering review, browser interaction and Mac/iPad acceptance remain open.",
+    "Same-named references are not aligned, rescaled or presented as a single person.",
+    "Source availability is separate from medical approval. All entries and links remain research drafts."
+  ]
+}

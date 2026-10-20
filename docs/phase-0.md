@@ -35,3 +35,12 @@ The supported browser-control skill is unavailable in this environment, so no br
 ## Next bounded milestone
 
 Inspect the deployed prototype on Pascal's Mac and iPad; fix observed defects. Secure independent anatomy review and resolve female skeletal coverage. Select a rights-cleared human retinal section with calibrated scale and preparation metadata, then the specific photoreceptor and molecular reference. Extend the eye pilot only after those content packets are ready. Continue detailed skeletal expansion in parallel where qualified review is available.
+
+## 0.3.1 continuation checkpoint
+
+Source-aware Phase 1 gap navigation is now implemented; see
+`phase-1-navigation.md`. The female model remains 11/50, with the source-specific
+six-lumbar issue unresolved. Existing source geometry and review gates are
+unchanged. Supported browser QA and independent medical acceptance remain
+external blockers. The next runnable independent task is the detailed male
+individual-bone inventory, not another copy of the eye pathway.

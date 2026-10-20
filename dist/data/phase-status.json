@@ -1,5 +1,5 @@
 {
-  "release": "0.3.0",
+  "release": "0.3.1",
   "asOf": "2026-10-20",
   "acceptedPhases": [],
   "medicalApproval": false,
@@ -23,7 +23,13 @@
         "Female HRA whole body has only 11/50 candidate entries.",
         "Final model/laterality/content and Mac/iPad acceptance remain open."
       ],
-      "acceptance": "Complete promised whole-body coverage, search/picking/focus/isolation, stable identifiers and qualified acceptance."
+      "acceptance": "Complete promised whole-body coverage, search/picking/focus/isolation, stable identifiers and qualified acceptance.",
+      "implemented": [
+        "All 50 entries searchable with explicit source availability and gap pages.",
+        "Whole-body reference switches preserve the selected entry and layer.",
+        "Unavailable geometry cannot select substitute meshes.",
+        "Same-side BMFToolkit alternatives remain separately identified and symmetrized."
+      ]
     },
     {
       "phase": 2,
@@ -109,5 +115,23 @@
       ],
       "acceptance": "Versioned corrections, source freshness review and a sustainable maintenance process."
     }
-  ]
+  ],
+  "lastImplementationMilestone": {
+    "phase": 1,
+    "title": "Source-aware missing-coverage navigation",
+    "status": "implemented_integrity_checked",
+    "release": "0.3.1",
+    "evidence": "data/coverage-evidence.json",
+    "browserTested": false,
+    "expertApproved": false
+  },
+  "nextRunnable": {
+    "phase": 3,
+    "requirement": "Source-identified individual male vertebrae, ribs, hand bones and foot bones, preserving overview IDs and one geometry owner per source mesh.",
+    "earlierOpenGates": [
+      "Complete female whole-body assets and HRA lumbar numbering",
+      "Independent medical review",
+      "Supported browser and Mac/iPad acceptance"
+    ]
+  }
 }

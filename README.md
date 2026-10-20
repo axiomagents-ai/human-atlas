@@ -1,4 +1,4 @@
-# Human Atlas — private research prototype 0.3.0
+# Human Atlas — private research prototype 0.3.1
 
 The first implementation of the 20 October 2026 production roadmap. The user's goal is a university-quality visual atlas, from whole body to molecular structures. This version starts the source audit and engineering foundation. It is **not a medically approved atlas or a completed Phase 1**.
 
@@ -9,6 +9,7 @@ The first implementation of the 20 October 2026 production roadmap. The user's g
 - Rotation, zoom, camera reset, mesh selection, focus/isolate, name/synonym search, grouped keyboard list, sources, browser-local bookmarks and stable view links.
 - An isolated left-eye sample with 9 source components and an explicitly illustrative clipping control.
 - A coverage register, versioned provenance, checksums, optimization record and open review gates.
+- Searchable missing entries in each whole-body reference, explicit gap pages, a modelled-only filter and selected-name preservation when switching reference bodies. Missing geometry never selects a substitute mesh.
 - A linked eye → retinal tissue → rod cell → rhodopsin research-complex pathway, including 10 selectable retinal layers and 7 rod compartments.
 - Original human confocal and electron microscopy figures, with preserved scale bars, attribution, species and specimen context.
 - A rod schematic incorporating the accessory inner segment described by Lewis et al. (2025); the proposed mechanical-support role is explicitly distinguished from observation.
@@ -72,3 +73,20 @@ See `docs/continuation.md` for the ordered runnable queue and
 `dist/data/phase-status.json` for current phase status. No phase has passed final
 medical acceptance. Private research publication is distinct from production
 release. Future work preserves the private audience and records actual evidence.
+
+## Phase 1 navigation milestone (0.3.1)
+
+All 50 candidate entries can now be searched in either whole-body reference;
+the female scene still maps only 11. Gap pages identify the missing geometry
+and offer separately labelled source references, including direct same-side
+BMFToolkit links for the six missing female long-bone entries. Body switching
+preserves the selected name without implying a shared specimen or registration.
+See `docs/phase-1-navigation.md` and `dist/data/coverage-evidence.json`.
+
+Reproduce the coverage evidence after the other importers with
+`node scripts/prepare-coverage-evidence.mjs`, then `node scripts/check.mjs`.
+The checker exercises all 100 body/entry combinations against actual model
+identifiers and preserves all earlier molecular, mesh and landmark checks.
+Browser interactions and Mac/iPad acceptance remain unverified; no independent
+medical approval or phase acceptance has been obtained. The next runnable
+implementation is the source-identified individual male skeletal inventory.

@@ -2,6 +2,7 @@ import { parseView, encodeView, matchesQuery, canPublish } from './state.js';
 import { renderLowerDetail, normaliseLowerSelection, selectedLandmark } from './lower-body.js';
 import { VisionPath } from './pathway.js';
 import { isVisionHash, normalisePath, encodePath } from './pathway-data.js';
+import { coverageCounts, isModelled, modelSelectionId, normaliseBodyView, switchReference, renderMissingDetail } from './coverage.js';
 
 const $ = id => document.getElementById(id);
 const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -23,8 +24,14 @@ function sourceCard(id){
   const s=sourceById(id);if(!s)return '';
   return `<div class="source-card"><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.title)} ↗</a><small>${esc(s.section)}</small><p>${esc(s.use)}</p><small>Accessed ${esc(s.accessed)}${s.license?' · '+esc(s.license):''}</small></div>`;
 }
-function activeRecords(){return state.scene==='eye'?eye:state.scene==='lower-body'?lower:data.filter(r=>r.available[state.body]);}
+function activeRecords(){return state.scene==='eye'?eye:state.scene==='lower-body'?lower:data;}
 function selectedRecord(){return activeRecords().find(r=>r.id===state.selected);}
+function applyModelSelection(){
+  if(!viewer)return;
+  const id=modelSelectionId(state,activeRecords());
+  if(!id&&viewer.isolated)viewer.isolate(false);
+  viewer.select(id);
+}
 function goPage(next){
   page=next;
   if(next!=='journey')visionPath?.leave();
@@ -37,6 +44,7 @@ function goPage(next){
 
 function renderShell(){
   const isEye=state.scene==='eye',isLower=state.scene==='lower-body';
+  const coverage=coverageCounts(data,state.body),missing=state.scene==='body'&&selectedRecord()&&!isModelled(state,selectedRecord());
   document.querySelectorAll('[data-body]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.body===state.body)));
   document.querySelectorAll('[data-layer]').forEach(b=>{
     const active=state.scene==='body'&&b.dataset.layer===state.layer;b.setAttribute('aria-pressed',String(active));b.classList.toggle('selected',active);
@@ -47,8 +55,13 @@ function renderShell(){
   $('stage-subtitle').textContent=isEye?'Female left-eye sample / geometry preview':isLower?'Female lower body / source-defined bones & landmarks':`${state.body==='male'?'Male':'Female'} reference / ${state.layer==='skin'?'external surface':state.body==='female'?'selected skeletal regions':'skeletal overview'}`;
   $('female-notice').hidden=isEye||state.body!=='female'||state.layer!=='skeleton';
   $('female-notice').innerHTML=isLower?'<b>Symmetrized source reference</b><span>Right-side bones mirrored by the authors. Joint soft tissues are not shown.</span>':'<b>Selected skeletal regions only</b><span>Spine, pelvis and patellae. Missing bones remain unmodelled.</span>';
+  if(missing){
+    $('female-notice').hidden=false;
+    $('female-notice').innerHTML=`<b>${esc(selectedRecord().name)} · not modelled here</b><span>No geometry is selected. Open a separate reference in the information panel.</span>`;
+  }
   $('lower-body-entry').setAttribute('aria-pressed',String(isLower));
-  $('coverage-caption').textContent=isEye?`${eye.length} source meshes · review pending`:isLower?`${lower.length} source meshes · 29 mapped landmarks`:`${activeRecords().length} of 50 candidate entries available`;
+  $('coverage-caption').textContent=isEye?`${eye.length} source meshes · review pending`:isLower?`${lower.length} source meshes · 29 mapped landmarks`:`${coverage.modelled}/${coverage.total} modelled · ${coverage.missing} coverage gaps`;
+  $('coverage-filter-row').hidden=state.scene!=='body';
   const currentRegion=$('region').value;
   const regions=[...new Set(activeRecords().map(r=>r.region||'Eye'))];
   $('region').innerHTML='<option value="all">All regions</option>'+regions.map(r=>`<option value="${esc(r)}">${esc(r)}</option>`).join('');
@@ -58,24 +71,31 @@ function renderShell(){
 
 function renderList(){
   const q=$('search').value,region=$('region').value;
-  const visible=activeRecords().filter(r=>matchesQuery(r,q)&&(region==='all'||(r.region||'Eye')===region)&&(!savedOnly||bookmarks.has(r.id)));
-  $('list-count').textContent=`${visible.length} entries`;
+  const onlyModelled=state.scene==='body'&&$('coverage-filter').value==='modelled';
+  const visible=activeRecords().filter(r=>matchesQuery(r,q)&&(region==='all'||(r.region||'Eye')===region)&&(!savedOnly||bookmarks.has(r.id))&&(!onlyModelled||isModelled(state,r)));
+  const gaps=visible.filter(r=>!isModelled(state,r)).length;
+  $('list-count').textContent=`${visible.length} entries${gaps?' · '+gaps+' gaps':''}`;
   const groups=new Map();
   visible.forEach(r=>{const key=r.region||'Eye';if(!groups.has(key))groups.set(key,[]);groups.get(key).push(r);});
-  $('structure-list').innerHTML=visible.length?[...groups].map(([region,records])=>`<div class="list-group-title">${esc(region)}</div>${records.map(r=>`<button class="structure-item ${r.id===state.selected?'selected':''}" data-structure="${esc(r.id)}" aria-pressed="${r.id===state.selected}"><span class="item-dot"></span><span>${esc(r.name)}</span><span class="item-arrow" aria-hidden="true">${bookmarks.has(r.id)?'☆':'›'}</span></button>`).join('')}`).join(''):`<div class="empty-state">${savedOnly?'No bookmarks match this view. Select a structure and use ☆ to save it.':'No structures match. Try a common name such as “collarbone” or clear the region filter.'}</div>`;
+  $('structure-list').innerHTML=visible.length?[...groups].map(([region,records])=>`<div class="list-group-title">${esc(region)}</div>${records.map(r=>`<button class="structure-item ${r.id===state.selected?'selected':''} ${isModelled(state,r)?'':'coverage-gap'}" data-structure="${esc(r.id)}" aria-pressed="${r.id===state.selected}"><span class="item-dot"></span><span>${esc(r.name)}${isModelled(state,r)?'':'<small class="gap-badge">Not modelled here</small>'}</span><span class="item-arrow" aria-hidden="true">${bookmarks.has(r.id)?'☆':'›'}</span></button>`).join('')}`).join(''):`<div class="empty-state">${onlyModelled?'No modelled structures match these filters. Choose “All entries + gaps” to include missing coverage.':savedOnly?'No bookmarks match this view. Select a structure and use ☆ to save it.':'No structures match. Try a common name such as “collarbone” or clear the region filter.'}</div>`;
   $('structure-list').querySelectorAll('[data-structure]').forEach(b=>b.addEventListener('click',()=>select(b.dataset.structure)));
 }
 
 function renderBreadcrumb(){
   const r=selectedRecord(),pin=selectedLandmark(state,lower);
   $('crumb-detail').textContent=state.scene==='eye'?`/ Left eye${r?' / '+r.name:''}`:state.scene==='lower-body'?`/ Lower body${r?' / '+r.name:''}`:r?'/ '+r.name:'';
-  $('selection-label').hidden=!r;$('selection-label').textContent=r?(r.name+(pin?' · '+pin.label:'')):'';
+  $('selection-label').hidden=!r;$('selection-label').textContent=r?(r.name+(!isModelled(state,r)?' · not modelled here':pin?' · '+pin.label:'')):'';
 }
 
 const introDrawing='<svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="48" opacity=".3"/><circle cx="60" cy="25" r="7"/><path d="M53 37q7-3 14 0l7 26-7 8-1 31m-13-31 1 31m-1-65-14 27m28-27 14 27M48 49h24M55 56v18m10-18v18"/><path d="M8 60h104M60 8v104" opacity=".2" stroke-dasharray="2 3"/><circle cx="60" cy="60" r="30" opacity=".2"/></svg>';
 
 function renderDetail(){
   const r=selectedRecord(),isEye=state.scene==='eye';
+  if(r&&state.scene==='body'&&!isModelled(state,r)){
+    renderMissingDetail($('detail-content'),{record:r,body:state.body,lower,bookmarked:bookmarks.has(r.id),sourceCard,
+      onBookmark:()=>toggleBookmark(r.id),onReference:changeBody,onRegional:enterLower});
+    return;
+  }
   if(state.scene==='lower-body'){
     renderLowerDetail($('detail-content'),{record:r,state,tab:selectedTab,bookmarked:bookmarks.has(r?.id),sourceCard,
       onTab:tab=>{selectedTab=tab;renderDetail();$(tab+'-tab').focus({preventScroll:true});},onBookmark:()=>toggleBookmark(r.id),
@@ -122,9 +142,9 @@ async function select(id,{writeHash=true}={}){
   const r=activeRecords().find(x=>x.id===id);if(!r)return;
   state.selected=id;delete state.landmark;viewer?.setLandmark(null);selectedTab='about';
   if(state.scene==='body'&&state.layer!==r.layer){state.layer=r.layer;await loadScene();}
-  viewer?.select(id);renderShell();
+  applyModelSelection();renderShell();
   if(writeHash)updateHash();
-  announce(`${r.name} selected. ${state.scene==='eye'?'Eye sample; review pending.':r.summary}`);
+  announce(`${r.name} selected. ${!isModelled(state,r)?'Not modelled in this reference. Separate reference options are in the information panel.':state.scene==='eye'?'Eye sample; review pending.':r.summary}`);
 }
 
 function reportError(error){
@@ -148,14 +168,16 @@ async function loadScene(){
     const loaded=await viewer.load(state);
     if(ticket!==loadTicket||!loaded)return;
     currentLoad=false;$('viewer-loading').hidden=true;
-    viewer.select(state.selected);
+    applyModelSelection();
     viewer.setLandmark(selectedLandmark(state,lower),{focus:!!state.landmark});
     renderDetail();
   }catch(error){if(ticket===loadTicket){currentLoad=false;reportError(error);}}
 }
 
 async function changeBody(body){
-  state={body,layer:state.layer,scene:'body',selected:null};$('search').value='';$('region').value='all';
+  state=switchReference(state,body,data);$('search').value='';$('region').value='all';
+  $('coverage-filter').value='all';
+  if(state.selected)announce(`${selectedRecord().name}. ${body==='female'?'HRA female':'BodyParts3D male'} reference; ${isModelled(state,selectedRecord())?'geometry available':'not modelled here'}. This is a separate source body.`);
   updateHash();await loadScene();
 }
 async function changeLayer(layer){
@@ -179,9 +201,9 @@ function setLandmark(id){
   if(retainFocus){const target=point?document.querySelector(`[data-landmark="${point.id}"]`):document.querySelector('[data-landmark]');target?.focus({preventScroll:true});}
   announce(point?point.label+' selected. Source vertex marker; review pending.':'Landmark cleared.');
 }
-async function enterLower(){
+async function enterLower(selected=null){
   if(state.scene==='body')previousBodyView={...state};
-  state={body:'female',layer:'skeleton',scene:'lower-body',selected:null};
+  state={body:'female',layer:'skeleton',scene:'lower-body',selected:typeof selected==='string'&&lower.some(r=>r.id===selected)?selected:null};
   $('search').value='';$('region').value='all';
   updateHash();goPage('explore');await loadScene();
 }
@@ -216,18 +238,18 @@ function renderProject(){
   const totalMB=assets.reduce((n,a)=>n+a.bytes,0)/1e6;
   const phaseRows=[
     ['0','Scope, sources & asset audit','In progress','Coverage gaps and review appointments remain open.'],
-    ['1','Whole-body skin & skeleton','Engineering prototype','50 male entries; partial female skeleton. Device and expert acceptance pending.'],
+    ['1','Whole-body skin & skeleton','Coverage navigation improved','All 50 entries remain searchable in either reference; 39 female gaps are explicit. Complete female geometry, device and expert acceptance pending.'],
     ['2','Eye → tissue → cell → protein','Interactive draft','Retinal layers, human microscopy, rod compartments and experimental 6CMO model. Scientific and device review remain open.'],
     ['3','Detailed skeleton & joints','First bone module','Separate female lower-body reference: 63 source meshes and 29 landmarks. Whole-body detail, joint tissues and expert review remain open.'],
     ['4–7','Systems, cells & mechanisms','Planned','Add independently reviewed content modules.'],
     ['8–10','Learning, production & maintenance','Planned','Guided learning, independent beta and release operations.']
   ];
-  $('project-page').innerHTML=`<div class="page-heading"><div><span class="eyebrow">SOURCES & COVERAGE · 20 OCTOBER 2026</span><h1>Built on evidence.<br>Honest about the gaps.</h1><p>This is a private research prototype with an early multiscale eye pathway. Imported source models are distinguished from medical approval of our final geometry, labels and educational content.</p></div><button class="secondary-button" id="project-back">← Back to exploring</button></div><div class="metric-grid"><div class="metric"><strong>50</strong><span>Candidate structure entries</span></div><div class="metric"><strong>${femaleCount}/50</strong><span>Entries available in female reference</span></div><div class="metric"><strong>${approved}</strong><span>Human Atlas expert approvals</span></div><div class="metric"><strong>${totalMB.toFixed(1)} MB</strong><span>All packaged anatomy assets</span></div></div><div class="two-columns"><section class="content-card"><span class="eyebrow">REFERENCE BODIES</span><h2>Each reference keeps its identity.</h2><h3>Male · BodyParts3D 4.0</h3><p>Skin and skeletal geometry share the same source coordinates. The overview uses the source's reduced meshes. The 50 entries include groups, such as ribs and hand bones; they are not 50 individual bones.</p><h3>Female · HRA release v1.3</h3><p>A distinct reconstructed surface with selected spine, pelvic and patellar structures. Missing cranial, thoracic and limb coverage is an open asset task. Long-bone fragments from knee samples are excluded from whole-bone selections.</p><p class="review-note">The female source contains six labelled lumbar vertebra objects. This is a source-specific numbering and variation issue for expert review, not a general statement about female anatomy.</p><h3>Female lower body · BMFToolkit</h3><p>63 separately selectable source meshes and 29 mapped landmarks. The authors mirrored the right-side bones and adjusted their pose. This reference retains all source triangles and has its own coordinate system; it does not fill gaps in the HRA whole-body model.</p><button class="text-button" id="project-lower">Explore bones & landmarks ↗</button></section><section class="content-card"><span class="eyebrow">RELEASE GATE</span><h2>Review comes before approval.</h2><p>Every entry remains a draft. Public source reviewers are credited upstream; they have not approved this app or been engaged for the project.</p><ul><li>Anatomist: selection, laterality, relationships and final meshes.</li><li>Medical illustrator: optimized scene and label readability.</li><li>Histologist / eye specialist: retinal pilot and tissue context.</li><li>Cell / structural biologist: the cellular and molecular pilot.</li></ul><p class="small-note">Reviewer appointments and budgets are not yet secured. No reviewer identity or sign-off is invented.</p></section></div><section class="content-card"><span class="eyebrow">VERSION 0.3.0</span><h2>What is ready to inspect?</h2><div class="table-scroll"><table class="data-table"><thead><tr><th>Phase</th><th>Module</th><th>Status</th><th>Remaining gate</th></tr></thead><tbody>${phaseRows.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td><span class="status-tag pending">${r[2]}</span></td><td>${r[3]}</td></tr>`).join('')}</tbody></table></div></section><section class="content-card"><span class="eyebrow">CANDIDATE CURRICULUM</span><h2>The first 50 entries.</h2><p>Available means a mapped model can be inspected. It does not mean medical approval. Structure identifiers stay stable as the atlas grows.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Structure</th><th>Region</th><th>Male</th><th>Female</th><th>Review</th></tr></thead><tbody>${data.map(r=>`<tr><td><button class="text-button" data-open="${esc(r.id)}">${esc(r.name)}</button></td><td>${esc(r.region)}</td><td><span class="status-tag">Available</span></td><td><span class="status-tag ${r.available.female?'':'gap'}">${r.available.female?'Available':'Gap'}</span></td><td><span class="status-tag pending">Draft</span></td></tr>`).join('')}</tbody></table></div><div class="download-links"><a href="data/structures.json" download="human-atlas-structure-register.json">Download structure register</a><a href="data/provenance.json" download="human-atlas-provenance.json">Download provenance</a><a href="data/review-register.json" download="human-atlas-review-register.json">Download review gates</a><a href="data/phase-status.json" download="human-atlas-phase-status.json">Download phase status</a></div></section><section class="content-card"><span class="eyebrow">PROVENANCE & RIGHTS</span><h2>Trace every source.</h2><div class="source-list">${sources.map(s=>sourceCard(s.id)).join('')}</div><h3>Required attribution</h3><p>BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International. This prototype changes format, coordinates, grouping, normals and display materials. The current official licence page states CC BY 4.0; downloaded OBJ comments still carry the older CC BY-SA 2.1 Japan notice, recorded in the audit.</p><p>HRA / HuBMAP CCF 3D Reference Object Library: Kristen Browne, Heidi Schlehlein, Bruce W. Herr II, Ellen Quardokus, Andreas Bueckle and Katy Börner (2022), CC BY 4.0. The female united source is <a href="https://doi.org/10.48539/HBM245.CNSG.248" target="_blank" rel="noopener">HBM245.CNSG.248</a>. Our derivatives select meshes, simplify the surface and change materials. The eye sample is extracted from that same united source.</p><p>BMFToolkit © Manish Sreenivasa and Daniel Gonzalez-Alvarado (2017), zlib licence; accompanying author preprint v2 (2018). Underlying CT images courtesy of the U.S. National Library of Medicine. Our derivative preserves all source triangles and landmark vertex positions, rotates axes and changes format/materials. <a href="sources/BMFToolkit-LICENSE.txt" target="_blank" rel="noopener">Source licence</a> · <a href="data/lower-body-evidence.json" target="_blank" rel="noopener">Landmark audit</a>.</p><p>Three.js r180 © Three.js authors, MIT. <a href="vendor/LICENSE" target="_blank" rel="noopener">Licence</a>. Reference texts are linked for fact-checking; textbook images and passages are not reproduced.</p><div class="download-links"><a href="sources/3d-vh-f-united.md" target="_blank" rel="noopener">Original HRA metadata</a><a href="data/assets.json" download="human-atlas-asset-manifest.json">Asset checksums</a></div></section><section class="content-card"><span class="eyebrow">TESTING & OPEN WORK</span><h2>Evidence, not assumptions.</h2><p>Data and geometry integrity are checked during packaging. Browser interaction, Safari rendering and touch performance have not yet been verified on Pascal's Mac or iPad. These remain acceptance gates.</p>${sessionMetrics?`<p>This session's most recent model load: ${(sessionMetrics.milliseconds/1000).toFixed(2)} s for ${(sessionMetrics.bytes/1e6).toFixed(2)} MB. This is an in-browser observation, not a cold-load benchmark or a device qualification.</p>`:''}<ul>${provenance.limitations.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><p class="small-note">This version has no patient data, AI service or account database. Bookmarks stay in the current browser; clearing browser data removes them.</p></section>`;
+  $('project-page').innerHTML=`<div class="page-heading"><div><span class="eyebrow">SOURCES & COVERAGE · 20 OCTOBER 2026</span><h1>Built on evidence.<br>Honest about the gaps.</h1><p>This is a private research prototype with an early multiscale eye pathway. Imported source models are distinguished from medical approval of our final geometry, labels and educational content.</p></div><button class="secondary-button" id="project-back">← Back to exploring</button></div><div class="metric-grid"><div class="metric"><strong>50</strong><span>Candidate structure entries</span></div><div class="metric"><strong>${femaleCount}/50</strong><span>Entries available in female reference</span></div><div class="metric"><strong>${approved}</strong><span>Human Atlas expert approvals</span></div><div class="metric"><strong>${totalMB.toFixed(1)} MB</strong><span>All packaged anatomy assets</span></div></div><div class="two-columns"><section class="content-card"><span class="eyebrow">REFERENCE BODIES</span><h2>Each reference keeps its identity.</h2><h3>Male · BodyParts3D 4.0</h3><p>Skin and skeletal geometry share the same source coordinates. The overview uses the source's reduced meshes. The 50 entries include groups, such as ribs and hand bones; they are not 50 individual bones.</p><h3>Female · HRA release v1.3</h3><p>A distinct reconstructed surface with selected spine, pelvic and patellar structures. Missing cranial, thoracic and limb coverage is an open asset task. Long-bone fragments from knee samples are excluded from whole-bone selections.</p><p class="review-note">The female source contains six labelled lumbar vertebra objects. This is a source-specific numbering and variation issue for expert review, not a general statement about female anatomy.</p><h3>Female lower body · BMFToolkit</h3><p>63 separately selectable source meshes and 29 mapped landmarks. The authors mirrored the right-side bones and adjusted their pose. This reference retains all source triangles and has its own coordinate system; it does not fill gaps in the HRA whole-body model.</p><button class="text-button" id="project-lower">Explore bones & landmarks ↗</button></section><section class="content-card"><span class="eyebrow">RELEASE GATE</span><h2>Review comes before approval.</h2><p>Every entry remains a draft. Public source reviewers are credited upstream; they have not approved this app or been engaged for the project.</p><ul><li>Anatomist: selection, laterality, relationships and final meshes.</li><li>Medical illustrator: optimized scene and label readability.</li><li>Histologist / eye specialist: retinal pilot and tissue context.</li><li>Cell / structural biologist: the cellular and molecular pilot.</li></ul><p class="small-note">Reviewer appointments and budgets are not yet secured. No reviewer identity or sign-off is invented.</p></section></div><section class="content-card"><span class="eyebrow">VERSION 0.3.1</span><h2>What is ready to inspect?</h2><div class="table-scroll"><table class="data-table"><thead><tr><th>Phase</th><th>Module</th><th>Status</th><th>Remaining gate</th></tr></thead><tbody>${phaseRows.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td><span class="status-tag pending">${r[2]}</span></td><td>${r[3]}</td></tr>`).join('')}</tbody></table></div></section><section class="content-card"><span class="eyebrow">CANDIDATE CURRICULUM</span><h2>The first 50 entries.</h2><p>Available means a mapped model can be inspected. It does not mean medical approval. Structure identifiers stay stable as the atlas grows.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Structure</th><th>Region</th><th>Male</th><th>Female</th><th>Review</th></tr></thead><tbody>${data.map(r=>`<tr><td><button class="text-button" data-open="${esc(r.id)}">${esc(r.name)}</button></td><td>${esc(r.region)}</td><td><span class="status-tag">Available</span></td><td><button class="text-button status-tag ${r.available.female?'':'gap'}" data-open="${esc(r.id)}" data-open-body="female" aria-label="Open ${esc(r.name)} in the female reference: ${r.available.female?'available':'coverage gap'}">${r.available.female?'Available ↗':'Gap ↗'}</button></td><td><span class="status-tag pending">Draft</span></td></tr>`).join('')}</tbody></table></div><div class="download-links"><a href="data/structures.json" download="human-atlas-structure-register.json">Download structure register</a><a href="data/provenance.json" download="human-atlas-provenance.json">Download provenance</a><a href="data/review-register.json" download="human-atlas-review-register.json">Download review gates</a><a href="data/phase-status.json" download="human-atlas-phase-status.json">Download phase status</a></div></section><section class="content-card"><span class="eyebrow">PROVENANCE & RIGHTS</span><h2>Trace every source.</h2><div class="source-list">${sources.map(s=>sourceCard(s.id)).join('')}</div><h3>Required attribution</h3><p>BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International. This prototype changes format, coordinates, grouping, normals and display materials. The current official licence page states CC BY 4.0; downloaded OBJ comments still carry the older CC BY-SA 2.1 Japan notice, recorded in the audit.</p><p>HRA / HuBMAP CCF 3D Reference Object Library: Kristen Browne, Heidi Schlehlein, Bruce W. Herr II, Ellen Quardokus, Andreas Bueckle and Katy Börner (2022), CC BY 4.0. The female united source is <a href="https://doi.org/10.48539/HBM245.CNSG.248" target="_blank" rel="noopener">HBM245.CNSG.248</a>. Our derivatives select meshes, simplify the surface and change materials. The eye sample is extracted from that same united source.</p><p>BMFToolkit © Manish Sreenivasa and Daniel Gonzalez-Alvarado (2017), zlib licence; accompanying author preprint v2 (2018). Underlying CT images courtesy of the U.S. National Library of Medicine. Our derivative preserves all source triangles and landmark vertex positions, rotates axes and changes format/materials. <a href="sources/BMFToolkit-LICENSE.txt" target="_blank" rel="noopener">Source licence</a> · <a href="data/lower-body-evidence.json" target="_blank" rel="noopener">Landmark audit</a>.</p><p>Three.js r180 © Three.js authors, MIT. <a href="vendor/LICENSE" target="_blank" rel="noopener">Licence</a>. Reference texts are linked for fact-checking; textbook images and passages are not reproduced.</p><div class="download-links"><a href="sources/3d-vh-f-united.md" target="_blank" rel="noopener">Original HRA metadata</a><a href="data/assets.json" download="human-atlas-asset-manifest.json">Asset checksums</a></div></section><section class="content-card"><span class="eyebrow">TESTING & OPEN WORK</span><h2>Evidence, not assumptions.</h2><p>Data and geometry integrity are checked during packaging. Browser interaction, Safari rendering and touch performance have not yet been verified on Pascal's Mac or iPad. These remain acceptance gates.</p>${sessionMetrics?`<p>This session's most recent model load: ${(sessionMetrics.milliseconds/1000).toFixed(2)} s for ${(sessionMetrics.bytes/1e6).toFixed(2)} MB. This is an in-browser observation, not a cold-load benchmark or a device qualification.</p>`:''}<ul>${provenance.limitations.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><p class="small-note">This version has no patient data, AI service or account database. Bookmarks stay in the current browser; clearing browser data removes them.</p></section>`;
   $('project-back').addEventListener('click',()=>goPage('explore'));
   $('project-lower').addEventListener('click',enterLower);
   $('project-page').querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',async()=>{
     const record=data.find(r=>r.id===b.dataset.open);
-    state={body:'male',layer:record.layer,scene:'body',selected:record.id};$('search').value='';$('region').value='all';updateHash();goPage('explore');await loadScene();
+    state={body:b.dataset.openBody||'male',layer:record.layer,scene:'body',selected:record.id};$('search').value='';$('region').value='all';$('coverage-filter').value='all';updateHash();goPage('explore');await loadScene();
   }));
 }
 
@@ -237,7 +259,7 @@ async function init(){
       const response=await fetch(`data/${name}.json`);if(!response.ok)throw new Error('Could not load '+name);return response.json();
     }));
     [...data,...eye,...lower].forEach(r=>allIds.add(r.id));
-    state=normaliseLowerSelection(parseView(location.hash,allIds),lower);
+    state=normaliseBodyView(normaliseLowerSelection(parseView(location.hash,allIds),lower),data);
     if(state.scene==='eye')state.body='female';
     const r=selectedRecord();if(!r)state.selected=null;else if(state.scene==='body')state.layer=r.layer;
     bookmarks=new Set([...bookmarks].filter(id=>allIds.has(id)));
@@ -245,6 +267,7 @@ async function init(){
     document.querySelectorAll('[data-body]').forEach(b=>b.addEventListener('click',()=>changeBody(b.dataset.body)));
     document.querySelectorAll('[data-layer]').forEach(b=>b.addEventListener('click',()=>changeLayer(b.dataset.layer)));
     $('search').addEventListener('input',renderList);$('region').addEventListener('change',renderList);
+    $('coverage-filter').addEventListener('change',renderList);
     $('saved-filter').addEventListener('click',()=>{savedOnly=!savedOnly;$('saved-filter').setAttribute('aria-pressed',String(savedOnly));renderList();});
     $('review-status').addEventListener('click',()=>goPage('project'));
     $('help-button').addEventListener('click',()=>$('help-dialog').showModal());
@@ -280,7 +303,7 @@ async function init(){
     });
     window.addEventListener('hashchange',async()=>{
       if(isVisionHash(location.hash)){goPage('journey');return;}
-      state=normaliseLowerSelection(parseView(location.hash,allIds),lower);if(state.scene==='eye')state.body='female';
+      state=normaliseBodyView(normaliseLowerSelection(parseView(location.hash,allIds),lower),data);if(state.scene==='eye')state.body='female';
       const r=selectedRecord();if(!r)state.selected=null;else if(state.scene==='body')state.layer=r.layer;
       goPage('explore');await loadScene();
     });
