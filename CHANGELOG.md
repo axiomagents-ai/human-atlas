@@ -1,5 +1,27 @@
 # Change log
 
+## 0.10.0 — 20 October 2026
+
+- Extended the shoulder/upper-arm explorer to 40 selections with 11 selected
+  arteries and eight selected veins in the same source frame. Added Vessels,
+  Arteries and Veins presets, source-linked usual route navigation, extent
+  notes and all original source downloads. Existing muscle views and explicit
+  visibility links are preserved.
+- Retained all 72,112 original vertices and 124,890 ordered triangles across
+  41 source packets; the prior 21 payloads and identities remain unchanged.
+  Both distinct posterior-circumflex-humeral source packets stay under one
+  anatomical selection without welding or a synthetic join. Axillary/brachial
+  segment and thoraco-acromial-trunk source classes remain explicit.
+- Preserved full source extents, including cephalic/basilic veins beyond the
+  arm. Regional framing keeps muscle bounds; Focus and Fit all expose whole
+  supplied geometry. Partial branching, one medial brachial vein, variation,
+  teaching colours and absent lumen/valve/flow detail remain explicit.
+- Original-archive comparisons, 115,456 routes, 10,240 actual mesh visibility
+  cases, 82 original-packet triangle/hidden-picking cases, 22 framing cases,
+  five bone matches and all existing-module checks passed. Offline muscle and
+  vascular source projections were inspected. The GLB is 3,261,300 bytes.
+  Scientific and actual browser/Mac/iPad acceptance remain open.
+
 ## 0.9.0 — 20 October 2026
 
 - Added a right shoulder/upper-arm study with 21 selections: 16 muscle/part/

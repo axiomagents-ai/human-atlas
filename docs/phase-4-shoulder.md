@@ -1,5 +1,8 @@
 # Right shoulder and upper-arm study — research edition 0.9.0
 
+Historical 0.9.0 checkpoint. The current 0.10.0 vessel extension and combined
+verification are documented in [phase-4-shoulder-vessels.md](phase-4-shoulder-vessels.md).
+
 A bounded Phase 4 implementation. No phase is accepted and no independent
 medical or device approval is claimed.
 
@@ -109,7 +112,6 @@ WebGL or actual Mac/iPad. Final anatomical and illustration approval, keyboard/
 touch/screen-reader journeys and device performance remain open under G15.
 Earlier female coverage and selected-joint interpretation remain unfinished.
 
-Next runnable Phase 4 task: audit selected major arteries and veins around the
-shoulder/upper arm in the same source frame, preserving whole extents and exact
-branch identities. Do not infer missing branches or nerve geometry.
+The selected shoulder/arm artery and vein milestone is implemented in 0.10.0;
+see phase-4-shoulder-vessels.md for current coverage, checks and next work.
 

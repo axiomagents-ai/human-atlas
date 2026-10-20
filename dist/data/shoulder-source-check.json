@@ -1,13 +1,15 @@
 {
   "status": "passed",
-  "release": "0.9.0",
+  "release": "0.10.0",
   "checkedOn": "2026-10-20",
-  "assetSHA256": "87ab1b84431d73add14d86bda77697b5ed63717e436d01cc8cce9ad63d4b3aed",
+  "assetSHA256": "79e8b0e014183156ce5b32e38cfb3f0bdda5cbd67464d10d3863a56771af8f80",
   "sourceArchiveSHA256": "40665852c49f218326590e204db91064a1ecfc3c6f8cbd7bbbcaac62c7cd409e",
-  "entries": 21,
-  "verticesCompared": 36809,
-  "trianglesCompared": 55174,
-  "comparison": "Every original OBJ vertex and ordered triangle, with only the documented unit/axis conversion and Float32 encoding.",
+  "entries": 40,
+  "sourcePacketsCompared": 41,
+  "priorPayloadsPreserved": 21,
+  "verticesCompared": 72112,
+  "trianglesCompared": 124890,
+  "comparison": "Every original OBJ vertex and ordered triangle, with only documented unit/axis conversion, Float32 encoding and index offsets for the two-packet artery. Every source packet independently compared; no synthetic join.",
   "medicalApproval": false,
   "browserTested": false
 }

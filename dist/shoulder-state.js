@@ -1,16 +1,18 @@
-export const GROUPS=['deltoid','cuff','anterior','posterior','other','bone'];
-export const LABELS={deltoid:'Deltoid · three parts',cuff:'Rotator-cuff muscles',anterior:'Anterior arm',posterior:'Posterior arm & elbow',other:'Teres major',bone:'Bone context'};
-export const COLOURS={deltoid:0xb86a55,cuff:0x9b5c6c,anterior:0xad5949,posterior:0x8d635c,other:0xa27b50,bone:0xd8c7a7};
-export const VIEWS=['overview','cuff','anterior','deep-anterior','posterior','deep-posterior','bones','all'];
+export const MUSCLE_GROUPS=['deltoid','cuff','anterior','posterior','other'];
+export const OVERVIEW_GROUPS=[...MUSCLE_GROUPS,'bone'];
+export const GROUPS=[...OVERVIEW_GROUPS,'artery','vein'];
+export const LABELS={deltoid:'Deltoid · three parts',cuff:'Rotator-cuff muscles',anterior:'Anterior arm',posterior:'Posterior arm & elbow',other:'Teres major',bone:'Bone context',artery:'Selected arteries',vein:'Selected veins'};
+export const COLOURS={deltoid:0xb86a55,cuff:0x9b5c6c,anterior:0xad5949,posterior:0x8d635c,other:0xa27b50,bone:0xd8c7a7,artery:0xb94f48,vein:0x507cad};
+export const VIEWS=['overview','cuff','anterior','deep-anterior','posterior','deep-posterior','bones','all','vessels','arteries','veins'];
 export const CUFF_IDS=['shoulder-fma32544','shoulder-fma32547','shoulder-fma13414','shoulder-fma32553'];
 export function normaliseShoulder(input={},records){
-  const r=records.find(r=>r.id===input.selected),groups=Array.isArray(input.groups)?input.groups:GROUPS;
+  const r=records.find(r=>r.id===input.selected),groups=Array.isArray(input.groups)?input.groups:OVERVIEW_GROUPS;
   const hidden=new Set(Array.isArray(input.hidden)?input.hidden:[]);hidden.delete(r?.id);
   return {view:VIEWS.includes(input.view)?input.view:'overview',selected:r?.id||null,
     groups:GROUPS.filter(g=>groups.includes(g)||r?.group===g),hidden:records.filter(r=>hidden.has(r.id)).map(r=>r.id)};
 }
 export function preset(view,records){
-  const groups=view==='cuff'?['cuff','bone']:['anterior','deep-anterior'].includes(view)?['anterior','bone']:['posterior','deep-posterior'].includes(view)?['posterior','other','bone']:view==='bones'?['bone']:GROUPS;
+  const groups=view==='cuff'?['cuff','bone']:['anterior','deep-anterior'].includes(view)?['anterior','bone']:['posterior','deep-posterior'].includes(view)?['posterior','other','bone']:view==='bones'?['bone']:view==='vessels'?['bone','artery','vein']:view==='arteries'?['bone','artery']:view==='veins'?['bone','vein']:view==='all'?GROUPS:OVERVIEW_GROUPS;
   const hidden=view==='deep-anterior'?['shoulder-fma37684','shoulder-fma37686']:view==='deep-posterior'?['shoulder-fma37697','shoulder-fma37699']:[];
   return normaliseShoulder({view,groups,hidden,selected:null},records);
 }

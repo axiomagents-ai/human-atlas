@@ -8,7 +8,7 @@ audience, or claim medical approval. Explain material choices and uncertainty.
 ## Resume from durable source
 
 This repository is the authoritative checkpoint. The Site is
-`appgprj_6ad6f22ed1848191a7fa4d669f5bd1d1`, currently at research edition 0.9.0.
+`appgprj_6ad6f22ed1848191a7fa4d669f5bd1d1`, currently at research edition 0.10.0.
 Use Sites `get_site` and a fresh write credential, then the supported Sites
 source helper before editing. Never rely on scratch paths from a prior run.
 Read README, CHANGELOG, the phase documents, `dist/data/phase-status.json` and
@@ -27,27 +27,33 @@ another session owns uncommitted changes, do not overwrite them: leave that run
 undisturbed and report deferred work. Never force-push to resolve concurrent
 changes. Re-read newer checkpoints and reconcile through the supported helper.
 
-## Current shoulder/arm checkpoint (0.9.0)
+## Current shoulder/arm checkpoint (0.10.0)
 
-Read `docs/phase-4-shoulder.md`. The new `shoulder.html` supplies 21 selections:
-16 muscle/part/head entries (11 named muscles) and five bones in the same
-BodyParts3D male frame. All 36,809 vertices and 55,174 ordered triangles are
-preserved; five bone payloads match the detailed skeleton exactly. The 1.56 MB
-regional GLB has source/class/family records and original OBJ files.
+Read `docs/phase-4-shoulder-vessels.md` and the retained 0.9 muscle checkpoint.
+The shoulder page now has 40 selections: 16 muscle/part/head entries (11 named
+muscles), five bones, 11 selected arteries and eight selected veins. All
+72,112 vertices and 124,890 ordered triangles across 41 source packets are
+preserved. The prior 21 payloads and metadata identities are unchanged; five
+bones match the detailed skeleton. The GLB is 3,261,300 bytes.
 
-Rotator-cuff and deep-arm presets, part/head sibling links, visibility, source
-links, focus/isolation, bookmarks and URL state are implemented. CPU source/
-geometry/route checks and offline projections are not browser/device or expert
-approval. The source's pre-reduction limits remain visible. Shoulder-joint
-soft tissues, nerves, vessels and wider pectoral/forearm muscles are outside
-this packet. Preserve all earlier modules, including the bone pathway.
+FMA22685 posterior circumflex humeral artery retains both FJ2291 and FJ2292
+under one selection, with independent packet ranges/checksums and downloads.
+No bridge or weld. Axillary/brachial arterial-segment classes and the
+thoraco-acromial-trunk class remain explicit. Vessel/artery/vein presets,
+source-grounded usual-route links and full source extent notes are implemented.
+Cephalic/basilic objects extend beyond arm framing; Fit all preserves access.
+The single medial brachial vein is not a complete paired-vein set. Other
+branches, nerves and joint/wider-muscle/skin/fascia coverage remain incomplete.
 
-The next runnable Phase 4 task is a selected shoulder/upper-arm artery and vein
-study in the same source reference, following exact identity and whole-extent
-rules already used in the thigh. Audit the catalogue and source before import;
-do not invent missing branches, joins or nerves. All earlier phase acceptance,
-female coverage, joint interpretation, expert and actual device gates remain
-open.
+Original-archive comparisons, 115456 routes, 10240 actual mesh visibility cases,
+82 original-packet triangle/hidden-picking cases and 22 framing cases pass.
+Offline source projections do not provide browser/device or expert acceptance.
+Keep G15/G16 and all earlier gates open; all acceptedPhases remain empty.
+
+The next runnable Phase 4 task is an audit for a lawful source-backed upper-limb
+nerve study. BodyParts3D has no limb nerve geometry; do not repeat that audit
+without new evidence. A different reference must remain separately identified,
+without fabricated nerves, branches or registration. Preserve all earlier modules.
 
 ## Retained bone-to-tissue checkpoint (0.8.0)
 

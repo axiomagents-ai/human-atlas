@@ -1,0 +1,299 @@
+{
+  "release": "0.9.0",
+  "entries": [
+    {
+      "id": "shoulder-fma34680",
+      "sourceConcept": "FMA34680",
+      "sourceMeshes": [
+        "FJ1468"
+      ],
+      "kind": "muscle part",
+      "group": "deltoid",
+      "parentMuscle": "Right deltoid",
+      "vertices": 2592,
+      "triangles": 2206,
+      "positionSHA256": "6a611eed5333696cfcfd892db0c2daecb5155eff4871c750725de1335570ee1e",
+      "indexSHA256": "758448562cbf229bf276dcb4b6f36bed035aab45751de2c245fd9bed5be6825f"
+    },
+    {
+      "id": "shoulder-fma34682",
+      "sourceConcept": "FMA34682",
+      "sourceMeshes": [
+        "FJ1467"
+      ],
+      "kind": "muscle part",
+      "group": "deltoid",
+      "parentMuscle": "Right deltoid",
+      "vertices": 916,
+      "triangles": 1300,
+      "positionSHA256": "1aabde8cf8708a927ad7f5f59b94c78649c707b3e74558d23de166c4f6182633",
+      "indexSHA256": "b8ebea1ced8c29a8b640096a533ed10852b4dd34d435f94e0ef37fa07c9d78db"
+    },
+    {
+      "id": "shoulder-fma34684",
+      "sourceConcept": "FMA34684",
+      "sourceMeshes": [
+        "FJ1513"
+      ],
+      "kind": "muscle part",
+      "group": "deltoid",
+      "parentMuscle": "Right deltoid",
+      "vertices": 1665,
+      "triangles": 1900,
+      "positionSHA256": "817f013780ca7a53f3479a0c90cbe04b90645bb7ab2272785a51a45614e24ae1",
+      "indexSHA256": "2026620e856df05b770e2af3ee4099ab8f6fcb14fc8b30ed6431e17f6a13558f"
+    },
+    {
+      "id": "shoulder-fma32544",
+      "sourceConcept": "FMA32544",
+      "sourceMeshes": [
+        "FJ1506"
+      ],
+      "kind": "muscle",
+      "group": "cuff",
+      "parentMuscle": "Right supraspinatus",
+      "vertices": 843,
+      "triangles": 878,
+      "positionSHA256": "344cf50d1058945855b32ecd813bb8d9df55b3a8d149480a67afd8dad85d2e15",
+      "indexSHA256": "4545fb837fea5861098f740877478d643ea63555a701f3ff934b6c8d50afaca6"
+    },
+    {
+      "id": "shoulder-fma32547",
+      "sourceConcept": "FMA32547",
+      "sourceMeshes": [
+        "FJ1500"
+      ],
+      "kind": "muscle",
+      "group": "cuff",
+      "parentMuscle": "Right infraspinatus",
+      "vertices": 743,
+      "triangles": 866,
+      "positionSHA256": "b365a71f575803fb73cd9bbed0a4f3d3e1be07dfd42a5cbbecb560f983cff5d4",
+      "indexSHA256": "c09c44559531a753583781a6336393b523bfba7821f92f907adec0a1fea10d83"
+    },
+    {
+      "id": "shoulder-fma13414",
+      "sourceConcept": "FMA13414",
+      "sourceMeshes": [
+        "FJ1504"
+      ],
+      "kind": "muscle",
+      "group": "cuff",
+      "parentMuscle": "Right subscapularis",
+      "vertices": 2775,
+      "triangles": 2092,
+      "positionSHA256": "af81bc442e8bff32381531ae4ab9c8b455b37c1e19eb5536d5c24b807c308359",
+      "indexSHA256": "3f248902b5b36698bdc1d4e0991bf114333bbee2786c0b5dab667705f8b219cf"
+    },
+    {
+      "id": "shoulder-fma32553",
+      "sourceConcept": "FMA32553",
+      "sourceMeshes": [
+        "FJ1508"
+      ],
+      "kind": "muscle",
+      "group": "cuff",
+      "parentMuscle": "Right teres minor",
+      "vertices": 392,
+      "triangles": 506,
+      "positionSHA256": "c8ab52137f83163131c7b0f096f8206a0f240fdc931706a1ad595398575b75d0",
+      "indexSHA256": "c579cd6bf8b5fe56034e0e4324baee9b46fe1b183cf9d65869c8a8c88022ccf7"
+    },
+    {
+      "id": "shoulder-fma32551",
+      "sourceConcept": "FMA32551",
+      "sourceMeshes": [
+        "FJ1507"
+      ],
+      "kind": "muscle",
+      "group": "other",
+      "parentMuscle": "Right teres major",
+      "vertices": 1044,
+      "triangles": 1042,
+      "positionSHA256": "30b1fb6cc4555c272029d9fe93e1bfa619847d58d99db934364e407590e4bb9c",
+      "indexSHA256": "86ce9f6d0c469201d90f50e4274892112748144b243d72bbd1c19f59f8467aeb"
+    },
+    {
+      "id": "shoulder-fma37684",
+      "sourceConcept": "FMA37684",
+      "sourceMeshes": [
+        "FJ1512"
+      ],
+      "kind": "muscle head",
+      "group": "anterior",
+      "parentMuscle": "Right biceps brachii",
+      "vertices": 1739,
+      "triangles": 1856,
+      "positionSHA256": "abce52987c58b3123935b58d10b17b682c3ff13eb062f72a82cfc8e3f6c1a0e7",
+      "indexSHA256": "d6af94034f103439bff99adc68e8ce75a1834c9f0441ad7fc5acbc8bb9eb6245"
+    },
+    {
+      "id": "shoulder-fma37686",
+      "sourceConcept": "FMA37686",
+      "sourceMeshes": [
+        "FJ1478"
+      ],
+      "kind": "muscle head",
+      "group": "anterior",
+      "parentMuscle": "Right biceps brachii",
+      "vertices": 1053,
+      "triangles": 1426,
+      "positionSHA256": "208086c4d5f6813a5f17a82d43d0f28b96821fdc51e927a3efcf3a92399db8e7",
+      "indexSHA256": "0885431b35a1438c6df3ac9aacd0fa84d8a88b70f366fdffd81e86d0eecbcd27"
+    },
+    {
+      "id": "shoulder-fma37665",
+      "sourceConcept": "FMA37665",
+      "sourceMeshes": [
+        "FJ1488"
+      ],
+      "kind": "muscle",
+      "group": "anterior",
+      "parentMuscle": "Right coracobrachialis",
+      "vertices": 451,
+      "triangles": 444,
+      "positionSHA256": "f7e14cd1fe0dfb1e972558c0e25463ec572c23a2204a87155de78d8744833717",
+      "indexSHA256": "9932255b07999dc0037fea261e7611308fdcd816b2eea3aaecea03a2d0622e98"
+    },
+    {
+      "id": "shoulder-fma37668",
+      "sourceConcept": "FMA37668",
+      "sourceMeshes": [
+        "FJ1486"
+      ],
+      "kind": "muscle",
+      "group": "anterior",
+      "parentMuscle": "Right brachialis",
+      "vertices": 1266,
+      "triangles": 1746,
+      "positionSHA256": "8ec7b858c7489a8f929d4d9fdac52c3c7b33b52dd187ba7076d5ca68d0e51dc8",
+      "indexSHA256": "aa0521d9eb3b45a01ea7a3104a23a3e4676cc77012106c7d7ca26b93c80751a4"
+    },
+    {
+      "id": "shoulder-fma37695",
+      "sourceConcept": "FMA37695",
+      "sourceMeshes": [
+        "FJ1480"
+      ],
+      "kind": "muscle head",
+      "group": "posterior",
+      "parentMuscle": "Right triceps brachii",
+      "vertices": 620,
+      "triangles": 832,
+      "positionSHA256": "81c33377b9687f34bfb837eca67388ac6c77a9f8a75860538dd32aabaa25bdd9",
+      "indexSHA256": "85a0631cbe7ce47825fcd3da3468b24ff7e9b2ee705f6b2ac06c83ebd814f870"
+    },
+    {
+      "id": "shoulder-fma37697",
+      "sourceConcept": "FMA37697",
+      "sourceMeshes": [
+        "FJ1477"
+      ],
+      "kind": "muscle head",
+      "group": "posterior",
+      "parentMuscle": "Right triceps brachii",
+      "vertices": 1678,
+      "triangles": 2606,
+      "positionSHA256": "ffd53b2186ac74242679b8ec70850a25b8cbb437bdafef4de6e8baf03c153627",
+      "indexSHA256": "bab216b35340b23885d9f6d926ba16ab65055a8811057d4bf04d7f5233937c93"
+    },
+    {
+      "id": "shoulder-fma37699",
+      "sourceConcept": "FMA37699",
+      "sourceMeshes": [
+        "FJ1479"
+      ],
+      "kind": "muscle head",
+      "group": "posterior",
+      "parentMuscle": "Right triceps brachii",
+      "vertices": 1105,
+      "triangles": 1588,
+      "positionSHA256": "3f318c8652b1717c90abc875144b7c6b9073d4c41645534a1f61f50663823102",
+      "indexSHA256": "f25718661b866aaea45b1462b3ae62c67f00f67bff4b7798f02937ac21a833f7"
+    },
+    {
+      "id": "shoulder-fma37705",
+      "sourceConcept": "FMA37705",
+      "sourceMeshes": [
+        "FJ1485"
+      ],
+      "kind": "muscle",
+      "group": "posterior",
+      "parentMuscle": "Right anconeus",
+      "vertices": 1105,
+      "triangles": 1278,
+      "positionSHA256": "dbc21fe34abddec5f957a9ecb59d2a92a35e27c7d18a28bc3c78d67c82939f37",
+      "indexSHA256": "69d15a5665d8e62b005a36f99dd116b143f407a8e80df73c465b70c86c5c680f"
+    },
+    {
+      "id": "shoulder-fma13322",
+      "sourceConcept": "FMA13322",
+      "sourceMeshes": [
+        "FJ3362"
+      ],
+      "kind": "bone",
+      "group": "bone",
+      "parentMuscle": null,
+      "vertices": 583,
+      "triangles": 1146,
+      "positionSHA256": "9e417608e0fe169b471ff4849a695ccba19e44a46a727095e93b4cb79c3a9fae",
+      "indexSHA256": "90fcb1ba2becedcfb032c308f3dde4ab4692241845874f9adfe0aed470c04966"
+    },
+    {
+      "id": "shoulder-fma13395",
+      "sourceConcept": "FMA13395",
+      "sourceMeshes": [
+        "FJ3384"
+      ],
+      "kind": "bone",
+      "group": "bone",
+      "parentMuscle": null,
+      "vertices": 13118,
+      "triangles": 26172,
+      "positionSHA256": "c3a08c54a74552c6890770220b1143767de4be32f0445791674d797f79ea0b30",
+      "indexSHA256": "dee8c9e84928720fcb43b4c1e5863371fd57fafa98cea9f986379161590d960f"
+    },
+    {
+      "id": "shoulder-fma23130",
+      "sourceConcept": "FMA23130",
+      "sourceMeshes": [
+        "FJ3368"
+      ],
+      "kind": "bone",
+      "group": "bone",
+      "parentMuscle": null,
+      "vertices": 2233,
+      "triangles": 3784,
+      "positionSHA256": "9b57da299a886c1350b9d95a6d5aa73b6f7a2b1a5f257f670e22c574806f1d11",
+      "indexSHA256": "e08a8de8f2246c8fbb3dd71db9dcfad39f91e2b3ef4c2ad0d2d5ef11e76091a4"
+    },
+    {
+      "id": "shoulder-fma23464",
+      "sourceConcept": "FMA23464",
+      "sourceMeshes": [
+        "FJ3349"
+      ],
+      "kind": "bone",
+      "group": "bone",
+      "parentMuscle": null,
+      "vertices": 388,
+      "triangles": 672,
+      "positionSHA256": "d56ca525e45bbe2f24dd92945bced429a483b071acae4258dea55dde85cf8fd8",
+      "indexSHA256": "11cf860a392bbacae1dd82c02b17db09a44a92fb4f6048d446fefbfe5a2d148b"
+    },
+    {
+      "id": "shoulder-fma23467",
+      "sourceConcept": "FMA23467",
+      "sourceMeshes": [
+        "FJ3391"
+      ],
+      "kind": "bone",
+      "group": "bone",
+      "parentMuscle": null,
+      "vertices": 500,
+      "triangles": 834,
+      "positionSHA256": "abb6b8c47c4db2344b7e19858131ee59d85660b382dd5d9244daf2a85bff3cec",
+      "indexSHA256": "28686b6377a1d65ee24487dc7ee73466048d10b78d27a782bf48d9ae2ff72552"
+    }
+  ]
+}

@@ -1,10 +1,10 @@
-# Human Atlas — private research prototype 0.9.0
+# Human Atlas — private research prototype 0.10.0
 
 The first implementation of the 20 October 2026 production roadmap. The user's goal is a university-quality visual atlas, from whole body to molecular structures. This version starts the source audit and engineering foundation. It is **not a medically approved atlas or a completed Phase 1**.
 
 ## Included
 
-- A right shoulder/upper-arm explorer with 16 muscle, part and head entries (11 named muscles) and five same-source bones. Includes rotator-cuff and deep-arm views, sibling-part links, hide/reveal, focus/isolation, search, bookmarks and persistent visibility links.
+- A right shoulder/upper-arm explorer with 16 muscle, part and head entries (11 named muscles), five same-source bones, 11 selected arteries and eight selected veins. Includes vessel/artery/vein, rotator-cuff and deep-arm views, sibling-part links, hide/reveal, focus/isolation, search, bookmarks and persistent visibility links.
 - A bone → tissue → osteocyte learning path: three original schematics with 15 selectable, source-linked targets, two explanation levels, browser-local saved views and reversible links to six existing femur reference entries.
 - Two unchanged human research figures: femoral cortical THG/SHG microscopy (Genthial et al., 2017) and segmented lacuno-canalicular X-ray nano-CT renderings (Yu et al., 2020). Specimen/preparation changes, source colour, scale-caption ambiguity and voxel-size limits are explicit.
 - Separate male BodyParts3D and female HRA reference scenes, retaining their own coordinates.
@@ -22,7 +22,7 @@ The first implementation of the 20 October 2026 production roadmap. The user's g
 
 ## Architecture
 
-The separate `shoulder.html` regional page reuses the existing anatomy camera/loader through a small viewer subclass. Its 1.56 MB source-derived GLB preserves all 36,809 source vertices and 55,174 ordered triangles; five bone payloads match the existing skeleton exactly. See `docs/phase-4-shoulder.md`.
+The separate `shoulder.html` regional page reuses the existing anatomy camera/loader through a small viewer subclass. Its 3.26 MB source-derived GLB preserves all 72,112 source vertices and 124,890 ordered triangles. The earlier 21 selections remain unchanged; five bone payloads match the existing skeleton exactly. Two original packets retain one posterior circumflex humeral artery identity. Full superficial-vein extents, source classes and route limits remain explicit. See `docs/phase-4-shoulder-vessels.md`.
 
 The standalone `bone.html` pathway loads no 3D engine. Its two research figures (1.97 MB total) load only in the evidence step. Original SVG teaching maps are separate from source pixels and are not registered onto the existing femur meshes. See `docs/phase-3-bone-tissue.md` and `dist/data/bone-tissue-evidence.json`.
 

@@ -1,5 +1,5 @@
 {
-  "release": "0.9.0",
+  "release": "0.10.0",
   "asOf": "2026-10-20",
   "acceptedPhases": [],
   "medicalApproval": false,
@@ -72,7 +72,7 @@
       "remaining": [
         "This bounded regional lesson is not complete muscular, connective, neural, vascular or skin coverage.",
         "Qualified scientific and supported browser/Mac/iPad acceptance remain open.",
-        "Shoulder/upper-arm packet remains partial: selected major vessels, nerve geometry, wider pectoral/forearm muscles and complete joint tissues are not supplied. Independent source interpretation and final browser/device acceptance remain open."
+        "Shoulder/upper-arm packet remains partial: a complete vessel tree, nerve geometry, wider pectoral/forearm muscles and complete joint tissues are not supplied. Independent source interpretation and final browser/device acceptance remain open."
       ],
       "acceptance": "Source-derived selected systems with grounded labels, relationships and appropriate layer controls.",
       "implemented": [
@@ -81,7 +81,8 @@
         "Twelve additional same-reference vessel objects: five arteries and seven veins, with selected educational continuation/drainage links and explicit source-extent notes.",
         "Arteries/veins/vessels presets retain bone context. All 31 regional objects preserve source coordinates and ordered triangles; muscle-based framing and full-source fitting remain distinct.",
         "Separate original-right Open3DModel study with 12 nerve/segment/branch entries, eight muscle/head entries, five bones and four vessel objects. Source coordinates, decoded normals and triangles retained; no registration to earlier references.",
-        "Right shoulder/upper-arm muscle study: 16 muscle/part/head entries (11 named muscles), five exact same-source bones, rotator-cuff and deep-arm visibility presets, sibling part/head links and source-specific bone navigation."
+        "Right shoulder/upper-arm muscle study: 16 muscle/part/head entries (11 named muscles), five exact same-source bones, rotator-cuff and deep-arm visibility presets, sibling part/head links and source-specific bone navigation.",
+        "Shoulder/upper-arm vessels: 11 arterial and eight venous selections in the same source frame, for 40 total selections. Two posterior-circumflex packets retain one source concept; full source extents, source segment/trunk classes and the prior 21 payloads are preserved. Vessel presets and source-grounded usual-route links are implemented."
       ]
     },
     {
@@ -142,16 +143,16 @@
   ],
   "lastImplementationMilestone": {
     "phase": 4,
-    "title": "Source-preserving right shoulder and upper-arm muscle study",
+    "title": "Source-preserving shoulder/upper-arm artery and vein extension",
     "status": "implemented_integrity_checked",
-    "release": "0.9.0",
+    "release": "0.10.0",
     "evidence": "data/shoulder-evidence.json",
     "browserTested": false,
     "expertApproved": false
   },
   "nextRunnable": {
     "phase": 4,
-    "requirement": "Audit and add selected major arteries and veins around the shoulder/upper arm from the same reference. Retain full source extents, exact identities and explicit missing branches; do not fabricate vessel joins or nerve geometry. Preserve all existing modules.",
+    "requirement": "Audit a lawful source-backed upper-limb nerve study. BodyParts3D has no limb nerve geometry; a different reference must remain separately identified, without invented nerves, branches or registration. Preserve all existing modules and open acceptance gates.",
     "earlierOpenGates": [
       "Complete female whole-body coverage and lumbar numbering",
       "Complete joint coverage and source-overlay interpretation",

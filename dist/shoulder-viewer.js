@@ -1,6 +1,6 @@
 import * as THREE from 'three';
 import {AtlasViewer} from './viewer.js';
-import {COLOURS,GROUPS} from './shoulder-state.js';
+import {COLOURS,GROUPS,MUSCLE_GROUPS} from './shoulder-state.js';
 export class ShoulderViewer extends AtlasViewer{
   constructor(container,options){super(container,options);this.viewState={groups:GROUPS,hidden:[],view:'overview',selected:null};}
   async loadShoulder(state){this.viewState=state;const loaded=await super.load({body:'male',layer:'shoulder',scene:'shoulder'});if(!loaded)return false;this.setView(state);this.frameStudy();return true;}
@@ -15,9 +15,9 @@ export class ShoulderViewer extends AtlasViewer{
   frameStudy(all=false){
     if(!this.meshes?.length)return;
     const view=this.viewState?.view,box=new THREE.Box3();
-    const include=m=>all||view==='bones'||view==='all'||
+    const include=m=>all||view==='all'||(view==='bones'?m.userData.tissue_group==='bone':
       (view==='cuff'?(m.userData.tissue_group==='cuff'||['FMA13322','FMA13395'].includes(m.userData.source_concept)):
-      view?.includes('anterior')?m.userData.tissue_group==='anterior':view?.includes('posterior')?['posterior','other'].includes(m.userData.tissue_group):m.userData.tissue_group!=='bone');
+      view?.includes('anterior')?m.userData.tissue_group==='anterior':view?.includes('posterior')?['posterior','other'].includes(m.userData.tissue_group):MUSCLE_GROUPS.includes(m.userData.tissue_group)));
     this.meshes.filter(include).forEach(m=>box.expandByObject(m));
     this.fitBox(box,new THREE.Vector3(0,0,1),1.22);
   }

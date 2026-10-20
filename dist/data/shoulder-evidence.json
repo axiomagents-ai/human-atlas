@@ -1,5 +1,5 @@
 {
-  "version": "0.9.0",
+  "version": "0.10.0",
   "accessed": "2026-10-20",
   "reviewStatus": "draft",
   "expertReviewer": null,
@@ -8,14 +8,14 @@
   "browserTested": false,
   "asset": {
     "file": "assets/male-shoulder.glb",
-    "sha256": "87ab1b84431d73add14d86bda77697b5ed63717e436d01cc8cce9ad63d4b3aed",
-    "bytes": 1562396,
-    "triangles": 55174,
-    "objects": 21,
+    "sha256": "79e8b0e014183156ce5b32e38cfb3f0bdda5cbd67464d10d3863a56771af8f80",
+    "bytes": 3261300,
+    "triangles": 124890,
+    "objects": 40,
     "bounds": [
       [
         -0.2795349955558777,
-        0.8051729798316956,
+        0.774465024471283,
         -0.005082750227302313
       ],
       [
@@ -49,15 +49,18 @@
     "other": 1,
     "anterior": 4,
     "posterior": 4,
-    "bone": 5
+    "bone": 5,
+    "artery": 11,
+    "vein": 8
   },
   "namedMuscles": 11,
-  "identity": "Exact singleton IS-A concept/name/file identities, with source classes checked independently: muscle organ FMA5022, muscle-organ zone FMA10474, muscle head FMA85453, bone organ FMA5018. Teaching groups do not change these identities.",
+  "identity": "Exact IS-A concept/name/file identities. Source classes are checked independently: muscle organ FMA5022, muscle-organ zone FMA10474, muscle head FMA85453, bone organ FMA5018, artery FMA50720, arterial segment FMA3711, arterial trunk FMA30313 and vein FMA50723. Axillary/brachial segments and the thoraco-acromial trunk retain their source classes. Teaching groups do not change source identities.",
   "transformations": [
     "(x,y,z) millimetres becomes (x,z,-y)/1000 metres, matching the existing male skeleton.",
     "Every original vertex and ordered triangle retained, with Float32 coordinates and recalculated shading normals.",
     "New IDs, GLB packaging and teaching colours only. Whole-scene display recentering preserves relative positions.",
-    "No per-object displacement, mirroring, artificial attachment patches, new tendon segmentation, additional decimation, mechanics or motion."
+    "No per-object displacement, mirroring, artificial attachment patches, new tendon segmentation, additional decimation, mechanics or motion.",
+    "Posterior circumflex humeral artery contains two separately retained source packets in one selection. Vertex/triangle order within each packet is unchanged; index offsets only."
   ],
   "crossReference": "All five context bones have byte-identical position/index payloads to the existing detailed male skeleton after the same conversion.",
   "sourceContext": "The construction paper describes an MRI foundation supplemented and edited with anatomical references. The model is a reconstruction, not a raw scan or universal normal anatomy.",
@@ -86,15 +89,63 @@
       "source": "bp3d-construction",
       "location": "Construction process of BodyParts3D",
       "scope": "MRI foundation, reference-driven modelling and source interpretation."
+    },
+    {
+      "source": "uams-upper-arteries",
+      "location": "Arteries of the Upper Limb: subclavian, axillary, brachial, profunda brachii, circumflex humeral, subscapular, circumflex scapular, thoracodorsal, suprascapular and thoracoacromial rows",
+      "scope": "Original short route/territory notes and usual branch/continuation links; no table or prose reproduced. Suprascapular artery has no direct subclavian link because the intermediate thyrocervical trunk is not selected."
+    },
+    {
+      "source": "uams-upper-veins",
+      "location": "Selected Veins of the Upper Limb: axillary, subclavian, brachial, basilic, cephalic and median cubital rows",
+      "scope": "Original short venous notes and selected continuation, drainage and communication links; no table or prose reproduced."
+    },
+    {
+      "source": "upper-vein-study",
+      "location": "2019 PLoS ONE original cadaveric study: Results and Discussion",
+      "scope": "Venous variability and the distinction from arterial branching. No donor-specific frequency, junction or source registration inferred."
+    },
+    {
+      "source": "axillary-variation-2025",
+      "location": "2025 cadaveric case report: Abstract, case description and discussion",
+      "scope": "Recent primary evidence for axillary branching variation; one case does not establish population frequency or validate this separate source reconstruction."
     }
   ],
   "coverage": [
-    "16 muscle/part/head entries correspond to 11 named muscles; they are not 16 separate muscles or complete regional coverage.",
+    "40 selections: 16 muscle/part/head entries correspond to 11 named muscles, five bones, 11 selected arteries and eight selected veins. This is partial regional coverage, not 40 complete organs or a complete vessel tree.",
+    "The posterior circumflex humeral artery has two source surface packets under one anatomical name. Both are retained without welding or a synthetic connecting surface.",
+    "Right medial brachial vein is one source-named selection, not a complete paired-brachial-vein representation. Venous drainage and arterial branching vary; veins are not treated as a mirror of arteries.",
+    "Vessel links describe usual named routes from references. They do not verify connected lumens, measured joins or blood-flow direction; median-cubital links describe communication only.",
+    "Subclavian and superficial-vein objects retain their complete source extents. Cephalic and basilic objects extend beyond the upper arm. Regional framing changes only the camera; Focus and Fit all expose full supplied geometry.",
+    "The selected packet omits other separately named arterial/venous branches, the thyrocervical trunk, collateral and forearm/hand networks. Omission from this module does not mean absence from the source catalogue.",
     "Four cuff muscle objects are present. Tendon insertion footprints, entheses, capsule, labrum, bursae, cartilage and ligament geometry are not separately resolved.",
-    "Anconeus and complete radius/ulna objects provide elbow/forearm context. Fit all frames full supplied geometry. Study framing changes only the camera.",
-    "Deltoid parts and biceps/triceps heads remain separate selectable source objects with links to their sibling parts.",
-    "Pectoral-girdle stabilisers, pectoralis major, latissimus dorsi, forearm muscles, nerves, vessels, fascia and skin are outside this bounded packet.",
-    "One male source reference; no claim of female correspondence, anatomical universality, motion, contraction, force or muscle-specific functional isolation.",
-    "Independent anatomy/illustration and actual browser/Mac/iPad acceptance remain open."
-  ]
+    "Deltoid parts and biceps/triceps heads remain separate selections with sibling links. Wider pectoral/forearm muscles, nerves, fascia and skin remain outside this packet.",
+    "Surface reconstructions and teaching colours do not resolve vessel lumen, valves, wall layers, blood flow, motion, contraction or muscle force.",
+    "One male reconstructed reference. No female correspondence, anatomical universality, independent expert approval or browser/Mac/iPad acceptance is claimed."
+  ],
+  "vesselSelections": {
+    "arteries": 11,
+    "veins": 8,
+    "sourceFiles": 20,
+    "completeTree": false
+  },
+  "multiPacket": {
+    "concept": "FMA22685",
+    "name": "right posterior circumflex humeral artery",
+    "files": [
+      "FJ2291",
+      "FJ2292"
+    ],
+    "selections": 1,
+    "method": "Both original surface packets retained under one source concept. Only index offsets are added for concatenation; no weld, bridge or synthetic join.",
+    "ranges": "Each record sourceFiles entry records original checksum, vertex/triangle start and count."
+  },
+  "preservation": {
+    "baseline": "sources/bp3d-shoulder/base-0.9-payloads.json",
+    "sha256": "503abef32a28bcec5f869860b0a4248318e2edcfa720138fb46f2bbb96137099",
+    "priorEntries": 21,
+    "priorVertices": 36809,
+    "priorTriangles": 55174,
+    "comparison": "All prior position/index payloads, identities, classes, groups and muscle-family labels are unchanged."
+  }
 }

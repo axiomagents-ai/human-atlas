@@ -7,6 +7,16 @@
     "sourceMeshes": [
       "FJ1468"
     ],
+    "sourceFiles": [
+      {
+        "fileId": "FJ1468",
+        "sha256": "09eebb4a8d72c91936b0bfde7f35829a58f56103ac158f559186698458bcc616",
+        "vertexStart": 0,
+        "vertices": 2592,
+        "triangleStart": 0,
+        "triangles": 2206
+      }
+    ],
     "sourceSHA256": "09eebb4a8d72c91936b0bfde7f35829a58f56103ac158f559186698458bcc616",
     "sourceClass": "FMA10474",
     "sourceClassName": "zone of muscle organ",
@@ -32,7 +42,7 @@
     "reviewStatus": "draft",
     "expertReviewer": null,
     "expertReviewedAt": null,
-    "contentVersion": "0.9.0",
+    "contentVersion": "0.10.0",
     "vertices": 2592,
     "triangles": 2206,
     "bounds": [
@@ -62,6 +72,16 @@
     "sourceMeshes": [
       "FJ1467"
     ],
+    "sourceFiles": [
+      {
+        "fileId": "FJ1467",
+        "sha256": "2f69f1a13c836539abca85d9b77f55f96319ad3fdd75c62f498eabe49b266bfe",
+        "vertexStart": 0,
+        "vertices": 916,
+        "triangleStart": 0,
+        "triangles": 1300
+      }
+    ],
     "sourceSHA256": "2f69f1a13c836539abca85d9b77f55f96319ad3fdd75c62f498eabe49b266bfe",
     "sourceClass": "FMA10474",
     "sourceClassName": "zone of muscle organ",
@@ -87,7 +107,7 @@
     "reviewStatus": "draft",
     "expertReviewer": null,
     "expertReviewedAt": null,
-    "contentVersion": "0.9.0",
+    "contentVersion": "0.10.0",
     "vertices": 916,
     "triangles": 1300,
     "bounds": [
@@ -117,6 +137,16 @@
     "sourceMeshes": [
       "FJ1513"
     ],
+    "sourceFiles": [
+      {
+        "fileId": "FJ1513",
+        "sha256": "ef8308c92fd0d01d8c0d7ffd9238305eefc2f28710d7bb58f451512abdc08e99",
+        "vertexStart": 0,
+        "vertices": 1665,
+        "triangleStart": 0,
+        "triangles": 1900
+      }
+    ],
     "sourceSHA256": "ef8308c92fd0d01d8c0d7ffd9238305eefc2f28710d7bb58f451512abdc08e99",
     "sourceClass": "FMA10474",
     "sourceClassName": "zone of muscle organ",
@@ -141,7 +171,7 @@
     "reviewStatus": "draft",
     "expertReviewer": null,
     "expertReviewedAt": null,
-    "contentVersion": "0.9.0",
+    "contentVersion": "0.10.0",
     "vertices": 1665,
     "triangles": 1900,
     "bounds": [
@@ -171,6 +201,16 @@
     "sourceMeshes": [
       "FJ1506"
     ],
+    "sourceFiles": [
+      {
+        "fileId": "FJ1506",
+        "sha256": "793771eceb64385269ddeeb09245e8c53b67499194f6fa98049b5e17aafa8e0c",
+        "vertexStart": 0,
+        "vertices": 843,
+        "triangleStart": 0,
+        "triangles": 878
+      }
+    ],
     "sourceSHA256": "793771eceb64385269ddeeb09245e8c53b67499194f6fa98049b5e17aafa8e0c",
     "sourceClass": "FMA5022",
     "sourceClassName": "muscle organ",
@@ -197,7 +237,7 @@
     "reviewStatus": "draft",
     "expertReviewer": null,
     "expertReviewedAt": null,
-    "contentVersion": "0.9.0",
+    "contentVersion": "0.10.0",
     "vertices": 843,
     "triangles": 878,
     "bounds": [
@@ -223,6 +263,16 @@
     "sourceConcept": "FMA32547",
     "sourceMeshes": [
       "FJ1500"
+    ],
+    "sourceFiles": [
+      {
+        "fileId": "FJ1500",
+        "sha256": "28f61376a3a88a28d14c44e1c20e9b7a34129772c130afa003daceac801455b1",
+        "vertexStart": 0,
+        "vertices": 743,
+        "triangleStart": 0,
+        "triangles": 866
+      }
     ],
     "sourceSHA256": "28f61376a3a88a28d14c44e1c20e9b7a34129772c130afa003daceac801455b1",
     "sourceClass": "FMA5022",
@@ -251,7 +301,7 @@
     "reviewStatus": "draft",
     "expertReviewer": null,
     "expertReviewedAt": null,
-    "contentVersion": "0.9.0",
+    "contentVersion": "0.10.0",
     "vertices": 743,
     "triangles": 866,
     "bounds": [
@@ -277,6 +327,16 @@
     "sourceConcept": "FMA13414",
     "sourceMeshes": [
       "FJ1504"
+    ],
+    "sourceFiles": [
+      {
+        "fileId": "FJ1504",
+        "sha256": "fdcbfd01f93e2d24bd73f5cb259a311c9f9e90de08c41573439844eef5f605dd",
+        "vertexStart": 0,
+        "vertices": 2775,
+        "triangleStart": 0,
+        "triangles": 2092
+      }
     ],
     "sourceSHA256": "fdcbfd01f93e2d24bd73f5cb259a311c9f9e90de08c41573439844eef5f605dd",
     "sourceClass": "FMA5022",
@@ -305,7 +365,7 @@
     "reviewStatus": "draft",
     "expertReviewer": null,
     "expertReviewedAt": null,
-    "contentVersion": "0.9.0",
+    "contentVersion": "0.10.0",
     "vertices": 2775,
     "triangles": 2092,
     "bounds": [
@@ -331,6 +391,16 @@
     "sourceConcept": "FMA32553",
     "sourceMeshes": [
       "FJ1508"
+    ],
+    "sourceFiles": [
+      {
+        "fileId": "FJ1508",
+        "sha256": "f56e595b86cea659891664706cd4443acddd8dc69e4e5bb3855445eef302641a",
+        "vertexStart": 0,
+        "vertices": 392,
+        "triangleStart": 0,
+        "triangles": 506
+      }
     ],
     "sourceSHA256": "f56e595b86cea659891664706cd4443acddd8dc69e4e5bb3855445eef302641a",
     "sourceClass": "FMA5022",
@@ -359,7 +429,7 @@
     "reviewStatus": "draft",
     "expertReviewer": null,
     "expertReviewedAt": null,
-    "contentVersion": "0.9.0",
+    "contentVersion": "0.10.0",
     "vertices": 392,
     "triangles": 506,
     "bounds": [
@@ -385,6 +455,16 @@
     "sourceConcept": "FMA32551",
     "sourceMeshes": [
       "FJ1507"
+    ],
+    "sourceFiles": [
+      {
+        "fileId": "FJ1507",
+        "sha256": "217aa2d39fdaa682998c8a1a1ffe9c8b37fed881edbbeb8ed5c633fa1541eaac",
+        "vertexStart": 0,
+        "vertices": 1044,
+        "triangleStart": 0,
+        "triangles": 1042
+      }
     ],
     "sourceSHA256": "217aa2d39fdaa682998c8a1a1ffe9c8b37fed881edbbeb8ed5c633fa1541eaac",
     "sourceClass": "FMA5022",
@@ -412,7 +492,7 @@
     "reviewStatus": "draft",
     "expertReviewer": null,
     "expertReviewedAt": null,
-    "contentVersion": "0.9.0",
+    "contentVersion": "0.10.0",
     "vertices": 1044,
     "triangles": 1042,
     "bounds": [
@@ -438,6 +518,16 @@
     "sourceConcept": "FMA37684",
     "sourceMeshes": [
       "FJ1512"
+    ],
+    "sourceFiles": [
+      {
+        "fileId": "FJ1512",
+        "sha256": "2173b7cce29f11036907b80e068e9bd6c16f22359d6e7994af9684454b99b4d5",
+        "vertexStart": 0,
+        "vertices": 1739,
+        "triangleStart": 0,
+        "triangles": 1856
+      }
     ],
     "sourceSHA256": "2173b7cce29f11036907b80e068e9bd6c16f22359d6e7994af9684454b99b4d5",
     "sourceClass": "FMA85453",
@@ -465,7 +555,7 @@
     "reviewStatus": "draft",
     "expertReviewer": null,
     "expertReviewedAt": null,
-    "contentVersion": "0.9.0",
+    "contentVersion": "0.10.0",
     "vertices": 1739,
     "triangles": 1856,
     "bounds": [
@@ -494,6 +584,16 @@
     "sourceMeshes": [
       "FJ1478"
     ],
+    "sourceFiles": [
+      {
+        "fileId": "FJ1478",
+        "sha256": "2442d2b5ac30c5da42e72eeff83d143df51c7617001cbc6552096a504f29bc07",
+        "vertexStart": 0,
+        "vertices": 1053,
+        "triangleStart": 0,
+        "triangles": 1426
+      }
+    ],
     "sourceSHA256": "2442d2b5ac30c5da42e72eeff83d143df51c7617001cbc6552096a504f29bc07",
     "sourceClass": "FMA85453",
     "sourceClassName": "head of muscle organ",
@@ -520,7 +620,7 @@
     "reviewStatus": "draft",
     "expertReviewer": null,
     "expertReviewedAt": null,
-    "contentVersion": "0.9.0",
+    "contentVersion": "0.10.0",
     "vertices": 1053,
     "triangles": 1426,
     "bounds": [
@@ -549,6 +649,16 @@
     "sourceMeshes": [
       "FJ1488"
     ],
+    "sourceFiles": [
+      {
+        "fileId": "FJ1488",
+        "sha256": "7eb9835056883a0e35954d39ff930c4c8c32d41db000e9f0d656e3c663401e56",
+        "vertexStart": 0,
+        "vertices": 451,
+        "triangleStart": 0,
+        "triangles": 444
+      }
+    ],
     "sourceSHA256": "7eb9835056883a0e35954d39ff930c4c8c32d41db000e9f0d656e3c663401e56",
     "sourceClass": "FMA5022",
     "sourceClassName": "muscle organ",
@@ -573,7 +683,7 @@
     "reviewStatus": "draft",
     "expertReviewer": null,
     "expertReviewedAt": null,
-    "contentVersion": "0.9.0",
+    "contentVersion": "0.10.0",
     "vertices": 451,
     "triangles": 444,
     "bounds": [
@@ -600,6 +710,16 @@
     "sourceMeshes": [
       "FJ1486"
     ],
+    "sourceFiles": [
+      {
+        "fileId": "FJ1486",
+        "sha256": "be5f40b153fd6ce0c8c274eb4c26be8d1a29b4bbe75dd0e4a0dfe5c4d251fa03",
+        "vertexStart": 0,
+        "vertices": 1266,
+        "triangleStart": 0,
+        "triangles": 1746
+      }
+    ],
     "sourceSHA256": "be5f40b153fd6ce0c8c274eb4c26be8d1a29b4bbe75dd0e4a0dfe5c4d251fa03",
     "sourceClass": "FMA5022",
     "sourceClassName": "muscle organ",
@@ -625,7 +745,7 @@
     "reviewStatus": "draft",
     "expertReviewer": null,
     "expertReviewedAt": null,
-    "contentVersion": "0.9.0",
+    "contentVersion": "0.10.0",
     "vertices": 1266,
     "triangles": 1746,
     "bounds": [
@@ -651,6 +771,16 @@
     "sourceConcept": "FMA37695",
     "sourceMeshes": [
       "FJ1480"
+    ],
+    "sourceFiles": [
+      {
+        "fileId": "FJ1480",
+        "sha256": "1ea653667afa5ff0bf0e01d71ac648819655241c130e8dd1778ed2f9561c34c5",
+        "vertexStart": 0,
+        "vertices": 620,
+        "triangleStart": 0,
+        "triangles": 832
+      }
     ],
     "sourceSHA256": "1ea653667afa5ff0bf0e01d71ac648819655241c130e8dd1778ed2f9561c34c5",
     "sourceClass": "FMA85453",
@@ -680,7 +810,7 @@
     "reviewStatus": "draft",
     "expertReviewer": null,
     "expertReviewedAt": null,
-    "contentVersion": "0.9.0",
+    "contentVersion": "0.10.0",
     "vertices": 620,
     "triangles": 832,
     "bounds": [
@@ -710,6 +840,16 @@
     "sourceMeshes": [
       "FJ1477"
     ],
+    "sourceFiles": [
+      {
+        "fileId": "FJ1477",
+        "sha256": "1d1c3b42eec0dffe696bd25cffa81784c87c15f16c9605050fdf1cb2f47698dd",
+        "vertexStart": 0,
+        "vertices": 1678,
+        "triangleStart": 0,
+        "triangles": 2606
+      }
+    ],
     "sourceSHA256": "1d1c3b42eec0dffe696bd25cffa81784c87c15f16c9605050fdf1cb2f47698dd",
     "sourceClass": "FMA85453",
     "sourceClassName": "head of muscle organ",
@@ -737,7 +877,7 @@
     "reviewStatus": "draft",
     "expertReviewer": null,
     "expertReviewedAt": null,
-    "contentVersion": "0.9.0",
+    "contentVersion": "0.10.0",
     "vertices": 1678,
     "triangles": 2606,
     "bounds": [
@@ -767,6 +907,16 @@
     "sourceMeshes": [
       "FJ1479"
     ],
+    "sourceFiles": [
+      {
+        "fileId": "FJ1479",
+        "sha256": "acc48f746bd07a117357a9c49a1a9850c96b85d7c63cf90a662a45717875a315",
+        "vertexStart": 0,
+        "vertices": 1105,
+        "triangleStart": 0,
+        "triangles": 1588
+      }
+    ],
     "sourceSHA256": "acc48f746bd07a117357a9c49a1a9850c96b85d7c63cf90a662a45717875a315",
     "sourceClass": "FMA85453",
     "sourceClassName": "head of muscle organ",
@@ -794,7 +944,7 @@
     "reviewStatus": "draft",
     "expertReviewer": null,
     "expertReviewedAt": null,
-    "contentVersion": "0.9.0",
+    "contentVersion": "0.10.0",
     "vertices": 1105,
     "triangles": 1588,
     "bounds": [
@@ -824,6 +974,16 @@
     "sourceMeshes": [
       "FJ1485"
     ],
+    "sourceFiles": [
+      {
+        "fileId": "FJ1485",
+        "sha256": "5c2e838a39547c4cdbb799cd5a54258d4ff76ab54b2859aecbfae2ba4588c5d4",
+        "vertexStart": 0,
+        "vertices": 1105,
+        "triangleStart": 0,
+        "triangles": 1278
+      }
+    ],
     "sourceSHA256": "5c2e838a39547c4cdbb799cd5a54258d4ff76ab54b2859aecbfae2ba4588c5d4",
     "sourceClass": "FMA5022",
     "sourceClassName": "muscle organ",
@@ -848,7 +1008,7 @@
     "reviewStatus": "draft",
     "expertReviewer": null,
     "expertReviewedAt": null,
-    "contentVersion": "0.9.0",
+    "contentVersion": "0.10.0",
     "vertices": 1105,
     "triangles": 1278,
     "bounds": [
@@ -875,6 +1035,16 @@
     "sourceMeshes": [
       "FJ3362"
     ],
+    "sourceFiles": [
+      {
+        "fileId": "FJ3362",
+        "sha256": "9a111cac8351e79dd1315aea90108fe56f78e4bf0159473e6ad727ba91b60e6d",
+        "vertexStart": 0,
+        "vertices": 583,
+        "triangleStart": 0,
+        "triangles": 1146
+      }
+    ],
     "sourceSHA256": "9a111cac8351e79dd1315aea90108fe56f78e4bf0159473e6ad727ba91b60e6d",
     "sourceClass": "FMA5018",
     "sourceClassName": "bone organ",
@@ -895,7 +1065,7 @@
     "reviewStatus": "draft",
     "expertReviewer": null,
     "expertReviewedAt": null,
-    "contentVersion": "0.9.0",
+    "contentVersion": "0.10.0",
     "vertices": 583,
     "triangles": 1146,
     "bounds": [
@@ -924,6 +1094,16 @@
     "sourceMeshes": [
       "FJ3384"
     ],
+    "sourceFiles": [
+      {
+        "fileId": "FJ3384",
+        "sha256": "1641b04e55f9d75bdd6f1f4f07ea596e5dea0a8cb6b348bff47281b8a0bc6e5d",
+        "vertexStart": 0,
+        "vertices": 13118,
+        "triangleStart": 0,
+        "triangles": 26172
+      }
+    ],
     "sourceSHA256": "1641b04e55f9d75bdd6f1f4f07ea596e5dea0a8cb6b348bff47281b8a0bc6e5d",
     "sourceClass": "FMA5018",
     "sourceClassName": "bone organ",
@@ -944,7 +1124,7 @@
     "reviewStatus": "draft",
     "expertReviewer": null,
     "expertReviewedAt": null,
-    "contentVersion": "0.9.0",
+    "contentVersion": "0.10.0",
     "vertices": 13118,
     "triangles": 26172,
     "bounds": [
@@ -973,6 +1153,16 @@
     "sourceMeshes": [
       "FJ3368"
     ],
+    "sourceFiles": [
+      {
+        "fileId": "FJ3368",
+        "sha256": "85f5445a11ecb029b027db0b9b34933982836d442b19ff531d1ca35a3bc3a237",
+        "vertexStart": 0,
+        "vertices": 2233,
+        "triangleStart": 0,
+        "triangles": 3784
+      }
+    ],
     "sourceSHA256": "85f5445a11ecb029b027db0b9b34933982836d442b19ff531d1ca35a3bc3a237",
     "sourceClass": "FMA5018",
     "sourceClassName": "bone organ",
@@ -993,7 +1183,7 @@
     "reviewStatus": "draft",
     "expertReviewer": null,
     "expertReviewedAt": null,
-    "contentVersion": "0.9.0",
+    "contentVersion": "0.10.0",
     "vertices": 2233,
     "triangles": 3784,
     "bounds": [
@@ -1022,6 +1212,16 @@
     "sourceMeshes": [
       "FJ3349"
     ],
+    "sourceFiles": [
+      {
+        "fileId": "FJ3349",
+        "sha256": "0f824e639b13ea02959734a0d9bd8d7ca67d0b51f531a138d769e1d3b22e0c98",
+        "vertexStart": 0,
+        "vertices": 388,
+        "triangleStart": 0,
+        "triangles": 672
+      }
+    ],
     "sourceSHA256": "0f824e639b13ea02959734a0d9bd8d7ca67d0b51f531a138d769e1d3b22e0c98",
     "sourceClass": "FMA5018",
     "sourceClassName": "bone organ",
@@ -1042,7 +1242,7 @@
     "reviewStatus": "draft",
     "expertReviewer": null,
     "expertReviewedAt": null,
-    "contentVersion": "0.9.0",
+    "contentVersion": "0.10.0",
     "vertices": 388,
     "triangles": 672,
     "bounds": [
@@ -1071,6 +1271,16 @@
     "sourceMeshes": [
       "FJ3391"
     ],
+    "sourceFiles": [
+      {
+        "fileId": "FJ3391",
+        "sha256": "0aad73148e036c980ab24dfa675fcc1f109e5c60d82c12f3696420cf93cb4a98",
+        "vertexStart": 0,
+        "vertices": 500,
+        "triangleStart": 0,
+        "triangles": 834
+      }
+    ],
     "sourceSHA256": "0aad73148e036c980ab24dfa675fcc1f109e5c60d82c12f3696420cf93cb4a98",
     "sourceClass": "FMA5018",
     "sourceClassName": "bone organ",
@@ -1091,7 +1301,7 @@
     "reviewStatus": "draft",
     "expertReviewer": null,
     "expertReviewedAt": null,
-    "contentVersion": "0.9.0",
+    "contentVersion": "0.10.0",
     "vertices": 500,
     "triangles": 834,
     "bounds": [
@@ -1111,5 +1321,1383 @@
     "boneId": "bone-fma23467",
     "overviewId": "right-ulna",
     "relatedParts": []
+  },
+  {
+    "id": "shoulder-fma3953",
+    "name": "Right subclavian artery",
+    "sourceName": "right subclavian artery",
+    "sourceConcept": "FMA3953",
+    "sourceMeshes": [
+      "FJ3579"
+    ],
+    "sourceFiles": [
+      {
+        "fileId": "FJ3579",
+        "sha256": "1fb9231343dce90a8d62061c63e0102eb72d117f131eda7876abfeb0060b6ad3",
+        "vertexStart": 0,
+        "vertices": 247,
+        "triangleStart": 0,
+        "triangles": 452
+      }
+    ],
+    "sourceSHA256": "1fb9231343dce90a8d62061c63e0102eb72d117f131eda7876abfeb0060b6ad3",
+    "sourceClass": "FMA50720",
+    "sourceClassName": "artery",
+    "group": "artery",
+    "kind": "artery",
+    "parentMuscle": null,
+    "side": "right",
+    "reference": "BodyParts3D male 4.0",
+    "summary": "Proximal arterial route into the axilla; continues as the axillary artery.",
+    "synonyms": [
+      "subclavian",
+      "artery"
+    ],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction",
+      "uams-upper-arteries",
+      "axillary-variation-2025"
+    ],
+    "representation": "source-derived anatomical reconstruction",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.10.0",
+    "vertices": 247,
+    "triangles": 452,
+    "bounds": [
+      [
+        -0.08217599987983704,
+        1.3309400081634521,
+        0.09435459971427917
+      ],
+      [
+        -0.009747290052473545,
+        1.3530299663543701,
+        0.11222100257873535
+      ]
+    ],
+    "positionSHA256": "01d705c43f91cfadb56f399849cb0a3d7847f31f02b83ad6d8a78656255c41e1",
+    "indexSHA256": "12ea01a15854470019db7460731f1574cf9204e37aa9ac613c9e96b6dd667f9b",
+    "relatedParts": [],
+    "routeLinks": [
+      {
+        "target": "shoulder-fma22655",
+        "label": "Continues as",
+        "relationship": "continues_as",
+        "sources": [
+          "uams-upper-arteries"
+        ]
+      }
+    ],
+    "extentNote": "Complete supplied source geometry is retained. The regional camera framing does not cut vessels; use Fit all to inspect their entire extent.",
+    "representationNote": "Surface reconstruction with teaching colours; no resolved lumen, valves, vessel-wall layers or blood-flow simulation.",
+    "routeNote": "Links describe usual named anatomical routes, not verified mesh joins or simulated flow. Branching and venous drainage vary between people."
+  },
+  {
+    "id": "shoulder-fma22655",
+    "name": "Right axillary artery",
+    "sourceName": "right axillary artery",
+    "sourceConcept": "FMA22655",
+    "sourceMeshes": [
+      "FJ2268"
+    ],
+    "sourceFiles": [
+      {
+        "fileId": "FJ2268",
+        "sha256": "192c0b2607e669dc89a6eadd2c11f2fff904f010e4dca81822209865df7e5752",
+        "vertexStart": 0,
+        "vertices": 915,
+        "triangleStart": 0,
+        "triangles": 1826
+      }
+    ],
+    "sourceSHA256": "192c0b2607e669dc89a6eadd2c11f2fff904f010e4dca81822209865df7e5752",
+    "sourceClass": "FMA3711",
+    "sourceClassName": "segment of artery",
+    "group": "artery",
+    "kind": "artery",
+    "parentMuscle": null,
+    "side": "right",
+    "reference": "BodyParts3D male 4.0",
+    "summary": "Axillary arterial route, continuing distally as the brachial artery.",
+    "synonyms": [
+      "axillary",
+      "artery"
+    ],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction",
+      "uams-upper-arteries",
+      "axillary-variation-2025"
+    ],
+    "representation": "source-derived anatomical reconstruction",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.10.0",
+    "vertices": 915,
+    "triangles": 1826,
+    "bounds": [
+      [
+        -0.15143999457359314,
+        1.2581199407577515,
+        0.08005619794130325
+      ],
+      [
+        -0.07694149762392044,
+        1.339840054512024,
+        0.10642500221729279
+      ]
+    ],
+    "positionSHA256": "146a64508bf65124d2d4230aa8ebc27b6bece38a1596a82152549fafdd88a152",
+    "indexSHA256": "68e87a6ebc7b6c6594587cbd874dbd77b2ebc2e408190b00ab81750a0406b720",
+    "relatedParts": [],
+    "routeLinks": [
+      {
+        "target": "shoulder-fma22691",
+        "label": "Continues as",
+        "relationship": "continues_as",
+        "sources": [
+          "uams-upper-arteries"
+        ]
+      }
+    ],
+    "extentNote": "Complete supplied source geometry is retained. The regional camera framing does not cut vessels; use Fit all to inspect their entire extent.",
+    "representationNote": "Surface reconstruction with teaching colours; no resolved lumen, valves, vessel-wall layers or blood-flow simulation.",
+    "routeNote": "Links describe usual named anatomical routes, not verified mesh joins or simulated flow. Branching and venous drainage vary between people."
+  },
+  {
+    "id": "shoulder-fma22691",
+    "name": "Right brachial artery",
+    "sourceName": "right brachial artery",
+    "sourceConcept": "FMA22691",
+    "sourceMeshes": [
+      "FJ2271"
+    ],
+    "sourceFiles": [
+      {
+        "fileId": "FJ2271",
+        "sha256": "ce5b122fcc19c637684c1de1661697b03d487f3b013e8b4313fb095f81118813",
+        "vertexStart": 0,
+        "vertices": 1558,
+        "triangleStart": 0,
+        "triangles": 3112
+      }
+    ],
+    "sourceSHA256": "ce5b122fcc19c637684c1de1661697b03d487f3b013e8b4313fb095f81118813",
+    "sourceClass": "FMA3711",
+    "sourceClassName": "segment of artery",
+    "group": "artery",
+    "kind": "artery",
+    "parentMuscle": null,
+    "side": "right",
+    "reference": "BodyParts3D male 4.0",
+    "summary": "Main source-defined arterial route through the arm.",
+    "synonyms": [
+      "brachial",
+      "artery"
+    ],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction",
+      "uams-upper-arteries",
+      "axillary-variation-2025"
+    ],
+    "representation": "source-derived anatomical reconstruction",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.10.0",
+    "vertices": 1558,
+    "triangles": 3112,
+    "bounds": [
+      [
+        -0.2174690067768097,
+        1.0205899477005005,
+        0.07234690338373184
+      ],
+      [
+        -0.14303800463676453,
+        1.2743500471115112,
+        0.08897159993648529
+      ]
+    ],
+    "positionSHA256": "1d3525fc5fa45bd0d63900aa2109bf1b32d858718d165c9c88ccd69f8243dd96",
+    "indexSHA256": "24f3c4ad86ebb0bae5a483e0786d054ba57dcc75a35d6e7aab8a0667806840b5",
+    "relatedParts": [],
+    "routeLinks": [],
+    "extentNote": "Complete supplied source geometry is retained. The regional camera framing does not cut vessels; use Fit all to inspect their entire extent.",
+    "representationNote": "Surface reconstruction with teaching colours; no resolved lumen, valves, vessel-wall layers or blood-flow simulation.",
+    "routeNote": "Links describe usual named anatomical routes, not verified mesh joins or simulated flow. Branching and venous drainage vary between people."
+  },
+  {
+    "id": "shoulder-fma22696",
+    "name": "Right deep brachial artery",
+    "sourceName": "right deep brachial artery",
+    "sourceConcept": "FMA22696",
+    "sourceMeshes": [
+      "FJ2277"
+    ],
+    "sourceFiles": [
+      {
+        "fileId": "FJ2277",
+        "sha256": "dd048b36f91cc5b0f16bc5a7bae5bca66aaaf0e3a95c1e2b5e55c397062c1647",
+        "vertexStart": 0,
+        "vertices": 1175,
+        "triangleStart": 0,
+        "triangles": 2346
+      }
+    ],
+    "sourceSHA256": "dd048b36f91cc5b0f16bc5a7bae5bca66aaaf0e3a95c1e2b5e55c397062c1647",
+    "sourceClass": "FMA50720",
+    "sourceClassName": "artery",
+    "group": "artery",
+    "kind": "artery",
+    "parentMuscle": null,
+    "side": "right",
+    "reference": "BodyParts3D male 4.0",
+    "summary": "A brachial branch supplying posterior arm tissues.",
+    "synonyms": [
+      "deep",
+      "brachial",
+      "profunda",
+      "brachii",
+      "artery"
+    ],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction",
+      "uams-upper-arteries",
+      "axillary-variation-2025"
+    ],
+    "representation": "source-derived anatomical reconstruction",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.10.0",
+    "vertices": 1175,
+    "triangles": 2346,
+    "bounds": [
+      [
+        -0.206045001745224,
+        1.1149799823760986,
+        0.052115198224782944
+      ],
+      [
+        -0.17434699833393097,
+        1.1842999458312988,
+        0.07666540145874023
+      ]
+    ],
+    "positionSHA256": "9d87b9551bdb8e97c7871dc427a214e026a1d343477bee8b1bb99cf2764d54bd",
+    "indexSHA256": "4e4d66c25446f6a54ee6096fc2c98abca7e2161d4bbe94ffa56bc7f9b697d58a",
+    "relatedParts": [],
+    "routeLinks": [
+      {
+        "target": "shoulder-fma22691",
+        "label": "Usual branch of",
+        "relationship": "usual_branch_of",
+        "sources": [
+          "uams-upper-arteries"
+        ]
+      }
+    ],
+    "extentNote": "Complete supplied source geometry is retained. The regional camera framing does not cut vessels; use Fit all to inspect their entire extent.",
+    "representationNote": "Surface reconstruction with teaching colours; no resolved lumen, valves, vessel-wall layers or blood-flow simulation.",
+    "routeNote": "Links describe usual named anatomical routes, not verified mesh joins or simulated flow. Branching and venous drainage vary between people."
+  },
+  {
+    "id": "shoulder-fma22682",
+    "name": "Right anterior circumflex humeral artery",
+    "sourceName": "right anterior circumflex humeral artery",
+    "sourceConcept": "FMA22682",
+    "sourceMeshes": [
+      "FJ2264"
+    ],
+    "sourceFiles": [
+      {
+        "fileId": "FJ2264",
+        "sha256": "a7aaef0dc149e6b481057266ee1b9a41720e0400a70697fbb5c15e7f8dd06187",
+        "vertexStart": 0,
+        "vertices": 1652,
+        "triangleStart": 0,
+        "triangles": 3238
+      }
+    ],
+    "sourceSHA256": "a7aaef0dc149e6b481057266ee1b9a41720e0400a70697fbb5c15e7f8dd06187",
+    "sourceClass": "FMA50720",
+    "sourceClassName": "artery",
+    "group": "artery",
+    "kind": "artery",
+    "parentMuscle": null,
+    "side": "right",
+    "reference": "BodyParts3D male 4.0",
+    "summary": "Arterial route around the anterior proximal humerus.",
+    "synonyms": [
+      "anterior",
+      "circumflex",
+      "humeral",
+      "artery"
+    ],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction",
+      "uams-upper-arteries",
+      "axillary-variation-2025"
+    ],
+    "representation": "source-derived anatomical reconstruction",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.10.0",
+    "vertices": 1652,
+    "triangles": 3238,
+    "bounds": [
+      [
+        -0.19123199582099915,
+        1.2655500173568726,
+        0.07099539786577225
+      ],
+      [
+        -0.1432570070028305,
+        1.3329399824142456,
+        0.10645800083875656
+      ]
+    ],
+    "positionSHA256": "d0e2730b15d55cded4f38c9b2030ec6c7b4813abe0e30f206519f26c93d34e4a",
+    "indexSHA256": "5b8a2bed9851888f3655921736f84293fd8943131c51745b5ad087ba14676659",
+    "relatedParts": [],
+    "routeLinks": [
+      {
+        "target": "shoulder-fma22655",
+        "label": "Usual branch of",
+        "relationship": "usual_branch_of",
+        "sources": [
+          "uams-upper-arteries"
+        ]
+      }
+    ],
+    "extentNote": "Complete supplied source geometry is retained. The regional camera framing does not cut vessels; use Fit all to inspect their entire extent.",
+    "representationNote": "Surface reconstruction with teaching colours; no resolved lumen, valves, vessel-wall layers or blood-flow simulation.",
+    "routeNote": "Links describe usual named anatomical routes, not verified mesh joins or simulated flow. Branching and venous drainage vary between people."
+  },
+  {
+    "id": "shoulder-fma22685",
+    "name": "Right posterior circumflex humeral artery",
+    "sourceName": "right posterior circumflex humeral artery",
+    "sourceConcept": "FMA22685",
+    "sourceMeshes": [
+      "FJ2291",
+      "FJ2292"
+    ],
+    "sourceFiles": [
+      {
+        "fileId": "FJ2291",
+        "sha256": "72f4c8d4e8465447611464bfa74df78924ffeaa9fc9829af32a4082518b6c02b",
+        "vertexStart": 0,
+        "vertices": 495,
+        "triangleStart": 0,
+        "triangles": 984
+      },
+      {
+        "fileId": "FJ2292",
+        "sha256": "19ad27ed37b4fdc61653588976e81e138f28b063c52b270e5cdfb93364eac58b",
+        "vertexStart": 495,
+        "vertices": 570,
+        "triangleStart": 984,
+        "triangles": 1126
+      }
+    ],
+    "sourceSHA256": null,
+    "sourceClass": "FMA50720",
+    "sourceClassName": "artery",
+    "group": "artery",
+    "kind": "artery",
+    "parentMuscle": null,
+    "side": "right",
+    "reference": "BodyParts3D male 4.0",
+    "summary": "Posterior proximal-humeral route. Two source surface packets represent this single named artery.",
+    "synonyms": [
+      "posterior",
+      "circumflex",
+      "humeral",
+      "artery",
+      "PCHA"
+    ],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction",
+      "uams-upper-arteries",
+      "axillary-variation-2025"
+    ],
+    "representation": "source-derived anatomical reconstruction",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.10.0",
+    "vertices": 1065,
+    "triangles": 2110,
+    "bounds": [
+      [
+        -0.1929520070552826,
+        1.2858699560165405,
+        0.06241440027952194
+      ],
+      [
+        -0.14013199508190155,
+        1.2984600067138672,
+        0.09818840026855469
+      ]
+    ],
+    "positionSHA256": "6c9a495a1948c3f70d0919a57656d9e6c77185cc82efff82e38cff53d5e71d93",
+    "indexSHA256": "aed9e0625cde7ae76ff20462d3344a18253f271d495b92574667cc8f2266f04e",
+    "relatedParts": [],
+    "routeLinks": [
+      {
+        "target": "shoulder-fma22655",
+        "label": "Usual branch of",
+        "relationship": "usual_branch_of",
+        "sources": [
+          "uams-upper-arteries"
+        ]
+      }
+    ],
+    "extentNote": "Complete supplied source geometry is retained. The regional camera framing does not cut vessels; use Fit all to inspect their entire extent.",
+    "representationNote": "Surface reconstruction with teaching colours; no resolved lumen, valves, vessel-wall layers or blood-flow simulation.",
+    "routeNote": "Links describe usual named anatomical routes, not verified mesh joins or simulated flow. Branching and venous drainage vary between people."
+  },
+  {
+    "id": "shoulder-fma22678",
+    "name": "Right subscapular artery",
+    "sourceName": "right subscapular artery",
+    "sourceConcept": "FMA22678",
+    "sourceMeshes": [
+      "FJ2298"
+    ],
+    "sourceFiles": [
+      {
+        "fileId": "FJ2298",
+        "sha256": "41050856a7c2cbb79984a78346a0e3dc13e271758a04012f2283fee2182a2f29",
+        "vertexStart": 0,
+        "vertices": 431,
+        "triangleStart": 0,
+        "triangles": 786
+      }
+    ],
+    "sourceSHA256": "41050856a7c2cbb79984a78346a0e3dc13e271758a04012f2283fee2182a2f29",
+    "sourceClass": "FMA50720",
+    "sourceClassName": "artery",
+    "group": "artery",
+    "kind": "artery",
+    "parentMuscle": null,
+    "side": "right",
+    "reference": "BodyParts3D male 4.0",
+    "summary": "A selected axillary branch with circumflex scapular and thoracodorsal routes.",
+    "synonyms": [
+      "subscapular",
+      "artery"
+    ],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction",
+      "uams-upper-arteries",
+      "axillary-variation-2025"
+    ],
+    "representation": "source-derived anatomical reconstruction",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.10.0",
+    "vertices": 431,
+    "triangles": 786,
+    "bounds": [
+      [
+        -0.14198200404644012,
+        1.2793999910354614,
+        0.083651602268219
+      ],
+      [
+        -0.12894000113010406,
+        1.29489004611969,
+        0.09222389757633209
+      ]
+    ],
+    "positionSHA256": "634b5e45492aabf0a7913ebe08644a186fb6075ed1ce70ba09c64b90d5583a89",
+    "indexSHA256": "1ce565a063dce4c18d7d2c97cda5a62088c1321eb5342e0f2533c0f99e324c52",
+    "relatedParts": [],
+    "routeLinks": [
+      {
+        "target": "shoulder-fma22655",
+        "label": "Usual branch of",
+        "relationship": "usual_branch_of",
+        "sources": [
+          "uams-upper-arteries"
+        ]
+      },
+      {
+        "target": "shoulder-fma23180",
+        "label": "Selected branch",
+        "relationship": "has_selected_branch",
+        "sources": [
+          "uams-upper-arteries"
+        ]
+      },
+      {
+        "target": "shoulder-fma66321",
+        "label": "Selected branch",
+        "relationship": "has_selected_branch",
+        "sources": [
+          "uams-upper-arteries"
+        ]
+      }
+    ],
+    "extentNote": "Complete supplied source geometry is retained. The regional camera framing does not cut vessels; use Fit all to inspect their entire extent.",
+    "representationNote": "Surface reconstruction with teaching colours; no resolved lumen, valves, vessel-wall layers or blood-flow simulation.",
+    "routeNote": "Links describe usual named anatomical routes, not verified mesh joins or simulated flow. Branching and venous drainage vary between people."
+  },
+  {
+    "id": "shoulder-fma23180",
+    "name": "Right circumflex scapular artery",
+    "sourceName": "right circumflex scapular artery",
+    "sourceConcept": "FMA23180",
+    "sourceMeshes": [
+      "FJ2273"
+    ],
+    "sourceFiles": [
+      {
+        "fileId": "FJ2273",
+        "sha256": "37154eff6530ba3cb17412723850f45c3ee5be9d0d9b78e737c7a1f356c87b3c",
+        "vertexStart": 0,
+        "vertices": 399,
+        "triangleStart": 0,
+        "triangles": 778
+      }
+    ],
+    "sourceSHA256": "37154eff6530ba3cb17412723850f45c3ee5be9d0d9b78e737c7a1f356c87b3c",
+    "sourceClass": "FMA50720",
+    "sourceClassName": "artery",
+    "group": "artery",
+    "kind": "artery",
+    "parentMuscle": null,
+    "side": "right",
+    "reference": "BodyParts3D male 4.0",
+    "summary": "A subscapular branch around the scapular region.",
+    "synonyms": [
+      "circumflex",
+      "scapular",
+      "artery"
+    ],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction",
+      "uams-upper-arteries",
+      "axillary-variation-2025"
+    ],
+    "representation": "source-derived anatomical reconstruction",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.10.0",
+    "vertices": 399,
+    "triangles": 778,
+    "bounds": [
+      [
+        -0.14422999322414398,
+        1.28056001663208,
+        0.05111579969525337
+      ],
+      [
+        -0.13413499295711517,
+        1.2939200401306152,
+        0.08671270310878754
+      ]
+    ],
+    "positionSHA256": "00ff4f1c56d0490e5321632967323abacdd53e13cb83b1d42f8adda97bd584f8",
+    "indexSHA256": "dfc964fa182e20f39a8d178dc2cf954575573add11c3ea39ebe5a5f9ddd73ce9",
+    "relatedParts": [],
+    "routeLinks": [
+      {
+        "target": "shoulder-fma22678",
+        "label": "Usual branch of",
+        "relationship": "usual_branch_of",
+        "sources": [
+          "uams-upper-arteries"
+        ]
+      }
+    ],
+    "extentNote": "Complete supplied source geometry is retained. The regional camera framing does not cut vessels; use Fit all to inspect their entire extent.",
+    "representationNote": "Surface reconstruction with teaching colours; no resolved lumen, valves, vessel-wall layers or blood-flow simulation.",
+    "routeNote": "Links describe usual named anatomical routes, not verified mesh joins or simulated flow. Branching and venous drainage vary between people."
+  },
+  {
+    "id": "shoulder-fma66321",
+    "name": "Right thoracodorsal artery",
+    "sourceName": "right thoracodorsal artery",
+    "sourceConcept": "FMA66321",
+    "sourceMeshes": [
+      "FJ2305"
+    ],
+    "sourceFiles": [
+      {
+        "fileId": "FJ2305",
+        "sha256": "b7d085f37da4801db31307961a176357a1d3a11e226c290e9883455376e9e254",
+        "vertexStart": 0,
+        "vertices": 1106,
+        "triangleStart": 0,
+        "triangles": 2108
+      }
+    ],
+    "sourceSHA256": "b7d085f37da4801db31307961a176357a1d3a11e226c290e9883455376e9e254",
+    "sourceClass": "FMA50720",
+    "sourceClassName": "artery",
+    "group": "artery",
+    "kind": "artery",
+    "parentMuscle": null,
+    "side": "right",
+    "reference": "BodyParts3D male 4.0",
+    "summary": "Selected subscapular-system artery to the latissimus dorsi region.",
+    "synonyms": [
+      "thoracodorsal",
+      "artery"
+    ],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction",
+      "uams-upper-arteries",
+      "axillary-variation-2025"
+    ],
+    "representation": "source-derived anatomical reconstruction",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.10.0",
+    "vertices": 1106,
+    "triangles": 2108,
+    "bounds": [
+      [
+        -0.13892899453639984,
+        1.2006499767303467,
+        0.06370779871940613
+      ],
+      [
+        -0.12835699319839478,
+        1.2805500030517578,
+        0.09149280190467834
+      ]
+    ],
+    "positionSHA256": "9a64596fba2a7c2dde7a358ee159a688845f5f8247138886d90e6dd1972f70d4",
+    "indexSHA256": "a709464c51749d99534062fc3946b7a0bc26bc6f4f8b96599e7b91c272a03a1a",
+    "relatedParts": [],
+    "routeLinks": [
+      {
+        "target": "shoulder-fma22678",
+        "label": "Usual branch of",
+        "relationship": "usual_branch_of",
+        "sources": [
+          "uams-upper-arteries"
+        ]
+      }
+    ],
+    "extentNote": "Complete supplied source geometry is retained. The regional camera framing does not cut vessels; use Fit all to inspect their entire extent.",
+    "representationNote": "Surface reconstruction with teaching colours; no resolved lumen, valves, vessel-wall layers or blood-flow simulation.",
+    "routeNote": "Links describe usual named anatomical routes, not verified mesh joins or simulated flow. Branching and venous drainage vary between people."
+  },
+  {
+    "id": "shoulder-fma10698",
+    "name": "Right suprascapular artery",
+    "sourceName": "right suprascapular artery",
+    "sourceConcept": "FMA10698",
+    "sourceMeshes": [
+      "FJ2303"
+    ],
+    "sourceFiles": [
+      {
+        "fileId": "FJ2303",
+        "sha256": "7f065a02471a2664b8d258786de9eaa0a5923bdb3c346cc818908ba07faf243d",
+        "vertexStart": 0,
+        "vertices": 1027,
+        "triangleStart": 0,
+        "triangles": 1912
+      }
+    ],
+    "sourceSHA256": "7f065a02471a2664b8d258786de9eaa0a5923bdb3c346cc818908ba07faf243d",
+    "sourceClass": "FMA50720",
+    "sourceClassName": "artery",
+    "group": "artery",
+    "kind": "artery",
+    "parentMuscle": null,
+    "side": "right",
+    "reference": "BodyParts3D male 4.0",
+    "summary": "Selected artery supplying the supraspinous and infraspinous region.",
+    "synonyms": [
+      "suprascapular",
+      "artery"
+    ],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction",
+      "uams-upper-arteries",
+      "axillary-variation-2025"
+    ],
+    "representation": "source-derived anatomical reconstruction",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.10.0",
+    "vertices": 1027,
+    "triangles": 1912,
+    "bounds": [
+      [
+        -0.13811199367046356,
+        1.2914899587631226,
+        0.036837298423051834
+      ],
+      [
+        -0.0410366989672184,
+        1.3548200130462646,
+        0.10230500251054764
+      ]
+    ],
+    "positionSHA256": "7e0bf7613eb4b8b91a782f925fffb097fac16fd30f3387d6adc0204538691a65",
+    "indexSHA256": "6a6004a6011bf28946200e127a9531a0ca47061590de6a34054d6e901076f264",
+    "relatedParts": [],
+    "routeLinks": [],
+    "extentNote": "Complete supplied source geometry is retained. The regional camera framing does not cut vessels; use Fit all to inspect their entire extent.",
+    "representationNote": "Surface reconstruction with teaching colours; no resolved lumen, valves, vessel-wall layers or blood-flow simulation.",
+    "routeNote": "Links describe usual named anatomical routes, not verified mesh joins or simulated flow. Branching and venous drainage vary between people."
+  },
+  {
+    "id": "shoulder-fma66563",
+    "name": "Trunk of right thoraco-acromial artery",
+    "sourceName": "trunk of right thoraco-acromial artery",
+    "sourceConcept": "FMA66563",
+    "sourceMeshes": [
+      "FJ2304"
+    ],
+    "sourceFiles": [
+      {
+        "fileId": "FJ2304",
+        "sha256": "b82a47ccca2bb3affd63d8d1f86ad7c79a5a725bcbeb60a25711f1cd3275494e",
+        "vertexStart": 0,
+        "vertices": 238,
+        "triangleStart": 0,
+        "triangles": 472
+      }
+    ],
+    "sourceSHA256": "b82a47ccca2bb3affd63d8d1f86ad7c79a5a725bcbeb60a25711f1cd3275494e",
+    "sourceClass": "FMA30313",
+    "sourceClassName": "arterial trunk",
+    "group": "artery",
+    "kind": "artery",
+    "parentMuscle": null,
+    "side": "right",
+    "reference": "BodyParts3D male 4.0",
+    "summary": "Source-defined thoraco-acromial trunk. Its separately named branches are outside this selection.",
+    "synonyms": [
+      "thoracoacromial",
+      "trunk",
+      "thoraco-acromial",
+      "artery"
+    ],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction",
+      "uams-upper-arteries",
+      "axillary-variation-2025"
+    ],
+    "representation": "source-derived anatomical reconstruction",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.10.0",
+    "vertices": 238,
+    "triangles": 472,
+    "bounds": [
+      [
+        -0.09646859765052795,
+        1.3183399438858032,
+        0.09785100072622299
+      ],
+      [
+        -0.09166169911623001,
+        1.3309199810028076,
+        0.1028359979391098
+      ]
+    ],
+    "positionSHA256": "fa1e2cc5c4684bd3119a18fe0827819d763c5b53180b773afd71d73714f26f97",
+    "indexSHA256": "91a2b1f47a06bbf92ae29308d6aacd601bb2bfe6db497276d786ef9c7f50ec08",
+    "relatedParts": [],
+    "routeLinks": [
+      {
+        "target": "shoulder-fma22655",
+        "label": "Usual branch of",
+        "relationship": "usual_branch_of",
+        "sources": [
+          "uams-upper-arteries"
+        ]
+      }
+    ],
+    "extentNote": "Complete supplied source geometry is retained. The regional camera framing does not cut vessels; use Fit all to inspect their entire extent.",
+    "representationNote": "Surface reconstruction with teaching colours; no resolved lumen, valves, vessel-wall layers or blood-flow simulation.",
+    "routeNote": "Links describe usual named anatomical routes, not verified mesh joins or simulated flow. Branching and venous drainage vary between people."
+  },
+  {
+    "id": "shoulder-fma4755",
+    "name": "Right subclavian vein",
+    "sourceName": "right subclavian vein",
+    "sourceConcept": "FMA4755",
+    "sourceMeshes": [
+      "FJ3587"
+    ],
+    "sourceFiles": [
+      {
+        "fileId": "FJ3587",
+        "sha256": "3ed476e466dbc681e284005f910b546a97ac24999236cae1ec7487149da7bb53",
+        "vertexStart": 0,
+        "vertices": 209,
+        "triangleStart": 0,
+        "triangles": 368
+      }
+    ],
+    "sourceSHA256": "3ed476e466dbc681e284005f910b546a97ac24999236cae1ec7487149da7bb53",
+    "sourceClass": "FMA50723",
+    "sourceClassName": "vein",
+    "group": "vein",
+    "kind": "vein",
+    "parentMuscle": null,
+    "side": "right",
+    "reference": "BodyParts3D male 4.0",
+    "summary": "Proximal continuation of axillary venous return.",
+    "synonyms": [
+      "subclavian",
+      "vein"
+    ],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction",
+      "uams-upper-veins",
+      "upper-vein-study"
+    ],
+    "representation": "source-derived anatomical reconstruction",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.10.0",
+    "vertices": 209,
+    "triangles": 368,
+    "bounds": [
+      [
+        -0.08682870119810104,
+        1.3277299404144287,
+        0.1084970012307167
+      ],
+      [
+        -0.022342300042510033,
+        1.3515499830245972,
+        0.1217930018901825
+      ]
+    ],
+    "positionSHA256": "0d812fc1984a63b05d849051a1a188a0096f85f3066548abe7b85100d6577015",
+    "indexSHA256": "102de8ee22f308327530a48d9aa950c20cdc441101df4b29a4a376b6c5590ccb",
+    "relatedParts": [],
+    "routeLinks": [],
+    "extentNote": "Complete supplied source geometry is retained. The regional camera framing does not cut vessels; use Fit all to inspect their entire extent.",
+    "representationNote": "Surface reconstruction with teaching colours; no resolved lumen, valves, vessel-wall layers or blood-flow simulation.",
+    "routeNote": "Links describe usual named anatomical routes, not verified mesh joins or simulated flow. Branching and venous drainage vary between people."
+  },
+  {
+    "id": "shoulder-fma13330",
+    "name": "Right axillary vein",
+    "sourceName": "right axillary vein",
+    "sourceConcept": "FMA13330",
+    "sourceMeshes": [
+      "FJ2269"
+    ],
+    "sourceFiles": [
+      {
+        "fileId": "FJ2269",
+        "sha256": "24438422321aa6665de6394aa39e79fdeabdf2bc56427a3419da4dc630546464",
+        "vertexStart": 0,
+        "vertices": 1112,
+        "triangleStart": 0,
+        "triangles": 2146
+      }
+    ],
+    "sourceSHA256": "24438422321aa6665de6394aa39e79fdeabdf2bc56427a3419da4dc630546464",
+    "sourceClass": "FMA50723",
+    "sourceClassName": "vein",
+    "group": "vein",
+    "kind": "vein",
+    "parentMuscle": null,
+    "side": "right",
+    "reference": "BodyParts3D male 4.0",
+    "summary": "Major venous route through the axilla, continuing as the subclavian vein.",
+    "synonyms": [
+      "axillary",
+      "vein"
+    ],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction",
+      "uams-upper-veins",
+      "upper-vein-study"
+    ],
+    "representation": "source-derived anatomical reconstruction",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.10.0",
+    "vertices": 1112,
+    "triangles": 2146,
+    "bounds": [
+      [
+        -0.1571670025587082,
+        1.2328499555587769,
+        0.09139420092105865
+      ],
+      [
+        -0.07491909712553024,
+        1.3351399898529053,
+        0.11516900360584259
+      ]
+    ],
+    "positionSHA256": "e9b395ecb433b72d49f6bf55f160f86839059ea9c65e74c2245445bd775cb788",
+    "indexSHA256": "6a1a5079038d8bfddab8ee56b256f281484e30e3714de4c1a324c54901b41a5a",
+    "relatedParts": [],
+    "routeLinks": [
+      {
+        "target": "shoulder-fma4755",
+        "label": "Continues as",
+        "relationship": "continues_as",
+        "sources": [
+          "uams-upper-veins"
+        ]
+      }
+    ],
+    "extentNote": "Complete supplied source geometry is retained. The regional camera framing does not cut vessels; use Fit all to inspect their entire extent.",
+    "representationNote": "Surface reconstruction with teaching colours; no resolved lumen, valves, vessel-wall layers or blood-flow simulation.",
+    "routeNote": "Links describe usual named anatomical routes, not verified mesh joins or simulated flow. Branching and venous drainage vary between people."
+  },
+  {
+    "id": "shoulder-fma22935",
+    "name": "Right medial brachial vein",
+    "sourceName": "right medial brachial vein",
+    "sourceConcept": "FMA22935",
+    "sourceMeshes": [
+      "FJ2341"
+    ],
+    "sourceFiles": [
+      {
+        "fileId": "FJ2341",
+        "sha256": "0468a157795c7346d964d1884627464d5cfe9c4c8bcc84661aefdb2bc2d18259",
+        "vertexStart": 0,
+        "vertices": 1337,
+        "triangleStart": 0,
+        "triangles": 2570
+      }
+    ],
+    "sourceSHA256": "0468a157795c7346d964d1884627464d5cfe9c4c8bcc84661aefdb2bc2d18259",
+    "sourceClass": "FMA50723",
+    "sourceClassName": "vein",
+    "group": "vein",
+    "kind": "vein",
+    "parentMuscle": null,
+    "side": "right",
+    "reference": "BodyParts3D male 4.0",
+    "summary": "One source-named brachial vein; not a complete paired-brachial-vein representation.",
+    "synonyms": [
+      "medial",
+      "brachial",
+      "vein",
+      "deep",
+      "vein"
+    ],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction",
+      "uams-upper-veins",
+      "upper-vein-study"
+    ],
+    "representation": "source-derived anatomical reconstruction",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.10.0",
+    "vertices": 1337,
+    "triangles": 2570,
+    "bounds": [
+      [
+        -0.21819399297237396,
+        1.018399953842163,
+        0.08270149677991867
+      ],
+      [
+        -0.15002499520778656,
+        1.2349799871444702,
+        0.0972433015704155
+      ]
+    ],
+    "positionSHA256": "1faf7272abd2d4edfce29fcce9f27bdcc1f451f4e9982b5751436787f44709e7",
+    "indexSHA256": "33db1ec4cb0840d1cf53b4a2416bc8582e7cee58a39a66b00a7b659457883c9c",
+    "relatedParts": [],
+    "routeLinks": [],
+    "extentNote": "Complete supplied source geometry is retained. The regional camera framing does not cut vessels; use Fit all to inspect their entire extent.",
+    "representationNote": "Surface reconstruction with teaching colours; no resolved lumen, valves, vessel-wall layers or blood-flow simulation.",
+    "routeNote": "Links describe usual named anatomical routes, not verified mesh joins or simulated flow. Branching and venous drainage vary between people."
+  },
+  {
+    "id": "shoulder-fma13325",
+    "name": "Right cephalic vein",
+    "sourceName": "right cephalic vein",
+    "sourceConcept": "FMA13325",
+    "sourceMeshes": [
+      "FJ2272"
+    ],
+    "sourceFiles": [
+      {
+        "fileId": "FJ2272",
+        "sha256": "b57bd07b9e940b76500243e88b2d0f32fac59fff6ddea84419b254c82a6256f8",
+        "vertexStart": 0,
+        "vertices": 11381,
+        "triangleStart": 0,
+        "triangles": 22622
+      }
+    ],
+    "sourceSHA256": "b57bd07b9e940b76500243e88b2d0f32fac59fff6ddea84419b254c82a6256f8",
+    "sourceClass": "FMA50723",
+    "sourceClassName": "vein",
+    "group": "vein",
+    "kind": "vein",
+    "parentMuscle": null,
+    "side": "right",
+    "reference": "BodyParts3D male 4.0",
+    "summary": "Superficial lateral upper-limb route, commonly draining to the axillary vein.",
+    "synonyms": [
+      "cephalic",
+      "vein",
+      "superficial",
+      "lateral"
+    ],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction",
+      "uams-upper-veins",
+      "upper-vein-study"
+    ],
+    "representation": "source-derived anatomical reconstruction",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.10.0",
+    "vertices": 11381,
+    "triangles": 22622,
+    "bounds": [
+      [
+        -0.27904099225997925,
+        0.774465024471283,
+        0.07765539735555649
+      ],
+      [
+        -0.1068359985947609,
+        1.3268200159072876,
+        0.13173100352287292
+      ]
+    ],
+    "positionSHA256": "996ced8c42863cf1bb558be0232340e9984e99c14cfafcfcdc049265c498a8fc",
+    "indexSHA256": "1676eb65b8b2ea7608ef9c9bf34ad6898ad90949a6765da5a281715b9375a6a3",
+    "relatedParts": [],
+    "routeLinks": [
+      {
+        "target": "shoulder-fma13330",
+        "label": "Usual proximal drainage",
+        "relationship": "usual_drains_to",
+        "sources": [
+          "uams-upper-veins"
+        ]
+      }
+    ],
+    "extentNote": "This complete superficial-vein source object extends beyond the upper arm. Use Fit all to inspect the supplied extent; no clipping or synthetic join is applied.",
+    "representationNote": "Surface reconstruction with teaching colours; no resolved lumen, valves, vessel-wall layers or blood-flow simulation.",
+    "routeNote": "Links describe usual named anatomical routes, not verified mesh joins or simulated flow. Branching and venous drainage vary between people."
+  },
+  {
+    "id": "shoulder-fma22909",
+    "name": "Right basilic vein",
+    "sourceName": "right basilic vein",
+    "sourceConcept": "FMA22909",
+    "sourceMeshes": [
+      "FJ2270"
+    ],
+    "sourceFiles": [
+      {
+        "fileId": "FJ2270",
+        "sha256": "9340492869064c52e522a426c4c2bdb73f0ccfc8392dee56f01a8186f6187ba5",
+        "vertexStart": 0,
+        "vertices": 9080,
+        "triangleStart": 0,
+        "triangles": 18150
+      }
+    ],
+    "sourceSHA256": "9340492869064c52e522a426c4c2bdb73f0ccfc8392dee56f01a8186f6187ba5",
+    "sourceClass": "FMA50723",
+    "sourceClassName": "vein",
+    "group": "vein",
+    "kind": "vein",
+    "parentMuscle": null,
+    "side": "right",
+    "reference": "BodyParts3D male 4.0",
+    "summary": "Superficial medial route joining the deep venous system proximally.",
+    "synonyms": [
+      "basilic",
+      "vein",
+      "superficial",
+      "medial"
+    ],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction",
+      "uams-upper-veins",
+      "upper-vein-study"
+    ],
+    "representation": "source-derived anatomical reconstruction",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.10.0",
+    "vertices": 9080,
+    "triangles": 18150,
+    "bounds": [
+      [
+        -0.2354850023984909,
+        0.7888309955596924,
+        0.06282850354909897
+      ],
+      [
+        -0.15100599825382233,
+        1.237239956855774,
+        0.11480800062417984
+      ]
+    ],
+    "positionSHA256": "90f97fec22ee99f6c87678b94e1309f0fe8e5297bcf73fc602eb616e666df356",
+    "indexSHA256": "fbe5122c093019f61f335177e7118037392cb8d5aa2ba4a8342fcd27069b9f97",
+    "relatedParts": [],
+    "routeLinks": [],
+    "extentNote": "This complete superficial-vein source object extends beyond the upper arm. Use Fit all to inspect the supplied extent; no clipping or synthetic join is applied.",
+    "representationNote": "Surface reconstruction with teaching colours; no resolved lumen, valves, vessel-wall layers or blood-flow simulation.",
+    "routeNote": "Links describe usual named anatomical routes, not verified mesh joins or simulated flow. Branching and venous drainage vary between people."
+  },
+  {
+    "id": "shoulder-fma22964",
+    "name": "Right median cubital vein",
+    "sourceName": "right median cubital vein",
+    "sourceConcept": "FMA22964",
+    "sourceMeshes": [
+      "FJ2287"
+    ],
+    "sourceFiles": [
+      {
+        "fileId": "FJ2287",
+        "sha256": "82a121207952ed3f38b387186dbccef17f76fd6f2e90b080dc045796430a30f4",
+        "vertexStart": 0,
+        "vertices": 1253,
+        "triangleStart": 0,
+        "triangles": 2502
+      }
+    ],
+    "sourceSHA256": "82a121207952ed3f38b387186dbccef17f76fd6f2e90b080dc045796430a30f4",
+    "sourceClass": "FMA50723",
+    "sourceClassName": "vein",
+    "group": "vein",
+    "kind": "vein",
+    "parentMuscle": null,
+    "side": "right",
+    "reference": "BodyParts3D male 4.0",
+    "summary": "Superficial connection between cephalic and basilic routes near the elbow.",
+    "synonyms": [
+      "median",
+      "cubital",
+      "antecubital",
+      "vein",
+      "superficial"
+    ],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction",
+      "uams-upper-veins",
+      "upper-vein-study"
+    ],
+    "representation": "source-derived anatomical reconstruction",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.10.0",
+    "vertices": 1253,
+    "triangles": 2502,
+    "bounds": [
+      [
+        -0.23392899334430695,
+        1.0244699716567993,
+        0.06677989661693573
+      ],
+      [
+        -0.18350300192832947,
+        1.0639499425888062,
+        0.10134699940681458
+      ]
+    ],
+    "positionSHA256": "3801926a0e26adb7ed6c2ba509e75cd1d92522f60f1d6c6ca94db5b1bafaea79",
+    "indexSHA256": "c99b4fd3d055b13931e2426a3105d81729448d0c419490e274a8ffce70e6d9c1",
+    "relatedParts": [],
+    "routeLinks": [
+      {
+        "target": "shoulder-fma13325",
+        "label": "Communicates with",
+        "relationship": "communicates_with",
+        "sources": [
+          "uams-upper-veins"
+        ]
+      },
+      {
+        "target": "shoulder-fma22909",
+        "label": "Communicates with",
+        "relationship": "communicates_with",
+        "sources": [
+          "uams-upper-veins"
+        ]
+      }
+    ],
+    "extentNote": "Complete supplied source geometry is retained. The regional camera framing does not cut vessels; use Fit all to inspect their entire extent.",
+    "representationNote": "Surface reconstruction with teaching colours; no resolved lumen, valves, vessel-wall layers or blood-flow simulation.",
+    "routeNote": "Links describe usual named anatomical routes, not verified mesh joins or simulated flow. Branching and venous drainage vary between people."
+  },
+  {
+    "id": "shoulder-fma23114",
+    "name": "Right subscapular vein",
+    "sourceName": "right subscapular vein",
+    "sourceConcept": "FMA23114",
+    "sourceMeshes": [
+      "FJ2299"
+    ],
+    "sourceFiles": [
+      {
+        "fileId": "FJ2299",
+        "sha256": "33e6404f1b8680e62a83624d352991e69e6929c8b087a6b62dee74e79264e90e",
+        "vertexStart": 0,
+        "vertices": 265,
+        "triangleStart": 0,
+        "triangles": 526
+      }
+    ],
+    "sourceSHA256": "33e6404f1b8680e62a83624d352991e69e6929c8b087a6b62dee74e79264e90e",
+    "sourceClass": "FMA50723",
+    "sourceClassName": "vein",
+    "group": "vein",
+    "kind": "vein",
+    "parentMuscle": null,
+    "side": "right",
+    "reference": "BodyParts3D male 4.0",
+    "summary": "Source-named venous route in the subscapular region.",
+    "synonyms": [
+      "subscapular",
+      "vein"
+    ],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction",
+      "uams-upper-veins",
+      "upper-vein-study"
+    ],
+    "representation": "source-derived anatomical reconstruction",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.10.0",
+    "vertices": 265,
+    "triangles": 526,
+    "bounds": [
+      [
+        -0.12982599437236786,
+        1.2921899557113647,
+        0.10041899979114532
+      ],
+      [
+        -0.12627699971199036,
+        1.312309980392456,
+        0.10666800290346146
+      ]
+    ],
+    "positionSHA256": "40caeca6d184d6e948e32ff32f9082d493e28c9e9287a7fb9f9648d9c78fbed9",
+    "indexSHA256": "9939863012972d40390dd6e16f3ef37e56cb6e74cd1c2c048e1b5451427d6144",
+    "relatedParts": [],
+    "routeLinks": [],
+    "extentNote": "Complete supplied source geometry is retained. The regional camera framing does not cut vessels; use Fit all to inspect their entire extent.",
+    "representationNote": "Surface reconstruction with teaching colours; no resolved lumen, valves, vessel-wall layers or blood-flow simulation.",
+    "routeNote": "Links describe usual named anatomical routes, not verified mesh joins or simulated flow. Branching and venous drainage vary between people."
+  },
+  {
+    "id": "shoulder-fma71214",
+    "name": "Right thoracodorsal vein",
+    "sourceName": "right thoracodorsal vein",
+    "sourceConcept": "FMA71214",
+    "sourceMeshes": [
+      "FJ2306"
+    ],
+    "sourceFiles": [
+      {
+        "fileId": "FJ2306",
+        "sha256": "172efef489fc9d6344d08dabff885ca31c27ed973215540291e1a9145041d996",
+        "vertexStart": 0,
+        "vertices": 853,
+        "triangleStart": 0,
+        "triangles": 1692
+      }
+    ],
+    "sourceSHA256": "172efef489fc9d6344d08dabff885ca31c27ed973215540291e1a9145041d996",
+    "sourceClass": "FMA50723",
+    "sourceClassName": "vein",
+    "group": "vein",
+    "kind": "vein",
+    "parentMuscle": null,
+    "side": "right",
+    "reference": "BodyParts3D male 4.0",
+    "summary": "Source-named venous route in the thoracodorsal region.",
+    "synonyms": [
+      "thoracodorsal",
+      "vein"
+    ],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction",
+      "uams-upper-veins",
+      "upper-vein-study"
+    ],
+    "representation": "source-derived anatomical reconstruction",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.10.0",
+    "vertices": 853,
+    "triangles": 1692,
+    "bounds": [
+      [
+        -0.13609400391578674,
+        1.193619966506958,
+        0.10040099918842316
+      ],
+      [
+        -0.12451200187206268,
+        1.2951699495315552,
+        0.11889799684286118
+      ]
+    ],
+    "positionSHA256": "c7b8b2bc61fb7a646900fc80bbb29f4f39c3b2d41fe813b2ae208568aba074ad",
+    "indexSHA256": "1af3fde64419fa8a829287ac2c8adc134ae5dbabf4cb72b8afcc78ca763827c4",
+    "relatedParts": [],
+    "routeLinks": [],
+    "extentNote": "Complete supplied source geometry is retained. The regional camera framing does not cut vessels; use Fit all to inspect their entire extent.",
+    "representationNote": "Surface reconstruction with teaching colours; no resolved lumen, valves, vessel-wall layers or blood-flow simulation.",
+    "routeNote": "Links describe usual named anatomical routes, not verified mesh joins or simulated flow. Branching and venous drainage vary between people."
   }
 ]
