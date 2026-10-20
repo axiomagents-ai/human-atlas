@@ -1,4 +1,4 @@
-# Human Atlas — private research prototype 0.6.0
+# Human Atlas — private research prototype 0.7.0
 
 The first implementation of the 20 October 2026 production roadmap. The user's goal is a university-quality visual atlas, from whole body to molecular structures. This version starts the source audit and engineering foundation. It is **not a medically approved atlas or a completed Phase 1**.
 
@@ -186,3 +186,24 @@ are retained. CPU checks cover 2,048 canonical routes, 1,984 mesh visibility
 cases, 62 actual triangle/hidden picking cases and separate regional/full
 framing. These are not browser, WebGL, scientific or real-device acceptance.
 The next runnable bounded module is source-identified right-thigh major nerves.
+
+
+## Separate right-sided nerves and knee tissues (0.7.0)
+
+Open **Nerves & knee tissues · Open3DModel**. This is a separate adult teaching
+reference with 38 selections: 12 nerve/segment/branch entries, five bones,
+eight muscle/head entries, four vessels and nine knee-tissue objects. It is
+not registered onto BodyParts3D, HRA or BMFToolkit. No mirror is applied.
+
+The selected knee contains ACL, PCL and fibular collateral ligament bodies,
+three cartilage objects, a capsule and two main meniscal objects. MCL/capsular
+and meniscal-horn overlays remain withheld. Reveal ligaments hides the femur
+and patella. Source comparison covers all 112,130 positions/normals and 199,278
+ordered triangles; CPU checks cover 9,984 routes, 9,728 mesh-visibility cases
+and 76 actual triangle/hidden-picking cases. No browser or medical acceptance.
+
+Model derivatives and the editable untextured subset are CC BY-SA 4.0;
+see `docs/phase-4-limb.md` and `dist/sources/open3d-limb/CREDIT.md`. Source images
+and the upstream GPL viewer are not redistributed. The source web model uses
+Draco quantization; no additional simplification is applied. Offline source
+reproduction uses DracoPy 2.2.0; browser exploration has no Draco dependency.

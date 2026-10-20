@@ -1,5 +1,24 @@
 # Change log
 
+## 0.7.0 — 20 October 2026
+
+- Added a separate original-right Open3DModel study with 38 selected source
+  objects, including 12 nerve/segment/branch entries, same-source muscle/bone
+  and vessel context, and selected knee cartilage/menisci/ligament bodies.
+- Added nerve, neurovascular, muscle-context and knee presets; hiding,
+  focus/isolation, bookmarks and canonical selection/visibility/framing links.
+  Reveal ligaments hides the femur and patella. No mirroring or registration.
+- Added source-defined ACL, PCL and fibular collateral ligament bodies while
+  retaining the partial HRA knee. Withheld MCL/capsular and meniscal-horn
+  overlays; complete joint acceptance remains open.
+- Retained every decoded source position, normal and ordered triangle: 112,130
+  vertices/normals and 199,278 triangles. Editable OBJ round-trips exactly.
+  Checks pass 9,984 routes, 9,728 CPU mesh-visibility cases and 76 actual
+  triangle/hidden-picking cases. Existing modules are retained.
+- Included CC BY-SA 4.0 attribution, editable geometry, primary provider/source
+  context and 2025 nerve-variation evidence. No source texture maps or upstream
+  viewer code shipped. Independent medical and browser/device gates stay open.
+
 ## 0.6.0 — 20 October 2026
 
 - Added 12 exact BodyParts3D source vessel objects to the same right-thigh frame:

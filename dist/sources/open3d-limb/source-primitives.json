@@ -1,0 +1,1056 @@
+[
+  {
+    "id": "open3d-femoral-nerve",
+    "sourceName": "Femoral nerve.r",
+    "sourceNode": 334,
+    "sourceMesh": 327,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1225,
+        "NORMAL": 1226,
+        "TEXCOORD_0": 1227
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 380,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1228,
+      "material": 61,
+      "mode": 4
+    },
+    "compressedFile": "femoral-nerve.drc",
+    "sha256": "1786576a8b9dac77458eef98ce692d8913e0bb5dba9b0fb58d3bdef9473016fe"
+  },
+  {
+    "id": "open3d-obturator-nerve",
+    "sourceName": "Obturator nerve.r",
+    "sourceNode": 368,
+    "sourceMesh": 361,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1360,
+        "NORMAL": 1361,
+        "TEXCOORD_0": 1362
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 414,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1363,
+      "material": 61,
+      "mode": 4
+    },
+    "compressedFile": "obturator-nerve.drc",
+    "sha256": "aae02224d45de0b5a21ea923cd7aa2003a3bff0c5cf9c7bed5ea08ce05a620da"
+  },
+  {
+    "id": "open3d-obturator-anterior",
+    "sourceName": "Obturator nerve, anterior branch.r",
+    "sourceNode": 366,
+    "sourceMesh": 359,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1352,
+        "NORMAL": 1353,
+        "TEXCOORD_0": 1354
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 412,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1355,
+      "material": 61,
+      "mode": 4
+    },
+    "compressedFile": "obturator-anterior.drc",
+    "sha256": "ef4b067e749d2f48f297311117d25976b2e1f0d4f7a0bf36ba0ab5232125569a"
+  },
+  {
+    "id": "open3d-obturator-posterior",
+    "sourceName": "Obturator nerve, posterior branch.r",
+    "sourceNode": 367,
+    "sourceMesh": 360,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1356,
+        "NORMAL": 1357,
+        "TEXCOORD_0": 1358
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 413,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1359,
+      "material": 61,
+      "mode": 4
+    },
+    "compressedFile": "obturator-posterior.drc",
+    "sha256": "1b076fb6a8a58d133a9c204d556b9670f9dd8065c73a88546a61c7c5f3a7add2"
+  },
+  {
+    "id": "open3d-sciatic-nerve",
+    "sourceName": "Sciatic nerve.r",
+    "sourceNode": 381,
+    "sourceMesh": 374,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1412,
+        "NORMAL": 1413,
+        "TEXCOORD_0": 1414
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 427,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1415,
+      "material": 61,
+      "mode": 4
+    },
+    "compressedFile": "sciatic-nerve.drc",
+    "sha256": "12625d6128edea05fb8ce473f3a820d686612c977bf9bb871a29e5fbd2f83417"
+  },
+  {
+    "id": "open3d-tibial-nerve",
+    "sourceName": "Tibial nerve.r",
+    "sourceNode": 390,
+    "sourceMesh": 383,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1448,
+        "NORMAL": 1449,
+        "TEXCOORD_0": 1450
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 436,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1451,
+      "material": 61,
+      "mode": 4
+    },
+    "compressedFile": "tibial-nerve.drc",
+    "sha256": "675fd0600a029a9af90ccb306d11ba33e70b70e1404205a5a9a5589cde7285fe"
+  },
+  {
+    "id": "open3d-common-fibular-nerve",
+    "sourceName": "Common fibular nerve.r",
+    "sourceNode": 326,
+    "sourceMesh": 319,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1193,
+        "NORMAL": 1194,
+        "TEXCOORD_0": 1195
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 372,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1196,
+      "material": 61,
+      "mode": 4
+    },
+    "compressedFile": "common-fibular-nerve.drc",
+    "sha256": "f053a49697a9ca7288b498be83348d4d1c87f2aca0808f22335346beb881b3dd"
+  },
+  {
+    "id": "open3d-lateral-femoral-cutaneous",
+    "sourceName": "Lateral femoral cuteneous nerve.r",
+    "sourceNode": 351,
+    "sourceMesh": 344,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1293,
+        "NORMAL": 1294,
+        "TEXCOORD_0": 1295
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 397,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1296,
+      "material": 61,
+      "mode": 4
+    },
+    "compressedFile": "lateral-femoral-cutaneous.drc",
+    "sha256": "f99220d5d1978fdaee6f3998bf96ac2fb58a98b948826e49048814dfc1cb5ba6"
+  },
+  {
+    "id": "open3d-posterior-femoral-cutaneous",
+    "sourceName": "Posterior cutaneous nerve of the thigh.r",
+    "sourceNode": 369,
+    "sourceMesh": 362,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1364,
+        "NORMAL": 1365,
+        "TEXCOORD_0": 1366
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 415,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1367,
+      "material": 61,
+      "mode": 4
+    },
+    "compressedFile": "posterior-femoral-cutaneous.drc",
+    "sha256": "78786a0bffa4c354e10550845e8561cc5571c7cb2ff4ae59cdee60cadce8db8a"
+  },
+  {
+    "id": "open3d-saphenous-proximal",
+    "sourceName": "Saphenous branch of Femoralis nerve.r",
+    "sourceNode": 379,
+    "sourceMesh": 372,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1404,
+        "NORMAL": 1405,
+        "TEXCOORD_0": 1406
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 425,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1407,
+      "material": 61,
+      "mode": 4
+    },
+    "compressedFile": "saphenous-proximal.drc",
+    "sha256": "abead9b730d02e23d819d4bd6a7f7f711d47a7c731686b4e1d6d74bebcb4c05d"
+  },
+  {
+    "id": "open3d-saphenous-cutaneous",
+    "sourceName": "Saphenous nerve (Medial crural cutaneous branches).r",
+    "sourceNode": 380,
+    "sourceMesh": 373,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1408,
+        "NORMAL": 1409,
+        "TEXCOORD_0": 1410
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 426,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1411,
+      "material": 61,
+      "mode": 4
+    },
+    "compressedFile": "saphenous-cutaneous.drc",
+    "sha256": "8aba5545973d567f96b890cf3f3d49c18483f2be3df2b6f43b940a8cde8179c4"
+  },
+  {
+    "id": "open3d-saphenous-infrapatellar",
+    "sourceName": "Infrapatellar branch of Saphenous nerve.r",
+    "sourceNode": 342,
+    "sourceMesh": 335,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1257,
+        "NORMAL": 1258,
+        "TEXCOORD_0": 1259
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 388,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1260,
+      "material": 61,
+      "mode": 4
+    },
+    "compressedFile": "saphenous-infrapatellar.drc",
+    "sha256": "15eab74f294f3914c43cb3dbb7a7b2f9b305889d0e25b4decc159be3901ee4a0"
+  },
+  {
+    "id": "open3d-hip-bone",
+    "sourceName": "Hip bone.r",
+    "sourceNode": 60,
+    "sourceMesh": 59,
+    "primitive": {
+      "attributes": {
+        "POSITION": 227,
+        "NORMAL": 228,
+        "TEXCOORD_0": 229
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 72,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 230,
+      "material": 14,
+      "mode": 4
+    },
+    "compressedFile": "hip-bone.drc",
+    "sha256": "654449d55d5a578442d4a67a7f5c59897dae2bd423a9b65caa5e4575857f97fe"
+  },
+  {
+    "id": "open3d-femur",
+    "sourceName": "Femur.r",
+    "sourceNode": 55,
+    "sourceMesh": 54,
+    "primitive": {
+      "attributes": {
+        "POSITION": 207,
+        "NORMAL": 208,
+        "TEXCOORD_0": 209
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 62,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 210,
+      "material": 9,
+      "mode": 4
+    },
+    "compressedFile": "femur.drc",
+    "sha256": "f18951cf9f62cb1764b89d4ddaa58f480595126c7609130b3ba77acf30a4e4c4"
+  },
+  {
+    "id": "open3d-tibia",
+    "sourceName": "Tibia.r",
+    "sourceNode": 86,
+    "sourceMesh": 85,
+    "primitive": {
+      "attributes": {
+        "POSITION": 331,
+        "NORMAL": 332,
+        "TEXCOORD_0": 333
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 124,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 334,
+      "material": 40,
+      "mode": 4
+    },
+    "compressedFile": "tibia.drc",
+    "sha256": "5b9155285704b7f7707c94afd92eb9a4fa579f50e2c6ed83df599a2a556853c2"
+  },
+  {
+    "id": "open3d-fibula",
+    "sourceName": "Fibula.r",
+    "sourceNode": 56,
+    "sourceMesh": 55,
+    "primitive": {
+      "attributes": {
+        "POSITION": 211,
+        "NORMAL": 212,
+        "TEXCOORD_0": 213
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 64,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 214,
+      "material": 10,
+      "mode": 4
+    },
+    "compressedFile": "fibula.drc",
+    "sha256": "70038e072cd7cd020ffd54adf0b498617fb81c38beb01b68b1c0a40f97613ac9"
+  },
+  {
+    "id": "open3d-patella",
+    "sourceName": "Patella.r",
+    "sourceNode": 74,
+    "sourceMesh": 73,
+    "primitive": {
+      "attributes": {
+        "POSITION": 283,
+        "NORMAL": 284,
+        "TEXCOORD_0": 285
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 100,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 286,
+      "material": 28,
+      "mode": 4
+    },
+    "compressedFile": "patella.drc",
+    "sha256": "39a8b6a7e00e2564463d9078d30cc35c31737d0333fb085bd79e118d0b3fe975"
+  },
+  {
+    "id": "open3d-sartorius",
+    "sourceName": "Sartorius muscle.r",
+    "sourceNode": 308,
+    "sourceMesh": 302,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1126,
+        "NORMAL": 1127,
+        "TEXCOORD_0": 1128
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 355,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1129,
+      "material": 56,
+      "mode": 4
+    },
+    "compressedFile": "sartorius.drc",
+    "sha256": "173723694dcb38344f6a6370788c3581bd2d4fbfaae3da9265c9e8634cc1ddb8"
+  },
+  {
+    "id": "open3d-rectus-femoris",
+    "sourceName": "Rectus femoris.r",
+    "sourceNode": 307,
+    "sourceMesh": 301,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1122,
+        "NORMAL": 1123,
+        "TEXCOORD_0": 1124
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 354,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1125,
+      "material": 56,
+      "mode": 4
+    },
+    "compressedFile": "rectus-femoris.drc",
+    "sha256": "172364216d1d5506ae5ddf6168a0dc0811d18529c020ce4abcfc9b10088fdd1d"
+  },
+  {
+    "id": "open3d-vastus-intermedius",
+    "sourceName": "Vastus intermedius muscle.r",
+    "sourceNode": 320,
+    "sourceMesh": 314,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1173,
+        "NORMAL": 1174,
+        "TEXCOORD_0": 1175
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 367,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1176,
+      "material": 58,
+      "mode": 4
+    },
+    "compressedFile": "vastus-intermedius.drc",
+    "sha256": "0cb1f5822458229a3f5db083bb7d490e7b4526ca65437d1753b955c12f4216af"
+  },
+  {
+    "id": "open3d-adductor-magnus",
+    "sourceName": "Adductor magnus.r",
+    "sourceNode": 260,
+    "sourceMesh": 254,
+    "primitive": {
+      "attributes": {
+        "POSITION": 935,
+        "NORMAL": 936,
+        "TEXCOORD_0": 937
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 304,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 938,
+      "material": 56,
+      "mode": 4
+    },
+    "compressedFile": "adductor-magnus.drc",
+    "sha256": "0777130bdb22bfb69f940bae0c67ebeee25b88e3d0f3e1ccf83100cd39a80fb1"
+  },
+  {
+    "id": "open3d-piriformis",
+    "sourceName": "Piriformis muscle.r",
+    "sourceNode": 297,
+    "sourceMesh": 291,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1082,
+        "NORMAL": 1083,
+        "TEXCOORD_0": 1084
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 343,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1085,
+      "material": 57,
+      "mode": 4
+    },
+    "compressedFile": "piriformis.drc",
+    "sha256": "73ff30bb9eeb4c48005ff87b04f0fb8abfb243d095e24a4b87e7c535bee80a20"
+  },
+  {
+    "id": "open3d-gluteus-maximus",
+    "sourceName": "Gluteus maximus muscle.r",
+    "sourceNode": 278,
+    "sourceMesh": 272,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1007,
+        "NORMAL": 1008,
+        "TEXCOORD_0": 1009
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 324,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1010,
+      "material": 56,
+      "mode": 4
+    },
+    "compressedFile": "gluteus-maximus.drc",
+    "sha256": "ae62e569e442d678edae8234e2d76aba54b12fc4bfb4413d86ea5efe07c06a03"
+  },
+  {
+    "id": "open3d-semitendinosus",
+    "sourceName": "Semitendinosus muscle.r",
+    "sourceNode": 311,
+    "sourceMesh": 305,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1138,
+        "NORMAL": 1139,
+        "TEXCOORD_0": 1140
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 358,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1141,
+      "material": 56,
+      "mode": 4
+    },
+    "compressedFile": "semitendinosus.drc",
+    "sha256": "45b33cf5bbc0f0a59a84882c93ba2b3c5d582066322bc67a58f0676ae880abe9"
+  },
+  {
+    "id": "open3d-biceps-long-head",
+    "sourceName": "Long head of biceps femoris.r",
+    "sourceNode": 287,
+    "sourceMesh": 281,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1042,
+        "NORMAL": 1043,
+        "TEXCOORD_0": 1044
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 333,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1045,
+      "material": 56,
+      "mode": 4
+    },
+    "compressedFile": "biceps-long-head.drc",
+    "sha256": "514cb235f8bb3c7f6949a11bc1002cd9d072854e26505e292fef7077a272069f"
+  },
+  {
+    "id": "open3d-femoral-artery",
+    "sourceName": "Femoral artery.r",
+    "sourceNode": 17,
+    "sourceMesh": 17,
+    "primitive": {
+      "attributes": {
+        "POSITION": 65,
+        "NORMAL": 66,
+        "TEXCOORD_0": 67
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 17,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 68,
+      "material": 0,
+      "mode": 4
+    },
+    "compressedFile": "femoral-artery.drc",
+    "sha256": "8854da36ef1c394d415609a8b002d95fd4f712015247c4e715a150a6503eb996"
+  },
+  {
+    "id": "open3d-femoral-vein",
+    "sourceName": "Femoral vein.r",
+    "sourceNode": 451,
+    "sourceMesh": 442,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1649,
+        "NORMAL": 1650,
+        "TEXCOORD_0": 1651
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 496,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1652,
+      "material": 63,
+      "mode": 4
+    },
+    "compressedFile": "femoral-vein.drc",
+    "sha256": "2094318cf787ba0ea8b6bfa603239a042b21e8be1f982679c286bc701b472856"
+  },
+  {
+    "id": "open3d-popliteal-artery",
+    "sourceName": "Popliteal artery.r",
+    "sourceNode": 36,
+    "sourceMesh": 36,
+    "primitive": {
+      "attributes": {
+        "POSITION": 137,
+        "NORMAL": 138,
+        "TEXCOORD_0": 139
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 36,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 140,
+      "material": 0,
+      "mode": 4
+    },
+    "compressedFile": "popliteal-artery.drc",
+    "sha256": "d044d631a44571ecc3278c1950f2202407349915165063c6e7fdad3867fd257d"
+  },
+  {
+    "id": "open3d-great-saphenous",
+    "sourceName": "Great saphenous vein.r",
+    "sourceNode": 453,
+    "sourceMesh": 444,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1657,
+        "NORMAL": 1658,
+        "TEXCOORD_0": 1659
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 498,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1660,
+      "material": 63,
+      "mode": 4
+    },
+    "compressedFile": "great-saphenous.drc",
+    "sha256": "92fd3770fc553c0e9d182c0d9e7df8577728c9aa7b8245ab7aa24c733c5bf950"
+  },
+  {
+    "id": "open3d-acl",
+    "sourceName": "Anterior cruciate ligament.r",
+    "sourceNode": 179,
+    "sourceMesh": 174,
+    "primitive": {
+      "attributes": {
+        "POSITION": 620,
+        "NORMAL": 621,
+        "TEXCOORD_0": 622
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 216,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 623,
+      "material": 49,
+      "mode": 4
+    },
+    "compressedFile": "acl.drc",
+    "sha256": "5add31efafb0ea6ec9fc528a7e5738f364662414f4245b0266b2f426db3341fb"
+  },
+  {
+    "id": "open3d-pcl",
+    "sourceName": "Posterior cruciate ligament.r",
+    "sourceNode": 234,
+    "sourceMesh": 229,
+    "primitive": {
+      "attributes": {
+        "POSITION": 835,
+        "NORMAL": 836,
+        "TEXCOORD_0": 837
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 277,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 838,
+      "material": 49,
+      "mode": 4
+    },
+    "compressedFile": "pcl.drc",
+    "sha256": "3c94e9b9f596274400b6791d44548a7264987b1342cd870e8754bdee2f97e560"
+  },
+  {
+    "id": "open3d-fcl",
+    "sourceName": "Fibular collateral ligament.r",
+    "sourceNode": 210,
+    "sourceMesh": 205,
+    "primitive": {
+      "attributes": {
+        "POSITION": 741,
+        "NORMAL": 742,
+        "TEXCOORD_0": 743
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 251,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 744,
+      "material": 49,
+      "mode": 4
+    },
+    "compressedFile": "fcl.drc",
+    "sha256": "f6bc3890e326aba36261a9847ea37efd6f17f73cdb65e42b54a818e6e6879936"
+  },
+  {
+    "id": "open3d-knee-capsule",
+    "sourceName": "Articular capsule of knee joint.r",
+    "sourceNode": 187,
+    "sourceMesh": 182,
+    "primitive": {
+      "attributes": {
+        "POSITION": 652,
+        "NORMAL": 653,
+        "TEXCOORD_0": 654
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 224,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 655,
+      "material": 50,
+      "mode": 4
+    },
+    "compressedFile": "knee-capsule.drc",
+    "sha256": "ab2308e5179f1fdb032c10feb3bf0cbf1c78557c0a802daa746065610bbfc5db"
+  },
+  {
+    "id": "open3d-medial-meniscus",
+    "sourceName": "Medial meniscus.r",
+    "sourceNode": 160,
+    "sourceMesh": 157,
+    "primitive": {
+      "attributes": {
+        "POSITION": 562,
+        "NORMAL": 563
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 197,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1
+          }
+        }
+      },
+      "indices": 564,
+      "material": 45,
+      "mode": 4
+    },
+    "compressedFile": "medial-meniscus.drc",
+    "sha256": "eef6388cc8b0bccbdb762348e1cbbf2176db7418e1c4cb8e40f8b659ef9a0aa3"
+  },
+  {
+    "id": "open3d-lateral-meniscus",
+    "sourceName": "Lateral meniscus.r",
+    "sourceNode": 159,
+    "sourceMesh": 156,
+    "primitive": {
+      "attributes": {
+        "POSITION": 559,
+        "NORMAL": 560
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 196,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1
+          }
+        }
+      },
+      "indices": 561,
+      "material": 45,
+      "mode": 4
+    },
+    "compressedFile": "lateral-meniscus.drc",
+    "sha256": "37caf4616f7c828086ea31fc33ccc5995331b7427e3940a513c36fe6aebca1e5"
+  },
+  {
+    "id": "open3d-femoral-cartilage",
+    "sourceName": "Art cart of femur distal end.r",
+    "sourceNode": 136,
+    "sourceMesh": 133,
+    "primitive": {
+      "attributes": {
+        "POSITION": 490,
+        "NORMAL": 491
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 173,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1
+          }
+        }
+      },
+      "indices": 492,
+      "material": 44,
+      "mode": 4
+    },
+    "compressedFile": "femoral-cartilage.drc",
+    "sha256": "b807939d5def87060ed42eec1eb726874264530a6c5c53cd9352d9eca3fd46d0"
+  },
+  {
+    "id": "open3d-tibial-cartilage",
+    "sourceName": "Art cart of tibia proximal end.r",
+    "sourceNode": 153,
+    "sourceMesh": 150,
+    "primitive": {
+      "attributes": {
+        "POSITION": 541,
+        "NORMAL": 542
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 190,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1
+          }
+        }
+      },
+      "indices": 543,
+      "material": 44,
+      "mode": 4
+    },
+    "compressedFile": "tibial-cartilage.drc",
+    "sha256": "7faed9ce4048621bdf7eaaaaf848b60dfa35c26ca251e42a9a0f44ff6027a494"
+  },
+  {
+    "id": "open3d-patellar-cartilage",
+    "sourceName": "Art cart of patella.r",
+    "sourceNode": 145,
+    "sourceMesh": 142,
+    "primitive": {
+      "attributes": {
+        "POSITION": 517,
+        "NORMAL": 518
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 182,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1
+          }
+        }
+      },
+      "indices": 519,
+      "material": 44,
+      "mode": 4
+    },
+    "compressedFile": "patellar-cartilage.drc",
+    "sha256": "0ff0f63930bc48070b5d77d8cfbd605cc03c8fdbd1e5cac8274db26cdc77ee5c"
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "release": "0.7.0",
+  "entries": 38,
+  "nerveSegmentBranchEntries": 12,
+  "ligamentBodies": 3,
+  "routeCases": 9984,
+  "actualMeshVisibilityChecks": 9728,
+  "actualTrianglePickingChecks": 76,
+  "frameExtentChecks": 2,
+  "sourceVertices": 112130,
+  "sourceNormals": 112130,
+  "sourceTriangles": 199278,
+  "assetSHA256": "32d1e5a0314a30f9a2eda73d8b750f50c000b026595403b6c31d96edfe2ace4e",
+  "medicalApproval": false,
+  "browserTested": false,
+  "limitations": [
+    "CPU geometry/data tests; no browser, canvas, WebGL or Mac/iPad acceptance."
+  ]
+}

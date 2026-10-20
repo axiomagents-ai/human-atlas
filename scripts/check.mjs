@@ -20,6 +20,7 @@ const lower=readJSON('data/lower-body.json');
 const lowerEvidence=readJSON('data/lower-body-evidence.json');
 const bones=readJSON('data/male-bones.json');
 const thigh=readJSON('data/thigh.json');
+const limb=readJSON('data/limb.json');
 const bonesEvidence=readJSON('data/male-bones-evidence.json');
 const bonesSourceCheck=readJSON('data/male-bones-source-check.json');
 const knee=readJSON('data/knee.json');
@@ -34,9 +35,9 @@ assert.equal(phaseStatus.medicalApproval,false);
 assert.equal(gates.gates.find(g=>g.id==='G11').state,'open');
 assert.equal(gates.gates.find(g=>g.id==='G12').state,'open');
 const sources=readJSON('data/sources.json');
-const ids=new Set([...structures,...eye,...lower,...bones,...knee,...thigh].map(r=>r.id));
+const ids=new Set([...structures,...eye,...lower,...bones,...knee,...thigh,...limb].map(r=>r.id));
 assert.equal(structures.length,50,'The initial candidate inventory is exactly 50 entries');
-assert.equal(ids.size,structures.length+eye.length+lower.length+bones.length+knee.length+thigh.length,'Stable IDs must be unique across scales');
+assert.equal(ids.size,structures.length+eye.length+lower.length+bones.length+knee.length+thigh.length+limb.length,'Stable IDs must be unique across scales');
 assert.equal(structures.filter(r=>r.available.male).length,50);
 assert.equal(structures.filter(r=>r.available.female).length,11);
 assert.equal(eye.length,9);
@@ -345,8 +346,10 @@ for(const file of ['index.html','app.js','lower-body.js','coverage.js','male-bon
  }
 }
 for(const route of routes)assert(fs.existsSync(path.join(dist,route)),'Local route exists: '+route);
-const report={status:'passed',checks:[`${ids.size} unique structure IDs across body, eye, lower-body, individual-bone, knee and thigh references`,'50 male / 11 female entries','No unreviewed content passes release predicate','No female knee fragments mapped as complete long bones','Source and review references resolve','Search aliases and invalid/deep-link handling','GLB hashes, finite bounds and all triangle indices','One skeletal mesh per candidate selection','All local asset links and JavaScript syntax','17 sourced pathway records and matching SVG selection targets','Retinal layer order and pathway route validation','Unmodified microscopy and molecular asset checksums','6CMO atom count, finite coordinates, chain mapping, modelled residue count and absence of retinal','63 lower-body source meshes with all 200046 triangles retained','29 landmark pins match actual source vertices in the GLB','20 withheld source labels and rejection of cross-bone landmark links','100 whole-body entry/reference combinations preserve stable identity and canonical layer','Missing geometry yields no selected mesh; coverage matches actual GLB identifiers','Ten same-side separate-reference correspondences and coverage input hashes','201 source-identified individual entries: exact metadata, IS-A bone membership and explicit sternum-part exceptions','24 vertebrae, 24 ribs, 27 hand bones and 26 foot bones per side','Every individual-entry and scoped-group URL returns to its stable overview identifier','Actual GLB position/index payloads, source hashes and one-owner/no-duplicate invariants','Eight regional knee objects retain all 8662 source positions/normals and 16900 triangles; twelve annotations withheld','128 knee selection/tissue-subset URLs; hide/reveal, all-hidden state and cross-scene rejection','Actual Three.js CPU: 128 mesh visibility and 16 ray-picking cases; reset/isolation preserve hidden groups; not browser/WebGL testing'],objectCounts,anatomyBytes:assets.reduce((n,a)=>n+a.bytes,0),pathwayBytes:pathwayAssets.reduce((n,a)=>n+a.bytes,0),limitations:['Not a browser interaction test','Not a medical approval','Not a Mac/iPad performance benchmark']};
+const report={status:'passed',checks:[`${ids.size} unique structure IDs across body, eye, lower-body, individual-bone, knee, thigh and separate Open3DModel references`,'50 male / 11 female entries','No unreviewed content passes release predicate','No female knee fragments mapped as complete long bones','Source and review references resolve','Search aliases and invalid/deep-link handling','GLB hashes, finite bounds and all triangle indices','One skeletal mesh per candidate selection','All local asset links and JavaScript syntax','17 sourced pathway records and matching SVG selection targets','Retinal layer order and pathway route validation','Unmodified microscopy and molecular asset checksums','6CMO atom count, finite coordinates, chain mapping, modelled residue count and absence of retinal','63 lower-body source meshes with all 200046 triangles retained','29 landmark pins match actual source vertices in the GLB','20 withheld source labels and rejection of cross-bone landmark links','100 whole-body entry/reference combinations preserve stable identity and canonical layer','Missing geometry yields no selected mesh; coverage matches actual GLB identifiers','Ten same-side separate-reference correspondences and coverage input hashes','201 source-identified individual entries: exact metadata, IS-A bone membership and explicit sternum-part exceptions','24 vertebrae, 24 ribs, 27 hand bones and 26 foot bones per side','Every individual-entry and scoped-group URL returns to its stable overview identifier','Actual GLB position/index payloads, source hashes and one-owner/no-duplicate invariants','Eight regional knee objects retain all 8662 source positions/normals and 16900 triangles; twelve annotations withheld','128 knee selection/tissue-subset URLs; hide/reveal, all-hidden state and cross-scene rejection','Actual Three.js CPU: 128 mesh visibility and 16 ray-picking cases; reset/isolation preserve hidden groups; not browser/WebGL testing'],objectCounts,anatomyBytes:assets.reduce((n,a)=>n+a.bytes,0),pathwayBytes:pathwayAssets.reduce((n,a)=>n+a.bytes,0),limitations:['Not a browser interaction test','Not a medical approval','Not a Mac/iPad performance benchmark']};
 fs.mkdirSync(path.join(root,'tmp'),{recursive:true});fs.writeFileSync(path.join(root,'tmp/check-report.json'),JSON.stringify(report,null,2)+'\n');
 console.log(JSON.stringify(report,null,2));
 
 execFileSync(process.execPath,[path.join(root,'scripts/check-thigh.mjs')],{stdio:'inherit'});
+
+execFileSync(process.execPath,[path.join(root,'scripts/check-limb.mjs')],{stdio:'inherit'});

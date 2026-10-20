@@ -1,11 +1,12 @@
 {
   "name": "human-atlas",
-  "version": "0.6.0",
+  "version": "0.7.0",
   "private": true,
   "type": "module",
   "description": "Private, source-linked anatomy research prototype",
   "scripts": {
     "check": "node scripts/check.mjs",
-    "check:thigh": "node scripts/check-thigh.mjs"
+    "check:thigh": "node scripts/check-thigh.mjs",
+    "check:limb": "node scripts/check-limb.mjs"
   }
 }

@@ -1,0 +1,1917 @@
+[
+  {
+    "id": "open3d-femoral-nerve",
+    "name": "Femoral nerve",
+    "sourceName": "Femoral nerve.r",
+    "sourceObject": "Femoral nerve.r",
+    "sourceOBJName": "Femoral_nerve.r",
+    "sourceNode": 334,
+    "sourceMesh": 327,
+    "group": "nerve",
+    "side": "right",
+    "reference": "open3d-lower-limb",
+    "kind": "nerve",
+    "summary": "A major nerve associated with the lumbar plexus.",
+    "synonyms": [],
+    "sources": [
+      "open3d-item",
+      "open3d-about",
+      "open3d-download",
+      "pns",
+      "nerve-variation-2025"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.7.0",
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "vertices": 661,
+    "sourcePolygons": 1172,
+    "triangles": 1172,
+    "sourceFaceSizes": {
+      "3": 1172
+    },
+    "bounds": [
+      [
+        -0.07981231808662415,
+        0.8480726480484009,
+        -0.01650850847363472
+      ],
+      [
+        -0.06444213539361954,
+        0.9900172352790833,
+        0.04560470208525658
+      ]
+    ],
+    "positionSHA256": "dddc659db7df0ef73c1293335f716b45c0de5a556b89a287994f3a4bda01b16e",
+    "indexSHA256": "d5a631de3e3712b34b20619bf5e86936d5172213eac34abda6693c0207921387",
+    "normalSHA256": "00ecb0518b53fb5b07ea5d54c98d2171bd933877436ec357f9bd9d6a40bd367b",
+    "sourcePolygonsSHA256": "568d4591b19716d275bc6f69016eba28ac20f19539e3ddc0ede8846008ff55a9",
+    "extentNote": "Complete supplied source object retained in place. Camera framing does not clip the object. This is a separate reference from BodyParts3D, HRA and BMFToolkit."
+  },
+  {
+    "id": "open3d-obturator-nerve",
+    "name": "Obturator nerve",
+    "sourceName": "Obturator nerve.r",
+    "sourceObject": "Obturator nerve.r",
+    "sourceOBJName": "Obturator_nerve.r",
+    "sourceNode": 368,
+    "sourceMesh": 361,
+    "group": "nerve",
+    "side": "right",
+    "reference": "open3d-lower-limb",
+    "kind": "nerve",
+    "summary": "Selected source nerve in the pelvic and medial-thigh region.",
+    "synonyms": [],
+    "sources": [
+      "open3d-item",
+      "open3d-about",
+      "open3d-download",
+      "pns",
+      "nerve-variation-2025"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.7.0",
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "vertices": 1671,
+    "sourcePolygons": 2940,
+    "triangles": 2940,
+    "sourceFaceSizes": {
+      "3": 2940
+    },
+    "bounds": [
+      [
+        -0.07265247404575348,
+        0.8458620309829712,
+        -0.025413457304239273
+      ],
+      [
+        -0.01565323770046234,
+        1.0645036697387695,
+        0.017959877848625183
+      ]
+    ],
+    "positionSHA256": "cf6c332f56f9cd0952cf8cebd881c0ab145ebf04988ccfdd1c1bdad29dd6dce6",
+    "indexSHA256": "e9afd43a2931072427586af5dc67f5a233a47e79003e05b9792bfd28a08df9b8",
+    "normalSHA256": "8ee1122452b138a6621489fa2d5870a0719970f1ba8010c32d7b0ca9f8a50ad6",
+    "sourcePolygonsSHA256": "ca0980ae7a0f6bdcb4182071a63708983911ec6d62473f2ab9d4eb6a1a26b8da",
+    "extentNote": "Complete supplied source object retained in place. Camera framing does not clip the object. This is a separate reference from BodyParts3D, HRA and BMFToolkit."
+  },
+  {
+    "id": "open3d-obturator-anterior",
+    "name": "Obturator nerve \u00b7 anterior branch",
+    "sourceName": "Obturator nerve, anterior branch.r",
+    "sourceObject": "Obturator nerve, anterior branch.r",
+    "sourceOBJName": "Obturator_nerve,_anterior_branch.r",
+    "sourceNode": 366,
+    "sourceMesh": 359,
+    "group": "nerve",
+    "side": "right",
+    "reference": "open3d-lower-limb",
+    "kind": "nerve",
+    "summary": "Source-defined anterior branch; not the complete obturator nerve.",
+    "synonyms": [],
+    "sources": [
+      "open3d-item",
+      "open3d-about",
+      "open3d-download",
+      "pns",
+      "nerve-variation-2025"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.7.0",
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "vertices": 3609,
+    "sourcePolygons": 6228,
+    "triangles": 6228,
+    "sourceFaceSizes": {
+      "3": 6228
+    },
+    "bounds": [
+      [
+        -0.08452766388654709,
+        0.4653775691986084,
+        -0.03317509964108467
+      ],
+      [
+        -0.016892477869987488,
+        0.8479974865913391,
+        0.04606737568974495
+      ]
+    ],
+    "positionSHA256": "423d87dbd755074561cebb58734c337a8150c7046822679d39d7712801a9d917",
+    "indexSHA256": "3b6f98e5052b8957582a108b7a040c9266c2f9c386215eb079ef4bf00879e3f8",
+    "normalSHA256": "42728b6e1769b48dc3ca68329850ab95933f7fb738aa2c041572c579bd89525f",
+    "sourcePolygonsSHA256": "d25cc05b5b0af1f0a2a3b647b6a45fc7e4bbc98df425b9e750d239ea9876ad64",
+    "extentNote": "Complete supplied source object retained in place. Camera framing does not clip the object. This is a separate reference from BodyParts3D, HRA and BMFToolkit."
+  },
+  {
+    "id": "open3d-obturator-posterior",
+    "name": "Obturator nerve \u00b7 posterior branch",
+    "sourceName": "Obturator nerve, posterior branch.r",
+    "sourceObject": "Obturator nerve, posterior branch.r",
+    "sourceOBJName": "Obturator_nerve,_posterior_branch.r",
+    "sourceNode": 367,
+    "sourceMesh": 360,
+    "group": "nerve",
+    "side": "right",
+    "reference": "open3d-lower-limb",
+    "kind": "nerve",
+    "summary": "Source-defined posterior branch; not the complete obturator nerve.",
+    "synonyms": [],
+    "sources": [
+      "open3d-item",
+      "open3d-about",
+      "open3d-download",
+      "pns",
+      "nerve-variation-2025"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.7.0",
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "vertices": 4004,
+    "sourcePolygons": 7042,
+    "triangles": 7042,
+    "sourceFaceSizes": {
+      "3": 7042
+    },
+    "bounds": [
+      [
+        -0.08493826538324356,
+        0.5746352672576904,
+        -0.023031067103147507
+      ],
+      [
+        -0.029405880719423294,
+        0.8477625846862793,
+        0.01556318998336792
+      ]
+    ],
+    "positionSHA256": "fb373f8a6e9ea69019ffcc24bb2656e48bc5fe28084036d99d50a8c6a236ae37",
+    "indexSHA256": "d8e727b12661899c01f73c264233b9e6ab63411f691af29ac6717ec080f05e79",
+    "normalSHA256": "15636d69baf5324af78fa2d704f0d62b47aec855ba82a2ee5687069d25e33b92",
+    "sourcePolygonsSHA256": "d73c05cb3d4a258f088b5fcd1daf23f12cb1d9c793c71091866e6c4ff296f493",
+    "extentNote": "Complete supplied source object retained in place. Camera framing does not clip the object. This is a separate reference from BodyParts3D, HRA and BMFToolkit."
+  },
+  {
+    "id": "open3d-sciatic-nerve",
+    "name": "Sciatic nerve",
+    "sourceName": "Sciatic nerve.r",
+    "sourceObject": "Sciatic nerve.r",
+    "sourceOBJName": "Sciatic_nerve.r",
+    "sourceNode": 381,
+    "sourceMesh": 374,
+    "group": "nerve",
+    "side": "right",
+    "reference": "open3d-lower-limb",
+    "kind": "nerve",
+    "summary": "A major nerve passing through the gluteal and posterior-thigh regions.",
+    "synonyms": [],
+    "sources": [
+      "open3d-item",
+      "open3d-about",
+      "open3d-download",
+      "pns",
+      "nerve-variation-2025"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.7.0",
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "vertices": 6208,
+    "sourcePolygons": 10688,
+    "triangles": 10688,
+    "sourceFaceSizes": {
+      "3": 10688
+    },
+    "bounds": [
+      [
+        -0.1156691312789917,
+        0.5571303963661194,
+        -0.07201796770095825
+      ],
+      [
+        -0.026898033916950226,
+        0.8940944671630859,
+        -0.009635496884584427
+      ]
+    ],
+    "positionSHA256": "2f23ba8ec99433ece28c347e0812ed7292fb533252d12f311d1a792761b52435",
+    "indexSHA256": "7dcefbe16252d2d8e190ac133a9ae32ae422696c8c694eedc580d6fe80a23788",
+    "normalSHA256": "9dd22afe0a75f52cee2dca08c9152e86f258041c0d7ae9fec5eeac93a797fc7a",
+    "sourcePolygonsSHA256": "c7ff7a9d661812abed0d135864977445c98489e4cb26481c8bf25102ed5aa7be",
+    "extentNote": "Complete supplied source object retained in place. Camera framing does not clip the object. This is a separate reference from BodyParts3D, HRA and BMFToolkit."
+  },
+  {
+    "id": "open3d-tibial-nerve",
+    "name": "Tibial nerve",
+    "sourceName": "Tibial nerve.r",
+    "sourceObject": "Tibial nerve.r",
+    "sourceOBJName": "Tibial_nerve.r",
+    "sourceNode": 390,
+    "sourceMesh": 383,
+    "group": "nerve",
+    "side": "right",
+    "reference": "open3d-lower-limb",
+    "kind": "nerve",
+    "summary": "One of the main divisions associated with the sciatic nerve.",
+    "synonyms": [],
+    "sources": [
+      "open3d-item",
+      "open3d-about",
+      "open3d-download",
+      "pns",
+      "nerve-variation-2025"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.7.0",
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "vertices": 12614,
+    "sourcePolygons": 22080,
+    "triangles": 22080,
+    "sourceFaceSizes": {
+      "3": 22080
+    },
+    "bounds": [
+      [
+        -0.12020301818847656,
+        0.06105601787567139,
+        -0.10161521285772324
+      ],
+      [
+        -0.043323494493961334,
+        0.6955735087394714,
+        -0.023109018802642822
+      ]
+    ],
+    "positionSHA256": "68dda06f052da9349b15096617aee37ece8e9e585a7e8d2147fa78b4fc19c53a",
+    "indexSHA256": "d3ddeb711cf7486dfe5c9d48340ee82977c87fb399d0eade8870b8d291c57804",
+    "normalSHA256": "2f6f375cd5fb6d7efca78cd99ccd27e0335f0b1bc4f4e7784a1e6fad8098de23",
+    "sourcePolygonsSHA256": "638680938a6730eb6f86ca5c8138e3e94af5fa7072ce17b6df31eb3ce6fe4f73",
+    "extentNote": "Complete supplied source object retained in place. Camera framing does not clip the object. This is a separate reference from BodyParts3D, HRA and BMFToolkit."
+  },
+  {
+    "id": "open3d-common-fibular-nerve",
+    "name": "Common fibular nerve",
+    "sourceName": "Common fibular nerve.r",
+    "sourceObject": "Common fibular nerve.r",
+    "sourceOBJName": "Common_fibular_nerve.r",
+    "sourceNode": 326,
+    "sourceMesh": 319,
+    "group": "nerve",
+    "side": "right",
+    "reference": "open3d-lower-limb",
+    "kind": "nerve",
+    "summary": "The other main sciatic division; also called the common peroneal nerve.",
+    "synonyms": [
+      "common peroneal nerve"
+    ],
+    "sources": [
+      "open3d-item",
+      "open3d-about",
+      "open3d-download",
+      "pns",
+      "nerve-variation-2025"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.7.0",
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "vertices": 1515,
+    "sourcePolygons": 2652,
+    "triangles": 2652,
+    "sourceFaceSizes": {
+      "3": 2652
+    },
+    "bounds": [
+      [
+        -0.12114433944225311,
+        0.404355525970459,
+        -0.0592355839908123
+      ],
+      [
+        -0.06471972167491913,
+        0.6957818865776062,
+        -0.026985324919223785
+      ]
+    ],
+    "positionSHA256": "7aa529c9f76ba43d983f2a748337c2593c62ca1556fa1e282a210ff0775e0fed",
+    "indexSHA256": "c36185daaee58a77e7bb8645e3be970c63a57c7d5a5558e1402a73b6461ce1db",
+    "normalSHA256": "00c7bf23dc525d18d155343a308b9416f0417551c6ba6959f42ed72eab2ecf72",
+    "sourcePolygonsSHA256": "ecf8b4ffb655032f06c8d0f95ce02de6cb2c064afe4ebe32ed401c230c7d267a",
+    "extentNote": "Complete supplied source object retained in place. Camera framing does not clip the object. This is a separate reference from BodyParts3D, HRA and BMFToolkit."
+  },
+  {
+    "id": "open3d-lateral-femoral-cutaneous",
+    "name": "Lateral femoral cutaneous nerve",
+    "sourceName": "Lateral femoral cuteneous nerve.r",
+    "sourceObject": "Lateral femoral cuteneous nerve.r",
+    "sourceOBJName": "Lateral_femoral_cuteneous_nerve.r",
+    "sourceNode": 351,
+    "sourceMesh": 344,
+    "group": "nerve",
+    "side": "right",
+    "reference": "open3d-lower-limb",
+    "kind": "nerve",
+    "summary": "Source-defined cutaneous nerve object; no skin territory is mapped.",
+    "synonyms": [
+      "LFCN"
+    ],
+    "sources": [
+      "open3d-item",
+      "open3d-about",
+      "open3d-download",
+      "pns",
+      "nerve-variation-2025"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.7.0",
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "vertices": 6693,
+    "sourcePolygons": 11958,
+    "triangles": 11958,
+    "sourceFaceSizes": {
+      "3": 11958
+    },
+    "bounds": [
+      [
+        -0.16143850982189178,
+        0.4353671073913574,
+        -0.027798015624284744
+      ],
+      [
+        -0.03837067633867264,
+        1.0530816316604614,
+        0.06216517463326454
+      ]
+    ],
+    "positionSHA256": "d91d0be2d064f08a78f5b2a5805d4ab4f45dd7b50bc5431ea8fe527fbe66ac05",
+    "indexSHA256": "c84da0540a2720addebede62d8383a20aba0aa3d3651d93115910f2a1a075a42",
+    "normalSHA256": "a48d8c48b444b67f0125c52a2389d11aefe4def7b425ef4ae47b55ca5baa65f4",
+    "sourcePolygonsSHA256": "32feb4fb41795cf31d887bccaa2b87c9c54ab883f5102e56294460a9f6883562",
+    "extentNote": "Complete supplied source object retained in place. Camera framing does not clip the object. This is a separate reference from BodyParts3D, HRA and BMFToolkit.",
+    "labelNote": "The source spells cutaneous as cuteneous. The display spelling is corrected; the exact source name remains in Sources."
+  },
+  {
+    "id": "open3d-posterior-femoral-cutaneous",
+    "name": "Posterior cutaneous nerve of the thigh",
+    "sourceName": "Posterior cutaneous nerve of the thigh.r",
+    "sourceObject": "Posterior cutaneous nerve of the thigh.r",
+    "sourceOBJName": "Posterior_cutaneous_nerve_of_the_thigh.r",
+    "sourceNode": 369,
+    "sourceMesh": 362,
+    "group": "nerve",
+    "side": "right",
+    "reference": "open3d-lower-limb",
+    "kind": "nerve",
+    "summary": "Source-defined cutaneous nerve object; no skin territory is mapped.",
+    "synonyms": [],
+    "sources": [
+      "open3d-item",
+      "open3d-about",
+      "open3d-download",
+      "pns",
+      "nerve-variation-2025"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.7.0",
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "vertices": 10401,
+    "sourcePolygons": 18394,
+    "triangles": 18394,
+    "sourceFaceSizes": {
+      "3": 18394
+    },
+    "bounds": [
+      [
+        -0.1322348564863205,
+        0.4554082155227661,
+        -0.07784824073314667
+      ],
+      [
+        -0.0170481875538826,
+        0.9222818613052368,
+        -0.03436113893985748
+      ]
+    ],
+    "positionSHA256": "403dc948ffc90c8453fcd034e96be4586e44945ef7516f3f70357743f50c0929",
+    "indexSHA256": "b03d0640bda174eed473676d921beee7b125a661a5c3ff4a029a312e2e416d8d",
+    "normalSHA256": "960129c1168e762827b714939fb445bad82c3f82c6b8f1c4c44203e0cdc325ad",
+    "sourcePolygonsSHA256": "873d3ca5b4c67ef5dda3219071e0d67d85dce932389649ead688346d11584ebe",
+    "extentNote": "Complete supplied source object retained in place. Camera framing does not clip the object. This is a separate reference from BodyParts3D, HRA and BMFToolkit."
+  },
+  {
+    "id": "open3d-saphenous-proximal",
+    "name": "Saphenous nerve \u00b7 proximal source segment",
+    "sourceName": "Saphenous branch of Femoralis nerve.r",
+    "sourceObject": "Saphenous branch of Femoralis nerve.r",
+    "sourceOBJName": "Saphenous_branch_of_Femoralis_nerve.r",
+    "sourceNode": 379,
+    "sourceMesh": 372,
+    "group": "nerve",
+    "side": "right",
+    "reference": "open3d-lower-limb",
+    "kind": "nerve",
+    "summary": "Source segment associated with the saphenous branch of the femoral nerve.",
+    "synonyms": [],
+    "sources": [
+      "open3d-item",
+      "open3d-about",
+      "open3d-download",
+      "pns",
+      "nerve-variation-2025"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.7.0",
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "vertices": 1515,
+    "sourcePolygons": 2652,
+    "triangles": 2652,
+    "sourceFaceSizes": {
+      "3": 2652
+    },
+    "bounds": [
+      [
+        -0.07173830270767212,
+        0.435796856880188,
+        -0.023434016853570938
+      ],
+      [
+        -0.02658233791589737,
+        0.8495497703552246,
+        0.04205223545432091
+      ]
+    ],
+    "positionSHA256": "c88eb47ebb2e04c254fa0a838ac66369d440a7cba064c15bcac75c3c19bde5fe",
+    "indexSHA256": "21bfa5ece11b5531e3d54faae6de17ad889f825e71647e165a32aa49aaf50610",
+    "normalSHA256": "b1201c9484a6715438b573f7618ce571e0d33f439d8256db4971beb9f4844d83",
+    "sourcePolygonsSHA256": "891c1f108373d0eaf95047c6510b3d606c8a8a38ec2d384dce06d0908f10d201",
+    "extentNote": "Complete supplied source object retained in place. Camera framing does not clip the object. This is a separate reference from BodyParts3D, HRA and BMFToolkit.",
+    "labelNote": "Source-defined nerve segment or branch group. These selections are not counted as separate whole nerves."
+  },
+  {
+    "id": "open3d-saphenous-cutaneous",
+    "name": "Saphenous nerve \u00b7 medial crural cutaneous branches",
+    "sourceName": "Saphenous nerve (Medial crural cutaneous branches).r",
+    "sourceObject": "Saphenous nerve (Medial crural cutaneous branches).r",
+    "sourceOBJName": "Saphenous_nerve_(Medial_crural_cutaneous_branches).r",
+    "sourceNode": 380,
+    "sourceMesh": 373,
+    "group": "nerve",
+    "side": "right",
+    "reference": "open3d-lower-limb",
+    "kind": "nerve",
+    "summary": "A separately named source branch group, not another whole nerve.",
+    "synonyms": [],
+    "sources": [
+      "open3d-item",
+      "open3d-about",
+      "open3d-download",
+      "pns",
+      "nerve-variation-2025"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.7.0",
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "vertices": 12558,
+    "sourcePolygons": 22436,
+    "triangles": 22436,
+    "sourceFaceSizes": {
+      "3": 22436
+    },
+    "bounds": [
+      [
+        -0.11062098294496536,
+        0.04166281223297119,
+        -0.10260114073753357
+      ],
+      [
+        -0.026201695203781128,
+        0.48723018169403076,
+        0.021879225969314575
+      ]
+    ],
+    "positionSHA256": "a1d4fed92bfda916557a7626582de2c3c2a35fa3e97b20f6efea38760c225a5a",
+    "indexSHA256": "837b87b6608964cbf50872e921515012750a1ff26a4f5deaaf5aaa63e813286c",
+    "normalSHA256": "82eb507595b419fec13025e3bddf7f7aa6c0727badfebe4a2eebcce2f4f27e73",
+    "sourcePolygonsSHA256": "c57dced2260612bb0f188689e374a86520597d526eab9496bed08e4aa04ad499",
+    "extentNote": "Complete supplied source object retained in place. Camera framing does not clip the object. This is a separate reference from BodyParts3D, HRA and BMFToolkit.",
+    "labelNote": "Source-defined nerve segment or branch group. These selections are not counted as separate whole nerves."
+  },
+  {
+    "id": "open3d-saphenous-infrapatellar",
+    "name": "Infrapatellar branch of saphenous nerve",
+    "sourceName": "Infrapatellar branch of Saphenous nerve.r",
+    "sourceObject": "Infrapatellar branch of Saphenous nerve.r",
+    "sourceOBJName": "Infrapatellar_branch_of_Saphenous_nerve.r",
+    "sourceNode": 342,
+    "sourceMesh": 335,
+    "group": "nerve",
+    "side": "right",
+    "reference": "open3d-lower-limb",
+    "kind": "nerve",
+    "summary": "The source supplies a named branch around the front of the knee.",
+    "synonyms": [],
+    "sources": [
+      "open3d-item",
+      "open3d-about",
+      "open3d-download",
+      "pns",
+      "nerve-variation-2025"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.7.0",
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "vertices": 2296,
+    "sourcePolygons": 4082,
+    "triangles": 4082,
+    "sourceFaceSizes": {
+      "3": 4082
+    },
+    "bounds": [
+      [
+        -0.0849517360329628,
+        0.40111398696899414,
+        -0.008698854595422745
+      ],
+      [
+        -0.03289594128727913,
+        0.4805874824523926,
+        0.018597571179270744
+      ]
+    ],
+    "positionSHA256": "b67655cab89b88628d69c50263fde447f6007902e19bea5b0bdb4adbf3df1c7b",
+    "indexSHA256": "3e3aaa558e6196f08a5b95e08dc9107d6e77472242e400788c261145f4910acb",
+    "normalSHA256": "36bf0bd1aff4925812d1e5087e575c4cbcfa25d08f2b39a22ec37b57eb66084d",
+    "sourcePolygonsSHA256": "861e98b5556a82573390edbdea84279c6272c867cfa8f5ae9150678d307e7778",
+    "extentNote": "Complete supplied source object retained in place. Camera framing does not clip the object. This is a separate reference from BodyParts3D, HRA and BMFToolkit.",
+    "labelNote": "Source-defined nerve segment or branch group. These selections are not counted as separate whole nerves."
+  },
+  {
+    "id": "open3d-hip-bone",
+    "name": "Hip bone",
+    "sourceName": "Hip bone.r",
+    "sourceObject": "Hip bone.r",
+    "sourceOBJName": "Hip_bone.r",
+    "sourceNode": 60,
+    "sourceMesh": 59,
+    "group": "bone",
+    "side": "right",
+    "reference": "open3d-lower-limb",
+    "kind": "bone",
+    "summary": "Pelvic context in this source reference.",
+    "synonyms": [],
+    "sources": [
+      "open3d-item",
+      "open3d-about",
+      "open3d-download"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.7.0",
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "vertices": 6247,
+    "sourcePolygons": 11062,
+    "triangles": 11062,
+    "sourceFaceSizes": {
+      "3": 11062
+    },
+    "bounds": [
+      [
+        -0.13483551144599915,
+        0.7980076670646667,
+        -0.0859820693731308
+      ],
+      [
+        -0.0029223859310150146,
+        1.0113475322723389,
+        0.05567154288291931
+      ]
+    ],
+    "positionSHA256": "41a9a3c6b4047001e61eb91c8f414ed332aab8c1cab7daf6a4472d2834e710b1",
+    "indexSHA256": "ee4a9c88211d480762c31df22d8f775f159a965d74d3f7382c3be59e62654642",
+    "normalSHA256": "9650514c06267c491d963fd7e231de9d3b6aeda44dded08f428e157d338138df",
+    "sourcePolygonsSHA256": "1a6e2c61fabade4e14ab0e641d9aa6b77dfe8921737bb41b486499a6c20e3ecc",
+    "extentNote": "Complete supplied source object retained in place. Camera framing does not clip the object. This is a separate reference from BodyParts3D, HRA and BMFToolkit."
+  },
+  {
+    "id": "open3d-femur",
+    "name": "Femur",
+    "sourceName": "Femur.r",
+    "sourceObject": "Femur.r",
+    "sourceOBJName": "Femur.r",
+    "sourceNode": 55,
+    "sourceMesh": 54,
+    "group": "bone",
+    "side": "right",
+    "reference": "open3d-lower-limb",
+    "kind": "bone",
+    "summary": "The complete supplied thigh-bone object.",
+    "synonyms": [],
+    "sources": [
+      "open3d-item",
+      "open3d-about",
+      "open3d-download"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.7.0",
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "vertices": 6827,
+    "sourcePolygons": 12608,
+    "triangles": 12608,
+    "sourceFaceSizes": {
+      "3": 12608
+    },
+    "bounds": [
+      [
+        -0.1481858193874359,
+        0.4324343204498291,
+        -0.058996230363845825
+      ],
+      [
+        -0.03230604529380798,
+        0.8839107155799866,
+        0.018440663814544678
+      ]
+    ],
+    "positionSHA256": "5622b4ece113d95e20eeb0787413329afc1d178da957bc2363b4ca2f5bc93473",
+    "indexSHA256": "219ffe48e8c02eebb9d9008c9c091d73710242bcd4cd12691a551908ecdc2025",
+    "normalSHA256": "64eca23898baba52e09119b3c16997f8f072a7f8bcd7c254a8d6ba733f84ad88",
+    "sourcePolygonsSHA256": "fac402e72f80d03f37b2ec413eab9cfc801dd24081f3965c594b322870daab87",
+    "extentNote": "Complete supplied source object retained in place. Camera framing does not clip the object. This is a separate reference from BodyParts3D, HRA and BMFToolkit."
+  },
+  {
+    "id": "open3d-tibia",
+    "name": "Tibia",
+    "sourceName": "Tibia.r",
+    "sourceObject": "Tibia.r",
+    "sourceOBJName": "Tibia.r",
+    "sourceNode": 86,
+    "sourceMesh": 85,
+    "group": "bone",
+    "side": "right",
+    "reference": "open3d-lower-limb",
+    "kind": "bone",
+    "summary": "Complete supplied tibial object, extending below knee framing.",
+    "synonyms": [],
+    "sources": [
+      "open3d-item",
+      "open3d-about",
+      "open3d-download"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.7.0",
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "vertices": 3747,
+    "sourcePolygons": 6768,
+    "triangles": 6768,
+    "sourceFaceSizes": {
+      "3": 6768
+    },
+    "bounds": [
+      [
+        -0.1145222932100296,
+        0.07533633708953857,
+        -0.06039158254861832
+      ],
+      [
+        -0.03758101165294647,
+        0.4345637559890747,
+        0.0030646920204162598
+      ]
+    ],
+    "positionSHA256": "73ef25ec66745e9986bebb6867b45feebb1f6832f02ca42438b753c592dbaa1b",
+    "indexSHA256": "9383c5768a25f0418eb6681ab1d830119419878e4c8d774054da718d6e9da8ff",
+    "normalSHA256": "e85b0996ef7dde35e3494f3251ce492d5fd9ea87d23ee082b9f48b848a718bb9",
+    "sourcePolygonsSHA256": "51727ee2c62cb7f1c42e50bfcbc9bf3800b217861869f5b2f109397ec2061a41",
+    "extentNote": "Complete supplied source object retained in place. Camera framing does not clip the object. This is a separate reference from BodyParts3D, HRA and BMFToolkit."
+  },
+  {
+    "id": "open3d-fibula",
+    "name": "Fibula",
+    "sourceName": "Fibula.r",
+    "sourceObject": "Fibula.r",
+    "sourceOBJName": "Fibula.r",
+    "sourceNode": 56,
+    "sourceMesh": 55,
+    "group": "bone",
+    "side": "right",
+    "reference": "open3d-lower-limb",
+    "kind": "bone",
+    "summary": "Complete supplied fibular object, extending below knee framing.",
+    "synonyms": [],
+    "sources": [
+      "open3d-item",
+      "open3d-about",
+      "open3d-download"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.7.0",
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "vertices": 1700,
+    "sourcePolygons": 2868,
+    "triangles": 2868,
+    "sourceFaceSizes": {
+      "3": 2868
+    },
+    "bounds": [
+      [
+        -0.1242465078830719,
+        0.057020097970962524,
+        -0.059527479112148285
+      ],
+      [
+        -0.08945541828870773,
+        0.41708481311798096,
+        -0.027131985872983932
+      ]
+    ],
+    "positionSHA256": "a09f0b86d8f60ab2738d2560130618f52e8b8c2833063e246ba71eb793e5197c",
+    "indexSHA256": "b9cfe21f147df24c89e89be647eeeed619015fcecd928024319fe6acae247879",
+    "normalSHA256": "ed2cac30fc0cef1f5cc5fce3aa1ee0c0f46b7cb96407891c86b82041d59eedab",
+    "sourcePolygonsSHA256": "1bdaa033064760bb2f078acd12241866f3c2c36d071b3c24fcccfca726a9c05d",
+    "extentNote": "Complete supplied source object retained in place. Camera framing does not clip the object. This is a separate reference from BodyParts3D, HRA and BMFToolkit."
+  },
+  {
+    "id": "open3d-patella",
+    "name": "Patella",
+    "sourceName": "Patella.r",
+    "sourceObject": "Patella.r",
+    "sourceOBJName": "Patella.r",
+    "sourceNode": 74,
+    "sourceMesh": 73,
+    "group": "bone",
+    "side": "right",
+    "reference": "open3d-lower-limb",
+    "kind": "bone",
+    "summary": "The kneecap in this reference.",
+    "synonyms": [],
+    "sources": [
+      "open3d-item",
+      "open3d-about",
+      "open3d-download"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.7.0",
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "vertices": 597,
+    "sourcePolygons": 1122,
+    "triangles": 1122,
+    "sourceFaceSizes": {
+      "3": 1122
+    },
+    "bounds": [
+      [
+        -0.10579638183116913,
+        0.4242987036705017,
+        -0.00540022412315011
+      ],
+      [
+        -0.062749482691288,
+        0.46471279859542847,
+        0.015049876645207405
+      ]
+    ],
+    "positionSHA256": "4c68ea66cb781c10104a4ca41dc7a0ae17cc1cff980cf1b867216ec9b782ebb0",
+    "indexSHA256": "85e07fe34eec61d176a93c8411fc829842e5d846ba07277e8159f2c782165091",
+    "normalSHA256": "31c45c6dfffe57b9e88b519b93c8454ee44e7be9ab9ee49e7df692614a4e445d",
+    "sourcePolygonsSHA256": "b2b509f83d0aa900ac44f715658f07dee36fceda8dc806a8b9e36ff060856fb0",
+    "extentNote": "Complete supplied source object retained in place. Camera framing does not clip the object. This is a separate reference from BodyParts3D, HRA and BMFToolkit."
+  },
+  {
+    "id": "open3d-sartorius",
+    "name": "Sartorius",
+    "sourceName": "Sartorius muscle.r",
+    "sourceObject": "Sartorius muscle.r",
+    "sourceOBJName": "Sartorius_muscle.r",
+    "sourceNode": 308,
+    "sourceMesh": 302,
+    "group": "muscle",
+    "side": "right",
+    "reference": "open3d-lower-limb",
+    "kind": "muscle",
+    "summary": "Selected muscle context; no contraction or force model.",
+    "synonyms": [],
+    "sources": [
+      "open3d-item",
+      "open3d-about",
+      "open3d-download"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.7.0",
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "vertices": 852,
+    "sourcePolygons": 1452,
+    "triangles": 1452,
+    "sourceFaceSizes": {
+      "3": 1452
+    },
+    "bounds": [
+      [
+        -0.12323489785194397,
+        0.41751477122306824,
+        -0.02968279831111431
+      ],
+      [
+        -0.024307481944561005,
+        0.9415134191513062,
+        0.05565129220485687
+      ]
+    ],
+    "positionSHA256": "28d10b1572f1252d73759ace1439e141ef2e047415aca8b929e70c91bc2c2194",
+    "indexSHA256": "846bab251c6da277b44eb59ce0383bba1c38ffd2e6a3036f72eeff21910becf5",
+    "normalSHA256": "86b45ff49f4d7d608e3bbc842f98506da0b9a55596c6cec81817ba5953cdaed9",
+    "sourcePolygonsSHA256": "46114cd5708811afe9808ecef9e061edac4393b888920e5c7cc567f9bb92c3ed",
+    "extentNote": "Complete supplied source object retained in place. Camera framing does not clip the object. This is a separate reference from BodyParts3D, HRA and BMFToolkit."
+  },
+  {
+    "id": "open3d-rectus-femoris",
+    "name": "Rectus femoris",
+    "sourceName": "Rectus femoris.r",
+    "sourceObject": "Rectus femoris.r",
+    "sourceOBJName": "Rectus_femoris.r",
+    "sourceNode": 307,
+    "sourceMesh": 301,
+    "group": "muscle",
+    "side": "right",
+    "reference": "open3d-lower-limb",
+    "kind": "muscle",
+    "summary": "Selected muscle context; no contraction or force model.",
+    "synonyms": [],
+    "sources": [
+      "open3d-item",
+      "open3d-about",
+      "open3d-download"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.7.0",
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "vertices": 808,
+    "sourcePolygons": 1338,
+    "triangles": 1338,
+    "sourceFaceSizes": {
+      "3": 1338
+    },
+    "bounds": [
+      [
+        -0.14651352167129517,
+        0.48753079771995544,
+        -0.01634724996984005
+      ],
+      [
+        -0.07932795584201813,
+        0.9090938568115234,
+        0.05649929493665695
+      ]
+    ],
+    "positionSHA256": "e0bcdfaeafcdf0d99b9bce51ea2044e4b04cee785f368a2bd2f5bd20f79cb1df",
+    "indexSHA256": "ae8f07484dfdce5e7a2f59ce6c73bcae3ef66e9141ef8385290f8ece08adf2e9",
+    "normalSHA256": "831a2acfb0c7a760ed4a2cdc5509a56bfac6cc297d99a18c399fc4f173ba2bac",
+    "sourcePolygonsSHA256": "610bd694ef8e6ee0185745a9fc03f003d974aebfd39d82908c62d0fcccf5b16a",
+    "extentNote": "Complete supplied source object retained in place. Camera framing does not clip the object. This is a separate reference from BodyParts3D, HRA and BMFToolkit."
+  },
+  {
+    "id": "open3d-vastus-intermedius",
+    "name": "Vastus intermedius",
+    "sourceName": "Vastus intermedius muscle.r",
+    "sourceObject": "Vastus intermedius muscle.r",
+    "sourceOBJName": "Vastus_intermedius_muscle.r",
+    "sourceNode": 320,
+    "sourceMesh": 314,
+    "group": "muscle",
+    "side": "right",
+    "reference": "open3d-lower-limb",
+    "kind": "muscle",
+    "summary": "Selected deep anterior muscle context.",
+    "synonyms": [],
+    "sources": [
+      "open3d-item",
+      "open3d-about",
+      "open3d-download"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.7.0",
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "vertices": 784,
+    "sourcePolygons": 1326,
+    "triangles": 1326,
+    "sourceFaceSizes": {
+      "3": 1326
+    },
+    "bounds": [
+      [
+        -0.13153056800365448,
+        0.504204511642456,
+        -0.009216904640197754
+      ],
+      [
+        -0.07955887168645859,
+        0.8049647808074951,
+        0.035319775342941284
+      ]
+    ],
+    "positionSHA256": "00d6068564a8a6b157fe29c784bc51e81c6f441a09dcefcfde4181314f2d274c",
+    "indexSHA256": "44adf0dc05fc9de9f4f6f00364f365baf37876d028c3cb17b22a250af685fb36",
+    "normalSHA256": "b509cffc13ce08912794a8c58ce0d6bc440023a8ba60d6bfaedb8ff198390f76",
+    "sourcePolygonsSHA256": "69be998d7f224b9a1b859693cd45f157e11d71e8e9285a52a247df4201257d5c",
+    "extentNote": "Complete supplied source object retained in place. Camera framing does not clip the object. This is a separate reference from BodyParts3D, HRA and BMFToolkit."
+  },
+  {
+    "id": "open3d-adductor-magnus",
+    "name": "Adductor magnus",
+    "sourceName": "Adductor magnus.r",
+    "sourceObject": "Adductor magnus.r",
+    "sourceOBJName": "Adductor_magnus.r",
+    "sourceNode": 260,
+    "sourceMesh": 254,
+    "group": "muscle",
+    "side": "right",
+    "reference": "open3d-lower-limb",
+    "kind": "muscle",
+    "summary": "Selected medial-thigh context; no attachment footprints are measured.",
+    "synonyms": [],
+    "sources": [
+      "open3d-item",
+      "open3d-about",
+      "open3d-download"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.7.0",
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "vertices": 1949,
+    "sourcePolygons": 3144,
+    "triangles": 3144,
+    "sourceFaceSizes": {
+      "3": 3144
+    },
+    "bounds": [
+      [
+        -0.11163532733917236,
+        0.4686479866504669,
+        -0.033820755779743195
+      ],
+      [
+        -0.013443157076835632,
+        0.8240008354187012,
+        0.019949600100517273
+      ]
+    ],
+    "positionSHA256": "ac5ce6b35eb04a4f8e13f39b535c703a95443146670d0832eb0d540b0b284f12",
+    "indexSHA256": "563418c3c8b78565e9c1796848043fc132c3c9e465498094ce1fac299a00dc37",
+    "normalSHA256": "e90de69b95e84c975bd09f8da9637cb73804fc81eaaff3e1fd7afee9229a9596",
+    "sourcePolygonsSHA256": "83d375839e2b00c1ad6d7946d51afda51e923cbb2685c6b8ea56f60ba927ba8c",
+    "extentNote": "Complete supplied source object retained in place. Camera framing does not clip the object. This is a separate reference from BodyParts3D, HRA and BMFToolkit."
+  },
+  {
+    "id": "open3d-piriformis",
+    "name": "Piriformis",
+    "sourceName": "Piriformis muscle.r",
+    "sourceObject": "Piriformis muscle.r",
+    "sourceOBJName": "Piriformis_muscle.r",
+    "sourceNode": 297,
+    "sourceMesh": 291,
+    "group": "muscle",
+    "side": "right",
+    "reference": "open3d-lower-limb",
+    "kind": "muscle",
+    "summary": "Selected deep gluteal context. Nerve relationships can vary between people.",
+    "synonyms": [],
+    "sources": [
+      "open3d-item",
+      "open3d-about",
+      "open3d-download"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.7.0",
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "vertices": 959,
+    "sourcePolygons": 1582,
+    "triangles": 1582,
+    "sourceFaceSizes": {
+      "3": 1582
+    },
+    "bounds": [
+      [
+        -0.13213062286376953,
+        0.8549367189407349,
+        -0.07335236668586731
+      ],
+      [
+        -0.025424227118492126,
+        0.9189748764038086,
+        -0.012714110314846039
+      ]
+    ],
+    "positionSHA256": "e9752f2198c355fa8cf2f9e24c42e3579dfa247f021da9dfba7f64d72feb3b55",
+    "indexSHA256": "2a02ae0b247b23138fd1abf7699d9eb7a4f82d34f048453b885b1f896e6a3b56",
+    "normalSHA256": "ff378df89998f30b3782acc26c29777631898f9125a3ea87e2618a21d2b50275",
+    "sourcePolygonsSHA256": "badd6fa96579853c0a74b4ec8830b5abdd55111687beeb9a26aa85ea9ed2d3d2",
+    "extentNote": "Complete supplied source object retained in place. Camera framing does not clip the object. This is a separate reference from BodyParts3D, HRA and BMFToolkit."
+  },
+  {
+    "id": "open3d-gluteus-maximus",
+    "name": "Gluteus maximus",
+    "sourceName": "Gluteus maximus muscle.r",
+    "sourceObject": "Gluteus maximus muscle.r",
+    "sourceOBJName": "Gluteus_maximus_muscle.r",
+    "sourceNode": 278,
+    "sourceMesh": 272,
+    "group": "muscle",
+    "side": "right",
+    "reference": "open3d-lower-limb",
+    "kind": "muscle",
+    "summary": "Selected superficial gluteal context; hide it to inspect deeper objects.",
+    "synonyms": [],
+    "sources": [
+      "open3d-item",
+      "open3d-about",
+      "open3d-download"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.7.0",
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "vertices": 597,
+    "sourcePolygons": 1040,
+    "triangles": 1040,
+    "sourceFaceSizes": {
+      "3": 1040
+    },
+    "bounds": [
+      [
+        -0.14273835718631744,
+        0.7110651731491089,
+        -0.10924004018306732
+      ],
+      [
+        0.00015376508235931396,
+        0.9803624749183655,
+        -0.015036113560199738
+      ]
+    ],
+    "positionSHA256": "59d74d754b1e57b7a5c6e234e79b8431471d8016562742f283dc79881f759315",
+    "indexSHA256": "02c44139d3aa15470aa3f06d4e034ddec5dfa94aee8189072845d6c94aa145ba",
+    "normalSHA256": "3deaa62a47b758dbb0e9503374ff6a61163a354a0f9a64c90c8ef4e82ae24fb0",
+    "sourcePolygonsSHA256": "f2edaa9d6cd3c8c9bdd1ddfad063fed91fc527167baea3d4b27c83714f7bc1ba",
+    "extentNote": "Complete supplied source object retained in place. Camera framing does not clip the object. This is a separate reference from BodyParts3D, HRA and BMFToolkit."
+  },
+  {
+    "id": "open3d-semitendinosus",
+    "name": "Semitendinosus",
+    "sourceName": "Semitendinosus muscle.r",
+    "sourceObject": "Semitendinosus muscle.r",
+    "sourceOBJName": "Semitendinosus_muscle.r",
+    "sourceNode": 311,
+    "sourceMesh": 305,
+    "group": "muscle",
+    "side": "right",
+    "reference": "open3d-lower-limb",
+    "kind": "muscle",
+    "summary": "Selected posterior-thigh muscle context.",
+    "synonyms": [],
+    "sources": [
+      "open3d-item",
+      "open3d-about",
+      "open3d-download"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.7.0",
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "vertices": 714,
+    "sourcePolygons": 1212,
+    "triangles": 1212,
+    "sourceFaceSizes": {
+      "3": 1212
+    },
+    "bounds": [
+      [
+        -0.06772991269826889,
+        0.41070881485939026,
+        -0.07493148744106293
+      ],
+      [
+        -0.030653182417154312,
+        0.7946709394454956,
+        -0.03905002400279045
+      ]
+    ],
+    "positionSHA256": "28612fcb1993dc3eef11b7af9522b6a09b3a4cc59cbb943293c4d0ed18167fea",
+    "indexSHA256": "7b20cb4f3b9714d8e3397b6eb6cd374547a362c4fa72a6373643c3997ebe08ee",
+    "normalSHA256": "c08e1cf252596a7ab1cc16150ec105c4f6b3f2017137adcd78b5bacf5a2906ce",
+    "sourcePolygonsSHA256": "9cbfc174cd9241cd7666f78858e6b89e62037a404da3d6d4aa877ca70a626cae",
+    "extentNote": "Complete supplied source object retained in place. Camera framing does not clip the object. This is a separate reference from BodyParts3D, HRA and BMFToolkit."
+  },
+  {
+    "id": "open3d-biceps-long-head",
+    "name": "Biceps femoris \u00b7 long head",
+    "sourceName": "Long head of biceps femoris.r",
+    "sourceObject": "Long head of biceps femoris.r",
+    "sourceOBJName": "Long_head_of_biceps_femoris.r",
+    "sourceNode": 287,
+    "sourceMesh": 281,
+    "group": "muscle",
+    "side": "right",
+    "reference": "open3d-lower-limb",
+    "kind": "muscle head",
+    "summary": "One source muscle-head object, not the complete biceps femoris muscle.",
+    "synonyms": [],
+    "sources": [
+      "open3d-item",
+      "open3d-about",
+      "open3d-download"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.7.0",
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "vertices": 1072,
+    "sourcePolygons": 1884,
+    "triangles": 1884,
+    "sourceFaceSizes": {
+      "3": 1884
+    },
+    "bounds": [
+      [
+        -0.1263805329799652,
+        0.43204131722450256,
+        -0.0753411203622818
+      ],
+      [
+        -0.05713978409767151,
+        0.7964394092559814,
+        -0.022848933935165405
+      ]
+    ],
+    "positionSHA256": "bc4427fa6db7fffb12732d2850c2ad39439a0c753c8f16281b886d15554d57a2",
+    "indexSHA256": "7bf984c73923b51242549749ef8378f4290f7b658d52804482150d4e542351ec",
+    "normalSHA256": "da7391a418b2b2385d5666b28417944e6c17415062e4c9ae7c6e433136dd2834",
+    "sourcePolygonsSHA256": "9bdc1be177c20936edeeb5f89cde0086ff04a6bd8b580dde999d09d2953bd1c3",
+    "extentNote": "Complete supplied source object retained in place. Camera framing does not clip the object. This is a separate reference from BodyParts3D, HRA and BMFToolkit."
+  },
+  {
+    "id": "open3d-femoral-artery",
+    "name": "Femoral artery",
+    "sourceName": "Femoral artery.r",
+    "sourceObject": "Femoral artery.r",
+    "sourceOBJName": "Femoral_artery.r",
+    "sourceNode": 17,
+    "sourceMesh": 17,
+    "group": "vessel",
+    "side": "right",
+    "reference": "open3d-lower-limb",
+    "kind": "artery",
+    "summary": "Selected arterial context from this same Open3DModel reference.",
+    "synonyms": [],
+    "sources": [
+      "open3d-item",
+      "open3d-about",
+      "open3d-download"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.7.0",
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "vertices": 812,
+    "sourcePolygons": 1482,
+    "triangles": 1482,
+    "sourceFaceSizes": {
+      "3": 1482
+    },
+    "bounds": [
+      [
+        -0.07275382429361343,
+        0.5447499752044678,
+        -0.02113906294107437
+      ],
+      [
+        -0.045457497239112854,
+        0.8657806515693665,
+        0.04720953106880188
+      ]
+    ],
+    "positionSHA256": "595e263dc71b54cdcf1d330bd44f0701d29046c66e8718f41912eaf5be05816c",
+    "indexSHA256": "ee66383255a33a058b79485a532a4b4ed26b17a8cde3ab562d296f1a2ec83d43",
+    "normalSHA256": "16ec64e4c39fe69208d4480e21bce722f760b99c8956749316f616289043ed3c",
+    "sourcePolygonsSHA256": "c61ab90c246f9acbc5a71b7306117b1abf59063397964221f583657bc2cdfdd4",
+    "extentNote": "Complete supplied source object retained in place. Camera framing does not clip the object. This is a separate reference from BodyParts3D, HRA and BMFToolkit."
+  },
+  {
+    "id": "open3d-femoral-vein",
+    "name": "Femoral vein",
+    "sourceName": "Femoral vein.r",
+    "sourceObject": "Femoral vein.r",
+    "sourceOBJName": "Femoral_vein.r",
+    "sourceNode": 451,
+    "sourceMesh": 442,
+    "group": "vessel",
+    "side": "right",
+    "reference": "open3d-lower-limb",
+    "kind": "vein",
+    "summary": "Selected venous context from this same Open3DModel reference.",
+    "synonyms": [],
+    "sources": [
+      "open3d-item",
+      "open3d-about",
+      "open3d-download"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.7.0",
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "vertices": 968,
+    "sourcePolygons": 1770,
+    "triangles": 1770,
+    "sourceFaceSizes": {
+      "3": 1770
+    },
+    "bounds": [
+      [
+        -0.07025463134050369,
+        0.552343487739563,
+        -0.021114101633429527
+      ],
+      [
+        -0.03890303149819374,
+        0.863259494304657,
+        0.04857298731803894
+      ]
+    ],
+    "positionSHA256": "3e04a7e5781f988f02d334841e3d65c89bd484cd8c5a02b0b3e54173dcbf40ee",
+    "indexSHA256": "df8b6e052c37d4ca9acc2462de5116b4ccbd510dd22aa24a1436a99f8eda918b",
+    "normalSHA256": "5ad82051aa4f7dd804113d35b578db9fa21dfccedbfb266ca620ff3a93e9011e",
+    "sourcePolygonsSHA256": "a36b4a4bc2f342660b2496a4a1ca529c05be61a4a58365c15fbf63f2fa5263c7",
+    "extentNote": "Complete supplied source object retained in place. Camera framing does not clip the object. This is a separate reference from BodyParts3D, HRA and BMFToolkit."
+  },
+  {
+    "id": "open3d-popliteal-artery",
+    "name": "Popliteal artery",
+    "sourceName": "Popliteal artery.r",
+    "sourceObject": "Popliteal artery.r",
+    "sourceOBJName": "Popliteal_artery.r",
+    "sourceNode": 36,
+    "sourceMesh": 36,
+    "group": "vessel",
+    "side": "right",
+    "reference": "open3d-lower-limb",
+    "kind": "artery",
+    "summary": "Selected arterial context behind the knee.",
+    "synonyms": [],
+    "sources": [
+      "open3d-item",
+      "open3d-about",
+      "open3d-download"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.7.0",
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "vertices": 2210,
+    "sourcePolygons": 4032,
+    "triangles": 4032,
+    "sourceFaceSizes": {
+      "3": 4032
+    },
+    "bounds": [
+      [
+        -0.1055157408118248,
+        0.3874591588973999,
+        -0.06089378893375397
+      ],
+      [
+        -0.061820439994335175,
+        0.5488706827163696,
+        -0.009001310914754868
+      ]
+    ],
+    "positionSHA256": "aa5d4218a61d75c1bc0719cfcabd38883115eecb3e7da5db2571d349bdea2a50",
+    "indexSHA256": "17dac1168e71c404bfb80d6cff1c4d72ec3e1677a7cf401afcf32b4417361bfc",
+    "normalSHA256": "1ef91b25aab4d9ec30d1191c772171a74127367b4a8f1368a0fe186a80c30aa6",
+    "sourcePolygonsSHA256": "1485a2aaca286daf025e9aa3c290fbaa020a946b26006ce99728642362f71d0f",
+    "extentNote": "Complete supplied source object retained in place. Camera framing does not clip the object. This is a separate reference from BodyParts3D, HRA and BMFToolkit."
+  },
+  {
+    "id": "open3d-great-saphenous",
+    "name": "Great saphenous vein",
+    "sourceName": "Great saphenous vein.r",
+    "sourceObject": "Great saphenous vein.r",
+    "sourceOBJName": "Great_saphenous_vein.r",
+    "sourceNode": 453,
+    "sourceMesh": 444,
+    "group": "vessel",
+    "side": "right",
+    "reference": "open3d-lower-limb",
+    "kind": "vein",
+    "summary": "Selected superficial venous context; its complete source extent is retained.",
+    "synonyms": [],
+    "sources": [
+      "open3d-item",
+      "open3d-about",
+      "open3d-download"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.7.0",
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "vertices": 2041,
+    "sourcePolygons": 3744,
+    "triangles": 3744,
+    "sourceFaceSizes": {
+      "3": 3744
+    },
+    "bounds": [
+      [
+        -0.07175499945878983,
+        0.09819334745407104,
+        -0.0598660372197628
+      ],
+      [
+        -0.018403004854917526,
+        0.8562729358673096,
+        0.057897042483091354
+      ]
+    ],
+    "positionSHA256": "a8084261560b4d92f7fae254c0e232c28343d5cf1958b29fc28da240edfa0c9e",
+    "indexSHA256": "28e61c0028dda7d52889b2cd1feea40cb4e72816299c89b75a0f49fcb4587f9e",
+    "normalSHA256": "fe9d1b597b89779d7e61e5ba19cad3d49893dfa4f25bd902de8d622eb70c86c1",
+    "sourcePolygonsSHA256": "40f58223836fd0ae435b66e75d7dc15175b7e402edf1e8b5d68936c4202a96dc",
+    "extentNote": "Complete supplied source object retained in place. Camera framing does not clip the object. This is a separate reference from BodyParts3D, HRA and BMFToolkit."
+  },
+  {
+    "id": "open3d-acl",
+    "name": "Anterior cruciate ligament",
+    "sourceName": "Anterior cruciate ligament.r",
+    "sourceObject": "Anterior cruciate ligament.r",
+    "sourceOBJName": "Anterior_cruciate_ligament.r",
+    "sourceNode": 179,
+    "sourceMesh": 174,
+    "group": "ligament",
+    "side": "right",
+    "reference": "open3d-lower-limb",
+    "kind": "ligament",
+    "summary": "One of the two cruciate ligaments within the knee capsule.",
+    "synonyms": [
+      "ACL"
+    ],
+    "sources": [
+      "open3d-item",
+      "open3d-about",
+      "open3d-download",
+      "joint-anatomy"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.7.0",
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "vertices": 442,
+    "sourcePolygons": 720,
+    "triangles": 720,
+    "sourceFaceSizes": {
+      "3": 720
+    },
+    "bounds": [
+      [
+        -0.08546923846006393,
+        0.43020153045654297,
+        -0.04899910092353821
+      ],
+      [
+        -0.06376786530017853,
+        0.4624699652194977,
+        -0.023624368011951447
+      ]
+    ],
+    "positionSHA256": "ca4a614a5c3ee820003947775c91aacfcb4749108c52a0b5959777d98b308f9b",
+    "indexSHA256": "5dc349f8b17b6ee0d44da613c3d4fa9c48531b94dd5996f2684f69f96c528d97",
+    "normalSHA256": "243c432277c8ba0c54750e627b07f0f5391c7720488e96a290442c0eb84260a1",
+    "sourcePolygonsSHA256": "3b9f94fd588e8cb05f96f4955e4b8a2a7e9029d0148327a5728c1e7ee3b9479c",
+    "extentNote": "Complete supplied source object retained in place. Camera framing does not clip the object. This is a separate reference from BodyParts3D, HRA and BMFToolkit.",
+    "compareId": "open3d-pcl"
+  },
+  {
+    "id": "open3d-pcl",
+    "name": "Posterior cruciate ligament",
+    "sourceName": "Posterior cruciate ligament.r",
+    "sourceObject": "Posterior cruciate ligament.r",
+    "sourceOBJName": "Posterior_cruciate_ligament.r",
+    "sourceNode": 234,
+    "sourceMesh": 229,
+    "group": "ligament",
+    "side": "right",
+    "reference": "open3d-lower-limb",
+    "kind": "ligament",
+    "summary": "The second cruciate ligament, named for its tibial attachment region.",
+    "synonyms": [
+      "PCL"
+    ],
+    "sources": [
+      "open3d-item",
+      "open3d-about",
+      "open3d-download",
+      "joint-anatomy"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.7.0",
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "vertices": 424,
+    "sourcePolygons": 658,
+    "triangles": 658,
+    "sourceFaceSizes": {
+      "3": 658
+    },
+    "bounds": [
+      [
+        -0.08172668516635895,
+        0.4224986135959625,
+        -0.055840544402599335
+      ],
+      [
+        -0.06403962522745132,
+        0.4543306529521942,
+        -0.029384762048721313
+      ]
+    ],
+    "positionSHA256": "10278c57c69cab37325aa7cb571b3d1045b0cc42d94e2b5ebba66aefb6761b4d",
+    "indexSHA256": "f39683ce51b638c1f9c12c0e94563c39d317d0834ef343037289928bcc6d2725",
+    "normalSHA256": "ddb43da79802f148b839f0046aa1050a4bcd6b3708eb974ddd1f7a89c2e05577",
+    "sourcePolygonsSHA256": "f8f62da6e352a40fcb332a47fd053e479a3774a8e120d64c774f198287c21209",
+    "extentNote": "Complete supplied source object retained in place. Camera framing does not clip the object. This is a separate reference from BodyParts3D, HRA and BMFToolkit.",
+    "compareId": "open3d-acl"
+  },
+  {
+    "id": "open3d-fcl",
+    "name": "Fibular collateral ligament",
+    "sourceName": "Fibular collateral ligament.r",
+    "sourceObject": "Fibular collateral ligament.r",
+    "sourceOBJName": "Fibular_collateral_ligament.r",
+    "sourceNode": 210,
+    "sourceMesh": 205,
+    "group": "ligament",
+    "side": "right",
+    "reference": "open3d-lower-limb",
+    "kind": "ligament",
+    "summary": "The lateral collateral ligament linking femur and fibula.",
+    "synonyms": [
+      "LCL",
+      "lateral collateral ligament"
+    ],
+    "sources": [
+      "open3d-item",
+      "open3d-about",
+      "open3d-download",
+      "joint-anatomy"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.7.0",
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "vertices": 499,
+    "sourcePolygons": 830,
+    "triangles": 830,
+    "sourceFaceSizes": {
+      "3": 830
+    },
+    "bounds": [
+      [
+        -0.12292018532752991,
+        0.4059334397315979,
+        -0.04447109252214432
+      ],
+      [
+        -0.11519022285938263,
+        0.46389222145080566,
+        -0.030139710754156113
+      ]
+    ],
+    "positionSHA256": "e68a40988324362243754e6a1ec3a94753d0e956f42a23c91abf820e21a28ec8",
+    "indexSHA256": "20fac78a92462c23df7f1b733473f91283dab27a11130474b0fb5960f8c600c4",
+    "normalSHA256": "811dc95aa68af35997f77906ec0e8c2f036e4fdc7dd7042bdd052685c2f0b3c8",
+    "sourcePolygonsSHA256": "884ec2115e4997c479bdc35418f5983b40bb0997b149c5780f2a795303dd4e3f",
+    "extentNote": "Complete supplied source object retained in place. Camera framing does not clip the object. This is a separate reference from BodyParts3D, HRA and BMFToolkit."
+  },
+  {
+    "id": "open3d-knee-capsule",
+    "name": "Knee joint capsule",
+    "sourceName": "Articular capsule of knee joint.r",
+    "sourceObject": "Articular capsule of knee joint.r",
+    "sourceOBJName": "Articular_capsule_of_knee_joint.r",
+    "sourceNode": 187,
+    "sourceMesh": 182,
+    "group": "capsule",
+    "side": "right",
+    "reference": "open3d-lower-limb",
+    "kind": "capsule",
+    "summary": "The source capsule is retained as one continuous object.",
+    "synonyms": [],
+    "sources": [
+      "open3d-item",
+      "open3d-about",
+      "open3d-download",
+      "joint-anatomy"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.7.0",
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "vertices": 6442,
+    "sourcePolygons": 10948,
+    "triangles": 10948,
+    "sourceFaceSizes": {
+      "3": 10948
+    },
+    "bounds": [
+      [
+        -0.12290365993976593,
+        0.38644906878471375,
+        -0.06296023726463318
+      ],
+      [
+        -0.030038267374038696,
+        0.4926263093948364,
+        0.008984677493572235
+      ]
+    ],
+    "positionSHA256": "aeb78b1f20500388f9a42d2b4be0ea2b7aa85d9331a165f51cbe9984eec71ee1",
+    "indexSHA256": "496bffcb1020b5453d3a866c50128b18c9d03c777f86879a2fbcbf7427a434dd",
+    "normalSHA256": "c45af50350e62177b63d03c877753cdb1a82bdae3a9be42e1e9b97c66269cb4d",
+    "sourcePolygonsSHA256": "a044cf1ed4eff9386d2eb2e00958c90da63f6565383704c7e77b7027a7d3545d",
+    "extentNote": "Complete supplied source object retained in place. Camera framing does not clip the object. This is a separate reference from BodyParts3D, HRA and BMFToolkit.",
+    "labelNote": "Named capsular ligament overlays, including the source medial-collateral label, are withheld; this object is not a claim of complete ligament coverage."
+  },
+  {
+    "id": "open3d-medial-meniscus",
+    "name": "Medial meniscus \u00b7 main source object",
+    "sourceName": "Medial meniscus.r",
+    "sourceObject": "Medial meniscus.r",
+    "sourceOBJName": "Medial_meniscus.r",
+    "sourceNode": 160,
+    "sourceMesh": 157,
+    "group": "meniscus",
+    "side": "right",
+    "reference": "open3d-lower-limb",
+    "kind": "meniscus",
+    "summary": "A named meniscal object between femur and tibia. Separately labelled horn overlays are withheld.",
+    "synonyms": [],
+    "sources": [
+      "open3d-item",
+      "open3d-about",
+      "open3d-download",
+      "joint-anatomy"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.7.0",
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "vertices": 547,
+    "sourcePolygons": 1090,
+    "triangles": 1090,
+    "sourceFaceSizes": {
+      "3": 1090
+    },
+    "bounds": [
+      [
+        -0.0670599639415741,
+        0.42715612053871155,
+        -0.05758247524499893
+      ],
+      [
+        -0.03811786323785782,
+        0.4361294209957123,
+        -0.012446023523807526
+      ]
+    ],
+    "positionSHA256": "88f0218039d8749fe9fe8139904ca7b7a9707ef075ed96d4dd90d3133cb9143a",
+    "indexSHA256": "acb119238e013c78aa35054de593275397b219abf9f71709a7de3ba3790cccdd",
+    "normalSHA256": "de20571436053360c3bc860a71a305c5bb62f44b1bd25c6ff7032410308c0b72",
+    "sourcePolygonsSHA256": "906442d50b68e93ca29858a9d4e91eae005fb686dd35388a082dce0f8f72a853",
+    "extentNote": "Complete supplied source object retained in place. Camera framing does not clip the object. This is a separate reference from BodyParts3D, HRA and BMFToolkit.",
+    "labelNote": "Separate source horn annotations are withheld pending interpretation; this is the main named source mesh."
+  },
+  {
+    "id": "open3d-lateral-meniscus",
+    "name": "Lateral meniscus \u00b7 main source object",
+    "sourceName": "Lateral meniscus.r",
+    "sourceObject": "Lateral meniscus.r",
+    "sourceOBJName": "Lateral_meniscus.r",
+    "sourceNode": 159,
+    "sourceMesh": 156,
+    "group": "meniscus",
+    "side": "right",
+    "reference": "open3d-lower-limb",
+    "kind": "meniscus",
+    "summary": "The second named meniscal object. Separately labelled horn overlays are withheld.",
+    "synonyms": [],
+    "sources": [
+      "open3d-item",
+      "open3d-about",
+      "open3d-download",
+      "joint-anatomy"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.7.0",
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "vertices": 581,
+    "sourcePolygons": 1158,
+    "triangles": 1158,
+    "sourceFaceSizes": {
+      "3": 1158
+    },
+    "bounds": [
+      [
+        -0.11016295850276947,
+        0.42813944816589355,
+        -0.05060245841741562
+      ],
+      [
+        -0.07682306319475174,
+        0.4372793138027191,
+        -0.011238988488912582
+      ]
+    ],
+    "positionSHA256": "f7cd8a1705a5c7d8f10f8f50efc3eea5e5771ea7389c2eee6db698272731be9e",
+    "indexSHA256": "e6bda0dbaa886ecfac545959acd26a2f17a7a0c9b36d4713571f6414b332563f",
+    "normalSHA256": "bd44c3067eacf913bf7d9a39c9c743ee983a2492455ec883432134ea457a7ed9",
+    "sourcePolygonsSHA256": "c08ec11b91a86bf99e4c704a7a788fbebe005c852794239d9aa32880afc388c4",
+    "extentNote": "Complete supplied source object retained in place. Camera framing does not clip the object. This is a separate reference from BodyParts3D, HRA and BMFToolkit.",
+    "labelNote": "Separate source horn annotations are withheld pending interpretation; this is the main named source mesh."
+  },
+  {
+    "id": "open3d-femoral-cartilage",
+    "name": "Femoral articular cartilage \u00b7 distal end",
+    "sourceName": "Art cart of femur distal end.r",
+    "sourceObject": "Art cart of femur distal end.r",
+    "sourceOBJName": "Art_cart_of_femur_distal_end.r",
+    "sourceNode": 136,
+    "sourceMesh": 133,
+    "group": "cartilage",
+    "side": "right",
+    "reference": "open3d-lower-limb",
+    "kind": "cartilage",
+    "summary": "Source-defined articular cartilage at the lower end of the femur.",
+    "synonyms": [],
+    "sources": [
+      "open3d-item",
+      "open3d-about",
+      "open3d-download",
+      "joint-anatomy"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.7.0",
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "vertices": 4694,
+    "sourcePolygons": 9384,
+    "triangles": 9384,
+    "sourceFaceSizes": {
+      "3": 9384
+    },
+    "bounds": [
+      [
+        -0.1108945682644844,
+        0.4319643974304199,
+        -0.059385497123003006
+      ],
+      [
+        -0.03705448657274246,
+        0.47444847226142883,
+        0.003759201616048813
+      ]
+    ],
+    "positionSHA256": "c5b179505f4b4bd9ecd6cf386d526e1bc0ff1940f7619a30af1cd05b69437108",
+    "indexSHA256": "68e357012a4e7f4908fdae8ba214b7af187819f7931e19bb819270df908eb1fd",
+    "normalSHA256": "254879d27549a7262d11a507a1d39e50be89d82263739902f7b0295cfcac1398",
+    "sourcePolygonsSHA256": "be28586513ae6729eddd54ccae60b20f71765bba20fb0181ef0981927980a5a8",
+    "extentNote": "Complete supplied source object retained in place. Camera framing does not clip the object. This is a separate reference from BodyParts3D, HRA and BMFToolkit."
+  },
+  {
+    "id": "open3d-tibial-cartilage",
+    "name": "Tibial articular cartilage \u00b7 proximal end",
+    "sourceName": "Art cart of tibia proximal end.r",
+    "sourceObject": "Art cart of tibia proximal end.r",
+    "sourceOBJName": "Art_cart_of_tibia_proximal_end.r",
+    "sourceNode": 153,
+    "sourceMesh": 150,
+    "group": "cartilage",
+    "side": "right",
+    "reference": "open3d-lower-limb",
+    "kind": "cartilage",
+    "summary": "Source-defined articular cartilage at the upper end of the tibia.",
+    "synonyms": [],
+    "sources": [
+      "open3d-item",
+      "open3d-about",
+      "open3d-download",
+      "joint-anatomy"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.7.0",
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "vertices": 1472,
+    "sourcePolygons": 2936,
+    "triangles": 2936,
+    "sourceFaceSizes": {
+      "3": 2936
+    },
+    "bounds": [
+      [
+        -0.11031296104192734,
+        0.4265168309211731,
+        -0.05875786766409874
+      ],
+      [
+        -0.039281539618968964,
+        0.4351535141468048,
+        -0.011871840804815292
+      ]
+    ],
+    "positionSHA256": "cfebbe813ba6c5eff3829078de841cf94c25b12a26b98928a00b058d4ebce741",
+    "indexSHA256": "70d59ce1e54a52484bac3de7003970a7bed749ff5d137afd880e4afd4c0055c5",
+    "normalSHA256": "35c0254ed282f9d17fe1023989627e3db482a03f1acc1161eb81dfb022a7d960",
+    "sourcePolygonsSHA256": "c435838c862978155b1fd5d802cf30aaacea116dd7ca3a2c0a34227534a67126",
+    "extentNote": "Complete supplied source object retained in place. Camera framing does not clip the object. This is a separate reference from BodyParts3D, HRA and BMFToolkit."
+  },
+  {
+    "id": "open3d-patellar-cartilage",
+    "name": "Patellar articular cartilage",
+    "sourceName": "Art cart of patella.r",
+    "sourceObject": "Art cart of patella.r",
+    "sourceOBJName": "Art_cart_of_patella.r",
+    "sourceNode": 145,
+    "sourceMesh": 142,
+    "group": "cartilage",
+    "side": "right",
+    "reference": "open3d-lower-limb",
+    "kind": "cartilage",
+    "summary": "Source-defined articular cartilage associated with the patella.",
+    "synonyms": [],
+    "sources": [
+      "open3d-item",
+      "open3d-about",
+      "open3d-download",
+      "joint-anatomy"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.7.0",
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "vertices": 400,
+    "sourcePolygons": 796,
+    "triangles": 796,
+    "sourceFaceSizes": {
+      "3": 796
+    },
+    "bounds": [
+      [
+        -0.10506340861320496,
+        0.4258469343185425,
+        -0.00592160876840353
+      ],
+      [
+        -0.06310810893774033,
+        0.4640914797782898,
+        0.007582040503621101
+      ]
+    ],
+    "positionSHA256": "96ba959ec90d632bedf19c642e0885d186fd5372015240ed63d9a088204669d6",
+    "indexSHA256": "f6f07065a6c0c1f0667ef72c6b9bb816ed723c5e23af1e38813f9e95824c7a78",
+    "normalSHA256": "b3c654949be14b5916931a4d5ca0dd1216c4dcc4340cb7a9a1d4d3a3b46abaf2",
+    "sourcePolygonsSHA256": "bce8af77180723dca95800ece5a049c9d8e50fcc5deca5736534c31f67471ff3",
+    "extentNote": "Complete supplied source object retained in place. Camera framing does not clip the object. This is a separate reference from BodyParts3D, HRA and BMFToolkit."
+  }
+]

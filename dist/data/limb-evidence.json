@@ -1,0 +1,107 @@
+{
+  "version": "0.7.0",
+  "accessed": "2026-10-20",
+  "reviewStatus": "draft",
+  "expertReviewer": null,
+  "expertReviewedAt": null,
+  "medicalApproval": false,
+  "browserTested": false,
+  "asset": {
+    "file": "assets/open3d-limb.glb",
+    "sha256": "32d1e5a0314a30f9a2eda73d8b750f50c000b026595403b6c31d96edfe2ace4e",
+    "bytes": 5114880,
+    "objects": 38,
+    "triangles": 199278,
+    "bounds": [
+      [
+        -0.16143850982189178,
+        0.04166281223297119,
+        -0.10924004018306732
+      ],
+      [
+        0.00015376508235931396,
+        1.0645036697387695,
+        0.06216517463326454
+      ]
+    ],
+    "source": "open3d-lower-limb"
+  },
+  "source": "Open3DModel lower limb; provider page labels July 2025; byte-pinned download 20 October 2026",
+  "reference": "Separate right-sided adult teaching reconstruction; no bilateral mirroring or donor registration.",
+  "license": "CC BY-SA 4.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "credit": "Open3D project; Jan Kooloos (RadboudUMC), Eungyeol Lee (LUMC), Evie Vereecke (KU Leuven), Koos-Jaap van Zwieten (Hasselt University), et al.",
+  "inputs": [
+    {
+      "file": "lower-limb-glb.zip",
+      "url": "https://caskanatomy.info/open3dmodelfiles/lower-limb/lower-limb-glb.zip",
+      "sha256": "d989a6f076054ada639f597a0d21764e7e7b165a008f73493b5c803af826d7f0",
+      "bytes": 5980787
+    },
+    {
+      "file": "lower-limb.glb",
+      "sha256": "5ecb1ef4c07a2f6aa17021ee6f6d0bb0587595821467ec8c6a14f24ee1091173",
+      "bytes": 6597544
+    }
+  ],
+  "editableSubset": {
+    "file": "sources/open3d-limb/selected-source.obj",
+    "sha256": "5de9064c0791b57d3b86a79a1e739cab873279859a3735d3fc889e67a9b2f804",
+    "bytes": 8643858,
+    "license": "CC BY-SA 4.0"
+  },
+  "sourceObjectCount": 472,
+  "decoder": "DracoPy 2.2.0 (offline only; no browser dependency)",
+  "counts": {
+    "nerve": 12,
+    "bone": 5,
+    "muscle": 8,
+    "vessel": 4,
+    "ligament": 3,
+    "capsule": 1,
+    "meniscus": 2,
+    "cartilage": 3
+  },
+  "transformations": [
+    "All decoded publisher glTF positions, normals and ordered triangles retained exactly, in glTF metres and source axes. No translation, scale, reflection, remeshing or object displacement.",
+    "Offline DracoPy 2.2.0 decodes the publisher web geometry. The source web export already uses Draco quantization and differs in precision/topology from the higher-resolution OBJ export. No further simplification or compression is applied.",
+    "Decoded source normals retained. Textures, UVs and source materials are omitted in the runtime derivative; plain teaching colours are applied. Source compressed geometry packets are retained without images. No textured GLB or GPL viewer is redistributed.",
+    "Editorial stable IDs and corrected display spelling of one cuteneous label; exact source names remain available."
+  ],
+  "representationNotes": [
+    "Provider describes retopology and anatomical remodelling, including newly modelled limb nerves and vessels. This is an educational reconstruction rather than a raw donor segmentation.",
+    "The provider normally mirrors unilateral source objects for bilateral display. Human Atlas displays only the original right side.",
+    "Upstream anatomical contributors are credited for the source; none has reviewed or approved this app. The item page also retains a to-be-reviewed status."
+  ],
+  "withheld": [
+    "Medial_collatertal_ligament.r and other named capsular/region overlays are withheld; no complete MCL body is asserted.",
+    "Separate anterior/posterior meniscal horn annotations are withheld pending interpretation.",
+    "Other nerves, roots, plexuses, branches, muscles and joint structures in the full source are outside this bounded packet."
+  ],
+  "claimSources": [
+    {
+      "source": "pns",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+      "location": "Nerve plexus discussion; Figure 13.24",
+      "scope": "Brief femoral/saphenous and sciatic/tibial/fibular context. No illustration or passage reproduced."
+    },
+    {
+      "source": "joint-anatomy",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints",
+      "location": "Knee joint; Figure 9.19",
+      "scope": "Brief names/relationships of selected cartilage, menisci, capsule and three ligament bodies; no mechanics simulated."
+    },
+    {
+      "source": "nerve-variation-2025",
+      "url": "https://link.springer.com/article/10.1186/s12891-025-08641-9",
+      "location": "Kegoye et al., 29 April 2025, Methods/Results",
+      "scope": "Primary cadaveric research documents variable nerve exit/branching/termination. No study frequencies or universal branching pattern adopted."
+    }
+  ],
+  "limitations": [
+    "Twelve nerve/segment/branch selections are not twelve whole nerves or a complete nervous system. No innervation territory, nerve fibre, stimulation or conduction simulation.",
+    "Knee ligament bodies include ACL, PCL and fibular collateral ligament. MCL/capsular overlays remain withheld; the joint requirement is not complete.",
+    "Existing BodyParts3D thigh, HRA female knee, BMFToolkit and whole-body references remain separate and unchanged.",
+    "Independent scientific review and supported browser/Mac/iPad acceptance remain open."
+  ]
+}

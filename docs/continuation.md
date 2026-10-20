@@ -8,7 +8,7 @@ audience, or claim medical approval. Explain material choices and uncertainty.
 ## Resume from durable source
 
 This repository is the authoritative checkpoint. The Site is
-`appgprj_6ad6f22ed1848191a7fa4d669f5bd1d1`, currently at research edition 0.6.0.
+`appgprj_6ad6f22ed1848191a7fa4d669f5bd1d1`, currently at research edition 0.7.0.
 Use Sites `get_site` and a fresh write credential, then the supported Sites
 source helper before editing. Never rely on scratch paths from a prior run.
 Read README, CHANGELOG, the phase documents, `dist/data/phase-status.json` and
@@ -26,6 +26,29 @@ Before editing, confirm the current source head and clean working tree. If
 another session owns uncommitted changes, do not overwrite them: leave that run
 undisturbed and report deferred work. Never force-push to resolve concurrent
 changes. Re-read newer checkpoints and reconcile through the supported helper.
+
+## Current nerve/knee checkpoint (0.7.0)
+
+Read `docs/phase-4-limb.md`. `limb.html` contains a separate original-right
+Open3DModel study with 38 selections: 12 nerve/segment/branch entries, five
+bones, eight muscle/head entries, four vessels and nine knee-tissue objects.
+The BodyParts3D source has no lower-limb nerves; no nerve geometry was invented
+or registered onto it. All earlier references remain intact.
+
+The new source includes ACL/PCL/fibular-collateral ligament bodies, femoral/
+tibial/patellar cartilage, two main meniscal objects and a capsule. MCL/capsular
+and meniscal-horn overlays are withheld. This improves the earlier joint asset
+blocker but does not complete joint coverage or waive expert/device acceptance.
+
+The source is the byte-pinned publisher web export under CC BY-SA 4.0. Offline
+DracoPy 2.2.0 decodes the source; runtime GLB has no Draco dependency or textures.
+Every decoded position/normal/ordered triangle is retained. Source compressed
+geometry packets and an editable untextured OBJ are packaged with attribution.
+
+The next earliest runnable Phase 3 task is the roadmap's representative
+bone-to-tissue pathway, using reusable actual tissue evidence and explicit
+scale/specimen transitions. Keep all source references and review gates intact.
+Do not restart missing-nerve research or gated SimTK routes without new evidence.
 
 ## Current vessel checkpoint (0.6.0)
 

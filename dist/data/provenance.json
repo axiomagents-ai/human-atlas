@@ -1,6 +1,6 @@
 {
   "accessed": "2026-10-20",
-  "release": "0.6.0",
+  "release": "0.7.0",
   "upstreamCommit": "b036a91aaf7234f462b1249d4a5f4fb0e982f412",
   "downloads": [
     {
@@ -127,14 +127,16 @@
     "The 0.2.0 pathway and all its explanations remain unapproved research drafts.",
     "Female lower-body detail is a separate BMFToolkit reference. Its constructed symmetry and 29 landmark pins must not be mistaken for independently segmented bilateral donor anatomy or expert-approved teaching labels.",
     "The 0.4.1 knee is a separate regional sample: four bone objects, femoral cartilage, grouped menisci and two attachment patches. Complete ligaments and tibial/patellar cartilage are missing; source surface thickness/watertightness and patch interpretation are not independently accepted. Whole-body coverage is unchanged.",
-    "The 0.6.0 right-thigh study adds 12 selected artery/vein objects beside 14 muscle/head entries and five bones from the same source frame. It has no separate deep-femoral/medial-circumflex artery object, complete vascular tree, lumen, valves, vessel-wall layers or blood-flow simulation. Entire source extents are retained; no nerve or complete joint-ligament coverage is implied."
+    "The 0.6.0 right-thigh study adds 12 selected artery/vein objects beside 14 muscle/head entries and five bones from the same source frame. It has no separate deep-femoral/medial-circumflex artery object, complete vascular tree, lumen, valves, vessel-wall layers or blood-flow simulation. Entire source extents are retained; no nerve or complete joint-ligament coverage is implied.",
+    "Open3DModel right-sided nerves and knee tissues form a separate reference: 38 selected decoded source web objects. No spatial registration or bilateral mirroring; the MCL/capsular overlays remain withheld. Source Draco quantization is inherited. Source contributor review is not Human Atlas approval."
   ],
-  "version": "0.6.0",
+  "version": "0.7.0",
   "pathwayEvidence": "data/pathway-evidence.json",
   "pathwayAssets": "data/pathway-assets.json",
   "lowerBodyEvidence": "data/lower-body-evidence.json",
   "baseAssetRelease": "0.1.0",
   "maleBonesEvidence": "data/male-bones-evidence.json",
   "kneeEvidence": "data/knee-evidence.json",
-  "thighEvidence": "data/thigh-evidence.json"
+  "thighEvidence": "data/thigh-evidence.json",
+  "limbEvidence": "data/limb-evidence.json"
 }

@@ -1,5 +1,5 @@
 {
-  "release": "0.6.0",
+  "release": "0.7.0",
   "asOf": "2026-10-20",
   "acceptedPhases": [],
   "medicalApproval": false,
@@ -49,7 +49,8 @@
         "63-mesh female lower-body reference is symmetrized.",
         "Partial HRA knee has no complete ACL/PCL/MCL/LCL ligament bodies, tibial/patellar cartilage or separate meniscus labels; full joint requirement is not complete.",
         "Finer geometry and independent bone/landmark/joint interpretation and browser/device acceptance remain open.",
-        "The 201 individual male source entries are not a complete adult bone count; documented missing anatomy remains."
+        "The 201 individual male source entries are not a complete adult bone count; documented missing anatomy remains.",
+        "Open3DModel MCL/capsular and meniscal-horn overlays require interpretation; selected source ligament bodies and final joint presentation require independent approval. No motion or mechanics model."
       ],
       "implemented": [
         "201 individual male skeletal entries, including 24 vertebrae, 24 ribs, 27 hand bones and 26 foot bones per side, plus three explicit sternum-part selections.",
@@ -57,7 +58,8 @@
         "Scoped overview-group navigation, stable individual links, search, bookmarks, focus/isolation and source packets.",
         "Original-source payload comparison and main integrity checks passed. Browser and independent scientific acceptance remain open.",
         "Partial source-aligned female left-knee scene: four regional bone objects, femoral cartilage, grouped menisci and two explicitly non-ligament attachment patches; tissue visibility, canonical URLs, selection, bookmarks and camera controls.",
-        "All 8662 selected source positions/normals and 16900 ordered triangles preserved. Independent original-source comparison, 128 route combinations and CPU Three.js visibility/ray-picking checks passed; not browser or medical acceptance."
+        "All 8662 selected source positions/normals and 16900 ordered triangles preserved. Independent original-source comparison, 128 route combinations and CPU Three.js visibility/ray-picking checks passed; not browser or medical acceptance.",
+        "Separate Open3DModel right-knee source objects: ACL/PCL/fibular collateral ligament bodies, continuous knee capsule, two main meniscal objects and femoral/tibial/patellar cartilage. Ambiguous MCL/capsular overlays withheld; no complete-joint acceptance."
       ],
       "acceptance": "Individual bones, defensible landmarks and reviewed selected-joint relationships with intact provenance."
     },
@@ -74,7 +76,8 @@
         "Separate right-thigh muscle study: 14 exact source muscle/head entries and five bones in the existing male source frame.",
         "Group visibility, individual hiding, deeper-view preset, search, selection, isolation, browser-local bookmarks and selection/visibility links.",
         "Twelve additional same-reference vessel objects: five arteries and seven veins, with selected educational continuation/drainage links and explicit source-extent notes.",
-        "Arteries/veins/vessels presets retain bone context. All 31 regional objects preserve source coordinates and ordered triangles; muscle-based framing and full-source fitting remain distinct."
+        "Arteries/veins/vessels presets retain bone context. All 31 regional objects preserve source coordinates and ordered triangles; muscle-based framing and full-source fitting remain distinct.",
+        "Separate original-right Open3DModel study with 12 nerve/segment/branch entries, eight muscle/head entries, five bones and four vessel objects. Source coordinates, decoded normals and triangles retained; no registration to earlier references."
       ]
     },
     {
@@ -135,27 +138,27 @@
   ],
   "lastImplementationMilestone": {
     "phase": 4,
-    "title": "Selected right-thigh arteries and veins in the existing male reference",
+    "title": "Separate right-sided nerve and selected-knee study from Open3DModel",
     "status": "implemented_integrity_checked",
-    "release": "0.6.0",
-    "evidence": "data/thigh-evidence.json",
+    "release": "0.7.0",
+    "evidence": "data/limb-evidence.json",
     "browserTested": false,
     "expertApproved": false
   },
   "nextRunnable": {
-    "phase": 4,
-    "requirement": "Extend this bounded right-thigh study with source-identified major nerves, checking exact source identity and full source extents. Do not infer branches, innervation territories or nerve paths from muscle names. Preserve all earlier scenes.",
+    "phase": 3,
+    "requirement": "Build the roadmap\u2019s representative bone-to-tissue pathway using independently sourced, reusable tissue evidence and explicit representation/scale context. Preserve all existing references; do not imply a continuous scan or fabricate histology.",
     "earlierOpenGates": [
       "Complete female whole-body source coverage and lumbar numbering",
-      "Complete selected-joint ligament geometry remains blocked by source access; partial HRA attachment patches are not ligaments",
+      "Complete selected-joint coverage and interpretation: Open3DModel provides ACL/PCL/FCL bodies, while MCL/capsular overlays remain withheld.",
       "Independent scientific review",
       "Supported browser and Mac/iPad acceptance"
     ]
   },
   "nextUnfinishedRequirement": {
     "phase": 3,
-    "requirement": "Accessible licensed complete ligament bodies in a single source-aligned knee/hip module, followed by scientific and browser/device acceptance.",
-    "status": "asset_access_blocked",
-    "blocker": "HRA supplies attachment patches rather than ligament bodies. Open Knee(s) normal download requires unavailable SimTK login; Kneeview currently offers bones, not complete soft-tissue geometry."
+    "requirement": "Interpret Open3DModel capsule/MCL and meniscal-horn overlays; independently approve selected joint geometry and content. The earlier source-access blocker is improved by three accessible ligament bodies, not a complete accepted joint.",
+    "status": "scientific_review_required",
+    "blocker": "MCL/capsular overlay interpretation, complete promised joint coverage and final expert/browser/device acceptance remain open."
   }
 }
