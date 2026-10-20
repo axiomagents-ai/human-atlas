@@ -1,5 +1,5 @@
 {
-  "release": "0.1.0",
+  "release": "0.2.0",
   "state": "private-research-prototype",
   "medical_approval": false,
   "reviewer_appointments": [],
@@ -9,26 +9,119 @@
     "minor": "Presentation or wording issue without a materially misleading anatomical implication."
   },
   "gates": [
-    {"id":"G01","name":"Male mesh and label verification","owner_role":"Anatomist","reviewer":null,"state":"open","evidence_needed":"Independent review of the final browser render, source IDs, laterality and grouped structures."},
-    {"id":"G02","name":"Female skeletal coverage","owner_role":"Anatomist and medical 3D artist","reviewer":null,"state":"open","evidence_needed":"Viable lawful source or commissioned geometry for missing skull, thorax and limb regions. Existing source-specific lumbar numbering resolved."},
-    {"id":"G03","name":"Content packets","owner_role":"Scientific editor and anatomy reviewer","reviewer":null,"state":"open","evidence_needed":"Verify each draft against its section-level reference; add claim-level corroboration and named sign-off."},
-    {"id":"G04","name":"Eye pilot","owner_role":"Eye anatomist / histologist","reviewer":null,"state":"open","evidence_needed":"Check final eye orientation, geometry, clipping explanation and structure mapping; then select a licensed tissue specimen with scale and preparation metadata."},
-    {"id":"G05","name":"Visual fidelity after optimization","owner_role":"Medical illustrator / anatomist","reviewer":null,"state":"open","evidence_needed":"Compare simplified models to source geometry and learning objectives; inspect optimization.json."},
-    {"id":"G06","name":"Mac and iPad acceptance","owner_role":"Engineering and product owner","reviewer":null,"state":"open","evidence_needed":"Safari and touch checks, WebGL context recovery, labels, keyboard route, cold overview <=5s at agreed 25 Mbps and >=30 fps on named baseline iPad. These are targets, not results."},
-    {"id":"G07","name":"Production operations","owner_role":"Engineering","reviewer":null,"state":"open","evidence_needed":"Device/browser end-to-end journeys, accessibility review, actual rollback rehearsal, corrections workflow and immutable approved content release."}
+    {
+      "id": "G01",
+      "name": "Male mesh and label verification",
+      "owner_role": "Anatomist",
+      "reviewer": null,
+      "state": "open",
+      "evidence_needed": "Independent review of the final browser render, source IDs, laterality and grouped structures."
+    },
+    {
+      "id": "G02",
+      "name": "Female skeletal coverage",
+      "owner_role": "Anatomist and medical 3D artist",
+      "reviewer": null,
+      "state": "open",
+      "evidence_needed": "Viable lawful source or commissioned geometry for missing skull, thorax and limb regions. Existing source-specific lumbar numbering resolved."
+    },
+    {
+      "id": "G03",
+      "name": "Content packets",
+      "owner_role": "Scientific editor and anatomy reviewer",
+      "reviewer": null,
+      "state": "open",
+      "evidence_needed": "Verify each draft against its section-level reference; add claim-level corroboration and named sign-off."
+    },
+    {
+      "id": "G04",
+      "name": "Eye pilot",
+      "owner_role": "Eye anatomist / histologist",
+      "reviewer": null,
+      "state": "open",
+      "evidence_needed": "Independent review of eye orientation and cutaway; retinal layer order; cell compartments and the 2025 accessory inner segment; microscopy viewport, scale bars and specimen descriptions. Candidate figures are now packaged, but no approval is recorded."
+    },
+    {
+      "id": "G05",
+      "name": "Visual fidelity after optimization",
+      "owner_role": "Medical illustrator / anatomist",
+      "reviewer": null,
+      "state": "open",
+      "evidence_needed": "Compare simplified models to source geometry and learning objectives; inspect optimization.json."
+    },
+    {
+      "id": "G06",
+      "name": "Mac and iPad acceptance",
+      "owner_role": "Engineering and product owner",
+      "reviewer": null,
+      "state": "open",
+      "evidence_needed": "Safari and touch checks, WebGL context recovery, labels, keyboard route, cold overview <=5s at agreed 25 Mbps and >=30 fps on named baseline iPad. These are targets, not results."
+    },
+    {
+      "id": "G07",
+      "name": "Production operations",
+      "owner_role": "Engineering",
+      "reviewer": null,
+      "state": "open",
+      "evidence_needed": "Device/browser end-to-end journeys, accessibility review, actual rollback rehearsal, corrections workflow and immutable approved content release."
+    },
+    {
+      "id": "G08",
+      "name": "Molecular pilot and cross-scale interpretation",
+      "owner_role": "Structural biologist / ophthalmic scientist",
+      "reviewer": null,
+      "state": "open",
+      "evidence_needed": "Review 6CMO construct and chain labels, Gi versus native transducin distinction, missing retinal ligand and residues, resolution explanation and final Mol* rendering. Verify the separate-specimen transitions are clear to learners."
+    }
   ],
   "asset_gaps": [
-    {"id":"A01","severity":"major","description":"Female overview has only 11 of the 50 candidate entries, including skin. It is not a complete female skeleton.","owner_role":"Medical 3D artist / anatomist","state":"open"},
-    {"id":"A02","severity":"major","description":"Female source includes six labelled lumbar vertebra objects; source variation and numbering require review.","owner_role":"Anatomist","state":"open"},
-    {"id":"A03","severity":"minor","description":"Four foot sesamoid meshes in the IS-A catalogue are absent from the downloaded mesh archive. They are excluded and not counted as available individual structures.","owner_role":"Asset curator","state":"open"},
-    {"id":"A04","severity":"major","description":"Retinal histology, a defined photoreceptor type, cellular organelles and a molecular structure have not been selected or reviewed.","owner_role":"Histology / cell / structural biology reviewers","state":"open"},
-    {"id":"A05","severity":"major","description":"Overview meshes are simplified reconstructions. Fine skeletal landmarks and universal reference-body claims are outside version 0.1.0.","owner_role":"Anatomist","state":"open"}
+    {
+      "id": "A01",
+      "severity": "major",
+      "description": "Female overview has only 11 of the 50 candidate entries, including skin. It is not a complete female skeleton.",
+      "owner_role": "Medical 3D artist / anatomist",
+      "state": "open"
+    },
+    {
+      "id": "A02",
+      "severity": "major",
+      "description": "Female source includes six labelled lumbar vertebra objects; source variation and numbering require review.",
+      "owner_role": "Anatomist",
+      "state": "open"
+    },
+    {
+      "id": "A03",
+      "severity": "minor",
+      "description": "Four foot sesamoid meshes in the IS-A catalogue are absent from the downloaded mesh archive. They are excluded and not counted as available individual structures.",
+      "owner_role": "Asset curator",
+      "state": "open"
+    },
+    {
+      "id": "A04",
+      "severity": "major",
+      "description": "Pilot sources have been selected: adult human retinal confocal image, human rod TEM, a rod schematic and PDB 6CMO. Independent review remains open. Whole-slide histology, full cellular reconstructions and organelle-level 3D scenes remain missing.",
+      "owner_role": "Histology / cell / structural biology reviewers",
+      "state": "open"
+    },
+    {
+      "id": "A05",
+      "severity": "major",
+      "description": "Overview meshes are simplified reconstructions. Fine skeletal landmarks and universal reference-body claims are outside the current overview.",
+      "owner_role": "Anatomist",
+      "state": "open"
+    }
   ],
   "next_actions": [
     "Review the current prototype on the actual Mac and iPad and log reproducible UI defects.",
     "Secure qualified anatomy and histology review capacity; no engagement has been made.",
     "Resolve female body coverage and source-specific lumbar numbering before declaring Phase 0 complete.",
     "Complete independent verification of the 50 content packets and final geometry.",
-    "Select a rights-cleared human retinal section, then a defined photoreceptor and molecular reference for the pilot."
-  ]
+    "Obtain independent review of the assembled pathway and test it in Safari on the actual Mac and iPad before expanding the teaching scope."
+  ],
+  "verification": {
+    "automated": "Data, assets, GLB and mmCIF integrity; claims/source references; route normalization and selection mappings.",
+    "visual": "CPU render inspection of the two SVG schematics; original research figures visually inspected. This is not a browser render test.",
+    "browser": "Not performed: supported browser QA capability unavailable in this environment. No alternative browser-control path was used.",
+    "scientific": "No independent expert sign-off."
+  }
 }

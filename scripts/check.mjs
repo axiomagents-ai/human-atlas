@@ -5,6 +5,8 @@ import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
 import { parseView, encodeView, matchesQuery, canPublish } from '../dist/state.js';
+import { layers, rodParts, stages, parsePath, encodePath, normalisePath } from '../dist/pathway-data.js';
+import { retinaSVG, rodSVG } from '../dist/pathway-visuals.js';
 
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const dist=path.join(root,'dist');
@@ -78,18 +80,64 @@ for(const asset of assets){
 assert(provenance.downloads.every(d=>d.sha256?.length===64&&d.bytes>0&&d.url.startsWith('https://')));
 assert(provenance.upstreamCommit.length===40);
 
-for(const f of ['app.js','state.js','viewer.js'])execFileSync(process.execPath,['--check',path.join(dist,f)]);
+// The new pathway uses separate source records and must not silently inherit approval.
+const pathwayAssets=readJSON('data/pathway-assets.json');
+const evidence=readJSON('data/pathway-evidence.json');
+for(const record of [...layers,...rodParts]){
+ assert.equal(record.reviewStatus,'draft');assert.equal(record.expertReviewer,null);assert(!canPublish(record));
+ record.sources.forEach(id=>assert(sourceIds.has(id),'Claim reference resolves: '+id));
+ if(record.next)assert(stages.some(s=>s.id===record.next));
+}
+assert.deepEqual(layers.map(l=>l.id),['rpe','segments','elm','onl','opl','inl','ipl','gcl','nfl','ilm'],'The teaching map runs from the RPE side toward vitreous');
+for(let i=1;i<layers.length;i++)assert.equal(layers[i].y,layers[i-1].y+layers[i-1].h,'Layer bands are contiguous and ordered');
+for(const stage of stages)for(const mode of ['map','microscopy','study','model']){
+ const value=normalisePath({stage:stage.id,mode,part:stage.id==='rod'?'mitochondria':'onl'});
+ assert.deepEqual(parsePath(encodePath(value)),value,'Deep links preserve valid selections and representations');
+}
+assert.deepEqual(parsePath('#path=vision&stage=unknown&mode=bad&part=%3Cscript%3E'),{stage:'retina',part:'segments',mode:'map'});
+assert.equal(parsePath('#path=vision&stage=rod&part=onl').part,'outer-segment','A tissue label cannot become a cell compartment by accident');
+for(const [records,svg] of [[layers,retinaSVG()],[rodParts,rodSVG()]]){
+ const targets=[...svg.matchAll(/data-part="([^"]+)"/g)].map(m=>m[1]);
+ assert.deepEqual(new Set(targets),new Set(records.map(r=>r.id)),'Every clickable drawing part has one content record');
+ assert.equal(targets.length,new Set(targets).size);
+}
+for(const asset of pathwayAssets){
+ const bytes=fs.readFileSync(path.join(dist,asset.file));
+ assert.equal(bytes.length,asset.bytes);assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'),asset.sha256);
+ assert(asset.bytes<25*1024*1024);assert(asset.license&&asset.credit&&asset.originalUnchanged);
+ assert(sourceIds.has(asset.source));
+}
+// Validate the actual scientific payload, including author/label chain correspondence.
+const cif=fs.readFileSync(path.join(dist,'assets/pathway/6cmo.cif'),'utf8');
+const atomFields=[...cif.matchAll(/^_atom_site\.(\S+)\s*$/gm)].map(m=>m[1]);
+const atoms=cif.split('\n').filter(l=>/^(ATOM|HETATM)\s/.test(l)).map(l=>l.trim().split(/\s+/));
+const col=name=>atomFields.indexOf(name);
+assert(atomFields.length>15);assert.equal(atoms.length,evidence.molecule.modelledAtoms);
+atoms.forEach(row=>{
+ assert.equal(row.length,atomFields.length);
+ for(const field of ['Cartn_x','Cartn_y','Cartn_z'])assert(Number.isFinite(Number(row[col(field)])));
+});
+const residues=new Set(atoms.filter(a=>a[col('group_PDB')]==='ATOM').map(a=>a[col('label_asym_id')]+':'+a[col('label_seq_id')]));
+assert.equal(residues.size,evidence.molecule.modelledPolymerResidues);
+for(const c of evidence.molecule.chains){
+ const rows=atoms.filter(a=>a[col('label_asym_id')]===c.label);
+ assert(rows.length>0);assert(rows.every(a=>a[col('auth_asym_id')]===c.author));
+}
+assert(!atoms.some(a=>['RET','RAL'].includes(a[col('label_comp_id')])),'Never imply this entry contains modelled retinal');
+assert.equal(evidence.expertReviewer,null);assert.equal(evidence.reviewStatus,'draft');
+assert.equal(evidence.molecule.depositedPolymerResidues-evidence.molecule.modelledPolymerResidues,evidence.molecule.missingPolymerResidues);
+for(const f of ['app.js','state.js','viewer.js','pathway-data.js','pathway-visuals.js','pathway.js','molecule.js'])execFileSync(process.execPath,['--check',path.join(dist,f)]);
 const html=fs.readFileSync(path.join(dist,'index.html'),'utf8');
 const htmlIds=[...html.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);
 assert.equal(new Set(htmlIds).size,htmlIds.length,'HTML IDs are unique');
 const routes=new Set();
-for(const file of ['index.html','app.js']){
+for(const file of ['index.html','app.js','pathway.js','molecule.html']){
  const content=fs.readFileSync(path.join(dist,file),'utf8');
  for(const m of content.matchAll(/(?:src|href)="([^"$]+)"/g)){
   const p=m[1];if(!/^(https?:|#|data:)/.test(p))routes.add(p);
  }
 }
 for(const route of routes)assert(fs.existsSync(path.join(dist,route)),'Local route exists: '+route);
-const report={status:'passed',checks:['59 unique structure and eye IDs','50 male / 11 female entries','No unreviewed content passes release predicate','No female knee fragments mapped as complete long bones','Source and review references resolve','Search aliases and invalid/deep-link handling','GLB hashes, finite bounds and all triangle indices','One skeletal mesh per candidate selection','All local asset links and JavaScript syntax'],objectCounts,anatomyBytes:assets.reduce((n,a)=>n+a.bytes,0),limitations:['Not a browser interaction test','Not a medical approval','Not a Mac/iPad performance benchmark']};
+const report={status:'passed',checks:['59 unique structure and eye IDs','50 male / 11 female entries','No unreviewed content passes release predicate','No female knee fragments mapped as complete long bones','Source and review references resolve','Search aliases and invalid/deep-link handling','GLB hashes, finite bounds and all triangle indices','One skeletal mesh per candidate selection','All local asset links and JavaScript syntax','17 sourced pathway records and matching SVG selection targets','Retinal layer order and pathway route validation','Unmodified microscopy and molecular asset checksums','6CMO atom count, finite coordinates, chain mapping, modelled residue count and absence of retinal'],objectCounts,anatomyBytes:assets.reduce((n,a)=>n+a.bytes,0),pathwayBytes:pathwayAssets.reduce((n,a)=>n+a.bytes,0),limitations:['Not a browser interaction test','Not a medical approval','Not a Mac/iPad performance benchmark']};
 fs.mkdirSync(path.join(root,'tmp'),{recursive:true});fs.writeFileSync(path.join(root,'tmp/check-report.json'),JSON.stringify(report,null,2)+'\n');
 console.log(JSON.stringify(report,null,2));

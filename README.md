@@ -1,4 +1,4 @@
-# Human Atlas — private research prototype 0.1.0
+# Human Atlas — private research prototype 0.2.0
 
 The first implementation of the 20 October 2026 production roadmap. The user's goal is a university-quality visual atlas, from whole body to molecular structures. This version starts the source audit and engineering foundation. It is **not a medically approved atlas or a completed Phase 1**.
 
@@ -9,12 +9,16 @@ The first implementation of the 20 October 2026 production roadmap. The user's g
 - Rotation, zoom, camera reset, mesh selection, focus/isolate, name/synonym search, grouped keyboard list, sources, browser-local bookmarks and stable view links.
 - An isolated left-eye sample with 9 source components and an explicitly illustrative clipping control.
 - A coverage register, versioned provenance, checksums, optimization record and open review gates.
+- A linked eye → retinal tissue → rod cell → rhodopsin research-complex pathway, including 10 selectable retinal layers and 7 rod compartments.
+- Original human confocal and electron microscopy figures, with preserved scale bars, attribution, species and specimen context.
+- A rod schematic incorporating the accessory inner segment described by Lewis et al. (2025); the proposed mechanical-support role is explicitly distinguished from observation.
+- A lazy-loaded Mol* Viewer for original PDB 6CMO coordinates. The engineered, mixed-species construct, Gi versus transducin distinction, missing retinal ligand and unmodelled residues are stated.
 
 ## Architecture
 
-Buildless, modular JavaScript with vendored Three.js r180. No AI or external CDN is needed at runtime. A shared structure ID model drives the list, selection, bookmarks and links. Review metadata is separate from availability. Production educational publication requires a named expert, timestamp and approved state. This prototype is hosted privately for project inspection.
+Buildless, modular JavaScript with vendored Three.js r180 and Mol* Viewer 5.7.0. No AI or external CDN is needed for the packaged views at runtime. A shared structure ID model drives the anatomy list, selection, bookmarks and links. The pathway uses independently validated stage/part/representation links and loads microscopy and molecular assets only when needed. Review metadata is separate from availability. Production educational publication requires a named expert, timestamp and approved state. This prototype is hosted privately for project inspection.
 
-The current JSON records can move into the roadmap's relational content store without changing stable IDs. Distinct views for microscopy and molecular coordinates remain future modules. No invented intracellular or virus scene is present.
+The current JSON records can move into the roadmap's relational content store without changing stable IDs. The pathway deliberately connects distinct representations and specimens. The editable SVG maps are teaching schematics, not measured cell reconstructions. No generated microscopy, filled-in molecular coordinates or virus scene is present.
 
 ## Reproduce
 
@@ -28,9 +32,11 @@ node scripts/check.mjs
 
 Asset preparation requires Python, numpy, trimesh and fast-simplification. Reference projections use matplotlib, Pillow and shapely. The generated site itself has no install or build step. Serve `dist/` through a static HTTP server or the supported Sites preview workflow.
 
+The Phase 2 packet is already packaged in `dist/`. To reproduce it, see `docs/phase-2-pilot.md`; run `prepare-pathway.py` after `prepare-assets.py` so its source records are retained. Diagram audit renders use CairoSVG as development tooling; the website itself renders SVG natively.
+
 ## Scientific and operational status
 
-See `dist/data/review-register.json`, `dist/data/provenance.json` and `docs/phase-0.md`. No medical reviewer has been engaged or has approved these derivatives. The upstream review record must not be treated as approval of this application. Mac/iPad performance and browser interaction have not yet been tested. Bookmarks are local and are not a backed-up progress database.
+See `dist/data/review-register.json`, `dist/data/provenance.json`, `dist/data/pathway-evidence.json`, `docs/phase-0.md` and `docs/phase-2-pilot.md`. No medical reviewer has been engaged or has approved these derivatives. The upstream review record must not be treated as approval of this application. Mac/iPad performance and browser interaction have not yet been tested. The supported browser QA capability was unavailable; checks were limited to source/data/coordinate integrity and static diagram inspection. Bookmarks are local and are not a backed-up progress database.
 
 ## Source acknowledgements
 
@@ -39,3 +45,9 @@ BodyParts3D, © The Database Center for Life Science licensed under CC Attributi
 HRA / HuBMAP CCF 3D Reference Object Library (2022), Kristen Browne, Heidi Schlehlein, Bruce W. Herr II, Ellen Quardokus, Andreas Bueckle and Katy Börner. CC BY 4.0. Female united source DOI: https://doi.org/10.48539/HBM245.CNSG.248. Source metadata is included in `dist/sources/`. Geometry selection, simplification, material and normal changes are recorded per asset.
 
 Three.js r180 is MIT-licensed; see `dist/vendor/LICENSE`. Linked reference texts support factual checking; their illustrations and passages are not reproduced.
+
+Cowan et al. (2020), *Cell Types of the Human Retina and Its Organoids at Single-Cell Resolution*, Cell, DOI https://doi.org/10.1016/j.cell.2020.08.013. Original Figure 1 is included, © The Authors, CC BY 4.0. The viewport frames the adult-retina portion of panel H while preserving the labels and 25 µm scale bar. The full figure is available from its caption; other panels primarily concern organoids.
+
+Lewis et al. (2025), *Unique ultrastructural organization of human rod photoreceptors*, Communications Biology 8, 63, DOI https://doi.org/10.1038/s42003-025-07473-6. Figures 1 and 2 are included unchanged, © The Authors, CC BY 4.0. Viewport framing of the human panels is identified in the UI; mouse comparison panels are never described as human. The app's original schematic is a simplified interpretation requiring independent review.
+
+PDB 6CMO coordinates: Kang et al. (2018), DOI https://doi.org/10.2210/pdb6CMO/pdb; primary study https://doi.org/10.1038/s41586-018-0215-y. Coordinate data are CC0 1.0. Mol* contributors, MIT, see `dist/vendor/molstar/LICENSE`. Figure licence: https://creativecommons.org/licenses/by/4.0/. Full checksums and transformations are in `dist/data/pathway-assets.json`.

@@ -1,7 +1,7 @@
 [
   {
     "id": "skull",
-    "title": "OpenStax \u00b7 The skull",
+    "title": "OpenStax · The skull",
     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
     "section": "Bones of the brain case; bones of the face",
     "use": "Factual cross-reference; no source images or passages reproduced",
@@ -9,7 +9,7 @@
   },
   {
     "id": "spine",
-    "title": "OpenStax \u00b7 The vertebral column",
+    "title": "OpenStax · The vertebral column",
     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
     "section": "Cervical, thoracic and lumbar vertebrae; sacrum",
     "use": "Factual cross-reference; no source images or passages reproduced",
@@ -17,7 +17,7 @@
   },
   {
     "id": "thorax",
-    "title": "OpenStax \u00b7 The thoracic cage",
+    "title": "OpenStax · The thoracic cage",
     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
     "section": "Sternum; ribs",
     "use": "Factual cross-reference; no source images or passages reproduced",
@@ -25,7 +25,7 @@
   },
   {
     "id": "shoulder",
-    "title": "OpenStax \u00b7 The pectoral girdle",
+    "title": "OpenStax · The pectoral girdle",
     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle",
     "section": "Clavicle; scapula",
     "use": "Factual cross-reference; no source images or passages reproduced",
@@ -33,7 +33,7 @@
   },
   {
     "id": "arm",
-    "title": "OpenStax \u00b7 Bones of the upper limb",
+    "title": "OpenStax · Bones of the upper limb",
     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "section": "Humerus; radius and ulna; bones of the hand",
     "use": "Factual cross-reference; no source images or passages reproduced",
@@ -41,7 +41,7 @@
   },
   {
     "id": "pelvis",
-    "title": "OpenStax \u00b7 The pelvic girdle and pelvis",
+    "title": "OpenStax · The pelvic girdle and pelvis",
     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-3-the-pelvic-girdle-and-pelvis",
     "section": "Hip bone",
     "use": "Factual cross-reference; no source images or passages reproduced",
@@ -49,7 +49,7 @@
   },
   {
     "id": "leg",
-    "title": "OpenStax \u00b7 Bones of the lower limb",
+    "title": "OpenStax · Bones of the lower limb",
     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "section": "Femur; patella; tibia; fibula; bones of the foot",
     "use": "Factual cross-reference; no source images or passages reproduced",
@@ -57,7 +57,7 @@
   },
   {
     "id": "bodyparts3d",
-    "title": "BodyParts3D 4.0 \u00b7 DBCLS",
+    "title": "BodyParts3D 4.0 · DBCLS",
     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
     "section": "Official licence, updated 27 February 2025",
     "license": "CC BY 4.0",
@@ -66,7 +66,7 @@
   },
   {
     "id": "hra",
-    "title": "Human Reference Atlas \u00b7 3D reference library",
+    "title": "Human Reference Atlas · 3D reference library",
     "url": "https://humanatlas.io/3d-reference-library",
     "section": "Female united model, release v1.3; 15 December 2022",
     "license": "CC BY 4.0",
@@ -75,10 +75,98 @@
   },
   {
     "id": "nei",
-    "title": "National Eye Institute \u00b7 How the eyes work",
+    "title": "National Eye Institute · How the eyes work",
     "url": "https://www.nei.nih.gov/eye-health-information/healthy-vision/how-eyes-work",
     "section": "Retina, photoreceptors and visual signals",
     "use": "Eye pilot pathway evidence",
+    "accessed": "2026-10-20"
+  },
+  {
+    "id": "webvision",
+    "title": "Webvision · University of Utah",
+    "url": "https://webvision.med.utah.edu/book/part-i-foundations/simple-anatomy-of-the-retina/85/",
+    "section": "Helga Kolb · Simple anatomy of the retina",
+    "use": "Layer order and cell relationships; factual reference only. No Webvision artwork reproduced.",
+    "license": null,
+    "accessed": "2026-10-20"
+  },
+  {
+    "id": "cowan2020",
+    "title": "Cowan et al. · Human retina and organoids",
+    "url": "https://doi.org/10.1016/j.cell.2020.08.013",
+    "section": "Cell (2020) · Figure 1H and Figure 6",
+    "use": "Adult donor retina is distinguished from organoid material. Original Figure 1 reproduced with attribution.",
+    "license": "CC BY 4.0",
+    "accessed": "2026-10-20"
+  },
+  {
+    "id": "lewis2025",
+    "title": "Lewis et al. · Human rod ultrastructure",
+    "url": "https://doi.org/10.1038/s42003-025-07473-6",
+    "section": "Communications Biology (2025) · Figures 1–2; Methods",
+    "use": "Human accessory inner segment, mitochondria and microtubules; original figures reproduced with attribution.",
+    "license": "CC BY 4.0",
+    "accessed": "2026-10-20"
+  },
+  {
+    "id": "uniprot-rho",
+    "title": "UniProtKB · Human rhodopsin P08100",
+    "url": "https://www.uniprot.org/uniprotkb/P08100/entry",
+    "section": "Reviewed entry · Function and subcellular location",
+    "use": "Cross-checks rhodopsin in rod outer-segment disc membranes and native transducin signalling.",
+    "license": null,
+    "accessed": "2026-10-20"
+  },
+  {
+    "id": "pdb6cmo",
+    "title": "RCSB PDB · 6CMO",
+    "url": "https://www.rcsb.org/structure/6CMO",
+    "section": "Entry revision 2.2 · 28 May 2025",
+    "use": "Experimental coordinates, chain identities, species, resolution and missing residues.",
+    "license": "Coordinates: CC0 1.0",
+    "accessed": "2026-10-20"
+  },
+  {
+    "id": "kang2018",
+    "title": "Kang et al. · Rhodopsin–Gi structure",
+    "url": "https://doi.org/10.1038/s41586-018-0215-y",
+    "section": "Nature (2018) · Cryo-EM study",
+    "use": "Primary study for the engineered rhodopsin–Gi research complex.",
+    "license": null,
+    "accessed": "2026-10-20"
+  },
+  {
+    "id": "wwpdb-license",
+    "title": "wwPDB · Data usage policy",
+    "url": "https://www.wwpdb.org/about/usage-policies",
+    "section": "PDB archive data",
+    "use": "Confirms CC0 dedication for coordinate data; original authors credited.",
+    "license": "CC0 1.0",
+    "accessed": "2026-10-20"
+  },
+  {
+    "id": "molstar",
+    "title": "Mol* Viewer",
+    "url": "https://molstar.org/docs/v5/plugin/instance/",
+    "section": "Viewer integration · vendored version 5.7.0",
+    "use": "Molecular visualisation of locally packaged mmCIF coordinates.",
+    "license": "MIT",
+    "accessed": "2026-10-20"
+  },
+  {
+    "id": "nhgri-mito",
+    "title": "NHGRI · Mitochondria",
+    "url": "https://www.genome.gov/genetics-glossary/Mitochondria",
+    "section": "Genetics glossary · definition",
+    "use": "Cross-checks the organelle explanation; no artwork reproduced.",
+    "accessed": "2026-10-20"
+  },
+  {
+    "id": "nhgri-nucleus",
+    "title": "NHGRI · Nucleus",
+    "url": "https://www.genome.gov/genetics-glossary/Nucleus",
+    "section": "Genetics glossary · definition",
+    "use": "Cross-checks the organelle explanation; no artwork reproduced.",
     "accessed": "2026-10-20"
   }
 ]

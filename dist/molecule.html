@@ -1,0 +1,7 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>6CMO · Human Atlas molecular viewer</title><link rel="stylesheet" href="vendor/molstar/molstar.css"><link rel="stylesheet" href="molecule.css"></head><body>
+<div class="molecule-toolbar" aria-label="Molecular camera controls"><button id="rho-focus" disabled>Find rhodopsin construct</button><button id="molecule-reset" disabled>Show whole complex</button><span id="molecule-status" role="status">Loading experimental coordinates…</span></div>
+<div id="molstar" role="region" aria-label="Interactive PDB 6CMO structure. Drag to rotate, scroll or pinch to zoom. Select a residue for its identity."></div>
+<div id="molecule-error" hidden role="alert"><h2>The molecular view could not load.</h2><p>The coordinate file and its scientific context remain available below.</p><button id="molecule-retry">Retry viewer</button><a href="assets/pathway/6cmo.cif" download>Download original mmCIF</a><a href="https://www.rcsb.org/3d-view/6CMO" target="_blank" rel="noopener noreferrer">Open RCSB’s viewer ↗</a></div>
+<script src="vendor/molstar/molstar.js"></script><script src="molecule.js"></script>
+</body></html>

@@ -1,0 +1,121 @@
+{
+  "version": "0.2.0",
+  "accessed": "2026-10-20",
+  "reviewStatus": "draft",
+  "expertReviewer": null,
+  "expertReviewedAt": null,
+  "microscopy": [
+    {
+      "source": "cowan2020",
+      "panel": "Figure 1H, adult retina (left)",
+      "modality": "Confocal fluorescence microscopy",
+      "markers": {
+        "green": "Bassoon antibody, synaptic marker",
+        "white": "Hoechst, nuclear label"
+      },
+      "scaleBar": "25 µm, preserved in image",
+      "specimen": "Adult human donor retina. Exact donor and retinal location of this displayed panel are not identified in its caption. Do not infer donor identity or align it to the HRA eye.",
+      "limitation": "Web figure resolution, not a whole-slide dataset. Digital magnification does not reveal new biological detail."
+    },
+    {
+      "source": "lewis2025",
+      "panel": "Figure 1b (longitudinal), 1c (tangential)",
+      "modality": "Transmission electron microscopy",
+      "scaleBars": {
+        "b": "1 µm",
+        "c": "5 µm"
+      },
+      "specimen": "Human mid-peripheral retina. Study TEM material came from two donors, aged 61 (male) and 73 (female), without recorded ocular pathology; panel-to-donor identity is not specified.",
+      "preparation": "Chemically fixed post-mortem tissue, resin embedding and heavy-metal contrast; 70 nm TEM sections. See original Methods for the complete protocol.",
+      "interpretation": "Yellow arrows and pseudocolours were added by the original authors. A proposed mechanical-support role for the accessory inner segment is a hypothesis, not a demonstrated function."
+    }
+  ],
+  "molecule": {
+    "accession": "6CMO",
+    "method": "Single-particle cryo-EM",
+    "resolutionAngstrom": 4.5,
+    "revision": "2.2",
+    "revisionDate": "2025-05-28",
+    "modelledAtoms": 11834,
+    "modelledPolymerResidues": 1516,
+    "depositedPolymerResidues": 1684,
+    "missingPolymerResidues": 168,
+    "chainNaming": "UI names use author chain IDs. mmCIF label chain IDs are recorded separately.",
+    "chains": [
+      {
+        "label": "A",
+        "author": "R",
+        "name": "Rhodopsin–cytochrome b562 chimera",
+        "organisms": [
+          "Homo sapiens",
+          "Escherichia coli"
+        ]
+      },
+      {
+        "label": "B",
+        "author": "A",
+        "name": "Gi alpha-1",
+        "organisms": [
+          "Homo sapiens"
+        ]
+      },
+      {
+        "label": "C",
+        "author": "B",
+        "name": "G protein beta-1",
+        "organisms": [
+          "Rattus norvegicus"
+        ]
+      },
+      {
+        "label": "D",
+        "author": "G",
+        "name": "G protein gamma-2",
+        "organisms": [
+          "Bos taurus"
+        ]
+      },
+      {
+        "label": "E",
+        "author": "L",
+        "name": "Fab light chain",
+        "organisms": [
+          "synthetic construct"
+        ]
+      },
+      {
+        "label": "F",
+        "author": "H",
+        "name": "Fab heavy chain",
+        "organisms": [
+          "synthetic construct"
+        ]
+      }
+    ],
+    "limits": [
+      "The complex uses Gi, not a native rod rhodopsin–transducin assembly.",
+      "The deposited coordinates do not model retinal; the app must not display an invented retinal ligand.",
+      "Cartoon colours are a viewing convention. Coordinates are an experimental model, not a photograph or an animation of activation.",
+      "Overall resolution is not a claim of uniform accuracy at every atom. Missing residues remain missing."
+    ]
+  },
+  "sourceEvidence": [
+    {
+      "file": "cowan2020.xml",
+      "sha256": "c1795146c88346bedaa7b768289729ef930d1cf7c3f1354b018bf73aebf0416b",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7505495/fullTextXML"
+    },
+    {
+      "file": "rod2025.xml",
+      "sha256": "d4a29fc35b83e5028581513a60770d8015fa935026cdc66a825de799c9c9b361",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11739419/fullTextXML"
+    },
+    {
+      "file": "uniprot-P08100.json",
+      "sha256": "c65a3c1e67cc986bb8a65be39101f80c1f2d0b3afb535076bf4b5258a06dd047",
+      "url": "https://rest.uniprot.org/uniprotkb/P08100.json"
+    }
+  ],
+  "transitionRule": "These are separate source views at related scales. They are not co-registered observations from one person, one specimen or one continuous scan.",
+  "schematics": "Original editable SVG teaching maps in pathway-visuals.js. Shapes, colours, cell numbers and layer thicknesses are illustrative, not measured. The rod diagram includes an accessory inner segment informed by Lewis et al. (2025). All derived labels and diagrams await independent review."
+}

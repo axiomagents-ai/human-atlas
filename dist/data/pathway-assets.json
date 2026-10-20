@@ -1,0 +1,86 @@
+[
+  {
+    "file": "assets/pathway/cowan-2020-figure1.jpg",
+    "source": "cowan2020",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7505495/supplementaryFiles",
+    "license": "CC BY 4.0",
+    "credit": "Cowan et al. (2020), Cell 182, 1623–1640.e34, Figure 1. © The Authors.",
+    "use": "Original JPEG from the Europe PMC supplementaryFiles archive. The app can frame panel H, adult retina only; the entire unmodified figure is also accessible. Labels and the 25 µm scale bar are retained. Other panels primarily describe organoids.",
+    "bytes": 602100,
+    "sha256": "a02c99040cab2f403f96a17992189225118b77c95642f78a9c2023d909777a20",
+    "originalUnchanged": true,
+    "accessed": "2026-10-20"
+  },
+  {
+    "file": "assets/pathway/lewis-2025-figure1.png",
+    "source": "lewis2025",
+    "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs42003-025-07473-6/MediaObjects/42003_2025_7473_Fig1_HTML.png",
+    "license": "CC BY 4.0",
+    "credit": "Lewis et al. (2025), Communications Biology 8, 63, Figure 1. © The Authors.",
+    "use": "Original PNG. Viewport framing can show human panels b or c; complete figure also accessible. Panel a is mouse and must not be described as human. Original pseudocolour, arrows and scale bars are retained.",
+    "bytes": 2278263,
+    "sha256": "9595ab3612a2a7847211c2c3339a237275308b02dafa296439882b1c5561d7c6",
+    "originalUnchanged": true,
+    "accessed": "2026-10-20"
+  },
+  {
+    "file": "assets/pathway/lewis-2025-figure2.png",
+    "source": "lewis2025",
+    "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs42003-025-07473-6/MediaObjects/42003_2025_7473_Fig2_HTML.png",
+    "license": "CC BY 4.0",
+    "credit": "Lewis et al. (2025), Communications Biology 8, 63, Figure 2. © The Authors.",
+    "use": "Complete, unchanged figure. Panel a is TEM; b is immunofluorescence; c is an author schematic, comparing mouse and human.",
+    "bytes": 3579827,
+    "sha256": "fa6c29090dfaae074f7a3d7cc0767b45b39d18eeeb62b270a1e779805f56e045",
+    "originalUnchanged": true,
+    "accessed": "2026-10-20"
+  },
+  {
+    "file": "assets/pathway/6cmo.cif",
+    "source": "pdb6cmo",
+    "url": "https://files.rcsb.org/download/6CMO.cif",
+    "license": "CC0 1.0",
+    "credit": "Kang et al. (2018). PDB 6CMO; DOI 10.2210/pdb6CMO/pdb. Primary paper DOI 10.1038/s41586-018-0215-y.",
+    "use": "Original mmCIF, entry revision 2.2, 2025-05-28. Full deposited model loaded. Six protein chains and a glycan; engineered mixed-species research complex. No retinal ligand is modelled. No missing atoms or residues are filled in.",
+    "bytes": 1258562,
+    "sha256": "0bc7458f77c9f74725b69cf51cc5d83f700d1701e307dd52ea034079987f6af0",
+    "originalUnchanged": true,
+    "accessed": "2026-10-20"
+  },
+  {
+    "file": "vendor/molstar/molstar.js",
+    "source": "molstar",
+    "url": "https://cdn.jsdelivr.net/npm/molstar@5.7.0/build/viewer/molstar.js",
+    "license": "MIT",
+    "credit": "Mol* contributors",
+    "use": "Vendored Mol* Viewer 5.7.0. Loaded only in the molecular stage.",
+    "bytes": 4825091,
+    "sha256": "aa6ffbbcf6f544755d3703144f8f30c5cf2183216a2162e5fd6349f03d2c57d9",
+    "originalUnchanged": true,
+    "accessed": "2026-10-20"
+  },
+  {
+    "file": "vendor/molstar/molstar.css",
+    "source": "molstar",
+    "url": "https://cdn.jsdelivr.net/npm/molstar@5.7.0/build/viewer/molstar.css",
+    "license": "MIT",
+    "credit": "Mol* contributors",
+    "use": "Vendored Mol* Viewer 5.7.0. Loaded only in the molecular stage.",
+    "bytes": 72737,
+    "sha256": "9269edea08fd43848229b971d8102df163858a76417c6823d987b8e25df127f9",
+    "originalUnchanged": true,
+    "accessed": "2026-10-20"
+  },
+  {
+    "file": "vendor/molstar/LICENSE",
+    "source": "molstar",
+    "url": "https://cdn.jsdelivr.net/npm/molstar@5.7.0/LICENSE",
+    "license": "MIT",
+    "credit": "Mol* contributors",
+    "use": "Vendored Mol* Viewer 5.7.0. Loaded only in the molecular stage.",
+    "bytes": 1108,
+    "sha256": "eabd1831ed605a29cf9d7e60221c019c1bc026add81e3c0686ce5f24b3d4d500",
+    "originalUnchanged": true,
+    "accessed": "2026-10-20"
+  }
+]
