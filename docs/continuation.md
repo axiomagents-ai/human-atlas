@@ -8,7 +8,7 @@ audience, or claim medical approval. Explain material choices and uncertainty.
 ## Resume from durable source
 
 This repository is the authoritative checkpoint. The Site is
-`appgprj_6ad6f22ed1848191a7fa4d669f5bd1d1`, currently at research edition 0.5.0.
+`appgprj_6ad6f22ed1848191a7fa4d669f5bd1d1`, currently at research edition 0.6.0.
 Use Sites `get_site` and a fresh write credential, then the supported Sites
 source helper before editing. Never rely on scratch paths from a prior run.
 Read README, CHANGELOG, the phase documents, `dist/data/phase-status.json` and
@@ -27,6 +27,22 @@ another session owns uncommitted changes, do not overwrite them: leave that run
 undisturbed and report deferred work. Never force-push to resolve concurrent
 changes. Re-read newer checkpoints and reconcile through the supported helper.
 
+## Current vessel checkpoint (0.6.0)
+
+Read `docs/phase-4-vessels.md`. The existing `thigh.html` now supplies 31
+selections: 14 muscle/head entries, five bones and 12 selected vessels (five
+arteries, seven veins). Original full source extents are retained; the great
+saphenous object extends below thigh framing. Vessels/Arteries/Veins presets,
+sourced semantic route links and explicit missing-branch coverage are included.
+
+All 80,468 positions and 144,750 ordered triangles match the pinned IS-A
+archive. The prior 19 payloads remain identical; CPU route/visibility/picking
+and regional/full framing checks pass. No scientific/browser/device approval.
+The next independently runnable bounded Phase 4 task is major nerve geometry
+from this same source reference. Check exact names/classes/whole extents; do
+not infer nerves or innervation from muscle names, or fabricate branches.
+Keep previous whole-body, bone, eye, knee and thigh-vessel modules intact.
+
 ## Right-thigh milestone and reconciled checkpoint (0.5.0)
 
 This release adds the separate `thigh.html` regional page; read
@@ -44,9 +60,8 @@ publish an older whole-site snapshot over a newer deployment.
 
 Complete ligament assets, female coverage, expert approval and device acceptance
 remain open. Do not repeat inaccessible SimTK/Denver downloads without new
-authorized access. The next independent
-Phase 4 task is selected same-reference vessel coverage in the thigh, with exact
-source mappings, extents and appropriate biological context.
+authorized access. The vessel task described in this historical checkpoint is implemented in 0.6.0.
+Use the current checkpoint above and the persisted nextRunnable record.
 
 ## Earlier completed engineering milestone
 

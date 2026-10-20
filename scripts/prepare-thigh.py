@@ -12,7 +12,7 @@ import numpy as np
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'dist'
 SRC = Path(sys.argv[1])
-VERSION = '0.5.0'
+VERSION = '0.6.0'
 sha = lambda b: hashlib.sha256(b).hexdigest()
 write = lambda p, x: p.write_text(json.dumps(x, indent=2) + '\n')
 archive_path = SRC / 'isa_BP3D_4.0_obj_99.zip'
@@ -49,7 +49,37 @@ bone_records = json.loads((OUT / 'data/male-bones.json').read_text())
 for cid in ['FMA16586','FMA24474','FMA24486','FMA24477','FMA24480']:
     r = next(r for r in bone_records if r['sourceConcept'] == cid)
     definitions.append((cid, r['sourceName'], 'bone', 'Skeletal context from the same BodyParts3D reference. The complete supplied bone geometry is retained.', r['overviewId']))
-assert len(definitions) == 19
+# Selected regional vessels and adjacent proximal/distal context. Exact source
+# objects are retained whole, even where their extents exceed the thigh.
+vessel_definitions = [
+    ('FMA18806','right external iliac artery','artery','Proximal continuation into the femoral artery.','external iliac artery'),
+    ('FMA70249','right femoral artery','artery','Main arterial route through the thigh; continues as the popliteal artery.','femoral artery'),
+    ('FMA20801','right lateral circumflex femoral artery','artery','A selected branch supplying the lateral thigh.','lateral circumflex femoral artery LCFA'),
+    ('FMA21422','descending branch of right lateral circumflex femoral artery','artery','A source-defined branch of the lateral circumflex femoral artery.','descending lateral circumflex branch'),
+    ('FMA77380','right popliteal artery','artery','Arterial continuation behind the knee.','popliteal artery'),
+    ('FMA18885','right external iliac vein','vein','Receives blood returning through the femoral vein.','external iliac vein'),
+    ('FMA21188','right femoral vein','vein','Deep venous route through the thigh.','femoral vein'),
+    ('FMA51042','right deep femoral vein','vein','Drains deeper thigh tissues into the femoral vein.','deep femoral vein profunda femoris vein'),
+    ('FMA44920','right lateral circumflex femoral vein','vein','Source-named venous object around the proximal femur.','lateral circumflex femoral vein'),
+    ('FMA44918','right medial circumflex femoral vein','vein','Source-named venous object around the proximal femur.','medial circumflex femoral vein'),
+    ('FMA21379','right great saphenous vein','vein','Superficial venous route along the medial lower limb into the femoral vein.','great saphenous vein long saphenous GSV'),
+    ('FMA44328','right popliteal vein','vein','Deep vein behind the knee, continuing into the femoral vein.','popliteal vein'),
+]
+definitions.extend(vessel_definitions)
+assert len(definitions) == 31
+# These are textbook relationships for navigation, not a measured watertight
+# vascular graph or evidence that source surfaces meet at a precise ostium.
+route_links = {
+    'FMA18806':[('FMA70249','Continues as','continues_as')],
+    'FMA70249':[('FMA77380','Continues as','continues_as')],
+    'FMA20801':[('FMA21422','Selected branch','has_branch')],
+    'FMA21422':[('FMA20801','Branch of','branch_of')],
+    'FMA44328':[('FMA21188','Returns through','drains_to')],
+    'FMA21188':[('FMA18885','Continues as','continues_as')],
+    'FMA51042':[('FMA21188','Drains into','drains_to')],
+    'FMA21379':[('FMA21188','Drains into','drains_to')],
+}
+
 retained = OUT / 'sources/bp3d-thigh'
 retained.mkdir(exist_ok=True)
 records, geometry, used = [], [], set()
@@ -62,7 +92,7 @@ for cid, expected_name, group, summary, synonyms in definitions:
     used.add(fid)
     # This ontology treats the classic quadriceps components as zones of the
     # quadriceps organ and the biceps heads as parts, not as muscle organs.
-    source_class = 'FMA5018' if group == 'bone' else 'FMA85453' if cid in ['FMA45888','FMA45891'] else 'FMA22429' if cid in ['FMA38928','FMA38930','FMA38932','FMA38934'] else 'FMA5022'
+    source_class = 'FMA50720' if group == 'artery' else 'FMA50723' if group == 'vein' else 'FMA5018' if group == 'bone' else 'FMA85453' if cid in ['FMA45888','FMA45891'] else 'FMA22429' if cid in ['FMA38928','FMA38930','FMA38932','FMA38934'] else 'FMA5022'
     assert fid in isa[source_class], ('Exact anatomical class membership', cid, source_class)
     raw = archive.read(paths[fid])
     assert '# File ID : ' + fid in raw.decode()
@@ -82,9 +112,9 @@ for cid, expected_name, group, summary, synonyms in definitions:
     record = {'id':'thigh-'+cid.lower(), 'name':expected_name[0].upper()+expected_name[1:],
         'sourceName':expected_name,'sourceConcept':cid,'sourceMeshes':[fid],
         'sourceSHA256':sha(raw),'group':group,'side':'right','sourceClass':source_class,'sourceClassName':names[source_class],
-        'kind':'bone' if group=='bone' else 'muscle head' if cid in ['FMA45888','FMA45891'] else 'muscle',
+        'kind':group if group in ['artery','vein'] else 'bone' if group=='bone' else 'muscle head' if cid in ['FMA45888','FMA45891'] else 'muscle',
         'summary':summary,'synonyms':synonyms.split(),
-        'sources':['bodyparts3d','bp3d-construction'] + ([] if group=='bone' else ['thigh-text'] if group!='posterior' else ['hamstring-anatomy']),
+        'sources':['bodyparts3d','bp3d-construction'] + (['vessel-pathways','vascular-variation','vascular-variation-2025'] if group in ['artery','vein'] else [] if group=='bone' else ['thigh-text'] if group!='posterior' else ['hamstring-anatomy']),
         'reviewStatus':'draft','expertReviewer':None,'expertReviewedAt':None,'contentVersion':VERSION,
         'representation':'source-derived anatomical reconstruction','vertices':len(p),'triangles':len(f),
         'bounds':[p.min(axis=0).tolist(),p.max(axis=0).tolist()],
@@ -96,6 +126,16 @@ for cid, expected_name, group, summary, synonyms in definitions:
         assert record['indexSHA256'] == original['indexSHA256']
         record['overviewId'] = original['overviewId']
         record['boneId'] = original['id']
+    if group in ['artery','vein']:
+        record['extentNote'] = ('Complete supplied source object; Fit all includes its entire extent. The thigh framing is a camera view and does not cut geometry.')
+        if cid == 'FMA21379':
+            record['extentNote'] = 'The complete supplied great saphenous object extends below the thigh. Use Fit all to inspect its full source extent; no clipping or artificial join is applied.'
+        elif cid in ['FMA18806','FMA18885']:
+            record['extentNote'] = 'Proximal pelvic context; the complete source object is retained above the thigh.'
+        elif cid in ['FMA77380','FMA44328']:
+            record['extentNote'] = 'Distal context behind the knee; the complete source object is retained.'
+        record['routeLinks'] = [{'target':'thigh-'+target.lower(),'label':label,'relationship':rel,'sources':['bodyparts3d'] if cid in ['FMA20801','FMA21422'] else ['vessel-pathways']} for target,label,rel in route_links.get(cid,[])]
+        record['representationNote'] = 'Surface reconstruction with teaching colours. No lumen, valves, vessel-wall layers or blood flow are resolved.'
     records.append(record)
     geometry.append((record,p,f))
 
@@ -136,19 +176,37 @@ evidence={'version':VERSION,'accessed':'2026-10-20','reviewStatus':'draft','expe
     'inputs':[{'file':archive_path.name,'url':'https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/'+archive_path.name,'sha256':archive_hash,'bytes':archive_path.stat().st_size},
         {'file':'sources/bp3d-detail/isa_element_parts.txt','sha256':sha(metadata.read_bytes())}],
     'counts':dict(Counter(r['group'] for r in records)),
-    'identity':'Exact IS-A singleton concept/name/file mappings. The source classifies four quadriceps components as zones of quadriceps (FMA22429), two biceps heads as heads of muscle organ (FMA85453), other selected muscles as muscle organs (FMA5022), and context bones as bone organs (FMA5018). These classes are independently checked. Biceps heads remain parts of one named muscle.',
+    'identity':'Exact IS-A singleton concept/name/file mappings. The source classifies four quadriceps components as zones of quadriceps (FMA22429), two biceps heads as heads of muscle organ (FMA85453), other selected muscles as muscle organs (FMA5022), and context bones as bone organs (FMA5018). These classes are independently checked. Biceps heads remain parts of one named muscle. Added vessel objects require exact artery (FMA50720) or vein (FMA50723) membership; classification does not imply branching.',
     'transformations':['(x,y,z) millimetres becomes (x,z,-y)/1000 metres, identical to the existing male skeleton.',
         'All source vertices and ordered triangles retained. Float32 coordinates and recalculated shading normals.',
         'New IDs, GLB packaging and editorial group colours. Display recentres the whole scene only.',
-        'No added tendon boundaries, fascicles, attachment points, displacement, remeshing, rescaling between objects or motion.'],
-    'crossReference':'All five bone payloads are byte-identical to their existing individual-skeleton counterparts after coordinate conversion.',
+        'No added tendon boundaries, fascicles, attachment points, vessel joins, displacement, remeshing, rescaling between objects or motion.'],
+    'crossReference':'All nineteen earlier muscle/head and bone payloads retain their original source positions and triangle order. All five bone payloads are byte-identical to their existing individual-skeleton counterparts after coordinate conversion.',
     'sourceContext':'The primary construction paper describes an MRI-based model supplemented and edited with anatomical references. This is not a raw scan or a universal normal body.',
-    'claimSources':[{'source':'thigh-text','url':'https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs','location':'Thigh muscles that move the femur, tibia and fibula; Figures 11.30–11.31','scope':'Concise anterior and medial muscle actions; quadriceps depth. No textbook images or passages reproduced.'},
+    'vesselCoverage':{
+        'includedConcepts':[r[0] for r in vessel_definitions],
+        'arteries':5,'veins':7,
+        'scope':'Selected right-thigh routes with external iliac and popliteal context; whole source objects are retained. This is not a complete vascular tree.',
+        'missingSelections':['Deep femoral (profunda femoris) artery has no separately named object in the retained IS-A element table.',
+            'Medial circumflex femoral artery has no separately named object in the retained IS-A element table.',
+            'Other branches, perforating arteries, small veins, capillary beds and vessel-wall layers are outside this selection.'],
+        'naming':'Femoral vein is a deep vein. No superficial femoral vein label is introduced. The femoral artery source object is not subdivided into common/superficial/deep segments.',
+        'sourceTreeCaution':'IS-A membership is a classification, not a branching map. No arterial parent is inferred merely from ontology containment.',
+        'connectivity':'Route links express sourced educational relationships, not measured watertight joins. No missing trunk or branch is fabricated.',
+        'variation':'Branch origins and courses vary. This source reconstruction is one reference, not universal anatomy or evidence of any particular variation.',
+        'colours':'Red arteries and blue veins are teaching colours, not literal vessel or blood colours.',
+        'preservedPriorEntries':19
+    },
+    'claimSources':[
+        {'source':'vascular-variation-2025','url':'https://link.springer.com/article/10.1007/s00276-025-03702-z','location':'Published 15 September 2025; Methods/Results: 60 lower limbs from 30 adult donors','scope':'Primary evidence of variable deep-femoral/circumflex arterial origins. No population-wide percentages or validation of this geometry is claimed.'},
+        {'source':'vessel-pathways','url':'https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways','location':'Arteries Serving the Lower Limbs, Table 20.10; Veins of the Lower Limbs, Table 20.16; Figures 20.33–20.34 and 20.41–20.42','scope':'Concise arterial/venous route summaries and selected continuation/drainage links. No illustration or verbatim passage reproduced.'},
+        {'source':'vascular-variation','url':'https://pubmed.ncbi.nlm.nih.gov/39005044/','location':'2024 original cadaveric study; abstract, 32 femoral triangles from 16 cadavers','scope':'Branch origins and branching patterns vary. Does not validate BodyParts3D geometry or establish population-wide frequencies.'},
+{'source':'thigh-text','url':'https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs','location':'Thigh muscles that move the femur, tibia and fibula; Figures 11.30–11.31','scope':'Concise anterior and medial muscle actions; quadriceps depth. No textbook images or passages reproduced.'},
         {'source':'hamstring-anatomy','url':'https://pmc.ncbi.nlm.nih.gov/articles/PMC7126262/','location':'Introduction: gross anatomy and joint crossings','scope':'Posterior muscles and the long-head/short-head joint-crossing distinction.'},
         {'source':'bp3d-construction','url':'https://pmc.ncbi.nlm.nih.gov/articles/PMC2686534/','location':'Construction process of BodyParts3D','scope':'MRI foundation and additional modelling.'}],
     'limitations':['Fourteen selectable muscle/head entries are a bounded lesson, not all muscles of the thigh or a muscle count.',
         'Anterior, medial and posterior filters are editorial teaching groups, not measured fascial boundaries. Pectineus classification varies by convention.',
-        'No complete fascia, separable tendon components, neurovascular tree, skin, joint soft tissues, fibre architecture or muscle mechanics are included.',
+        'Twelve selected vessel objects do not form a complete vascular tree. Nerves, fascia, separate tendon components, skin, joint soft tissues and muscle mechanics remain outside this packet.',
         'Upstream source reduction limits shape detail. Source-defined surfaces do not establish attachment footprints or muscle-tendon boundaries.',
         'Whole-body female coverage and complete knee ligament geometry remain open. No cross-reference registration is implied.',
         'Independent scientific review and browser/Safari/iPad acceptance remain open.'],

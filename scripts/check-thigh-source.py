@@ -65,9 +65,9 @@ for record in records:
     assert len(indices) == record['triangles'] * 12
     total_vertices += record['vertices']
     total_triangles += record['triangles']
-assert len(records) == 19
+assert len(records) == 31
 assert total_triangles == evidence['asset']['triangles']
-report = {'status': 'passed', 'release': '0.5.0', 'checkedOn': '2026-10-20',
+report = {'status': 'passed', 'release': '0.6.0', 'checkedOn': '2026-10-20',
     'assetSHA256': hashlib.sha256(payload).hexdigest(),
     'sourceArchiveSHA256': hashlib.sha256(archive_path.read_bytes()).hexdigest(),
     'entries': len(records), 'verticesCompared': total_vertices,

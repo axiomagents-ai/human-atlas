@@ -1,6 +1,6 @@
-export const GROUPS = ['anterior','medial','posterior','bone'];
-export const LABELS = {anterior:'Anterior muscles',medial:'Medial & proximal muscles',posterior:'Posterior muscles',bone:'Bone context'};
-export const COLOURS = {anterior:0xa95143,medial:0xac7454,posterior:0x8d4e63,bone:0xd8c7a7};
+export const GROUPS = ['anterior','medial','posterior','bone','artery','vein'];
+export const LABELS = {anterior:'Anterior muscles',medial:'Medial & proximal muscles',posterior:'Posterior muscles',bone:'Bone context',artery:'Selected arteries',vein:'Selected veins'};
+export const COLOURS = {anterior:0xa95143,medial:0xac7454,posterior:0x8d4e63,bone:0xd8c7a7,artery:0xb54b43,vein:0x496ea6};
 export function normaliseThigh(input, records) {
   const values = Array.isArray(input.groups) ? input.groups : GROUPS;
   const record = records.find(r=>r.id===input.selected);
@@ -33,7 +33,7 @@ export function hideRecord(state, id, records) {
   return normaliseThigh({...state,selected:state.selected===id?null:state.selected,hidden:[...state.hidden,id]},records);
 }
 export function preset(name, records) {
-  const groups=name==='all'?GROUPS:name==='bones'?['bone']:name==='medial'?['medial','bone']:name==='posterior'?['posterior','bone']:['anterior','bone'];
+  const groups=name==='vessels'?['bone','artery','vein']:name==='arteries'?['bone','artery']:name==='veins'?['bone','vein']:name==='all'?GROUPS:name==='bones'?['bone']:name==='medial'?['medial','bone']:name==='posterior'?['posterior','bone']:['anterior','bone'];
   const hidden=name==='deep'?['thigh-fma38928','thigh-fma22354']:[];
   return normaliseThigh({groups,hidden,selected:null},records);
 }

@@ -1,4 +1,4 @@
-# Human Atlas — private research prototype 0.5.0
+# Human Atlas — private research prototype 0.6.0
 
 The first implementation of the 20 October 2026 production roadmap. The user's goal is a university-quality visual atlas, from whole body to molecular structures. This version starts the source audit and engineering foundation. It is **not a medically approved atlas or a completed Phase 1**.
 
@@ -169,3 +169,20 @@ See `docs/phase-4-thigh.md`, `data/thigh-evidence.json` and the source/CPU check
 Every source vertex and triangle is retained. All five bone payloads must match
 the existing detailed skeleton. Expert and browser/device acceptance remain open.
 The completed 0.4.1 partial-knee checkpoint is also retained. No phase is accepted.
+
+
+## Selected right-thigh vessels (0.6.0)
+
+Open **Male right thigh · muscles, vessels & bones**. The same regional scene
+now contains 31 selections: the retained 14 muscle/head entries and five bones,
+plus five artery objects and seven vein objects. Vessels, Arteries and Veins
+presets hide muscles and retain bone context. Named route links connect selected
+continuations, drainage routes and one source-defined branch. The vascular tree
+is partial; full original objects extend beyond thigh framing where supplied.
+
+See `docs/phase-4-vessels.md`. All 80,468 positions and 144,750 ordered triangles
+match the pinned original archive. Prior 19 regional payloads and earlier scenes
+are retained. CPU checks cover 2,048 canonical routes, 1,984 mesh visibility
+cases, 62 actual triangle/hidden picking cases and separate regional/full
+framing. These are not browser, WebGL, scientific or real-device acceptance.
+The next runnable bounded module is source-identified right-thigh major nerves.

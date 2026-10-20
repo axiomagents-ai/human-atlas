@@ -38,7 +38,7 @@ export class ThighViewer extends AtlasViewer {
   frameRegion(all=false) {
     if(!this.meshes?.length)return;
     const box=new THREE.Box3();
-    this.meshes.filter(m=>all||m.userData.tissue_group!=='bone').forEach(m=>box.expandByObject(m));
+    this.meshes.filter(m=>all||['anterior','medial','posterior'].includes(m.userData.tissue_group)).forEach(m=>box.expandByObject(m));
     this.fitBox(box,new THREE.Vector3(0,0,1),1.2);
   }
   reset() { this.isolated=false;this.applySelection();this.frameRegion();this.reportOrientation(); }

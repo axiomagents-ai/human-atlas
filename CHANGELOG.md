@@ -1,3 +1,22 @@
+# Change log
+
+## 0.6.0 — 20 October 2026
+
+- Added 12 exact BodyParts3D source vessel objects to the same right-thigh frame:
+  five arteries and seven veins, including external iliac and popliteal context.
+  Retained the prior 14 muscle/head entries, five bones and all earlier scenes.
+- Added artery/vein/vessel visibility presets, selected educational route links,
+  whole-source extent notes, explicit missing-branch coverage and teaching-colour
+  labels. No synthetic vascular joins, lumen, valves or flow simulation.
+- Grounded route notes in OpenStax §20.5 and variation context in original
+  2024/2025 cadaveric research. Source review does not approve this app.
+- Compared all 80,468 regional positions and 144,750 triangles with the original
+  pinned archive. Retained every prior regional payload; tested 2,048 routes,
+  1,984 CPU mesh-visibility cases, 62 actual triangle/hidden-picking cases and
+  muscle-based versus full-source framing. Updated source/review/phase records.
+- Independent scientific review, complete female/joint coverage and supported
+  browser/Mac/iPad acceptance remain open. No phase is formally accepted.
+
 ## 0.5.0 — 20 October 2026
 
 - Added a separate source-derived right-thigh muscle study with 14 muscle/head
@@ -9,7 +28,6 @@
 - Earlier phase gates stay open. The separate uncommitted partial-knee workstream
   was left untouched. Its completed 0.4.1 checkpoint was then merged and retained.
 
-# Change log
 
 ## 0.4.1 — 20 October 2026
 

@@ -1,5 +1,5 @@
 {
-  "release": "0.5.0",
+  "release": "0.6.0",
   "asOf": "2026-10-20",
   "acceptedPhases": [],
   "medicalApproval": false,
@@ -72,7 +72,9 @@
       "acceptance": "Source-derived selected systems with grounded labels, relationships and appropriate layer controls.",
       "implemented": [
         "Separate right-thigh muscle study: 14 exact source muscle/head entries and five bones in the existing male source frame.",
-        "Group visibility, individual hiding, deeper-view preset, search, selection, isolation, browser-local bookmarks and selection/visibility links."
+        "Group visibility, individual hiding, deeper-view preset, search, selection, isolation, browser-local bookmarks and selection/visibility links.",
+        "Twelve additional same-reference vessel objects: five arteries and seven veins, with selected educational continuation/drainage links and explicit source-extent notes.",
+        "Arteries/veins/vessels presets retain bone context. All 31 regional objects preserve source coordinates and ordered triangles; muscle-based framing and full-source fitting remain distinct."
       ]
     },
     {
@@ -133,16 +135,16 @@
   ],
   "lastImplementationMilestone": {
     "phase": 4,
-    "title": "Source-identified right-thigh muscle study",
+    "title": "Selected right-thigh arteries and veins in the existing male reference",
     "status": "implemented_integrity_checked",
-    "release": "0.5.0",
+    "release": "0.6.0",
     "evidence": "data/thigh-evidence.json",
     "browserTested": false,
     "expertApproved": false
   },
   "nextRunnable": {
     "phase": 4,
-    "requirement": "Extend the selected right-thigh regional study with source-identified major vessel geometry and explicit branch/extent coverage. Preserve the completed partial-knee module and all earlier scenes.",
+    "requirement": "Extend this bounded right-thigh study with source-identified major nerves, checking exact source identity and full source extents. Do not infer branches, innervation territories or nerve paths from muscle names. Preserve all earlier scenes.",
     "earlierOpenGates": [
       "Complete female whole-body source coverage and lumbar numbering",
       "Complete selected-joint ligament geometry remains blocked by source access; partial HRA attachment patches are not ligaments",

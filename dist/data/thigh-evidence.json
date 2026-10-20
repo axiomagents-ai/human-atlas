@@ -1,25 +1,25 @@
 {
-  "version": "0.5.0",
+  "version": "0.6.0",
   "accessed": "2026-10-20",
   "reviewStatus": "draft",
   "expertReviewer": null,
   "expertReviewedAt": null,
   "asset": {
     "file": "assets/male-thigh.glb",
-    "sha256": "09184d5c6f874eed16eabd71537f622cdc9972bd02a392eb7ff2d17fd0a52f4e",
-    "bytes": 1685948,
-    "triangles": 61986,
-    "objects": 19,
+    "sha256": "60ff39049cc01db6e75cd347570b4298f424e8ab5739c3b40b3affd1ec345773",
+    "bytes": 3692828,
+    "triangles": 144750,
+    "objects": 31,
     "bounds": [
       [
         -0.15963199734687805,
-        -0.025279900059103966,
+        -0.026385299861431122,
         0.0011187799973413348
       ],
       [
         -0.002790299942716956,
         0.9578689932823181,
-        0.15246599912643433
+        0.15473699569702148
       ]
     ],
     "source": "bodyparts3d-4.0-isa"
@@ -45,18 +45,68 @@
     "anterior": 5,
     "medial": 5,
     "posterior": 4,
-    "bone": 5
+    "bone": 5,
+    "artery": 5,
+    "vein": 7
   },
-  "identity": "Exact IS-A singleton concept/name/file mappings. The source classifies four quadriceps components as zones of quadriceps (FMA22429), two biceps heads as heads of muscle organ (FMA85453), other selected muscles as muscle organs (FMA5022), and context bones as bone organs (FMA5018). These classes are independently checked. Biceps heads remain parts of one named muscle.",
+  "identity": "Exact IS-A singleton concept/name/file mappings. The source classifies four quadriceps components as zones of quadriceps (FMA22429), two biceps heads as heads of muscle organ (FMA85453), other selected muscles as muscle organs (FMA5022), and context bones as bone organs (FMA5018). These classes are independently checked. Biceps heads remain parts of one named muscle. Added vessel objects require exact artery (FMA50720) or vein (FMA50723) membership; classification does not imply branching.",
   "transformations": [
     "(x,y,z) millimetres becomes (x,z,-y)/1000 metres, identical to the existing male skeleton.",
     "All source vertices and ordered triangles retained. Float32 coordinates and recalculated shading normals.",
     "New IDs, GLB packaging and editorial group colours. Display recentres the whole scene only.",
-    "No added tendon boundaries, fascicles, attachment points, displacement, remeshing, rescaling between objects or motion."
+    "No added tendon boundaries, fascicles, attachment points, vessel joins, displacement, remeshing, rescaling between objects or motion."
   ],
-  "crossReference": "All five bone payloads are byte-identical to their existing individual-skeleton counterparts after coordinate conversion.",
+  "crossReference": "All nineteen earlier muscle/head and bone payloads retain their original source positions and triangle order. All five bone payloads are byte-identical to their existing individual-skeleton counterparts after coordinate conversion.",
   "sourceContext": "The primary construction paper describes an MRI-based model supplemented and edited with anatomical references. This is not a raw scan or a universal normal body.",
+  "vesselCoverage": {
+    "includedConcepts": [
+      "FMA18806",
+      "FMA70249",
+      "FMA20801",
+      "FMA21422",
+      "FMA77380",
+      "FMA18885",
+      "FMA21188",
+      "FMA51042",
+      "FMA44920",
+      "FMA44918",
+      "FMA21379",
+      "FMA44328"
+    ],
+    "arteries": 5,
+    "veins": 7,
+    "scope": "Selected right-thigh routes with external iliac and popliteal context; whole source objects are retained. This is not a complete vascular tree.",
+    "missingSelections": [
+      "Deep femoral (profunda femoris) artery has no separately named object in the retained IS-A element table.",
+      "Medial circumflex femoral artery has no separately named object in the retained IS-A element table.",
+      "Other branches, perforating arteries, small veins, capillary beds and vessel-wall layers are outside this selection."
+    ],
+    "naming": "Femoral vein is a deep vein. No superficial femoral vein label is introduced. The femoral artery source object is not subdivided into common/superficial/deep segments.",
+    "sourceTreeCaution": "IS-A membership is a classification, not a branching map. No arterial parent is inferred merely from ontology containment.",
+    "connectivity": "Route links express sourced educational relationships, not measured watertight joins. No missing trunk or branch is fabricated.",
+    "variation": "Branch origins and courses vary. This source reconstruction is one reference, not universal anatomy or evidence of any particular variation.",
+    "colours": "Red arteries and blue veins are teaching colours, not literal vessel or blood colours.",
+    "preservedPriorEntries": 19
+  },
   "claimSources": [
+    {
+      "source": "vascular-variation-2025",
+      "url": "https://link.springer.com/article/10.1007/s00276-025-03702-z",
+      "location": "Published 15 September 2025; Methods/Results: 60 lower limbs from 30 adult donors",
+      "scope": "Primary evidence of variable deep-femoral/circumflex arterial origins. No population-wide percentages or validation of this geometry is claimed."
+    },
+    {
+      "source": "vessel-pathways",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+      "location": "Arteries Serving the Lower Limbs, Table 20.10; Veins of the Lower Limbs, Table 20.16; Figures 20.33\u201320.34 and 20.41\u201320.42",
+      "scope": "Concise arterial/venous route summaries and selected continuation/drainage links. No illustration or verbatim passage reproduced."
+    },
+    {
+      "source": "vascular-variation",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39005044/",
+      "location": "2024 original cadaveric study; abstract, 32 femoral triangles from 16 cadavers",
+      "scope": "Branch origins and branching patterns vary. Does not validate BodyParts3D geometry or establish population-wide frequencies."
+    },
     {
       "source": "thigh-text",
       "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs",
@@ -79,7 +129,7 @@
   "limitations": [
     "Fourteen selectable muscle/head entries are a bounded lesson, not all muscles of the thigh or a muscle count.",
     "Anterior, medial and posterior filters are editorial teaching groups, not measured fascial boundaries. Pectineus classification varies by convention.",
-    "No complete fascia, separable tendon components, neurovascular tree, skin, joint soft tissues, fibre architecture or muscle mechanics are included.",
+    "Twelve selected vessel objects do not form a complete vascular tree. Nerves, fascia, separate tendon components, skin, joint soft tissues and muscle mechanics remain outside this packet.",
     "Upstream source reduction limits shape detail. Source-defined surfaces do not establish attachment footprints or muscle-tendon boundaries.",
     "Whole-body female coverage and complete knee ligament geometry remain open. No cross-reference registration is implied.",
     "Independent scientific review and browser/Safari/iPad acceptance remain open."

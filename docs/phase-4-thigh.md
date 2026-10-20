@@ -124,3 +124,11 @@ These are not browser, device, performance or independent medical acceptance.
 
 The final merged checks include the 0.4.1 knee source comparison and CPU viewer
 checks. No concurrent uncommitted files were edited.
+
+
+## Later checkpoint: 0.6.0
+
+The same scene now includes 12 selected vessel objects, exact source geometry
+and artery/vein presets. See `phase-4-vessels.md`. The original 14 muscle/head
+entries and five bones retain identical payloads, identity and placement.
+This does not accept any earlier phase or add complete neurovascular coverage.

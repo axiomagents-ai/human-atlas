@@ -26,7 +26,7 @@ for node in j['nodes']:
 
 fig, axes = plt.subplots(1, 4, figsize=(14, 8), facecolor='#f4f3ec')
 specs = [
-    ('Selected right-thigh region', lambda r: True, (0, 1), 2),
+    ('Selected right-thigh muscles', lambda r: r['group'] not in ['artery','vein'], (0, 1), 2),
     ('Deep anterior · RF and sartorius hidden', lambda r: r['group'] in ['anterior','bone'] and r['sourceConcept'] not in ['FMA38928','FMA22354'], (0, 1), 2),
     ('Medial / proximal teaching group', lambda r: r['group'] in ['medial','bone'], (0, 1), 2),
     ('Posterior teaching group · back', lambda r: r['group'] in ['posterior','bone'], (0, 1), 2),
@@ -57,7 +57,7 @@ for ax, (title, include, projection, depth_axis) in zip(axes, specs):
     ax.set_ylim(lo[1]-margin[1], hi[1]+margin[1])
     ax.set_aspect('equal');ax.axis('off');ax.set_facecolor('#f4f3ec')
     ax.set_title(title, fontsize=12, color='#304e40', pad=25)
-fig.suptitle('Human Atlas 0.5 · CPU source-geometry audit — NOT browser QA or medical approval', color='#304e40', fontsize=14)
+fig.suptitle('Human Atlas 0.6 · CPU source-geometry audit — NOT browser QA or medical approval', color='#304e40', fontsize=14)
 fig.tight_layout(rect=(0, 0, 1, .94))
 target = ROOT / 'tmp/thigh-audit.png'
 target.parent.mkdir(exist_ok=True)
