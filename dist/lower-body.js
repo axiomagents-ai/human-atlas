@@ -1,0 +1,31 @@
+const esc = value => String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+export function selectedLandmark(state,records){
+  return records.find(r=>r.id===state.selected)?.landmarks.find(p=>p.id===state.landmark)||null;
+}
+
+export function normaliseLowerSelection(state,records){
+  if(state.scene!=='lower-body')return state;
+  const value={...state,body:'female',layer:'skeleton'};
+  if(!records.some(r=>r.id===value.selected))value.selected=null;
+  if(!selectedLandmark(value,records))delete value.landmark;
+  return value;
+}
+
+export function renderLowerDetail(container,{record,state,tab,bookmarked,sourceCard,onTab,onBookmark,onFocus,onIsolate,onLandmark,onReturn,onSelect,isolated}){
+  if(!record){
+    container.innerHTML=`<p class="detail-kicker">FEMALE LOWER-BODY REFERENCE</p><h2 class="detail-title">Find the details<br>that give bone its shape.</h2><p class="detail-intro">Explore 63 named source meshes, including individual foot bones. Selected bones have source-defined landmarks you can locate in 3D.</p><div class="lower-intro"><span class="eyebrow">START EXPLORING</span><button class="structure-item" data-example="lower-femurr">Right femur <span>›</span></button><button class="structure-item" data-example="lower-pelvisr">Right hip bone <span>›</span></button><button class="structure-item" data-example="lower-talusr">Right talus <span>›</span></button></div><p class="review-note"><b>A symmetrical research reference.</b> The authors segmented right-side bones from the Visible Human Female and mirrored them. Their pose, smoothing and corrections are part of this dataset.</p><p class="small-note">This is a separate reference with its own coordinates. It has no skin or joint soft tissues and is not registered onto the whole-body model. Medical review is pending.</p><button class="secondary-button" id="lower-return">← Whole-body reference</button>${sourceCard('bmf2018')}`;
+    container.querySelectorAll('[data-example]').forEach(b=>b.addEventListener('click',()=>onSelect(b.dataset.example)));
+    container.querySelector('#lower-return').addEventListener('click',onReturn);
+    return;
+  }
+  const pin=record.landmarks.find(p=>p.id===state.landmark);
+  container.innerHTML=`<p class="detail-kicker">${esc(record.region.toUpperCase())}</p><div class="title-row"><h2 class="detail-title">${esc(record.name)}</h2><button class="bookmark-button" id="bookmark" aria-pressed="${bookmarked}" aria-label="${bookmarked?'Remove bookmark':'Bookmark structure'}">${bookmarked?'★':'☆'}</button></div><span class="structure-tag"><span class="dot"></span>Female · symmetrized source</span><div class="detail-tabs" role="tablist" aria-label="Structure details"><button id="about-tab" role="tab" aria-selected="${tab==='about'}" class="${tab==='about'?'active':''}">Overview</button><button id="sources-tab" role="tab" aria-selected="${tab==='sources'}" class="${tab==='sources'?'active':''}">Sources</button></div><div role="tabpanel">${tab==='about'?`<p class="detail-copy">${esc(record.summary)}</p><dl class="metadata"><div><dt>Side</dt><dd>${esc(record.side)}</dd></div><div><dt>Source geometry</dt><dd>${esc(record.sourceSide)}</dd></div><div><dt>Reference</dt><dd>BMFToolkit · Visible Human Female</dd></div></dl><div class="button-row"><button class="primary-button" id="focus-selection">Focus</button><button class="secondary-button" id="isolate-selection" aria-pressed="${isolated}">${isolated?'Show context':'Isolate'}</button></div><section class="landmark-section" aria-label="Bony landmarks"><span class="eyebrow">LOOK CLOSER</span><h3>Surface landmarks</h3>${record.landmarks.length?`<p class="small-note">Choose a landmark to place an orange pin at the source mesh vertex.</p><div class="landmark-list">${record.landmarks.map(p=>`<button data-landmark="${esc(p.id)}" aria-pressed="${pin?.id===p.id}"><span class="landmark-dot"></span><span>${esc(p.label)}</span></button>`).join('')}</div>${pin?`<p class="landmark-caption"><b>${esc(pin.label)}</b><br>Source point ${esc(pin.id)}. The pin remains visible through bone; rotate to inspect the surrounding surface.</p><button class="text-button" id="clear-landmark">Clear landmark</button>`:''}`:'<p class="small-note">No teaching landmarks are mapped on this mesh yet. You can still rotate, focus and isolate the bone.</p>'}</section><p class="review-note">Source-linked draft. Landmark placement and final rendering await independent anatomical review.</p><p class="small-note">No motion or joint soft tissues are represented. These 63 selectable meshes are not a whole-body bone count.</p>`:`${sourceCard('bmf2018')}${sourceCard('bmftoolkit')}${sourceCard(record.reference)}<dl class="metadata"><div><dt>Review status</dt><dd>Draft · no expert approval</dd></div><div><dt>Source mesh</dt><dd>${esc(record.sourceName)}</dd></div><div><dt>Triangles</dt><dd>${record.triangles.toLocaleString()} · all source triangles retained</dd></div><div><dt>Version</dt><dd>0.3.0</dd></div></dl><p class="small-note">Right-side CT bones were smoothed, corrected and posed by the authors. Left-side bones were mirrored upstream; the sacrum was also symmetrized. Our import changes axes, format and materials, without rescaling. This is not an untouched donor scan.</p><p class="small-note">Twenty source points are withheld from teaching labels, including the misleading “fibular medial malleolus” labels. The full audit records the issue.</p><div class="download-links"><a href="data/lower-body-evidence.json" target="_blank" rel="noopener">Dataset & landmark audit ↗</a><a href="sources/BMFToolkit-LICENSE.txt" target="_blank" rel="noopener">Original source licence ↗</a></div>`}</div>`;
+  container.querySelector('#bookmark').addEventListener('click',onBookmark);
+  container.querySelector('#about-tab').addEventListener('click',()=>onTab('about'));
+  container.querySelector('#sources-tab').addEventListener('click',()=>onTab('sources'));
+  container.querySelector('#focus-selection')?.addEventListener('click',onFocus);
+  container.querySelector('#isolate-selection')?.addEventListener('click',onIsolate);
+  container.querySelectorAll('[data-landmark]').forEach(b=>b.addEventListener('click',()=>onLandmark(b.dataset.landmark)));
+  container.querySelector('#clear-landmark')?.addEventListener('click',()=>onLandmark(null));
+}

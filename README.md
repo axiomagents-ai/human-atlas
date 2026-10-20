@@ -1,4 +1,4 @@
-# Human Atlas — private research prototype 0.2.0
+# Human Atlas — private research prototype 0.3.0
 
 The first implementation of the 20 October 2026 production roadmap. The user's goal is a university-quality visual atlas, from whole body to molecular structures. This version starts the source audit and engineering foundation. It is **not a medically approved atlas or a completed Phase 1**.
 
@@ -51,3 +51,24 @@ Cowan et al. (2020), *Cell Types of the Human Retina and Its Organoids at Single
 Lewis et al. (2025), *Unique ultrastructural organization of human rod photoreceptors*, Communications Biology 8, 63, DOI https://doi.org/10.1038/s42003-025-07473-6. Figures 1 and 2 are included unchanged, © The Authors, CC BY 4.0. Viewport framing of the human panels is identified in the UI; mouse comparison panels are never described as human. The app's original schematic is a simplified interpretation requiring independent review.
 
 PDB 6CMO coordinates: Kang et al. (2018), DOI https://doi.org/10.2210/pdb6CMO/pdb; primary study https://doi.org/10.1038/s41586-018-0215-y. Coordinate data are CC0 1.0. Mol* contributors, MIT, see `dist/vendor/molstar/LICENSE`. Figure licence: https://creativecommons.org/licenses/by/4.0/. Full checksums and transformations are in `dist/data/pathway-assets.json`.
+
+## Detailed female lower-body reference (0.3)
+
+The sidebar opens a separately identified BMFToolkit reference with 63 selectable
+source meshes and 29 source-vertex landmarks. All 200,046 supplied triangles are
+retained. The source is symmetrized from right-side female CT bones; it is not
+registered onto HRA, and it does not resolve the complete female skeleton gap.
+Twenty ambiguous or custom source points are withheld, including misleading
+fibular medial-malleolus labels. Provenance and discrepancies are in
+`dist/data/lower-body-evidence.json` and `docs/phase-3-bones.md`.
+
+The importer is `scripts/prepare-lower-body.py`; run it after the base and pathway
+importers so all manifests retain this module. The CPU projection script is
+`scripts/render-lower-body.py`. This is asset inspection, not browser QA.
+
+## Phase-by-phase continuation
+
+See `docs/continuation.md` for the ordered runnable queue and
+`dist/data/phase-status.json` for current phase status. No phase has passed final
+medical acceptance. Private research publication is distinct from production
+release. Future work preserves the private audience and records actual evidence.

@@ -168,5 +168,31 @@
     "section": "Genetics glossary · definition",
     "use": "Cross-checks the organelle explanation; no artwork reproduced.",
     "accessed": "2026-10-20"
+  },
+  {
+    "id": "bmf2018",
+    "title": "Sreenivasa & Gonzalez-Alvarado · Female lower-body bone meshes",
+    "url": "https://arxiv.org/abs/1804.03655v2",
+    "section": "Author preprint v2 · 13 July 2018 · Methods, known issues and Table 1",
+    "use": "Primary evidence for the symmetrized reference, donor context, source limitations and landmark names. No paper figures reproduced.",
+    "accessed": "2026-10-20"
+  },
+  {
+    "id": "bmftoolkit",
+    "title": "Bone Mesh Female Toolkit · pinned source dataset",
+    "url": "https://github.com/manishsreenivasa/BMFToolkit/tree/e3e781ef166162438273cc1853d6f318482fea67",
+    "section": "model_Original.mat, source licence and coordinate convention",
+    "use": "63 source meshes with supplied landmark indices. Every source triangle retained. Axes and display materials changed; left side mirrored upstream.",
+    "license": "zlib",
+    "accessed": "2026-10-20"
+  },
+  {
+    "id": "denver2023",
+    "title": "University of Denver · Visible Human lower-extremity geometries",
+    "url": "https://digitalcommons.du.edu/visiblehuman/1/",
+    "section": "Candidate asset · 2022 dataset / 2023 paper",
+    "use": "Candidate for independently segmented female lower-limb bones, muscles and joint tissues. Download endpoints returned HTTP 403; no geometry imported.",
+    "license": "CC BY 4.0",
+    "accessed": "2026-10-20"
   }
 ]

@@ -18,7 +18,7 @@
     <nav aria-label="Main navigation"><button class="nav-btn active" data-page="explore">Explore</button><button class="nav-btn" data-page="journey">Learning paths</button><button class="nav-btn" data-page="project">Sources & coverage</button></nav>
     <div class="header-meta"><span class="private-pill"><span class="dot"></span>Private prototype</span><button class="icon-button" id="help-button" aria-label="Controls and help">?</button></div>
   </header>
-  <div class="research-banner"><span>RESEARCH EDITION · 0.2</span><p>Source-linked anatomy. Final visuals and explanations await independent medical review.</p><button id="review-status">View status <span aria-hidden="true">↗</span></button></div>
+  <div class="research-banner"><span>RESEARCH EDITION · 0.3</span><p>Source-linked anatomy. Final visuals and explanations await independent medical review.</p><button id="review-status">View status <span aria-hidden="true">↗</span></button></div>
   <main id="explore-page" class="explorer">
     <aside class="sidebar" aria-label="Anatomy navigation">
       <div class="sidebar-heading"><div><span class="eyebrow">REFERENCE BODY</span><h1>Explore anatomy</h1></div><span class="edition">01</span></div>
@@ -26,6 +26,7 @@
       <p class="dataset-line" id="dataset-line">BodyParts3D · adult reference</p>
       <div class="section-label">LAYERS <span>Choose a view</span></div>
       <div class="layer-buttons"><button class="layer-btn" data-layer="skin" aria-pressed="false"><span class="layer-icon">◯</span><span>Skin<small>External surface</small></span><span class="radio-dot"></span></button><button class="layer-btn selected" data-layer="skeleton" aria-pressed="true"><span class="layer-icon bone-icon">◇</span><span>Skeleton<small id="skeleton-note">Bones & regional groups</small></span><span class="radio-dot"></span></button></div>
+      <button class="regional-entry" id="lower-body-entry" aria-pressed="false"><span>DETAILED REFERENCE</span>Female lower body & landmarks <b aria-hidden="true">↗</b></button>
       <div class="section-label structures-label">STRUCTURES <span id="list-count">Loading…</span></div>
       <label class="search-box"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input id="search" type="search" placeholder="Find a structure…" aria-label="Search structures and synonyms" autocomplete="off"><kbd>/</kbd></label>
       <div class="list-filters"><label for="region" class="sr-only">Body region</label><select id="region"><option value="all">All regions</option></select><button id="saved-filter" aria-label="Show bookmarked structures" aria-pressed="false" title="Show bookmarks">☆</button></div>

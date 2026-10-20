@@ -7,19 +7,22 @@ import { execFileSync } from 'node:child_process';
 import { parseView, encodeView, matchesQuery, canPublish } from '../dist/state.js';
 import { layers, rodParts, stages, parsePath, encodePath, normalisePath } from '../dist/pathway-data.js';
 import { retinaSVG, rodSVG } from '../dist/pathway-visuals.js';
+import { normaliseLowerSelection, selectedLandmark } from '../dist/lower-body.js';
 
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const dist=path.join(root,'dist');
 const readJSON=p=>JSON.parse(fs.readFileSync(path.join(dist,p),'utf8'));
 const structures=readJSON('data/structures.json');
 const eye=readJSON('data/eye.json');
+const lower=readJSON('data/lower-body.json');
+const lowerEvidence=readJSON('data/lower-body-evidence.json');
 const assets=readJSON('data/assets.json');
 const provenance=readJSON('data/provenance.json');
 const gates=readJSON('data/review-register.json');
 const sources=readJSON('data/sources.json');
-const ids=new Set([...structures,...eye].map(r=>r.id));
+const ids=new Set([...structures,...eye,...lower].map(r=>r.id));
 assert.equal(structures.length,50,'The initial candidate inventory is exactly 50 entries');
-assert.equal(ids.size,structures.length+eye.length,'Stable IDs must be unique across scales');
+assert.equal(ids.size,structures.length+eye.length+lower.length,'Stable IDs must be unique across scales');
 assert.equal(structures.filter(r=>r.available.male).length,50);
 assert.equal(structures.filter(r=>r.available.female).length,11);
 assert.equal(eye.length,9);
@@ -41,6 +44,36 @@ for(const body of ['male','female'])for(const layer of ['skin','skeleton']){
 }
 assert.deepEqual(parseView('#body=invalid&layer=nonsense&structure=not-a-structure',ids),{body:'male',layer:'skeleton',scene:'body',selected:null});
 assert.equal(parseView('#scene=eye&structure=eye-retina',ids).selected,'eye-retina');
+
+assert.equal(lower.length,63);
+assert.equal(lower.flatMap(r=>r.landmarks).length,29);
+assert.equal(lowerEvidence.landmarkAudit.filter(p=>!p.published).length,20);
+assert.equal(lower.reduce((n,r)=>n+r.triangles,0),lowerEvidence.sourceTriangles);
+assert.equal(lowerEvidence.sourceTriangles,200046,'No source triangles are removed in this reference');
+assert.equal(lowerEvidence.expertReviewer,null);
+for(const record of lower){
+ assert(!canPublish(record));assert.equal(record.expertReviewer,null);
+ record.sources.forEach(id=>assert(sourceIds.has(id)));
+ assert(record.vertices>0&&record.triangles>0);
+ if(record.side==='left')assert.equal(record.sourceSide,'mirrored from right');
+ for(const p of record.landmarks){
+  assert(p.position.length===3&&p.position.every(Number.isFinite));
+  assert(p.sourceVertexIndex1Based>0&&p.sourceVertexIndex1Based<=record.vertices);
+  assert(p.published&&!canPublish(p));
+  assert(p.evidence&&p.label);
+  const value={body:'female',layer:'skeleton',scene:'lower-body',selected:record.id,landmark:p.id};
+  assert.deepEqual(normaliseLowerSelection(parseView(encodeView(value),ids),lower),value);
+  assert.equal(selectedLandmark(value,lower).id,p.id);
+ }
+}
+const invalidLower=normaliseLowerSelection(parseView('#body=male&layer=skin&scene=lower-body&structure=lower-femurr&landmark=LFmGT',ids),lower);
+assert.deepEqual(invalidLower,{body:'female',layer:'skeleton',scene:'lower-body',selected:'lower-femurr'});
+assert.equal(normaliseLowerSelection(parseView('#scene=lower-body&structure=atlas',ids),lower).selected,null);
+for(const code of ['RFbMM','LFbMM']){
+ const point=lowerEvidence.landmarkAudit.find(p=>p.id===code);
+ assert(!point.published&&point.withheldReason.includes('Misleading'));
+ assert(!lower.flatMap(r=>r.landmarks).some(p=>p.id===code));
+}
 
 function glb(file){
  const bytes=fs.readFileSync(path.join(dist,file));
@@ -76,6 +109,25 @@ for(const asset of assets){
   const used=new Set();structures.filter(r=>r.layer==='skeleton').forEach(r=>r.maleSourceMeshes.forEach(id=>{assert(!used.has(id),'Each skeletal source mesh belongs to only one candidate selection');used.add(id);}));
  }
  if(asset.file==='assets/female-skeleton.glb')assert.equal(modelIds.length,10);
+ if(asset.file==='assets/female-lower-body.glb'){
+  assert.equal(modelIds.length,63);
+  for(const record of lower){
+   const node=json.nodes.find(n=>n.name===record.id);
+   const primitive=json.meshes[node.mesh].primitives[0];
+   const a=json.accessors[primitive.attributes.POSITION];
+   assert.equal(a.count,record.vertices);
+   assert.equal(json.accessors[primitive.indices].count,record.triangles*3);
+   const view=json.bufferViews[a.bufferView];
+   const start=binStart+(view.byteOffset||0)+(a.byteOffset||0);
+   const stride=view.byteStride||12;
+   for(const pin of record.landmarks){
+    for(let axis=0;axis<3;axis++){
+     const n=bytes.readFloatLE(start+(pin.sourceVertexIndex1Based-1)*stride+axis*4);
+     assert(Math.abs(n-pin.position[axis])<1e-7,'A landmark pin is the actual imported source vertex');
+    }
+   }
+  }
+ }
 }
 assert(provenance.downloads.every(d=>d.sha256?.length===64&&d.bytes>0&&d.url.startsWith('https://')));
 assert(provenance.upstreamCommit.length===40);
@@ -126,18 +178,18 @@ for(const c of evidence.molecule.chains){
 assert(!atoms.some(a=>['RET','RAL'].includes(a[col('label_comp_id')])),'Never imply this entry contains modelled retinal');
 assert.equal(evidence.expertReviewer,null);assert.equal(evidence.reviewStatus,'draft');
 assert.equal(evidence.molecule.depositedPolymerResidues-evidence.molecule.modelledPolymerResidues,evidence.molecule.missingPolymerResidues);
-for(const f of ['app.js','state.js','viewer.js','pathway-data.js','pathway-visuals.js','pathway.js','molecule.js'])execFileSync(process.execPath,['--check',path.join(dist,f)]);
+for(const f of ['app.js','state.js','viewer.js','lower-body.js','pathway-data.js','pathway-visuals.js','pathway.js','molecule.js'])execFileSync(process.execPath,['--check',path.join(dist,f)]);
 const html=fs.readFileSync(path.join(dist,'index.html'),'utf8');
 const htmlIds=[...html.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);
 assert.equal(new Set(htmlIds).size,htmlIds.length,'HTML IDs are unique');
 const routes=new Set();
-for(const file of ['index.html','app.js','pathway.js','molecule.html']){
+for(const file of ['index.html','app.js','lower-body.js','pathway.js','molecule.html']){
  const content=fs.readFileSync(path.join(dist,file),'utf8');
  for(const m of content.matchAll(/(?:src|href)="([^"$]+)"/g)){
   const p=m[1];if(!/^(https?:|#|data:)/.test(p))routes.add(p);
  }
 }
 for(const route of routes)assert(fs.existsSync(path.join(dist,route)),'Local route exists: '+route);
-const report={status:'passed',checks:['59 unique structure and eye IDs','50 male / 11 female entries','No unreviewed content passes release predicate','No female knee fragments mapped as complete long bones','Source and review references resolve','Search aliases and invalid/deep-link handling','GLB hashes, finite bounds and all triangle indices','One skeletal mesh per candidate selection','All local asset links and JavaScript syntax','17 sourced pathway records and matching SVG selection targets','Retinal layer order and pathway route validation','Unmodified microscopy and molecular asset checksums','6CMO atom count, finite coordinates, chain mapping, modelled residue count and absence of retinal'],objectCounts,anatomyBytes:assets.reduce((n,a)=>n+a.bytes,0),pathwayBytes:pathwayAssets.reduce((n,a)=>n+a.bytes,0),limitations:['Not a browser interaction test','Not a medical approval','Not a Mac/iPad performance benchmark']};
+const report={status:'passed',checks:['122 unique structure IDs across body, eye and lower-body references','50 male / 11 female entries','No unreviewed content passes release predicate','No female knee fragments mapped as complete long bones','Source and review references resolve','Search aliases and invalid/deep-link handling','GLB hashes, finite bounds and all triangle indices','One skeletal mesh per candidate selection','All local asset links and JavaScript syntax','17 sourced pathway records and matching SVG selection targets','Retinal layer order and pathway route validation','Unmodified microscopy and molecular asset checksums','6CMO atom count, finite coordinates, chain mapping, modelled residue count and absence of retinal','63 lower-body source meshes with all 200046 triangles retained','29 landmark pins match actual source vertices in the GLB','20 withheld source labels and rejection of cross-bone landmark links'],objectCounts,anatomyBytes:assets.reduce((n,a)=>n+a.bytes,0),pathwayBytes:pathwayAssets.reduce((n,a)=>n+a.bytes,0),limitations:['Not a browser interaction test','Not a medical approval','Not a Mac/iPad performance benchmark']};
 fs.mkdirSync(path.join(root,'tmp'),{recursive:true});fs.writeFileSync(path.join(root,'tmp/check-report.json'),JSON.stringify(report,null,2)+'\n');
 console.log(JSON.stringify(report,null,2));

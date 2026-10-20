@@ -1,5 +1,5 @@
 {
-  "release": "0.2.0",
+  "release": "0.3.0",
   "state": "private-research-prototype",
   "medical_approval": false,
   "reviewer_appointments": [],
@@ -72,13 +72,21 @@
       "reviewer": null,
       "state": "open",
       "evidence_needed": "Review 6CMO construct and chain labels, Gi versus native transducin distinction, missing retinal ligand and residues, resolution explanation and final Mol* rendering. Verify the separate-specimen transitions are clear to learners."
+    },
+    {
+      "id": "G09",
+      "name": "Female lower-body reference and landmarks",
+      "owner_role": "Anatomist and medical illustrator",
+      "reviewer": null,
+      "state": "open",
+      "evidence_needed": "Inspect all 63 BMFToolkit meshes, constructed bilateral symmetry, neutral pose, 29 source-vertex landmarks and final browser render. Resolve the 20 withheld source points separately; never reinstate misleading fibular medial-malleolus labels without correction and evidence."
     }
   ],
   "asset_gaps": [
     {
       "id": "A01",
       "severity": "major",
-      "description": "Female overview has only 11 of the 50 candidate entries, including skin. It is not a complete female skeleton.",
+      "description": "Female overview has only 11 of the 50 candidate entries, including skin. It is not a complete female skeleton. A separate 63-mesh BMFToolkit lower-body reference is now available; it is symmetrized and is not registered onto the HRA body.",
       "owner_role": "Medical 3D artist / anatomist",
       "state": "open"
     },
@@ -106,21 +114,27 @@
     {
       "id": "A05",
       "severity": "major",
-      "description": "Overview meshes are simplified reconstructions. Fine skeletal landmarks and universal reference-body claims are outside the current overview.",
+      "description": "The overview remains simplified. A separate lower-body source now retains all 200046 supplied triangles and maps 29 landmarks; these still require expert acceptance. Whole-body detailed bones and complete joint tissues remain missing.",
+      "owner_role": "Anatomist",
+      "state": "open"
+    },
+    {
+      "id": "A06",
+      "severity": "major",
+      "description": "BMFToolkit source includes two anatomically misleading fibular medial-malleolus labels, two femoral descriptions absent from MAT metadata, and custom kinematic points. Twenty points are withheld; femoral lateral-condyle labels are corroborated by paper Table 1. Audit is in lower-body-evidence.json.",
       "owner_role": "Anatomist",
       "state": "open"
     }
   ],
   "next_actions": [
-    "Review the current prototype on the actual Mac and iPad and log reproducible UI defects.",
-    "Secure qualified anatomy and histology review capacity; no engagement has been made.",
-    "Resolve female body coverage and source-specific lumbar numbering before declaring Phase 0 complete.",
-    "Complete independent verification of the 50 content packets and final geometry.",
-    "Obtain independent review of the assembled pathway and test it in Safari on the actual Mac and iPad before expanding the teaching scope."
+    "Work through docs/continuation.md and data/phase-status.json in order; distinguish runnable engineering from externally blocked acceptance.",
+    "Complete independent geometry and content review, including the three reference datasets and the eye pathway.",
+    "Secure complete lawful female skeleton assets and resolve HRA lumbar numbering.",
+    "Use supported browser QA when available, then test the actual Mac and iPad."
   ],
   "verification": {
     "automated": "Data, assets, GLB and mmCIF integrity; claims/source references; route normalization and selection mappings.",
-    "visual": "CPU render inspection of the two SVG schematics; original research figures visually inspected. This is not a browser render test.",
+    "visual": "CPU render inspection of the two SVG schematics; original research figures visually inspected. This is not a browser render test. CPU mesh projections of the lower body, right femur and foot inspected; marker positions checked against source vertices.",
     "browser": "Not performed: supported browser QA capability unavailable in this environment. No alternative browser-control path was used.",
     "scientific": "No independent expert sign-off."
   }

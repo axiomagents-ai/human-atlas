@@ -5,14 +5,19 @@ export function parseView(hash, ids = new Set()) {
   const q = new URLSearchParams(hash.replace(/^#/, ''));
   const body = BODY_VALUES.includes(q.get('body')) ? q.get('body') : 'male';
   const layer = LAYER_VALUES.includes(q.get('layer')) ? q.get('layer') : 'skeleton';
-  return { body, layer, scene: q.get('scene') === 'eye' ? 'eye' : 'body',
+  const scene = ['eye','lower-body'].includes(q.get('scene')) ? q.get('scene') : 'body';
+  const value = { body:scene==='lower-body'?'female':body,
+    layer:scene==='lower-body'?'skeleton':layer, scene,
     selected: ids.has(q.get('structure')) ? q.get('structure') : null };
+  if(scene==='lower-body' && /^[A-Za-z0-9]{2,16}$/.test(q.get('landmark')||''))value.landmark=q.get('landmark');
+  return value;
 }
 
 export function encodeView(state) {
   const q = new URLSearchParams({ body: state.body, layer: state.layer });
-  if (state.scene === 'eye') q.set('scene', 'eye');
+  if (['eye','lower-body'].includes(state.scene)) q.set('scene', state.scene);
   if (state.selected) q.set('structure', state.selected);
+  if (state.scene === 'lower-body' && state.landmark)q.set('landmark',state.landmark);
   return '#' + q.toString();
 }
 

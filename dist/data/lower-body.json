@@ -1,0 +1,3245 @@
+[
+  {
+    "id": "lower-sacrum",
+    "name": "Sacrum · source group",
+    "sourceName": "Sacrum",
+    "sourceConcept": "BMFToolkit:Sacrum",
+    "region": "Pelvis",
+    "layer": "skeleton",
+    "side": "midline",
+    "synonyms": [
+      "sacrum",
+      "coccyx"
+    ],
+    "summary": "Source mesh labelled Sacrum; it includes a coccygeal tip landmark. Its lower outline is not separately segmented as a coccyx.",
+    "reference": "spine",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "spine"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "right half mirrored",
+    "landmarks": [
+      {
+        "id": "SaMC",
+        "sourceMesh": "Sacrum",
+        "sourceVertexIndex1Based": 3118,
+        "sourceDescription": "Median Crest",
+        "position": [
+          -0.0037799999999999978,
+          0.03781790000000001,
+          -0.05779109999999997
+        ],
+        "label": "Median sacral crest",
+        "published": true,
+        "evidence": "MAT LandmarkDescriptions and paper Table 1",
+        "structureId": "lower-sacrum",
+        "reviewStatus": "draft",
+        "expertReviewer": null,
+        "expertReviewedAt": null
+      }
+    ],
+    "vertices": 6891,
+    "triangles": 13778,
+    "bounds": [
+      [
+        -0.059461000000000014,
+        -0.07693510000000003,
+        -0.09161809999999997
+      ],
+      [
+        0.05953299999999999,
+        0.05041790000000003,
+        0.008319900000000017
+      ]
+    ]
+  },
+  {
+    "id": "lower-pelvisr",
+    "name": "Right hip bone",
+    "sourceName": "PelvisR",
+    "sourceConcept": "BMFToolkit:PelvisR",
+    "region": "Pelvis",
+    "layer": "skeleton",
+    "side": "right",
+    "synonyms": [
+      "pelvis",
+      "os coxae"
+    ],
+    "summary": "The ilium, ischium and pubis form the adult hip bone.",
+    "reference": "pelvis",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "pelvis"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "right-side CT segmentation, smoothed and posed",
+    "landmarks": [
+      {
+        "id": "RPASIS",
+        "sourceMesh": "PelvisR",
+        "sourceVertexIndex1Based": 640,
+        "sourceDescription": "Right Pelvis Anterior Superior Iliac Spine",
+        "position": [
+          -0.135430604,
+          -0.015245540000000005,
+          0.07395231699999998
+        ],
+        "label": "Anterior superior iliac spine",
+        "published": true,
+        "evidence": "MAT LandmarkDescriptions and paper Table 1",
+        "structureId": "lower-pelvisr",
+        "reviewStatus": "draft",
+        "expertReviewer": null,
+        "expertReviewedAt": null
+      },
+      {
+        "id": "RPPSIS",
+        "sourceMesh": "PelvisR",
+        "sourceVertexIndex1Based": 12496,
+        "sourceDescription": "Right Pelvis Posterior Superior Iliac Spine",
+        "position": [
+          -0.056910615,
+          0.015245488000000022,
+          -0.07395225499999998
+        ],
+        "label": "Posterior superior iliac spine",
+        "published": true,
+        "evidence": "MAT LandmarkDescriptions and paper Table 1",
+        "structureId": "lower-pelvisr",
+        "reviewStatus": "draft",
+        "expertReviewer": null,
+        "expertReviewedAt": null
+      },
+      {
+        "id": "RPIT",
+        "sourceMesh": "PelvisR",
+        "sourceVertexIndex1Based": 12121,
+        "sourceDescription": "Right Pelvis Ischial Tuberosity",
+        "position": [
+          -0.059555482000000014,
+          -0.14120476800000006,
+          -0.0021907800000000215
+        ],
+        "label": "Ischial tuberosity",
+        "published": true,
+        "evidence": "MAT LandmarkDescriptions and paper Table 1",
+        "structureId": "lower-pelvisr",
+        "reviewStatus": "draft",
+        "expertReviewer": null,
+        "expertReviewedAt": null
+      }
+    ],
+    "vertices": 14896,
+    "triangles": 29792,
+    "bounds": [
+      [
+        -0.149992433,
+        -0.14254937300000006,
+        -0.074227645
+      ],
+      [
+        -0.003178178000000006,
+        0.07005945299999997,
+        0.07618689
+      ]
+    ]
+  },
+  {
+    "id": "lower-pelvisl",
+    "name": "Left hip bone",
+    "sourceName": "PelvisL",
+    "sourceConcept": "BMFToolkit:PelvisL",
+    "region": "Pelvis",
+    "layer": "skeleton",
+    "side": "left",
+    "synonyms": [
+      "pelvis",
+      "os coxae"
+    ],
+    "summary": "The ilium, ischium and pubis form the adult hip bone.",
+    "reference": "pelvis",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "pelvis"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "mirrored from right",
+    "landmarks": [
+      {
+        "id": "LPASIS",
+        "sourceMesh": "PelvisL",
+        "sourceVertexIndex1Based": 640,
+        "sourceDescription": "Left Pelvis Anterior Superior Iliac Spine",
+        "position": [
+          0.135430604,
+          -0.015245540000000005,
+          0.073952317
+        ],
+        "label": "Anterior superior iliac spine",
+        "published": true,
+        "evidence": "MAT LandmarkDescriptions and paper Table 1",
+        "structureId": "lower-pelvisl",
+        "reviewStatus": "draft",
+        "expertReviewer": null,
+        "expertReviewedAt": null
+      },
+      {
+        "id": "LPPSIS",
+        "sourceMesh": "PelvisL",
+        "sourceVertexIndex1Based": 12496,
+        "sourceDescription": "Left Pelvis Posterior Superior Iliac Spine",
+        "position": [
+          0.05691061500000001,
+          0.015245488000000022,
+          -0.07395225499999998
+        ],
+        "label": "Posterior superior iliac spine",
+        "published": true,
+        "evidence": "MAT LandmarkDescriptions and paper Table 1",
+        "structureId": "lower-pelvisl",
+        "reviewStatus": "draft",
+        "expertReviewer": null,
+        "expertReviewedAt": null
+      },
+      {
+        "id": "LPIT",
+        "sourceMesh": "PelvisL",
+        "sourceVertexIndex1Based": 12121,
+        "sourceDescription": "Left Pelvis Ischial Tuberosity",
+        "position": [
+          0.059555482000000014,
+          -0.14120476800000006,
+          -0.0021907800000000146
+        ],
+        "label": "Ischial tuberosity",
+        "published": true,
+        "evidence": "MAT LandmarkDescriptions and paper Table 1",
+        "structureId": "lower-pelvisl",
+        "reviewStatus": "draft",
+        "expertReviewer": null,
+        "expertReviewedAt": null
+      }
+    ],
+    "vertices": 14896,
+    "triangles": 29792,
+    "bounds": [
+      [
+        0.0031781779999999994,
+        -0.14254937300000006,
+        -0.074227645
+      ],
+      [
+        0.149992433,
+        0.07005945299999997,
+        0.07618689000000002
+      ]
+    ]
+  },
+  {
+    "id": "lower-femurr",
+    "name": "Right femur",
+    "sourceName": "FemurR",
+    "sourceConcept": "BMFToolkit:FemurR",
+    "region": "Thigh & knee",
+    "layer": "skeleton",
+    "side": "right",
+    "synonyms": [
+      "thigh bone"
+    ],
+    "summary": "The thigh bone extends from the hip to the knee.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "right-side CT segmentation, smoothed and posed",
+    "landmarks": [
+      {
+        "id": "RFmH",
+        "sourceMesh": "FemurR",
+        "sourceVertexIndex1Based": 5335,
+        "sourceDescription": "Right Femur Head",
+        "position": [
+          -0.08330817052072947,
+          -0.06189008332379774,
+          0.02754152547063364
+        ],
+        "label": "Head of femur",
+        "published": true,
+        "evidence": "MAT LandmarkDescriptions and paper Table 1",
+        "structureId": "lower-femurr",
+        "reviewStatus": "draft",
+        "expertReviewer": null,
+        "expertReviewedAt": null
+      },
+      {
+        "id": "RFmGT",
+        "sourceMesh": "FemurR",
+        "sourceVertexIndex1Based": 1201,
+        "sourceDescription": "Right Femur Greater Trochanter",
+        "position": [
+          -0.14119126487936753,
+          -0.07382797160472193,
+          0.0004972249294803446
+        ],
+        "label": "Greater trochanter",
+        "published": true,
+        "evidence": "MAT LandmarkDescriptions and paper Table 1",
+        "structureId": "lower-femurr",
+        "reviewStatus": "draft",
+        "expertReviewer": null,
+        "expertReviewedAt": null
+      },
+      {
+        "id": "RFmMC",
+        "sourceMesh": "FemurR",
+        "sourceVertexIndex1Based": 6694,
+        "sourceDescription": "Right Femur Medial Condyle",
+        "position": [
+          -0.08508324913398453,
+          -0.45243302835518945,
+          -0.03421418539178899
+        ],
+        "label": "Medial condyle of femur",
+        "published": true,
+        "evidence": "MAT LandmarkDescriptions and paper Table 1",
+        "structureId": "lower-femurr",
+        "reviewStatus": "draft",
+        "expertReviewer": null,
+        "expertReviewedAt": null
+      },
+      {
+        "id": "RFmLC",
+        "sourceMesh": "FemurR",
+        "sourceVertexIndex1Based": 4347,
+        "sourceDescription": null,
+        "position": [
+          -0.12923589477205885,
+          -0.4521974874402859,
+          -0.03341711514404927
+        ],
+        "label": "Lateral condyle of femur",
+        "published": true,
+        "evidence": "Paper Table 1 supplies description absent from MAT LandmarkDescriptions",
+        "structureId": "lower-femurr",
+        "reviewStatus": "draft",
+        "expertReviewer": null,
+        "expertReviewedAt": null
+      }
+    ],
+    "vertices": 7349,
+    "triangles": 14694,
+    "bounds": [
+      [
+        -0.16964864236370028,
+        -0.477182851994203,
+        -0.03577397098554468
+      ],
+      [
+        -0.06050311123878444,
+        -0.053546224321003026,
+        0.04699828151365852
+      ]
+    ]
+  },
+  {
+    "id": "lower-femurl",
+    "name": "Left femur",
+    "sourceName": "FemurL",
+    "sourceConcept": "BMFToolkit:FemurL",
+    "region": "Thigh & knee",
+    "layer": "skeleton",
+    "side": "left",
+    "synonyms": [
+      "thigh bone"
+    ],
+    "summary": "The thigh bone extends from the hip to the knee.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "mirrored from right",
+    "landmarks": [
+      {
+        "id": "LFmH",
+        "sourceMesh": "FemurL",
+        "sourceVertexIndex1Based": 5335,
+        "sourceDescription": "Left Femur Head",
+        "position": [
+          0.08330817052072947,
+          -0.06189008332379774,
+          0.027541525470633647
+        ],
+        "label": "Head of femur",
+        "published": true,
+        "evidence": "MAT LandmarkDescriptions and paper Table 1",
+        "structureId": "lower-femurl",
+        "reviewStatus": "draft",
+        "expertReviewer": null,
+        "expertReviewedAt": null
+      },
+      {
+        "id": "LFmGT",
+        "sourceMesh": "FemurL",
+        "sourceVertexIndex1Based": 1201,
+        "sourceDescription": "Left Femur Greater Trochanter",
+        "position": [
+          0.14119126487936753,
+          -0.07382797160472193,
+          0.0004972249294803619
+        ],
+        "label": "Greater trochanter",
+        "published": true,
+        "evidence": "MAT LandmarkDescriptions and paper Table 1",
+        "structureId": "lower-femurl",
+        "reviewStatus": "draft",
+        "expertReviewer": null,
+        "expertReviewedAt": null
+      },
+      {
+        "id": "LFmMC",
+        "sourceMesh": "FemurL",
+        "sourceVertexIndex1Based": 6694,
+        "sourceDescription": "Left Femur Medial Condyle",
+        "position": [
+          0.08508324913398453,
+          -0.45243302835518945,
+          -0.03421418539178898
+        ],
+        "label": "Medial condyle of femur",
+        "published": true,
+        "evidence": "MAT LandmarkDescriptions and paper Table 1",
+        "structureId": "lower-femurl",
+        "reviewStatus": "draft",
+        "expertReviewer": null,
+        "expertReviewedAt": null
+      },
+      {
+        "id": "LFmLC",
+        "sourceMesh": "FemurL",
+        "sourceVertexIndex1Based": 4347,
+        "sourceDescription": null,
+        "position": [
+          0.12923589477205885,
+          -0.4521974874402859,
+          -0.033417115144049256
+        ],
+        "label": "Lateral condyle of femur",
+        "published": true,
+        "evidence": "Paper Table 1 supplies description absent from MAT LandmarkDescriptions",
+        "structureId": "lower-femurl",
+        "reviewStatus": "draft",
+        "expertReviewer": null,
+        "expertReviewedAt": null
+      }
+    ],
+    "vertices": 7349,
+    "triangles": 14694,
+    "bounds": [
+      [
+        0.06050311123878444,
+        -0.477182851994203,
+        -0.03577397098554467
+      ],
+      [
+        0.16964864236370028,
+        -0.053546224321003026,
+        0.046998281513658535
+      ]
+    ]
+  },
+  {
+    "id": "lower-patellar",
+    "name": "Right patella",
+    "sourceName": "PatellaR",
+    "sourceConcept": "BMFToolkit:PatellaR",
+    "region": "Thigh & knee",
+    "layer": "skeleton",
+    "side": "right",
+    "synonyms": [
+      "kneecap"
+    ],
+    "summary": "The kneecap lies within the quadriceps tendon.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "right-side CT segmentation, smoothed and posed",
+    "landmarks": [
+      {
+        "id": "RPaAP",
+        "sourceMesh": "PatellaR",
+        "sourceVertexIndex1Based": 567,
+        "sourceDescription": "Apex of Right Patella",
+        "position": [
+          -0.11131978529770521,
+          -0.47293296832152204,
+          0.03459187352702798
+        ],
+        "label": "Apex of patella",
+        "published": true,
+        "evidence": "MAT LandmarkDescriptions and paper Table 1",
+        "structureId": "lower-patellar",
+        "reviewStatus": "draft",
+        "expertReviewer": null,
+        "expertReviewedAt": null
+      }
+    ],
+    "vertices": 1195,
+    "triangles": 2386,
+    "bounds": [
+      [
+        -0.12997249979456452,
+        -0.47312099786641654,
+        0.02822565585703864
+      ],
+      [
+        -0.08465374776899327,
+        -0.4267421544356481,
+        0.05430050506181953
+      ]
+    ]
+  },
+  {
+    "id": "lower-patellal",
+    "name": "Left patella",
+    "sourceName": "PatellaL",
+    "sourceConcept": "BMFToolkit:PatellaL",
+    "region": "Thigh & knee",
+    "layer": "skeleton",
+    "side": "left",
+    "synonyms": [
+      "kneecap"
+    ],
+    "summary": "The kneecap lies within the quadriceps tendon.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "mirrored from right",
+    "landmarks": [
+      {
+        "id": "LPaAP",
+        "sourceMesh": "PatellaL",
+        "sourceVertexIndex1Based": 567,
+        "sourceDescription": "Apex of Left Patella",
+        "position": [
+          0.11131978529770521,
+          -0.47293296832152204,
+          0.03459187352702799
+        ],
+        "label": "Apex of patella",
+        "published": true,
+        "evidence": "MAT LandmarkDescriptions and paper Table 1",
+        "structureId": "lower-patellal",
+        "reviewStatus": "draft",
+        "expertReviewer": null,
+        "expertReviewedAt": null
+      }
+    ],
+    "vertices": 1195,
+    "triangles": 2386,
+    "bounds": [
+      [
+        0.08465374776899327,
+        -0.47312099786641654,
+        0.028225655857038654
+      ],
+      [
+        0.12997249979456452,
+        -0.4267421544356481,
+        0.05430050506181954
+      ]
+    ]
+  },
+  {
+    "id": "lower-tibiar",
+    "name": "Right tibia",
+    "sourceName": "TibiaR",
+    "sourceConcept": "BMFToolkit:TibiaR",
+    "region": "Leg & ankle",
+    "layer": "skeleton",
+    "side": "right",
+    "synonyms": [
+      "shin bone"
+    ],
+    "summary": "The tibia is the medial shin bone.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "right-side CT segmentation, smoothed and posed",
+    "landmarks": [
+      {
+        "id": "RTMC",
+        "sourceMesh": "TibiaR",
+        "sourceVertexIndex1Based": 2497,
+        "sourceDescription": "Right Tibial Medial Condyle",
+        "position": [
+          -0.07926276696975317,
+          -0.4918965726359901,
+          -0.03132180871586064
+        ],
+        "label": "Medial condyle of tibia",
+        "published": true,
+        "evidence": "MAT LandmarkDescriptions and paper Table 1",
+        "structureId": "lower-tibiar",
+        "reviewStatus": "draft",
+        "expertReviewer": null,
+        "expertReviewedAt": null
+      },
+      {
+        "id": "RTLT",
+        "sourceMesh": "TibiaR",
+        "sourceVertexIndex1Based": 421,
+        "sourceDescription": "Right Tibial Tuberosity",
+        "position": [
+          -0.11906885048839427,
+          -0.5140507846459763,
+          0.019372082297983886
+        ],
+        "label": "Tibial tuberosity",
+        "published": true,
+        "evidence": "MAT LandmarkDescriptions and paper Table 1",
+        "structureId": "lower-tibiar",
+        "reviewStatus": "draft",
+        "expertReviewer": null,
+        "expertReviewedAt": null
+      },
+      {
+        "id": "RTMM",
+        "sourceMesh": "TibiaR",
+        "sourceVertexIndex1Based": 3088,
+        "sourceDescription": "Right Tibial Medial Malleolus",
+        "position": [
+          -0.07387543427555866,
+          -0.8178531879402993,
+          -0.020949544363238492
+        ],
+        "label": "Medial malleolus of tibia",
+        "published": true,
+        "evidence": "MAT LandmarkDescriptions and paper Table 1",
+        "structureId": "lower-tibiar",
+        "reviewStatus": "draft",
+        "expertReviewer": null,
+        "expertReviewedAt": null
+      },
+      {
+        "id": "RTLC",
+        "sourceMesh": "TibiaR",
+        "sourceVertexIndex1Based": 415,
+        "sourceDescription": "Right Tibial Lateral Condyle",
+        "position": [
+          -0.12835397051868705,
+          -0.5042204366851059,
+          -0.027757397542040516
+        ],
+        "label": "Lateral condyle of tibia",
+        "published": true,
+        "evidence": "MAT LandmarkDescriptions; this additional label is absent from paper Table 1",
+        "structureId": "lower-tibiar",
+        "reviewStatus": "draft",
+        "expertReviewer": null,
+        "expertReviewedAt": null
+      }
+    ],
+    "vertices": 3228,
+    "triangles": 6452,
+    "bounds": [
+      [
+        -0.14043635943496718,
+        -0.8186217970914824,
+        -0.05488681907691137
+      ],
+      [
+        -0.06331270003733871,
+        -0.4712363578107035,
+        0.019372082297983886
+      ]
+    ]
+  },
+  {
+    "id": "lower-tibial",
+    "name": "Left tibia",
+    "sourceName": "TibiaL",
+    "sourceConcept": "BMFToolkit:TibiaL",
+    "region": "Leg & ankle",
+    "layer": "skeleton",
+    "side": "left",
+    "synonyms": [
+      "shin bone"
+    ],
+    "summary": "The tibia is the medial shin bone.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "mirrored from right",
+    "landmarks": [
+      {
+        "id": "LTMC",
+        "sourceMesh": "TibiaL",
+        "sourceVertexIndex1Based": 2497,
+        "sourceDescription": "Left Tibial Medial Condyle",
+        "position": [
+          0.07926276696975317,
+          -0.4918965726359901,
+          -0.031321808715860634
+        ],
+        "label": "Medial condyle of tibia",
+        "published": true,
+        "evidence": "MAT LandmarkDescriptions and paper Table 1",
+        "structureId": "lower-tibial",
+        "reviewStatus": "draft",
+        "expertReviewer": null,
+        "expertReviewedAt": null
+      },
+      {
+        "id": "LTLT",
+        "sourceMesh": "TibiaL",
+        "sourceVertexIndex1Based": 421,
+        "sourceDescription": "Left Tibial Tuberosity",
+        "position": [
+          0.11906885048839427,
+          -0.5140507846459763,
+          0.0193720822979839
+        ],
+        "label": "Tibial tuberosity",
+        "published": true,
+        "evidence": "MAT LandmarkDescriptions and paper Table 1",
+        "structureId": "lower-tibial",
+        "reviewStatus": "draft",
+        "expertReviewer": null,
+        "expertReviewedAt": null
+      },
+      {
+        "id": "LTMM",
+        "sourceMesh": "TibiaL",
+        "sourceVertexIndex1Based": 3088,
+        "sourceDescription": "Left Tibial Medial Malleolus",
+        "position": [
+          0.07387543427555866,
+          -0.8178531879402993,
+          -0.020949544363238485
+        ],
+        "label": "Medial malleolus of tibia",
+        "published": true,
+        "evidence": "MAT LandmarkDescriptions and paper Table 1",
+        "structureId": "lower-tibial",
+        "reviewStatus": "draft",
+        "expertReviewer": null,
+        "expertReviewedAt": null
+      },
+      {
+        "id": "LTLC",
+        "sourceMesh": "TibiaL",
+        "sourceVertexIndex1Based": 415,
+        "sourceDescription": "Left Tibial Lateral Condyle",
+        "position": [
+          0.12835397051868705,
+          -0.5042204366851059,
+          -0.0277573975420405
+        ],
+        "label": "Lateral condyle of tibia",
+        "published": true,
+        "evidence": "MAT LandmarkDescriptions; this additional label is absent from paper Table 1",
+        "structureId": "lower-tibial",
+        "reviewStatus": "draft",
+        "expertReviewer": null,
+        "expertReviewedAt": null
+      }
+    ],
+    "vertices": 3228,
+    "triangles": 6452,
+    "bounds": [
+      [
+        0.06331270003733871,
+        -0.8186217970914824,
+        -0.054886819076911356
+      ],
+      [
+        0.14043635943496718,
+        -0.4712363578107035,
+        0.0193720822979839
+      ]
+    ]
+  },
+  {
+    "id": "lower-fibular",
+    "name": "Right fibula",
+    "sourceName": "FibulaR",
+    "sourceConcept": "BMFToolkit:FibulaR",
+    "region": "Leg & ankle",
+    "layer": "skeleton",
+    "side": "right",
+    "synonyms": [
+      "lateral malleolus"
+    ],
+    "summary": "The slender lateral leg bone ends in the outer ankle prominence.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "right-side CT segmentation, smoothed and posed",
+    "landmarks": [
+      {
+        "id": "RFbH",
+        "sourceMesh": "FibulaR",
+        "sourceVertexIndex1Based": 346,
+        "sourceDescription": "Right Fibula Head",
+        "position": [
+          -0.13746282529399023,
+          -0.4893450511497367,
+          -0.043987665146666084
+        ],
+        "label": "Head of fibula",
+        "published": true,
+        "evidence": "MAT LandmarkDescriptions and paper Table 1",
+        "structureId": "lower-fibular",
+        "reviewStatus": "draft",
+        "expertReviewer": null,
+        "expertReviewedAt": null
+      },
+      {
+        "id": "RFbLM",
+        "sourceMesh": "FibulaR",
+        "sourceVertexIndex1Based": 1401,
+        "sourceDescription": "Right Fibula Lateral Malleolus",
+        "position": [
+          -0.11866271553885159,
+          -0.8225981446068895,
+          -0.057728891563289385
+        ],
+        "label": "Lateral malleolus of fibula",
+        "published": true,
+        "evidence": "MAT LandmarkDescriptions and paper Table 1",
+        "structureId": "lower-fibular",
+        "reviewStatus": "draft",
+        "expertReviewer": null,
+        "expertReviewedAt": null
+      }
+    ],
+    "vertices": 1928,
+    "triangles": 3852,
+    "bounds": [
+      [
+        -0.15154768321871404,
+        -0.83021126499379,
+        -0.060310696124161275
+      ],
+      [
+        -0.10038170863042267,
+        -0.4892228755065397,
+        -0.027553120443427028
+      ]
+    ]
+  },
+  {
+    "id": "lower-fibulal",
+    "name": "Left fibula",
+    "sourceName": "FibulaL",
+    "sourceConcept": "BMFToolkit:FibulaL",
+    "region": "Leg & ankle",
+    "layer": "skeleton",
+    "side": "left",
+    "synonyms": [
+      "lateral malleolus"
+    ],
+    "summary": "The slender lateral leg bone ends in the outer ankle prominence.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "mirrored from right",
+    "landmarks": [
+      {
+        "id": "LFbH",
+        "sourceMesh": "FibulaL",
+        "sourceVertexIndex1Based": 346,
+        "sourceDescription": "Left Fibula Head",
+        "position": [
+          0.13746282529399023,
+          -0.4893450511497367,
+          -0.04398766514666607
+        ],
+        "label": "Head of fibula",
+        "published": true,
+        "evidence": "MAT LandmarkDescriptions and paper Table 1",
+        "structureId": "lower-fibulal",
+        "reviewStatus": "draft",
+        "expertReviewer": null,
+        "expertReviewedAt": null
+      },
+      {
+        "id": "LFbLM",
+        "sourceMesh": "FibulaL",
+        "sourceVertexIndex1Based": 1401,
+        "sourceDescription": "Left Fibula Lateral Malleolus",
+        "position": [
+          0.11866271553885159,
+          -0.8225981446068895,
+          -0.05772889156328937
+        ],
+        "label": "Lateral malleolus of fibula",
+        "published": true,
+        "evidence": "MAT LandmarkDescriptions and paper Table 1",
+        "structureId": "lower-fibulal",
+        "reviewStatus": "draft",
+        "expertReviewer": null,
+        "expertReviewedAt": null
+      }
+    ],
+    "vertices": 1928,
+    "triangles": 3852,
+    "bounds": [
+      [
+        0.10038170863042267,
+        -0.83021126499379,
+        -0.06031069612416126
+      ],
+      [
+        0.15154768321871404,
+        -0.4892228755065397,
+        -0.02755312044342701
+      ]
+    ]
+  },
+  {
+    "id": "lower-talusr",
+    "name": "Right talus",
+    "sourceName": "TalusR",
+    "sourceConcept": "BMFToolkit:TalusR",
+    "region": "Foot · tarsals",
+    "layer": "skeleton",
+    "side": "right",
+    "synonyms": [
+      "ankle",
+      "tarsal"
+    ],
+    "summary": "The talus connects the foot with the leg at the ankle.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "right-side CT segmentation, smoothed and posed",
+    "landmarks": [],
+    "vertices": 1816,
+    "triangles": 3628,
+    "bounds": [
+      [
+        -0.11095864072543099,
+        -0.8453792768096973,
+        -0.05255622211449242
+      ],
+      [
+        -0.06656181696375259,
+        -0.8102310000007139,
+        0.007411719713456358
+      ]
+    ]
+  },
+  {
+    "id": "lower-talusl",
+    "name": "Left talus",
+    "sourceName": "TalusL",
+    "sourceConcept": "BMFToolkit:TalusL",
+    "region": "Foot · tarsals",
+    "layer": "skeleton",
+    "side": "left",
+    "synonyms": [
+      "ankle",
+      "tarsal"
+    ],
+    "summary": "The talus connects the foot with the leg at the ankle.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "mirrored from right",
+    "landmarks": [],
+    "vertices": 1816,
+    "triangles": 3628,
+    "bounds": [
+      [
+        0.06656181696375259,
+        -0.8453792768096973,
+        -0.05255622211449241
+      ],
+      [
+        0.11095864072543099,
+        -0.8102310000007139,
+        0.00741171971345637
+      ]
+    ]
+  },
+  {
+    "id": "lower-calcaneusr",
+    "name": "Right calcaneus",
+    "sourceName": "CalcaneusR",
+    "sourceConcept": "BMFToolkit:CalcaneusR",
+    "region": "Foot · tarsals",
+    "layer": "skeleton",
+    "side": "right",
+    "synonyms": [
+      "heel bone",
+      "tarsal"
+    ],
+    "summary": "The calcaneus forms the heel.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "right-side CT segmentation, smoothed and posed",
+    "landmarks": [],
+    "vertices": 2865,
+    "triangles": 5726,
+    "bounds": [
+      [
+        -0.12260343472591693,
+        -0.8967772744839461,
+        -0.07107365640355885
+      ],
+      [
+        -0.06082894124642164,
+        -0.8390301393910977,
+        -0.0008338159427647217
+      ]
+    ]
+  },
+  {
+    "id": "lower-calcaneusl",
+    "name": "Left calcaneus",
+    "sourceName": "CalcaneusL",
+    "sourceConcept": "BMFToolkit:CalcaneusL",
+    "region": "Foot · tarsals",
+    "layer": "skeleton",
+    "side": "left",
+    "synonyms": [
+      "heel bone",
+      "tarsal"
+    ],
+    "summary": "The calcaneus forms the heel.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "mirrored from right",
+    "landmarks": [],
+    "vertices": 2865,
+    "triangles": 5726,
+    "bounds": [
+      [
+        0.06082894124642164,
+        -0.8967772744839461,
+        -0.07107365640355885
+      ],
+      [
+        0.12260343472591693,
+        -0.8390301393910977,
+        -0.0008338159427647095
+      ]
+    ]
+  },
+  {
+    "id": "lower-navicularr",
+    "name": "Right navicular",
+    "sourceName": "NavicularR",
+    "sourceConcept": "BMFToolkit:NavicularR",
+    "region": "Foot · tarsals",
+    "layer": "skeleton",
+    "side": "right",
+    "synonyms": [
+      "tarsal"
+    ],
+    "summary": "A tarsal bone between the talus and cuneiforms.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "right-side CT segmentation, smoothed and posed",
+    "landmarks": [],
+    "vertices": 740,
+    "triangles": 1476,
+    "bounds": [
+      [
+        -0.11759316803641377,
+        -0.8507313399018706,
+        -0.0019570408230586123
+      ],
+      [
+        -0.07921870529606743,
+        -0.8202178364724528,
+        0.02331601414779808
+      ]
+    ]
+  },
+  {
+    "id": "lower-navicularl",
+    "name": "Left navicular",
+    "sourceName": "NavicularL",
+    "sourceConcept": "BMFToolkit:NavicularL",
+    "region": "Foot · tarsals",
+    "layer": "skeleton",
+    "side": "left",
+    "synonyms": [
+      "tarsal"
+    ],
+    "summary": "A tarsal bone between the talus and cuneiforms.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "mirrored from right",
+    "landmarks": [],
+    "vertices": 740,
+    "triangles": 1476,
+    "bounds": [
+      [
+        0.07921870529606743,
+        -0.8507313399018706,
+        -0.0019570408230585984
+      ],
+      [
+        0.11759316803641377,
+        -0.8202178364724528,
+        0.023316014147798093
+      ]
+    ]
+  },
+  {
+    "id": "lower-cuboidr",
+    "name": "Right cuboid",
+    "sourceName": "CuboidR",
+    "sourceConcept": "BMFToolkit:CuboidR",
+    "region": "Foot · tarsals",
+    "layer": "skeleton",
+    "side": "right",
+    "synonyms": [
+      "tarsal"
+    ],
+    "summary": "A tarsal bone in front of the calcaneus.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "right-side CT segmentation, smoothed and posed",
+    "landmarks": [],
+    "vertices": 802,
+    "triangles": 1600,
+    "bounds": [
+      [
+        -0.1322805109801198,
+        -0.8755367313614805,
+        -0.008501588093521327
+      ],
+      [
+        -0.0940279598850209,
+        -0.8439622553542284,
+        0.021530826535190437
+      ]
+    ]
+  },
+  {
+    "id": "lower-cuboidl",
+    "name": "Left cuboid",
+    "sourceName": "CuboidL",
+    "sourceConcept": "BMFToolkit:CuboidL",
+    "region": "Foot · tarsals",
+    "layer": "skeleton",
+    "side": "left",
+    "synonyms": [
+      "tarsal"
+    ],
+    "summary": "A tarsal bone in front of the calcaneus.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "mirrored from right",
+    "landmarks": [],
+    "vertices": 802,
+    "triangles": 1600,
+    "bounds": [
+      [
+        0.0940279598850209,
+        -0.8755367313614805,
+        -0.008501588093521313
+      ],
+      [
+        0.1322805109801198,
+        -0.8439622553542284,
+        0.02153082653519045
+      ]
+    ]
+  },
+  {
+    "id": "lower-medialcuneiformr",
+    "name": "Right medial cuneiform",
+    "sourceName": "MedialCuneiformR",
+    "sourceConcept": "BMFToolkit:MedialCuneiformR",
+    "region": "Foot · tarsals",
+    "layer": "skeleton",
+    "side": "right",
+    "synonyms": [
+      "tarsal",
+      "first cuneiform"
+    ],
+    "summary": "One of the three cuneiform bones of the foot.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "right-side CT segmentation, smoothed and posed",
+    "landmarks": [],
+    "vertices": 678,
+    "triangles": 1352,
+    "bounds": [
+      [
+        -0.10272392744680178,
+        -0.8672982889000538,
+        0.016329414918354355
+      ],
+      [
+        -0.07923879471215355,
+        -0.8345938903496363,
+        0.0495907169115976
+      ]
+    ]
+  },
+  {
+    "id": "lower-medialcuneiforml",
+    "name": "Left medial cuneiform",
+    "sourceName": "MedialCuneiformL",
+    "sourceConcept": "BMFToolkit:MedialCuneiformL",
+    "region": "Foot · tarsals",
+    "layer": "skeleton",
+    "side": "left",
+    "synonyms": [
+      "tarsal",
+      "first cuneiform"
+    ],
+    "summary": "One of the three cuneiform bones of the foot.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "mirrored from right",
+    "landmarks": [],
+    "vertices": 678,
+    "triangles": 1352,
+    "bounds": [
+      [
+        0.07923879471215355,
+        -0.8672982889000538,
+        0.016329414918354362
+      ],
+      [
+        0.10272392744680178,
+        -0.8345938903496363,
+        0.04959071691159762
+      ]
+    ]
+  },
+  {
+    "id": "lower-intermediatecuneiformr",
+    "name": "Right intermediate cuneiform",
+    "sourceName": "IntermediateCuneiformR",
+    "sourceConcept": "BMFToolkit:IntermediateCuneiformR",
+    "region": "Foot · tarsals",
+    "layer": "skeleton",
+    "side": "right",
+    "synonyms": [
+      "tarsal",
+      "second cuneiform"
+    ],
+    "summary": "One of the three cuneiform bones of the foot.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "right-side CT segmentation, smoothed and posed",
+    "landmarks": [],
+    "vertices": 372,
+    "triangles": 740,
+    "bounds": [
+      [
+        -0.11339305335933698,
+        -0.8558817802082791,
+        0.01817391060012766
+      ],
+      [
+        -0.09415097088658184,
+        -0.8328306089901151,
+        0.03937672289308252
+      ]
+    ]
+  },
+  {
+    "id": "lower-intermediatecuneiforml",
+    "name": "Left intermediate cuneiform",
+    "sourceName": "IntermediateCuneiformL",
+    "sourceConcept": "BMFToolkit:IntermediateCuneiformL",
+    "region": "Foot · tarsals",
+    "layer": "skeleton",
+    "side": "left",
+    "synonyms": [
+      "tarsal",
+      "second cuneiform"
+    ],
+    "summary": "One of the three cuneiform bones of the foot.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "mirrored from right",
+    "landmarks": [],
+    "vertices": 372,
+    "triangles": 740,
+    "bounds": [
+      [
+        0.09415097088658184,
+        -0.8558817802082791,
+        0.018173910600127678
+      ],
+      [
+        0.11339305335933698,
+        -0.8328306089901151,
+        0.039376722893082534
+      ]
+    ]
+  },
+  {
+    "id": "lower-lateralcuneiformr",
+    "name": "Right lateral cuneiform",
+    "sourceName": "LateralCuneiformR",
+    "sourceConcept": "BMFToolkit:LateralCuneiformR",
+    "region": "Foot · tarsals",
+    "layer": "skeleton",
+    "side": "right",
+    "synonyms": [
+      "tarsal",
+      "third cuneiform"
+    ],
+    "summary": "One of the three cuneiform bones of the foot.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "right-side CT segmentation, smoothed and posed",
+    "landmarks": [],
+    "vertices": 454,
+    "triangles": 904,
+    "bounds": [
+      [
+        -0.12551716544845284,
+        -0.8612894957022617,
+        0.011811272627389733
+      ],
+      [
+        -0.10145960342530558,
+        -0.8361320660377137,
+        0.03660777547262727
+      ]
+    ]
+  },
+  {
+    "id": "lower-lateralcuneiforml",
+    "name": "Left lateral cuneiform",
+    "sourceName": "LateralCuneiformL",
+    "sourceConcept": "BMFToolkit:LateralCuneiformL",
+    "region": "Foot · tarsals",
+    "layer": "skeleton",
+    "side": "left",
+    "synonyms": [
+      "tarsal",
+      "third cuneiform"
+    ],
+    "summary": "One of the three cuneiform bones of the foot.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "mirrored from right",
+    "landmarks": [],
+    "vertices": 454,
+    "triangles": 904,
+    "bounds": [
+      [
+        0.10145960342530558,
+        -0.8612894957022617,
+        0.011811272627389747
+      ],
+      [
+        0.12551716544845284,
+        -0.8361320660377137,
+        0.03660777547262729
+      ]
+    ]
+  },
+  {
+    "id": "lower-firstmetatarsalr",
+    "name": "Right metatarsal 1",
+    "sourceName": "FirstMetatarsalR",
+    "sourceConcept": "BMFToolkit:FirstMetatarsalR",
+    "region": "Foot · metatarsals",
+    "layer": "skeleton",
+    "side": "right",
+    "synonyms": [
+      "first",
+      "1",
+      "toe",
+      "foot"
+    ],
+    "summary": "One of the five metatarsals, numbered from the great-toe side.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "right-side CT segmentation, smoothed and posed",
+    "landmarks": [],
+    "vertices": 1638,
+    "triangles": 3272,
+    "bounds": [
+      [
+        -0.10626917338736769,
+        -0.8811024222436683,
+        0.03823048189411295
+      ],
+      [
+        -0.08307345182213476,
+        -0.8419634326044555,
+        0.10432536356421997
+      ]
+    ]
+  },
+  {
+    "id": "lower-firstmetatarsall",
+    "name": "Left metatarsal 1",
+    "sourceName": "FirstMetatarsalL",
+    "sourceConcept": "BMFToolkit:FirstMetatarsalL",
+    "region": "Foot · metatarsals",
+    "layer": "skeleton",
+    "side": "left",
+    "synonyms": [
+      "first",
+      "1",
+      "toe",
+      "foot"
+    ],
+    "summary": "One of the five metatarsals, numbered from the great-toe side.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "mirrored from right",
+    "landmarks": [],
+    "vertices": 1638,
+    "triangles": 3272,
+    "bounds": [
+      [
+        0.08307345182213476,
+        -0.8811024222436683,
+        0.03823048189411296
+      ],
+      [
+        0.10626917338736769,
+        -0.8419634326044555,
+        0.10432536356421997
+      ]
+    ]
+  },
+  {
+    "id": "lower-secondmetatarsalr",
+    "name": "Right metatarsal 2",
+    "sourceName": "SecondMetatarsalR",
+    "sourceConcept": "BMFToolkit:SecondMetatarsalR",
+    "region": "Foot · metatarsals",
+    "layer": "skeleton",
+    "side": "right",
+    "synonyms": [
+      "second",
+      "2",
+      "toe",
+      "foot"
+    ],
+    "summary": "One of the five metatarsals, numbered from the great-toe side.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "right-side CT segmentation, smoothed and posed",
+    "landmarks": [],
+    "vertices": 1140,
+    "triangles": 2276,
+    "bounds": [
+      [
+        -0.12241475123032303,
+        -0.8839353467388396,
+        0.03263502731403298
+      ],
+      [
+        -0.10184848439366413,
+        -0.8378543563276982,
+        0.10141787454067325
+      ]
+    ]
+  },
+  {
+    "id": "lower-secondmetatarsall",
+    "name": "Left metatarsal 2",
+    "sourceName": "SecondMetatarsalL",
+    "sourceConcept": "BMFToolkit:SecondMetatarsalL",
+    "region": "Foot · metatarsals",
+    "layer": "skeleton",
+    "side": "left",
+    "synonyms": [
+      "second",
+      "2",
+      "toe",
+      "foot"
+    ],
+    "summary": "One of the five metatarsals, numbered from the great-toe side.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "mirrored from right",
+    "landmarks": [],
+    "vertices": 1140,
+    "triangles": 2276,
+    "bounds": [
+      [
+        0.10184848439366413,
+        -0.8839353467388396,
+        0.03263502731403299
+      ],
+      [
+        0.12241475123032303,
+        -0.8378543563276982,
+        0.10141787454067328
+      ]
+    ]
+  },
+  {
+    "id": "lower-thirdmetatarsalr",
+    "name": "Right metatarsal 3",
+    "sourceName": "ThirdMetatarsalR",
+    "sourceConcept": "BMFToolkit:ThirdMetatarsalR",
+    "region": "Foot · metatarsals",
+    "layer": "skeleton",
+    "side": "right",
+    "synonyms": [
+      "third",
+      "3",
+      "toe",
+      "foot"
+    ],
+    "summary": "One of the five metatarsals, numbered from the great-toe side.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "right-side CT segmentation, smoothed and posed",
+    "landmarks": [],
+    "vertices": 1078,
+    "triangles": 2152,
+    "bounds": [
+      [
+        -0.1325735534303177,
+        -0.8852247569667808,
+        0.029856493999972762
+      ],
+      [
+        -0.108585954402933,
+        -0.8455053829913245,
+        0.09612302307781213
+      ]
+    ]
+  },
+  {
+    "id": "lower-thirdmetatarsall",
+    "name": "Left metatarsal 3",
+    "sourceName": "ThirdMetatarsalL",
+    "sourceConcept": "BMFToolkit:ThirdMetatarsalL",
+    "region": "Foot · metatarsals",
+    "layer": "skeleton",
+    "side": "left",
+    "synonyms": [
+      "third",
+      "3",
+      "toe",
+      "foot"
+    ],
+    "summary": "One of the five metatarsals, numbered from the great-toe side.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "mirrored from right",
+    "landmarks": [],
+    "vertices": 1078,
+    "triangles": 2152,
+    "bounds": [
+      [
+        0.108585954402933,
+        -0.8852247569667808,
+        0.029856493999972776
+      ],
+      [
+        0.1325735534303177,
+        -0.8455053829913245,
+        0.09612302307781216
+      ]
+    ]
+  },
+  {
+    "id": "lower-fourthmetatarsalr",
+    "name": "Right metatarsal 4",
+    "sourceName": "FourthMetatarsalR",
+    "sourceConcept": "BMFToolkit:FourthMetatarsalR",
+    "region": "Foot · metatarsals",
+    "layer": "skeleton",
+    "side": "right",
+    "synonyms": [
+      "fourth",
+      "4",
+      "toe",
+      "foot"
+    ],
+    "summary": "One of the five metatarsals, numbered from the great-toe side.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "right-side CT segmentation, smoothed and posed",
+    "landmarks": [],
+    "vertices": 1009,
+    "triangles": 2014,
+    "bounds": [
+      [
+        -0.1402267046951981,
+        -0.8901299187751326,
+        0.017726235156793443
+      ],
+      [
+        -0.11641741424916557,
+        -0.8534053021638918,
+        0.08242769502086279
+      ]
+    ]
+  },
+  {
+    "id": "lower-fourthmetatarsall",
+    "name": "Left metatarsal 4",
+    "sourceName": "FourthMetatarsalL",
+    "sourceConcept": "BMFToolkit:FourthMetatarsalL",
+    "region": "Foot · metatarsals",
+    "layer": "skeleton",
+    "side": "left",
+    "synonyms": [
+      "fourth",
+      "4",
+      "toe",
+      "foot"
+    ],
+    "summary": "One of the five metatarsals, numbered from the great-toe side.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "mirrored from right",
+    "landmarks": [],
+    "vertices": 1009,
+    "triangles": 2014,
+    "bounds": [
+      [
+        0.11641741424916557,
+        -0.8901299187751326,
+        0.017726235156793457
+      ],
+      [
+        0.1402267046951981,
+        -0.8534053021638918,
+        0.08242769502086283
+      ]
+    ]
+  },
+  {
+    "id": "lower-fifthmetatarsalr",
+    "name": "Right metatarsal 5",
+    "sourceName": "FifthMetatarsalR",
+    "sourceConcept": "BMFToolkit:FifthMetatarsalR",
+    "region": "Foot · metatarsals",
+    "layer": "skeleton",
+    "side": "right",
+    "synonyms": [
+      "fifth",
+      "5",
+      "toe",
+      "foot"
+    ],
+    "summary": "One of the five metatarsals, numbered from the great-toe side.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "right-side CT segmentation, smoothed and posed",
+    "landmarks": [],
+    "vertices": 1043,
+    "triangles": 2082,
+    "bounds": [
+      [
+        -0.15167148041466255,
+        -0.8904292156038985,
+        0.0013440677715491265
+      ],
+      [
+        -0.12303739680172711,
+        -0.861842924478939,
+        0.07113673282293381
+      ]
+    ]
+  },
+  {
+    "id": "lower-fifthmetatarsall",
+    "name": "Left metatarsal 5",
+    "sourceName": "FifthMetatarsalL",
+    "sourceConcept": "BMFToolkit:FifthMetatarsalL",
+    "region": "Foot · metatarsals",
+    "layer": "skeleton",
+    "side": "left",
+    "synonyms": [
+      "fifth",
+      "5",
+      "toe",
+      "foot"
+    ],
+    "summary": "One of the five metatarsals, numbered from the great-toe side.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "mirrored from right",
+    "landmarks": [],
+    "vertices": 1043,
+    "triangles": 2082,
+    "bounds": [
+      [
+        0.12303739680172711,
+        -0.8904292156038985,
+        0.001344067771549143
+      ],
+      [
+        0.15167148041466255,
+        -0.861842924478939,
+        0.07113673282293384
+      ]
+    ]
+  },
+  {
+    "id": "lower-firstproxphalanxr",
+    "name": "Right toe 1 · proximal phalanx",
+    "sourceName": "FirstProxPhalanxR",
+    "sourceConcept": "BMFToolkit:FirstProxPhalanxR",
+    "region": "Foot · phalanges",
+    "layer": "skeleton",
+    "side": "right",
+    "synonyms": [
+      "first",
+      "1",
+      "toe",
+      "foot"
+    ],
+    "summary": "A toe bone. The great toe has two phalanges; toes 2–5 have three.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "right-side CT segmentation, smoothed and posed",
+    "landmarks": [],
+    "vertices": 943,
+    "triangles": 1882,
+    "bounds": [
+      [
+        -0.1067119868203122,
+        -0.8860227368294903,
+        0.10295990070399297
+      ],
+      [
+        -0.08140522342823035,
+        -0.8636084666668131,
+        0.137690319179791
+      ]
+    ]
+  },
+  {
+    "id": "lower-firstproxphalanxl",
+    "name": "Left toe 1 · proximal phalanx",
+    "sourceName": "FirstProxPhalanxL",
+    "sourceConcept": "BMFToolkit:FirstProxPhalanxL",
+    "region": "Foot · phalanges",
+    "layer": "skeleton",
+    "side": "left",
+    "synonyms": [
+      "first",
+      "1",
+      "toe",
+      "foot"
+    ],
+    "summary": "A toe bone. The great toe has two phalanges; toes 2–5 have three.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "mirrored from right",
+    "landmarks": [],
+    "vertices": 943,
+    "triangles": 1882,
+    "bounds": [
+      [
+        0.08140522342823035,
+        -0.8860227368294903,
+        0.10295990070399297
+      ],
+      [
+        0.1067119868203122,
+        -0.8636084666668131,
+        0.137690319179791
+      ]
+    ]
+  },
+  {
+    "id": "lower-secondproxphalanxr",
+    "name": "Right toe 2 · proximal phalanx",
+    "sourceName": "SecondProxPhalanxR",
+    "sourceConcept": "BMFToolkit:SecondProxPhalanxR",
+    "region": "Foot · phalanges",
+    "layer": "skeleton",
+    "side": "right",
+    "synonyms": [
+      "second",
+      "2",
+      "toe",
+      "foot"
+    ],
+    "summary": "A toe bone. The great toe has two phalanges; toes 2–5 have three.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "right-side CT segmentation, smoothed and posed",
+    "landmarks": [],
+    "vertices": 522,
+    "triangles": 1040,
+    "bounds": [
+      [
+        -0.12228992228879473,
+        -0.8848287370000001,
+        0.1003357541522485
+      ],
+      [
+        -0.10859769393120558,
+        -0.870007961,
+        0.13277867291904916
+      ]
+    ]
+  },
+  {
+    "id": "lower-secondproxphalanxl",
+    "name": "Left toe 2 · proximal phalanx",
+    "sourceName": "SecondProxPhalanxL",
+    "sourceConcept": "BMFToolkit:SecondProxPhalanxL",
+    "region": "Foot · phalanges",
+    "layer": "skeleton",
+    "side": "left",
+    "synonyms": [
+      "second",
+      "2",
+      "toe",
+      "foot"
+    ],
+    "summary": "A toe bone. The great toe has two phalanges; toes 2–5 have three.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "mirrored from right",
+    "landmarks": [],
+    "vertices": 522,
+    "triangles": 1040,
+    "bounds": [
+      [
+        0.10859769393120558,
+        -0.8848287370000001,
+        0.10033575415224853
+      ],
+      [
+        0.1222899222887947,
+        -0.870007961,
+        0.13277867291904916
+      ]
+    ]
+  },
+  {
+    "id": "lower-thirdproxphalanxr",
+    "name": "Right toe 3 · proximal phalanx",
+    "sourceName": "ThirdProxPhalanxR",
+    "sourceConcept": "BMFToolkit:ThirdProxPhalanxR",
+    "region": "Foot · phalanges",
+    "layer": "skeleton",
+    "side": "right",
+    "synonyms": [
+      "third",
+      "3",
+      "toe",
+      "foot"
+    ],
+    "summary": "A toe bone. The great toe has two phalanges; toes 2–5 have three.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "right-side CT segmentation, smoothed and posed",
+    "landmarks": [],
+    "vertices": 397,
+    "triangles": 790,
+    "bounds": [
+      [
+        -0.13619484781333824,
+        -0.8843662950000001,
+        0.09504258758605723
+      ],
+      [
+        -0.12101463613082714,
+        -0.871405308,
+        0.12413690327892941
+      ]
+    ]
+  },
+  {
+    "id": "lower-thirdproxphalanxl",
+    "name": "Left toe 3 · proximal phalanx",
+    "sourceName": "ThirdProxPhalanxL",
+    "sourceConcept": "BMFToolkit:ThirdProxPhalanxL",
+    "region": "Foot · phalanges",
+    "layer": "skeleton",
+    "side": "left",
+    "synonyms": [
+      "third",
+      "3",
+      "toe",
+      "foot"
+    ],
+    "summary": "A toe bone. The great toe has two phalanges; toes 2–5 have three.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "mirrored from right",
+    "landmarks": [],
+    "vertices": 397,
+    "triangles": 790,
+    "bounds": [
+      [
+        0.12101463613082714,
+        -0.8843662950000001,
+        0.09504258758605726
+      ],
+      [
+        0.13619484781333824,
+        -0.871405308,
+        0.12413690327892944
+      ]
+    ]
+  },
+  {
+    "id": "lower-fourthproxphalanxr",
+    "name": "Right toe 4 · proximal phalanx",
+    "sourceName": "FourthProxPhalanxR",
+    "sourceConcept": "BMFToolkit:FourthProxPhalanxR",
+    "region": "Foot · phalanges",
+    "layer": "skeleton",
+    "side": "right",
+    "synonyms": [
+      "fourth",
+      "4",
+      "toe",
+      "foot"
+    ],
+    "summary": "A toe bone. The great toe has two phalanges; toes 2–5 have three.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "right-side CT segmentation, smoothed and posed",
+    "landmarks": [],
+    "vertices": 362,
+    "triangles": 720,
+    "bounds": [
+      [
+        -0.14540963407919805,
+        -0.8903510548023065,
+        0.08188402107978167
+      ],
+      [
+        -0.13046886384750747,
+        -0.8783558635123838,
+        0.11064347380581678
+      ]
+    ]
+  },
+  {
+    "id": "lower-fourthproxphalanxl",
+    "name": "Left toe 4 · proximal phalanx",
+    "sourceName": "FourthProxPhalanxL",
+    "sourceConcept": "BMFToolkit:FourthProxPhalanxL",
+    "region": "Foot · phalanges",
+    "layer": "skeleton",
+    "side": "left",
+    "synonyms": [
+      "fourth",
+      "4",
+      "toe",
+      "foot"
+    ],
+    "summary": "A toe bone. The great toe has two phalanges; toes 2–5 have three.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "mirrored from right",
+    "landmarks": [],
+    "vertices": 362,
+    "triangles": 720,
+    "bounds": [
+      [
+        0.13046886384750747,
+        -0.8903510548023065,
+        0.08188402107978171
+      ],
+      [
+        0.14540963407919805,
+        -0.8783558635123838,
+        0.11064347380581681
+      ]
+    ]
+  },
+  {
+    "id": "lower-fifthproxphalanxr",
+    "name": "Right toe 5 · proximal phalanx",
+    "sourceName": "FifthProxPhalanxR",
+    "sourceConcept": "BMFToolkit:FifthProxPhalanxR",
+    "region": "Foot · phalanges",
+    "layer": "skeleton",
+    "side": "right",
+    "synonyms": [
+      "fifth",
+      "5",
+      "toe",
+      "foot"
+    ],
+    "summary": "A toe bone. The great toe has two phalanges; toes 2–5 have three.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "right-side CT segmentation, smoothed and posed",
+    "landmarks": [],
+    "vertices": 224,
+    "triangles": 444,
+    "bounds": [
+      [
+        -0.15957608921593452,
+        -0.8891399803203501,
+        0.07387228539584954
+      ],
+      [
+        -0.1433643968789882,
+        -0.8779675763880798,
+        0.09996622186862159
+      ]
+    ]
+  },
+  {
+    "id": "lower-fifthproxphalanxl",
+    "name": "Left toe 5 · proximal phalanx",
+    "sourceName": "FifthProxPhalanxL",
+    "sourceConcept": "BMFToolkit:FifthProxPhalanxL",
+    "region": "Foot · phalanges",
+    "layer": "skeleton",
+    "side": "left",
+    "synonyms": [
+      "fifth",
+      "5",
+      "toe",
+      "foot"
+    ],
+    "summary": "A toe bone. The great toe has two phalanges; toes 2–5 have three.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "mirrored from right",
+    "landmarks": [],
+    "vertices": 224,
+    "triangles": 444,
+    "bounds": [
+      [
+        0.1433643968789882,
+        -0.8891399803203501,
+        0.07387228539584957
+      ],
+      [
+        0.15957608921593452,
+        -0.8779675763880798,
+        0.09996622186862161
+      ]
+    ]
+  },
+  {
+    "id": "lower-secondmidphalanxr",
+    "name": "Right toe 2 · middle phalanx",
+    "sourceName": "SecondMidPhalanxR",
+    "sourceConcept": "BMFToolkit:SecondMidPhalanxR",
+    "region": "Foot · phalanges",
+    "layer": "skeleton",
+    "side": "right",
+    "synonyms": [
+      "second",
+      "2",
+      "toe",
+      "foot"
+    ],
+    "summary": "A toe bone. The great toe has two phalanges; toes 2–5 have three.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "right-side CT segmentation, smoothed and posed",
+    "landmarks": [],
+    "vertices": 550,
+    "triangles": 1096,
+    "bounds": [
+      [
+        -0.10434061984304423,
+        -0.8890210540477784,
+        0.13481461400679062
+      ],
+      [
+        -0.08512281034220488,
+        -0.87092367535848,
+        0.1633558663724318
+      ]
+    ]
+  },
+  {
+    "id": "lower-secondmidphalanxl",
+    "name": "Left toe 2 · middle phalanx",
+    "sourceName": "SecondMidPhalanxL",
+    "sourceConcept": "BMFToolkit:SecondMidPhalanxL",
+    "region": "Foot · phalanges",
+    "layer": "skeleton",
+    "side": "left",
+    "synonyms": [
+      "second",
+      "2",
+      "toe",
+      "foot"
+    ],
+    "summary": "A toe bone. The great toe has two phalanges; toes 2–5 have three.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "mirrored from right",
+    "landmarks": [],
+    "vertices": 550,
+    "triangles": 1096,
+    "bounds": [
+      [
+        0.08512281034220485,
+        -0.8890210540477784,
+        0.13481461400679062
+      ],
+      [
+        0.1043406198430442,
+        -0.87092367535848,
+        0.1633558663724318
+      ]
+    ]
+  },
+  {
+    "id": "lower-thirdmidphalanxr",
+    "name": "Right toe 3 · middle phalanx",
+    "sourceName": "ThirdMidPhalanxR",
+    "sourceConcept": "BMFToolkit:ThirdMidPhalanxR",
+    "region": "Foot · phalanges",
+    "layer": "skeleton",
+    "side": "right",
+    "synonyms": [
+      "third",
+      "3",
+      "toe",
+      "foot"
+    ],
+    "summary": "A toe bone. The great toe has two phalanges; toes 2–5 have three.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "right-side CT segmentation, smoothed and posed",
+    "landmarks": [],
+    "vertices": 244,
+    "triangles": 484,
+    "bounds": [
+      [
+        -0.12126650866586537,
+        -0.8874813263788104,
+        0.1328831078714985
+      ],
+      [
+        -0.11038098210704815,
+        -0.8760812873080907,
+        0.14869900866956057
+      ]
+    ]
+  },
+  {
+    "id": "lower-thirdmidphalanxl",
+    "name": "Left toe 3 · middle phalanx",
+    "sourceName": "ThirdMidPhalanxL",
+    "sourceConcept": "BMFToolkit:ThirdMidPhalanxL",
+    "region": "Foot · phalanges",
+    "layer": "skeleton",
+    "side": "left",
+    "synonyms": [
+      "third",
+      "3",
+      "toe",
+      "foot"
+    ],
+    "summary": "A toe bone. The great toe has two phalanges; toes 2–5 have three.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "mirrored from right",
+    "landmarks": [],
+    "vertices": 244,
+    "triangles": 484,
+    "bounds": [
+      [
+        0.11038098210704812,
+        -0.8874813263788104,
+        0.1328831078714985
+      ],
+      [
+        0.12126650866586534,
+        -0.8760812873080907,
+        0.14869900866956057
+      ]
+    ]
+  },
+  {
+    "id": "lower-fourthmidphalanxr",
+    "name": "Right toe 4 · middle phalanx",
+    "sourceName": "FourthMidPhalanxR",
+    "sourceConcept": "BMFToolkit:FourthMidPhalanxR",
+    "region": "Foot · phalanges",
+    "layer": "skeleton",
+    "side": "right",
+    "synonyms": [
+      "fourth",
+      "4",
+      "toe",
+      "foot"
+    ],
+    "summary": "A toe bone. The great toe has two phalanges; toes 2–5 have three.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "right-side CT segmentation, smoothed and posed",
+    "landmarks": [],
+    "vertices": 178,
+    "triangles": 352,
+    "bounds": [
+      [
+        -0.136488335614954,
+        -0.8881854889999999,
+        0.12276981534071497
+      ],
+      [
+        -0.12465951919338543,
+        -0.877305906,
+        0.13585678301903936
+      ]
+    ]
+  },
+  {
+    "id": "lower-fourthmidphalanxl",
+    "name": "Left toe 4 · middle phalanx",
+    "sourceName": "FourthMidPhalanxL",
+    "sourceConcept": "BMFToolkit:FourthMidPhalanxL",
+    "region": "Foot · phalanges",
+    "layer": "skeleton",
+    "side": "left",
+    "synonyms": [
+      "fourth",
+      "4",
+      "toe",
+      "foot"
+    ],
+    "summary": "A toe bone. The great toe has two phalanges; toes 2–5 have three.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "mirrored from right",
+    "landmarks": [],
+    "vertices": 178,
+    "triangles": 352,
+    "bounds": [
+      [
+        0.1246595191933854,
+        -0.8881854889999999,
+        0.122769815340715
+      ],
+      [
+        0.136488335614954,
+        -0.877305906,
+        0.13585678301903936
+      ]
+    ]
+  },
+  {
+    "id": "lower-fifthmidphalanxr",
+    "name": "Right toe 5 · middle phalanx",
+    "sourceName": "FifthMidPhalanxR",
+    "sourceConcept": "BMFToolkit:FifthMidPhalanxR",
+    "region": "Foot · phalanges",
+    "layer": "skeleton",
+    "side": "right",
+    "synonyms": [
+      "fifth",
+      "5",
+      "toe",
+      "foot"
+    ],
+    "summary": "A toe bone. The great toe has two phalanges; toes 2–5 have three.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "right-side CT segmentation, smoothed and posed",
+    "landmarks": [],
+    "vertices": 163,
+    "triangles": 322,
+    "bounds": [
+      [
+        -0.14668711690916492,
+        -0.8929221701962194,
+        0.10850664333107854
+      ],
+      [
+        -0.1359480876995802,
+        -0.8838374098324588,
+        0.121141344578088
+      ]
+    ]
+  },
+  {
+    "id": "lower-fifthmidphalanxl",
+    "name": "Left toe 5 · middle phalanx",
+    "sourceName": "FifthMidPhalanxL",
+    "sourceConcept": "BMFToolkit:FifthMidPhalanxL",
+    "region": "Foot · phalanges",
+    "layer": "skeleton",
+    "side": "left",
+    "synonyms": [
+      "fifth",
+      "5",
+      "toe",
+      "foot"
+    ],
+    "summary": "A toe bone. The great toe has two phalanges; toes 2–5 have three.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "mirrored from right",
+    "landmarks": [],
+    "vertices": 163,
+    "triangles": 322,
+    "bounds": [
+      [
+        0.1359480876995802,
+        -0.8929221701962194,
+        0.10850664333107857
+      ],
+      [
+        0.14668711690916492,
+        -0.8838374098324588,
+        0.12114134457808803
+      ]
+    ]
+  },
+  {
+    "id": "lower-firstdistphalanxr",
+    "name": "Right toe 1 · distal phalanx",
+    "sourceName": "FirstDistPhalanxR",
+    "sourceConcept": "BMFToolkit:FirstDistPhalanxR",
+    "region": "Foot · phalanges",
+    "layer": "skeleton",
+    "side": "right",
+    "synonyms": [
+      "first",
+      "1",
+      "toe",
+      "foot"
+    ],
+    "summary": "A toe bone. The great toe has two phalanges; toes 2–5 have three.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "right-side CT segmentation, smoothed and posed",
+    "landmarks": [],
+    "vertices": 127,
+    "triangles": 250,
+    "bounds": [
+      [
+        -0.1616809008901094,
+        -0.8930177362870773,
+        0.09907752585818083
+      ],
+      [
+        -0.15134566413407424,
+        -0.8851275858507259,
+        0.11022562721226857
+      ]
+    ]
+  },
+  {
+    "id": "lower-firstdistphalanxl",
+    "name": "Left toe 1 · distal phalanx",
+    "sourceName": "FirstDistPhalanxL",
+    "sourceConcept": "BMFToolkit:FirstDistPhalanxL",
+    "region": "Foot · phalanges",
+    "layer": "skeleton",
+    "side": "left",
+    "synonyms": [
+      "first",
+      "1",
+      "toe",
+      "foot"
+    ],
+    "summary": "A toe bone. The great toe has two phalanges; toes 2–5 have three.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "mirrored from right",
+    "landmarks": [],
+    "vertices": 127,
+    "triangles": 250,
+    "bounds": [
+      [
+        0.15134566413407424,
+        -0.8930177362870773,
+        0.09907752585818086
+      ],
+      [
+        0.1616809008901094,
+        -0.8851275858507259,
+        0.11022562721226861
+      ]
+    ]
+  },
+  {
+    "id": "lower-seconddistphalanxr",
+    "name": "Right toe 2 · distal phalanx",
+    "sourceName": "SecondDistPhalanxR",
+    "sourceConcept": "BMFToolkit:SecondDistPhalanxR",
+    "region": "Foot · phalanges",
+    "layer": "skeleton",
+    "side": "right",
+    "synonyms": [
+      "second",
+      "2",
+      "toe",
+      "foot"
+    ],
+    "summary": "A toe bone. The great toe has two phalanges; toes 2–5 have three.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "right-side CT segmentation, smoothed and posed",
+    "landmarks": [],
+    "vertices": 193,
+    "triangles": 382,
+    "bounds": [
+      [
+        -0.12079897929146649,
+        -0.8894835739551332,
+        0.14833115502111155
+      ],
+      [
+        -0.11038454544649458,
+        -0.8801174881812801,
+        0.1605845241746043
+      ]
+    ]
+  },
+  {
+    "id": "lower-seconddistphalanxl",
+    "name": "Left toe 2 · distal phalanx",
+    "sourceName": "SecondDistPhalanxL",
+    "sourceConcept": "BMFToolkit:SecondDistPhalanxL",
+    "region": "Foot · phalanges",
+    "layer": "skeleton",
+    "side": "left",
+    "synonyms": [
+      "second",
+      "2",
+      "toe",
+      "foot"
+    ],
+    "summary": "A toe bone. The great toe has two phalanges; toes 2–5 have three.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "mirrored from right",
+    "landmarks": [],
+    "vertices": 193,
+    "triangles": 382,
+    "bounds": [
+      [
+        0.11038454544649455,
+        -0.8894835739551332,
+        0.14833115502111155
+      ],
+      [
+        0.12079897929146646,
+        -0.8801174881812801,
+        0.1605845241746043
+      ]
+    ]
+  },
+  {
+    "id": "lower-thirddistphalanxr",
+    "name": "Right toe 3 · distal phalanx",
+    "sourceName": "ThirdDistPhalanxR",
+    "sourceConcept": "BMFToolkit:ThirdDistPhalanxR",
+    "region": "Foot · phalanges",
+    "layer": "skeleton",
+    "side": "right",
+    "synonyms": [
+      "third",
+      "3",
+      "toe",
+      "foot"
+    ],
+    "summary": "A toe bone. The great toe has two phalanges; toes 2–5 have three.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "right-side CT segmentation, smoothed and posed",
+    "landmarks": [],
+    "vertices": 150,
+    "triangles": 296,
+    "bounds": [
+      [
+        -0.13531804256523158,
+        -0.893718317642918,
+        0.13411861267906136
+      ],
+      [
+        -0.12656400182171432,
+        -0.8835777421444395,
+        0.1481485458155059
+      ]
+    ]
+  },
+  {
+    "id": "lower-thirddistphalanxl",
+    "name": "Left toe 3 · distal phalanx",
+    "sourceName": "ThirdDistPhalanxL",
+    "sourceConcept": "BMFToolkit:ThirdDistPhalanxL",
+    "region": "Foot · phalanges",
+    "layer": "skeleton",
+    "side": "left",
+    "synonyms": [
+      "third",
+      "3",
+      "toe",
+      "foot"
+    ],
+    "summary": "A toe bone. The great toe has two phalanges; toes 2–5 have three.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "mirrored from right",
+    "landmarks": [],
+    "vertices": 150,
+    "triangles": 296,
+    "bounds": [
+      [
+        0.1265640018217143,
+        -0.893718317642918,
+        0.13411861267906136
+      ],
+      [
+        0.13531804256523158,
+        -0.8835777421444395,
+        0.1481485458155059
+      ]
+    ]
+  },
+  {
+    "id": "lower-fourthdistphalanxr",
+    "name": "Right toe 4 · distal phalanx",
+    "sourceName": "FourthDistPhalanxR",
+    "sourceConcept": "BMFToolkit:FourthDistPhalanxR",
+    "region": "Foot · phalanges",
+    "layer": "skeleton",
+    "side": "right",
+    "synonyms": [
+      "fourth",
+      "4",
+      "toe",
+      "foot"
+    ],
+    "summary": "A toe bone. The great toe has two phalanges; toes 2–5 have three.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "right-side CT segmentation, smoothed and posed",
+    "landmarks": [],
+    "vertices": 150,
+    "triangles": 296,
+    "bounds": [
+      [
+        -0.14852865250526043,
+        -0.8983830106853122,
+        0.12177670232553142
+      ],
+      [
+        -0.13977461176174316,
+        -0.8882424351868338,
+        0.135806635461976
+      ]
+    ]
+  },
+  {
+    "id": "lower-fourthdistphalanxl",
+    "name": "Left toe 4 · distal phalanx",
+    "sourceName": "FourthDistPhalanxL",
+    "sourceConcept": "BMFToolkit:FourthDistPhalanxL",
+    "region": "Foot · phalanges",
+    "layer": "skeleton",
+    "side": "left",
+    "synonyms": [
+      "fourth",
+      "4",
+      "toe",
+      "foot"
+    ],
+    "summary": "A toe bone. The great toe has two phalanges; toes 2–5 have three.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "mirrored from right",
+    "landmarks": [],
+    "vertices": 150,
+    "triangles": 296,
+    "bounds": [
+      [
+        0.13977461176174316,
+        -0.8983830106853122,
+        0.12177670232553145
+      ],
+      [
+        0.14852865250526043,
+        -0.8882424351868338,
+        0.135806635461976
+      ]
+    ]
+  },
+  {
+    "id": "lower-fifthdistphalanxr",
+    "name": "Right toe 5 · distal phalanx",
+    "sourceName": "FifthDistPhalanxR",
+    "sourceConcept": "BMFToolkit:FifthDistPhalanxR",
+    "region": "Foot · phalanges",
+    "layer": "skeleton",
+    "side": "right",
+    "synonyms": [
+      "fifth",
+      "5",
+      "toe",
+      "foot"
+    ],
+    "summary": "A toe bone. The great toe has two phalanges; toes 2–5 have three.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "right-side CT segmentation, smoothed and posed",
+    "landmarks": [],
+    "vertices": 193,
+    "triangles": 382,
+    "bounds": [
+      [
+        -0.16379897929146647,
+        -0.8964835739551332,
+        0.11233115502111155
+      ],
+      [
+        -0.15338454544649457,
+        -0.8871174881812801,
+        0.12458452417460428
+      ]
+    ]
+  },
+  {
+    "id": "lower-fifthdistphalanxl",
+    "name": "Left toe 5 · distal phalanx",
+    "sourceName": "FifthDistPhalanxL",
+    "sourceConcept": "BMFToolkit:FifthDistPhalanxL",
+    "region": "Foot · phalanges",
+    "layer": "skeleton",
+    "side": "left",
+    "synonyms": [
+      "fifth",
+      "5",
+      "toe",
+      "foot"
+    ],
+    "summary": "A toe bone. The great toe has two phalanges; toes 2–5 have three.",
+    "reference": "leg",
+    "sources": [
+      "bmf2018",
+      "bmftoolkit",
+      "leg"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.3.0",
+    "representation": "symmetrized reconstruction",
+    "scale": "gross anatomy",
+    "sourceSide": "mirrored from right",
+    "landmarks": [],
+    "vertices": 193,
+    "triangles": 382,
+    "bounds": [
+      [
+        0.15338454544649457,
+        -0.8964835739551332,
+        0.11233115502111157
+      ],
+      [
+        0.16379897929146647,
+        -0.8871174881812801,
+        0.1245845241746043
+      ]
+    ]
+  }
+]

@@ -1,0 +1,777 @@
+{
+  "version": "0.3.0",
+  "reviewStatus": "draft",
+  "expertReviewer": null,
+  "expertReviewedAt": null,
+  "sourceCommit": "e3e781ef166162438273cc1853d6f318482fea67",
+  "sourceFile": "data/model_Original.mat",
+  "sourceSHA256": "11cdc999966d270bb0c13174dc94031d64af3860430b975be1523b1dedfdf2de",
+  "sourceURL": "https://raw.githubusercontent.com/manishsreenivasa/BMFToolkit/e3e781ef166162438273cc1853d6f318482fea67/data/model_Original.mat",
+  "license": "zlib; authors describe data and code as publicly reusable",
+  "credit": "Manish Sreenivasa and Daniel Gonzalez-Alvarado, Bone Mesh Female Toolkit (2017), accompanying preprint v2 (2018); underlying images courtesy of the U.S. National Library of Medicine.",
+  "donor": "Visible Human Female, 59 years; one source individual, not a population average.",
+  "processing": "Source authors segmented right-side CT bones, repaired/resampled/smoothed them, adjusted pose and impingements, then mirrored right-side geometry. Their sacrum was constructed from its right half. Human Atlas retains every source triangle, changes coordinate axes, encodes GLB and applies display materials. No extra rescaling or registration to HRA.",
+  "coordinateTransform": {
+    "source": "X anterior, Y left, Z superior; metres",
+    "viewer": "X left, Y superior, Z anterior; metres",
+    "matrix": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0
+      ]
+    ],
+    "determinant": 1
+  },
+  "sourceObjects": 63,
+  "sourceTriangles": 200046,
+  "displayedLandmarks": 29,
+  "landmarkAudit": [
+    {
+      "id": "SaCT",
+      "sourceMesh": "Sacrum",
+      "sourceVertexIndex1Based": 3478,
+      "sourceDescription": "Tip of Coccyx",
+      "position": [
+        0.0004960000000000125,
+        -0.07601210000000003,
+        -0.05188509999999997
+      ],
+      "label": null,
+      "published": false,
+      "evidence": "MAT LandmarkDescriptions and paper Table 1",
+      "withheldReason": "Custom, nonstandard or compound-source landmark; anatomy review needed before teaching use."
+    },
+    {
+      "id": "SaMC",
+      "sourceMesh": "Sacrum",
+      "sourceVertexIndex1Based": 3118,
+      "sourceDescription": "Median Crest",
+      "position": [
+        -0.0037799999999999978,
+        0.03781790000000001,
+        -0.05779109999999997
+      ],
+      "label": "Median sacral crest",
+      "published": true,
+      "evidence": "MAT LandmarkDescriptions and paper Table 1"
+    },
+    {
+      "id": "SaRSN",
+      "sourceMesh": "Sacrum",
+      "sourceVertexIndex1Based": 1093,
+      "sourceDescription": "Right Superior Sacral Notch",
+      "position": [
+        -0.03985,
+        0.0430779,
+        -0.023999100000000002
+      ],
+      "label": null,
+      "published": false,
+      "evidence": "MAT LandmarkDescriptions and paper Table 1",
+      "withheldReason": "Custom, nonstandard or compound-source landmark; anatomy review needed before teaching use."
+    },
+    {
+      "id": "RPASIS",
+      "sourceMesh": "PelvisR",
+      "sourceVertexIndex1Based": 640,
+      "sourceDescription": "Right Pelvis Anterior Superior Iliac Spine",
+      "position": [
+        -0.135430604,
+        -0.015245540000000005,
+        0.07395231699999998
+      ],
+      "label": "Anterior superior iliac spine",
+      "published": true,
+      "evidence": "MAT LandmarkDescriptions and paper Table 1"
+    },
+    {
+      "id": "RPPSIS",
+      "sourceMesh": "PelvisR",
+      "sourceVertexIndex1Based": 12496,
+      "sourceDescription": "Right Pelvis Posterior Superior Iliac Spine",
+      "position": [
+        -0.056910615,
+        0.015245488000000022,
+        -0.07395225499999998
+      ],
+      "label": "Posterior superior iliac spine",
+      "published": true,
+      "evidence": "MAT LandmarkDescriptions and paper Table 1"
+    },
+    {
+      "id": "RPIT",
+      "sourceMesh": "PelvisR",
+      "sourceVertexIndex1Based": 12121,
+      "sourceDescription": "Right Pelvis Ischial Tuberosity",
+      "position": [
+        -0.059555482000000014,
+        -0.14120476800000006,
+        -0.0021907800000000215
+      ],
+      "label": "Ischial tuberosity",
+      "published": true,
+      "evidence": "MAT LandmarkDescriptions and paper Table 1"
+    },
+    {
+      "id": "LPASIS",
+      "sourceMesh": "PelvisL",
+      "sourceVertexIndex1Based": 640,
+      "sourceDescription": "Left Pelvis Anterior Superior Iliac Spine",
+      "position": [
+        0.135430604,
+        -0.015245540000000005,
+        0.073952317
+      ],
+      "label": "Anterior superior iliac spine",
+      "published": true,
+      "evidence": "MAT LandmarkDescriptions and paper Table 1"
+    },
+    {
+      "id": "LPPSIS",
+      "sourceMesh": "PelvisL",
+      "sourceVertexIndex1Based": 12496,
+      "sourceDescription": "Left Pelvis Posterior Superior Iliac Spine",
+      "position": [
+        0.05691061500000001,
+        0.015245488000000022,
+        -0.07395225499999998
+      ],
+      "label": "Posterior superior iliac spine",
+      "published": true,
+      "evidence": "MAT LandmarkDescriptions and paper Table 1"
+    },
+    {
+      "id": "LPIT",
+      "sourceMesh": "PelvisL",
+      "sourceVertexIndex1Based": 12121,
+      "sourceDescription": "Left Pelvis Ischial Tuberosity",
+      "position": [
+        0.059555482000000014,
+        -0.14120476800000006,
+        -0.0021907800000000146
+      ],
+      "label": "Ischial tuberosity",
+      "published": true,
+      "evidence": "MAT LandmarkDescriptions and paper Table 1"
+    },
+    {
+      "id": "RFmH",
+      "sourceMesh": "FemurR",
+      "sourceVertexIndex1Based": 5335,
+      "sourceDescription": "Right Femur Head",
+      "position": [
+        -0.08330817052072947,
+        -0.06189008332379774,
+        0.02754152547063364
+      ],
+      "label": "Head of femur",
+      "published": true,
+      "evidence": "MAT LandmarkDescriptions and paper Table 1"
+    },
+    {
+      "id": "RFmGT",
+      "sourceMesh": "FemurR",
+      "sourceVertexIndex1Based": 1201,
+      "sourceDescription": "Right Femur Greater Trochanter",
+      "position": [
+        -0.14119126487936753,
+        -0.07382797160472193,
+        0.0004972249294803446
+      ],
+      "label": "Greater trochanter",
+      "published": true,
+      "evidence": "MAT LandmarkDescriptions and paper Table 1"
+    },
+    {
+      "id": "RFmMC",
+      "sourceMesh": "FemurR",
+      "sourceVertexIndex1Based": 6694,
+      "sourceDescription": "Right Femur Medial Condyle",
+      "position": [
+        -0.08508324913398453,
+        -0.45243302835518945,
+        -0.03421418539178899
+      ],
+      "label": "Medial condyle of femur",
+      "published": true,
+      "evidence": "MAT LandmarkDescriptions and paper Table 1"
+    },
+    {
+      "id": "RFmLNP",
+      "sourceMesh": "FemurR",
+      "sourceVertexIndex1Based": 3976,
+      "sourceDescription": "Right Femur Lateral Near to Patella",
+      "position": [
+        -0.1201240760604957,
+        -0.44640181048300326,
+        0.029441701093752264
+      ],
+      "label": null,
+      "published": false,
+      "evidence": "MAT LandmarkDescriptions and paper Table 1",
+      "withheldReason": "Custom, nonstandard or compound-source landmark; anatomy review needed before teaching use."
+    },
+    {
+      "id": "RFmLC",
+      "sourceMesh": "FemurR",
+      "sourceVertexIndex1Based": 4347,
+      "sourceDescription": null,
+      "position": [
+        -0.12923589477205885,
+        -0.4521974874402859,
+        -0.03341711514404927
+      ],
+      "label": "Lateral condyle of femur",
+      "published": true,
+      "evidence": "Paper Table 1 supplies description absent from MAT LandmarkDescriptions"
+    },
+    {
+      "id": "LFmH",
+      "sourceMesh": "FemurL",
+      "sourceVertexIndex1Based": 5335,
+      "sourceDescription": "Left Femur Head",
+      "position": [
+        0.08330817052072947,
+        -0.06189008332379774,
+        0.027541525470633647
+      ],
+      "label": "Head of femur",
+      "published": true,
+      "evidence": "MAT LandmarkDescriptions and paper Table 1"
+    },
+    {
+      "id": "LFmGT",
+      "sourceMesh": "FemurL",
+      "sourceVertexIndex1Based": 1201,
+      "sourceDescription": "Left Femur Greater Trochanter",
+      "position": [
+        0.14119126487936753,
+        -0.07382797160472193,
+        0.0004972249294803619
+      ],
+      "label": "Greater trochanter",
+      "published": true,
+      "evidence": "MAT LandmarkDescriptions and paper Table 1"
+    },
+    {
+      "id": "LFmMC",
+      "sourceMesh": "FemurL",
+      "sourceVertexIndex1Based": 6694,
+      "sourceDescription": "Left Femur Medial Condyle",
+      "position": [
+        0.08508324913398453,
+        -0.45243302835518945,
+        -0.03421418539178898
+      ],
+      "label": "Medial condyle of femur",
+      "published": true,
+      "evidence": "MAT LandmarkDescriptions and paper Table 1"
+    },
+    {
+      "id": "LFmLNP",
+      "sourceMesh": "FemurL",
+      "sourceVertexIndex1Based": 3976,
+      "sourceDescription": "Left Femur Lateral Near to Patella",
+      "position": [
+        0.1201240760604957,
+        -0.44640181048300326,
+        0.029441701093752277
+      ],
+      "label": null,
+      "published": false,
+      "evidence": "MAT LandmarkDescriptions and paper Table 1",
+      "withheldReason": "Custom, nonstandard or compound-source landmark; anatomy review needed before teaching use."
+    },
+    {
+      "id": "LFmLC",
+      "sourceMesh": "FemurL",
+      "sourceVertexIndex1Based": 4347,
+      "sourceDescription": null,
+      "position": [
+        0.12923589477205885,
+        -0.4521974874402859,
+        -0.033417115144049256
+      ],
+      "label": "Lateral condyle of femur",
+      "published": true,
+      "evidence": "Paper Table 1 supplies description absent from MAT LandmarkDescriptions"
+    },
+    {
+      "id": "RPaAP",
+      "sourceMesh": "PatellaR",
+      "sourceVertexIndex1Based": 567,
+      "sourceDescription": "Apex of Right Patella",
+      "position": [
+        -0.11131978529770521,
+        -0.47293296832152204,
+        0.03459187352702798
+      ],
+      "label": "Apex of patella",
+      "published": true,
+      "evidence": "MAT LandmarkDescriptions and paper Table 1"
+    },
+    {
+      "id": "LPaAP",
+      "sourceMesh": "PatellaL",
+      "sourceVertexIndex1Based": 567,
+      "sourceDescription": "Apex of Left Patella",
+      "position": [
+        0.11131978529770521,
+        -0.47293296832152204,
+        0.03459187352702799
+      ],
+      "label": "Apex of patella",
+      "published": true,
+      "evidence": "MAT LandmarkDescriptions and paper Table 1"
+    },
+    {
+      "id": "RTMC",
+      "sourceMesh": "TibiaR",
+      "sourceVertexIndex1Based": 2497,
+      "sourceDescription": "Right Tibial Medial Condyle",
+      "position": [
+        -0.07926276696975317,
+        -0.4918965726359901,
+        -0.03132180871586064
+      ],
+      "label": "Medial condyle of tibia",
+      "published": true,
+      "evidence": "MAT LandmarkDescriptions and paper Table 1"
+    },
+    {
+      "id": "RTLT",
+      "sourceMesh": "TibiaR",
+      "sourceVertexIndex1Based": 421,
+      "sourceDescription": "Right Tibial Tuberosity",
+      "position": [
+        -0.11906885048839427,
+        -0.5140507846459763,
+        0.019372082297983886
+      ],
+      "label": "Tibial tuberosity",
+      "published": true,
+      "evidence": "MAT LandmarkDescriptions and paper Table 1"
+    },
+    {
+      "id": "RTMM",
+      "sourceMesh": "TibiaR",
+      "sourceVertexIndex1Based": 3088,
+      "sourceDescription": "Right Tibial Medial Malleolus",
+      "position": [
+        -0.07387543427555866,
+        -0.8178531879402993,
+        -0.020949544363238492
+      ],
+      "label": "Medial malleolus of tibia",
+      "published": true,
+      "evidence": "MAT LandmarkDescriptions and paper Table 1"
+    },
+    {
+      "id": "RTLBE",
+      "sourceMesh": "TibiaR",
+      "sourceVertexIndex1Based": 1576,
+      "sourceDescription": "Right Tibial Lateral Bottom Epiphysis",
+      "position": [
+        -0.11095078800857547,
+        -0.8088319183223773,
+        -0.026978618840505824
+      ],
+      "label": null,
+      "published": false,
+      "evidence": "MAT LandmarkDescriptions and paper Table 1",
+      "withheldReason": "Custom, nonstandard or compound-source landmark; anatomy review needed before teaching use."
+    },
+    {
+      "id": "RTLC",
+      "sourceMesh": "TibiaR",
+      "sourceVertexIndex1Based": 415,
+      "sourceDescription": "Right Tibial Lateral Condyle",
+      "position": [
+        -0.12835397051868705,
+        -0.5042204366851059,
+        -0.027757397542040516
+      ],
+      "label": "Lateral condyle of tibia",
+      "published": true,
+      "evidence": "MAT LandmarkDescriptions; this additional label is absent from paper Table 1"
+    },
+    {
+      "id": "LTMC",
+      "sourceMesh": "TibiaL",
+      "sourceVertexIndex1Based": 2497,
+      "sourceDescription": "Left Tibial Medial Condyle",
+      "position": [
+        0.07926276696975317,
+        -0.4918965726359901,
+        -0.031321808715860634
+      ],
+      "label": "Medial condyle of tibia",
+      "published": true,
+      "evidence": "MAT LandmarkDescriptions and paper Table 1"
+    },
+    {
+      "id": "LTLT",
+      "sourceMesh": "TibiaL",
+      "sourceVertexIndex1Based": 421,
+      "sourceDescription": "Left Tibial Tuberosity",
+      "position": [
+        0.11906885048839427,
+        -0.5140507846459763,
+        0.0193720822979839
+      ],
+      "label": "Tibial tuberosity",
+      "published": true,
+      "evidence": "MAT LandmarkDescriptions and paper Table 1"
+    },
+    {
+      "id": "LTMM",
+      "sourceMesh": "TibiaL",
+      "sourceVertexIndex1Based": 3088,
+      "sourceDescription": "Left Tibial Medial Malleolus",
+      "position": [
+        0.07387543427555866,
+        -0.8178531879402993,
+        -0.020949544363238485
+      ],
+      "label": "Medial malleolus of tibia",
+      "published": true,
+      "evidence": "MAT LandmarkDescriptions and paper Table 1"
+    },
+    {
+      "id": "LTLBE",
+      "sourceMesh": "TibiaL",
+      "sourceVertexIndex1Based": 1576,
+      "sourceDescription": "Left Tibial Lateral Bottom Epiphysis",
+      "position": [
+        0.11095078800857547,
+        -0.8088319183223773,
+        -0.02697861884050581
+      ],
+      "label": null,
+      "published": false,
+      "evidence": "MAT LandmarkDescriptions and paper Table 1",
+      "withheldReason": "Custom, nonstandard or compound-source landmark; anatomy review needed before teaching use."
+    },
+    {
+      "id": "LTLC",
+      "sourceMesh": "TibiaL",
+      "sourceVertexIndex1Based": 415,
+      "sourceDescription": "Left Tibial Lateral Condyle",
+      "position": [
+        0.12835397051868705,
+        -0.5042204366851059,
+        -0.0277573975420405
+      ],
+      "label": "Lateral condyle of tibia",
+      "published": true,
+      "evidence": "MAT LandmarkDescriptions; this additional label is absent from paper Table 1"
+    },
+    {
+      "id": "RFbHM",
+      "sourceMesh": "FibulaR",
+      "sourceVertexIndex1Based": 727,
+      "sourceDescription": "Right Fibula Head Medial Point",
+      "position": [
+        -0.12566191252217868,
+        -0.5040492273580746,
+        -0.035030673699408404
+      ],
+      "label": null,
+      "published": false,
+      "evidence": "MAT LandmarkDescriptions and paper Table 1",
+      "withheldReason": "Custom, nonstandard or compound-source landmark; anatomy review needed before teaching use."
+    },
+    {
+      "id": "RFbH",
+      "sourceMesh": "FibulaR",
+      "sourceVertexIndex1Based": 346,
+      "sourceDescription": "Right Fibula Head",
+      "position": [
+        -0.13746282529399023,
+        -0.4893450511497367,
+        -0.043987665146666084
+      ],
+      "label": "Head of fibula",
+      "published": true,
+      "evidence": "MAT LandmarkDescriptions and paper Table 1"
+    },
+    {
+      "id": "RFbLM",
+      "sourceMesh": "FibulaR",
+      "sourceVertexIndex1Based": 1401,
+      "sourceDescription": "Right Fibula Lateral Malleolus",
+      "position": [
+        -0.11866271553885159,
+        -0.8225981446068895,
+        -0.057728891563289385
+      ],
+      "label": "Lateral malleolus of fibula",
+      "published": true,
+      "evidence": "MAT LandmarkDescriptions and paper Table 1"
+    },
+    {
+      "id": "RFbMM",
+      "sourceMesh": "FibulaR",
+      "sourceVertexIndex1Based": 1915,
+      "sourceDescription": "Right Fibula Medial Malleolus",
+      "position": [
+        -0.10055073541489559,
+        -0.8066454295875645,
+        -0.04830442805062069
+      ],
+      "label": null,
+      "published": false,
+      "evidence": "MAT LandmarkDescriptions and paper Table 1",
+      "withheldReason": "Misleading fibular medial-malleolus label: unresolved source issue."
+    },
+    {
+      "id": "LFbHM",
+      "sourceMesh": "FibulaL",
+      "sourceVertexIndex1Based": 727,
+      "sourceDescription": "Left Fibula Head Medial Point",
+      "position": [
+        0.12566191252217868,
+        -0.5040492273580746,
+        -0.03503067369940839
+      ],
+      "label": null,
+      "published": false,
+      "evidence": "MAT LandmarkDescriptions and paper Table 1",
+      "withheldReason": "Custom, nonstandard or compound-source landmark; anatomy review needed before teaching use."
+    },
+    {
+      "id": "LFbH",
+      "sourceMesh": "FibulaL",
+      "sourceVertexIndex1Based": 346,
+      "sourceDescription": "Left Fibula Head",
+      "position": [
+        0.13746282529399023,
+        -0.4893450511497367,
+        -0.04398766514666607
+      ],
+      "label": "Head of fibula",
+      "published": true,
+      "evidence": "MAT LandmarkDescriptions and paper Table 1"
+    },
+    {
+      "id": "LFbLM",
+      "sourceMesh": "FibulaL",
+      "sourceVertexIndex1Based": 1401,
+      "sourceDescription": "Left Fibula Lateral Malleolus",
+      "position": [
+        0.11866271553885159,
+        -0.8225981446068895,
+        -0.05772889156328937
+      ],
+      "label": "Lateral malleolus of fibula",
+      "published": true,
+      "evidence": "MAT LandmarkDescriptions and paper Table 1"
+    },
+    {
+      "id": "LFbMM",
+      "sourceMesh": "FibulaL",
+      "sourceVertexIndex1Based": 1915,
+      "sourceDescription": "Left Fibula Medial Malleolus",
+      "position": [
+        0.10055073541489559,
+        -0.8066454295875645,
+        -0.04830442805062068
+      ],
+      "label": null,
+      "published": false,
+      "evidence": "MAT LandmarkDescriptions and paper Table 1",
+      "withheldReason": "Misleading fibular medial-malleolus label: unresolved source issue."
+    },
+    {
+      "id": "RFtTIP",
+      "sourceMesh": "TalusR",
+      "sourceVertexIndex1Based": 1053,
+      "sourceDescription": "Right Foot Talus Inferior Posterior",
+      "position": [
+        -0.0846889191457183,
+        -0.8404081130199956,
+        -0.051826405522285374
+      ],
+      "label": null,
+      "published": false,
+      "evidence": "MAT LandmarkDescriptions and paper Table 1",
+      "withheldReason": "Custom, nonstandard or compound-source landmark; anatomy review needed before teaching use."
+    },
+    {
+      "id": "LFtTIP",
+      "sourceMesh": "TalusL",
+      "sourceVertexIndex1Based": 1053,
+      "sourceDescription": "Left Foot Talus Inferior Posterior",
+      "position": [
+        0.0846889191457183,
+        -0.8404081130199956,
+        -0.05182640552228536
+      ],
+      "label": null,
+      "published": false,
+      "evidence": "MAT LandmarkDescriptions and paper Table 1",
+      "withheldReason": "Custom, nonstandard or compound-source landmark; anatomy review needed before teaching use."
+    },
+    {
+      "id": "RFtCMP",
+      "sourceMesh": "CalcaneusR",
+      "sourceVertexIndex1Based": 2805,
+      "sourceDescription": "Right Foot Calcaneous Medial Posterior",
+      "position": [
+        -0.06758524592686774,
+        -0.893535992194717,
+        -0.048027396278760424
+      ],
+      "label": null,
+      "published": false,
+      "evidence": "MAT LandmarkDescriptions and paper Table 1",
+      "withheldReason": "Custom, nonstandard or compound-source landmark; anatomy review needed before teaching use."
+    },
+    {
+      "id": "RFtCLP",
+      "sourceMesh": "CalcaneusR",
+      "sourceVertexIndex1Based": 2365,
+      "sourceDescription": "Right Foot Calcaneus Lateral Posterior",
+      "position": [
+        -0.07809056278674265,
+        -0.8936012799532415,
+        -0.06067513565892359
+      ],
+      "label": null,
+      "published": false,
+      "evidence": "MAT LandmarkDescriptions and paper Table 1",
+      "withheldReason": "Custom, nonstandard or compound-source landmark; anatomy review needed before teaching use."
+    },
+    {
+      "id": "LFtCMP",
+      "sourceMesh": "CalcaneusL",
+      "sourceVertexIndex1Based": 2805,
+      "sourceDescription": "Left Foot Calcaneous Medial Posterior",
+      "position": [
+        0.06758524592686774,
+        -0.893535992194717,
+        -0.04802739627876041
+      ],
+      "label": null,
+      "published": false,
+      "evidence": "MAT LandmarkDescriptions and paper Table 1",
+      "withheldReason": "Custom, nonstandard or compound-source landmark; anatomy review needed before teaching use."
+    },
+    {
+      "id": "LFtCLP",
+      "sourceMesh": "CalcaneusL",
+      "sourceVertexIndex1Based": 2365,
+      "sourceDescription": "Left Foot Calcaneus Lateral Posterior",
+      "position": [
+        0.07809056278674265,
+        -0.8936012799532415,
+        -0.060675135658923574
+      ],
+      "label": null,
+      "published": false,
+      "evidence": "MAT LandmarkDescriptions and paper Table 1",
+      "withheldReason": "Custom, nonstandard or compound-source landmark; anatomy review needed before teaching use."
+    },
+    {
+      "id": "RFt1MA",
+      "sourceMesh": "FirstMetatarsalR",
+      "sourceVertexIndex1Based": 1089,
+      "sourceDescription": "Right Foot 1st Metatarsal Anterior",
+      "position": [
+        -0.09320769048244906,
+        -0.8626358465646828,
+        0.10312051799279362
+      ],
+      "label": null,
+      "published": false,
+      "evidence": "MAT LandmarkDescriptions and paper Table 1",
+      "withheldReason": "Custom, nonstandard or compound-source landmark; anatomy review needed before teaching use."
+    },
+    {
+      "id": "LFt1MA",
+      "sourceMesh": "FirstMetatarsalL",
+      "sourceVertexIndex1Based": 1089,
+      "sourceDescription": "Left Foot 1st Metatarsal Anterior",
+      "position": [
+        0.09320769048244906,
+        -0.8626358465646828,
+        0.10312051799279362
+      ],
+      "label": null,
+      "published": false,
+      "evidence": "MAT LandmarkDescriptions and paper Table 1",
+      "withheldReason": "Custom, nonstandard or compound-source landmark; anatomy review needed before teaching use."
+    },
+    {
+      "id": "RFt5MA",
+      "sourceMesh": "FifthMetatarsalR",
+      "sourceVertexIndex1Based": 351,
+      "sourceDescription": "Right Foot 5th Metatarsal Anterior",
+      "position": [
+        -0.14553960578980996,
+        -0.8834860386640676,
+        0.07076175705963506
+      ],
+      "label": null,
+      "published": false,
+      "evidence": "MAT LandmarkDescriptions and paper Table 1",
+      "withheldReason": "Custom, nonstandard or compound-source landmark; anatomy review needed before teaching use."
+    },
+    {
+      "id": "LFt5MA",
+      "sourceMesh": "FifthMetatarsalL",
+      "sourceVertexIndex1Based": 351,
+      "sourceDescription": "Left Foot 5th Metatarsal Anterior",
+      "position": [
+        0.14553960578980996,
+        -0.8834860386640676,
+        0.07076175705963508
+      ],
+      "label": null,
+      "published": false,
+      "evidence": "MAT LandmarkDescriptions and paper Table 1",
+      "withheldReason": "Custom, nonstandard or compound-source landmark; anatomy review needed before teaching use."
+    }
+  ],
+  "limitations": [
+    "Bilateral symmetry is constructed. The left side is not an independent donor segmentation.",
+    "The source authors visually approximated a neutral pose; the feet needed substantial pose correction.",
+    "CT misalignment and two corrupted scans were handled by the authors; a first-metatarsal bony growth was manually removed.",
+    "Source Sacrum includes a coccygeal tip; 63 selectable meshes is not a whole-body bone count.",
+    "No cartilage, joint capsules, ligaments, muscles, vessels or nerves are included in this reference.",
+    "Landmark pins indicate exact supplied mesh vertices, not the extent of an anatomical feature.",
+    "RFbMM/LFbMM are withheld because a fibular medial-malleolus label is anatomically misleading.",
+    "No independent Human Atlas anatomy, laterality, landmark or final-render sign-off."
+  ],
+  "asset": {
+    "file": "assets/female-lower-body.glb",
+    "sha256": "9b75a20b4f71edb32ba06d69312f96b86b9f82bec92c0ddf7ed332092dc041a2",
+    "bytes": 3724744,
+    "triangles": 200046,
+    "objects": 63,
+    "bounds": [
+      [
+        -0.16964864236370028,
+        -0.8983830106853122,
+        -0.09161809999999997
+      ],
+      [
+        0.16964864236370028,
+        0.07005945299999997,
+        0.1633558663724318
+      ]
+    ],
+    "source": "bmftoolkit"
+  }
+}

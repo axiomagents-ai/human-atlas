@@ -40,6 +40,11 @@ export class AtlasViewer {
     this.raycaster = new THREE.Raycaster();
     this.pointer = new THREE.Vector2();
     this.clippingPlane = new THREE.Plane(new THREE.Vector3(-1, 0, 0), 0);
+    this.landmarkPin = new THREE.Mesh(new THREE.SphereGeometry(.0025,16,10),
+      new THREE.MeshBasicMaterial({color:0xb85435,depthTest:false,depthWrite:false}));
+    this.landmarkPin.renderOrder=100;
+    this.landmarkPin.visible=false;
+    this.scene.add(this.landmarkPin);
     this.renderer.domElement.addEventListener('pointerdown', e => {
       this.down = { x: e.clientX, y: e.clientY, pointer: e.pointerId };
     });
@@ -86,8 +91,9 @@ export class AtlasViewer {
     const ticket=++this.generation;
     this.body=body;this.layer=layer;this.mode=scene;this.isolated=false;this.selected=null;
     this.cutaway=false;
+    this.landmarkPin.visible=false;
     const started=performance.now();
-    const filename=scene==='eye'?'eye-sample':`${body}-${layer}`;
+    const filename=scene==='eye'?'eye-sample':scene==='lower-body'?'female-lower-body':`${body}-${layer}`;
     const loader=new GLTFLoader();
     const paths=[filename];
     if(scene==='body'&&body==='female'&&layer==='skeleton') paths.push('female-skin');
@@ -180,6 +186,19 @@ export class AtlasViewer {
   }
 
   select(id) { this.selected=id;this.applySelection(); }
+
+  setLandmark(point,{focus=false}={}) {
+    this.landmarkPin.visible=!!point&&this.mode==='lower-body';
+    if(this.landmarkPin.visible){
+      this.landmarkPin.position.fromArray(point.position).add(this.root.position);
+      if(focus){
+        const size=new THREE.Vector3(.09,.09,.09);
+        this.fitBox(new THREE.Box3().setFromCenterAndSize(this.landmarkPin.position,size),
+          this.camera.position.clone().sub(this.controls.target),1.3);
+      }
+    }
+    this.requestRender();
+  }
 
   applySelection() {
     this.root.traverse(o=>{

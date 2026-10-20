@@ -98,5 +98,25 @@
       ]
     ],
     "source": "hra-female-united-release-1.3"
+  },
+  {
+    "file": "assets/female-lower-body.glb",
+    "sha256": "9b75a20b4f71edb32ba06d69312f96b86b9f82bec92c0ddf7ed332092dc041a2",
+    "bytes": 3724744,
+    "triangles": 200046,
+    "objects": 63,
+    "bounds": [
+      [
+        -0.16964864236370028,
+        -0.8983830106853122,
+        -0.09161809999999997
+      ],
+      [
+        0.16964864236370028,
+        0.07005945299999997,
+        0.1633558663724318
+      ]
+    ],
+    "source": "bmftoolkit"
   }
 ]

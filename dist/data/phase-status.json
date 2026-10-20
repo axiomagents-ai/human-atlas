@@ -1,0 +1,113 @@
+{
+  "release": "0.3.0",
+  "asOf": "2026-10-20",
+  "acceptedPhases": [],
+  "medicalApproval": false,
+  "policy": "A prototype is not an accepted phase. Work in phase order on runnable tasks; record external blockers instead of inventing sign-off. Later draft engineering can proceed after documenting an earlier external blocker, but cannot imply that earlier phase is complete.",
+  "phases": [
+    {
+      "phase": 0,
+      "title": "Scope, sources and licensing",
+      "status": "in_progress",
+      "remaining": [
+        "Expert appointments and budgets are not secured.",
+        "Female complete skeleton source is unresolved."
+      ],
+      "acceptance": "Every imported asset has an explicit licence, origin, transformations, source version and a review route."
+    },
+    {
+      "phase": 1,
+      "title": "Male/female whole-body skin and skeleton",
+      "status": "prototype",
+      "remaining": [
+        "Female HRA whole body has only 11/50 candidate entries.",
+        "Final model/laterality/content and Mac/iPad acceptance remain open."
+      ],
+      "acceptance": "Complete promised whole-body coverage, search/picking/focus/isolation, stable identifiers and qualified acceptance."
+    },
+    {
+      "phase": 2,
+      "title": "Eye to tissue to cell to molecule pilot",
+      "status": "prototype",
+      "remaining": [
+        "Human histology/eye and structural-biology approval absent.",
+        "Browser transitions and devices not accepted."
+      ],
+      "acceptance": "Organ, tissue, defined cell and experimental molecule connected with explicit scale, species, specimen, representation and source context."
+    },
+    {
+      "phase": 3,
+      "title": "Detailed skeleton and selected joints",
+      "status": "partial_prototype",
+      "remaining": [
+        "63-mesh female lower-body reference is symmetrized.",
+        "Detailed male inventory, joint tissues and accepted landmarks incomplete."
+      ],
+      "acceptance": "Individual bones, defensible landmarks and reviewed selected-joint relationships with intact provenance."
+    },
+    {
+      "phase": 4,
+      "title": "Muscles, connective tissues, major vessels, nerves and skin",
+      "status": "not_started",
+      "remaining": [
+        "Source selection and qualified review required."
+      ],
+      "acceptance": "Source-derived selected systems with grounded labels, relationships and appropriate layer controls."
+    },
+    {
+      "phase": 5,
+      "title": "Organ systems and expanded eye",
+      "status": "not_started",
+      "remaining": [
+        "Scope and review capacity required."
+      ],
+      "acceptance": "Complete selected organ systems, anatomically situated and independently reviewed."
+    },
+    {
+      "phase": 6,
+      "title": "Cell types, organelles, DNA and protein complexes",
+      "status": "not_started",
+      "remaining": [
+        "Only one rod teaching schematic and one engineered molecular complex exist."
+      ],
+      "acceptance": "Defined cell-type pathways with species/scale/uncertainty and experimental or clearly schematic models."
+    },
+    {
+      "phase": 7,
+      "title": "Physiology, disease and pathogens",
+      "status": "not_started",
+      "remaining": [
+        "No physiological simulation or pathogen lesson exists."
+      ],
+      "acceptance": "Reviewed educational lessons that separate normal anatomy, disease models and pathogen biology; include adenovirus."
+    },
+    {
+      "phase": 8,
+      "title": "Learning paths, quizzes and optional grounded tutor",
+      "status": "partial_prototype",
+      "remaining": [
+        "One exploratory eye path exists; no learning assessment or tutor."
+      ],
+      "acceptance": "Progressive lessons and meaningful assessments; optional tutor only with approved retrieval/citations and an authorized service."
+    },
+    {
+      "phase": 9,
+      "title": "Independent review and production release",
+      "status": "blocked",
+      "remaining": [
+        "No independent medical approval.",
+        "No supported browser/device acceptance or operations rehearsal."
+      ],
+      "acceptance": "All relevant review gates pass with evidence, accessibility/performance acceptance, corrections process and verified rollback."
+    },
+    {
+      "phase": 10,
+      "title": "Corrections, maintenance and expansion",
+      "status": "not_started",
+      "remaining": [
+        "Production has not been accepted."
+      ],
+      "acceptance": "Versioned corrections, source freshness review and a sustainable maintenance process."
+    }
+  ]
+}
