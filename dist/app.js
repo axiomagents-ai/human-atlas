@@ -5,6 +5,7 @@ import { isVisionHash, normalisePath, encodePath } from './pathway-data.js';
 import { coverageCounts, isModelled, modelSelectionId, normaliseBodyView, switchReference, renderMissingDetail } from './coverage.js';
 import { normaliseBonesSelection, bonesForView, overviewForBone, renderBonesDetail } from './male-bones.js';
 import { normaliseKneeSelection, setKneeTissue, renderKneeControls, renderKneeDetail } from './knee.js';
+import { bonePathHref } from './bone-tissue-data.js';
 
 const $ = id => document.getElementById(id);
 const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -103,6 +104,13 @@ function renderBreadcrumb(){
 
 const introDrawing='<svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="48" opacity=".3"/><circle cx="60" cy="25" r="7"/><path d="M53 37q7-3 14 0l7 26-7 8-1 31m-13-31 1 31m-1-65-14 27m28-27 14 27M48 49h24M55 56v18m10-18v18"/><path d="M8 60h104M60 8v104" opacity=".2" stroke-dasharray="2 3"/><circle cx="60" cy="60" r="30" opacity=".2"/></svg>';
 
+function appendBonePath(record){
+  const origins=state.scene==='bones'?{'bone-fma24474':'bone-right','bone-fma24475':'bone-left'}:
+    state.scene==='lower-body'?{'lower-femurr':'lower-right','lower-femurl':'lower-left'}:
+    state.scene==='body'&&state.body==='male'?{'right-femur':'body-male-right','left-femur':'body-male-left'}:{};
+  const origin=origins[record?.id];
+  if(origin)$('detail-content').insertAdjacentHTML('beforeend',`<a class="primary-button depth-button" style="display:block;text-decoration:none;margin-top:20px" href="${bonePathHref(origin)}">Explore bone → tissue → cell</a><p class="small-note">Opens separate teaching diagrams and human research figures; not a measured section through this source mesh.</p>`);
+}
 function renderDetail(){
   const r=selectedRecord(),isEye=state.scene==='eye';
   if(state.scene==='knee'){
@@ -121,6 +129,7 @@ function renderDetail(){
       onFocus:()=>{if(viewer&&!currentLoad)viewer.focus();else toast('The 3D view is not ready yet.');},
       onIsolate:()=>{if(viewer&&!currentLoad){viewer.isolate(!viewer.isolated);renderDetail();}else toast('The 3D view is not ready yet.');},
       onOverview:record=>record?openBoneOverview(record):returnBody(),onAll:showAllBones});
+    appendBonePath(r);
     return;
   }
   if(r&&state.scene==='body'&&!isModelled(state,r)){
@@ -134,6 +143,7 @@ function renderDetail(){
       onFocus:()=>{if(viewer&&!currentLoad)viewer.focus();else toast('The 3D view is not ready yet.');},
       onIsolate:()=>{if(viewer&&!currentLoad){viewer.isolate(!viewer.isolated);renderDetail();}else toast('The 3D view is not ready yet.');},
       onLandmark:setLandmark,onReturn:returnBody,onSelect:select,isolated:!!viewer?.isolated});
+    appendBonePath(r);
     return;
   }
   if(!r){
@@ -148,6 +158,7 @@ function renderDetail(){
   const summary=isEye?(eyeSummaries[r.id]||'A named structure from the HRA left-eye reference. The final teaching presentation requires expert review.'):r.summary;
   $('detail-content').innerHTML=`<p class="detail-kicker">${isEye?'LEFT EYE · ORGAN SAMPLE':esc((r.region||'Body').toUpperCase())}</p><div class="title-row"><h2 class="detail-title">${esc(r.name)}</h2><button class="bookmark-button" id="bookmark" aria-pressed="${bookmarked}" aria-label="${bookmarked?'Remove bookmark':'Bookmark structure'}">${bookmarked?'★':'☆'}</button></div><span class="structure-tag"><span class="dot"></span>${isEye?'HRA left-eye reference':r.layer==='skin'?'External surface':'Skeletal structure'}</span><div class="detail-tabs" role="tablist" aria-label="Structure details"><button id="about-tab" role="tab" aria-selected="${selectedTab==='about'}" class="${selectedTab==='about'?'active':''}">Overview</button><button id="sources-tab" role="tab" aria-selected="${selectedTab==='sources'}" class="${selectedTab==='sources'?'active':''}">Sources</button></div><div role="tabpanel">${selectedTab==='about'?`<p class="detail-copy">${esc(summary)}</p>${state.body==='female'&&r.femaleNote?`<p class="review-note">${esc(r.femaleNote)}</p>`:''}<dl class="metadata"><div><dt>Reference</dt><dd>${isEye?'HRA female · left eye':state.body==='male'?'BodyParts3D · male':'HRA · female'}</dd></div><div><dt>Representation</dt><dd>Reconstructed geometry</dd></div><div><dt>Side</dt><dd>${isEye?'Left':esc(r.side)}</dd></div><div><dt>Scale</dt><dd>${isEye?'Organ':'Gross anatomy'}</dd></div></dl><div class="button-row"><button class="primary-button" id="focus-selection">Focus</button><button class="secondary-button" id="isolate-selection" aria-pressed="${!!viewer?.isolated}">${viewer?.isolated?'Show context':'Isolate'}</button></div>${isEye?`<label class="cutaway-toggle"><input type="checkbox" id="cutaway" ${viewer?.cutaway?'checked':''}>Show illustrative cutaway</label><p class="small-note">Open surfaces are a clipping effect, not real tissue sections.</p>`:''}${r.id==='eye-retina'?'<button class="primary-button depth-button" id="retina-path">Explore retinal tissue →</button>':''}<p class="review-note">Source-linked draft. Human Atlas medical and visual review is pending.</p><p class="small-note">${isEye?'The retinal pathway connects separate microscopy, schematic and molecular datasets.':'Left and right refer to the reference body. Grouped entries can contain several bones.'}</p>`:`${sourceCard(sourceId)}${!isEye&&r.reference!=='hra'?sourceCard(r.reference):isEye?sourceCard('nei'):''}<dl class="metadata"><div><dt>Project approval</dt><dd>Not yet reviewed</dd></div><div><dt>Expert reviewer</dt><dd>Not assigned</dd></div><div><dt>Content version</dt><dd>0.3.0 · draft</dd></div></dl><p class="small-note">Upstream review is recorded separately from approval of our derived geometry, labels and explanations.</p><p class="inline-code">${esc(isEye?r.sourceMesh:r.sourceConcept)}<br>${esc(r.id)}</p><a class="text-button" href="data/provenance.json" target="_blank" rel="noopener">Full provenance record ↗</a>`}</div>`;
   $('retina-path')?.addEventListener('click',()=>enterPath());
+  appendBonePath(r);
   if(state.scene==='body'&&state.body==='male'&&r.layer==='skeleton'&&bones.some(b=>b.overviewId===r.id)){
     $('detail-content').insertAdjacentHTML('beforeend','<button class="secondary-button depth-button" id="detail-bones">Inspect individual source entries →</button>');
     $('detail-bones').addEventListener('click',()=>enterBones(null,r.id));
@@ -310,7 +321,7 @@ function renderProject(){
     ['0','Scope, sources & asset audit','In progress','Coverage gaps and review appointments remain open.'],
     ['1','Whole-body skin & skeleton','Coverage navigation improved','All 50 entries remain searchable in either reference; 39 female gaps are explicit. Complete female geometry, device and expert acceptance pending.'],
     ['2','Eye → tissue → cell → protein','Interactive draft','Retinal layers, human microscopy, rod compartments and experimental 6CMO model. Scientific and device review remain open.'],
-    ['3','Detailed skeleton & joints','Regional knee sample added','201 male source entries, a separate female lower-body reference and a partial HRA left knee with tissue controls. Complete ligament bodies, fine landmarks and scientific/device acceptance remain open.'],
+    ['3','Detailed skeleton & joints','Bone-to-tissue pathway added','201 male source entries, a separate female lower-body reference, partial joint studies and a 15-target bone-to-tissue pathway with human evidence. Complete coverage, fine landmarks and scientific/device acceptance remain open.'],
     ['4','Regional muscles, vessels & nerves','Separate source studies','BodyParts3D thigh plus an original-right Open3DModel nerve/knee study. References stay separate; complete coverage and expert/device acceptance remain open.'],
     ['5–7','Organs, cells & mechanisms','Planned','Add independently reviewed content modules.'],
     ['8–10','Learning, production & maintenance','Planned','Guided learning, independent beta and release operations.']
@@ -320,6 +331,7 @@ function renderProject(){
   detailedCard.className='content-card';
   detailedCard.innerHTML=`<span class="eyebrow">INDIVIDUAL MALE SKELETON · 0.4.0</span><h2>From regional groups to named bones.</h2><p>${bones.length} selectable source entries include 24 vertebrae, 24 ribs, 27 bones in each hand and 26 in each foot. The three parts of the sternum are separate entries; this is not a claim to a complete adult bone count.</p><p>Every retained source vertex and triangle is preserved after the documented coordinate conversion. An exactly duplicated hyoid payload is included once. Four unavailable foot sesamoid meshes, unmapped coccyx/ear ossicles, upstream mesh reduction and review limits remain explicit.</p><button class="primary-button" id="project-bones">Explore individual source entries →</button><div class="download-links"><a href="data/male-bones-evidence.json" target="_blank" rel="noopener">Source, licence and duplicate audit</a><a href="data/male-bones.json" target="_blank" rel="noopener">Individual-entry register</a></div>`;
   $('project-page').querySelector('.metric-grid').after(detailedCard);
+  detailedCard.insertAdjacentHTML('afterend','<section class="content-card"><span class="eyebrow">BONE → TISSUE → OSTEOCYTE · 0.8.0</span><h2>From a bone to the spaces around its cells.</h2><p>Three linked teaching maps provide 15 selections: shaft compartments, a secondary osteon, and an osteocyte with its surrounding lacuna and canaliculi. Plain-language and detailed views link to their sources.</p><p>Compare with unchanged human THG/SHG and X-ray nano-CT research figures. Specimens, preparation, source colour, voxel spacing and review limits remain explicit. No histological section or cell reconstruction is added to the 3D skeleton.</p><a class="primary-button" href="bone.html">Follow the bone pathway →</a><div class="download-links"><a href="data/bone-tissue-evidence.json" target="_blank" rel="noopener">Evidence and specimen context</a><a href="data/bone-tissue-check.json" target="_blank" rel="noopener">Engineering checks</a></div></section>');
   const kneeCard=document.createElement('section');kneeCard.className='content-card';
   kneeCard.innerHTML=`<span class="eyebrow">REGIONAL KNEE · 0.4.1 · PARTIAL</span><h2>See tissue coverage, including what is missing.</h2><p>Four source bone objects, femoral cartilage, one grouped meniscus object and two source-named attachment patches retain their original HRA coordinates, normals and 16,900 triangles. Tissue visibility, search, bookmarks, focus, isolation and stable links are available.</p><p>Attachment patches are not complete ligaments. Tibial/patellar cartilage, separately labelled menisci and other joint tissues are missing. Regional long-bone objects do not fill whole-body coverage. No motion is simulated and the full joint requirement remains open.</p><p>Kristen Browne and Heidi Schlehlein (2022), Knee Female Left v1.1, HuBMAP / NLM Visible Human Female, CC BY 4.0. The pinned container is release v1.3; its metadata links an earlier v1.2 file. Original source bytes and the distinction are preserved.</p><button class="primary-button" id="project-knee">Inspect the partial left knee →</button><div class="download-links"><a href="data/knee-evidence.json" target="_blank" rel="noopener">Coverage, licence & candidate-source audit</a><a href="data/knee-source-check.json" target="_blank" rel="noopener">Exact source comparison</a></div>`;
   detailedCard.after(kneeCard);

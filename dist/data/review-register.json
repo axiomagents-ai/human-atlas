@@ -1,5 +1,5 @@
 {
-  "release": "0.7.0",
+  "release": "0.8.0",
   "state": "private-research-prototype",
   "medical_approval": false,
   "reviewer_appointments": [],
@@ -112,6 +112,14 @@
       "reviewer": null,
       "state": "open",
       "evidence_needed": "Review every muscle/head identity, laterality, editorial teaching group, visibility/deep view and final browser render. Verify anatomical fidelity and limitations of the upstream reduced reconstruction. No tendon footprints or mechanics are claimed."
+    },
+    {
+      "id": "G14",
+      "name": "Bone-to-tissue diagrams, human evidence and specimen transitions",
+      "owner_role": "Histologist, anatomist and medical illustrator, with engineering/device QA",
+      "reviewer": null,
+      "state": "open",
+      "evidence_needed": "Review the final three maps and 15 targets, cell/space distinctions, secondary-osteon scope, both original human figures and donor/preparation context, the 2017 overlapping scale caption, voxel spacing versus resolution, six reference return links, bookmarks, keyboard/touch and actual Mac/iPad presentation. Source/route/asset and offline SVG checks do not provide scientific or browser acceptance."
     }
   ],
   "asset_gaps": [
@@ -191,18 +199,23 @@
       "description": "BodyParts3D 4.0 has eye-region nerves but no lower-limb nerve entries. The new 12 nerve/segment/branch selections use a separate right-sided Open3DModel reference. MCL/capsular and meniscal-horn overlays remain withheld; no complete nerve tree or joint is claimed.",
       "owner_role": "Anatomist and source curator",
       "state": "open"
+    },
+    {
+      "id": "A12",
+      "severity": "review_required",
+      "description": "Bone pathway uses generic diagrams and two published human-image figures from separate studies. There is no registered tissue volume, live-cell segmentation or rotatable original nano-CT dataset. The 2017 Figure 8 scale caption has overlapping wording; original bars are preserved without added calibration. Independent diagram/interpretation and device acceptance remain open."
     }
   ],
   "next_actions": [
     "Work through docs/continuation.md and data/phase-status.json in order; distinguish runnable engineering from externally blocked acceptance.",
-    "Next runnable Phase 3 task: representative bone-to-tissue pathway with reusable tissue evidence, source/scale context and honest specimen transitions. Existing knee, limb-nerve, thigh and earlier modules remain separate.",
+    "Next runnable Phase 4 task: source-backed shoulder/upper-arm muscle study to expand beyond the lower limb. Preserve all earlier modules and record any unavailable assets before taking independent fallback work.",
     "Complete independent geometry and content review, including the three reference datasets and the eye pathway.",
     "Secure complete lawful female skeleton assets and resolve HRA lumbar numbering.",
     "Use supported browser QA when available, then test the actual Mac and iPad."
   ],
   "verification": {
-    "automated": "Data, assets, GLB and mmCIF integrity; claims/source references; route normalization and selection mappings. Coverage snapshots, 100 whole-body entry/reference route combinations, actual GLB availability, no model selection for absent geometry, cross-scene ID rejection and ten same-side reference correspondences. The 0.4.0 independent source checker compared all 283091 retained vertices and 511968 ordered triangles to original OBJ payloads. Main checks also cover 201 exact metadata/membership records, actual GLB payloads/bounds, ownership, missing/duplicate audit, individual/scoped routes and stable overview links. In 0.4.1, all 8662 knee positions/normals and 16900 triangles match the retained original GLB; 128 selection/subset URL combinations, group hide/reveal, all-hidden and cross-scene rejection pass. Actual vendored Three.js CPU tests pass 128 mesh visibility cases and 16 source-triangle/hidden picking cases, including reset/isolation. No browser, canvas or WebGL was used. The 0.5.0 right-thigh packet preserves 38621 vertices and 61986 triangles. All five bone payloads match the existing male skeleton. Regional CPU checks cover 320 route cases, 304 actual mesh visibility cases and 38 actual triangle/hidden-picking cases; source taxonomy and unique IDs are checked. In 0.6.0, all 80468 regional vertices and 144750 triangles match the pinned original IS-A archive. All 19 earlier muscle/head/bone payloads remain identical; 2048 routes, 1984 actual mesh visibility checks and 62 actual triangle/hidden picking checks pass. Framing is checked against muscle-only bounds and full-source bounds; no browser/WebGL acceptance is inferred. In 0.7.0, all 112130 source web positions/normals and 199278 ordered triangles match the pinned original Open3DModel compressed packets. Editable untextured OBJ round-trips exactly. Checks pass 9984 routes, 9728 actual mesh visibility cases, 76 actual triangle/hidden picking cases and regional/full framing. These CPU checks do not provide browser or medical acceptance.",
-    "visual": "CPU render inspection of the two SVG schematics; original research figures visually inspected. This is not a browser render test. CPU mesh projections of the lower body, right femur and foot inspected; marker positions checked against source vertices. In 0.4.0, CPU projections of the male skeleton, 24 vertebrae, left hand and right foot were inspected. No browser or expert approval is inferred. In 0.4.1, CPU projections of full supplied knee geometry, knee close-up and bones-hidden tissues/patches were inspected. Sparse source detail and missing ligament bodies remain explicit; no medical/rendered-browser acceptance is inferred. In 0.5.0, four CPU projections of the selected right thigh, deep anterior, medial/proximal and posterior source groups were inspected. These do not replace browser rendering or scientific review. In 0.6.0, CPU projections of arterial/venous source objects, muscle context and the full great-saphenous source extent were inspected as internal geometry evidence; browser and expert acceptance remain open. In 0.7.0, CPU projections of nerves, same-source skeletal/vessel context, selected knee ligament bodies and cartilage/meniscal objects were inspected as source-geometry projections. Browser and expert review remain open.",
+    "automated": "Data, assets, GLB and mmCIF integrity; claims/source references; route normalization and selection mappings. Coverage snapshots, 100 whole-body entry/reference route combinations, actual GLB availability, no model selection for absent geometry, cross-scene ID rejection and ten same-side reference correspondences. The 0.4.0 independent source checker compared all 283091 retained vertices and 511968 ordered triangles to original OBJ payloads. Main checks also cover 201 exact metadata/membership records, actual GLB payloads/bounds, ownership, missing/duplicate audit, individual/scoped routes and stable overview links. In 0.4.1, all 8662 knee positions/normals and 16900 triangles match the retained original GLB; 128 selection/subset URL combinations, group hide/reveal, all-hidden and cross-scene rejection pass. Actual vendored Three.js CPU tests pass 128 mesh visibility cases and 16 source-triangle/hidden picking cases, including reset/isolation. No browser, canvas or WebGL was used. The 0.5.0 right-thigh packet preserves 38621 vertices and 61986 triangles. All five bone payloads match the existing male skeleton. Regional CPU checks cover 320 route cases, 304 actual mesh visibility cases and 38 actual triangle/hidden-picking cases; source taxonomy and unique IDs are checked. In 0.6.0, all 80468 regional vertices and 144750 triangles match the pinned original IS-A archive. All 19 earlier muscle/head/bone payloads remain identical; 2048 routes, 1984 actual mesh visibility checks and 62 actual triangle/hidden picking checks pass. Framing is checked against muscle-only bounds and full-source bounds; no browser/WebGL acceptance is inferred. In 0.7.0, all 112130 source web positions/normals and 199278 ordered triangles match the pinned original Open3DModel compressed packets. Editable untextured OBJ round-trips exactly. Checks pass 9984 routes, 9728 actual mesh visibility cases, 76 actual triangle/hidden picking cases and regional/full framing. These CPU checks do not provide browser or medical acceptance. In 0.8.0, 1536 canonical bone-pathway stage/part/level/origin routes, six existing femur return targets, 15 source-linked draft targets and SVG XML documents, and both original-image hashes/dimensions pass. New JavaScript syntax and local routes pass. No browser execution is inferred.",
+    "visual": "CPU render inspection of the two SVG schematics; original research figures visually inspected. This is not a browser render test. CPU mesh projections of the lower body, right femur and foot inspected; marker positions checked against source vertices. In 0.4.0, CPU projections of the male skeleton, 24 vertebrae, left hand and right foot were inspected. No browser or expert approval is inferred. In 0.4.1, CPU projections of full supplied knee geometry, knee close-up and bones-hidden tissues/patches were inspected. Sparse source detail and missing ligament bodies remain explicit; no medical/rendered-browser acceptance is inferred. In 0.5.0, four CPU projections of the selected right thigh, deep anterior, medial/proximal and posterior source groups were inspected. These do not replace browser rendering or scientific review. In 0.6.0, CPU projections of arterial/venous source objects, muscle context and the full great-saphenous source extent were inspected as internal geometry evidence; browser and expert acceptance remain open. In 0.7.0, CPU projections of nerves, same-source skeletal/vessel context, selected knee ligament bodies and cartilage/meniscal objects were inspected as source-geometry projections. Browser and expert review remain open. In 0.8.0, all three original bone schematic SVG rasters and both complete human research figures were inspected offline. This does not provide final browser-layout, device or independent scientific acceptance.",
     "browser": "Not performed: supported browser QA capability unavailable in this environment. No alternative browser-control path was used.",
     "scientific": "No independent expert sign-off."
   },
@@ -281,6 +294,17 @@
       "vertices_compared": 112130,
       "normals_compared": 112130,
       "triangles_compared": 199278,
+      "medical_approval": false,
+      "browser_tested": false
+    },
+    {
+      "release": "0.8.0",
+      "phase": 3,
+      "status": "implemented_integrity_checked",
+      "record": "data/bone-tissue-evidence.json",
+      "checks": "data/bone-tissue-check.json",
+      "entries": 15,
+      "source_figures": 2,
       "medical_approval": false,
       "browser_tested": false
     }

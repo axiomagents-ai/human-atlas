@@ -1,9 +1,11 @@
-# Human Atlas — private research prototype 0.7.0
+# Human Atlas — private research prototype 0.8.0
 
 The first implementation of the 20 October 2026 production roadmap. The user's goal is a university-quality visual atlas, from whole body to molecular structures. This version starts the source audit and engineering foundation. It is **not a medically approved atlas or a completed Phase 1**.
 
 ## Included
 
+- A bone → tissue → osteocyte learning path: three original schematics with 15 selectable, source-linked targets, two explanation levels, browser-local saved views and reversible links to six existing femur reference entries.
+- Two unchanged human research figures: femoral cortical THG/SHG microscopy (Genthial et al., 2017) and segmented lacuno-canalicular X-ray nano-CT renderings (Yu et al., 2020). Specimen/preparation changes, source colour, scale-caption ambiguity and voxel-size limits are explicit.
 - Separate male BodyParts3D and female HRA reference scenes, retaining their own coordinates.
 - Skin and skeleton views; 50 candidate entries on the male reference, 11 on the female reference.
 - Rotation, zoom, camera reset, mesh selection, focus/isolate, name/synonym search, grouped keyboard list, sources, browser-local bookmarks and stable view links.
@@ -18,6 +20,8 @@ The first implementation of the 20 October 2026 production roadmap. The user's g
 - A lazy-loaded Mol* Viewer for original PDB 6CMO coordinates. The engineered, mixed-species construct, Gi versus transducin distinction, missing retinal ligand and unmodelled residues are stated.
 
 ## Architecture
+
+The standalone `bone.html` pathway loads no 3D engine. Its two research figures (1.97 MB total) load only in the evidence step. Original SVG teaching maps are separate from source pixels and are not registered onto the existing femur meshes. See `docs/phase-3-bone-tissue.md` and `dist/data/bone-tissue-evidence.json`.
 
 Buildless, modular JavaScript with vendored Three.js r180 and Mol* Viewer 5.7.0. No AI or external CDN is needed for the packaged views at runtime. A shared structure ID model drives the anatomy list, selection, bookmarks and links. The pathway uses independently validated stage/part/representation links and loads microscopy and molecular assets only when needed. Review metadata is separate from availability. Production educational publication requires a named expert, timestamp and approved state. This prototype is hosted privately for project inspection.
 

@@ -8,7 +8,7 @@ audience, or claim medical approval. Explain material choices and uncertainty.
 ## Resume from durable source
 
 This repository is the authoritative checkpoint. The Site is
-`appgprj_6ad6f22ed1848191a7fa4d669f5bd1d1`, currently at research edition 0.7.0.
+`appgprj_6ad6f22ed1848191a7fa4d669f5bd1d1`, currently at research edition 0.8.0.
 Use Sites `get_site` and a fresh write credential, then the supported Sites
 source helper before editing. Never rely on scratch paths from a prior run.
 Read README, CHANGELOG, the phase documents, `dist/data/phase-status.json` and
@@ -27,7 +27,26 @@ another session owns uncommitted changes, do not overwrite them: leave that run
 undisturbed and report deferred work. Never force-push to resolve concurrent
 changes. Re-read newer checkpoints and reconcile through the supported helper.
 
-## Current nerve/knee checkpoint (0.7.0)
+## Current bone-to-tissue checkpoint (0.8.0)
+
+Read `docs/phase-3-bone-tissue.md`. The representative Phase 3 bone-to-tissue
+pathway is implemented in `bone.html`: three original schematic maps with
+15 sourced selections and two original human research figures. Donor changes,
+porosity versus cell contents, original image colour, voxel-size limits and
+the 2017 caption's scale ambiguity remain explicit. The source images total
+1.97 MB and load only at the evidence step. No tissue is registered to the
+existing femur surfaces. Six source-specific return links, two explanation
+levels and browser-local saved views are implemented. Data/route/asset checks
+and offline SVG inspection do not replace scientific or browser/device review.
+
+The next runnable Phase 4 task is a source-backed shoulder/upper-arm muscle
+study, expanding anatomical coverage beyond the lower limb. Audit primary
+source identities, rights and coordinates before importing. Preserve all
+earlier whole-body, bones, eye, knee, thigh, nerve and bone-pathway modules.
+Complete female coverage, joint interpretation, independent approval and
+actual browser/device acceptance remain open; no phases are accepted.
+
+## Retained nerve/knee checkpoint (0.7.0)
 
 Read `docs/phase-4-limb.md`. `limb.html` contains a separate original-right
 Open3DModel study with 38 selections: 12 nerve/segment/branch entries, five
@@ -45,9 +64,8 @@ DracoPy 2.2.0 decodes the source; runtime GLB has no Draco dependency or texture
 Every decoded position/normal/ordered triangle is retained. Source compressed
 geometry packets and an editable untextured OBJ are packaged with attribution.
 
-The next earliest runnable Phase 3 task is the roadmap's representative
-bone-to-tissue pathway, using reusable actual tissue evidence and explicit
-scale/specimen transitions. Keep all source references and review gates intact.
+The Phase 3 representative bone-to-tissue task identified at this checkpoint
+is now implemented in 0.8.0 above. Keep all source references and review gates intact.
 Do not restart missing-nerve research or gated SimTK routes without new evidence.
 
 ## Current vessel checkpoint (0.6.0)

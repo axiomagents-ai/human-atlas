@@ -1,0 +1,106 @@
+{
+  "release": "0.8.0",
+  "asOf": "2026-10-20",
+  "reviewStatus": "draft",
+  "expertReviewer": null,
+  "expertReviewedAt": null,
+  "medicalApproval": false,
+  "browserTested": false,
+  "transitionRule": "The 3D femur is an entry point only. Generic shaft, osteon and osteocyte schematics link concepts. Human microscopy and nano-CT figures come from separately identified donors and experiments. No continuous scan, shared specimen, registration or literal zoom is claimed.",
+  "schematicLimits": "Three original schematic maps contain 15 selectable targets. They have no metric calibration, measured thickness, exact cell or lamella count, donor orientation, fine attachment detail or animation. The osteon is a simplified transverse secondary-osteon example, not the organisation of all bone. The cell diagram separates cell contents from matrix spaces; gaps and widths are exaggerated.",
+  "schematicLicense": "CC BY 4.0",
+  "schematicCredit": "Human Atlas, 2026; source-linked draft diagrams, version 0.8.0.",
+  "figures": [
+    {
+      "id": "cortex",
+      "short": "Human cortex · 2017",
+      "title": "Human cortical-bone organisation",
+      "source": "genthial2017",
+      "file": "assets/bone-tissue/genthial-2017-figure8.jpg",
+      "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41598-017-03548-5/MediaObjects/41598_2017_3548_Fig8_HTML.jpg",
+      "modality": "THG & SHG optical microscopy",
+      "representation": "Microscopy with author-derived segmentation",
+      "specimen": "Anterior femoral midshaft cortex from a 92-year-old female donor. Laterality is not stated.",
+      "preparation": "Fixed in 70% ethanol for ten days, dehydrated, and embedded in PMMA resin; a prepared transverse section.",
+      "lesson": "The matrix contains irregular structural units. Compare the tissue image with the regularised osteon diagram.",
+      "limitation": "Extensively remodelled tissue from one donor; not a universal healthy-adult template. Resin embedding affects canalicular visibility. Panel c uses author segmentation colours, and panel d shows an SHG signal, not natural tissue colour.",
+      "captionLabel": "Genthial et al. (2017) · complete Figure 8.",
+      "caption": "Panel a shows a THG mosaic; b enlarges its marked region; c shows the authors’ segmented structural units; d provides SHG contrast. Original panel letters, arrows, colours and bars are retained.",
+      "alt": "Complete four-panel human femoral-cortex figure: THG mosaic, detail, coloured structural-unit segmentation, and green SHG image. Original white scale bars remain visible.",
+      "scaleNote": "The source caption gives 200 µm for panels a–c while separately giving 50 µm for b. This overlapping wording is retained as an unresolved caption issue: the app does not infer a new calibrated bar or assign an additional value to panel d.",
+      "credit": "Genthial et al., Scientific Reports 7, 3419 (2017), Figure 8. © The Author(s) 2017.",
+      "width": 675,
+      "height": 556
+    },
+    {
+      "id": "network",
+      "short": "Human network · 2020",
+      "title": "Spaces around the osteocyte network",
+      "source": "yu2020",
+      "file": "assets/bone-tissue/yu-2020-figure4.png",
+      "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41598-020-61269-8/MediaObjects/41598_2020_61269_Fig4_HTML.png",
+      "modality": "X-ray phase nano-CT",
+      "representation": "Published renderings of segmented tissue porosity",
+      "specimen": "Sample #1 in a study of seven female left-femur donors, aged 56–95 years. The figure is a separate specimen from the 2017 image.",
+      "preparation": "Femoral-diaphysis lateral-quadrant samples were cut, ethanol-dehydrated and stored before synchrotron imaging at ESRF ID16A.",
+      "lesson": "Yellow lacunae and cyan canaliculi depict segmented spaces. They are not the osteocyte cell body and its membrane.",
+      "limitation": "The two panels compare 120 nm and 30 nm voxel sizes for the same sample. Voxel size is sampling spacing, not a guaranteed optical or feature resolution. Donor disease and medication histories were unavailable; this is not certified normal reference tissue.",
+      "captionLabel": "Yu et al. (2020) · complete Figure 4.",
+      "caption": "Author-rendered porosity from sample #1: 120 nm voxels on the left and 30 nm voxels on the right. Original 10 µm bars remain in both panels. This is a published image of a reconstruction, not a rotatable 3D dataset in the app.",
+      "alt": "Two published 3D renderings of human-bone porosity, with yellow lacunae and cyan branching canaliculi. Each has an original 10 micrometre scale bar; panel a uses 120 nm voxels and panel b 30 nm voxels.",
+      "scaleNote": "Both original rendered panels display a 10 µm scale bar. No screen-based measurement calibration or inference from voxel size is added.",
+      "credit": "Yu, Pacureanu, Olivier, Cloetens & Peyrin, Scientific Reports 10, 4567 (2020), Figure 4. © The Author(s) 2020.",
+      "width": 1645,
+      "height": 870
+    }
+  ],
+  "sourceLocations": [
+    {
+      "source": "openstax-bone",
+      "location": "Anatomy and Physiology 2e §6.3 · Gross anatomy; compact bone",
+      "use": "Factual cross-check for shaft compartments. No textbook prose, image or micrograph is reproduced."
+    },
+    {
+      "source": "leeds-bone-types",
+      "location": "The Histology Guide · compact and spongy bone",
+      "use": "Factual cross-check for osteons, lamellae, lacunae and canaliculi. No Leeds artwork is reproduced."
+    },
+    {
+      "source": "leeds-bone",
+      "location": "The Histology Guide · bone cells and matrix",
+      "use": "Factual reference for osteocytes, processes and matrix. No Leeds artwork is reproduced."
+    },
+    {
+      "source": "histologyguide-bone",
+      "location": "MH 045 · osteon cross/longitudinal sections",
+      "use": "Independent teaching reference for secondary-osteon features and the effects of preparation. No slide pixels are reproduced."
+    },
+    {
+      "source": "genthial2017",
+      "location": "Scientific Reports 7, 3419 (2017) · Figure 8; Methods: human samples",
+      "use": "Human THG/SHG tissue evidence, donor/preparation context and segmentation limits. Full original Figure 8 is reproduced."
+    },
+    {
+      "source": "yu2020",
+      "location": "Scientific Reports 10, 4567 (2020) · Figure 4; Methods: sample description; Results",
+      "use": "Human X-ray phase nano-CT evidence: porosity segmentation and voxel-size comparison. Full original Figure 4 is reproduced."
+    }
+  ],
+  "openIssues": [
+    {
+      "id": "BT01",
+      "severity": "review_required",
+      "description": "Genthial Figure 8 caption has overlapping scale wording for b and no explicit independent d assignment. Preserve source bars; no invented calibration."
+    },
+    {
+      "id": "BT02",
+      "severity": "review_required",
+      "description": "Independent histology and illustration review required for final diagrams and teaching relationships."
+    },
+    {
+      "id": "BT03",
+      "severity": "verification_limit",
+      "description": "Supported browser QA unavailable; keyboard, touch, screen-reader journeys and Mac/iPad rendering/performance require actual device acceptance."
+    }
+  ]
+}

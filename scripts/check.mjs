@@ -353,3 +353,5 @@ console.log(JSON.stringify(report,null,2));
 execFileSync(process.execPath,[path.join(root,'scripts/check-thigh.mjs')],{stdio:'inherit'});
 
 execFileSync(process.execPath,[path.join(root,'scripts/check-limb.mjs')],{stdio:'inherit'});
+
+execFileSync(process.execPath,[path.join(root,'scripts/check-bone-tissue.mjs')],{stdio:'inherit'});

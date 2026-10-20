@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "release": "0.8.0",
+  "contentRecords": 15,
+  "schematicStages": 3,
+  "drawingTargets": 15,
+  "sourceFigures": 2,
+  "imageBytes": 1970622,
+  "routeCases": 1536,
+  "referenceReturnCases": 6,
+  "sourceFileChecksums": [
+    {
+      "file": "assets/bone-tissue/genthial-2017-figure8.jpg",
+      "sha256": "e98ff25b4942cceba909c95dcf2aa09979cb41abb9c5f9af54c181c8f3d04659"
+    },
+    {
+      "file": "assets/bone-tissue/yu-2020-figure4.png",
+      "sha256": "938554c34fb84cb0e28086202ab95e7aecc4c0999960885e95f65e330d2c44e5"
+    }
+  ],
+  "medicalApproval": false,
+  "browserTested": false,
+  "limitations": [
+    "Content/route/asset and SVG/XML checks only. No DOM, browser layout, keyboard/touch, screen-reader or Mac/iPad performance acceptance.",
+    "Independent scientific approval remains open."
+  ]
+}

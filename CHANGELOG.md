@@ -1,5 +1,28 @@
 # Change log
 
+## 0.8.0 — 20 October 2026
+
+- Added the Phase 3 representative bone-to-tissue pathway in `bone.html`:
+  adult shaft compartments → secondary osteon → osteocyte and surrounding
+  spaces → published human evidence. Three original schematic maps supply
+  15 selectable structures with plain and detailed explanations.
+- Added unchanged CC BY 4.0 human femoral-cortex Figure 8 from Genthial et al.
+  (2017) and human LCN reconstruction Figure 4 from Yu et al. (2020). Separate
+  donor/preparation context, tissue porosity versus living cells, source colour,
+  voxel spacing versus resolution, and limited generalisability are explicit.
+  Original scale bars remain intact; ambiguous wording in the 2017 caption is
+  recorded without inventing calibration. Figures total 1,970,622 bytes.
+- Linked the pathway from the sidebar, Learning paths, Sources & coverage,
+  and male overview/detailed and separate female lower-body femur entries.
+  Six whitelisted return routes preserve reference identity and laterality.
+  Saved views remain browser-local; source images load only on the evidence
+  step and have fit/enlarge/scroll controls.
+- Checked 1,536 canonical stage/selection/level/origin route cases, six reference
+  return routes, every SVG target and XML document, source/image checksums and
+  dimensions, and all existing module regressions. Offline SVG inspection is
+  distinct from browser/device QA and scientific approval. All phase acceptance
+  and independent review gates remain open.
+
 ## 0.7.0 — 20 October 2026
 
 - Added a separate original-right Open3DModel study with 38 selected source
