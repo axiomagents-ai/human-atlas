@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "release": "0.5.0",
+  "entries": 19,
+  "routeCases": 320,
+  "actualMeshVisibilityChecks": 304,
+  "actualTrianglePickingChecks": 38,
+  "sourceVertices": 38621,
+  "sourceTriangles": 61986,
+  "assetSHA256": "09184d5c6f874eed16eabd71537f622cdc9972bd02a392eb7ff2d17fd0a52f4e",
+  "sameReferenceBonePayloads": 5,
+  "medicalApproval": false,
+  "browserTested": false,
+  "limitations": [
+    "CPU geometry and data tests only; no browser, WebGL, Safari or iPad test."
+  ]
+}

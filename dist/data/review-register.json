@@ -1,5 +1,5 @@
 {
-  "release": "0.4.0",
+  "release": "0.5.0",
   "state": "private-research-prototype",
   "medical_approval": false,
   "reviewer_appointments": [],
@@ -96,6 +96,14 @@
       "reviewer": null,
       "state": "open",
       "evidence_needed": "Inspect final rendered 201-entry scene: exact bone/side identities, three sternum parts, missing sesamoids/coccyx/ear ossicles, duplicate-hyoid exclusion, two little-toe metadata exceptions, overview/scoped links, source fidelity and resolution limits. Original-source/data checks and CPU projections passed; supported browser/device testing and independent medical sign-off have not occurred."
+    },
+    {
+      "id": "G13",
+      "name": "Selected right-thigh muscles and source-frame relationships",
+      "owner_role": "Anatomist and medical illustrator, with engineering/device QA",
+      "reviewer": null,
+      "state": "open",
+      "evidence_needed": "Review every muscle/head identity, laterality, editorial teaching group, visibility/deep view and final browser render. Verify anatomical fidelity and limitations of the upstream reduced reconstruction. No tendon footprints or mechanics are claimed."
     }
   ],
   "asset_gaps": [
@@ -147,18 +155,25 @@
       "description": "BMFToolkit source includes two anatomically misleading fibular medial-malleolus labels, two femoral descriptions absent from MAT metadata, and custom kinematic points. Twenty points are withheld; femoral lateral-condyle labels are corroborated by paper Table 1. Audit is in lower-body-evidence.json.",
       "owner_role": "Anatomist",
       "state": "open"
+    },
+    {
+      "id": "A09",
+      "severity": "major",
+      "description": "The right-thigh lesson contains 14 muscle/head entries and five bones only. Complete fascia, separate tendon components, nerves, vessels, skin, joint tissues and muscle mechanics are outside this packet.",
+      "owner_role": "Anatomist and asset curator",
+      "state": "open"
     }
   ],
   "next_actions": [
     "Work through docs/continuation.md and data/phase-status.json in order; distinguish runnable engineering from externally blocked acceptance.",
-    "Next runnable implementation: one Phase 3 primary-source knee or hip tissue module. Preserve source coordinates; regional long-bone fragments are not complete bones. Earlier source, expert and device acceptance remain open.",
+    "Reconcile the separate partial-knee workstream without overwriting its uncommitted source. Complete ligament coverage remains unresolved. Independent Phase 4 work can add source-identified major vessels to the bounded right-thigh reference.",
     "Complete independent geometry and content review, including the three reference datasets and the eye pathway.",
     "Secure complete lawful female skeleton assets and resolve HRA lumbar numbering.",
     "Use supported browser QA when available, then test the actual Mac and iPad."
   ],
   "verification": {
-    "automated": "Data, assets, GLB and mmCIF integrity; claims/source references; route normalization and selection mappings. Coverage snapshots, 100 whole-body entry/reference route combinations, actual GLB availability, no model selection for absent geometry, cross-scene ID rejection and ten same-side reference correspondences. The 0.4.0 independent source checker compared all 283091 retained vertices and 511968 ordered triangles to original OBJ payloads. Main checks also cover 201 exact metadata/membership records, actual GLB payloads/bounds, ownership, missing/duplicate audit, individual/scoped routes and stable overview links.",
-    "visual": "CPU render inspection of the two SVG schematics; original research figures visually inspected. This is not a browser render test. CPU mesh projections of the lower body, right femur and foot inspected; marker positions checked against source vertices. In 0.4.0, CPU projections of the male skeleton, 24 vertebrae, left hand and right foot were inspected. No browser or expert approval is inferred.",
+    "automated": "Data, assets, GLB and mmCIF integrity; claims/source references; route normalization and selection mappings. Coverage snapshots, 100 whole-body entry/reference route combinations, actual GLB availability, no model selection for absent geometry, cross-scene ID rejection and ten same-side reference correspondences. The 0.4.0 independent source checker compared all 283091 retained vertices and 511968 ordered triangles to original OBJ payloads. Main checks also cover 201 exact metadata/membership records, actual GLB payloads/bounds, ownership, missing/duplicate audit, individual/scoped routes and stable overview links. The 0.5.0 right-thigh packet preserves 38621 vertices and 61986 triangles. All five bone payloads match the existing male skeleton. Regional CPU checks cover 320 route cases, 304 actual mesh visibility cases and 38 actual triangle/hidden-picking cases; source taxonomy and unique IDs are checked.",
+    "visual": "CPU render inspection of the two SVG schematics; original research figures visually inspected. This is not a browser render test. CPU mesh projections of the lower body, right femur and foot inspected; marker positions checked against source vertices. In 0.4.0, CPU projections of the male skeleton, 24 vertebrae, left hand and right foot were inspected. No browser or expert approval is inferred. In 0.5.0, four CPU projections of the selected right thigh, deep anterior, medial/proximal and posterior source groups were inspected. These do not replace browser rendering or scientific review.",
     "browser": "Not performed: supported browser QA capability unavailable in this environment. No alternative browser-control path was used.",
     "scientific": "No independent expert sign-off."
   },
@@ -180,6 +195,19 @@
       "entries": 201,
       "vertices_compared": 283091,
       "triangles_compared": 511968,
+      "medical_approval": false,
+      "browser_tested": false
+    },
+    {
+      "release": "0.5.0",
+      "phase": 4,
+      "status": "implemented_integrity_checked",
+      "record": "data/thigh-evidence.json",
+      "source_comparison": "data/thigh-source-check.json",
+      "checks": "data/thigh-check.json",
+      "entries": 19,
+      "vertices_compared": 38621,
+      "triangles_compared": 61986,
       "medical_approval": false,
       "browser_tested": false
     }

@@ -1,4 +1,4 @@
-# Human Atlas — private research prototype 0.4.0
+# Human Atlas — private research prototype 0.5.0
 
 The first implementation of the 20 October 2026 production roadmap. The user's goal is a university-quality visual atlas, from whole body to molecular structures. This version starts the source audit and engineering foundation. It is **not a medically approved atlas or a completed Phase 1**.
 
@@ -114,3 +114,16 @@ actual source identity/geometry ownership and prior modules. CPU asset
 projections were inspected; browser/Safari/iPad testing and independent anatomy
 review remain open. No phase is accepted. The next runnable implementation is
 a source-derived selected knee or hip module with clearly identified tissues.
+
+## Selected right-thigh muscles (0.5.0)
+
+Open **Male right thigh · muscles & bones** in the sidebar. A separate regional
+page provides 14 muscle/head selections and five same-reference bones, group
+visibility, individual hiding, a deep-anterior preset, search, isolation, local
+bookmarks and selection/visibility links. The biceps femoris heads remain parts
+of one muscle. No fibre, tendon-boundary, attachment or motion model is added.
+
+See `docs/phase-4-thigh.md`, `data/thigh-evidence.json` and the source/CPU checks.
+Every source vertex and triangle is retained. All five bone payloads must match
+the existing detailed skeleton. Expert and browser/device acceptance remain open.
+This does not accept an earlier phase or overwrite the separate pending knee work.

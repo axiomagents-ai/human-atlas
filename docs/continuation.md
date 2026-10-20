@@ -8,7 +8,7 @@ audience, or claim medical approval. Explain material choices and uncertainty.
 ## Resume from durable source
 
 This repository is the authoritative checkpoint. The Site is
-`appgprj_6ad6f22ed1848191a7fa4d669f5bd1d1`, currently at research edition 0.4.0.
+`appgprj_6ad6f22ed1848191a7fa4d669f5bd1d1`, currently at research edition 0.5.0.
 Use Sites `get_site` and a fresh write credential, then the supported Sites
 source helper before editing. Never rely on scratch paths from a prior run.
 Read README, CHANGELOG, the phase documents, `dist/data/phase-status.json` and
@@ -27,7 +27,31 @@ another session owns uncommitted changes, do not overwrite them: leave that run
 undisturbed and report deferred work. Never force-push to resolve concurrent
 changes. Re-read newer checkpoints and reconcile through the supported helper.
 
-## Latest completed engineering milestone
+## Right-thigh milestone and concurrent-work note (0.5.0)
+
+This release adds the separate `thigh.html` regional page; read
+`docs/phase-4-thigh.md`. It contains 14 muscle/head entries and five bones from
+the same male source frame. Earlier phases are not accepted. The sidebar and
+Sources page link to it; preserve these links and all `thigh*` files in later
+reconciliations. The 136 MiB IS-A source archive is distinct from the smaller
+PART-OF archive used for earlier bones. Its hash and selected originals are
+retained in the regional evidence packet.
+
+At the start of this visible continuation, `/workspace/sites/human-atlas` had
+uncommitted partial-knee changes while the canonical repository was at 0.4.0.
+This session used a separate supported checkout and did not modify that working
+tree or claim the knee draft was published. If resuming the knee work, open the
+current repository head with the supported helper, preserve the new thigh page,
+and reconcile your earlier changes. Never overwrite a newer source/deployment
+with an older checkout or lower-version whole-site snapshot.
+
+Complete ligament assets, female coverage, expert approval and device acceptance
+remain open. Do not repeat inaccessible SimTK/Denver downloads without new
+authorized access. After reconciling the knee checkpoint, the next independent
+Phase 4 task is selected same-reference vessel coverage in the thigh, with exact
+source mappings, extents and appropriate biological context.
+
+## Earlier completed engineering milestone
 
 Research edition 0.4.0 adds 201 individual male skeletal source entries. Read
 `docs/phase-3-male-inventory.md` and `data/male-bones-evidence.json` (under dist).

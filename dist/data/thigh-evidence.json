@@ -1,0 +1,89 @@
+{
+  "version": "0.5.0",
+  "accessed": "2026-10-20",
+  "reviewStatus": "draft",
+  "expertReviewer": null,
+  "expertReviewedAt": null,
+  "asset": {
+    "file": "assets/male-thigh.glb",
+    "sha256": "09184d5c6f874eed16eabd71537f622cdc9972bd02a392eb7ff2d17fd0a52f4e",
+    "bytes": 1685948,
+    "triangles": 61986,
+    "objects": 19,
+    "bounds": [
+      [
+        -0.15963199734687805,
+        -0.025279900059103966,
+        0.0011187799973413348
+      ],
+      [
+        -0.002790299942716956,
+        0.9578689932823181,
+        0.15246599912643433
+      ]
+    ],
+    "source": "bodyparts3d-4.0-isa"
+  },
+  "reference": "BodyParts3D 4.0 adult male; upstream 99% polygon-reduction IS-A release",
+  "license": "CC BY 4.0",
+  "licenseURL": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+  "credit": "BodyParts3D, \u00a9 The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "legacyNotice": "Original OBJ comments retain the older CC BY-SA 2.1 Japan notice; current official licence updated 27 February 2025 states CC BY 4.0.",
+  "inputs": [
+    {
+      "file": "isa_BP3D_4.0_obj_99.zip",
+      "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_BP3D_4.0_obj_99.zip",
+      "sha256": "40665852c49f218326590e204db91064a1ecfc3c6f8cbd7bbbcaac62c7cd409e",
+      "bytes": 142903898
+    },
+    {
+      "file": "sources/bp3d-detail/isa_element_parts.txt",
+      "sha256": "ff0df5b446ab3cf5e6f7edeff2ee6ec181bee18ec6e71c0e964c7d72681e8761"
+    }
+  ],
+  "counts": {
+    "anterior": 5,
+    "medial": 5,
+    "posterior": 4,
+    "bone": 5
+  },
+  "identity": "Exact IS-A singleton concept/name/file mappings. The source classifies four quadriceps components as zones of quadriceps (FMA22429), two biceps heads as heads of muscle organ (FMA85453), other selected muscles as muscle organs (FMA5022), and context bones as bone organs (FMA5018). These classes are independently checked. Biceps heads remain parts of one named muscle.",
+  "transformations": [
+    "(x,y,z) millimetres becomes (x,z,-y)/1000 metres, identical to the existing male skeleton.",
+    "All source vertices and ordered triangles retained. Float32 coordinates and recalculated shading normals.",
+    "New IDs, GLB packaging and editorial group colours. Display recentres the whole scene only.",
+    "No added tendon boundaries, fascicles, attachment points, displacement, remeshing, rescaling between objects or motion."
+  ],
+  "crossReference": "All five bone payloads are byte-identical to their existing individual-skeleton counterparts after coordinate conversion.",
+  "sourceContext": "The primary construction paper describes an MRI-based model supplemented and edited with anatomical references. This is not a raw scan or a universal normal body.",
+  "claimSources": [
+    {
+      "source": "thigh-text",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs",
+      "location": "Thigh muscles that move the femur, tibia and fibula; Figures 11.30\u201311.31",
+      "scope": "Concise anterior and medial muscle actions; quadriceps depth. No textbook images or passages reproduced."
+    },
+    {
+      "source": "hamstring-anatomy",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7126262/",
+      "location": "Introduction: gross anatomy and joint crossings",
+      "scope": "Posterior muscles and the long-head/short-head joint-crossing distinction."
+    },
+    {
+      "source": "bp3d-construction",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2686534/",
+      "location": "Construction process of BodyParts3D",
+      "scope": "MRI foundation and additional modelling."
+    }
+  ],
+  "limitations": [
+    "Fourteen selectable muscle/head entries are a bounded lesson, not all muscles of the thigh or a muscle count.",
+    "Anterior, medial and posterior filters are editorial teaching groups, not measured fascial boundaries. Pectineus classification varies by convention.",
+    "No complete fascia, separable tendon components, neurovascular tree, skin, joint soft tissues, fibre architecture or muscle mechanics are included.",
+    "Upstream source reduction limits shape detail. Source-defined surfaces do not establish attachment footprints or muscle-tendon boundaries.",
+    "Whole-body female coverage and complete knee ligament geometry remain open. No cross-reference registration is implied.",
+    "Independent scientific review and browser/Safari/iPad acceptance remain open."
+  ],
+  "browserTested": false,
+  "medicalApproval": false
+}

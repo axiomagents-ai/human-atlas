@@ -1,5 +1,5 @@
 {
-  "release": "0.4.0",
+  "release": "0.5.0",
   "asOf": "2026-10-20",
   "acceptedPhases": [],
   "medicalApproval": false,
@@ -61,11 +61,16 @@
     {
       "phase": 4,
       "title": "Muscles, connective tissues, major vessels, nerves and skin",
-      "status": "not_started",
+      "status": "partial_prototype",
       "remaining": [
-        "Source selection and qualified review required."
+        "This bounded regional lesson is not complete muscular, connective, neural, vascular or skin coverage.",
+        "Qualified scientific and supported browser/Mac/iPad acceptance remain open."
       ],
-      "acceptance": "Source-derived selected systems with grounded labels, relationships and appropriate layer controls."
+      "acceptance": "Source-derived selected systems with grounded labels, relationships and appropriate layer controls.",
+      "implemented": [
+        "Separate right-thigh muscle study: 14 exact source muscle/head entries and five bones in the existing male source frame.",
+        "Group visibility, individual hiding, deeper-view preset, search, selection, isolation, browser-local bookmarks and selection/visibility links."
+      ]
     },
     {
       "phase": 5,
@@ -124,20 +129,21 @@
     }
   ],
   "lastImplementationMilestone": {
-    "phase": 3,
-    "title": "Source-identified individual male skeletal inventory",
+    "phase": 4,
+    "title": "Source-identified right-thigh muscle study",
     "status": "implemented_integrity_checked",
-    "release": "0.4.0",
-    "evidence": "data/male-bones-evidence.json",
+    "release": "0.5.0",
+    "evidence": "data/thigh-evidence.json",
     "browserTested": false,
     "expertApproved": false
   },
   "nextRunnable": {
     "phase": 3,
-    "requirement": "One primary-source selected knee or hip module with identified bones/cartilage/ligaments, tissue controls, exact source coordinates and explicit regional-bone coverage; do not invent motion or anatomical detail.",
+    "requirement": "Reconcile the separate partial-knee workstream when its completed source checkpoint becomes available. Complete ligament geometry remains a source-access blocker; do not overwrite another session\u2019s uncommitted work.",
+    "independentPhase4Task": "Extend the bounded same-reference thigh study with verified major vessel geometry and coverage, after checking original source identities and extents.",
     "earlierOpenGates": [
-      "Complete female whole-body assets and HRA lumbar numbering",
-      "Independent medical review",
+      "Complete female whole-body source coverage and lumbar numbering",
+      "Independent scientific review",
       "Supported browser and Mac/iPad acceptance"
     ]
   }

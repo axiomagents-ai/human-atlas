@@ -1,3 +1,14 @@
+## 0.5.0 — 20 October 2026
+
+- Added a separate source-derived right-thigh muscle study with 14 muscle/head
+  entries and five matching skeletal-context bones.
+- Added group visibility, individual hiding, deep-anterior study, selection,
+  search, focus/isolation, local bookmarks and visibility-preserving links.
+- Retained original OBJ objects, exact identity/source evidence and independent
+  geometry/CPU checks. No motion, attachment points or tendon boundaries invented.
+- Earlier phase gates stay open. The separate uncommitted partial-knee workstream
+  was left untouched; its later checkpoint must be reconciled before shared edits.
+
 # Change log
 
 ## 0.4.0 — 20 October 2026

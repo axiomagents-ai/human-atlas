@@ -1,0 +1,861 @@
+[
+  {
+    "id": "thigh-fma38928",
+    "name": "Right rectus femoris",
+    "sourceName": "right rectus femoris",
+    "sourceConcept": "FMA38928",
+    "sourceMeshes": [
+      "FJ1433"
+    ],
+    "sourceSHA256": "a5f75907d784dd2a44d7efa96cb31009aba2afe43465336b105561751b19f8ef",
+    "group": "anterior",
+    "side": "right",
+    "sourceClass": "FMA22429",
+    "sourceClassName": "zone of quadriceps femoris",
+    "kind": "muscle",
+    "summary": "Helps straighten the knee and flex the hip.",
+    "synonyms": [
+      "quadriceps",
+      "RF"
+    ],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction",
+      "thigh-text"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.5.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 3326,
+    "triangles": 5688,
+    "bounds": [
+      [
+        -0.154449000954628,
+        0.31470799446105957,
+        0.08389980345964432
+      ],
+      [
+        -0.06291449815034866,
+        0.8711040019989014,
+        0.15246599912643433
+      ]
+    ],
+    "positionSHA256": "4df8113bd8308256b84e4680a853a2cc444582703b76139ebff05e85c67fc109",
+    "indexSHA256": "537242e65124ab4a8136f4884cf5801d9a7b4d43a168a3f05927b5d6d0dbc8b0"
+  },
+  {
+    "id": "thigh-fma38930",
+    "name": "Right vastus lateralis",
+    "sourceName": "right vastus lateralis",
+    "sourceConcept": "FMA38930",
+    "sourceMeshes": [
+      "FJ1442"
+    ],
+    "sourceSHA256": "f67be78d7d0ddc6e78c0683ce4bd5be7492e4137f8661bc54039cbf535a88880",
+    "group": "anterior",
+    "side": "right",
+    "sourceClass": "FMA22429",
+    "sourceClassName": "zone of quadriceps femoris",
+    "kind": "muscle",
+    "summary": "Lateral quadriceps muscle that helps straighten the knee.",
+    "synonyms": [
+      "quadriceps",
+      "VL"
+    ],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction",
+      "thigh-text"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.5.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 3975,
+    "triangles": 6688,
+    "bounds": [
+      [
+        -0.15963199734687805,
+        0.31793200969696045,
+        0.05750320106744766
+      ],
+      [
+        -0.08405649662017822,
+        0.7881669998168945,
+        0.13705100119113922
+      ]
+    ],
+    "positionSHA256": "8971ac14ac656d952849748894f2806be43443c3eb553ef85d642a8939320e94",
+    "indexSHA256": "62af86fed15b5f4e309d0ca312856c290eb683ffa7025972e86221db5cf0bdc2"
+  },
+  {
+    "id": "thigh-fma38932",
+    "name": "Right vastus medialis",
+    "sourceName": "right vastus medialis",
+    "sourceConcept": "FMA38932",
+    "sourceMeshes": [
+      "FJ1443"
+    ],
+    "sourceSHA256": "5bdb79f52849241e20ff2280332f20efd38f1b4bda1fb1337e10a5c3e466002b",
+    "group": "anterior",
+    "side": "right",
+    "sourceClass": "FMA22429",
+    "sourceClassName": "zone of quadriceps femoris",
+    "kind": "muscle",
+    "summary": "Medial quadriceps muscle that helps straighten the knee.",
+    "synonyms": [
+      "quadriceps",
+      "VM"
+    ],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction",
+      "thigh-text"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.5.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 2773,
+    "triangles": 4552,
+    "bounds": [
+      [
+        -0.1056009978055954,
+        0.34054800868034363,
+        0.08913200348615646
+      ],
+      [
+        -0.034939199686050415,
+        0.7381790280342102,
+        0.1469009965658188
+      ]
+    ],
+    "positionSHA256": "065d4313cc5794b04da85336d575728b8576e9315513d63f8e9f408aec23c1d8",
+    "indexSHA256": "a4fdbf6aad4378dfbf5750198fe7bb7a2c2d70745df24e3e03b61f64e53a7148"
+  },
+  {
+    "id": "thigh-fma38934",
+    "name": "Right vastus intermedius",
+    "sourceName": "right vastus intermedius",
+    "sourceConcept": "FMA38934",
+    "sourceMeshes": [
+      "FJ1441"
+    ],
+    "sourceSHA256": "c609da3e64f0fc6c295b66b575503e61cacc8bfd9a5e5ec9b79e4eb476da5bab",
+    "group": "anterior",
+    "side": "right",
+    "sourceClass": "FMA22429",
+    "sourceClassName": "zone of quadriceps femoris",
+    "kind": "muscle",
+    "summary": "Quadriceps muscle deep to rectus femoris; helps straighten the knee.",
+    "synonyms": [
+      "quadriceps",
+      "VI"
+    ],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction",
+      "thigh-text"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.5.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 2748,
+    "triangles": 4260,
+    "bounds": [
+      [
+        -0.13309499621391296,
+        0.3424850106239319,
+        0.07626079767942429
+      ],
+      [
+        -0.07620710134506226,
+        0.7697439789772034,
+        0.13513900339603424
+      ]
+    ],
+    "positionSHA256": "22188655ed7afb5a2f9a3be52e45066abfd070087da4cc259faaf8d464e7df46",
+    "indexSHA256": "e8039b5ae0f8fcecf118116e42104e6e965d26c0addef80ad1d2aa427b0c2cf0"
+  },
+  {
+    "id": "thigh-fma22354",
+    "name": "Right sartorius",
+    "sourceName": "right sartorius",
+    "sourceConcept": "FMA22354",
+    "sourceMeshes": [
+      "FJ1434"
+    ],
+    "sourceSHA256": "670d0351a8f017d4792ee7c5780557b5468a298e128cf44da9443d2712d24eb7",
+    "group": "anterior",
+    "side": "right",
+    "sourceClass": "FMA5022",
+    "sourceClassName": "muscle organ",
+    "kind": "muscle",
+    "summary": "Crosses the front of the thigh; contributes to hip and knee flexion.",
+    "synonyms": [
+      "tailor",
+      "muscle"
+    ],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction",
+      "thigh-text"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.5.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 2630,
+    "triangles": 3444,
+    "bounds": [
+      [
+        -0.13118599355220795,
+        0.2741900086402893,
+        0.08399070054292679
+      ],
+      [
+        -0.02066049911081791,
+        0.9017919898033142,
+        0.14095599949359894
+      ]
+    ],
+    "positionSHA256": "d939c43a5a7dadf55252771fe1fef6b2bd776bb4ac21020702c4fe106259106c",
+    "indexSHA256": "8280f58c9177c5e0b1421d9aab9be97b99713c8ade038b90293c84670bde3c71"
+  },
+  {
+    "id": "thigh-fma22450",
+    "name": "Right pectineus",
+    "sourceName": "right pectineus",
+    "sourceConcept": "FMA22450",
+    "sourceMeshes": [
+      "FJ1427"
+    ],
+    "sourceSHA256": "8dfb6a8868ddbf1e72679a821fb79ed49573ed6ceab40108bd0d5b8c109171ba",
+    "group": "medial",
+    "side": "right",
+    "sourceClass": "FMA5022",
+    "sourceClassName": "muscle organ",
+    "kind": "muscle",
+    "summary": "Proximal thigh muscle that helps adduct and flex the hip.",
+    "synonyms": [],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction",
+      "thigh-text"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.5.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 963,
+    "triangles": 1380,
+    "bounds": [
+      [
+        -0.09853260219097137,
+        0.6751109957695007,
+        0.07921800017356873
+      ],
+      [
+        -0.022737599909305573,
+        0.815854012966156,
+        0.13600200414657593
+      ]
+    ],
+    "positionSHA256": "f838d4c9c6a74441d99654417fcf910e74394486e6fb0c3cb11ff744c01a3e2a",
+    "indexSHA256": "51f2139b7eb50b011d51f8e333ccb7657560d9494973aa753fb089db8172fc72"
+  },
+  {
+    "id": "thigh-fma22452",
+    "name": "Right adductor brevis",
+    "sourceName": "right adductor brevis",
+    "sourceConcept": "FMA22452",
+    "sourceMeshes": [
+      "FJ1401"
+    ],
+    "sourceSHA256": "388e7598162d73b22c18d198b9fa4abb5359eb95ffbbfbf0941740df85e0a4f6",
+    "group": "medial",
+    "side": "right",
+    "sourceClass": "FMA5022",
+    "sourceClassName": "muscle organ",
+    "kind": "muscle",
+    "summary": "A short muscle of the medial thigh that helps adduct the hip.",
+    "synonyms": [],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction",
+      "thigh-text"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.5.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 1091,
+    "triangles": 1464,
+    "bounds": [
+      [
+        -0.09846019744873047,
+        0.6017209887504578,
+        0.07970889657735825
+      ],
+      [
+        -0.023096200078725815,
+        0.7985529899597168,
+        0.12651999294757843
+      ]
+    ],
+    "positionSHA256": "9885c5f5851f7d5ac0f0e648c6f781a4a977f9febe2c6af4a1012a9cbbfffa36",
+    "indexSHA256": "54a9283d0d94d17f113ca645aa01466aab103c1ea66ae0825e50d3b7341745c9"
+  },
+  {
+    "id": "thigh-fma22456",
+    "name": "Right adductor longus",
+    "sourceName": "right adductor longus",
+    "sourceConcept": "FMA22456",
+    "sourceMeshes": [
+      "FJ1402"
+    ],
+    "sourceSHA256": "f5165be945dbae2a81a1261b5f5c169c9ba677e80c70af263a08efc2f57f3f53",
+    "group": "medial",
+    "side": "right",
+    "sourceClass": "FMA5022",
+    "sourceClassName": "muscle organ",
+    "kind": "muscle",
+    "summary": "Medial thigh muscle that helps adduct and flex the hip.",
+    "synonyms": [],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction",
+      "thigh-text"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.5.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 1536,
+    "triangles": 2616,
+    "bounds": [
+      [
+        -0.09410219639539719,
+        0.510204017162323,
+        0.089375801384449
+      ],
+      [
+        -0.017040099948644638,
+        0.7996649742126465,
+        0.13697199523448944
+      ]
+    ],
+    "positionSHA256": "1b6a27df8511fd17dc5d6c37748fcb4291e7a2193357b798dc3b5303710838cd",
+    "indexSHA256": "6dda5192d82f6b5837cb9dc54b2ecf8cb2731f63a0daba3fef607823fb5211af"
+  },
+  {
+    "id": "thigh-fma22459",
+    "name": "Right adductor magnus",
+    "sourceName": "right adductor magnus",
+    "sourceConcept": "FMA22459",
+    "sourceMeshes": [
+      "FJ1403"
+    ],
+    "sourceSHA256": "e9a3ed2907b10d8f4d93c78f04eb0c4b3b96a44230958b90979a0d7142695fdd",
+    "group": "medial",
+    "side": "right",
+    "sourceClass": "FMA5022",
+    "sourceClassName": "muscle organ",
+    "kind": "muscle",
+    "summary": "Large medial thigh muscle; this source supplies one named object.",
+    "synonyms": [],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction",
+      "thigh-text"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.5.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 4560,
+    "triangles": 5972,
+    "bounds": [
+      [
+        -0.11221200227737427,
+        0.37996500730514526,
+        0.054441001266241074
+      ],
+      [
+        -0.01369940023869276,
+        0.7773290276527405,
+        0.11302100121974945
+      ]
+    ],
+    "positionSHA256": "eecde394f5744fe368d015bb8b392d05867557da207f2726e64f7dfc9e8ad5dd",
+    "indexSHA256": "e45a0915e741ff52360524d1c196d8e1e136854027608de9363b20c7259edaa9"
+  },
+  {
+    "id": "thigh-fma43883",
+    "name": "Right gracilis",
+    "sourceName": "right gracilis",
+    "sourceConcept": "FMA43883",
+    "sourceMeshes": [
+      "FJ1421"
+    ],
+    "sourceSHA256": "82d12d8359e66303a7e5a21c2b9b24b26d33b8bbeab55f8f97c87881e25e5fa7",
+    "group": "medial",
+    "side": "right",
+    "sourceClass": "FMA5022",
+    "sourceClassName": "muscle organ",
+    "kind": "muscle",
+    "summary": "Helps adduct the hip and bend the knee.",
+    "synonyms": [],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction",
+      "thigh-text"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.5.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 2086,
+    "triangles": 3172,
+    "bounds": [
+      [
+        -0.070415198802948,
+        0.2830139994621277,
+        0.06535039842128754
+      ],
+      [
+        -0.01206630002707243,
+        0.7975630164146423,
+        0.132532998919487
+      ]
+    ],
+    "positionSHA256": "11586f0213178196719efa6366e2acb2ee4bdf197be3060bcf60fb66f99fff2c",
+    "indexSHA256": "6d95046a783604937e70a39291f364f39b3a1ab1b55f3e8cfee338fc42a97693"
+  },
+  {
+    "id": "thigh-fma22358",
+    "name": "Right semitendinosus",
+    "sourceName": "right semitendinosus",
+    "sourceConcept": "FMA22358",
+    "sourceMeshes": [
+      "FJ1436"
+    ],
+    "sourceSHA256": "a9351992df5093e761784b73ca3f4a7d09d0c997e3cef2f840a45b863eb7097d",
+    "group": "posterior",
+    "side": "right",
+    "sourceClass": "FMA5022",
+    "sourceClassName": "muscle organ",
+    "kind": "muscle",
+    "summary": "Posterior thigh muscle that helps extend the hip and bend the knee.",
+    "synonyms": [
+      "hamstring",
+      "ST"
+    ],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction",
+      "hamstring-anatomy"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.5.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 1812,
+    "triangles": 2712,
+    "bounds": [
+      [
+        -0.06829369813203812,
+        0.28312501311302185,
+        0.02478029951453209
+      ],
+      [
+        -0.026935800909996033,
+        0.7637029886245728,
+        0.09858649969100952
+      ]
+    ],
+    "positionSHA256": "dc4ae340d5c34e39e42be15d683becb78c77cc66015f841998ebce9f9abf5226",
+    "indexSHA256": "f7c8e7bf496fb6baf377a8667d9f3aedbd52074c7829ed9a4286edf59ba66ca2"
+  },
+  {
+    "id": "thigh-fma22448",
+    "name": "Right semimembranosus",
+    "sourceName": "right semimembranosus",
+    "sourceConcept": "FMA22448",
+    "sourceMeshes": [
+      "FJ1435"
+    ],
+    "sourceSHA256": "1fdce0f7db538e4731207af06a293e41037c2474192f61ca2cb5b0d663b16894",
+    "group": "posterior",
+    "side": "right",
+    "sourceClass": "FMA5022",
+    "sourceClassName": "muscle organ",
+    "kind": "muscle",
+    "summary": "Posterior thigh muscle that helps extend the hip and bend the knee.",
+    "synonyms": [
+      "hamstring",
+      "SM"
+    ],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction",
+      "hamstring-anatomy"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.5.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 2588,
+    "triangles": 4612,
+    "bounds": [
+      [
+        -0.07099919766187668,
+        0.3159259855747223,
+        0.03732969984412193
+      ],
+      [
+        -0.013174899853765965,
+        0.7544379830360413,
+        0.10349500179290771
+      ]
+    ],
+    "positionSHA256": "39ad566bd991c083f638f79cd29c1ee9c5045f00cc17866ce58daefec7b8e99b",
+    "indexSHA256": "8c6a0e933762ba519480c3c95591de195d2e1dd6e5b6233424addba697db8ad3"
+  },
+  {
+    "id": "thigh-fma45888",
+    "name": "Long head of right biceps femoris",
+    "sourceName": "long head of right biceps femoris",
+    "sourceConcept": "FMA45888",
+    "sourceMeshes": [
+      "FJ1395"
+    ],
+    "sourceSHA256": "0c22806bfd2a0f8745023a7d438250411f9d013f3d966c5c75335f5b57f8e142",
+    "group": "posterior",
+    "side": "right",
+    "sourceClass": "FMA85453",
+    "sourceClassName": "head of muscle organ",
+    "kind": "muscle head",
+    "summary": "The long head crosses both hip and knee.",
+    "synonyms": [
+      "hamstring",
+      "BFlh"
+    ],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction",
+      "hamstring-anatomy"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.5.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 2838,
+    "triangles": 5110,
+    "bounds": [
+      [
+        -0.12664200365543365,
+        0.32790499925613403,
+        0.01830960065126419
+      ],
+      [
+        -0.04869280010461807,
+        0.764752984046936,
+        0.07218780368566513
+      ]
+    ],
+    "positionSHA256": "d8a6c6137fde251af4410da1d03a16f75e7e301d4a0e1116b902367f8ad452e3",
+    "indexSHA256": "b03df7444b862deba71c74a2cb6720f0b6d72bba3644b646702e90d28b052e8f"
+  },
+  {
+    "id": "thigh-fma45891",
+    "name": "Short head of right biceps femoris",
+    "sourceName": "short head of right biceps femoris",
+    "sourceConcept": "FMA45891",
+    "sourceMeshes": [
+      "FJ1444"
+    ],
+    "sourceSHA256": "c071097501796cee5ff2a011b3d84c7bea4cb153241fce0f8b0a73d070bd990f",
+    "group": "posterior",
+    "side": "right",
+    "sourceClass": "FMA85453",
+    "sourceClassName": "head of muscle organ",
+    "kind": "muscle head",
+    "summary": "The short head crosses the knee but not the hip.",
+    "synonyms": [
+      "biceps",
+      "BFsh"
+    ],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction",
+      "hamstring-anatomy"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.5.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 1211,
+    "triangles": 1728,
+    "bounds": [
+      [
+        -0.11740899831056595,
+        0.32818999886512756,
+        0.050881799310445786
+      ],
+      [
+        -0.08067119866609573,
+        0.646619975566864,
+        0.08747869729995728
+      ]
+    ],
+    "positionSHA256": "db21a300fb01bec468572f010ac115812d274c9ab377c1d2d05fb2377a1e44d8",
+    "indexSHA256": "733e37154b2ff71d6b3e121a41efd7bed07ebd7b1e467df23f5f8ff55426f9a3"
+  },
+  {
+    "id": "thigh-fma16586",
+    "name": "Right hip bone",
+    "sourceName": "right hip bone",
+    "sourceConcept": "FMA16586",
+    "sourceMeshes": [
+      "FJ3152"
+    ],
+    "sourceSHA256": "99de26e5435a8397b6f39b44ada75319d5e8fa1433e1ea38fdd8de9e079ed9a9",
+    "group": "bone",
+    "side": "right",
+    "sourceClass": "FMA5018",
+    "sourceClassName": "bone organ",
+    "kind": "bone",
+    "summary": "Skeletal context from the same BodyParts3D reference. The complete supplied bone geometry is retained.",
+    "synonyms": [
+      "right-hip"
+    ],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.5.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 1282,
+    "triangles": 2374,
+    "bounds": [
+      [
+        -0.14487199485301971,
+        0.7521529793739319,
+        0.0011187799973413348
+      ],
+      [
+        -0.002790299942716956,
+        0.9578689932823181,
+        0.13901899755001068
+      ]
+    ],
+    "positionSHA256": "178068004abf70e1af5b4154b0ec00405c870a3a654a5a646f57ce536a419456",
+    "indexSHA256": "0581a7774c7126dce986a43ffac6ce21d4f6f13087bd65af05760984e62fb677",
+    "overviewId": "right-hip",
+    "boneId": "bone-fma16586"
+  },
+  {
+    "id": "thigh-fma24474",
+    "name": "Right femur",
+    "sourceName": "right femur",
+    "sourceConcept": "FMA24474",
+    "sourceMeshes": [
+      "FJ3365"
+    ],
+    "sourceSHA256": "5eff0f92905dd45bd0e79b1de0144dc15988c73c683468163255ba1452d58037",
+    "group": "bone",
+    "side": "right",
+    "sourceClass": "FMA5018",
+    "sourceClassName": "bone organ",
+    "kind": "bone",
+    "summary": "Skeletal context from the same BodyParts3D reference. The complete supplied bone geometry is retained.",
+    "synonyms": [
+      "right-femur"
+    ],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.5.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 1574,
+    "triangles": 3102,
+    "bounds": [
+      [
+        -0.15013399720191956,
+        0.368149995803833,
+        0.04953020066022873
+      ],
+      [
+        -0.03189430013298988,
+        0.8342519998550415,
+        0.11219199746847153
+      ]
+    ],
+    "positionSHA256": "35e6dd875dc537edf31e2f3f1e70c8ca7697493ea73fb5d9dd7839ce748fe287",
+    "indexSHA256": "e54dbea6027ca58eab03ba2303a7d0de4cf80e60e753c4f64ee85c71b840c01b",
+    "overviewId": "right-femur",
+    "boneId": "bone-fma24474"
+  },
+  {
+    "id": "thigh-fma24486",
+    "name": "Right patella",
+    "sourceName": "right patella",
+    "sourceConcept": "FMA24486",
+    "sourceMeshes": [
+      "FJ3381"
+    ],
+    "sourceSHA256": "b513b8cb6b37e3eb4211fd35a4469efdf79de37887a0af8c582efc836a6f6307",
+    "group": "bone",
+    "side": "right",
+    "sourceClass": "FMA5018",
+    "sourceClassName": "bone organ",
+    "kind": "bone",
+    "summary": "Skeletal context from the same BodyParts3D reference. The complete supplied bone geometry is retained.",
+    "synonyms": [
+      "right-patella"
+    ],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.5.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 178,
+    "triangles": 306,
+    "bounds": [
+      [
+        -0.10228800028562546,
+        0.3614859879016876,
+        0.10099200159311295
+      ],
+      [
+        -0.06062079966068268,
+        0.40079599618911743,
+        0.12272699922323227
+      ]
+    ],
+    "positionSHA256": "7a6438813d202b97415e8190445da7d968aabce8f79c0d1ae1c61e62c781ae3f",
+    "indexSHA256": "345c92b392a6fe35f247b4c8c2462191bcf3e5ecaf37b3b4eb0e351b9b2abc5a",
+    "overviewId": "right-patella",
+    "boneId": "bone-fma24486"
+  },
+  {
+    "id": "thigh-fma24477",
+    "name": "Right tibia",
+    "sourceName": "right tibia",
+    "sourceConcept": "FMA24477",
+    "sourceMeshes": [
+      "FJ3387"
+    ],
+    "sourceSHA256": "01879d7310938e82eecc02e1115332497e94085ff5cc1fa8eeee47ad1f5d3578",
+    "group": "bone",
+    "side": "right",
+    "sourceClass": "FMA5018",
+    "sourceClassName": "bone organ",
+    "kind": "bone",
+    "summary": "Skeletal context from the same BodyParts3D reference. The complete supplied bone geometry is retained.",
+    "synonyms": [
+      "right-tibia"
+    ],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.5.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 857,
+    "triangles": 1664,
+    "bounds": [
+      [
+        -0.10935299843549728,
+        -0.006037159822881222,
+        0.05207290127873421
+      ],
+      [
+        -0.03521599993109703,
+        0.3739199936389923,
+        0.11483500152826309
+      ]
+    ],
+    "positionSHA256": "bd88a112ea3b449731cb08a227268ba858e74b7620b2f9912dcc54923c32e2c3",
+    "indexSHA256": "f635a7ec1459b19ba93ffd7cb25d86d07a76e78a891024d1162ac51d467fa15e",
+    "overviewId": "right-tibia",
+    "boneId": "bone-fma24477"
+  },
+  {
+    "id": "thigh-fma24480",
+    "name": "Right fibula",
+    "sourceName": "right fibula",
+    "sourceConcept": "FMA24480",
+    "sourceMeshes": [
+      "FJ3366"
+    ],
+    "sourceSHA256": "d03fee02cf8eefad1ecfcb9246e3f43ad3c4615c21ce08dc5e2b6901c6395a86",
+    "group": "bone",
+    "side": "right",
+    "sourceClass": "FMA5018",
+    "sourceClassName": "bone organ",
+    "kind": "bone",
+    "summary": "Skeletal context from the same BodyParts3D reference. The complete supplied bone geometry is retained.",
+    "synonyms": [
+      "right-fibula"
+    ],
+    "sources": [
+      "bodyparts3d",
+      "bp3d-construction"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.5.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 593,
+    "triangles": 1142,
+    "bounds": [
+      [
+        -0.12016499787569046,
+        -0.025279900059103966,
+        0.04848739877343178
+      ],
+      [
+        -0.08434449881315231,
+        0.3591499924659729,
+        0.07816880196332932
+      ]
+    ],
+    "positionSHA256": "38cd53ac3929faf8f80cafc10825a96aa04bb7275dca177dacb1dfe1a0f98b0e",
+    "indexSHA256": "8b0557fee5c6906f6289dee11f0a4de0622b43db41e0d7124d86cbdf392dc0b8",
+    "overviewId": "right-fibula",
+    "boneId": "bone-fma24480"
+  }
+]
