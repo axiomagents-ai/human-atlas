@@ -27,7 +27,7 @@ another session owns uncommitted changes, do not overwrite them: leave that run
 undisturbed and report deferred work. Never force-push to resolve concurrent
 changes. Re-read newer checkpoints and reconcile through the supported helper.
 
-## Right-thigh milestone and concurrent-work note (0.5.0)
+## Right-thigh milestone and reconciled checkpoint (0.5.0)
 
 This release adds the separate `thigh.html` regional page; read
 `docs/phase-4-thigh.md`. It contains 14 muscle/head entries and five bones from
@@ -37,23 +37,29 @@ reconciliations. The 136 MiB IS-A source archive is distinct from the smaller
 PART-OF archive used for earlier bones. Its hash and selected originals are
 retained in the regional evidence packet.
 
-At the start of this visible continuation, `/workspace/sites/human-atlas` had
-uncommitted partial-knee changes while the canonical repository was at 0.4.0.
-This session used a separate supported checkout and did not modify that working
-tree or claim the knee draft was published. If resuming the knee work, open the
-current repository head with the supported helper, preserve the new thigh page,
-and reconcile your earlier changes. Never overwrite a newer source/deployment
-with an older checkout or lower-version whole-site snapshot.
+The completed 0.4.1 knee source checkpoint (`c80f59d`) was merged before this
+release. Both modules and their checks are retained. The initial local knee
+working tree was not edited. Continue from this current merged source; never
+publish an older whole-site snapshot over a newer deployment.
 
 Complete ligament assets, female coverage, expert approval and device acceptance
 remain open. Do not repeat inaccessible SimTK/Denver downloads without new
-authorized access. After reconciling the knee checkpoint, the next independent
+authorized access. The next independent
 Phase 4 task is selected same-reference vessel coverage in the thigh, with exact
 source mappings, extents and appropriate biological context.
 
 ## Earlier completed engineering milestone
 
-Research edition 0.4.0 adds 201 individual male skeletal source entries. Read
+Research edition 0.4.1 adds a **partial** HRA female left-knee explorer. Read
+`docs/phase-3-knee.md` and `dist/data/knee-evidence.json`. Four regional bone
+objects, femoral cartilage, grouped menisci and two source-named enthesis patches
+retain all 8,662 positions/normals and 16,900 triangles. Patches are not complete
+ligament bodies; twelve other overlapping annotations are withheld. Source
+comparison, canonical tissue/selection URLs and actual Three.js CPU visibility/
+ray-picking tests pass. These are not browser or expert acceptance. Full joint
+ligament geometry remains an asset-access blocker, not a completed requirement.
+
+The retained 0.4.0 milestone adds 201 individual male skeletal entries. Read
 `docs/phase-3-male-inventory.md` and `data/male-bones-evidence.json` (under dist).
 The full original-source check compared 283,091 vertices and 511,968 triangles.
 The new scene excludes one exactly duplicated hyoid payload and keeps four
@@ -61,8 +67,10 @@ missing sesamoids explicit; three sternum parts are not a complete bone count.
 Two little-toe singleton identities use exact PART-OF metadata only after IS-A
 bone membership is established. The original overview, female and eye assets
 remain unchanged. The 0.3.1 coverage navigation is also retained; do not recreate
-either milestone. The next independent implementation is queue item 4 below
-(a selected joint-tissue module). Earlier complete-female, reviewer and
+these milestones. Queue item 4 now has a partial implementation but complete
+ligament bodies remain unavailable; do not rebuild the preview as new progress.
+Without new authorized source access, the next independently runnable fallback
+is queue item 5 (one bounded Phase 4 system). Earlier complete-female, reviewer and
 supported browser/device acceptance remain open, not waived or completed.
 
 ## Ordered task queue
@@ -93,6 +101,15 @@ supported browser/device acceptance remain open, not waived or completed.
    citations. The HRA knee has partial long bones: show it as a regional sample,
    never a complete femur. Denver 2023 is a candidate but download access failed
    (see phase-3-bones.md). Do not fake motion, arbitrary pivots or tissue detail.
+   The 0.4.1 HRA preview implements source-based tissue controls and makes the
+   gaps explicit. It does not complete this requirement. Open Knee(s) offers
+   promising CC BY 4.0 specimen-specific ligament surfaces, but its normal
+   download route requires an unavailable SimTK login. Do not bypass, create an
+   account, contact authors, retry gated routes or infer availability from the
+   public directory alone. Kneeview currently offers bone geometries; soft
+   tissues are future work. Do not repeat that research without new evidence.
+   If no authorized access is newly available, retain G12/A08 and proceed only
+   with the independent Phase 4 draft fallback, not phase acceptance.
 5. **Phase 4 systems.** Select one bounded region/system from licensed primary
    assets and implement real muscle/connective/nerve/vessel selection with
    documented coverage, laterality and source coordinates. Reuse the content
@@ -159,6 +176,27 @@ then refresh coverage evidence and run the main checker. The source-check JSON
 is bound to the generated GLB hash. Do not silently accept changed upstream bytes.
 The old overview still contains its originally concatenated duplicate hyoid
 payload; the 0.4 duplicate correction applies to the new individual scene only.
+
+The regional knee importer is `prepare-knee.py` (numpy only). It can reproduce
+from retained originals in `dist/sources/hra-knee/`; no network or new access
+is required. Then run `check-knee-source.mjs`, refresh coverage evidence and run
+the main checker. `check-knee-viewer.mjs` uses Node 24 and the actual vendored
+Three.js GLB on CPU; it starts no DOM, canvas, WebGL or browser. Do not present
+these visibility/picking tests or `render-knee.py` projections as browser QA.
+The sparse source cartilage and blank enthesis ontology fields remain limits.
+
+### Reliable packaging in this environment
+
+Use the supported Sites source helper for commit/push and archive creation.
+Prefer an absolute archive path in a new `mktemp -d /tmp/human-atlas-package.XXXXXX`
+directory. A prior run observed truncated gzip files when packaging under the
+scratch-mounted workspace, even though the helper reported success. Packaging
+under `/tmp` completed correctly. After the helper exits successfully, run
+`gzip -t` and a SHA-256 check; independently verify the unchanged archive again
+before native save/deploy. Do not publish a truncated archive or hand-build a
+replacement outside the helper. Keep credentials in memory/stdin only. Renew
+an expired source credential and retry with the same verified source context;
+do not force-push, duplicate a successfully saved version or change audience.
 
 ## Checkpoint and finish each session
 

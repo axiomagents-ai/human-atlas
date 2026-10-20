@@ -4,11 +4,12 @@ import { VisionPath } from './pathway.js';
 import { isVisionHash, normalisePath, encodePath } from './pathway-data.js';
 import { coverageCounts, isModelled, modelSelectionId, normaliseBodyView, switchReference, renderMissingDetail } from './coverage.js';
 import { normaliseBonesSelection, bonesForView, overviewForBone, renderBonesDetail } from './male-bones.js';
+import { normaliseKneeSelection, setKneeTissue, renderKneeControls, renderKneeDetail } from './knee.js';
 
 const $ = id => document.getElementById(id);
 const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let visionPath;
-let data, sources, assets, eye, lower, bones, provenance, viewer, state, selectedTab='about', page='explore';
+let data, sources, assets, eye, lower, bones, knee, provenance, viewer, state, selectedTab='about', page='explore';
 let loadTicket=0, savedOnly=false, toastTimer, previousBodyView=null, currentLoad=false, sessionMetrics=null, graphicsLost=false;
 let bookmarks=new Set();
 try { const stored=JSON.parse(localStorage.getItem('human-atlas-bookmarks-v1') || '[]');if(Array.isArray(stored))bookmarks=new Set(stored.filter(x=>typeof x==='string')); } catch {}
@@ -25,12 +26,13 @@ function sourceCard(id){
   const s=sourceById(id);if(!s)return '';
   return `<div class="source-card"><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.title)} ↗</a><small>${esc(s.section)}</small><p>${esc(s.use)}</p><small>Accessed ${esc(s.accessed)}${s.license?' · '+esc(s.license):''}</small></div>`;
 }
-function activeRecords(){return state.scene==='eye'?eye:state.scene==='lower-body'?lower:state.scene==='bones'?bonesForView(state,bones):data;}
+function activeRecords(){return state.scene==='eye'?eye:state.scene==='lower-body'?lower:state.scene==='bones'?bonesForView(state,bones):state.scene==='knee'?knee:data;}
 function selectedRecord(){return activeRecords().find(r=>r.id===state.selected);}
 function applyModelSelection(){
   if(!viewer)return;
   const id=modelSelectionId(state,activeRecords());
   if(!id&&viewer.isolated)viewer.isolate(false);
+  if(state.scene==='knee')viewer.setTissues(state.tissues);
   viewer.select(id);
 }
 function goPage(next){
@@ -44,25 +46,29 @@ function goPage(next){
 }
 
 function renderShell(){
-  const isEye=state.scene==='eye',isLower=state.scene==='lower-body',isBones=state.scene==='bones';
+  const isEye=state.scene==='eye',isLower=state.scene==='lower-body',isBones=state.scene==='bones',isKnee=state.scene==='knee';
   const coverage=coverageCounts(data,state.body),missing=state.scene==='body'&&selectedRecord()&&!isModelled(state,selectedRecord());
   document.querySelectorAll('[data-body]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.body===state.body)));
   document.querySelectorAll('[data-layer]').forEach(b=>{
     const active=state.scene==='body'&&b.dataset.layer===state.layer;b.setAttribute('aria-pressed',String(active));b.classList.toggle('selected',active);
   });
-  document.querySelector('.sidebar-heading h1').textContent=isEye?'Inside the eye':isLower?'Bones & landmarks':isBones?'Individual bones':'Explore anatomy';
-  $('dataset-line').textContent=isEye?'HRA · isolated female left eye':isLower?'BMFToolkit · symmetrized female reference':isBones?'BodyParts3D 4.0 · male individual entries':state.body==='male'?'BodyParts3D 4.0 · adult male reference':'HRA v1.3 · adult female reference';
+  document.querySelector('.sidebar-heading h1').textContent=isEye?'Inside the eye':isLower?'Bones & landmarks':isBones?'Individual bones':isKnee?'Knee · tissues & gaps':'Explore anatomy';
+  $('dataset-line').textContent=isEye?'HRA · isolated female left eye':isLower?'BMFToolkit · symmetrized female reference':isBones?'BodyParts3D 4.0 · male individual entries':isKnee?'HRA knee v1.1 · female left · regional':state.body==='male'?'BodyParts3D 4.0 · adult male reference':'HRA v1.3 · adult female reference';
   $('skeleton-note').textContent=state.body==='female'?'Selected regions only':'Bones & regional groups';
-  $('stage-subtitle').textContent=isEye?'Female left-eye sample / geometry preview':isLower?'Female lower body / source-defined bones & landmarks':isBones?'Male reference / individual bone and sternum-part selections':`${state.body==='male'?'Male':'Female'} reference / ${state.layer==='skin'?'external surface':state.body==='female'?'selected skeletal regions':'skeletal overview'}`;
+  $('stage-subtitle').textContent=isEye?'Female left-eye sample / geometry preview':isLower?'Female lower body / source-defined bones & landmarks':isBones?'Male reference / individual bone and sternum-part selections':isKnee?'Female left knee / regional geometry · no simulated motion':`${state.body==='male'?'Male':'Female'} reference / ${state.layer==='skin'?'external surface':state.body==='female'?'selected skeletal regions':'skeletal overview'}`;
   $('female-notice').hidden=isEye||state.body!=='female'||state.layer!=='skeleton';
-  $('female-notice').innerHTML=isLower?'<b>Symmetrized source reference</b><span>Right-side bones mirrored by the authors. Joint soft tissues are not shown.</span>':'<b>Selected skeletal regions only</b><span>Spine, pelvis and patellae. Missing bones remain unmodelled.</span>';
+  $('female-notice').innerHTML=isLower?'<b>Symmetrized source reference</b><span>Right-side bones mirrored by the authors. Joint soft tissues are not shown.</span>':isKnee?'<b>Partial knee sample · no complete ligaments</b><span>Attachment patches are not ligament bodies. Long-bone objects remain regional.</span>':'<b>Selected skeletal regions only</b><span>Spine, pelvis and patellae. Missing bones remain unmodelled.</span>';
   if(missing){
     $('female-notice').hidden=false;
     $('female-notice').innerHTML=`<b>${esc(selectedRecord().name)} · not modelled here</b><span>No geometry is selected. Open a separate reference in the information panel.</span>`;
   }
   $('lower-body-entry').setAttribute('aria-pressed',String(isLower));
   $('male-bones-entry').setAttribute('aria-pressed',String(isBones));
-  $('coverage-caption').textContent=isEye?`${eye.length} source meshes · review pending`:isLower?`${lower.length} source meshes · 29 mapped landmarks`:isBones?`${bones.length} source entries · review pending`:`${coverage.modelled}/${coverage.total} modelled · ${coverage.missing} coverage gaps`;
+  $('knee-entry').setAttribute('aria-pressed',String(isKnee));
+  renderKneeControls($('knee-controls'),state,knee,changeKneeTissue);
+  $('front-view').title=$('front-view').ariaLabel=isKnee?'Source-frame front':'Anterior view';
+  $('back-view').title=$('back-view').ariaLabel=isKnee?'Source-frame back':'Posterior view';
+  $('coverage-caption').textContent=isEye?`${eye.length} source meshes · review pending`:isLower?`${lower.length} source meshes · 29 mapped landmarks`:isBones?`${bones.length} source entries · review pending`:isKnee?'6 tissue objects + 2 annotation patches · partial':`${coverage.modelled}/${coverage.total} modelled · ${coverage.missing} coverage gaps`;
   $('coverage-filter-row').hidden=state.scene!=='body';
   $('bones-scope').hidden=!isBones||!state.group;
   $('bones-scope-label').textContent=isBones&&state.group?`${data.find(r=>r.id===state.group)?.name||'Overview group'} · ${activeRecords().length} entries`:'';
@@ -82,12 +88,16 @@ function renderList(){
   const groups=new Map();
   visible.forEach(r=>{const key=r.region||'Eye';if(!groups.has(key))groups.set(key,[]);groups.get(key).push(r);});
   $('structure-list').innerHTML=visible.length?[...groups].map(([region,records])=>`<div class="list-group-title">${esc(region)}</div>${records.map(r=>`<button class="structure-item ${r.id===state.selected?'selected':''} ${isModelled(state,r)?'':'coverage-gap'}" data-structure="${esc(r.id)}" aria-pressed="${r.id===state.selected}"><span class="item-dot"></span><span>${esc(r.name)}${isModelled(state,r)?'':'<small class="gap-badge">Not modelled here</small>'}</span><span class="item-arrow" aria-hidden="true">${bookmarks.has(r.id)?'☆':'›'}</span></button>`).join('')}`).join(''):`<div class="empty-state">${onlyModelled?'No modelled structures match these filters. Choose “All entries + gaps” to include missing coverage.':savedOnly?'No bookmarks match this view. Select a structure and use ☆ to save it.':'No structures match. Try a common name such as “collarbone” or clear the region filter.'}</div>`;
-  $('structure-list').querySelectorAll('[data-structure]').forEach(b=>b.addEventListener('click',()=>select(b.dataset.structure)));
+  $('structure-list').querySelectorAll('[data-structure]').forEach(b=>{
+    const record=activeRecords().find(r=>r.id===b.dataset.structure);
+    if(state.scene==='knee'&&!state.tissues.includes(record.tissue))b.children[1].insertAdjacentHTML('beforeend','<small class="hidden-group-badge">Hidden group · select to show</small>');
+    b.addEventListener('click',()=>select(b.dataset.structure));
+  });
 }
 
 function renderBreadcrumb(){
   const r=selectedRecord(),pin=selectedLandmark(state,lower);
-  $('crumb-detail').textContent=state.scene==='eye'?`/ Left eye${r?' / '+r.name:''}`:state.scene==='lower-body'?`/ Lower body${r?' / '+r.name:''}`:state.scene==='bones'?`/ Individual bones${r?' / '+r.name:''}`:r?'/ '+r.name:'';
+  $('crumb-detail').textContent=state.scene==='eye'?`/ Left eye${r?' / '+r.name:''}`:state.scene==='lower-body'?`/ Lower body${r?' / '+r.name:''}`:state.scene==='bones'?`/ Individual bones${r?' / '+r.name:''}`:state.scene==='knee'?`/ Left knee · partial${r?' / '+r.name:''}`:r?'/ '+r.name:'';
   $('selection-label').hidden=!r;$('selection-label').textContent=r?(r.name+(!isModelled(state,r)?' · not modelled here':pin?' · '+pin.label:'')):'';
 }
 
@@ -95,6 +105,14 @@ const introDrawing='<svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60
 
 function renderDetail(){
   const r=selectedRecord(),isEye=state.scene==='eye';
+  if(state.scene==='knee'){
+    renderKneeDetail($('detail-content'),{record:r,state,tab:selectedTab,bookmarked:bookmarks.has(r?.id),sourceCard,isolated:!!viewer?.isolated,
+      onTab:tab=>{selectedTab=tab;renderDetail();$(tab+'-tab').focus({preventScroll:true});},onBookmark:()=>toggleBookmark(r.id),
+      onFocus:()=>{if(viewer&&!currentLoad)viewer.focus();else toast('The 3D view is not ready yet.');},
+      onIsolate:()=>{if(viewer&&!currentLoad){viewer.isolate(!viewer.isolated);renderDetail();}else toast('The 3D view is not ready yet.');},
+      onFrame:all=>{if(viewer&&!currentLoad){viewer.frameKnee(all);renderDetail();}else toast('The 3D view is not ready yet.');},onReturn:returnBody});
+    return;
+  }
   if(state.scene==='bones'){
     renderBonesDetail($('detail-content'),{record:r,records:bones,state,tab:selectedTab,bookmarked:bookmarks.has(r?.id),sourceCard,isolated:!!viewer?.isolated,
       onSelect:async(id,clearScope=false)=>{if(clearScope){delete state.group;$('search').value='';$('region').value='all';}await select(id);},
@@ -157,6 +175,7 @@ const eyeSummaries={
 };
 
 async function select(id,{writeHash=true}={}){
+  if(state.scene==='knee')state=normaliseKneeSelection({...state,selected:id},knee);
   if(state.scene==='bones'&&bones.some(r=>r.id===id)){
     const previousGroup=state.group;
     state=normaliseBonesSelection({...state,selected:id},bones);
@@ -230,6 +249,18 @@ async function enterLower(selected=null){
   $('search').value='';$('region').value='all';
   updateHash();goPage('explore');await loadScene();
 }
+async function enterKnee(){
+  if(state.scene==='body')previousBodyView={...state};
+  state=normaliseKneeSelection({scene:'knee',selected:null},knee);selectedTab='about';
+  $('search').value='';$('region').value='all';
+  updateHash();goPage('explore');await loadScene();
+}
+function changeKneeTissue(tissue,visible){
+  state=setKneeTissue(state,tissue,visible,knee);
+  applyModelSelection();updateHash();renderShell();
+  $('knee-tissue-'+tissue)?.focus({preventScroll:true});
+  announce(`${tissue==='attachment'?'Attachment annotations (not ligaments)':tissue} ${visible?'shown':'hidden'}.`);
+}
 async function enterBones(selected=null,group=null){
   if(state.scene==='body')previousBodyView={...state};
   const value={body:'male',layer:'skeleton',scene:'bones',selected:typeof selected==='string'?selected:null};
@@ -279,7 +310,7 @@ function renderProject(){
     ['0','Scope, sources & asset audit','In progress','Coverage gaps and review appointments remain open.'],
     ['1','Whole-body skin & skeleton','Coverage navigation improved','All 50 entries remain searchable in either reference; 39 female gaps are explicit. Complete female geometry, device and expert acceptance pending.'],
     ['2','Eye → tissue → cell → protein','Interactive draft','Retinal layers, human microscopy, rod compartments and experimental 6CMO model. Scientific and device review remain open.'],
-    ['3','Detailed skeleton & joints','Individual male entries added','201 male source entries plus a separate female lower-body reference. Selected joint tissues, fine landmarks and scientific/device acceptance remain open.'],
+    ['3','Detailed skeleton & joints','Regional knee sample added','201 male source entries, a separate female lower-body reference and a partial HRA left knee with tissue controls. Complete ligament bodies, fine landmarks and scientific/device acceptance remain open.'],
     ['4','Selected regional muscles','Right-thigh draft','14 muscle/head entries and five same-reference bones. Other systems, scientific and device acceptance remain open.'],
     ['5–7','Organs, cells & mechanisms','Planned','Add independently reviewed content modules.'],
     ['8–10','Learning, production & maintenance','Planned','Guided learning, independent beta and release operations.']
@@ -289,6 +320,10 @@ function renderProject(){
   detailedCard.className='content-card';
   detailedCard.innerHTML=`<span class="eyebrow">INDIVIDUAL MALE SKELETON · 0.4.0</span><h2>From regional groups to named bones.</h2><p>${bones.length} selectable source entries include 24 vertebrae, 24 ribs, 27 bones in each hand and 26 in each foot. The three parts of the sternum are separate entries; this is not a claim to a complete adult bone count.</p><p>Every retained source vertex and triangle is preserved after the documented coordinate conversion. An exactly duplicated hyoid payload is included once. Four unavailable foot sesamoid meshes, unmapped coccyx/ear ossicles, upstream mesh reduction and review limits remain explicit.</p><button class="primary-button" id="project-bones">Explore individual source entries →</button><div class="download-links"><a href="data/male-bones-evidence.json" target="_blank" rel="noopener">Source, licence and duplicate audit</a><a href="data/male-bones.json" target="_blank" rel="noopener">Individual-entry register</a></div>`;
   $('project-page').querySelector('.metric-grid').after(detailedCard);
+  const kneeCard=document.createElement('section');kneeCard.className='content-card';
+  kneeCard.innerHTML=`<span class="eyebrow">REGIONAL KNEE · 0.4.1 · PARTIAL</span><h2>See tissue coverage, including what is missing.</h2><p>Four source bone objects, femoral cartilage, one grouped meniscus object and two source-named attachment patches retain their original HRA coordinates, normals and 16,900 triangles. Tissue visibility, search, bookmarks, focus, isolation and stable links are available.</p><p>Attachment patches are not complete ligaments. Tibial/patellar cartilage, separately labelled menisci and other joint tissues are missing. Regional long-bone objects do not fill whole-body coverage. No motion is simulated and the full joint requirement remains open.</p><p>Kristen Browne and Heidi Schlehlein (2022), Knee Female Left v1.1, HuBMAP / NLM Visible Human Female, CC BY 4.0. The pinned container is release v1.3; its metadata links an earlier v1.2 file. Original source bytes and the distinction are preserved.</p><button class="primary-button" id="project-knee">Inspect the partial left knee →</button><div class="download-links"><a href="data/knee-evidence.json" target="_blank" rel="noopener">Coverage, licence & candidate-source audit</a><a href="data/knee-source-check.json" target="_blank" rel="noopener">Exact source comparison</a></div>`;
+  detailedCard.after(kneeCard);
+  $('project-knee').addEventListener('click',enterKnee);
   $('project-bones').addEventListener('click',()=>enterBones());
   detailedCard.insertAdjacentHTML('afterend', '<section class="content-card"><span class="eyebrow">SELECTED RIGHT-THIGH MUSCLES · 0.5.0</span><h2>Look beneath the surface.</h2><p>14 muscle/head entries and five bones share the male skeleton’s source coordinate frame. Hide groups or individual objects, inspect deeper geometry, search, isolate and save links with visibility preserved.</p><p>This is a bounded regional study. The two biceps femoris heads remain parts of one muscle. Separate fascia, nerves, vessels, tendon boundaries and joint soft tissues are not included; no mechanics or muscle motion is simulated.</p><a class="primary-button" href="thigh.html">Explore the right thigh →</a><div class="download-links"><a href="data/thigh-evidence.json" target="_blank" rel="noopener">Sources and coverage</a><a href="data/thigh-check.json" target="_blank" rel="noopener">Integrity evidence</a></div></section>');
   $('project-back').addEventListener('click',()=>goPage('explore'));
@@ -301,11 +336,11 @@ function renderProject(){
 
 async function init(){
   try{
-    [data,sources,assets,eye,provenance,lower,bones]=await Promise.all(['structures','sources','assets','eye','provenance','lower-body','male-bones'].map(async name=>{
+    [data,sources,assets,eye,provenance,lower,bones,knee]=await Promise.all(['structures','sources','assets','eye','provenance','lower-body','male-bones','knee'].map(async name=>{
       const response=await fetch(`data/${name}.json`);if(!response.ok)throw new Error('Could not load '+name);return response.json();
     }));
-    [...data,...eye,...lower,...bones].forEach(r=>allIds.add(r.id));
-    state=normaliseBonesSelection(normaliseBodyView(normaliseLowerSelection(parseView(location.hash,allIds),lower),data),bones);
+    [...data,...eye,...lower,...bones,...knee].forEach(r=>allIds.add(r.id));
+    state=normaliseKneeSelection(normaliseBonesSelection(normaliseBodyView(normaliseLowerSelection(parseView(location.hash,allIds),lower),data),bones),knee);
     if(state.scene==='eye')state.body='female';
     const r=selectedRecord();if(!r)state.selected=null;else if(state.scene==='body')state.layer=r.layer;
     bookmarks=new Set([...bookmarks].filter(id=>allIds.has(id)));
@@ -321,6 +356,7 @@ async function init(){
     $('eye-entry').addEventListener('click',enterEye);
     $('lower-body-entry').addEventListener('click',enterLower);
     $('male-bones-entry').addEventListener('click',()=>enterBones());
+    $('knee-entry').addEventListener('click',enterKnee);
     $('bones-scope-clear').addEventListener('click',showAllBones);
     document.querySelectorAll('[data-path-stage]').forEach(b=>b.addEventListener('click',()=>enterPath(b.dataset.pathStage)));
     $('pathway-entry').addEventListener('click',()=>enterPath());
@@ -351,7 +387,7 @@ async function init(){
     });
     window.addEventListener('hashchange',async()=>{
       if(isVisionHash(location.hash)){goPage('journey');return;}
-      state=normaliseBonesSelection(normaliseBodyView(normaliseLowerSelection(parseView(location.hash,allIds),lower),data),bones);if(state.scene==='eye')state.body='female';
+      state=normaliseKneeSelection(normaliseBonesSelection(normaliseBodyView(normaliseLowerSelection(parseView(location.hash,allIds),lower),data),bones),knee);if(state.scene==='eye')state.body='female';
       const r=selectedRecord();if(!r)state.selected=null;else if(state.scene==='body')state.layer=r.layer;
       goPage('explore');await loadScene();
     });

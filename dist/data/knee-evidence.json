@@ -1,0 +1,269 @@
+{
+  "version": "0.4.1",
+  "accessed": "2026-10-20",
+  "reviewStatus": "draft",
+  "expertReviewer": null,
+  "expertReviewedAt": null,
+  "medicalApproval": false,
+  "source": "HRA reference organ Knee Female Left v1.1 (2022-05-06), pinned container release v1.3",
+  "upstreamCommit": "b036a91aaf7234f462b1249d4a5f4fb0e982f412",
+  "doi": "https://doi.org/10.48539/HBM445.ZKHR.632",
+  "credit": "Kristen Browne; Heidi Schlehlein (2022). 3D Reference Organ for Knee, Female, Left v1.1. HuBMAP. Visible Human Female data supplied by the U.S. National Library of Medicine.",
+  "license": "CC BY 4.0",
+  "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+  "upstreamReviewer": "David Rowe (upstream organ metadata only; not a Human Atlas reviewer)",
+  "metadataVersionNote": "Metadata calls the organ v1.1 and links its 3D Data to release v1.2. Our exact GLB bytes are independently pinned from container v1.3; these version labels are not conflated.",
+  "inputs": [
+    {
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/models/VH_F_Knee_L.glb",
+      "file": "sources/hra-knee/VH_F_Knee_L.glb",
+      "sha256": "7cf9a73e1332ba674d92577b50ace274a774c3044d990463dc37338bc119125f",
+      "bytes": 347952
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/markdown/ref-organs/knee-female-left.md",
+      "file": "sources/hra-knee/knee-female-left.md",
+      "sha256": "f3226247523eada9b2be5af3f923f93b136cea7606010f732dd7da0af88ac815",
+      "bytes": 1761
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/asct-b/ASCT-B_VH_Knee.csv",
+      "file": "sources/hra-knee/ASCT-B_VH_Knee.csv",
+      "sha256": "3bb5ffd96bd82d8e6ebeb89343ccb24feeb7d05ead7d613b761ade8716b441df",
+      "bytes": 12204
+    }
+  ],
+  "asset": {
+    "file": "assets/female-knee.glb",
+    "sha256": "c67fd3a5dccf328a3c75989898372c72ebcd909b5321bee44d64dfe20fe025c0",
+    "bytes": 417556,
+    "triangles": 16900,
+    "objects": 8,
+    "bounds": [
+      [
+        0.06780898571014404,
+        -0.7330566048622131,
+        -0.1232696920633316
+      ],
+      [
+        0.16944772005081177,
+        0.03872933238744736,
+        -0.012792162597179413
+      ]
+    ],
+    "source": "hra-knee"
+  },
+  "counts": {
+    "bone": 4,
+    "cartilage": 1,
+    "meniscus": 1,
+    "attachment": 2
+  },
+  "sourceMeshObjects": 20,
+  "retainedMeshObjects": 8,
+  "withheldAnnotations": [
+    {
+      "sourceName": "VH_F_intercondylar_fossa_L",
+      "sourceMetadata": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFLeftKnee",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "Intercondylar fossa of left femur",
+        "ontologyid": "FMA:43750",
+        "representation_of": "http://purl.obolibrary.org/obo/FMA_43750",
+        "glb_file_of_single_organs": "VH_F_Knee_L&lf;"
+      },
+      "reason": "Additional overlapping surface/landmark annotation; not imported as a separate tissue or a full ligament."
+    },
+    {
+      "sourceName": "VH_F_lateral_perichondular_surface_L",
+      "sourceMetadata": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "-",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "-",
+        "ontologyid": "-",
+        "representation_of": "-",
+        "glb_file_of_single_organs": "VH_F_Knee_L&lf;"
+      },
+      "reason": "Additional overlapping surface/landmark annotation; not imported as a separate tissue or a full ligament."
+    },
+    {
+      "sourceName": "VH_F_lateral_epicondylar_enthesis_L",
+      "sourceMetadata": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "-",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "-",
+        "ontologyid": "-",
+        "representation_of": "-",
+        "glb_file_of_single_organs": "VH_F_Knee_L&lf;"
+      },
+      "reason": "Additional overlapping surface/landmark annotation; not imported as a separate tissue or a full ligament."
+    },
+    {
+      "sourceName": "VH_F_medial_epicondylar_enthesis_L",
+      "sourceMetadata": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "-",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "-",
+        "ontologyid": "-",
+        "representation_of": "-",
+        "glb_file_of_single_organs": "VH_F_Knee_L&lf;"
+      },
+      "reason": "Additional overlapping surface/landmark annotation; not imported as a separate tissue or a full ligament."
+    },
+    {
+      "sourceName": "VH_F_trochlear_groove_L",
+      "sourceMetadata": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFLeftKnee",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "Patellar surface of left femur",
+        "ontologyid": "FMA:43747",
+        "representation_of": "http://purl.obolibrary.org/obo/FMA_43747",
+        "glb_file_of_single_organs": "VH_F_Knee_L&lf;"
+      },
+      "reason": "Additional overlapping surface/landmark annotation; not imported as a separate tissue or a full ligament."
+    },
+    {
+      "sourceName": "VH_F_medial_perichondular_surface_L",
+      "sourceMetadata": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "-",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "-",
+        "ontologyid": "-",
+        "representation_of": "-",
+        "glb_file_of_single_organs": "VH_F_Knee_L&lf;"
+      },
+      "reason": "Additional overlapping surface/landmark annotation; not imported as a separate tissue or a full ligament."
+    },
+    {
+      "sourceName": "VH_F_medial_condyle_of_left_femur_inf",
+      "sourceMetadata": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFLeftKnee",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "Medial condyle of left femur",
+        "ontologyid": "FMA:32863",
+        "representation_of": "http://purl.obolibrary.org/obo/FMA_32863",
+        "glb_file_of_single_organs": "VH_F_Knee_L&lf;"
+      },
+      "reason": "Additional overlapping surface/landmark annotation; not imported as a separate tissue or a full ligament."
+    },
+    {
+      "sourceName": "VH_F_lateral_condyle_of_femur_inf_L",
+      "sourceMetadata": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFLeftKnee",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "Lateral condyle of left femur",
+        "ontologyid": "FMA:32861",
+        "representation_of": "http://purl.obolibrary.org/obo/FMA_32861",
+        "glb_file_of_single_organs": "VH_F_Knee_L&lf;"
+      },
+      "reason": "Additional overlapping surface/landmark annotation; not imported as a separate tissue or a full ligament."
+    },
+    {
+      "sourceName": "VH_F_lateral_condyle_of_femur_frontal_L",
+      "sourceMetadata": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFLeftKnee",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "Lateral condyle of left femur",
+        "ontologyid": "FMA:32861",
+        "representation_of": "http://purl.obolibrary.org/obo/FMA_32861",
+        "glb_file_of_single_organs": "VH_F_Knee_L&lf;"
+      },
+      "reason": "Additional overlapping surface/landmark annotation; not imported as a separate tissue or a full ligament."
+    },
+    {
+      "sourceName": "VH_F_distal_most_point_of_medial_condyle_L",
+      "sourceMetadata": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFLeftKnee",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "distal-most point of medial condyle of femur",
+        "ontologyid": "UBERON:7500033",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_7500033",
+        "glb_file_of_single_organs": "VH_F_Knee_L&lf;"
+      },
+      "reason": "Additional overlapping surface/landmark annotation; not imported as a separate tissue or a full ligament."
+    },
+    {
+      "sourceName": "VH_F_lateral_condyle_of_femur_sup_L",
+      "sourceMetadata": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFLeftKnee",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "Lateral condyle of left femur",
+        "ontologyid": "FMA:32861",
+        "representation_of": "http://purl.obolibrary.org/obo/FMA_32861",
+        "glb_file_of_single_organs": "VH_F_Knee_L&lf;"
+      },
+      "reason": "Additional overlapping surface/landmark annotation; not imported as a separate tissue or a full ligament."
+    },
+    {
+      "sourceName": "VH_F_medial_condyle_of_left_femur_sup",
+      "sourceMetadata": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFLeftKnee",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "Medial condyle of left femur",
+        "ontologyid": "FMA:32863",
+        "representation_of": "http://purl.obolibrary.org/obo/FMA_32863",
+        "glb_file_of_single_organs": "VH_F_Knee_L&lf;"
+      },
+      "reason": "Additional overlapping surface/landmark annotation; not imported as a separate tissue or a full ligament."
+    }
+  ],
+  "transformations": {
+    "geometry": "Source positions, shading normals and ordered triangles are retained exactly. Indices are encoded as uint32. No decimation, smoothing, pose change, reflection, per-object offset or new geometry.",
+    "coordinates": "Source glTF metre/Y-up frame retained without rotation or scaling. No node transforms occur in the pinned source. The viewer recentres the complete scene for display only; meshes retain all relative positions.",
+    "display": "Source materials are replaced with editorial tissue colours; colours do not encode measured tissue properties. Camera framing and visibility controls are not tissue deformation.",
+    "upstream": "Visible Human-derived HRA reconstruction, not raw imaging or a population average. Upstream modelling details beyond the supplied model and metadata are not established here."
+  },
+  "missingGeometry": [
+    "Complete ACL, PCL, MCL and LCL ligament bodies",
+    "Separate tibial and patellar articular cartilage",
+    "Independently selectable medial and lateral menisci",
+    "Joint capsule, tendons, muscles, nerves and vessels"
+  ],
+  "limitations": [
+    "Regional source sample; femur/tibia/fibula objects are never advertised as complete whole bones or mapped to the whole-body coverage inventory.",
+    "Two source-named enthesis patches have blank ontology/label fields. Attachment annotations are not ligament reconstructions or independently verified landmarks.",
+    "The ASCT+B vocabulary includes ligament names but does not establish mesh availability. It cannot fill missing geometry.",
+    "Sparse source surfaces are not validated solids or thickness models; watertightness and full anatomical detail are not established.",
+    "No motion, pivot, range of motion, tissue mechanics, dissection registration or disease simulation is implemented.",
+    "All structures remain draft; no independent medical or browser/device acceptance."
+  ],
+  "authorityChecks": [
+    {
+      "source": "aaos-knee",
+      "checked": "2026-10-20",
+      "scope": "Kneecap position; articular cartilage differs from menisci; ACL/PCL and collateral ligaments are distinct structures."
+    },
+    {
+      "source": "aaos-meniscus",
+      "checked": "2026-10-20",
+      "scope": "Two fibrocartilaginous menisci between femur and tibia."
+    }
+  ],
+  "sourceCandidates": [
+    {
+      "source": "Open Knee(s)",
+      "url": "https://doi.org/10.18735/b0zv-n395",
+      "checked": "2026-10-20",
+      "result": "Primary project states CC BY 4.0 and author paper describes 16 tissue geometries. Public directory browsable; normal download route presents a SimTK login. No credentials available, no login attempted, no restriction bypassed, no geometry imported."
+    },
+    {
+      "source": "Kneeview",
+      "url": "https://knee.view.upf.edu/",
+      "checked": "2026-10-20",
+      "result": "Primary page currently advertises patient-specific bone STL geometries; soft-tissue meshes are future work. Not a source of verified ligament geometry for this milestone."
+    }
+  ],
+  "fullJointRequirement": "Still open: obtain accessible licensed complete ligament surfaces, preserve their source alignment, and pass independent scientific and device review."
+}

@@ -10,6 +10,7 @@
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="pathway.css">
   <link rel="stylesheet" href="male-bones.css">
+  <link rel="stylesheet" href="knee.css">
   <script type="importmap">{"imports":{"three":"./vendor/build/three.module.js","three/addons/":"./vendor/examples/jsm/"}}</script>
 </head>
 <body>
@@ -29,7 +30,9 @@
       <div class="layer-buttons"><button class="layer-btn" data-layer="skin" aria-pressed="false"><span class="layer-icon">◯</span><span>Skin<small>External surface</small></span><span class="radio-dot"></span></button><button class="layer-btn selected" data-layer="skeleton" aria-pressed="true"><span class="layer-icon bone-icon">◇</span><span>Skeleton<small id="skeleton-note">Bones & regional groups</small></span><span class="radio-dot"></span></button></div>
       <button class="regional-entry" id="lower-body-entry" aria-pressed="false"><span>DETAILED REFERENCE</span>Female lower body & landmarks <b aria-hidden="true">↗</b></button>
       <button class="regional-entry male-bones-entry" id="male-bones-entry" aria-pressed="false"><span>INDIVIDUAL SOURCE ENTRIES</span>Male skeleton · bones & sternum parts <b aria-hidden="true">↗</b></button>
+      <button class="regional-entry knee-entry" id="knee-entry" aria-pressed="false"><span>PARTIAL JOINT SAMPLE</span>Female left knee · tissues & gaps <b aria-hidden="true">↗</b></button>
       <a class="regional-entry" href="thigh.html" style="display:block;text-decoration:none"><span>REGIONAL MUSCLE STUDY</span>Male right thigh · muscles & bones <b aria-hidden="true">↗</b></a>
+      <div class="knee-controls" id="knee-controls" hidden></div>
       <div class="section-label structures-label">STRUCTURES <span id="list-count">Loading…</span></div>
       <label class="search-box"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input id="search" type="search" placeholder="Find a structure…" aria-label="Search structures and synonyms" autocomplete="off"><kbd>/</kbd></label>
       <div class="list-filters"><label for="region" class="sr-only">Body region</label><select id="region"><option value="all">All regions</option></select><button id="saved-filter" aria-label="Show bookmarked structures" aria-pressed="false" title="Show bookmarks">☆</button></div>

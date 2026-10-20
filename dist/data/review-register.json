@@ -98,6 +98,14 @@
       "evidence_needed": "Inspect final rendered 201-entry scene: exact bone/side identities, three sternum parts, missing sesamoids/coccyx/ear ossicles, duplicate-hyoid exclusion, two little-toe metadata exceptions, overview/scoped links, source fidelity and resolution limits. Original-source/data checks and CPU projections passed; supported browser/device testing and independent medical sign-off have not occurred."
     },
     {
+      "id": "G12",
+      "name": "Regional knee source interpretation, coverage and tissue controls",
+      "owner_role": "Anatomist and medical illustrator, with engineering/device QA",
+      "reviewer": null,
+      "state": "open",
+      "evidence_needed": "Inspect the final browser render, source-frame orientation, regional bone labels, grouped menisci, sparse cartilage surface and two source-named enthesis patches with blank ontology/labels. Verify tissue hide/reveal, all-hidden links, focus/isolation, bookmarks and camera framing. Source and CPU checks pass; complete ligaments, independent interpretation and browser/device acceptance remain absent."
+    },
+    {
       "id": "G13",
       "name": "Selected right-thigh muscles and source-frame relationships",
       "owner_role": "Anatomist and medical illustrator, with engineering/device QA",
@@ -138,7 +146,7 @@
     {
       "id": "A05",
       "severity": "major",
-      "description": "The overview remains simplified. The new individual male scene has 201 selectable source entries, preserving all 511968 nonduplicate source triangles without further reduction. It is not a complete adult bone inventory or accepted fine-landmark model. The separate female lower-body source retains 200046 triangles and 29 landmarks. Complete selected-joint tissues and qualified acceptance remain missing.",
+      "description": "The overview remains simplified. The new individual male scene has 201 selectable source entries, preserving all 511968 nonduplicate source triangles without further reduction. It is not a complete adult bone inventory or accepted fine-landmark model. The separate female lower-body source retains 200046 triangles and 29 landmarks. The separate 0.4.1 HRA knee adds partial cartilage/meniscus inspection, but complete ligament bodies and qualified acceptance remain missing.",
       "owner_role": "Anatomist",
       "state": "open"
     },
@@ -157,6 +165,13 @@
       "state": "open"
     },
     {
+      "id": "A08",
+      "severity": "major",
+      "description": "Partial HRA knee contains four regional bone objects, one femoral cartilage object, grouped menisci and two source-named attachment patches, not full ligament bodies. Complete ACL/PCL/MCL/LCL, tibial/patellar cartilage, independent meniscus labels and other joint tissues are absent. Open Knee(s) standard download route requires unavailable SimTK login. No restriction bypassed; full joint requirement remains open.",
+      "owner_role": "Asset curator and anatomist",
+      "state": "open"
+    },
+    {
       "id": "A09",
       "severity": "major",
       "description": "The right-thigh lesson contains 14 muscle/head entries and five bones only. Complete fascia, separate tendon components, nerves, vessels, skin, joint tissues and muscle mechanics are outside this packet.",
@@ -166,14 +181,14 @@
   ],
   "next_actions": [
     "Work through docs/continuation.md and data/phase-status.json in order; distinguish runnable engineering from externally blocked acceptance.",
-    "Reconcile the separate partial-knee workstream without overwriting its uncommitted source. Complete ligament coverage remains unresolved. Independent Phase 4 work can add source-identified major vessels to the bounded right-thigh reference.",
+    "Next independent Phase 4 task: source-identified major vessels in the bounded right-thigh reference. The partial-knee module is retained; complete ligament coverage and all earlier scientific/device gates remain unresolved.",
     "Complete independent geometry and content review, including the three reference datasets and the eye pathway.",
     "Secure complete lawful female skeleton assets and resolve HRA lumbar numbering.",
     "Use supported browser QA when available, then test the actual Mac and iPad."
   ],
   "verification": {
-    "automated": "Data, assets, GLB and mmCIF integrity; claims/source references; route normalization and selection mappings. Coverage snapshots, 100 whole-body entry/reference route combinations, actual GLB availability, no model selection for absent geometry, cross-scene ID rejection and ten same-side reference correspondences. The 0.4.0 independent source checker compared all 283091 retained vertices and 511968 ordered triangles to original OBJ payloads. Main checks also cover 201 exact metadata/membership records, actual GLB payloads/bounds, ownership, missing/duplicate audit, individual/scoped routes and stable overview links. The 0.5.0 right-thigh packet preserves 38621 vertices and 61986 triangles. All five bone payloads match the existing male skeleton. Regional CPU checks cover 320 route cases, 304 actual mesh visibility cases and 38 actual triangle/hidden-picking cases; source taxonomy and unique IDs are checked.",
-    "visual": "CPU render inspection of the two SVG schematics; original research figures visually inspected. This is not a browser render test. CPU mesh projections of the lower body, right femur and foot inspected; marker positions checked against source vertices. In 0.4.0, CPU projections of the male skeleton, 24 vertebrae, left hand and right foot were inspected. No browser or expert approval is inferred. In 0.5.0, four CPU projections of the selected right thigh, deep anterior, medial/proximal and posterior source groups were inspected. These do not replace browser rendering or scientific review.",
+    "automated": "Data, assets, GLB and mmCIF integrity; claims/source references; route normalization and selection mappings. Coverage snapshots, 100 whole-body entry/reference route combinations, actual GLB availability, no model selection for absent geometry, cross-scene ID rejection and ten same-side reference correspondences. The 0.4.0 independent source checker compared all 283091 retained vertices and 511968 ordered triangles to original OBJ payloads. Main checks also cover 201 exact metadata/membership records, actual GLB payloads/bounds, ownership, missing/duplicate audit, individual/scoped routes and stable overview links. In 0.4.1, all 8662 knee positions/normals and 16900 triangles match the retained original GLB; 128 selection/subset URL combinations, group hide/reveal, all-hidden and cross-scene rejection pass. Actual vendored Three.js CPU tests pass 128 mesh visibility cases and 16 source-triangle/hidden picking cases, including reset/isolation. No browser, canvas or WebGL was used. The 0.5.0 right-thigh packet preserves 38621 vertices and 61986 triangles. All five bone payloads match the existing male skeleton. Regional CPU checks cover 320 route cases, 304 actual mesh visibility cases and 38 actual triangle/hidden-picking cases; source taxonomy and unique IDs are checked.",
+    "visual": "CPU render inspection of the two SVG schematics; original research figures visually inspected. This is not a browser render test. CPU mesh projections of the lower body, right femur and foot inspected; marker positions checked against source vertices. In 0.4.0, CPU projections of the male skeleton, 24 vertebrae, left hand and right foot were inspected. No browser or expert approval is inferred. In 0.4.1, CPU projections of full supplied knee geometry, knee close-up and bones-hidden tissues/patches were inspected. Sparse source detail and missing ligament bodies remain explicit; no medical/rendered-browser acceptance is inferred. In 0.5.0, four CPU projections of the selected right thigh, deep anterior, medial/proximal and posterior source groups were inspected. These do not replace browser rendering or scientific review.",
     "browser": "Not performed: supported browser QA capability unavailable in this environment. No alternative browser-control path was used.",
     "scientific": "No independent expert sign-off."
   },
@@ -197,6 +212,20 @@
       "triangles_compared": 511968,
       "medical_approval": false,
       "browser_tested": false
+    },
+    {
+      "release": "0.4.1",
+      "phase": 3,
+      "status": "partial_requirement_implemented_integrity_checked",
+      "record": "data/knee-evidence.json",
+      "source_comparison": "data/knee-source-check.json",
+      "entries": 8,
+      "vertices_compared": 8662,
+      "normals_compared": 8662,
+      "triangles_compared": 16900,
+      "medical_approval": false,
+      "browser_tested": false,
+      "full_joint_requirement_complete": false
     },
     {
       "release": "0.5.0",

@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "checked": "2026-10-20",
+  "assetSHA256": "c67fd3a5dccf328a3c75989898372c72ebcd909b5321bee44d64dfe20fe025c0",
+  "sourceSHA256": "7cf9a73e1332ba674d92577b50ace274a774c3044d990463dc37338bc119125f",
+  "entries": 8,
+  "verticesCompared": 8662,
+  "normalsCompared": 8662,
+  "trianglesCompared": 16900,
+  "checks": [
+    "Exact upstream source hash",
+    "No source or derived node transforms",
+    "Every selected position and normal equals the source float value",
+    "Every ordered triangle index equals the source",
+    "Exact source node identities and original metadata",
+    "20 source mesh objects, 8 retained objects, 12 withheld annotations"
+  ],
+  "medicalApproval": false,
+  "browserTested": false
+}

@@ -3,8 +3,8 @@
 A bounded Phase 4 engineering milestone. This does not accept Phase 3 or any
 other phase. Complete female skeletal coverage, complete selected-joint
 ligament geometry, independent scientific review and browser/device acceptance
-remain open. A separate uncommitted partial-knee workstream was observed in
-the other checkout during this session and was left untouched.
+remain open. The separate knee working tree was left untouched. Its completed 0.4.1
+checkpoint was merged into this release before publication.
 
 ## Scope and experience
 
@@ -105,10 +105,10 @@ support mesh inspection only. No DOM, browser, WebGL or device test is claimed.
 
 ## Next runnable work
 
-Reconcile any later published partial-knee checkpoint before changing shared
-navigation. Complete the missing joint requirement only with accessible,
+The completed 0.4.1 knee module is retained. Complete the missing joint
+requirement only with accessible,
 licensed, source-identified tissue geometry. The separate thigh module can
-then gain selected same-reference vessels with their source extent and
+gain selected same-reference vessels with their source extent and
 branch coverage checked; no nerve or vessel should be inferred from a name
 alone. All content and final rendered views still require qualified review.
 
@@ -121,3 +121,6 @@ the earlier skeleton. Regional checks passed 320 selection/group URL cases,
 including reset and isolation. Four CPU source projections were inspected.
 The prior body, eye, molecular and skeletal integrity checks also passed.
 These are not browser, device, performance or independent medical acceptance.
+
+The final merged checks include the 0.4.1 knee source comparison and CPU viewer
+checks. No concurrent uncommitted files were edited.

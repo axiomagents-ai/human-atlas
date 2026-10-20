@@ -140,6 +140,26 @@
     "source": "bodyparts3d-4.0"
   },
   {
+    "file": "assets/female-knee.glb",
+    "sha256": "c67fd3a5dccf328a3c75989898372c72ebcd909b5321bee44d64dfe20fe025c0",
+    "bytes": 417556,
+    "triangles": 16900,
+    "objects": 8,
+    "bounds": [
+      [
+        0.06780898571014404,
+        -0.7330566048622131,
+        -0.1232696920633316
+      ],
+      [
+        0.16944772005081177,
+        0.03872933238744736,
+        -0.012792162597179413
+      ]
+    ],
+    "source": "hra-knee"
+  },
+  {
     "file": "assets/male-thigh.glb",
     "sha256": "09184d5c6f874eed16eabd71537f622cdc9972bd02a392eb7ff2d17fd0a52f4e",
     "bytes": 1685948,

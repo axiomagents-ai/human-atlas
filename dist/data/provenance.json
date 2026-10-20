@@ -1,6 +1,6 @@
 {
   "accessed": "2026-10-20",
-  "release": "0.1.0",
+  "release": "0.4.1",
   "upstreamCommit": "b036a91aaf7234f462b1249d4a5f4fb0e982f412",
   "downloads": [
     {
@@ -100,9 +100,10 @@
     }
   ],
   "transformations": {
-    "male": "Millimetres to metres; (x,y,z) \u2192 (x,z,-y), uniform rigid coordinate conversion. Explicit source bone mappings and side labels. Overview meshes simplified; per-object triangle and bounds changes are recorded in optimization.json. Recomputed vertex normals; neutral display materials.",
+    "male": "Millimetres to metres; (x,y,z) → (x,z,-y), uniform rigid coordinate conversion. Explicit source bone mappings and side labels. Overview meshes simplified; per-object triangle and bounds changes are recorded in optimization.json. Recomputed vertex normals; neutral display materials.",
     "female": "Original GLB metre coordinates retained. Surface simplified from 382640 to 65000 triangles. Bone samples simplified for overview with recorded per-object changes; materials and normals changed. No male-to-female rescaling.",
-    "eye": "Selected left-eye meshes retain common source coordinates and are simplified for a geometry pilot. Isolated display and illustrative clipping are presentation operations, not tissue imaging."
+    "eye": "Selected left-eye meshes retain common source coordinates and are simplified for a geometry pilot. Isolated display and illustrative clipping are presentation operations, not tissue imaging.",
+    "knee": "Selected pinned HRA Knee Female Left v1.1 (container release v1.3) objects retain all positions, normals and ordered triangles. Index encoding, identifiers, packaging and materials change. Original metre/Y-up coordinates retained, with display-only uniform recentering. Two source enthesis patches are annotations, not ligament bodies. No source registration, invented tissue, resampling, reflection or motion."
   },
   "projectReview": {
     "state": "draft",
@@ -122,12 +123,16 @@
     "Male HRA set was inspected but is not shipped because BodyParts3D provides a consistent male skin/skeleton pair.",
     "The eye pathway combines separate source datasets; it is not a registered scan from one specimen.",
     "Retinal and rod maps are schematic. Microscopy is limited to the resolution of the original published figures.",
-    "6CMO is an engineered mixed-species rhodopsin\u2013Gi complex; native rod signalling uses transducin. This entry has no modelled retinal ligand.",
+    "6CMO is an engineered mixed-species rhodopsin–Gi complex; native rod signalling uses transducin. This entry has no modelled retinal ligand.",
     "The 0.2.0 pathway and all its explanations remain unapproved research drafts.",
-    "Female lower-body detail is a separate BMFToolkit reference. Its constructed symmetry and 29 landmark pins must not be mistaken for independently segmented bilateral donor anatomy or expert-approved teaching labels."
+    "Female lower-body detail is a separate BMFToolkit reference. Its constructed symmetry and 29 landmark pins must not be mistaken for independently segmented bilateral donor anatomy or expert-approved teaching labels.",
+    "The 0.4.1 knee is a separate regional sample: four bone objects, femoral cartilage, grouped menisci and two attachment patches. Complete ligaments and tibial/patellar cartilage are missing; source surface thickness/watertightness and patch interpretation are not independently accepted. Whole-body coverage is unchanged."
   ],
-  "version": "0.2.0",
+  "version": "0.4.1",
   "pathwayEvidence": "data/pathway-evidence.json",
   "pathwayAssets": "data/pathway-assets.json",
-  "lowerBodyEvidence": "data/lower-body-evidence.json"
+  "lowerBodyEvidence": "data/lower-body-evidence.json",
+  "baseAssetRelease": "0.1.0",
+  "maleBonesEvidence": "data/male-bones-evidence.json",
+  "kneeEvidence": "data/knee-evidence.json"
 }

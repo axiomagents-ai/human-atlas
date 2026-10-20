@@ -7,9 +7,30 @@
 - Retained original OBJ objects, exact identity/source evidence and independent
   geometry/CPU checks. No motion, attachment points or tendon boundaries invented.
 - Earlier phase gates stay open. The separate uncommitted partial-knee workstream
-  was left untouched; its later checkpoint must be reconciled before shared edits.
+  was left untouched. Its completed 0.4.1 checkpoint was then merged and retained.
 
 # Change log
+
+## 0.4.1 — 20 October 2026
+
+- Added a separate, source-audited HRA female left-knee sample: four regional
+  bone objects, femoral cartilage, grouped menisci and two explicitly labelled
+  attachment patches. Patches are not complete ligaments. Twelve overlapping
+  annotations are withheld; full joint coverage remains open.
+- Retained all 8,662 source positions/normals and 16,900 triangles in the original
+  shared coordinates. No smoothing, decimation, reflection, donor registration,
+  tissue completion or joint motion was added.
+- Added four visibility controls, selection-aware hide/reveal, stable URLs,
+  bookmarks, focus/isolation, knee framing and full-source-extent fitting.
+- Checked limited anatomy explanations against AAOS OrthoInfo. Preserved source
+  bytes, attribution/licence and organ/container version distinctions. Recorded
+  Open Knee(s) login access and Kneeview's bone-only availability as limitations.
+- Exact source comparison, 128 selection/subset routes, 128 actual-mesh CPU
+  visibility checks, 16 ray-picking cases and prior atlas regressions pass.
+  CPU projections inspected; browser/device tests and medical approvals remain
+  unperformed/open. Phase/review/continuation records updated; sharing unchanged.
+- Full ligament geometry is the next unfinished joint requirement. Independent
+  bounded Phase 4 work is the next runnable fallback, not acceptance of Phase 3.
 
 ## 0.4.0 — 20 October 2026
 
