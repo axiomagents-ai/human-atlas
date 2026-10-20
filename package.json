@@ -1,0 +1,8 @@
+{
+  "name": "human-atlas",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Private, source-linked anatomy research prototype",
+  "scripts": { "check": "node scripts/check.mjs" }
+}
