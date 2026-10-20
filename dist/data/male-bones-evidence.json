@@ -1,0 +1,170 @@
+{
+  "version": "0.4.0",
+  "accessed": "2026-10-20",
+  "reviewStatus": "draft",
+  "expertReviewer": null,
+  "expertReviewedAt": null,
+  "source": "BodyParts3D 4.0, upstream 99% polygon-reduction release; adult male reference",
+  "license": "CC BY 4.0",
+  "licenseURL": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+  "credit": "BodyParts3D, \u00a9 The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "legacyHeaderNotice": "Original OBJ headers still say CC BY-SA 2.1 Japan. Current official licence page, updated 27 February 2025, states CC BY 4.0; both observations are retained.",
+  "inputs": [
+    {
+      "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/partof_BP3D_4.0_obj_99.zip",
+      "file": "partof_BP3D_4.0_obj_99.zip",
+      "sha256": "9fbc713fffeee924a5a657d9813d84d7eb957bded63adb854931dd5e3eb61c97",
+      "bytes": 64888505
+    },
+    {
+      "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_element_parts.txt",
+      "file": "isa_element_parts.txt",
+      "sha256": "ff0df5b446ab3cf5e6f7edeff2ee6ec181bee18ec6e71c0e964c7d72681e8761",
+      "bytes": 1081344
+    },
+    {
+      "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_parts_list_e.txt",
+      "file": "isa_parts_list_e.txt",
+      "sha256": "ab7796deedd49205e77f3609a1cb8c53e2bbee14ecb5c9a6ca05227469780513",
+      "bytes": 128086
+    },
+    {
+      "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/partof_element_parts.txt",
+      "file": "partof_element_parts.txt",
+      "sha256": "3f5f6df1028eb122b30de77c711597b6bb8e5541658e5985859fd228adbf88ea",
+      "bytes": 651179
+    },
+    {
+      "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/partof_parts_list_e.txt",
+      "file": "partof_parts_list_e.txt",
+      "sha256": "9224080557053e6f1322f1e13ab27f0ecde0db19bb3b505f0631afad230eeebd",
+      "bytes": 59351
+    }
+  ],
+  "asset": {
+    "file": "assets/male-bones.glb",
+    "sha256": "78e386fed232234dcc9c07e71768fd9a450df11d0cfde8d05f960b062ca03e3f",
+    "bytes": 13095604,
+    "triangles": 511968,
+    "objects": 201,
+    "bounds": [
+      [
+        -0.3239139914512634,
+        -0.07047989964485168,
+        -0.018000999465584755
+      ],
+      [
+        0.32393500208854675,
+        1.6362700462341309,
+        0.2360440045595169
+      ]
+    ],
+    "source": "bodyparts3d-4.0"
+  },
+  "boneMembership": "IS-A FMA5018 bone organ, plus explicitly whitelisted sternum parts FMA7486/FMA7487/FMA7488. PART-OF containment is never used as the general bone filter.",
+  "identityExceptions": [
+    {
+      "concept": "FMA230986",
+      "files": [
+        "FJ3305"
+      ],
+      "reason": "Specific singleton identity absent from IS-A element table; exact PART-OF singleton and English tables agree. Files are independently within IS-A bone-organ membership."
+    },
+    {
+      "concept": "FMA230988",
+      "files": [
+        "FJ3298"
+      ],
+      "reason": "Specific singleton identity absent from IS-A element table; exact PART-OF singleton and English tables agree. Files are independently within IS-A bone-organ membership."
+    }
+  ],
+  "duplicateGeometry": [
+    {
+      "concept": "FMA52749",
+      "retained": "FJ2772",
+      "excluded": "FJ3201",
+      "geometrySHA256": "01cd8dc0af95abab91ed3aa19caa0bf4c4028bebb305e548e27b38cb36fd0165",
+      "reason": "Every transformed vertex and ordered triangle is identical."
+    }
+  ],
+  "counts": {
+    "entries": 201,
+    "retainedSourceMeshes": 201,
+    "catalogueSourceMeshesPresent": 202,
+    "sternumPartEntries": 3,
+    "missingCatalogueMeshes": 4,
+    "categories": {
+      "Bone": 44,
+      "Vertebra": 24,
+      "Sternum part": 3,
+      "Rib": 24,
+      "Carpal": 16,
+      "Hand phalanx": 28,
+      "Metacarpal": 10,
+      "Toe phalanx": 28,
+      "Tarsal": 14,
+      "Metatarsal": 10
+    }
+  },
+  "missingSourceMeshes": [
+    {
+      "fileId": "FJ3266",
+      "sourceGroup": "Sesamoid bone of left foot",
+      "status": "No OBJ in pinned source archive; not fabricated or counted as available"
+    },
+    {
+      "fileId": "FJ3270",
+      "sourceGroup": "Sesamoid bone of left foot",
+      "status": "No OBJ in pinned source archive; not fabricated or counted as available"
+    },
+    {
+      "fileId": "FJ3372",
+      "sourceGroup": "Sesamoid bone of right foot",
+      "status": "No OBJ in pinned source archive; not fabricated or counted as available"
+    },
+    {
+      "fileId": "FJ3376",
+      "sourceGroup": "Sesamoid bone of right foot",
+      "status": "No OBJ in pinned source archive; not fabricated or counted as available"
+    }
+  ],
+  "transformations": {
+    "coordinates": "Millimetres/Z-up to metres/Y-up: (x,y,z) -> (x,z,-y) * 0.001; determinant +1 rotation plus unit conversion, matching the overview frame.",
+    "topology": "Every ordered source triangle and vertex retained for each nonduplicate payload. No additional decimation, remeshing, hole filling, pose changes or reflection.",
+    "duplicate": "Identical FJ3201 hyoid payload omitted in favour of FJ2772; both IDs are recorded on the same hyoid entry. The original overview is unchanged.",
+    "display": "Float32 GLB encoding, recalculated shading normals and neutral materials. Overview and detailed assets are mutually exclusive scenes."
+  },
+  "authorityChecks": [
+    {
+      "source": "spine",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+      "checked": "2026-10-20",
+      "scope": "C1\u2013C7, T1\u2013T12 and L1\u2013L5; names and regional numbering."
+    },
+    {
+      "source": "thorax",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
+      "checked": "2026-10-20",
+      "scope": "Twelve rib pairs; three parts of one sternum; bone versus costal cartilage."
+    },
+    {
+      "source": "arm",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+      "checked": "2026-10-20",
+      "scope": "Eight carpals, five metacarpals and fourteen hand phalanges per side."
+    },
+    {
+      "source": "leg",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+      "checked": "2026-10-20",
+      "scope": "Seven tarsals, five metatarsals and fourteen toe phalanges per side."
+    }
+  ],
+  "limitations": [
+    "201 selectable source entries are not a claim to show all 206 adult bones: the three sternum parts count separately here.",
+    "No separately mapped coccyx or auditory ossicles in this packet. Four catalogue foot sesamoid meshes are absent.",
+    "Upstream reduced geometry cannot support microscopic detail or invented fine landmarks; no landmark pins are added.",
+    "The whole-body female coverage gap, HRA lumbar numbering issue and constructed BMFToolkit symmetry are unchanged.",
+    "Independent anatomy/laterality/fidelity review, supported browser QA and Mac/iPad acceptance remain open."
+  ]
+}

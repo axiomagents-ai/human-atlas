@@ -1,5 +1,5 @@
 {
-  "release": "0.3.1",
+  "release": "0.4.0",
   "state": "private-research-prototype",
   "medical_approval": false,
   "reviewer_appointments": [],
@@ -88,6 +88,14 @@
       "reviewer": null,
       "state": "open",
       "evidence_needed": "Review final browser journeys: missing female humerus, female femur to separate male/BMFToolkit references, preserved side and selected name, no highlight/focus/isolation for missing meshes, bookmarks, modelled-only filter and stable gap URLs. Integrity checks pass; rendered browser/device journeys and expert acceptance are unverified."
+    },
+    {
+      "id": "G11",
+      "name": "Individual male skeletal inventory and source interpretation",
+      "owner_role": "Anatomist and medical illustrator, with engineering/device QA",
+      "reviewer": null,
+      "state": "open",
+      "evidence_needed": "Inspect final rendered 201-entry scene: exact bone/side identities, three sternum parts, missing sesamoids/coccyx/ear ossicles, duplicate-hyoid exclusion, two little-toe metadata exceptions, overview/scoped links, source fidelity and resolution limits. Original-source/data checks and CPU projections passed; supported browser/device testing and independent medical sign-off have not occurred."
     }
   ],
   "asset_gaps": [
@@ -122,8 +130,15 @@
     {
       "id": "A05",
       "severity": "major",
-      "description": "The overview remains simplified. A separate lower-body source now retains all 200046 supplied triangles and maps 29 landmarks; these still require expert acceptance. Whole-body detailed bones and complete joint tissues remain missing.",
+      "description": "The overview remains simplified. The new individual male scene has 201 selectable source entries, preserving all 511968 nonduplicate source triangles without further reduction. It is not a complete adult bone inventory or accepted fine-landmark model. The separate female lower-body source retains 200046 triangles and 29 landmarks. Complete selected-joint tissues and qualified acceptance remain missing.",
       "owner_role": "Anatomist",
+      "state": "open"
+    },
+    {
+      "id": "A07",
+      "severity": "minor",
+      "description": "The original BodyParts3D hyoid concept includes identical geometry in FJ2772 and FJ3201. The new 0.4.0 individual scene retains FJ2772 once and audits FJ3201 as an exact duplicate. The old simplified overview is unchanged and retains its earlier concatenation; review that older derivative separately. This is one hyoid concept, not two bones.",
+      "owner_role": "Asset curator and anatomist",
       "state": "open"
     },
     {
@@ -136,14 +151,14 @@
   ],
   "next_actions": [
     "Work through docs/continuation.md and data/phase-status.json in order; distinguish runnable engineering from externally blocked acceptance.",
-    "Next runnable implementation: Phase 3 individual male skeletal inventory; preserve overview IDs, IS-A membership, mesh ownership and explicit missing sesamoids. Phase 1/2 external acceptance remains open.",
+    "Next runnable implementation: one Phase 3 primary-source knee or hip tissue module. Preserve source coordinates; regional long-bone fragments are not complete bones. Earlier source, expert and device acceptance remain open.",
     "Complete independent geometry and content review, including the three reference datasets and the eye pathway.",
     "Secure complete lawful female skeleton assets and resolve HRA lumbar numbering.",
     "Use supported browser QA when available, then test the actual Mac and iPad."
   ],
   "verification": {
-    "automated": "Data, assets, GLB and mmCIF integrity; claims/source references; route normalization and selection mappings. Coverage snapshots, 100 whole-body entry/reference route combinations, actual GLB availability, no model selection for absent geometry, cross-scene ID rejection and ten same-side reference correspondences.",
-    "visual": "CPU render inspection of the two SVG schematics; original research figures visually inspected. This is not a browser render test. CPU mesh projections of the lower body, right femur and foot inspected; marker positions checked against source vertices.",
+    "automated": "Data, assets, GLB and mmCIF integrity; claims/source references; route normalization and selection mappings. Coverage snapshots, 100 whole-body entry/reference route combinations, actual GLB availability, no model selection for absent geometry, cross-scene ID rejection and ten same-side reference correspondences. The 0.4.0 independent source checker compared all 283091 retained vertices and 511968 ordered triangles to original OBJ payloads. Main checks also cover 201 exact metadata/membership records, actual GLB payloads/bounds, ownership, missing/duplicate audit, individual/scoped routes and stable overview links.",
+    "visual": "CPU render inspection of the two SVG schematics; original research figures visually inspected. This is not a browser render test. CPU mesh projections of the lower body, right femur and foot inspected; marker positions checked against source vertices. In 0.4.0, CPU projections of the male skeleton, 24 vertebrae, left hand and right foot were inspected. No browser or expert approval is inferred.",
     "browser": "Not performed: supported browser QA capability unavailable in this environment. No alternative browser-control path was used.",
     "scientific": "No independent expert sign-off."
   },
@@ -153,6 +168,18 @@
       "phase": 1,
       "status": "implemented_integrity_checked",
       "record": "data/coverage-evidence.json",
+      "medical_approval": false,
+      "browser_tested": false
+    },
+    {
+      "release": "0.4.0",
+      "phase": 3,
+      "status": "implemented_integrity_checked",
+      "record": "data/male-bones-evidence.json",
+      "source_comparison": "data/male-bones-source-check.json",
+      "entries": 201,
+      "vertices_compared": 283091,
+      "triangles_compared": 511968,
       "medical_approval": false,
       "browser_tested": false
     }

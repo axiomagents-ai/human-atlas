@@ -9,6 +9,7 @@ import { layers, rodParts, stages, parsePath, encodePath, normalisePath } from '
 import { retinaSVG, rodSVG } from '../dist/pathway-visuals.js';
 import { normaliseLowerSelection, selectedLandmark } from '../dist/lower-body.js';
 import { coverageCounts, isModelled, modelSelectionId, normaliseBodyView, switchReference, regionalAlternative } from '../dist/coverage.js';
+import { normaliseBonesSelection, bonesForView, overviewForBone } from '../dist/male-bones.js';
 
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const dist=path.join(root,'dist');
@@ -17,13 +18,22 @@ const structures=readJSON('data/structures.json');
 const eye=readJSON('data/eye.json');
 const lower=readJSON('data/lower-body.json');
 const lowerEvidence=readJSON('data/lower-body-evidence.json');
+const bones=readJSON('data/male-bones.json');
+const bonesEvidence=readJSON('data/male-bones-evidence.json');
+const bonesSourceCheck=readJSON('data/male-bones-source-check.json');
 const assets=readJSON('data/assets.json');
 const provenance=readJSON('data/provenance.json');
 const gates=readJSON('data/review-register.json');
+const phaseStatus=readJSON('data/phase-status.json');
+const release=JSON.parse(fs.readFileSync(path.join(root,'package.json'),'utf8')).version;
+assert.equal(gates.release,release);assert.equal(phaseStatus.release,release);
+assert.deepEqual(phaseStatus.acceptedPhases,[],'A private implementation milestone is not phase acceptance');
+assert.equal(phaseStatus.medicalApproval,false);
+assert.equal(gates.gates.find(g=>g.id==='G11').state,'open');
 const sources=readJSON('data/sources.json');
-const ids=new Set([...structures,...eye,...lower].map(r=>r.id));
+const ids=new Set([...structures,...eye,...lower,...bones].map(r=>r.id));
 assert.equal(structures.length,50,'The initial candidate inventory is exactly 50 entries');
-assert.equal(ids.size,structures.length+eye.length+lower.length,'Stable IDs must be unique across scales');
+assert.equal(ids.size,structures.length+eye.length+lower.length+bones.length,'Stable IDs must be unique across scales');
 assert.equal(structures.filter(r=>r.available.male).length,50);
 assert.equal(structures.filter(r=>r.available.female).length,11);
 assert.equal(eye.length,9);
@@ -33,6 +43,76 @@ assert(structures.every(r=>!canPublish(r)),'No unreviewed educational packet can
 assert(structures.every(r=>r.expertReviewer===null&&r.expertReviewedAt===null));
 assert(structures.every(r=>r.sourceConcept&&r.maleSourceMeshes?.length&&r.summary));
 const sourceIds=new Set(sources.map(s=>s.id));
+assert.equal(bones.length,201);
+assert.equal(bonesEvidence.reviewStatus,'draft');
+assert.equal(bonesEvidence.expertReviewer,null);
+assert.equal(bonesSourceCheck.status,'passed');
+assert.equal(bonesSourceCheck.assetSHA256,bonesEvidence.asset.sha256);
+assert.equal(bonesSourceCheck.sourceArchiveSHA256,bonesEvidence.inputs.find(d=>d.file.endsWith('.zip')).sha256);
+assert.equal(bonesSourceCheck.entries,bones.length);
+assert.equal(bonesSourceCheck.trianglesCompared,bones.reduce((n,r)=>n+r.triangles,0));
+assert.equal(bonesSourceCheck.verticesCompared,bones.reduce((n,r)=>n+r.vertices,0));
+assert.equal(bonesSourceCheck.medicalApproval,false);assert.equal(bonesSourceCheck.browserTested,false);
+assert.equal(bonesEvidence.counts.sternumPartEntries,3);
+assert.equal(bonesEvidence.duplicateGeometry.length,1);
+assert.equal(bonesEvidence.duplicateGeometry[0].excluded,'FJ3201');
+assert.deepEqual(bonesEvidence.missingSourceMeshes.map(m=>m.fileId),['FJ3266','FJ3270','FJ3372','FJ3376']);
+function sourceTable(name){
+ const lines=fs.readFileSync(path.join(dist,'sources/bp3d-detail',name),'utf8').trim().split(/\r?\n/);
+ const keys=lines.shift().split('\t');
+ return lines.map(line=>Object.fromEntries(line.split('\t').map((value,i)=>[keys[i],value])));
+}
+const isaEntries=sourceTable('isa_element_parts.txt');
+const partEntries=sourceTable('partof_element_parts.txt');
+const boneClass=new Set(isaEntries.filter(r=>r['concept id']==='FMA5018').map(r=>r['element file id']));
+const allCatalogue=new Set(),allRetained=new Set();
+for(const record of bones){
+ assert.equal(record.reviewStatus,'draft');assert.equal(record.expertReviewer,null);assert.equal(record.expertReviewedAt,null);assert(!canPublish(record));
+ record.sources.forEach(id=>assert(sourceIds.has(id)));
+ assert.equal(record.sourceMeshes.length,1);
+ assert(record.positionSHA256.length===64&&record.indexSHA256.length===64);
+ const identityRows=(bonesEvidence.identityExceptions.some(x=>x.concept===record.sourceConcept)?partEntries:isaEntries).filter(r=>r['concept id']===record.sourceConcept);
+ assert(identityRows.length>0&&identityRows.every(r=>r.name===record.sourceName),'Exact primary identity and name resolve');
+ assert.deepEqual(new Set(identityRows.map(r=>r['element file id'])),new Set(record.catalogueSourceMeshes),'Catalogue membership matches primary metadata');
+ for(const fid of record.catalogueSourceMeshes){
+  assert(!allCatalogue.has(fid),'One source payload owner, never a second group mesh');allCatalogue.add(fid);
+  if(record.category==='Sternum part')assert(['FMA7486','FMA7487','FMA7488'].includes(record.sourceConcept));
+  else assert(boneClass.has(fid),'Bone membership comes from IS-A, not PART-OF containment');
+ }
+ for(const fid of record.sourceMeshes){assert(!allRetained.has(fid));allRetained.add(fid);}
+ if(record.overviewId){
+  const parent=structures.find(r=>r.id===record.overviewId);assert(parent);
+  assert(record.catalogueSourceMeshes.every(fid=>parent.maleSourceMeshes.includes(fid)),'Overview links reflect actual mesh ownership');
+ }
+ const view={body:'male',layer:'skeleton',scene:'bones',selected:record.id};
+ assert.deepEqual(normaliseBonesSelection(parseView(encodeView(view),ids),bones),view,'Every individual bone retains its own URL');
+ if(record.overviewId){
+  const scoped={...view,group:record.overviewId};
+  assert.deepEqual(normaliseBonesSelection(parseView(encodeView(scoped),ids),bones),scoped);
+  assert(bonesForView(scoped,bones).some(r=>r.id===record.id));
+ }
+ const overview=overviewForBone(record);
+ assert.deepEqual(normaliseBodyView(parseView(encodeView(overview),ids),structures),overview,'Detailed entry returns to stable overview ID');
+}
+assert.equal(allCatalogue.size,202);assert.equal(allRetained.size,201);
+assert.equal(bones.filter(r=>r.category==='Vertebra').length,24);
+assert.equal(bones.filter(r=>r.category==='Rib').length,24);
+for(const side of ['left','right']){
+ assert.equal(bones.filter(r=>r.overviewId===side+'-hand').length,27,'Eight carpals, five metacarpals and fourteen phalanges per hand');
+ assert.equal(bones.filter(r=>r.overviewId===side+'-foot').length,26,'Seven tarsals, five metatarsals and fourteen phalanges per foot');
+ assert.equal(bones.filter(r=>r.side===side&&r.category==='Rib').length,12);
+}
+assert(matchesQuery(bones.find(r=>r.sourceConcept==='FMA12525'),'C7'));
+assert(matchesQuery(bones.find(r=>r.sourceConcept==='FMA24436'),'left scaphoid'));
+assert(!matchesQuery(bones.find(r=>r.sourceConcept==='FMA24436'),'right scaphoid'));
+assert.equal(normaliseBonesSelection(parseView('#scene=bones&body=female&layer=skin&structure=lower-femurr&group=not-a-group&landmark=RFmGT',ids),bones).selected,null);
+const wrongScope=normaliseBonesSelection({body:'male',layer:'skeleton',scene:'bones',selected:'bone-fma24436',group:'right-foot'},bones);
+assert(!wrongScope.group,'A mismatched scope cannot conceal the selected bone');
+assert.equal(normaliseBodyView({body:'male',layer:'skeleton',scene:'body',selected:'bone-fma24436'},structures).selected,null,'Detailed IDs never become overview mesh IDs');
+for(const input of bonesEvidence.inputs.filter(d=>d.file.endsWith('.txt'))){
+ const bytes=fs.readFileSync(path.join(dist,'sources/bp3d-detail',input.file));
+ assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'),input.sha256);
+}
 structures.forEach(r=>assert(sourceIds.has(r.reference),'Every content reference resolves: '+r.id));
 assert(structures.find(r=>r.id==='lumbar').femaleNote.includes('six'));
 ['left-femur','right-femur','left-tibia','right-tibia','left-fibula','right-fibula'].forEach(id=>assert.equal(structures.find(r=>r.id===id).available.female,false,'Partial knee meshes must not masquerade as whole long bones'));
@@ -148,6 +228,29 @@ for(const asset of assets){
   const used=new Set();structures.filter(r=>r.layer==='skeleton').forEach(r=>r.maleSourceMeshes.forEach(id=>{assert(!used.has(id),'Each skeletal source mesh belongs to only one candidate selection');used.add(id);}));
  }
  if(asset.file==='assets/female-skeleton.glb')assert.equal(modelIds.length,10);
+ if(asset.file==='assets/male-bones.glb'){
+  assert.equal(modelIds.length,bones.length);
+  for(const record of bones){
+   const node=json.nodes.find(n=>n.name===record.id);
+   assert(node&&!['translation','rotation','scale','matrix'].some(key=>key in node));
+   assert.equal(node.extras.source_concept,record.sourceConcept);
+   const p=json.meshes[node.mesh].primitives[0];
+   const position=json.accessors[p.attributes.POSITION],normal=json.accessors[p.attributes.NORMAL],indices=json.accessors[p.indices];
+   assert.equal(position.count,record.vertices);assert.equal(normal.count,record.vertices);assert.equal(indices.count,record.triangles*3);
+   for(const [a,stride,expected] of [[position,12,record.positionSHA256],[indices,4,record.indexSHA256]]){
+    const v=json.bufferViews[a.bufferView];assert(!v.byteStride);
+    const start=binStart+(v.byteOffset||0)+(a.byteOffset||0);
+    const payload=bytes.subarray(start,start+a.count*stride);
+    assert.equal(crypto.createHash('sha256').update(payload).digest('hex'),expected,'Imported positions/topology retain their audited source payload');
+   }
+   const v=json.bufferViews[position.bufferView];const start=binStart+(v.byteOffset||0);
+   const min=[Infinity,Infinity,Infinity],max=[-Infinity,-Infinity,-Infinity];
+   for(let i=0;i<position.count;i++)for(let axis=0;axis<3;axis++){
+    const n=bytes.readFloatLE(start+i*12+axis*4);assert(Number.isFinite(n));min[axis]=Math.min(min[axis],n);max[axis]=Math.max(max[axis],n);
+   }
+   assert.deepEqual([min,max],record.bounds,'Declared bounds match every actual position');
+  }
+ }
  if(asset.file==='assets/female-lower-body.glb'){
   assert.equal(modelIds.length,63);
   for(const record of lower){
@@ -224,18 +327,18 @@ for(const c of evidence.molecule.chains){
 assert(!atoms.some(a=>['RET','RAL'].includes(a[col('label_comp_id')])),'Never imply this entry contains modelled retinal');
 assert.equal(evidence.expertReviewer,null);assert.equal(evidence.reviewStatus,'draft');
 assert.equal(evidence.molecule.depositedPolymerResidues-evidence.molecule.modelledPolymerResidues,evidence.molecule.missingPolymerResidues);
-for(const f of ['app.js','state.js','viewer.js','lower-body.js','coverage.js','pathway-data.js','pathway-visuals.js','pathway.js','molecule.js'])execFileSync(process.execPath,['--check',path.join(dist,f)]);
+for(const f of ['app.js','state.js','viewer.js','lower-body.js','coverage.js','male-bones.js','pathway-data.js','pathway-visuals.js','pathway.js','molecule.js'])execFileSync(process.execPath,['--check',path.join(dist,f)]);
 const html=fs.readFileSync(path.join(dist,'index.html'),'utf8');
 const htmlIds=[...html.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);
 assert.equal(new Set(htmlIds).size,htmlIds.length,'HTML IDs are unique');
 const routes=new Set();
-for(const file of ['index.html','app.js','lower-body.js','coverage.js','pathway.js','molecule.html']){
+for(const file of ['index.html','app.js','lower-body.js','coverage.js','male-bones.js','pathway.js','molecule.html']){
  const content=fs.readFileSync(path.join(dist,file),'utf8');
  for(const m of content.matchAll(/(?:src|href)="([^"$]+)"/g)){
   const p=m[1];if(!/^(https?:|#|data:)/.test(p))routes.add(p);
  }
 }
 for(const route of routes)assert(fs.existsSync(path.join(dist,route)),'Local route exists: '+route);
-const report={status:'passed',checks:['122 unique structure IDs across body, eye and lower-body references','50 male / 11 female entries','No unreviewed content passes release predicate','No female knee fragments mapped as complete long bones','Source and review references resolve','Search aliases and invalid/deep-link handling','GLB hashes, finite bounds and all triangle indices','One skeletal mesh per candidate selection','All local asset links and JavaScript syntax','17 sourced pathway records and matching SVG selection targets','Retinal layer order and pathway route validation','Unmodified microscopy and molecular asset checksums','6CMO atom count, finite coordinates, chain mapping, modelled residue count and absence of retinal','63 lower-body source meshes with all 200046 triangles retained','29 landmark pins match actual source vertices in the GLB','20 withheld source labels and rejection of cross-bone landmark links','100 whole-body entry/reference combinations preserve stable identity and canonical layer','Missing geometry yields no selected mesh; coverage matches actual GLB identifiers','Ten same-side separate-reference correspondences and coverage input hashes'],objectCounts,anatomyBytes:assets.reduce((n,a)=>n+a.bytes,0),pathwayBytes:pathwayAssets.reduce((n,a)=>n+a.bytes,0),limitations:['Not a browser interaction test','Not a medical approval','Not a Mac/iPad performance benchmark']};
+const report={status:'passed',checks:[`${ids.size} unique structure IDs across body, eye, lower-body and individual-bone references`,'50 male / 11 female entries','No unreviewed content passes release predicate','No female knee fragments mapped as complete long bones','Source and review references resolve','Search aliases and invalid/deep-link handling','GLB hashes, finite bounds and all triangle indices','One skeletal mesh per candidate selection','All local asset links and JavaScript syntax','17 sourced pathway records and matching SVG selection targets','Retinal layer order and pathway route validation','Unmodified microscopy and molecular asset checksums','6CMO atom count, finite coordinates, chain mapping, modelled residue count and absence of retinal','63 lower-body source meshes with all 200046 triangles retained','29 landmark pins match actual source vertices in the GLB','20 withheld source labels and rejection of cross-bone landmark links','100 whole-body entry/reference combinations preserve stable identity and canonical layer','Missing geometry yields no selected mesh; coverage matches actual GLB identifiers','Ten same-side separate-reference correspondences and coverage input hashes','201 source-identified individual entries: exact metadata, IS-A bone membership and explicit sternum-part exceptions','24 vertebrae, 24 ribs, 27 hand bones and 26 foot bones per side','Every individual-entry and scoped-group URL returns to its stable overview identifier','Actual GLB position/index payloads, source hashes and one-owner/no-duplicate invariants'],objectCounts,anatomyBytes:assets.reduce((n,a)=>n+a.bytes,0),pathwayBytes:pathwayAssets.reduce((n,a)=>n+a.bytes,0),limitations:['Not a browser interaction test','Not a medical approval','Not a Mac/iPad performance benchmark']};
 fs.mkdirSync(path.join(root,'tmp'),{recursive:true});fs.writeFileSync(path.join(root,'tmp/check-report.json'),JSON.stringify(report,null,2)+'\n');
 console.log(JSON.stringify(report,null,2));

@@ -1,4 +1,4 @@
-# Human Atlas — private research prototype 0.3.1
+# Human Atlas — private research prototype 0.4.0
 
 The first implementation of the 20 October 2026 production roadmap. The user's goal is a university-quality visual atlas, from whole body to molecular structures. This version starts the source audit and engineering foundation. It is **not a medically approved atlas or a completed Phase 1**.
 
@@ -10,6 +10,7 @@ The first implementation of the 20 October 2026 production roadmap. The user's g
 - An isolated left-eye sample with 9 source components and an explicitly illustrative clipping control.
 - A coverage register, versioned provenance, checksums, optimization record and open review gates.
 - Searchable missing entries in each whole-body reference, explicit gap pages, a modelled-only filter and selected-name preservation when switching reference bodies. Missing geometry never selects a substitute mesh.
+- A lazy-loaded individual male skeletal scene with 201 source entries: individual vertebrae, ribs, hand and foot bones, plus explicitly distinguished sternum parts; source/group links, bookmarks, search, focus and isolation.
 - A linked eye → retinal tissue → rod cell → rhodopsin research-complex pathway, including 10 selectable retinal layers and 7 rod compartments.
 - Original human confocal and electron microscopy figures, with preserved scale bars, attribution, species and specimen context.
 - A rod schematic incorporating the accessory inner segment described by Lewis et al. (2025); the proposed mechanical-support role is explicitly distinguished from observation.
@@ -90,3 +91,26 @@ identifiers and preserves all earlier molecular, mesh and landmark checks.
 Browser interactions and Mac/iPad acceptance remain unverified; no independent
 medical approval or phase acceptance has been obtained. The next runnable
 implementation is the source-identified individual male skeletal inventory.
+
+## Individual male skeletal inventory (0.4.0)
+
+Open **Male skeleton · bones & sternum parts** in the sidebar. The 201 source
+entries include 24 vertebrae, 24 ribs, 27 bones per hand and 26 per foot. This
+is not a claim to a complete 206-bone atlas: three parts of one sternum count
+separately, four foot sesamoid catalogue meshes are absent, and coccyx/ear
+ossicles have no separate entries in this packet. No fine landmark pins or
+joint soft tissues are invented.
+
+The detailed scene retains every original nonduplicate vertex and ordered
+triangle from the upstream reduced source after the same unit/axis conversion
+as the overview. The duplicate hyoid payload is represented once and explicitly
+audited. The old grouped overview and all female/eye assets are unchanged.
+See `docs/phase-3-male-inventory.md` for exact sources, two little-toe metadata
+exceptions, licence notices, transformations and reproducibility.
+
+The separate original-source checker compared 283,091 vertices and 511,968
+triangles. The full atlas checker also validates every individual/scoped route,
+actual source identity/geometry ownership and prior modules. CPU asset
+projections were inspected; browser/Safari/iPad testing and independent anatomy
+review remain open. No phase is accepted. The next runnable implementation is
+a source-derived selected knee or hip module with clearly identified tissues.

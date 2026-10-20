@@ -8,7 +8,7 @@ audience, or claim medical approval. Explain material choices and uncertainty.
 ## Resume from durable source
 
 This repository is the authoritative checkpoint. The Site is
-`appgprj_6ad6f22ed1848191a7fa4d669f5bd1d1`, currently at research edition 0.3.1.
+`appgprj_6ad6f22ed1848191a7fa4d669f5bd1d1`, currently at research edition 0.4.0.
 Use Sites `get_site` and a fresh write credential, then the supported Sites
 source helper before editing. Never rely on scratch paths from a prior run.
 Read README, CHANGELOG, the phase documents, `dist/data/phase-status.json` and
@@ -29,14 +29,17 @@ changes. Re-read newer checkpoints and reconcile through the supported helper.
 
 ## Latest completed engineering milestone
 
-Research edition 0.3.1 implements source-aware Phase 1 gap navigation. Read
-`docs/phase-1-navigation.md`: all 50 entries are searchable per body, female
-11/50 coverage remains explicit, and cross-reference links never substitute
-meshes or imply registration. The integrity checker exercises all 100 entry /
-body combinations. Browser and expert acceptance remain open. Do not re-create
-this milestone. The next independent implementation is queue item 3 below
-(individual male bones), after recording that items 1/2 still need source,
-reviewer and supported browser/device acceptance.
+Research edition 0.4.0 adds 201 individual male skeletal source entries. Read
+`docs/phase-3-male-inventory.md` and `data/male-bones-evidence.json` (under dist).
+The full original-source check compared 283,091 vertices and 511,968 triangles.
+The new scene excludes one exactly duplicated hyoid payload and keeps four
+missing sesamoids explicit; three sternum parts are not a complete bone count.
+Two little-toe singleton identities use exact PART-OF metadata only after IS-A
+bone membership is established. The original overview, female and eye assets
+remain unchanged. The 0.3.1 coverage navigation is also retained; do not recreate
+either milestone. The next independent implementation is queue item 4 below
+(a selected joint-tissue module). Earlier complete-female, reviewer and
+supported browser/device acceptance remain open, not waived or completed.
 
 ## Ordered task queue
 
@@ -58,6 +61,9 @@ reviewer and supported browser/device acceptance.
    tissues. Record missing sesamoids and avoid double-counting group meshes.
    Add only source-backed landmarks. Existing BMFToolkit mapping has 29 pins;
    its 20 withheld labels and constructed symmetry must stay explicit.
+   The 0.4.0 individual male inventory is implemented. Finer accepted geometry,
+   additional reviewed landmarks and final coverage/terminology acceptance are
+   still open; do not mistake 201 selectable entries for all adult bones.
 4. **Phase 3 selected joints.** Build one source-derived knee or hip module with
    identifiable bones/cartilage/ligaments, coverage labels, tissue controls and
    citations. The HRA knee has partial long bones: show it as a regional sample,
@@ -120,6 +126,15 @@ mesh zip and English part/ISA tables. HRA source repo is
 BMFToolkit source pin and hash are in phase-3-bones.md and evidence JSON. Do not
 blindly rerun prepare-assets.py: it overwrites base manifests; run dependent
 importers afterward and review that all later source records/assets survive.
+
+The individual male importer is `prepare-male-bones.py` and requires only numpy.
+Its five exact primary inputs/hashes are in `male-bones-evidence.json`; retained
+metadata snapshots are in `dist/sources/bp3d-detail/`. Run the independent
+`check-male-bones-source.py` against the original source directory after import,
+then refresh coverage evidence and run the main checker. The source-check JSON
+is bound to the generated GLB hash. Do not silently accept changed upstream bytes.
+The old overview still contains its originally concatenated duplicate hyoid
+payload; the 0.4 duplicate correction applies to the new individual scene only.
 
 ## Checkpoint and finish each session
 

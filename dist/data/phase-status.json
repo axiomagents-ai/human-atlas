@@ -1,5 +1,5 @@
 {
-  "release": "0.3.1",
+  "release": "0.4.0",
   "asOf": "2026-10-20",
   "acceptedPhases": [],
   "medicalApproval": false,
@@ -47,7 +47,14 @@
       "status": "partial_prototype",
       "remaining": [
         "63-mesh female lower-body reference is symmetrized.",
-        "Detailed male inventory, joint tissues and accepted landmarks incomplete."
+        "Selected joint tissues, finer accepted geometry and qualified bone/landmark acceptance remain incomplete.",
+        "The 201 individual male source entries are not a complete adult bone count; documented missing anatomy remains."
+      ],
+      "implemented": [
+        "201 individual male skeletal entries, including 24 vertebrae, 24 ribs, 27 hand bones and 26 foot bones per side, plus three explicit sternum-part selections.",
+        "Pinned original geometry, exact source identity and source-frame preservation; duplicated hyoid geometry retained once in the detailed scene.",
+        "Scoped overview-group navigation, stable individual links, search, bookmarks, focus/isolation and source packets.",
+        "Original-source payload comparison and main integrity checks passed. Browser and independent scientific acceptance remain open."
       ],
       "acceptance": "Individual bones, defensible landmarks and reviewed selected-joint relationships with intact provenance."
     },
@@ -117,17 +124,17 @@
     }
   ],
   "lastImplementationMilestone": {
-    "phase": 1,
-    "title": "Source-aware missing-coverage navigation",
+    "phase": 3,
+    "title": "Source-identified individual male skeletal inventory",
     "status": "implemented_integrity_checked",
-    "release": "0.3.1",
-    "evidence": "data/coverage-evidence.json",
+    "release": "0.4.0",
+    "evidence": "data/male-bones-evidence.json",
     "browserTested": false,
     "expertApproved": false
   },
   "nextRunnable": {
     "phase": 3,
-    "requirement": "Source-identified individual male vertebrae, ribs, hand bones and foot bones, preserving overview IDs and one geometry owner per source mesh.",
+    "requirement": "One primary-source selected knee or hip module with identified bones/cartilage/ligaments, tissue controls, exact source coordinates and explicit regional-bone coverage; do not invent motion or anatomical detail.",
     "earlierOpenGates": [
       "Complete female whole-body assets and HRA lumbar numbering",
       "Independent medical review",

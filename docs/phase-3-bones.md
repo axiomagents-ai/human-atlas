@@ -85,3 +85,12 @@ Remaining acceptance: independent anatomy/laterality/landmark review, browser
 selection/pins/camera review, Safari/iPad interaction and performance, formal
 terminology reconciliation and full joint-tissue modules. No expert has been
 appointed or signed off.
+
+## Later checkpoint: 0.4.0
+
+The separately loaded male individual-bone inventory is now implemented; see
+`phase-3-male-inventory.md`. It does not change this female regional dataset,
+its 63 source meshes, constructed symmetry, 29 mapped landmarks or 20 withheld
+points. The next runnable Phase 3 module is one source-derived joint with
+identifiable cartilage/ligaments and explicit regional bone coverage. Expert
+and real-device acceptance remain unfulfilled for both bone references.

@@ -17,6 +17,7 @@ export function normaliseBodyView(state, records) {
   if (state.scene !== 'body') return state;
   const value = { ...state };
   delete value.landmark;
+  delete value.group;
   const record = records.find(r => r.id === value.selected);
   value.selected = record?.id || null;
   if (record) value.layer = record.layer;

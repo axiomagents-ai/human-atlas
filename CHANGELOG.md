@@ -1,5 +1,24 @@
 # Change log
 
+## 0.4.0 — 20 October 2026
+
+- Added 201 individually selectable male source entries, including 24 vertebrae,
+  24 ribs, 27 hand bones and 26 foot bones per side. Three sternum-part entries
+  are explicitly not a complete adult bone count. Original overview IDs remain
+  intact; scoped group links, source metadata, search and bookmarks are supported.
+- Imported the pinned original BodyParts3D OBJ payloads without additional
+  decimation. Exact source comparison passed for all 283,091 retained vertices
+  and 511,968 triangles; the 13.1 MB detailed GLB is lazy-loaded.
+- Audited and removed one exact duplicate hyoid payload in the new scene only.
+  Kept missing sesamoids and unmapped coccyx/ear ossicles explicit. Recorded
+  two exact little-toe identity mappings that require primary PART-OF metadata,
+  while retaining IS-A bone membership as the general filter.
+- Extended integrity checks for exact primary labels/membership, source ownership,
+  payloads, bounds, individual/scoped routes and overview links. Inspected CPU
+  source-geometry projections. Browser/device QA and expert approval remain open.
+- Updated phase/review/continuation records. Next runnable work is a selected
+  joint-tissue module; no phase has been accepted and sharing is unchanged.
+
 ## 0.3.1 — 20 October 2026
 
 - Made all 50 whole-body candidate entries searchable in both references; the 39 female geometry gaps now open explicit coverage pages instead of disappearing from search. Added a modelled-only filter.

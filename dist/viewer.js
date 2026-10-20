@@ -93,7 +93,7 @@ export class AtlasViewer {
     this.cutaway=false;
     this.landmarkPin.visible=false;
     const started=performance.now();
-    const filename=scene==='eye'?'eye-sample':scene==='lower-body'?'female-lower-body':`${body}-${layer}`;
+    const filename=scene==='eye'?'eye-sample':scene==='lower-body'?'female-lower-body':scene==='bones'?'male-bones':`${body}-${layer}`;
     const loader=new GLTFLoader();
     const paths=[filename];
     if(scene==='body'&&body==='female'&&layer==='skeleton') paths.push('female-skin');

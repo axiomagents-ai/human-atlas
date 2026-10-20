@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "release": "0.4.0",
+  "checkedOn": "2026-10-20",
+  "assetSHA256": "78e386fed232234dcc9c07e71768fd9a450df11d0cfde8d05f960b062ca03e3f",
+  "sourceArchiveSHA256": "9fbc713fffeee924a5a657d9813d84d7eb957bded63adb854931dd5e3eb61c97",
+  "entries": 201,
+  "verticesCompared": 283091,
+  "trianglesCompared": 511968,
+  "comparison": "Every original OBJ vertex and ordered triangle, after only documented unit/axis conversion and Float32 encoding.",
+  "duplicateSourcePayloadsVerified": 1,
+  "browserTested": false,
+  "medicalApproval": false,
+  "limitations": [
+    "Not browser QA",
+    "Not independent anatomical approval"
+  ]
+}
