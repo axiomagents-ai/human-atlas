@@ -1,5 +1,5 @@
 {
-  "release": "0.11.0",
+  "release": "0.12.0",
   "asOf": "2026-10-21",
   "acceptedPhases": [],
   "medicalApproval": false,
@@ -51,7 +51,8 @@
         "Finer geometry and independent bone/landmark/joint interpretation and browser/device acceptance remain open.",
         "The 201 individual male source entries are not a complete adult bone count; documented missing anatomy remains.",
         "Open3DModel MCL/capsular and meniscal-horn overlays require interpretation; selected source ligament bodies and final joint presentation require independent approval. No motion or mechanics model.",
-        "Bone-to-tissue teaching schematics and image interpretation await independent histology/illustration and browser/device acceptance. The 2017 figure scale-caption ambiguity is recorded without invented calibration."
+        "Bone-to-tissue teaching schematics and image interpretation await independent histology/illustration and browser/device acceptance. The 2017 figure scale-caption ambiguity is recorded without invented calibration.",
+        "Shoulder/girdle source roles, tissue labels, source seams/contact surfaces and partial interclavicular geometry require independent interpretation and final browser/device review. Nine named-part overlays remain withheld; no mechanics or measured cartilage thickness is supplied."
       ],
       "implemented": [
         "201 individual male skeletal entries, including 24 vertebrae, 24 ribs, 27 hand bones and 26 foot bones per side, plus three explicit sternum-part selections.",
@@ -61,7 +62,8 @@
         "Partial source-aligned female left-knee scene: four regional bone objects, femoral cartilage, grouped menisci and two explicitly non-ligament attachment patches; tissue visibility, canonical URLs, selection, bookmarks and camera controls.",
         "All 8662 selected source positions/normals and 16900 ordered triangles preserved. Independent original-source comparison, 128 route combinations and CPU Three.js visibility/ray-picking checks passed; not browser or medical acceptance.",
         "Separate Open3DModel right-knee source objects: ACL/PCL/fibular collateral ligament bodies, continuous knee capsule, two main meniscal objects and femoral/tibial/patellar cartilage. Ambiguous MCL/capsular overlays withheld; no complete-joint acceptance.",
-        "Representative bone-to-tissue pathway: three original maps with 15 source-linked shaft, secondary-osteon and osteocyte/space targets; two unchanged human research figures; reversible femur links, saved views and explicit specimen/scale context."
+        "Representative bone-to-tissue pathway: three original maps with 15 source-linked shaft, secondary-osteon and osteocyte/space targets; two unchanged human research figures; reversible femur links, saved views and explicit specimen/scale context.",
+        "Separate shoulder/pectoral-girdle joint study: 25 exact source selections across glenohumeral, acromioclavicular and sternoclavicular joints, including continuous capsules, six articular-cartilage surfaces, costal-cartilage context, glenoid labrum, two discs and seven ligament objects. Nine transparent named-part overlays are withheld; same-source nerve-study bone links and reveal views preserve placement."
       ],
       "acceptance": "Individual bones, defensible landmarks and reviewed selected-joint relationships with intact provenance."
     },
@@ -143,17 +145,17 @@
     }
   ],
   "lastImplementationMilestone": {
-    "phase": 4,
-    "title": "Separate source-preserving upper-limb nerve and plexus study",
-    "status": "implemented_integrity_checked",
-    "release": "0.11.0",
-    "evidence": "data/upper-evidence.json",
+    "phase": 3,
+    "title": "Source-preserving shoulder and pectoral-girdle joint layers",
+    "status": "partial_requirement_implemented_integrity_checked",
+    "release": "0.12.0",
+    "evidence": "data/joints-evidence.json",
     "browserTested": false,
     "expertApproved": false
   },
   "nextRunnable": {
-    "phase": 3,
-    "requirement": "Audit selected shoulder-joint cartilage, capsule and ligament bodies in the pinned Open3DModel upper-limb source. Distinguish complete tissue bodies from named surface overlays; withhold ambiguous overlays and retain this separate reference. Preserve every earlier module and open acceptance gate.",
+    "phase": 5,
+    "requirement": "Audit one bounded human kidney/urinary-organ overview from lawful primary reference assets. Verify exact labels, laterality, source version, licence and available whole-organ/context geometry before implementation. Keep distinct source references separate; do not invent nephron geometry, microscopy registration or complete urinary-system coverage. Preserve every earlier module and open acceptance gate.",
     "earlierOpenGates": [
       "Complete female whole-body coverage and lumbar numbering",
       "Complete joint coverage and source-overlay interpretation",
@@ -165,6 +167,6 @@
     "phase": 3,
     "requirement": "Interpret Open3DModel capsule/MCL and meniscal-horn overlays; independently approve selected joint geometry and content. The earlier source-access blocker is improved by three accessible ligament bodies, not a complete accepted joint.",
     "status": "scientific_review_required",
-    "blocker": "MCL/capsular overlay interpretation, complete promised joint coverage and final expert/browser/device acceptance remain open."
+    "blocker": "Knee MCL/capsular and meniscal-horn overlay interpretation, shoulder joint/source-role review, complete promised joint coverage and final expert/browser/device acceptance remain open."
   }
 }

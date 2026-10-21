@@ -1,0 +1,13 @@
+# Open3DModel shoulder-girdle joint geometry
+
+Derived from [Open3DModel – Shoulder and pectoral girdle joints – ligament-parts-hidden – English labels](https://anatomytool.org/content/open3dmodel-shoulder-and-pectoral-girdle-joints-ligament-parts-hidden-english-labels), Open3D project.
+
+Joint-source credits: Prof. em. George J.R. Maat MD, PhD, anatomist and forensic anthropologist, Leiden University Medical Center; Eungyeol Lee BFA, MSI, medical artist/3D modeller, LUMC; Daniël Jansma MSc, anatomist and e-learning developer, LUMC. This study uses the same pinned upper-limb file as the nerve explorer; broader source contributors include Jan Kooloos, Marco C. DeRuiter and Denise M.J. Arnold. Source predecessors: BodyParts3D and Z-Anatomy. These are upstream credits; none is appointed as a Human Atlas reviewer.
+
+Geometry derivatives, selected original compressed packets and the editable OBJ are licensed under [Creative Commons Attribution–ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/). Legal terms: https://creativecommons.org/licenses/by-sa/4.0/legalcode . Preserve attribution, identify changes and distribute geometry adaptations under the same licence. The geometry licence does not apply to all Human Atlas software.
+
+Source files: https://anatomytool.org/open3dmodel-create . Construction and overlay explanation: https://anatomytool.org/open3dmodel-about . Page version July 2025, retrieved 21 October 2026. Exact archive, GLB and selected primitive hashes are in the evidence packet.
+
+Changes by Human Atlas: selected 25 original source objects, with a midline manubrium and original right-sided structures; withheld nine transparent named-part overlays; decoded Draco web geometry offline with DracoPy 2.2.0; retained every decoded position, normal and ordered triangle. Added stable editorial IDs, plain teaching colours, source-specific joint memberships and corrected display spelling. Continuous source capsules and the coracoclavicular ligament remain intact. No reflection, scaling, per-object movement, registration, further decimation, invented attachments, cartilage-thickness reconstruction or simulated motion.
+
+Source images, UVs, original materials, full textured GLB and upstream GPL viewer code are omitted. Original compressed geometry contains no images. The editable OBJ retains positions/triangles without normals/materials. The web export inherits publisher quantization; equivalence to the higher-resolution OBJ export is not asserted. Source normal maps are not geometrical tissue layers. The independent existing Three.js viewer is used. Scientific and browser/device approval remain open.

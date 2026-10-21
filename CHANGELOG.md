@@ -1,5 +1,29 @@
 # Change log
 
+## 0.12.0 — 21 October 2026
+
+- Added `joints.html`: 25 source selections across glenohumeral,
+  acromioclavicular and sternoclavicular joints, with five bones, three
+  continuous capsules, six articular-cartilage surfaces, one costal-cartilage
+  context object, a glenoid labrum, two discs and seven ligament objects.
+- Withheld nine exact transparent named-part overlays. Continuous capsules and
+  the coracoclavicular parent stay intact; annotations are not counted as
+  separate ligament bodies. Labrum, discs, articular and costal cartilage remain
+  distinct. No tissue thickness, cut, motion or mechanical model is invented.
+- Added joint/tissue views, socket/disc reveal presets, full-source fitting,
+  search, local bookmarks, hide/reveal, focus/isolation and canonical links,
+  including restored visibility. Three exact same-source bones link both ways
+  to the nerve study; BodyParts3D remains a separate reference.
+- Preserved all 27,358 decoded positions/normals and 50,718 ordered triangles
+  in a 1,287,920-byte GLB, original compressed packets and an editable OBJ.
+  Geometry derivatives carry CC BY-SA 4.0 attribution and change notices.
+- Original-source/OBJ checks pass, with 33,320 canonical routes, 20 restored
+  visibility states, 25 automatic joint-selection cases, 6,400 actual mesh
+  visibility cases, 50 triangle/hidden-picking cases and 40 framing cases.
+  All 12 earlier 3D assets retain their byte hashes. Six offline source
+  projections were inspected. Independent scientific and actual browser/device
+  acceptance remain open; no phase is accepted.
+
 ## 0.11.0 — 21 October 2026
 
 - Added a separate original-right Open3DModel upper-limb study with 47

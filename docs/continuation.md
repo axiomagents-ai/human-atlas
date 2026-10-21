@@ -8,7 +8,7 @@ audience, or claim medical approval. Explain material choices and uncertainty.
 ## Resume from durable source
 
 This repository is the authoritative checkpoint. The Site is
-`appgprj_6ad6f22ed1848191a7fa4d669f5bd1d1`, currently at research edition 0.11.0.
+`appgprj_6ad6f22ed1848191a7fa4d669f5bd1d1`, currently at research edition 0.12.0.
 Use Sites `get_site` and a fresh write credential, then the supported Sites
 source helper before editing. Never rely on scratch paths from a prior run.
 Read README, CHANGELOG, the phase documents, `dist/data/phase-status.json` and
@@ -27,7 +27,45 @@ another session owns uncommitted changes, do not overwrite them: leave that run
 undisturbed and report deferred work. Never force-push to resolve concurrent
 changes. Re-read newer checkpoints and reconcile through the supported helper.
 
-## Current upper-limb nerve checkpoint (0.11.0)
+## Current shoulder/girdle joint checkpoint (0.12.0)
+
+Read `docs/phase-3-shoulder-joints.md`. The new `joints.html` uses the exact
+pinned upper-limb source from 0.11.0, without registration to BodyParts3D.
+It contains 25 selections: five bones, three continuous capsules, six articular
+cartilage surfaces, one costal-cartilage context object, one glenoid labrum,
+two discs and seven ligament objects. Preserve the midline manubrium and the
+supplied right-labelled interclavicular portion; do not mirror it into a band.
+
+Nine audited material-6 `Overlays.001` / BLEND annotations are withheld: three
+glenohumeral regions, transverse humeral, AC, anterior/posterior SC and conoid/
+trapezoid. Parent capsules and the continuous coracoclavicular object stay
+intact. Material names are not histology. Preserve all exact source names and
+node/mesh/material identities; source-role selection is not expert acceptance.
+
+All 27358 decoded positions/normals and 50718 ordered triangles match the
+original compressed packets; editable OBJ round-trips exactly. Runtime GLB is
+1287920 bytes, SHA-256
+`778e2cf8e72cd7161bfbcf5f4733de46dcebaa34a500c2fbdcf6176475a03bd2`.
+The ZIP/GLB pins and offline DracoPy 2.2.0 decoder are shared with 0.11.0.
+All 12 earlier 3D asset hashes and three same-source bone payloads are unchanged.
+
+Joint/tissue selection, socket/disc reveal, same-source nerve-study bone links,
+full extents, hide/reveal, bookmarks and canonical URLs are implemented. Explicit
+empty `hidden=` preserves restored objects in copied reveal-view URLs. Source
+positions never change; no cut, exploded pose, thickness or mechanics is supplied.
+Checks cover 33320 routes, 20 restored-visibility states, 25 automatic joint
+selection cases, 6400 actual mesh visibility cases, 50 triangle/hidden picks and
+40 framing cases. Six offline source projections were inspected; this is not
+browser/device or medical acceptance. Keep G18 and all earlier gates open.
+
+The next runnable bounded Phase 5 task is one human kidney/urinary-organ source
+audit: verify licensed primary geometry, exact labels, laterality, whole-organ
+and context availability. Do not infer nephron geometry or registered microscopy,
+or claim complete urinary coverage. Earlier female, knee interpretation, expert
+and actual browser/device gates remain open. No phase is accepted. Do not repeat
+the completed shoulder-joint overlay/source audit as a new milestone.
+
+## Retained upper-limb nerve checkpoint (0.11.0)
 
 Read `docs/phase-4-upper-nerves.md`. The new `upper.html` is a separate
 original-right Open3DModel reference with 47 selections: 13 plexus objects,
@@ -53,11 +91,9 @@ comparison, 24576 routes, 3008 actual mesh visibility cases, 94 triangle/hidden
 picking cases and 16 framing cases pass. Offline source projections are not
 browser/device or scientific acceptance. Keep G17 and all earlier gates open.
 
-The next runnable source audit is selected shoulder-joint cartilage, capsule
-and ligament bodies from this same pinned upper-limb source. Separate whole
-tissue bodies from named overlays, withhold ambiguous selections and preserve
-the reference identity. Earlier knee interpretation and all expert/device gates
-remain open; no phase is accepted. Do not repeat completed nerve-source research.
+The selected shoulder-joint source audit and bounded study are implemented in
+0.12.0 above. Earlier knee interpretation and all expert/device gates remain
+open; no phase is accepted. Do not repeat completed nerve-source research.
 
 ## Current shoulder/arm checkpoint (0.10.0)
 

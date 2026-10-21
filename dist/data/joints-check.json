@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "release": "0.12.0",
+  "entries": 25,
+  "withheldSourceOverlays": 9,
+  "priorAssetsPreserved": 12,
+  "sameSourceBonePayloadMatches": 3,
+  "routeCases": 33320,
+  "restoredVisibilityCases": 20,
+  "automaticJointSelectionCases": 25,
+  "actualMeshVisibilityCases": 6400,
+  "actualTrianglePickingCases": 50,
+  "frameCases": 40,
+  "verticesCompared": 27358,
+  "normalsCompared": 27358,
+  "trianglesCompared": 50718,
+  "assetBytes": 1287920,
+  "assetSHA256": "778e2cf8e72cd7161bfbcf5f4733de46dcebaa34a500c2fbdcf6176475a03bd2",
+  "medicalApproval": false,
+  "browserTested": false,
+  "limitations": [
+    "Source/data and real Three.js CPU geometry only. No DOM, browser, canvas, WebGL or Mac/iPad acceptance."
+  ]
+}

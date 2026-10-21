@@ -238,5 +238,25 @@
       ]
     ],
     "source": "open3d-upper-limb"
+  },
+  {
+    "file": "assets/open3d-joints.glb",
+    "sha256": "778e2cf8e72cd7161bfbcf5f4733de46dcebaa34a500c2fbdcf6176475a03bd2",
+    "bytes": 1287920,
+    "objects": 25,
+    "triangles": 50718,
+    "bounds": [
+      [
+        -0.24787671864032745,
+        1.0877516269683838,
+        -0.11713336408138275
+      ],
+      [
+        0.02808525040745735,
+        1.446130394935608,
+        0.08323244750499725
+      ]
+    ],
+    "source": "open3d-upper-limb"
   }
 ]

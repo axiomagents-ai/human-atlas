@@ -1,0 +1,1301 @@
+[
+  {
+    "id": "joint-humerus",
+    "name": "Humerus",
+    "sourceName": "Humerus.r",
+    "sourceNode": 13,
+    "sourceMesh": 12,
+    "sourceMaterial": 1,
+    "sourceMaterialName": "humerus.001",
+    "sourceRole": "source body surface; not a transparent annotation overlay",
+    "group": "bone",
+    "kind": "bone",
+    "regions": [
+      "gh"
+    ],
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Complete supplied humerus; the regional camera does not shorten the bone.",
+    "synonyms": [],
+    "sources": [
+      "open3d-joints-item",
+      "open3d-about",
+      "open3d-download",
+      "uams-upper-joints",
+      "openstax-shoulder",
+      "gh-ligament-patterns-2026"
+    ],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.12.0",
+    "vertices": 4561,
+    "triangles": 8448,
+    "bounds": [
+      [
+        -0.24787671864032745,
+        1.0877516269683838,
+        -0.057386767119169235
+      ],
+      [
+        -0.14526855945587158,
+        1.4049270153045654,
+        -0.005734201520681381
+      ]
+    ],
+    "positionSHA256": "65bc1c125ff6374d76f58161ec94b09e68146db9a58fb94ba9e1ca177934cdeb",
+    "normalSHA256": "028c7f29032e647b8695b4e99411243cdc67bd3591a31bbbe4d01bab20bcd22c",
+    "indexSHA256": "1230e749cf6b031545d6d3ec8756959a89540dfab007afdd9a0cec1f7eba861f",
+    "extentNote": "Complete supplied source geometry stays in place. Camera framing and hiding do not cut or move anatomy. Fit all includes full objects for the current joint; Girdle overview includes the entire selected packet.",
+    "upperId": "upper-humerus"
+  },
+  {
+    "id": "joint-clavicle",
+    "name": "Clavicle",
+    "sourceName": "Clavicle.r",
+    "sourceNode": 433,
+    "sourceMesh": 402,
+    "sourceMaterial": 78,
+    "sourceMaterialName": "clavicle.001",
+    "sourceRole": "source body surface; not a transparent annotation overlay",
+    "group": "bone",
+    "kind": "bone",
+    "regions": [
+      "gh",
+      "ac",
+      "sc"
+    ],
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Complete supplied clavicle, linking lateral and medial joint contexts.",
+    "synonyms": [],
+    "sources": [
+      "open3d-joints-item",
+      "open3d-about",
+      "open3d-download",
+      "uams-upper-joints",
+      "openstax-shoulder",
+      "gh-ligament-patterns-2026"
+    ],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.12.0",
+    "vertices": 2670,
+    "triangles": 4942,
+    "bounds": [
+      [
+        -0.14995618164539337,
+        1.3902572393417358,
+        -0.053988195955753326
+      ],
+      [
+        -0.010211214423179626,
+        1.423054575920105,
+        0.04750026762485504
+      ]
+    ],
+    "positionSHA256": "68f77d8b40afea5cdeb550931bac620729bac9be45202574f9c65a0019d8dc91",
+    "normalSHA256": "abbb6fa9a7827089386436cb9a283171a099634491b353005964110083d5a492",
+    "indexSHA256": "4ad2dd8eb7b64295db1bb094ec9dadfbe002b507e7280a34eeb59e576b5443ee",
+    "extentNote": "Complete supplied source geometry stays in place. Camera framing and hiding do not cut or move anatomy. Fit all includes full objects for the current joint; Girdle overview includes the entire selected packet.",
+    "upperId": "upper-clavicle"
+  },
+  {
+    "id": "joint-scapula",
+    "name": "Scapula",
+    "sourceName": "Scapula.r",
+    "sourceNode": 434,
+    "sourceMesh": 403,
+    "sourceMaterial": 79,
+    "sourceMaterialName": "Scapula.001",
+    "sourceRole": "source body surface; not a transparent annotation overlay",
+    "group": "bone",
+    "kind": "bone",
+    "regions": [
+      "gh",
+      "ac"
+    ],
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Complete supplied scapula with glenoid, acromion and coracoid context.",
+    "synonyms": [],
+    "sources": [
+      "open3d-joints-item",
+      "open3d-about",
+      "open3d-download",
+      "uams-upper-joints",
+      "openstax-shoulder",
+      "gh-ligament-patterns-2026"
+    ],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.12.0",
+    "vertices": 4929,
+    "triangles": 9180,
+    "bounds": [
+      [
+        -0.1733742654323578,
+        1.254859209060669,
+        -0.11713336408138275
+      ],
+      [
+        -0.0602184534072876,
+        1.418264389038086,
+        -0.002870425581932068
+      ]
+    ],
+    "positionSHA256": "0d8161dbed8a221f03a8646809f12ed2cd96fe473017a0285201242f059591ba",
+    "normalSHA256": "f2ebcf539aaae8b6ec319788f00b0bf62eacc695ba824988c0dfdb9689a34465",
+    "indexSHA256": "e0b372f7ff8cd83158d6538670b34615d56e71808a0157b78d5aa6c5fde87fae",
+    "extentNote": "Complete supplied source geometry stays in place. Camera framing and hiding do not cut or move anatomy. Fit all includes full objects for the current joint; Girdle overview includes the entire selected packet.",
+    "upperId": "upper-scapula"
+  },
+  {
+    "id": "joint-manubrium",
+    "name": "Manubrium",
+    "sourceName": "Manubrium of sternum",
+    "sourceNode": 504,
+    "sourceMesh": 465,
+    "sourceMaterial": 82,
+    "sourceMaterialName": "sternum.001",
+    "sourceRole": "source body surface; not a transparent annotation overlay",
+    "group": "bone",
+    "kind": "bone",
+    "regions": [
+      "sc"
+    ],
+    "side": "midline",
+    "reference": "open3d-upper-limb",
+    "summary": "Midline manubrium from the same source; no contralateral joint is added.",
+    "synonyms": [],
+    "sources": [
+      "open3d-joints-item",
+      "open3d-about",
+      "open3d-download",
+      "uams-upper-joints"
+    ],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.12.0",
+    "vertices": 1425,
+    "triangles": 2476,
+    "bounds": [
+      [
+        -0.027950294315814972,
+        1.351852297782898,
+        0.03175622224807739
+      ],
+      [
+        0.02808525040745735,
+        1.403325080871582,
+        0.08323244750499725
+      ]
+    ],
+    "positionSHA256": "c67aa389a9ca56141b522fa219ca1c7cbc20728a3870913df3a4a566ad08b57d",
+    "normalSHA256": "16bce0f59a138437ebae8737fb896b30463db71495c0c1d11b30608b99a80132",
+    "indexSHA256": "53a86fb2afb92ee2bb805653f4bf3a158642023ced21d234ce919b60c1ba8d06",
+    "extentNote": "Complete supplied source geometry stays in place. Camera framing and hiding do not cut or move anatomy. Fit all includes full objects for the current joint; Girdle overview includes the entire selected packet."
+  },
+  {
+    "id": "joint-first-rib",
+    "name": "First rib · right",
+    "sourceName": "Rib (1st).r",
+    "sourceNode": 505,
+    "sourceMesh": 466,
+    "sourceMaterial": 83,
+    "sourceMaterialName": "1st_rib.001",
+    "sourceRole": "source body surface; not a transparent annotation overlay",
+    "group": "bone",
+    "kind": "bone",
+    "regions": [
+      "sc"
+    ],
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Complete supplied right first rib; sternoclavicular regional context.",
+    "synonyms": [],
+    "sources": [
+      "open3d-joints-item",
+      "open3d-about",
+      "open3d-download",
+      "uams-upper-joints"
+    ],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.12.0",
+    "vertices": 1118,
+    "triangles": 1972,
+    "bounds": [
+      [
+        -0.07120504975318909,
+        1.38759446144104,
+        -0.03376103937625885
+      ],
+      [
+        -0.01679122820496559,
+        1.446130394935608,
+        0.03673252463340759
+      ]
+    ],
+    "positionSHA256": "6482f345d80e767c828c1cd065c776c1f3d0b79dbbb3126c1da0f13e4430a0f9",
+    "normalSHA256": "a589c2ea7b98cbd646a788e7a2013a430efacd9443a1646e8a64bd848b1081fa",
+    "indexSHA256": "e1f8aecba9ba85ee76dcda644ab84ff2e99a92240fc67626021d1701ea120cfc",
+    "extentNote": "Complete supplied source geometry stays in place. Camera framing and hiding do not cut or move anatomy. Fit all includes full objects for the current joint; Girdle overview includes the entire selected packet."
+  },
+  {
+    "id": "joint-gh-capsule",
+    "name": "Glenohumeral joint capsule",
+    "sourceName": "Articular capsule of glenohumeral joint.r",
+    "sourceNode": 15,
+    "sourceMesh": 13,
+    "sourceMaterial": 2,
+    "sourceMaterialName": "glenhumjoint",
+    "sourceRole": "source body surface; not a transparent annotation overlay",
+    "group": "capsule",
+    "kind": "joint capsule",
+    "regions": [
+      "gh"
+    ],
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "The continuous source capsule is kept intact; named ligament overlays are withheld.",
+    "synonyms": [
+      "glenohumeral",
+      "GH",
+      "shoulder capsule"
+    ],
+    "sources": [
+      "open3d-joints-item",
+      "open3d-about",
+      "open3d-download",
+      "uams-upper-joints",
+      "openstax-shoulder",
+      "gh-ligament-patterns-2026"
+    ],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.12.0",
+    "vertices": 790,
+    "triangles": 1284,
+    "bounds": [
+      [
+        -0.1879650056362152,
+        1.3549230098724365,
+        -0.05457310378551483
+      ],
+      [
+        -0.13909222185611725,
+        1.4065799713134766,
+        -0.004372868686914444
+      ]
+    ],
+    "positionSHA256": "118f63d8b7a330990971270b55a68c5fbf5a457e8320a379e7b07423c0cd1a0f",
+    "normalSHA256": "d717e5cd15357e51e959ed27306d267cd0e8ebf1b7d6d441b733ea179056d984",
+    "indexSHA256": "93c604b2675edfaa1324e626745d57b285c9f0ebaf75eaf872ab16114179fa6c",
+    "extentNote": "Complete supplied source geometry stays in place. Camera framing and hiding do not cut or move anatomy. Fit all includes full objects for the current joint; Girdle overview includes the entire selected packet.",
+    "labelNote": "The continuous capsule is retained. Named capsular-ligament annotations are withheld rather than represented as independent tissue bodies."
+  },
+  {
+    "id": "joint-ac-capsule",
+    "name": "Acromioclavicular joint capsule",
+    "sourceName": "Acromioclavicular capsule.r",
+    "sourceNode": 436,
+    "sourceMesh": 404,
+    "sourceMaterial": 4,
+    "sourceMaterialName": "Tendon only",
+    "sourceRole": "source body surface; not a transparent annotation overlay",
+    "group": "capsule",
+    "kind": "joint capsule",
+    "regions": [
+      "ac"
+    ],
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Source capsule around the acromioclavicular articulation.",
+    "synonyms": [
+      "acromioclavicular",
+      "AC"
+    ],
+    "sources": [
+      "open3d-joints-item",
+      "open3d-about",
+      "open3d-download",
+      "uams-upper-joints"
+    ],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.12.0",
+    "vertices": 1110,
+    "triangles": 2016,
+    "bounds": [
+      [
+        -0.15479159355163574,
+        1.404847502708435,
+        -0.0533619150519371
+      ],
+      [
+        -0.13520681858062744,
+        1.421852469444275,
+        -0.026509687304496765
+      ]
+    ],
+    "positionSHA256": "6f57d08c5c98c2d4c73e2c6cee2cfb89a210cf1e56ed54350f5de98aaeeee47e",
+    "normalSHA256": "b7b87bb7ce59e0d6edfe5549e7784a44cb1342f334fe977d60359b8242429ea6",
+    "indexSHA256": "f4c0341d5d29a6ec2d2dae564d1016b67a06019ce1b0cfead5c9fb15bd6f4c02",
+    "extentNote": "Complete supplied source geometry stays in place. Camera framing and hiding do not cut or move anatomy. Fit all includes full objects for the current joint; Girdle overview includes the entire selected packet.",
+    "labelNote": "The continuous capsule is retained. Named capsular-ligament annotations are withheld rather than represented as independent tissue bodies."
+  },
+  {
+    "id": "joint-sc-capsule",
+    "name": "Sternoclavicular joint capsule · right",
+    "sourceName": "Sternoclavicular capsule.r",
+    "sourceNode": 447,
+    "sourceMesh": 415,
+    "sourceMaterial": 4,
+    "sourceMaterialName": "Tendon only",
+    "sourceRole": "source body surface; not a transparent annotation overlay",
+    "group": "capsule",
+    "kind": "joint capsule",
+    "regions": [
+      "sc"
+    ],
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Supplied right-sided capsule; anterior and posterior ligament overlays are withheld.",
+    "synonyms": [
+      "sternoclavicular",
+      "SC"
+    ],
+    "sources": [
+      "open3d-joints-item",
+      "open3d-about",
+      "open3d-download",
+      "uams-upper-joints"
+    ],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.12.0",
+    "vertices": 382,
+    "triangles": 652,
+    "bounds": [
+      [
+        -0.029218947514891624,
+        1.388480544090271,
+        0.02179977297782898
+      ],
+      [
+        -0.007649010047316551,
+        1.4159483909606934,
+        0.04993738606572151
+      ]
+    ],
+    "positionSHA256": "1bc48ca17a1804894de336beb39fc8d2c605e67f0f98a4ad4310cae9266a49fd",
+    "normalSHA256": "4d588bde78a6582ca110417858a08ae668d717a342c1aa4c43537ce409d2c299",
+    "indexSHA256": "e3945f4defae39ddf38080ef2e0b779344bcf85f0f6722ea3927f3398007424d",
+    "extentNote": "Complete supplied source geometry stays in place. Camera framing and hiding do not cut or move anatomy. Fit all includes full objects for the current joint; Girdle overview includes the entire selected packet.",
+    "labelNote": "The continuous capsule is retained. Named capsular-ligament annotations are withheld rather than represented as independent tissue bodies."
+  },
+  {
+    "id": "joint-humeral-cartilage",
+    "name": "Humeral-head articular cartilage",
+    "sourceName": "Art cart of humerus head​.r",
+    "sourceNode": 27,
+    "sourceMesh": 24,
+    "sourceMaterial": 7,
+    "sourceMaterialName": "artcartmat",
+    "sourceRole": "source body surface; not a transparent annotation overlay",
+    "group": "cartilage",
+    "kind": "articular cartilage",
+    "regions": [
+      "gh"
+    ],
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Source articular-cartilage surface covering the humeral head.",
+    "synonyms": [
+      "humeral head cartilage"
+    ],
+    "sources": [
+      "open3d-joints-item",
+      "open3d-about",
+      "open3d-download",
+      "uams-upper-joints",
+      "openstax-shoulder",
+      "gh-ligament-patterns-2026"
+    ],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.12.0",
+    "vertices": 1290,
+    "triangles": 2520,
+    "bounds": [
+      [
+        -0.1791706383228302,
+        1.3660377264022827,
+        -0.05174262076616287
+      ],
+      [
+        -0.1446083039045334,
+        1.4055629968643188,
+        -0.011251010000705719
+      ]
+    ],
+    "positionSHA256": "6cbdcd6a7b7be8d6a6bb1286f7b10298e98cfbce4e023e370147e3b7650a1a48",
+    "normalSHA256": "bb77b8fff01dc0cd9fb19b0bfc44dd0b0d27b05c49e90e066654693a625f2062",
+    "indexSHA256": "fd8e2c7a4ac48e8a9abb2cfb589cff958eab201b693b1c4592dfdc770eb9aef1",
+    "extentNote": "Complete supplied source geometry stays in place. Camera framing and hiding do not cut or move anatomy. Fit all includes full objects for the current joint; Girdle overview includes the entire selected packet.",
+    "compareId": "joint-glenoid-cartilage",
+    "boneId": "joint-humerus",
+    "representationNote": "Surface geometry does not resolve histologic layers, microscopic fibre organisation, measured cartilage thickness or patient-specific tissue composition. Teaching colours distinguish articular cartilage, costal cartilage, labrum and discs."
+  },
+  {
+    "id": "joint-glenoid-cartilage",
+    "name": "Glenoid articular cartilage",
+    "sourceName": "Articular cartilage of glenohumeral joint on scapula.r",
+    "sourceNode": 453,
+    "sourceMesh": 420,
+    "sourceMaterial": 5,
+    "sourceMaterialName": "Articular cartilage",
+    "sourceRole": "source body surface; not a transparent annotation overlay",
+    "group": "cartilage",
+    "kind": "articular cartilage",
+    "regions": [
+      "gh"
+    ],
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Source articular surface of the glenoid; distinct from its labral rim.",
+    "synonyms": [],
+    "sources": [
+      "open3d-joints-item",
+      "open3d-about",
+      "open3d-download",
+      "uams-upper-joints",
+      "openstax-shoulder",
+      "gh-ligament-patterns-2026"
+    ],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.12.0",
+    "vertices": 508,
+    "triangles": 960,
+    "bounds": [
+      [
+        -0.1561606228351593,
+        1.3624669313430786,
+        -0.051400527358055115
+      ],
+      [
+        -0.14049558341503143,
+        1.3943556547164917,
+        -0.02949710376560688
+      ]
+    ],
+    "positionSHA256": "35aec3a43a402de13f9a93be5b2b05d9c3dfef8c5f203e0e59a6e591723da3a6",
+    "normalSHA256": "8e63c9cdafc254013d25c195c7609e9cd86200a87b8d5215103c63953eb21ab9",
+    "indexSHA256": "0ffbd4f7092686083edf88f830dbae74072f74aee49f9e9397fe4d3b84cc0ce2",
+    "extentNote": "Complete supplied source geometry stays in place. Camera framing and hiding do not cut or move anatomy. Fit all includes full objects for the current joint; Girdle overview includes the entire selected packet.",
+    "compareId": "joint-humeral-cartilage",
+    "boneId": "joint-scapula",
+    "representationNote": "Surface geometry does not resolve histologic layers, microscopic fibre organisation, measured cartilage thickness or patient-specific tissue composition. Teaching colours distinguish articular cartilage, costal cartilage, labrum and discs."
+  },
+  {
+    "id": "joint-ac-clavicular-cartilage",
+    "name": "AC cartilage · clavicle side",
+    "sourceName": "Articular cartilage of acromioclavicular joint on clavicle.r",
+    "sourceNode": 451,
+    "sourceMesh": 418,
+    "sourceMaterial": 5,
+    "sourceMaterialName": "Articular cartilage",
+    "sourceRole": "source body surface; not a transparent annotation overlay",
+    "group": "cartilage",
+    "kind": "articular cartilage",
+    "regions": [
+      "ac"
+    ],
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Clavicular-side source articular cartilage at the acromioclavicular joint.",
+    "synonyms": [],
+    "sources": [
+      "open3d-joints-item",
+      "open3d-about",
+      "open3d-download",
+      "uams-upper-joints"
+    ],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.12.0",
+    "vertices": 219,
+    "triangles": 434,
+    "bounds": [
+      [
+        -0.15007899701595306,
+        1.4101250171661377,
+        -0.04880210757255554
+      ],
+      [
+        -0.1452266126871109,
+        1.4180303812026978,
+        -0.029820110648870468
+      ]
+    ],
+    "positionSHA256": "a447a6cfd242b1c4c3a5704d5548c3d4fd78096a2f3c062111f67f3411007233",
+    "normalSHA256": "ff039c757495e206b1cbe5eb4a790ddd2589af1c3c5aaacc4c13108be1d67967",
+    "indexSHA256": "1c4131804a5111e10e4453137ed63706d8d2dcaa1e2d9512c4c0fab66b973c85",
+    "extentNote": "Complete supplied source geometry stays in place. Camera framing and hiding do not cut or move anatomy. Fit all includes full objects for the current joint; Girdle overview includes the entire selected packet.",
+    "compareId": "joint-ac-scapular-cartilage",
+    "boneId": "joint-clavicle",
+    "representationNote": "Surface geometry does not resolve histologic layers, microscopic fibre organisation, measured cartilage thickness or patient-specific tissue composition. Teaching colours distinguish articular cartilage, costal cartilage, labrum and discs."
+  },
+  {
+    "id": "joint-ac-scapular-cartilage",
+    "name": "AC cartilage · acromion side",
+    "sourceName": "Articular cartilage of acromioclavicular joint on scapula.r",
+    "sourceNode": 452,
+    "sourceMesh": 419,
+    "sourceMaterial": 5,
+    "sourceMaterialName": "Articular cartilage",
+    "sourceRole": "source body surface; not a transparent annotation overlay",
+    "group": "cartilage",
+    "kind": "articular cartilage",
+    "regions": [
+      "ac"
+    ],
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Acromial-side source articular cartilage at the acromioclavicular joint.",
+    "synonyms": [],
+    "sources": [
+      "open3d-joints-item",
+      "open3d-about",
+      "open3d-download",
+      "uams-upper-joints"
+    ],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.12.0",
+    "vertices": 224,
+    "triangles": 444,
+    "bounds": [
+      [
+        -0.15206022560596466,
+        1.4101861715316772,
+        -0.04833221808075905
+      ],
+      [
+        -0.1481636017560959,
+        1.4168387651443481,
+        -0.03053508698940277
+      ]
+    ],
+    "positionSHA256": "ded70a1bae5a0baf9a6a936c35a000fea9656257e66b48883d46ce5669becf7e",
+    "normalSHA256": "0f51aa853fd35e49ea4f594a99ddd0c937da0066a656918d4154ccb4e4cabbbd",
+    "indexSHA256": "3518d1fa082b91ecd5b70d680b94072c923b72cc804f58138265c82ec27e1db7",
+    "extentNote": "Complete supplied source geometry stays in place. Camera framing and hiding do not cut or move anatomy. Fit all includes full objects for the current joint; Girdle overview includes the entire selected packet.",
+    "compareId": "joint-ac-clavicular-cartilage",
+    "boneId": "joint-scapula",
+    "representationNote": "Surface geometry does not resolve histologic layers, microscopic fibre organisation, measured cartilage thickness or patient-specific tissue composition. Teaching colours distinguish articular cartilage, costal cartilage, labrum and discs."
+  },
+  {
+    "id": "joint-sc-clavicular-cartilage",
+    "name": "SC cartilage · clavicle side",
+    "sourceName": "Articular cartilage of sternoclavicular joint on clavicle.r",
+    "sourceNode": 454,
+    "sourceMesh": 421,
+    "sourceMaterial": 5,
+    "sourceMaterialName": "Articular cartilage",
+    "sourceRole": "source body surface; not a transparent annotation overlay",
+    "group": "cartilage",
+    "kind": "articular cartilage",
+    "regions": [
+      "sc"
+    ],
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Source-labelled articular cartilage on the medial clavicle; tissue histology is not resolved.",
+    "synonyms": [],
+    "sources": [
+      "open3d-joints-item",
+      "open3d-about",
+      "open3d-download",
+      "uams-upper-joints"
+    ],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.12.0",
+    "vertices": 590,
+    "triangles": 1120,
+    "bounds": [
+      [
+        -0.026504000648856163,
+        1.3898390531539917,
+        0.023889895528554916
+      ],
+      [
+        -0.00993432104587555,
+        1.4152710437774658,
+        0.04794030264019966
+      ]
+    ],
+    "positionSHA256": "881440dedce8405cb00f07c6d11bc70a3fc1f5f494e65400b1af059f07fdb7a0",
+    "normalSHA256": "af88cddccf87888eac829aa1b62456d4b7c7b7ff1d18dc9984c6970c39a055b0",
+    "indexSHA256": "ce95f2e93e3d6e91eee7444354bbced5e05f18e732cca8196370316d3e5d7580",
+    "extentNote": "Complete supplied source geometry stays in place. Camera framing and hiding do not cut or move anatomy. Fit all includes full objects for the current joint; Girdle overview includes the entire selected packet.",
+    "compareId": "joint-sc-manubrial-cartilage",
+    "boneId": "joint-clavicle",
+    "representationNote": "Surface geometry does not resolve histologic layers, microscopic fibre organisation, measured cartilage thickness or patient-specific tissue composition. Teaching colours distinguish articular cartilage, costal cartilage, labrum and discs."
+  },
+  {
+    "id": "joint-sc-manubrial-cartilage",
+    "name": "SC cartilage · manubrium side",
+    "sourceName": "art cart of sternoclavicular joint on manubrium.r",
+    "sourceNode": 540,
+    "sourceMesh": 500,
+    "sourceMaterial": 5,
+    "sourceMaterialName": "Articular cartilage",
+    "sourceRole": "source body surface; not a transparent annotation overlay",
+    "group": "cartilage",
+    "kind": "articular cartilage",
+    "regions": [
+      "sc"
+    ],
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Source-labelled right articular surface on the manubrium.",
+    "synonyms": [],
+    "sources": [
+      "open3d-joints-item",
+      "open3d-about",
+      "open3d-download",
+      "uams-upper-joints"
+    ],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.12.0",
+    "vertices": 400,
+    "triangles": 796,
+    "bounds": [
+      [
+        -0.025254763662815094,
+        1.389005422592163,
+        0.03213975951075554
+      ],
+      [
+        -0.01144061703234911,
+        1.4035683870315552,
+        0.04735947400331497
+      ]
+    ],
+    "positionSHA256": "bf97fc051fc811f7b91ce4c4bfa20a175e99a6f66645123a01326c42cb4e042f",
+    "normalSHA256": "c8ef21704761567aed3ac378cf4900842cd7d1b64bc3ef559ed44785498ce1ed",
+    "indexSHA256": "f824e6878ca6d6e690c3064c1f1d6ef5cf99956f746f1df28e7ab09bf8245278",
+    "extentNote": "Complete supplied source geometry stays in place. Camera framing and hiding do not cut or move anatomy. Fit all includes full objects for the current joint; Girdle overview includes the entire selected packet.",
+    "compareId": "joint-sc-clavicular-cartilage",
+    "boneId": "joint-manubrium",
+    "representationNote": "Surface geometry does not resolve histologic layers, microscopic fibre organisation, measured cartilage thickness or patient-specific tissue composition. Teaching colours distinguish articular cartilage, costal cartilage, labrum and discs."
+  },
+  {
+    "id": "joint-first-costal-cartilage",
+    "name": "First costal cartilage · right",
+    "sourceName": "Costal cart of 1st.rib.r",
+    "sourceNode": 543,
+    "sourceMesh": 503,
+    "sourceMaterial": 5,
+    "sourceMaterialName": "Articular cartilage",
+    "sourceRole": "source body surface; not a transparent annotation overlay",
+    "group": "cartilage",
+    "kind": "costal cartilage",
+    "regions": [
+      "sc"
+    ],
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Costal cartilage provides regional context; it is not another articular-cartilage surface.",
+    "synonyms": [],
+    "sources": [
+      "open3d-joints-item",
+      "open3d-about",
+      "open3d-download",
+      "uams-upper-joints"
+    ],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.12.0",
+    "vertices": 226,
+    "triangles": 448,
+    "bounds": [
+      [
+        -0.055233098566532135,
+        1.3785442113876343,
+        0.028728062286973
+      ],
+      [
+        -0.023216888308525085,
+        1.3967831134796143,
+        0.05128773674368858
+      ]
+    ],
+    "positionSHA256": "d6b55ac4d4029cbf1f83cacfa1550f285cf177990c2c8a70ccd0e8710f0db1a5",
+    "normalSHA256": "98da6f10c40e7283e23f88615f282fc93f5acc8454ca6874b0783b162115237c",
+    "indexSHA256": "1fda92edc61358bd6365d1faacec91406ad027ae0b276c4ae995b3e24a356663",
+    "extentNote": "Complete supplied source geometry stays in place. Camera framing and hiding do not cut or move anatomy. Fit all includes full objects for the current joint; Girdle overview includes the entire selected packet.",
+    "boneId": "joint-first-rib",
+    "representationNote": "Surface geometry does not resolve histologic layers, microscopic fibre organisation, measured cartilage thickness or patient-specific tissue composition. Teaching colours distinguish articular cartilage, costal cartilage, labrum and discs."
+  },
+  {
+    "id": "joint-glenoid-labrum",
+    "name": "Glenoid labrum",
+    "sourceName": "Glenoid labrum.r",
+    "sourceNode": 18,
+    "sourceMesh": 16,
+    "sourceMaterial": 5,
+    "sourceMaterialName": "Articular cartilage",
+    "sourceRole": "source body surface; not a transparent annotation overlay",
+    "group": "labrum",
+    "kind": "glenoid labrum",
+    "regions": [
+      "gh"
+    ],
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Fibrocartilaginous rim around the glenoid; distinct from the articular surface.",
+    "synonyms": [
+      "labrum",
+      "socket rim"
+    ],
+    "sources": [
+      "open3d-joints-item",
+      "open3d-about",
+      "open3d-download",
+      "uams-upper-joints",
+      "openstax-shoulder",
+      "gh-ligament-patterns-2026"
+    ],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.12.0",
+    "vertices": 580,
+    "triangles": 1160,
+    "bounds": [
+      [
+        -0.15880520641803741,
+        1.360875129699707,
+        -0.05190965533256531
+      ],
+      [
+        -0.13970257341861725,
+        1.396217703819275,
+        -0.027316763997077942
+      ]
+    ],
+    "positionSHA256": "863bd90b52e74580d3a09de15b118e95e9969154316e89785b931ca49b6da925",
+    "normalSHA256": "605fb807fc705109107f80a54b6bec4862df05f631b4b9867b83a19278c89358",
+    "indexSHA256": "b969e7b0013ecd7de638b6393c3e7b6fb16ea8e6782950f45ff817355042b9f0",
+    "extentNote": "Complete supplied source geometry stays in place. Camera framing and hiding do not cut or move anatomy. Fit all includes full objects for the current joint; Girdle overview includes the entire selected packet.",
+    "representationNote": "Surface geometry does not resolve histologic layers, microscopic fibre organisation, measured cartilage thickness or patient-specific tissue composition. Teaching colours distinguish articular cartilage, costal cartilage, labrum and discs."
+  },
+  {
+    "id": "joint-ac-disc",
+    "name": "Acromioclavicular articular disc",
+    "sourceName": "Acromioclavicular disc.r",
+    "sourceNode": 437,
+    "sourceMesh": 405,
+    "sourceMaterial": 69,
+    "sourceMaterialName": "Disc",
+    "sourceRole": "source body surface; not a transparent annotation overlay",
+    "group": "disc",
+    "kind": "articular disc",
+    "regions": [
+      "ac"
+    ],
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "One source-defined articular-disc object, not a universal adult template.",
+    "synonyms": [],
+    "sources": [
+      "open3d-joints-item",
+      "open3d-about",
+      "open3d-download",
+      "uams-upper-joints"
+    ],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.12.0",
+    "vertices": 3741,
+    "triangles": 7478,
+    "bounds": [
+      [
+        -0.15157899260520935,
+        1.4090549945831299,
+        -0.04865710809826851
+      ],
+      [
+        -0.14535775780677795,
+        1.417693018913269,
+        -0.03012910857796669
+      ]
+    ],
+    "positionSHA256": "624be448a24efb9b99c4115d20ad3d998556166d174fdd29a9581e7adf26bc75",
+    "normalSHA256": "b6f981de090837f5deb14c84bcb882c33e0aeb9cc417ca3f25be48e7b3083f4c",
+    "indexSHA256": "98e85c8affbc3495a2e452b0628c906a5ea3211811bfb6acc47ae924dbe8bb98",
+    "extentNote": "Complete supplied source geometry stays in place. Camera framing and hiding do not cut or move anatomy. Fit all includes full objects for the current joint; Girdle overview includes the entire selected packet.",
+    "representationNote": "Surface geometry does not resolve histologic layers, microscopic fibre organisation, measured cartilage thickness or patient-specific tissue composition. Teaching colours distinguish articular cartilage, costal cartilage, labrum and discs."
+  },
+  {
+    "id": "joint-sc-disc",
+    "name": "Sternoclavicular articular disc · right",
+    "sourceName": "Articular disc of steroclavicular joint.r",
+    "sourceNode": 455,
+    "sourceMesh": 422,
+    "sourceMaterial": 69,
+    "sourceMaterialName": "Disc",
+    "sourceRole": "source body surface; not a transparent annotation overlay",
+    "group": "disc",
+    "kind": "articular disc",
+    "regions": [
+      "sc"
+    ],
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Source-defined disc of the right sternoclavicular joint.",
+    "synonyms": [
+      "sternoclavicular disc",
+      "steroclavicular"
+    ],
+    "sources": [
+      "open3d-joints-item",
+      "open3d-about",
+      "open3d-download",
+      "uams-upper-joints"
+    ],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.12.0",
+    "vertices": 262,
+    "triangles": 480,
+    "bounds": [
+      [
+        -0.02518012374639511,
+        1.3897000551223755,
+        0.028263621032238007
+      ],
+      [
+        -0.008802702650427818,
+        1.4126561880111694,
+        0.04819732904434204
+      ]
+    ],
+    "positionSHA256": "770520aa282b89fbd4390bcb5fe65eae172d0909e63af8f89fb3dce30db45ec7",
+    "normalSHA256": "569d5ecf6b3b07e15b31bd517891d297c68e402b8714f5d6a2b950cbe543264f",
+    "indexSHA256": "d0045796396c7c0d475afee77505ae6a87fe16cdceb48c5de4253fe771cad827",
+    "extentNote": "Complete supplied source geometry stays in place. Camera framing and hiding do not cut or move anatomy. Fit all includes full objects for the current joint; Girdle overview includes the entire selected packet.",
+    "labelNote": "Display spelling corrects source “steroclavicular”; the exact source name is retained.",
+    "representationNote": "Surface geometry does not resolve histologic layers, microscopic fibre organisation, measured cartilage thickness or patient-specific tissue composition. Teaching colours distinguish articular cartilage, costal cartilage, labrum and discs."
+  },
+  {
+    "id": "joint-coracohumeral",
+    "name": "Coracohumeral ligament",
+    "sourceName": "Coracohumeral ligament.r",
+    "sourceNode": 17,
+    "sourceMesh": 15,
+    "sourceMaterial": 4,
+    "sourceMaterialName": "Tendon only",
+    "sourceRole": "source body surface; not a transparent annotation overlay",
+    "group": "ligament",
+    "kind": "ligament",
+    "regions": [
+      "gh"
+    ],
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Separate supplied ligament surface in the superior shoulder-capsule region.",
+    "synonyms": [],
+    "sources": [
+      "open3d-joints-item",
+      "open3d-about",
+      "open3d-download",
+      "uams-upper-joints",
+      "openstax-shoulder",
+      "gh-ligament-patterns-2026"
+    ],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.12.0",
+    "vertices": 370,
+    "triangles": 624,
+    "bounds": [
+      [
+        -0.1862020045518875,
+        1.391111969947815,
+        -0.03254910558462143
+      ],
+      [
+        -0.12911400198936462,
+        1.4074686765670776,
+        -0.011136313900351524
+      ]
+    ],
+    "positionSHA256": "4b15db6ec78a42c09caddda3efc43f983b101edc6beae92cd98c7f39e826241e",
+    "normalSHA256": "b16eb748f982742e0cacba49eec503bbeccc002b0f549ec9944939819adba769",
+    "indexSHA256": "d4d15540b6eb99c5a2862d9778bfb095362737d1d237150e72f423ed032dbe1b",
+    "extentNote": "Complete supplied source geometry stays in place. Camera framing and hiding do not cut or move anatomy. Fit all includes full objects for the current joint; Girdle overview includes the entire selected packet."
+  },
+  {
+    "id": "joint-coracoacromial",
+    "name": "Coracoacromial ligament",
+    "sourceName": "Coraco-acromial ligament.r",
+    "sourceNode": 441,
+    "sourceMesh": 409,
+    "sourceMaterial": 4,
+    "sourceMaterialName": "Tendon only",
+    "sourceRole": "source body surface; not a transparent annotation overlay",
+    "group": "ligament",
+    "kind": "ligament",
+    "regions": [
+      "gh",
+      "ac"
+    ],
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Coracoid-to-acromion bridge above the humeral head; regional arch context.",
+    "synonyms": [],
+    "sources": [
+      "open3d-joints-item",
+      "open3d-about",
+      "open3d-download",
+      "uams-upper-joints",
+      "openstax-shoulder",
+      "gh-ligament-patterns-2026"
+    ],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.12.0",
+    "vertices": 330,
+    "triangles": 560,
+    "bounds": [
+      [
+        -0.1618417352437973,
+        1.394785761833191,
+        -0.03035522624850273
+      ],
+      [
+        -0.13013549149036407,
+        1.4137053489685059,
+        -0.005790287628769875
+      ]
+    ],
+    "positionSHA256": "5365243580ab9d9964cfc2fd55f52fbeb2fa19a956842569538ebe61221c538b",
+    "normalSHA256": "c27a32cc8fa3206ea4bfada10225b701753be20af2900f8ae2bba70ab04d8ecf",
+    "indexSHA256": "87d8ebce59fa2426487bbb4366df4c44ade121ce7214ec0a71e74661c437e410",
+    "extentNote": "Complete supplied source geometry stays in place. Camera framing and hiding do not cut or move anatomy. Fit all includes full objects for the current joint; Girdle overview includes the entire selected packet."
+  },
+  {
+    "id": "joint-coracoclavicular",
+    "name": "Coracoclavicular ligament · continuous source object",
+    "sourceName": "Coracoclavicular ligament.r",
+    "sourceNode": 442,
+    "sourceMesh": 410,
+    "sourceMaterial": 4,
+    "sourceMaterialName": "Tendon only",
+    "sourceRole": "source body surface; not a transparent annotation overlay",
+    "group": "ligament",
+    "kind": "ligament",
+    "regions": [
+      "ac"
+    ],
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Continuous source ligament; conoid and trapezoid annotations are not split into separate bodies.",
+    "synonyms": [],
+    "sources": [
+      "open3d-joints-item",
+      "open3d-about",
+      "open3d-download",
+      "uams-upper-joints"
+    ],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.12.0",
+    "vertices": 539,
+    "triangles": 880,
+    "bounds": [
+      [
+        -0.1355283409357071,
+        1.3911839723587036,
+        -0.04446420073509216
+      ],
+      [
+        -0.10578373819589615,
+        1.4175969362258911,
+        -0.016124853864312172
+      ]
+    ],
+    "positionSHA256": "34eed76b16e42cf954274368c587b9d28ddfb06219823669b365a503d6fb05c4",
+    "normalSHA256": "4259ffbd4cdca90d62c9f8486452899fc916845331eb4a0572729c728b61f321",
+    "indexSHA256": "fa1e4cbdc87b59f5c18a16268e6545c32bc1396c11ee69c222735b2463fe1ddd",
+    "extentNote": "Complete supplied source geometry stays in place. Camera framing and hiding do not cut or move anatomy. Fit all includes full objects for the current joint; Girdle overview includes the entire selected packet.",
+    "labelNote": "Conoid and trapezoid regions are source annotation overlays on this continuous object. They are listed in the withheld audit, not imported as separate ligament bodies."
+  },
+  {
+    "id": "joint-costoclavicular",
+    "name": "Costoclavicular ligament · right",
+    "sourceName": "Costoclavicular ligament.r",
+    "sourceNode": 443,
+    "sourceMesh": 411,
+    "sourceMaterial": 4,
+    "sourceMaterialName": "Tendon only",
+    "sourceRole": "source body surface; not a transparent annotation overlay",
+    "group": "ligament",
+    "kind": "ligament",
+    "regions": [
+      "sc"
+    ],
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Supplied ligament between clavicular and first-rib/costal-cartilage regions.",
+    "synonyms": [],
+    "sources": [
+      "open3d-joints-item",
+      "open3d-about",
+      "open3d-download",
+      "uams-upper-joints"
+    ],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.12.0",
+    "vertices": 300,
+    "triangles": 488,
+    "bounds": [
+      [
+        -0.047507766634225845,
+        1.3886170387268066,
+        0.025194838643074036
+      ],
+      [
+        -0.022311683744192123,
+        1.4054559469223022,
+        0.03900708258152008
+      ]
+    ],
+    "positionSHA256": "401d65ebada95b36d06269266d5d279990d0cd74a61a61f7f7d16c4ea9a8bc46",
+    "normalSHA256": "49e966367bb699eeb96fb2ac385c0e38c7132b6e6c132797133dd727b3b044cd",
+    "indexSHA256": "376519e6653bb78ef3d661e08f68c06a87b1df50915f751ba2eeed598e5bcd8b",
+    "extentNote": "Complete supplied source geometry stays in place. Camera framing and hiding do not cut or move anatomy. Fit all includes full objects for the current joint; Girdle overview includes the entire selected packet."
+  },
+  {
+    "id": "joint-interclavicular",
+    "name": "Interclavicular ligament · supplied source portion",
+    "sourceName": "Interclavicular ligament.r",
+    "sourceNode": 445,
+    "sourceMesh": 413,
+    "sourceMaterial": 4,
+    "sourceMaterialName": "Tendon only",
+    "sourceRole": "source body surface; not a transparent annotation overlay",
+    "group": "ligament",
+    "kind": "ligament",
+    "regions": [
+      "sc"
+    ],
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Only the supplied source portion is retained; no mirrored band is added.",
+    "synonyms": [],
+    "sources": [
+      "open3d-joints-item",
+      "open3d-about",
+      "open3d-download",
+      "uams-upper-joints"
+    ],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.12.0",
+    "vertices": 352,
+    "triangles": 632,
+    "bounds": [
+      [
+        -0.012206824496388435,
+        1.3918912410736084,
+        0.028951464220881462
+      ],
+      [
+        0.0118295568972826,
+        1.4050120115280151,
+        0.04514150694012642
+      ]
+    ],
+    "positionSHA256": "a3c14de04651d2c4818e2b52f1d5ebaf45224496c0ead0ed7cbbe4389a66abe8",
+    "normalSHA256": "0f5ffcb22b2f7ffc5f24c1b77d26417f2ec9a53439164fa0c2d5e1f1bc398424",
+    "indexSHA256": "8de73f738006e160b5e177bdac8e269a47ab68bbde8a0e7dad75e4810e89c96d",
+    "extentNote": "Complete supplied source geometry stays in place. Camera framing and hiding do not cut or move anatomy. Fit all includes full objects for the current joint; Girdle overview includes the entire selected packet.",
+    "labelNote": "The source labels this object right-sided. Its supplied extent is retained without asserting a complete bilateral ligament."
+  },
+  {
+    "id": "joint-superior-transverse-scapular",
+    "name": "Superior transverse scapular ligament",
+    "sourceName": "Superior transverse scapular ligament.r",
+    "sourceNode": 448,
+    "sourceMesh": 416,
+    "sourceMaterial": 4,
+    "sourceMaterialName": "Tendon only",
+    "sourceRole": "source body surface; not a transparent annotation overlay",
+    "group": "ligament",
+    "kind": "ligament",
+    "regions": [
+      "girdle"
+    ],
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Scapular-notch bridge, included as girdle context rather than another synovial joint.",
+    "synonyms": [
+      "suprascapular notch"
+    ],
+    "sources": [
+      "open3d-joints-item",
+      "open3d-about",
+      "open3d-download",
+      "uams-upper-joints"
+    ],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.12.0",
+    "vertices": 174,
+    "triangles": 272,
+    "bounds": [
+      [
+        -0.11330298334360123,
+        1.39170241355896,
+        -0.058318521827459335
+      ],
+      [
+        -0.10319690406322479,
+        1.3993170261383057,
+        -0.04214662313461304
+      ]
+    ],
+    "positionSHA256": "d464cd37b1606b402ed33651a4d3edc327656894d5756b61df8cad4eb89c1848",
+    "normalSHA256": "70b1744a27a5b22f9a4c36b674319ff33c17ea302d1dbd496c5d990272b4f563",
+    "indexSHA256": "1985ee947321fe4b702aaffbc977f79b7915f3981da3d7bc6491747d84fa7973",
+    "extentNote": "Complete supplied source geometry stays in place. Camera framing and hiding do not cut or move anatomy. Fit all includes full objects for the current joint; Girdle overview includes the entire selected packet."
+  },
+  {
+    "id": "joint-inferior-transverse-scapular",
+    "name": "Inferior transverse scapular ligament",
+    "sourceName": "Inferior transverse scapular ligament.r",
+    "sourceNode": 444,
+    "sourceMesh": 412,
+    "sourceMaterial": 4,
+    "sourceMaterialName": "Tendon only",
+    "sourceRole": "source body surface; not a transparent annotation overlay",
+    "group": "ligament",
+    "kind": "ligament",
+    "regions": [
+      "girdle"
+    ],
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Separate source scapular ligament, included only in girdle context.",
+    "synonyms": [],
+    "sources": [
+      "open3d-joints-item",
+      "open3d-about",
+      "open3d-download",
+      "uams-upper-joints"
+    ],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.12.0",
+    "vertices": 268,
+    "triangles": 452,
+    "bounds": [
+      [
+        -0.15278522670269012,
+        1.378859519958496,
+        -0.06706313788890839
+      ],
+      [
+        -0.13970205187797546,
+        1.3871065378189087,
+        -0.0523226261138916
+      ]
+    ],
+    "positionSHA256": "1e78e7ed892b34e3cd8287196dd3687956e30e9ecf81c27d97b6903e435f728a",
+    "normalSHA256": "ce61252e504bfb5b51d04ac86a11ec7ba734ebde59a66a7c3a303063428baddf",
+    "indexSHA256": "0e5aac9439c5ffcb7745a16590fef73aec8cb49bf14b0d2ed3a87c8ddae681c9",
+    "extentNote": "Complete supplied source geometry stays in place. Camera framing and hiding do not cut or move anatomy. Fit all includes full objects for the current joint; Girdle overview includes the entire selected packet."
+  }
+]

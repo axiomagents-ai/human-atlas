@@ -1,0 +1,92 @@
+[
+  {
+    "sourceNode": 19,
+    "sourceMesh": 17,
+    "sourceName": "Inferior glenohumeral ligament.r",
+    "sourceMaterial": 6,
+    "materialName": "Overlays.001",
+    "alphaMode": "BLEND",
+    "continuousParentSourceNode": 15,
+    "reason": "Source-defined transparent annotation overlay; withheld from runtime geometry, counts and editable subset. Not an independent ligament body."
+  },
+  {
+    "sourceNode": 22,
+    "sourceMesh": 20,
+    "sourceName": "Middle glenohumeral ligament.r",
+    "sourceMaterial": 6,
+    "materialName": "Overlays.001",
+    "alphaMode": "BLEND",
+    "continuousParentSourceNode": 15,
+    "reason": "Source-defined transparent annotation overlay; withheld from runtime geometry, counts and editable subset. Not an independent ligament body."
+  },
+  {
+    "sourceNode": 23,
+    "sourceMesh": 21,
+    "sourceName": "Superior glenohumeral ligament.r",
+    "sourceMaterial": 6,
+    "materialName": "Overlays.001",
+    "alphaMode": "BLEND",
+    "continuousParentSourceNode": 15,
+    "reason": "Source-defined transparent annotation overlay; withheld from runtime geometry, counts and editable subset. Not an independent ligament body."
+  },
+  {
+    "sourceNode": 24,
+    "sourceMesh": 22,
+    "sourceName": "Transverse humeral ligament.r",
+    "sourceMaterial": 6,
+    "materialName": "Overlays.001",
+    "alphaMode": "BLEND",
+    "continuousParentSourceNode": null,
+    "reason": "Source-defined transparent annotation overlay; withheld from runtime geometry, counts and editable subset. Not an independent ligament body."
+  },
+  {
+    "sourceNode": 438,
+    "sourceMesh": 406,
+    "sourceName": "Acromioclavicular ligament.r",
+    "sourceMaterial": 6,
+    "materialName": "Overlays.001",
+    "alphaMode": "BLEND",
+    "continuousParentSourceNode": 436,
+    "reason": "Source-defined transparent annotation overlay; withheld from runtime geometry, counts and editable subset. Not an independent ligament body."
+  },
+  {
+    "sourceNode": 439,
+    "sourceMesh": 407,
+    "sourceName": "Anterior sternoclavicular ligament.r",
+    "sourceMaterial": 6,
+    "materialName": "Overlays.001",
+    "alphaMode": "BLEND",
+    "continuousParentSourceNode": 447,
+    "reason": "Source-defined transparent annotation overlay; withheld from runtime geometry, counts and editable subset. Not an independent ligament body."
+  },
+  {
+    "sourceNode": 446,
+    "sourceMesh": 414,
+    "sourceName": "Posterior Sternoclavicular ligament.r",
+    "sourceMaterial": 6,
+    "materialName": "Overlays.001",
+    "alphaMode": "BLEND",
+    "continuousParentSourceNode": 447,
+    "reason": "Source-defined transparent annotation overlay; withheld from runtime geometry, counts and editable subset. Not an independent ligament body."
+  },
+  {
+    "sourceNode": 440,
+    "sourceMesh": 408,
+    "sourceName": "Conoid ligament (part of coracoclavicular ligament).r",
+    "sourceMaterial": 6,
+    "materialName": "Overlays.001",
+    "alphaMode": "BLEND",
+    "continuousParentSourceNode": 442,
+    "reason": "Source-defined transparent annotation overlay; withheld from runtime geometry, counts and editable subset. Not an independent ligament body."
+  },
+  {
+    "sourceNode": 449,
+    "sourceMesh": 417,
+    "sourceName": "Trapezoid ligament (part of coracoclavicular ligament).r",
+    "sourceMaterial": 6,
+    "materialName": "Overlays.001",
+    "alphaMode": "BLEND",
+    "continuousParentSourceNode": 442,
+    "reason": "Source-defined transparent annotation overlay; withheld from runtime geometry, counts and editable subset. Not an independent ligament body."
+  }
+]

@@ -23,6 +23,7 @@ const thigh=readJSON('data/thigh.json');
 const limb=readJSON('data/limb.json');
 const shoulder=readJSON('data/shoulder.json');
 const upper=readJSON('data/upper.json');
+const joints=readJSON('data/joints.json');
 const bonesEvidence=readJSON('data/male-bones-evidence.json');
 const bonesSourceCheck=readJSON('data/male-bones-source-check.json');
 const knee=readJSON('data/knee.json');
@@ -37,9 +38,9 @@ assert.equal(phaseStatus.medicalApproval,false);
 assert.equal(gates.gates.find(g=>g.id==='G11').state,'open');
 assert.equal(gates.gates.find(g=>g.id==='G12').state,'open');
 const sources=readJSON('data/sources.json');
-const ids=new Set([...structures,...eye,...lower,...bones,...knee,...thigh,...limb,...shoulder,...upper].map(r=>r.id));
+const ids=new Set([...structures,...eye,...lower,...bones,...knee,...thigh,...limb,...shoulder,...upper,...joints].map(r=>r.id));
 assert.equal(structures.length,50,'The initial candidate inventory is exactly 50 entries');
-assert.equal(ids.size,structures.length+eye.length+lower.length+bones.length+knee.length+thigh.length+limb.length+shoulder.length+upper.length,'Stable IDs must be unique across scales');
+assert.equal(ids.size,structures.length+eye.length+lower.length+bones.length+knee.length+thigh.length+limb.length+shoulder.length+upper.length+joints.length,'Stable IDs must be unique across scales');
 assert.equal(structures.filter(r=>r.available.male).length,50);
 assert.equal(structures.filter(r=>r.available.female).length,11);
 assert.equal(eye.length,9);
@@ -361,3 +362,5 @@ execFileSync(process.execPath,[path.join(root,'scripts/check-bone-tissue.mjs')],
 execFileSync(process.execPath,[path.join(root,'scripts/check-shoulder.mjs')],{stdio:'inherit'});
 
 execFileSync(process.execPath,[path.join(root,'scripts/check-upper.mjs')],{stdio:'inherit'});
+
+execFileSync(process.execPath,[path.join(root,'scripts/check-joints.mjs')],{stdio:'inherit'});

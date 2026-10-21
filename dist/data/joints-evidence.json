@@ -1,0 +1,118 @@
+{
+  "version": "0.12.0",
+  "accessed": "2026-10-21",
+  "reviewStatus": "draft",
+  "expertReviewer": null,
+  "expertReviewedAt": null,
+  "medicalApproval": false,
+  "browserTested": false,
+  "asset": {
+    "file": "assets/open3d-joints.glb",
+    "sha256": "778e2cf8e72cd7161bfbcf5f4733de46dcebaa34a500c2fbdcf6176475a03bd2",
+    "bytes": 1287920,
+    "objects": 25,
+    "triangles": 50718,
+    "bounds": [
+      [
+        -0.24787671864032745,
+        1.0877516269683838,
+        -0.11713336408138275
+      ],
+      [
+        0.02808525040745735,
+        1.446130394935608,
+        0.08323244750499725
+      ]
+    ],
+    "source": "open3d-upper-limb"
+  },
+  "reference": "Original-right Open3DModel upper-limb reference, with a midline manubrium. Same pinned source as upper.html; separate from BodyParts3D and other datasets.",
+  "source": "Publisher joint page version July 2025; byte-pinned upper-limb web export retrieved 21 October 2026",
+  "license": "CC BY-SA 4.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "credit": "Open3D project; George J.R. Maat, Eungyeol Lee and Daniël Jansma (LUMC), with the wider Open3D upper-limb contributors.",
+  "inputs": [
+    {
+      "file": "upper-limb-glb.zip",
+      "url": "https://caskanatomy.info/open3dmodelfiles/upper-limb/upper-limb-glb.zip",
+      "bytes": 6157485,
+      "sha256": "6e42dce574f044fc7f2c4a608be213f6349d538d31d190db343f314ec7ca5368"
+    },
+    {
+      "file": "upper-limb.glb",
+      "bytes": 6799076,
+      "sha256": "9a8b824935a399aef750c7b78bacdccfb54ae7104c3065147de0f37f69d82dfe"
+    }
+  ],
+  "editableSubset": {
+    "file": "sources/open3d-joints/selected-source.obj",
+    "bytes": 2041743,
+    "sha256": "332f11ae8a9363ac92e76694a466ec499aa0cb0aa493f68e40ff83cb6c61438d",
+    "license": "CC BY-SA 4.0"
+  },
+  "decoder": "DracoPy 2.2.0 offline only",
+  "counts": {
+    "bone": 5,
+    "capsule": 3,
+    "cartilage": 7,
+    "labrum": 1,
+    "disc": 2,
+    "ligament": 7
+  },
+  "articularCartilageSurfaces": 6,
+  "costalCartilageContext": 1,
+  "sourceObjectCount": 532,
+  "preservation": {
+    "baseline": "sources/open3d-joints/baseline-0.11-assets.json",
+    "sha256": "748461b84a6afd2427340fe159ad14b1e0feab929a255f1f182f3c4220ce3e5e",
+    "priorAssets": 12,
+    "sameSourceBonePayloads": 3
+  },
+  "withheld": {
+    "file": "sources/open3d-joints/withheld-overlays.json",
+    "count": 9,
+    "method": "Exact original source material index 6, named Overlays.001 with alphaMode BLEND, plus provider construction explanation of named-region annotations. No mesh-proximity criterion is used to infer tissue identity."
+  },
+  "transformations": [
+    "Every decoded source Float32 position, normal and ordered triangle is retained in original glTF metre units and axes. Source parent and mesh nodes have no transforms.",
+    "Offline DracoPy decoding removes browser compression dependency. The web export inherits publisher quantization; it is not asserted equivalent to the higher-resolution OBJ. No further decimation.",
+    "Original source extents only: no reflection, rescaling, per-object movement, welding, simulated motion, cartilage-thickness reconstruction or invented attachment/ligament surface.",
+    "Source images, UVs, materials and GPL viewer code omitted. Plain teaching colours, editorial IDs, regional controls and corrected display spelling are added. Exact source names/material identities and compressed packets remain available."
+  ],
+  "claimSources": [
+    {
+      "source": "open3d-joints-item",
+      "scope": "Exact joint source, July 2025 page version and source-specific contributors; ligament parts initially hidden in provider view."
+    },
+    {
+      "source": "open3d-about",
+      "location": "Joints; Ligaments; Parts of structures with separate names",
+      "scope": "Continuous capsules/ligaments and transparent named-part overlays. Source-specific selection role audit, not self-issued medical acceptance."
+    },
+    {
+      "source": "uams-upper-joints",
+      "location": "Shoulder, sternoclavicular, coracoacromial, coracoclavicular and transverse-scapular rows",
+      "scope": "Short original joint/support context; capsular ligament and continuous-part distinctions. No table/art/prose reproduced."
+    },
+    {
+      "source": "openstax-shoulder",
+      "location": "A&P 2e §9.6, Shoulder Joint / Figure 9.17",
+      "scope": "Articular surface versus fibrocartilaginous labrum, capsule and regional relationships. No textbook art or prose reproduced."
+    },
+    {
+      "source": "gh-ligament-patterns-2026",
+      "location": "González-Arnay et al., 26 May 2026, Abstract/Methods/Results",
+      "scope": "Primary dissection evidence of varying glenohumeral ligament patterns and insertion relationships. No population frequency, source registration, clinical instruction or validation of this model inferred."
+    }
+  ],
+  "limitations": [
+    "25 source selections: five bones, three capsules, six articular-cartilage surfaces, one costal-cartilage context object, one glenoid labrum, two discs and seven ligament objects. This is partial shoulder-girdle coverage, not a complete accepted joint.",
+    "Nine transparent named-part overlays are withheld: superior/middle/inferior glenohumeral, transverse humeral, acromioclavicular, anterior/posterior sternoclavicular, conoid and trapezoid annotations. Continuous source capsules/coracoclavicular ligament remain intact; withheld names are not counted as independent bodies.",
+    "Source material names classify editorial source roles, not histological tissue type. In particular, articular cartilage, costal cartilage, labrum and discs are not treated as identical tissue. Microscopic layers, fibre organisation, measured thickness and fluid space are not resolved.",
+    "Anatomy and ligament patterns vary. This reconstruction is not a universal adult template, raw donor segmentation, calibrated cartilage measurement or mechanical model.",
+    "Complete source bone/first-rib extents remain available through Fit all. The midline manubrium is retained; source right-labelled interclavicular geometry is not mirrored into a complete bilateral band.",
+    "Original-source surfaces can have seams and sparse web-export detail. No source gaps are patched, no solid capsule cavity or watertightness is inferred from display meshes, and no cut/exploded pose is invented.",
+    "No cuff muscle/tendon/bursa geometry or dynamic joint motion is supplied by this bounded packet. Earlier source-specific muscle and nerve studies remain separately navigable.",
+    "Source contributors have not approved Human Atlas. Independent anatomy/illustration and actual browser/Mac/iPad acceptance remain open."
+  ]
+}

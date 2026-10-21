@@ -1,0 +1,742 @@
+[
+  {
+    "id": "joint-humerus",
+    "sourceName": "Humerus.r",
+    "sourceNode": 13,
+    "sourceMesh": 12,
+    "primitive": {
+      "attributes": {
+        "POSITION": 47,
+        "NORMAL": 48,
+        "TEXCOORD_0": 49
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 12,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 50,
+      "material": 1,
+      "mode": 4
+    },
+    "sourceMaterial": 1,
+    "sourceMaterialName": "humerus.001",
+    "compressedFile": "humerus.drc",
+    "sha256": "b7242c107bb84e44acb094aeb3701ada9213dfaed9ca069cf149869ef060a7f1"
+  },
+  {
+    "id": "joint-clavicle",
+    "sourceName": "Clavicle.r",
+    "sourceNode": 433,
+    "sourceMesh": 402,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1475,
+        "NORMAL": 1476,
+        "TEXCOORD_0": 1477
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 468,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1478,
+      "material": 78,
+      "mode": 4
+    },
+    "sourceMaterial": 78,
+    "sourceMaterialName": "clavicle.001",
+    "compressedFile": "clavicle.drc",
+    "sha256": "f0d28055bb623f68bc6d1495eeb8f79914bbf98dea3c75e2cb594575309ba6a4"
+  },
+  {
+    "id": "joint-scapula",
+    "sourceName": "Scapula.r",
+    "sourceNode": 434,
+    "sourceMesh": 403,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1479,
+        "NORMAL": 1480,
+        "TEXCOORD_0": 1481
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 470,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1482,
+      "material": 79,
+      "mode": 4
+    },
+    "sourceMaterial": 79,
+    "sourceMaterialName": "Scapula.001",
+    "compressedFile": "scapula.drc",
+    "sha256": "f34161e24322d2425ed634d81ed00999ea9bcf19e8dd829b39ebadb6bf1f3da5"
+  },
+  {
+    "id": "joint-manubrium",
+    "sourceName": "Manubrium of sternum",
+    "sourceNode": 504,
+    "sourceMesh": 465,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1714,
+        "NORMAL": 1715,
+        "TEXCOORD_0": 1716
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 535,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1717,
+      "material": 82,
+      "mode": 4
+    },
+    "sourceMaterial": 82,
+    "sourceMaterialName": "sternum.001",
+    "compressedFile": "manubrium.drc",
+    "sha256": "dc435a98fa5850ffa62f1a62a7e4e1a03b73cc881a57622e436f5266cbd7f810"
+  },
+  {
+    "id": "joint-first-rib",
+    "sourceName": "Rib (1st).r",
+    "sourceNode": 505,
+    "sourceMesh": 466,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1718,
+        "NORMAL": 1719,
+        "TEXCOORD_0": 1720
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 537,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1721,
+      "material": 83,
+      "mode": 4
+    },
+    "sourceMaterial": 83,
+    "sourceMaterialName": "1st_rib.001",
+    "compressedFile": "first-rib.drc",
+    "sha256": "65c0ff4f18b348e137b69977fe6d2ea7d9c3f35f2b08392126b60ce2ea12a99f"
+  },
+  {
+    "id": "joint-gh-capsule",
+    "sourceName": "Articular capsule of glenohumeral joint.r",
+    "sourceNode": 15,
+    "sourceMesh": 13,
+    "primitive": {
+      "attributes": {
+        "POSITION": 51,
+        "NORMAL": 52,
+        "TEXCOORD_0": 53
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 14,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 54,
+      "material": 2,
+      "mode": 4
+    },
+    "sourceMaterial": 2,
+    "sourceMaterialName": "glenhumjoint",
+    "compressedFile": "gh-capsule.drc",
+    "sha256": "92da86d686f9b1d7e8f3fd061da6b53ace54d9900e9253124a341e9ba3085a87"
+  },
+  {
+    "id": "joint-ac-capsule",
+    "sourceName": "Acromioclavicular capsule.r",
+    "sourceNode": 436,
+    "sourceMesh": 404,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1483,
+        "NORMAL": 1484,
+        "TEXCOORD_0": 1485
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 472,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1486,
+      "material": 4,
+      "mode": 4
+    },
+    "sourceMaterial": 4,
+    "sourceMaterialName": "Tendon only",
+    "compressedFile": "ac-capsule.drc",
+    "sha256": "e87d8b246ffbfab7866f1e251c985d35e29a25b17f057af38320eb7738df296d"
+  },
+  {
+    "id": "joint-sc-capsule",
+    "sourceName": "Sternoclavicular capsule.r",
+    "sourceNode": 447,
+    "sourceMesh": 415,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1525,
+        "NORMAL": 1526,
+        "TEXCOORD_0": 1527
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 483,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1528,
+      "material": 4,
+      "mode": 4
+    },
+    "sourceMaterial": 4,
+    "sourceMaterialName": "Tendon only",
+    "compressedFile": "sc-capsule.drc",
+    "sha256": "348a3fb8fc6985927da0a2559bda548c49e3056ec41ba129820495fd3c921132"
+  },
+  {
+    "id": "joint-humeral-cartilage",
+    "sourceName": "Art cart of humerus head​.r",
+    "sourceNode": 27,
+    "sourceMesh": 24,
+    "primitive": {
+      "attributes": {
+        "POSITION": 91,
+        "NORMAL": 92,
+        "TEXCOORD_0": 93
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 27,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 94,
+      "material": 7,
+      "mode": 4
+    },
+    "sourceMaterial": 7,
+    "sourceMaterialName": "artcartmat",
+    "compressedFile": "humeral-cartilage.drc",
+    "sha256": "f9145874322450d712796740442ee40c1a5f899068d6522a64f344f7c4f8b55f"
+  },
+  {
+    "id": "joint-glenoid-cartilage",
+    "sourceName": "Articular cartilage of glenohumeral joint on scapula.r",
+    "sourceNode": 453,
+    "sourceMesh": 420,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1543,
+        "NORMAL": 1544,
+        "TEXCOORD_0": 1545
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 488,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1546,
+      "material": 5,
+      "mode": 4
+    },
+    "sourceMaterial": 5,
+    "sourceMaterialName": "Articular cartilage",
+    "compressedFile": "glenoid-cartilage.drc",
+    "sha256": "39872cbc1c16bf27dff021590fc8c91af8f1148050ef7aa063ee72198f148e4b"
+  },
+  {
+    "id": "joint-ac-clavicular-cartilage",
+    "sourceName": "Articular cartilage of acromioclavicular joint on clavicle.r",
+    "sourceNode": 451,
+    "sourceMesh": 418,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1536,
+        "NORMAL": 1537,
+        "TEXCOORD_0": 1538
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 486,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1539,
+      "material": 5,
+      "mode": 4
+    },
+    "sourceMaterial": 5,
+    "sourceMaterialName": "Articular cartilage",
+    "compressedFile": "ac-clavicular-cartilage.drc",
+    "sha256": "775255022593560e5362a5ea51a30f98a501f3ac1b48f79537317c907323a7a1"
+  },
+  {
+    "id": "joint-ac-scapular-cartilage",
+    "sourceName": "Articular cartilage of acromioclavicular joint on scapula.r",
+    "sourceNode": 452,
+    "sourceMesh": 419,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1540,
+        "NORMAL": 1541
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 487,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1
+          }
+        }
+      },
+      "indices": 1542,
+      "material": 5,
+      "mode": 4
+    },
+    "sourceMaterial": 5,
+    "sourceMaterialName": "Articular cartilage",
+    "compressedFile": "ac-scapular-cartilage.drc",
+    "sha256": "8fe077cacfefd0f88d1f7a6955d55fd432d8461d594e22a8703504db35f25952"
+  },
+  {
+    "id": "joint-sc-clavicular-cartilage",
+    "sourceName": "Articular cartilage of sternoclavicular joint on clavicle.r",
+    "sourceNode": 454,
+    "sourceMesh": 421,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1547,
+        "NORMAL": 1548,
+        "TEXCOORD_0": 1549
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 489,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1550,
+      "material": 5,
+      "mode": 4
+    },
+    "sourceMaterial": 5,
+    "sourceMaterialName": "Articular cartilage",
+    "compressedFile": "sc-clavicular-cartilage.drc",
+    "sha256": "4dee20fd409e43ea39fed7d72824949f44643f8e013e4962071d9df0a6e8012a"
+  },
+  {
+    "id": "joint-sc-manubrial-cartilage",
+    "sourceName": "art cart of sternoclavicular joint on manubrium.r",
+    "sourceNode": 540,
+    "sourceMesh": 500,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1832,
+        "NORMAL": 1833
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 583,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1
+          }
+        }
+      },
+      "indices": 1834,
+      "material": 5,
+      "mode": 4
+    },
+    "sourceMaterial": 5,
+    "sourceMaterialName": "Articular cartilage",
+    "compressedFile": "sc-manubrial-cartilage.drc",
+    "sha256": "a17feba6592bf7a1575216dbeb354f672a972b8c593c14862136dd991c182f5a"
+  },
+  {
+    "id": "joint-first-costal-cartilage",
+    "sourceName": "Costal cart of 1st.rib.r",
+    "sourceNode": 543,
+    "sourceMesh": 503,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1842,
+        "NORMAL": 1843
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 586,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1
+          }
+        }
+      },
+      "indices": 1844,
+      "material": 5,
+      "mode": 4
+    },
+    "sourceMaterial": 5,
+    "sourceMaterialName": "Articular cartilage",
+    "compressedFile": "first-costal-cartilage.drc",
+    "sha256": "7f0bac096ce2d5a28bb2d78b4873bc2339be5db088b7657ec63b3e0278f5950c"
+  },
+  {
+    "id": "joint-glenoid-labrum",
+    "sourceName": "Glenoid labrum.r",
+    "sourceNode": 18,
+    "sourceMesh": 16,
+    "primitive": {
+      "attributes": {
+        "POSITION": 62,
+        "NORMAL": 63
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 19,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1
+          }
+        }
+      },
+      "indices": 64,
+      "material": 5,
+      "mode": 4
+    },
+    "sourceMaterial": 5,
+    "sourceMaterialName": "Articular cartilage",
+    "compressedFile": "glenoid-labrum.drc",
+    "sha256": "2e517b91b0f24e0d15c22641621180e871f1c1286df37f83a952d2fc54ca6f90"
+  },
+  {
+    "id": "joint-ac-disc",
+    "sourceName": "Acromioclavicular disc.r",
+    "sourceNode": 437,
+    "sourceMesh": 405,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1487,
+        "NORMAL": 1488
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 473,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1
+          }
+        }
+      },
+      "indices": 1489,
+      "material": 69,
+      "mode": 4
+    },
+    "sourceMaterial": 69,
+    "sourceMaterialName": "Disc",
+    "compressedFile": "ac-disc.drc",
+    "sha256": "071067a0856e1dbe0c5dd5e1903376d2f6030b68449875f06c618e31cc95966a"
+  },
+  {
+    "id": "joint-sc-disc",
+    "sourceName": "Articular disc of steroclavicular joint.r",
+    "sourceNode": 455,
+    "sourceMesh": 422,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1551,
+        "NORMAL": 1552,
+        "TEXCOORD_0": 1553
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 490,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1554,
+      "material": 69,
+      "mode": 4
+    },
+    "sourceMaterial": 69,
+    "sourceMaterialName": "Disc",
+    "compressedFile": "sc-disc.drc",
+    "sha256": "40eb454b7740d4f9a08c4a0b975899f7584696967e9c31c5f28fa28510a1e326"
+  },
+  {
+    "id": "joint-coracohumeral",
+    "sourceName": "Coracohumeral ligament.r",
+    "sourceNode": 17,
+    "sourceMesh": 15,
+    "primitive": {
+      "attributes": {
+        "POSITION": 58,
+        "NORMAL": 59,
+        "TEXCOORD_0": 60
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 18,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 61,
+      "material": 4,
+      "mode": 4
+    },
+    "sourceMaterial": 4,
+    "sourceMaterialName": "Tendon only",
+    "compressedFile": "coracohumeral.drc",
+    "sha256": "624a883a21df31e005378684497d6a24088fcd8c4014caa30c95fd0ab6178cd8"
+  },
+  {
+    "id": "joint-coracoacromial",
+    "sourceName": "Coraco-acromial ligament.r",
+    "sourceNode": 441,
+    "sourceMesh": 409,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1501,
+        "NORMAL": 1502,
+        "TEXCOORD_0": 1503
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 477,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1504,
+      "material": 4,
+      "mode": 4
+    },
+    "sourceMaterial": 4,
+    "sourceMaterialName": "Tendon only",
+    "compressedFile": "coracoacromial.drc",
+    "sha256": "798cae57fc455c46a4298b92606a51d1c786fc1fdef1afb69a9788aa10453994"
+  },
+  {
+    "id": "joint-coracoclavicular",
+    "sourceName": "Coracoclavicular ligament.r",
+    "sourceNode": 442,
+    "sourceMesh": 410,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1505,
+        "NORMAL": 1506,
+        "TEXCOORD_0": 1507
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 478,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1508,
+      "material": 4,
+      "mode": 4
+    },
+    "sourceMaterial": 4,
+    "sourceMaterialName": "Tendon only",
+    "compressedFile": "coracoclavicular.drc",
+    "sha256": "0c847a7a53a13630c6eb4e9cd63fa2078ee5df37f8d99158f962fbad6047a9d0"
+  },
+  {
+    "id": "joint-costoclavicular",
+    "sourceName": "Costoclavicular ligament.r",
+    "sourceNode": 443,
+    "sourceMesh": 411,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1509,
+        "NORMAL": 1510,
+        "TEXCOORD_0": 1511
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 479,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1512,
+      "material": 4,
+      "mode": 4
+    },
+    "sourceMaterial": 4,
+    "sourceMaterialName": "Tendon only",
+    "compressedFile": "costoclavicular.drc",
+    "sha256": "589390fc5442bfece2cb4b0d757e8b2a897c93fe9a6d10e92df14ca2bd9c88c5"
+  },
+  {
+    "id": "joint-interclavicular",
+    "sourceName": "Interclavicular ligament.r",
+    "sourceNode": 445,
+    "sourceMesh": 413,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1517,
+        "NORMAL": 1518,
+        "TEXCOORD_0": 1519
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 481,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1520,
+      "material": 4,
+      "mode": 4
+    },
+    "sourceMaterial": 4,
+    "sourceMaterialName": "Tendon only",
+    "compressedFile": "interclavicular.drc",
+    "sha256": "c478703b20efd0d206403ca18e123048f1239f624a5d53c0148a4c7b08d6c47c"
+  },
+  {
+    "id": "joint-superior-transverse-scapular",
+    "sourceName": "Superior transverse scapular ligament.r",
+    "sourceNode": 448,
+    "sourceMesh": 416,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1529,
+        "NORMAL": 1530,
+        "TEXCOORD_0": 1531
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 484,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1532,
+      "material": 4,
+      "mode": 4
+    },
+    "sourceMaterial": 4,
+    "sourceMaterialName": "Tendon only",
+    "compressedFile": "superior-transverse-scapular.drc",
+    "sha256": "d1fb8dfb07747d6458cac94a96953b8e8e27bea606d23660e88f6d33a4d74701"
+  },
+  {
+    "id": "joint-inferior-transverse-scapular",
+    "sourceName": "Inferior transverse scapular ligament.r",
+    "sourceNode": 444,
+    "sourceMesh": 412,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1513,
+        "NORMAL": 1514,
+        "TEXCOORD_0": 1515
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 480,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1516,
+      "material": 4,
+      "mode": 4
+    },
+    "sourceMaterial": 4,
+    "sourceMaterialName": "Tendon only",
+    "compressedFile": "inferior-transverse-scapular.drc",
+    "sha256": "9e3c7f2dff8e5aa8f269f58bbfa5297051f90fca4a7dc665160158347eb40fbb"
+  }
+]

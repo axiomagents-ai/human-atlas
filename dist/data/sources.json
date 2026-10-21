@@ -406,5 +406,38 @@
     "section": "Upper/lower-limb source downloads, unilateral objects and CC BY-SA 4.0",
     "use": "Original right-sided source geometry is retained; texture maps and GPL viewer code are omitted. Model derivatives carry CC BY-SA 4.0.",
     "accessed": "2026-10-21"
+  },
+  {
+    "id": "open3d-joints-item",
+    "title": "Open3DModel · Shoulder and pectoral-girdle joints",
+    "url": "https://anatomytool.org/content/open3dmodel-shoulder-and-pectoral-girdle-joints-ligament-parts-hidden-english-labels",
+    "section": "Version July 2025 · ligament parts initially hidden; source-specific contributors",
+    "use": "Source identity and attribution. The provider distinguishes continuous tissue objects from transparent named-part overlays. Source credit is not Human Atlas approval.",
+    "accessed": "2026-10-21",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "uams-upper-joints",
+    "title": "UAMS · Joints and Ligaments of the Upper Limb",
+    "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/joint-tables/joints-and-ligaments-of-the-upper-limb/",
+    "section": "Human Structure Module · shoulder, sternoclavicular and named girdle-support rows",
+    "use": "Factual cross-check for short original joint/support notes and capsular/continuous-part distinctions. No table, art or passages reproduced.",
+    "accessed": "2026-10-21"
+  },
+  {
+    "id": "openstax-shoulder",
+    "title": "OpenStax · Shoulder-joint anatomy",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints",
+    "section": "Anatomy and Physiology 2e §9.6 · Shoulder Joint; Figure 9.17",
+    "use": "Articular surface, labrum and capsule context. No textbook illustration or prose reproduced.",
+    "accessed": "2026-10-21"
+  },
+  {
+    "id": "gh-ligament-patterns-2026",
+    "title": "González-Arnay et al. · Glenohumeral ligament patterning",
+    "url": "https://doi.org/10.3390/jfmk11020209",
+    "section": "Journal of Functional Morphology and Kinesiology · 26 May 2026 · Abstract, Methods and Results",
+    "use": "Primary cadaveric evidence for variable anterior ligament patterns and insertions. No frequency, source registration, clinical guidance or validation of this model is inferred.",
+    "accessed": "2026-10-21"
   }
 ]
