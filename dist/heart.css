@@ -19,3 +19,7 @@
 .heart-study .u-diagram{min-height:0}
 @media(min-width:1500px){.heart-study .u-canvas-wrap{height:590px}#h-list{max-height:590px}}
 @media(max-width:650px){.heart-study .u-canvas-wrap{height:430px}#h-list{max-height:350px}#h-list .structure-item{font-size:12px;min-height:44px}.heart-study .u-stages a{padding:12px 9px;font-size:10px}}
+
+#h-map svg{stroke:none}
+
+.heart-study .topbar nav a,.lungs-study .topbar nav a{display:flex;align-items:center;text-decoration:none;padding:0 3px}.heart-study .u-stages a,.lungs-study .u-stages a{text-decoration:none}

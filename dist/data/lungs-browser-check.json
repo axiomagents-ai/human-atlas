@@ -1,0 +1,48 @@
+{
+  "status": "passed_with_3d_context_limit",
+  "release": "0.15.0",
+  "asOf": "2026-10-21",
+  "environment": "Cloud Chrome, supported managed Sites local preview at terminal.local:4173",
+  "scope": "DOM, SVG pointer/keyboard interaction, text, controls, local bookmarks/clipboard and 3D-unavailable fallback. One current desktop viewport.",
+  "schematicPointerTargets": 11,
+  "schematicPointerTargetsPassed": 11,
+  "targets": [
+    "lu-s-airspace",
+    "lu-s-type1",
+    "lu-s-basement",
+    "lu-s-endothelium",
+    "lu-s-blood",
+    "lu-s-type2",
+    "lu-s-surfactant",
+    "lu-s-macrophage",
+    "lu-s-ventilation",
+    "lu-s-diffusion",
+    "lu-s-perfusion"
+  ],
+  "keyboardSelection": "Enter on diffusion selects the matching concept and explanation",
+  "explanationDepth": "More detail exposes the selected concept detail",
+  "qualifiedReferenceSwitch": "Male84 source conflict is shown; switch to female clears selection",
+  "unambiguousReferenceSwitch": "Female left main bronchus transfers to source male53 with matching identity",
+  "lobeScope": "Male left-upper source scope gives five segment surfaces, one hilar patch and no assigned airway/cartilage objects",
+  "bookmarks": "Save view persists across reload; explicit empty hidden field and stage/part/scope restored",
+  "clipboard": "Copy link produced the canonical current local-preview URL",
+  "sharedHeartMapPointerTargets": 14,
+  "sharedHeartMapTargetsPassed": 14,
+  "svgStyle": "Inherited text strokes removed in lung and heart maps; header/link presentation corrected",
+  "correctionsFromInspection": [
+    "Adjusted four thin/compound diagram hit areas so all 11 pointer selections reach their intended concepts without intercepting adjacent barrier layers.",
+    "Removed inherited SVG stroke from diagram text.",
+    "Restored the respiratory research-banner class and centered/unlined header and stage links."
+  ],
+  "browserTested": true,
+  "webglAvailable": false,
+  "browser3DTested": false,
+  "browserAcceptance": false,
+  "medicalApproval": false,
+  "deviceAccepted": false,
+  "limitations": [
+    "The cloud browser cannot start WebGL. Anatomy focus/isolate controls are disabled in fallback; names, source caveats, diagram and navigation remain accessible.",
+    "No actual 3D browser rendering, model-load performance, Safari/Mac/iPad, screen-reader, learner or independent scientific acceptance.",
+    "This report is scoped inspection evidence, not a repeatable automated browser-runner or a production acceptance claim."
+  ]
+}

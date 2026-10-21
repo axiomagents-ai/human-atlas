@@ -1,5 +1,28 @@
 # Change log
 
+## 0.15.0 — 21 October 2026
+
+- Added separate HRA respiratory references: 63 female / 65 male retained source
+  selections, preserving all 337,302 selected positions/normals and 659,443 ordered
+  triangles. Source lobe/side scopes, airway/cartilage/hilar controls, focus,
+  isolation, hidden/restored links and local bookmarks keep original placement.
+- Withheld four whole hilar aggregates while retaining five regional patches per
+  reference and all original files. Male aggregates are exact regional unions;
+  female aggregates are explicitly not byte-exact. Source label conflicts,
+  placeholders and unspecified branch identity remain qualified, with no repaired
+  ontology assignment. All 17 earlier runtime GLBs remain unchanged.
+- Added an original 11-target alveolar-interface schematic with distinct
+  ventilation, diffusion and perfusion. Type I/type II cells, surfactant, barrier
+  interfaces, blood and airspace macrophage remain concepts without measured or
+  registered microscopic geometry. No copyrighted source figures are copied.
+- Expanded learning to six tours/29 steps, 20 draft questions and 943 local
+  correction contexts. G25 and every earlier gate stay open; no medical approval.
+- Source/CPU checks pass 66,712 routes, 16,384 mesh-visibility cases, 256 triangle
+  picks and 640 framing cases. Chrome text/SVG/fallback checks caught and fixed
+  diagram hit areas, SVG text outlines and header/link presentation in the lung
+  and related heart pages. Cloud WebGL cannot start; 3D, actual Mac/iPad and
+  independent acceptance remain open.
+
 ## 0.14.0 — 21 October 2026
 
 - Added separate female/male HRA heart references, 14 source selections each.

@@ -1,0 +1,3 @@
+// Offline raster inspection of the original SVG. No browser acceptance.
+import {createRequire} from 'node:module';import fs from 'node:fs';import path from 'node:path';import {alveolarMap} from '../dist/lungs-map.js';
+const require=createRequire(import.meta.url),sharp=require(path.join(process.env.CODEX_PRIMARY_RUNTIME_NODE_MODULES,'sharp')),dir=path.resolve('tmp/lungs-audit');fs.mkdirSync(dir,{recursive:true});const svg=alveolarMap();fs.writeFileSync(path.join(dir,'alveolar.svg'),svg);await sharp(Buffer.from(svg)).resize({width:1000}).png().toFile(path.join(dir,'alveolar.png'));console.log(path.join(dir,'alveolar.png'));

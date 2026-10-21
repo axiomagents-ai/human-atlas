@@ -1,5 +1,5 @@
 {
-  "version": "0.14.0",
+  "version": "0.15.0",
   "modules": [
     {
       "id": "body",
@@ -4612,6 +4612,847 @@
       ]
     },
     {
+      "id": "lungs",
+      "title": "Lungs & alveolar interface",
+      "href": "lungs.html",
+      "targets": [
+        {
+          "id": "lu-female-5",
+          "name": "Left Upper hilar patch",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-5",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-6",
+          "name": "Superior lingular bronchopulmonary segment",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-6",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-7",
+          "name": "Left Anterior Bronchopulmonary Segment",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-7",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-8",
+          "name": "Left apical bronchopulmonary segment",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-8",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-9",
+          "name": "Left posterior bronchopulmonary segment",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-9",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-10",
+          "name": "Inferior lingular bronchopulmonary segment",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-10",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-12",
+          "name": "Left superior bronchopulmonary segment",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-12",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-13",
+          "name": "Left posterior basal bronchopulmonary segment",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-13",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-14",
+          "name": "Left anterior basal bronchopulmonary segment",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-14",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-15",
+          "name": "Left Lateral Basal Bronchopulmonary Segment",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-15",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-16",
+          "name": "Left Medial Basal Bronchopulmonary Segment",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-16",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-17",
+          "name": "Left Lower hilar patch",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-17",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-21",
+          "name": "Right Medial Basal Bronchopulmonary Segment",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-21",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-22",
+          "name": "Right Posterior Basal Bronchopulmonary Segment",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-22",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-23",
+          "name": "Right anterior basal bronchopulmonary segment",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-23",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-24",
+          "name": "Right Lateral Basal Bronchopulmonary Segment",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-24",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-25",
+          "name": "Right Superior Bronchopulmonary Segment",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-25",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-26",
+          "name": "Right Lower hilar patch",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-26",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-28",
+          "name": "Right Medial Bronchopulmonary Segment",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-28",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-29",
+          "name": "Right Lateral Bronchopulmonary Segment",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-29",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-30",
+          "name": "Right Middle hilar patch",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-30",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-32",
+          "name": "Right Anterior Bronchopulmonary Segment",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-32",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-33",
+          "name": "Right Apical Bronchopulmonary Segment",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-33",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-34",
+          "name": "Right Posterior Bronchopulmonary Segment",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-34",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-35",
+          "name": "Right Upper hilar patch",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-35",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-39",
+          "name": "Left corniculate cartilage",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-39",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-40",
+          "name": "Right corniculate cartilage",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-40",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-42",
+          "name": "Right arytenoid cartilage",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-42",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-43",
+          "name": "Left arytenoid cartilage",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-43",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-44",
+          "name": "Carina of trachea",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-44",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-45",
+          "name": "Thyroid cartilage",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-45",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-46",
+          "name": "Tracheal cartilage",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-46",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-47",
+          "name": "Cricoid cartilage",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-47",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-48",
+          "name": "Epiglottic cartilage",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-48",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-51",
+          "name": "Left Main Bronchus",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-51",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-53",
+          "name": "Lobar bronchus of left lung upper lobe",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-53",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-54",
+          "name": "Lobar bronchus of left lung lower lobe",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-54",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-56",
+          "name": "Left anterior basal segmental bronchus",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-56",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-57",
+          "name": "Superior lingular bronchus",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-57",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-58",
+          "name": "Left apical segmental bronchus",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-58",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-59",
+          "name": "Left posterior basal segmental bronchus",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-59",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-60",
+          "name": "Left medial basal segmental bronchus",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-60",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-61",
+          "name": "Left superior segmental bronchus",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-61",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-62",
+          "name": "Left anterior segmental bronchus",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-62",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-63",
+          "name": "Left posterior segmental bronchus",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-63",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-64",
+          "name": "Left lateral basal segmental bronchus",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-64",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-65",
+          "name": "Inferior lingular bronchus",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-65",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-67",
+          "name": "Right Main Bronchus",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-67",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-69",
+          "name": "Middle lobar bronchus",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-69",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-70",
+          "name": "Right superior lobar bronchus",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-70",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-71",
+          "name": "Right inferior lobar bronchus",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-71",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-73",
+          "name": "Right anterior basal segmental bronchus",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-73",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-74",
+          "name": "Right medial basal segmental bronchus",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-74",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-75",
+          "name": "Right apical segmental bronchus",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-75",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-76",
+          "name": "Right posterior basal segmental bronchus",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-76",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-77",
+          "name": "Medial segmental bronchus",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-77",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-78",
+          "name": "Lateral segmental bronchus",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-78",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-79",
+          "name": "Right anterior segmental bronchus",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-79",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-80",
+          "name": "Right lateral basal segmental bronchus",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-80",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-81",
+          "name": "Right superior segmental bronchus",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-81",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-82",
+          "name": "Right posterior segmental bronchus",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-82",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-83",
+          "name": "Cartilage of bronchus",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-83",
+          "reference": "female"
+        },
+        {
+          "id": "lu-female-84",
+          "name": "Trachea",
+          "href": "lungs.html#stage=anatomy&reference=female&structure=lu-female-84",
+          "reference": "female"
+        },
+        {
+          "id": "lu-male-5",
+          "name": "Left Upper hilar patch",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-5",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-6",
+          "name": "Superior lingular bronchopulmonary segment",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-6",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-7",
+          "name": "Left posterior bronchopulmonary segment",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-7",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-8",
+          "name": "Left Anterior Bronchopulmonary Segment",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-8",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-9",
+          "name": "Left apical bronchopulmonary segment",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-9",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-10",
+          "name": "Inferior lingular bronchopulmonary segment",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-10",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-12",
+          "name": "Left Lower hilar patch",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-12",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-13",
+          "name": "Left anterior basal bronchopulmonary segment",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-13",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-14",
+          "name": "Left Lateral Basal Bronchopulmonary Segment",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-14",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-15",
+          "name": "Left Medial Basal Bronchopulmonary Segment",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-15",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-16",
+          "name": "Source segment surface · unresolved identity",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-16",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-17",
+          "name": "Left superior bronchopulmonary segment",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-17",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-21",
+          "name": "Right Lateral Bronchopulmonary Segment",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-21",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-22",
+          "name": "Right Medial Bronchopulmonary Segment",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-22",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-23",
+          "name": "Right Middle hilar patch",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-23",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-25",
+          "name": "Right Lower hilar patch",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-25",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-26",
+          "name": "Right anterior basal bronchopulmonary segment",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-26",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-27",
+          "name": "Right Lateral Basal Bronchopulmonary Segment",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-27",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-28",
+          "name": "Right Medial Basal Bronchopulmonary Segment",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-28",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-29",
+          "name": "Right Posterior Basal Bronchopulmonary Segment",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-29",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-30",
+          "name": "Right Superior Bronchopulmonary Segment",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-30",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-32",
+          "name": "Right Apical Bronchopulmonary Segment",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-32",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-33",
+          "name": "Right Posterior Bronchopulmonary Segment",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-33",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-34",
+          "name": "Right Anterior Bronchopulmonary Segment",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-34",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-35",
+          "name": "Right Upper hilar patch",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-35",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-37",
+          "name": "Trachea · source name only",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-37",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-39",
+          "name": "Cartilage of bronchus",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-39",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-40",
+          "name": "Carina of trachea",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-40",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-41",
+          "name": "Cricoid cartilage",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-41",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-42",
+          "name": "Epiglottic cartilage",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-42",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-43",
+          "name": "Thyroid cartilage",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-43",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-45",
+          "name": "Left arytenoid cartilage",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-45",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-46",
+          "name": "Right arytenoid cartilage",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-46",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-48",
+          "name": "Left corniculate cartilage",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-48",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-49",
+          "name": "Right corniculate cartilage",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-49",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-50",
+          "name": "Tracheal cartilage",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-50",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-53",
+          "name": "Left Main Bronchus",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-53",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-55",
+          "name": "Lobar bronchus of left lung upper lobe",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-55",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-56",
+          "name": "Lobar bronchus of left lung lower lobe",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-56",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-58",
+          "name": "Left superior segmental bronchus",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-58",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-59",
+          "name": "Left posterior basal segmental bronchus",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-59",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-60",
+          "name": "Left medial basal segmental bronchus",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-60",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-61",
+          "name": "Left apical segmental bronchus",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-61",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-62",
+          "name": "Left anterior segmental bronchus",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-62",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-63",
+          "name": "Left lingular bronchus · source name only",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-63",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-64",
+          "name": "Superior lingular bronchus",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-64",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-65",
+          "name": "Inferior lingular bronchus",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-65",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-66",
+          "name": "Left lateral basal segmental bronchus",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-66",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-67",
+          "name": "Left anterior basal segmental bronchus",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-67",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-69",
+          "name": "Right Main Bronchus",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-69",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-71",
+          "name": "Interlobar bronchus",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-71",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-72",
+          "name": "Middle lobar bronchus",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-72",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-73",
+          "name": "Right superior lobar bronchus",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-73",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-75",
+          "name": "Right anterior segmental bronchus",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-75",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-76",
+          "name": "Right lateral basal segmental bronchus",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-76",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-77",
+          "name": "Lateral segmental bronchus",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-77",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-78",
+          "name": "Right inferior lobar bronchus",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-78",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-79",
+          "name": "Right medial basal segmental bronchus",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-79",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-80",
+          "name": "Medial segmental bronchus",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-80",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-81",
+          "name": "Right posterior basal segmental bronchus",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-81",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-82",
+          "name": "Right posterior segmental bronchus",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-82",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-83",
+          "name": "Right superior segmental bronchus",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-83",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-84",
+          "name": "Source airway · apical-name conflict",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-84",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-85",
+          "name": "Source airway · anterior-basal-name conflict",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-85",
+          "reference": "male"
+        },
+        {
+          "id": "lu-male-86",
+          "name": "Bronchus · unspecified source object",
+          "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-86",
+          "reference": "male"
+        },
+        {
+          "id": "lu-s-airspace",
+          "name": "Alveolar airspace",
+          "href": "lungs.html#stage=exchange&part=lu-s-airspace",
+          "reference": null
+        },
+        {
+          "id": "lu-s-type1",
+          "name": "Type I alveolar epithelium",
+          "href": "lungs.html#stage=exchange&part=lu-s-type1",
+          "reference": null
+        },
+        {
+          "id": "lu-s-type2",
+          "name": "Type II alveolar cell",
+          "href": "lungs.html#stage=exchange&part=lu-s-type2",
+          "reference": null
+        },
+        {
+          "id": "lu-s-surfactant",
+          "name": "Surfactant film",
+          "href": "lungs.html#stage=exchange&part=lu-s-surfactant",
+          "reference": null
+        },
+        {
+          "id": "lu-s-basement",
+          "name": "Basement-membrane region",
+          "href": "lungs.html#stage=exchange&part=lu-s-basement",
+          "reference": null
+        },
+        {
+          "id": "lu-s-endothelium",
+          "name": "Capillary endothelium",
+          "href": "lungs.html#stage=exchange&part=lu-s-endothelium",
+          "reference": null
+        },
+        {
+          "id": "lu-s-blood",
+          "name": "Capillary blood",
+          "href": "lungs.html#stage=exchange&part=lu-s-blood",
+          "reference": null
+        },
+        {
+          "id": "lu-s-macrophage",
+          "name": "Alveolar macrophage",
+          "href": "lungs.html#stage=exchange&part=lu-s-macrophage",
+          "reference": null
+        },
+        {
+          "id": "lu-s-ventilation",
+          "name": "Ventilation · air movement",
+          "href": "lungs.html#stage=exchange&part=lu-s-ventilation",
+          "reference": null
+        },
+        {
+          "id": "lu-s-diffusion",
+          "name": "Diffusion · gas transfer",
+          "href": "lungs.html#stage=exchange&part=lu-s-diffusion",
+          "reference": null
+        },
+        {
+          "id": "lu-s-perfusion",
+          "name": "Perfusion · blood movement",
+          "href": "lungs.html#stage=exchange&part=lu-s-perfusion",
+          "reference": null
+        }
+      ]
+    },
+    {
       "id": "proteasome",
       "title": "Human 20S proteasome",
       "href": "molecular.html#entry=proteasome",
@@ -4884,6 +5725,30 @@
           "id": "heart-papillary",
           "name": "How should the five papillary selections in one heart reference be counted?",
           "href": "learn.html#mode=practice&question=heart-papillary",
+          "reference": null
+        },
+        {
+          "id": "lung-type2",
+          "name": "Which illustrated cell produces pulmonary surfactant?",
+          "href": "learn.html#mode=practice&question=lung-type2",
+          "reference": null
+        },
+        {
+          "id": "lung-diffusion",
+          "name": "Which process transfers oxygen across the air–blood interface?",
+          "href": "learn.html#mode=practice&question=lung-diffusion",
+          "reference": null
+        },
+        {
+          "id": "lung-macrophage",
+          "name": "Where does the macrophage belong in this concept view?",
+          "href": "learn.html#mode=practice&question=lung-macrophage",
+          "reference": null
+        },
+        {
+          "id": "lung-source",
+          "name": "What does selecting a source lobe scope do?",
+          "href": "learn.html#mode=practice&question=lung-source",
           "reference": null
         }
       ]

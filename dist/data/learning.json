@@ -1,5 +1,5 @@
 {
-  "version": "0.14.0",
+  "version": "0.15.0",
   "reviewStatus": "draft",
   "medicalApproval": false,
   "browserTested": false,
@@ -183,6 +183,43 @@
           "href": "heart.html#structure=ht-male-papillary-anterolateral&level=detail"
         }
       ]
+    },
+    {
+      "id": "lung-depth",
+      "title": "Lung branches \u2192 alveolar interface",
+      "intro": "Keep source lobe groups, airway surfaces and three gas-exchange concepts distinct.",
+      "steps": [
+        {
+          "id": "lobes",
+          "title": "Begin with source lobe groups",
+          "task": "Choose left/right or one lobe group. The scopes follow source hierarchy and do not add overlapping whole-lobe meshes.",
+          "href": "lungs.html#reference=female&view=lobes"
+        },
+        {
+          "id": "airways",
+          "title": "Reveal the supplied airways",
+          "task": "Hide source segment surfaces and select a main bronchus. Distal bronchioles and alveoli are not reconstructed.",
+          "href": "lungs.html#reference=female&view=airways&structure=lu-female-51"
+        },
+        {
+          "id": "identity",
+          "title": "Read a source identity conflict",
+          "task": "Compare the male apical node name with its superior-bronchus label. Reference switching must clear this ambiguous selection.",
+          "href": "lungs.html#structure=lu-male-84&level=detail"
+        },
+        {
+          "id": "interface",
+          "title": "Distinguish the two epithelial cell roles",
+          "task": "Select type I epithelium, type II cell and surfactant. This is a schematic, not registered human microscopy.",
+          "href": "lungs.html#stage=exchange&part=lu-s-type2&level=detail"
+        },
+        {
+          "id": "processes",
+          "title": "Separate air, gas and blood movement",
+          "task": "Compare ventilation, diffusion and perfusion arrows. No rate, pressure or measured ventilation\u2013perfusion ratio is supplied.",
+          "href": "lungs.html#stage=exchange&part=lu-s-diffusion&level=detail"
+        }
+      ]
     }
   ],
   "questions": [
@@ -216,7 +253,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.14.0"
+      "contentVersion": "0.15.0"
     },
     {
       "id": "collecting",
@@ -248,7 +285,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.14.0"
+      "contentVersion": "0.15.0"
     },
     {
       "id": "blood-out",
@@ -280,7 +317,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.14.0"
+      "contentVersion": "0.15.0"
     },
     {
       "id": "reabsorption",
@@ -313,7 +350,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.14.0"
+      "contentVersion": "0.15.0"
     },
     {
       "id": "barrier",
@@ -345,7 +382,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.14.0"
+      "contentVersion": "0.15.0"
     },
     {
       "id": "micrograph",
@@ -377,7 +414,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.14.0"
+      "contentVersion": "0.15.0"
     },
     {
       "id": "core",
@@ -410,7 +447,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.14.0"
+      "contentVersion": "0.15.0"
     },
     {
       "id": "hela",
@@ -442,7 +479,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.14.0"
+      "contentVersion": "0.15.0"
     },
     {
       "id": "knob",
@@ -474,7 +511,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.14.0"
+      "contentVersion": "0.15.0"
     },
     {
       "id": "motif",
@@ -507,7 +544,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.14.0"
+      "contentVersion": "0.15.0"
     },
     {
       "id": "reveal",
@@ -539,7 +576,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.14.0"
+      "contentVersion": "0.15.0"
     },
     {
       "id": "registration",
@@ -572,7 +609,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.14.0"
+      "contentVersion": "0.15.0"
     },
     {
       "id": "heart-tricuspid",
@@ -605,7 +642,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.14.0"
+      "contentVersion": "0.15.0"
     },
     {
       "id": "heart-artery",
@@ -637,7 +674,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.14.0"
+      "contentVersion": "0.15.0"
     },
     {
       "id": "heart-surface",
@@ -669,7 +706,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.14.0"
+      "contentVersion": "0.15.0"
     },
     {
       "id": "heart-papillary",
@@ -702,7 +739,137 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.14.0"
+      "contentVersion": "0.15.0"
+    },
+    {
+      "id": "lung-type2",
+      "prompt": "Which illustrated cell produces pulmonary surfactant?",
+      "options": [
+        {
+          "id": "0",
+          "text": "A type II alveolar cell"
+        },
+        {
+          "id": "1",
+          "text": "A red blood cell"
+        },
+        {
+          "id": "2",
+          "text": "An alveolar macrophage"
+        },
+        {
+          "id": "3",
+          "text": "A bronchial cartilage cell"
+        }
+      ],
+      "answer": "0",
+      "explanation": "Type II alveolar cells produce and release surfactant. One schematic symbol is not a complete population atlas or a measured HRA cell.",
+      "sources": [
+        "mesh-lamellar",
+        "travaglini-lung-atlas"
+      ],
+      "href": "lungs.html#stage=exchange&part=lu-s-type2",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.15.0"
+    },
+    {
+      "id": "lung-diffusion",
+      "prompt": "Which process transfers oxygen across the air\u2013blood interface?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Bulk blood movement along the capillary"
+        },
+        {
+          "id": "1",
+          "text": "Ventilation through the main bronchus"
+        },
+        {
+          "id": "2",
+          "text": "Diffusion from alveolar air toward blood"
+        },
+        {
+          "id": "3",
+          "text": "A source lobe group changing shape"
+        }
+      ],
+      "answer": "2",
+      "explanation": "Diffusion describes gas transfer across the interface. Ventilation moves air into/out of respiratory spaces; perfusion moves blood through capillaries.",
+      "sources": [
+        "nhlbi-gas-exchange",
+        "mesh-air-blood"
+      ],
+      "href": "lungs.html#stage=exchange&part=lu-s-diffusion&level=detail",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.15.0"
+    },
+    {
+      "id": "lung-macrophage",
+      "prompt": "Where does the macrophage belong in this concept view?",
+      "options": [
+        {
+          "id": "0",
+          "text": "As an additional continuous barrier wall"
+        },
+        {
+          "id": "1",
+          "text": "As airspace immune context"
+        },
+        {
+          "id": "2",
+          "text": "As the capillary endothelial lining"
+        },
+        {
+          "id": "3",
+          "text": "As a source bronchial cartilage mesh"
+        }
+      ],
+      "answer": "1",
+      "explanation": "An alveolar macrophage is immune context in the airspace, not another continuous epithelial, extracellular or endothelial barrier layer.",
+      "sources": [
+        "mesh-alveolar-macrophage"
+      ],
+      "href": "lungs.html#stage=exchange&part=lu-s-macrophage",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.15.0"
+    },
+    {
+      "id": "lung-source",
+      "prompt": "What does selecting a source lobe scope do?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Creates an additional lobe surface over all child meshes"
+        },
+        {
+          "id": "1",
+          "text": "Infers exact airway-to-segment connections"
+        },
+        {
+          "id": "2",
+          "text": "Measures regional ventilation"
+        },
+        {
+          "id": "3",
+          "text": "Shows objects assigned by the source hierarchy"
+        }
+      ],
+      "answer": "3",
+      "explanation": "The five lobe groups are source hierarchy scopes. No overlapping lobe mesh is created, and airway assignment or ventilation is not inferred from proximity.",
+      "sources": [
+        "hra-lungs-female"
+      ],
+      "href": "lungs.html#region=left-upper&view=lobes",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.15.0"
     }
   ],
   "sources": [
@@ -843,6 +1010,55 @@
       "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/classes?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma7264",
       "section": "FMA:7264 parent-level term and head-level parts",
       "use": "Source terminology scope: a muscle and one of its heads are not two independent whole muscles. Does not validate geometry placement.",
+      "accessed": "2026-10-21"
+    },
+    {
+      "id": "mesh-lamellar",
+      "title": "NLM MeSH \u00b7 Lamellar Bodies",
+      "url": "https://www.ncbi.nlm.nih.gov/mesh/2101086",
+      "section": "Type II pneumocyte surfactant-secretion context",
+      "use": "Original type II cell/surfactant explanation, without molecular or vesicle reconstruction.",
+      "accessed": "2026-10-21"
+    },
+    {
+      "id": "travaglini-lung-atlas",
+      "title": "Travaglini et al. \u00b7 A molecular cell atlas of the human lung",
+      "url": "https://doi.org/10.1038/s41586-020-2922-4",
+      "section": "Nature 587:619\u2013625 (2020) \u00b7 human AT1/AT2 and resident macrophages",
+      "use": "Primary human cell context, link-only. One schematic AT2 symbol is not a complete cell atlas or a registered HRA cell. No manuscript figure/prose copied.",
+      "accessed": "2026-10-21"
+    },
+    {
+      "id": "nhlbi-gas-exchange",
+      "title": "NHLBI \u00b7 What Breathing Does for the Body",
+      "url": "https://www.nhlbi.nih.gov/health/lungs/breathing-benefits",
+      "section": "Breathing in/out and gas exchange \u00b7 updated 27 June 2025",
+      "use": "Air movement, gas-transfer directions and pulmonary blood return as separate concepts. No copyrighted NHLBI/Nucleus artwork or video copied.",
+      "accessed": "2026-10-21"
+    },
+    {
+      "id": "mesh-air-blood",
+      "title": "NLM MeSH \u00b7 Blood\u2013Air Barrier",
+      "url": "https://www.ncbi.nlm.nih.gov/mesh/68015824",
+      "section": "D015824 \u00b7 epithelial, basement-membrane and endothelial interface",
+      "use": "Supports original simplified barrier organisation; no measured thickness or universal fused-membrane detail is claimed.",
+      "accessed": "2026-10-21"
+    },
+    {
+      "id": "mesh-alveolar-macrophage",
+      "title": "NLM MeSH \u00b7 Alveolar Macrophages",
+      "url": "https://www.ncbi.nlm.nih.gov/mesh/68016676",
+      "section": "D016676 \u00b7 pulmonary airspace phagocytes",
+      "use": "Macrophage as immune context, not an extra layer of the air\u2013blood barrier.",
+      "accessed": "2026-10-21"
+    },
+    {
+      "id": "hra-lungs-female",
+      "title": "HRA \u00b7 Female lung v1.2",
+      "url": "https://doi.org/10.48539/HBM733.JCZJ.647",
+      "section": "6 May 2022 \u00b7 pinned v1.3 release container",
+      "use": "Original source geometry/labels. CC BY 4.0. Selected derivatives keep source identity; upstream review is separate from Human Atlas approval.",
+      "license": "CC BY 4.0",
       "accessed": "2026-10-21"
     }
   ]

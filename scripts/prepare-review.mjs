@@ -1,4 +1,4 @@
-import fs from 'node:fs';import {layers,rodParts} from '../dist/pathway-data.js';import {boneParts} from '../dist/bone-tissue-data.js';import {heartRoute} from '../dist/heart-content.js';
+import fs from 'node:fs';import {layers,rodParts} from '../dist/pathway-data.js';import {boneParts} from '../dist/bone-tissue-data.js';import {heartRoute} from '../dist/heart-content.js';import {alveolarParts} from '../dist/lungs-content.js';
 const read=n=>JSON.parse(fs.readFileSync('dist/data/'+n+'.json','utf8')),modules=[];
 const add=(id,title,href,items,link)=>modules.push({id,title,href,targets:items.map(r=>({id:r.id,name:r.name||r.prompt,href:link(r),reference:r.reference||null}))});
 add('body','Whole-body references','index.html',read('structures'),r=>'index.html#body=male&layer='+r.layer+'&scene=body&structure='+r.id);
@@ -11,6 +11,7 @@ add('bone-tissue','Bone → tissue pathway','bone.html',boneParts,r=>'bone.html#
 for(const id of ['thigh','limb','shoulder','upper','joints'])add(id,{thigh:'Right-thigh study',limb:'Separate lower-limb study',shoulder:'Shoulder muscles & vessels',upper:'Upper-limb nerves',joints:'Shoulder-girdle joints'}[id],id+'.html',read(id),r=>id+'.html#structure='+r.id);
 add('urinary','Kidney & urinary pathway','urinary.html',read('urinary'),r=>'urinary.html#stage=organs&reference='+r.reference+'&structure='+r.id);
 add('heart','Heart & circulation','heart.html',[...read('heart'),...heartRoute],r=>r.representation==='original schematic'?'heart.html#stage=circulation&part='+r.id:'heart.html#stage=anatomy&reference='+r.reference+'&structure='+r.id);
+add('lungs','Lungs & alveolar interface','lungs.html',[...read('lungs'),...alveolarParts],r=>r.representation==='original schematic'?'lungs.html#stage=exchange&part='+r.id:'lungs.html#stage=anatomy&reference='+r.reference+'&structure='+r.id);
 for(const entry of read('molecular-catalogue'))add(entry.id,entry.title,'molecular.html#entry='+entry.id,entry.focuses,r=>'molecular.html#entry='+entry.id+'&section=structure&focus='+r.id);
 add('learning','Guided routes & practice','learn.html',read('learning').questions,r=>'learn.html#mode=practice&question='+r.id);
-fs.writeFileSync('dist/data/review-targets.json',JSON.stringify({version:'0.14.0',modules},null,2)+'\n');console.log(JSON.stringify({modules:modules.length,targets:modules.reduce((n,m)=>n+m.targets.length,0)}));
+fs.writeFileSync('dist/data/review-targets.json',JSON.stringify({version:'0.15.0',modules},null,2)+'\n');console.log(JSON.stringify({modules:modules.length,targets:modules.reduce((n,m)=>n+m.targets.length,0)}));

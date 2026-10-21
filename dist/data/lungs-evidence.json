@@ -1,0 +1,443 @@
+{
+  "version": "0.15.0",
+  "accessed": "2026-10-21",
+  "reviewStatus": "draft",
+  "expertReviewer": null,
+  "expertReviewedAt": null,
+  "medicalApproval": false,
+  "browserTested": false,
+  "upstreamCommit": "b036a91aaf7234f462b1249d4a5f4fb0e982f412",
+  "license": "CC BY 4.0",
+  "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP CCF 3D Reference Object Library (2022); Visible Human data from US NLM. Exact creator/reviewer/citation fields remain in original metadata.",
+  "inputs": [
+    {
+      "file": "VH_F_Lung.glb",
+      "bytes": 11240608,
+      "sha256": "a6a81718f4d0974bcbab47c6dc38efc941ad5c7f5f256bf7ff112c710a7fd932",
+      "metadata": "lung-female.md",
+      "metadataSHA256": "7e0d162ffcf8f9cc9e51d04ae04ed86c96aa0385833c6e71316d8fd5b9df1915",
+      "reference": "female",
+      "sourceId": "hra-lungs-female",
+      "sourceVersion": "1.2",
+      "date": "2022-05-06",
+      "doi": "https://doi.org/10.48539/HBM733.JCZJ.647",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/models/VH_F_Lung.glb",
+      "metadataURL": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/markdown/ref-organs/lung-female.md"
+    },
+    {
+      "file": "VH_M_Lung.glb",
+      "bytes": 6355840,
+      "sha256": "e64351b72b0bc5289a4dc32ba2b402b9c974f9ec0b1972bf06b436864f917913",
+      "metadata": "lung-male.md",
+      "metadataSHA256": "88949ea7a84da892d91ebfa38bf4b7159054469ff840e1bfe5287574792f6cdf",
+      "reference": "male",
+      "sourceId": "hra-lungs-male",
+      "sourceVersion": "1.2",
+      "date": "2022-05-06",
+      "doi": "https://doi.org/10.48539/HBM787.FWXN.723",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/models/VH_M_Lung.glb",
+      "metadataURL": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/markdown/ref-organs/lung-male.md"
+    }
+  ],
+  "assets": [
+    {
+      "file": "assets/female-lungs.glb",
+      "bytes": 9086824,
+      "sha256": "b291f039540b44625e110d2352980c3cf2c5f5c460f79b8691c0f36e31577567",
+      "objects": 63,
+      "triangles": 373765,
+      "source": "hra-lungs-female",
+      "bounds": [
+        [
+          -0.13052892684936523,
+          0.36707305908203125,
+          -0.15642137825489044
+        ],
+        [
+          0.12060581147670746,
+          0.6638761758804321,
+          -0.003279566764831543
+        ]
+      ]
+    },
+    {
+      "file": "assets/male-lungs.glb",
+      "bytes": 7041288,
+      "sha256": "efd3d823ad3689fcff9380e81e4e8dd6df44a2d81cc05878a6a5fec95ba11761",
+      "objects": 65,
+      "triangles": 285678,
+      "source": "hra-lungs-male",
+      "bounds": [
+        [
+          -0.12497565895318985,
+          0.38561198115348816,
+          -0.09223982691764832
+        ],
+        [
+          0.13444295525550842,
+          0.7001882791519165,
+          0.09747371822595596
+        ]
+      ]
+    }
+  ],
+  "counts": {
+    "female": {
+      "objects": 63,
+      "vertices": 189274,
+      "normals": 189274,
+      "triangles": 373765,
+      "groups": {
+        "hilum": 5,
+        "segment": 20,
+        "cartilage": 10,
+        "airway": 28
+      }
+    },
+    "male": {
+      "objects": 65,
+      "vertices": 148028,
+      "normals": 148028,
+      "triangles": 285678,
+      "groups": {
+        "hilum": 5,
+        "segment": 20,
+        "airway": 30,
+        "cartilage": 10
+      }
+    }
+  },
+  "excluded": [
+    {
+      "id": "lu-female-3",
+      "name": "Left whole hilar aggregate",
+      "reference": "female",
+      "side": "left",
+      "lobe": null,
+      "group": "hilum",
+      "role": "hilum-UBERON:0004887",
+      "summary": "A lobe-associated source hilar patch. This region annotation is not a separate solid tissue organ or a complete vessel/lumen network.",
+      "sourceName": "VH_F_hilum_L",
+      "sourceLabel": "left lung hilus",
+      "sourceConcept": "UBERON:0004887",
+      "sourceNode": 3,
+      "sourceMesh": 0,
+      "sourceParent": 2,
+      "sourceAncestors": [
+        2,
+        1,
+        0
+      ],
+      "sourceLobeNode": null,
+      "sourceFile": "VH_F_Lung.glb",
+      "sourceSHA256": "a6a81718f4d0974bcbab47c6dc38efc941ad5c7f5f256bf7ff112c710a7fd932",
+      "sourceExtras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFLungV1.1",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "left lung hilus",
+        "ontologyid": "UBERON:0004887",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0004887",
+        "glb_file_of_single_organs": "VH_F_Lungs&lf;"
+      },
+      "sourceMaterial": 0,
+      "sourceAttributes": {
+        "POSITION": 1,
+        "NORMAL": 2
+      },
+      "labelConflict": false,
+      "identityMissing": false,
+      "identityUncertain": false,
+      "labelNote": "",
+      "sources": [
+        "hra-lungs-female",
+        "nhlbi-respiratory"
+      ],
+      "synonyms": [
+        "left lung hilus",
+        "hilum L",
+        "",
+        "left",
+        "female"
+      ],
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.15.0",
+      "license": "CC BY 4.0",
+      "representation": "source-derived anatomical reconstruction",
+      "vertices": 764,
+      "triangles": 1414,
+      "positionSHA256": "ee6291429789ae59c78f58a2bc28f6dd37522d3f827a480a40e7c7cb96558244",
+      "normalSHA256": "d93bd3f86baa18ddbaf2740137087720d13886f127ff82a1a98fbded31262fd7",
+      "indexSHA256": "acfa019b3e28ba15d90b1310d00c9393e2c08573e5e37894bf99f040855e8e4b",
+      "bounds": [
+        [
+          0.03307550773024559,
+          0.48293760418891907,
+          -0.10984420776367188
+        ],
+        [
+          0.06181325763463974,
+          0.5262816548347473,
+          -0.0637592226266861
+        ]
+      ],
+      "reason": "Whole hilar aggregate withheld to avoid overlapping display with five retained lobe-associated patches. Male aggregate triangles are exact unions of regional patches; female aggregates are near-coincident but not byte-exact. No tolerance-based equality or female exact deduplication is claimed."
+    },
+    {
+      "id": "lu-female-19",
+      "name": "Right whole hilar aggregate",
+      "reference": "female",
+      "side": "right",
+      "lobe": null,
+      "group": "hilum",
+      "role": "hilum-UBERON:0004888",
+      "summary": "A lobe-associated source hilar patch. This region annotation is not a separate solid tissue organ or a complete vessel/lumen network.",
+      "sourceName": "VH_F_hilum_R",
+      "sourceLabel": "right lung hilus",
+      "sourceConcept": "UBERON:0004888",
+      "sourceNode": 19,
+      "sourceMesh": 13,
+      "sourceParent": 18,
+      "sourceAncestors": [
+        18,
+        1,
+        0
+      ],
+      "sourceLobeNode": null,
+      "sourceFile": "VH_F_Lung.glb",
+      "sourceSHA256": "a6a81718f4d0974bcbab47c6dc38efc941ad5c7f5f256bf7ff112c710a7fd932",
+      "sourceExtras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFLungV1.1",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "right lung hilus",
+        "ontologyid": "UBERON:0004888",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0004888",
+        "glb_file_of_single_organs": "VH_F_Lungs&lf;"
+      },
+      "sourceMaterial": 0,
+      "sourceAttributes": {
+        "POSITION": 40,
+        "NORMAL": 41
+      },
+      "labelConflict": false,
+      "identityMissing": false,
+      "identityUncertain": false,
+      "labelNote": "",
+      "sources": [
+        "hra-lungs-female",
+        "nhlbi-respiratory"
+      ],
+      "synonyms": [
+        "right lung hilus",
+        "hilum R",
+        "",
+        "right",
+        "female"
+      ],
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.15.0",
+      "license": "CC BY 4.0",
+      "representation": "source-derived anatomical reconstruction",
+      "vertices": 1992,
+      "triangles": 3784,
+      "positionSHA256": "bab81837c0eb5347e7a5a5b40f9b258cdff55d6bb56c6c59ad577a401db20dcc",
+      "normalSHA256": "e62290fd82643020eb968db957ff655a3074ad937850a576e7c4e70167ff9ec4",
+      "indexSHA256": "47ec74407f3bf1b6ba20050dbec8f66c3e18d62d03f3fcbce1ccf87e24c568bc",
+      "bounds": [
+        [
+          -0.07797176390886307,
+          0.4446599781513214,
+          -0.11509399116039276
+        ],
+        [
+          -0.01735744997859001,
+          0.5364438891410828,
+          -0.058589477092027664
+        ]
+      ],
+      "reason": "Whole hilar aggregate withheld to avoid overlapping display with five retained lobe-associated patches. Male aggregate triangles are exact unions of regional patches; female aggregates are near-coincident but not byte-exact. No tolerance-based equality or female exact deduplication is claimed."
+    },
+    {
+      "id": "lu-male-3",
+      "name": "Left whole hilar aggregate",
+      "reference": "male",
+      "side": "left",
+      "lobe": null,
+      "group": "hilum",
+      "role": "hilum-UBERON:0004887",
+      "summary": "A lobe-associated source hilar patch. This region annotation is not a separate solid tissue organ or a complete vessel/lumen network.",
+      "sourceName": "VH_M_hilum_L",
+      "sourceLabel": "left lung hilus",
+      "sourceConcept": "UBERON:0004887",
+      "sourceNode": 3,
+      "sourceMesh": 0,
+      "sourceParent": 2,
+      "sourceAncestors": [
+        2,
+        1,
+        0
+      ],
+      "sourceLobeNode": null,
+      "sourceFile": "VH_M_Lung.glb",
+      "sourceSHA256": "e64351b72b0bc5289a4dc32ba2b402b9c974f9ec0b1972bf06b436864f917913",
+      "sourceExtras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLung",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "left lung hilus",
+        "ontologyid": "UBERON:0004887",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0004887",
+        "glb_file_of_single_organs": "VH_M_Lung&lf;"
+      },
+      "sourceMaterial": 0,
+      "sourceAttributes": {
+        "POSITION": 1,
+        "NORMAL": 2
+      },
+      "labelConflict": false,
+      "identityMissing": false,
+      "identityUncertain": false,
+      "labelNote": "",
+      "sources": [
+        "hra-lungs-male",
+        "nhlbi-respiratory"
+      ],
+      "synonyms": [
+        "left lung hilus",
+        "hilum L",
+        "",
+        "left",
+        "male"
+      ],
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.15.0",
+      "license": "CC BY 4.0",
+      "representation": "source-derived anatomical reconstruction",
+      "vertices": 726,
+      "triangles": 1362,
+      "positionSHA256": "485ec2d232d73a5ba00c5dd47d6aee317745664eb9027c92c816d279a43064ed",
+      "normalSHA256": "c35298277f7056129ea0535162fb9933102877d15c9ecb819cb5b50d96634c32",
+      "indexSHA256": "bd5c2ce9120bf271168c34c6e8f92c34dfaeaf9d2cf270af5ef99fdc469e5c31",
+      "bounds": [
+        [
+          0.027953356504440308,
+          0.4711933434009552,
+          -0.047263212502002716
+        ],
+        [
+          0.06892774254083633,
+          0.5465360283851624,
+          0.019168099388480186
+        ]
+      ],
+      "reason": "Whole hilar aggregate withheld to avoid overlapping display with five retained lobe-associated patches. Male aggregate triangles are exact unions of regional patches; female aggregates are near-coincident but not byte-exact. No tolerance-based equality or female exact deduplication is claimed."
+    },
+    {
+      "id": "lu-male-19",
+      "name": "Right whole hilar aggregate",
+      "reference": "male",
+      "side": "right",
+      "lobe": null,
+      "group": "hilum",
+      "role": "hilum-UBERON:0004888",
+      "summary": "A lobe-associated source hilar patch. This region annotation is not a separate solid tissue organ or a complete vessel/lumen network.",
+      "sourceName": "VH_M_hilum_R",
+      "sourceLabel": "right lung hilus",
+      "sourceConcept": "UBERON:0004888",
+      "sourceNode": 19,
+      "sourceMesh": 13,
+      "sourceParent": 18,
+      "sourceAncestors": [
+        18,
+        1,
+        0
+      ],
+      "sourceLobeNode": null,
+      "sourceFile": "VH_M_Lung.glb",
+      "sourceSHA256": "e64351b72b0bc5289a4dc32ba2b402b9c974f9ec0b1972bf06b436864f917913",
+      "sourceExtras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLung",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "right lung hilus",
+        "ontologyid": "UBERON:0004888",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0004888",
+        "glb_file_of_single_organs": "VH_M_Lung&lf;"
+      },
+      "sourceMaterial": 0,
+      "sourceAttributes": {
+        "POSITION": 40,
+        "NORMAL": 41
+      },
+      "labelConflict": false,
+      "identityMissing": false,
+      "identityUncertain": false,
+      "labelNote": "",
+      "sources": [
+        "hra-lungs-male",
+        "nhlbi-respiratory"
+      ],
+      "synonyms": [
+        "right lung hilus",
+        "hilum R",
+        "",
+        "right",
+        "male"
+      ],
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.15.0",
+      "license": "CC BY 4.0",
+      "representation": "source-derived anatomical reconstruction",
+      "vertices": 769,
+      "triangles": 1423,
+      "positionSHA256": "590728a294b56ad8469d8fc15e73be2879c7195279f314bd3ae28388d20ea2bc",
+      "normalSHA256": "ed7e45c8a6f15a435da12cba080aab32fd3ebf18be0d3f0ee38cd0ce9ca22eed",
+      "indexSHA256": "228fe1953a2811900d8efd1f99ebb43368e60c6545ff77b832d7ac0d90eaceb9",
+      "bounds": [
+        [
+          -0.06389450281858444,
+          0.46065202355384827,
+          -0.046896085143089294
+        ],
+        [
+          -0.013811702840030193,
+          0.5474125146865845,
+          0.018708571791648865
+        ]
+      ],
+      "reason": "Whole hilar aggregate withheld to avoid overlapping display with five retained lobe-associated patches. Male aggregate triangles are exact unions of regional patches; female aggregates are near-coincident but not byte-exact. No tolerance-based equality or female exact deduplication is claimed."
+    }
+  ],
+  "preservation": {
+    "baseline": "sources/hra-lungs/baseline-0.14-assets.json",
+    "sha256": "1c362146a32f1bb9d38529418f2bd48caba61127a0921751a401f14962b94f49",
+    "priorAssets": 17
+  },
+  "transformations": [
+    "All selected Float32 positions/normals retained byte for byte, respecting source byteStride. All selected ordered triangle values retained with UInt32 runtime indices, including the large female bronchial-cartilage mesh.",
+    "Original glTF metre coordinates and axes retained, without source/parent transforms. Only an active whole-scene display recentering. No registration, smoothing, repair, rescaling, welding, mirroring or new geometry.",
+    "Five lobe groups are source hierarchy scopes, not additional overlapping lobe meshes. Two whole hilar aggregates per reference are withheld in favour of five regional source patches. Female patches are not declared exact duplicates of the aggregates.",
+    "Source materials, vertex colours and UVs are replaced/omitted for plain teaching colours. Full original attributes and withheld source geometry remain in the original GLBs."
+  ],
+  "limitations": [
+    "Separate female and male Visible Human-derived references, not population norms, sex-comparison evidence or registration to the whole-body/heart references.",
+    "Each retains 20 source-named segment surfaces under five source lobe groups. This source-specific segmentation and its count are not a universal anatomy standard; some left segments are commonly grouped differently. No independent segment-to-airway registration is inferred from names.",
+    "Five lobe-associated hilar patches are region annotations, not additional tissue organs, vessels or functional air/blood connections. The original whole hilar aggregate meshes remain downloadable but are not displayed.",
+    "Male nodes 16, 84 and 85 have name/hierarchy versus label/concept conflicts. Nodes 37 and 63 have placeholder identity fields; node 37 also has a placeholder source_spatial_entity. The generic bronchus node 86 is not assigned an exact branch. All six retain qualified wording and cannot transfer selection automatically between references.",
+    "No alveoli, distal bronchiole tree, pulmonary vascular tree, pleural mechanics, diaphragm, cell geometry, calibrated tissue thickness, measured gas transfer, airflow or dynamic breathing is supplied.",
+    "Female embedded anatomical reference says VHFLungV1.1 while organ metadata says v1.2; the male embedded reference is unversioned. Original creator/reviewer/citation fields are retained. Source contributors are not appointed Human Atlas reviewers.",
+    "The original alveolar-interface concept diagram is separate from HRA. Cell shapes, counts, layer widths, arrows and colours are explanatory, without measured scale or a registered section. Ventilation, diffusion and perfusion remain separate processes.",
+    "No human microscopy figure is copied: the inspected human cell-atlas manuscript did not provide an explicit CC BY figure reuse basis, and NHLBI media have separate copyrights. Primary research is link-only.",
+    "Independent respiratory anatomy/histology/illustration and actual WebGL/Mac/iPad acceptance remain open. Browser text/SVG/fallback inspection, where recorded separately, does not approve 3D rendering or medical content."
+  ],
+  "browserInspectionRecord": "data/lungs-browser-check.json"
+}

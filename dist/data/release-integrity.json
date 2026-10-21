@@ -1,11 +1,11 @@
 {
-  "release": "0.14.0",
+  "release": "0.15.0",
   "asOf": "2026-10-21",
   "files": [
     {
       "file": "app.js",
-      "bytes": 54467,
-      "sha256": "53af6360382665bfb1a8f4409e058402a5fc16765214a512a7c39cb739fc97e4"
+      "bytes": 55504,
+      "sha256": "5cdf3ba1c3dc7ce69e712411f7a33add63fb2694f88ec455f53eb1fc1971f39b"
     },
     {
       "file": "assets/bone-tissue/genthial-2017-figure8.jpg",
@@ -43,6 +43,11 @@
       "sha256": "9b75a20b4f71edb32ba06d69312f96b86b9f82bec92c0ddf7ed332092dc041a2"
     },
     {
+      "file": "assets/female-lungs.glb",
+      "bytes": 9086824,
+      "sha256": "b291f039540b44625e110d2352980c3cf2c5f5c460f79b8691c0f36e31577567"
+    },
+    {
       "file": "assets/female-skeleton.glb",
       "bytes": 3923688,
       "sha256": "e3fbf536b3869ec464b4a8f47c839b2c62b109ea3149779d8629e46ebfabcd9a"
@@ -66,6 +71,11 @@
       "file": "assets/male-heart.glb",
       "bytes": 3952232,
       "sha256": "7ec4e6d59dd87eb59033429b502cac2c593cc6cb1d100b9f04ea57f935b1a290"
+    },
+    {
+      "file": "assets/male-lungs.glb",
+      "bytes": 7041288,
+      "sha256": "efd3d823ad3689fcff9380e81e4e8dd6df44a2d81cc05878a6a5fec95ba11761"
     },
     {
       "file": "assets/male-shoulder.glb",
@@ -194,8 +204,8 @@
     },
     {
       "file": "data/assets.json",
-      "bytes": 7796,
-      "sha256": "00ae6fff026a267a71dd8a6a4fd94816b49125b5a6448d404227b4747b8365ed"
+      "bytes": 8710,
+      "sha256": "7b2445e9d26a6c358687e82c43b3942d0650b1b68dc237564396c29b114f29de"
     },
     {
       "file": "data/bone-tissue-assets.json",
@@ -205,7 +215,7 @@
     {
       "file": "data/bone-tissue-check.json",
       "bytes": 831,
-      "sha256": "494302055b679a487317bb9592874e09c33c8ba410d7e5f2c361cd63ae88dabd"
+      "sha256": "d8ed20f384a3fb967a0f0a64206ed524775a13e2cd3d101da060064474bdc01e"
     },
     {
       "file": "data/bone-tissue-evidence.json",
@@ -215,7 +225,7 @@
     {
       "file": "data/coverage-evidence.json",
       "bytes": 7142,
-      "sha256": "90e426f95612b5e3aea28e128a1b494f0c0d5394b813d60b9862a7bfdc7bc611"
+      "sha256": "1dc6c0c16eba73da7b928d8c040c4d8fee2a8ddbf0d3c6bf17fb6d30d662f50e"
     },
     {
       "file": "data/eye.json",
@@ -289,13 +299,13 @@
     },
     {
       "file": "data/learning-review-check.json",
-      "bytes": 524,
-      "sha256": "8ca39ae251a149c97caf8f0222c985b1f34c286be61dc722c994cec594ba1d19"
+      "bytes": 525,
+      "sha256": "5f4f7f61842e94ccedc01d64cbd6b90065281ef69c49868c4a309fa1ef8a8ea7"
     },
     {
       "file": "data/learning.json",
-      "bytes": 31810,
-      "sha256": "534f1a1d25f0c25426fffee5ddf0ee3ba0eca0ee43b0f2b91755cd2d483fbbd3"
+      "bytes": 40057,
+      "sha256": "7f736196339c8a35f54cf83dccd98217d045bb2cdc7952df435e082aaebd1c72"
     },
     {
       "file": "data/limb-check.json",
@@ -331,6 +341,36 @@
       "file": "data/lower-body.json",
       "bytes": 81944,
       "sha256": "4fc40d195782a4f1f6a76351f19662e1599651a3c9e0347f8b55544542c6458d"
+    },
+    {
+      "file": "data/lungs-browser-check.json",
+      "bytes": 2515,
+      "sha256": "6a2d10caebad3f47d6125fbc5bbbdf0b1c533d04d5b8b79351bff93962f4a0cc"
+    },
+    {
+      "file": "data/lungs-check.json",
+      "bytes": 750,
+      "sha256": "d8b8f917233baf4b965a3e20628fccb8131d155618826d19fcd5b1fd2d3dd3d5"
+    },
+    {
+      "file": "data/lungs-evidence.json",
+      "bytes": 17753,
+      "sha256": "5d49df7fef358770758c4259fd5c34394b72884a39e6da92a7f497c898a4261b"
+    },
+    {
+      "file": "data/lungs-source-check.json",
+      "bytes": 537,
+      "sha256": "6d4cbf3a1d22ddd4f1a1ec5f30621640be812f37558e699404a997a99f5d02eb"
+    },
+    {
+      "file": "data/lungs-sources.json",
+      "bytes": 3645,
+      "sha256": "0fae658c6db4ef2258864259a90d4319929f0ae6ca976c1ca9f52d3fdf94d2b1"
+    },
+    {
+      "file": "data/lungs.json",
+      "bytes": 299316,
+      "sha256": "4afa7545b60a5431bf3b471357806fe2c64ad894f4dce4c299cbe479c842a9fc"
     },
     {
       "file": "data/male-bones-evidence.json",
@@ -389,8 +429,8 @@
     },
     {
       "file": "data/phase-status.json",
-      "bytes": 17118,
-      "sha256": "1b2ea8ce16ce8732946262a9d82511e68cd5068ba0c946a24a715223894ca329"
+      "bytes": 18058,
+      "sha256": "dc8f9ca8ff8b4086a96b8a46cac3a19f244d390ef8195a2116501ea51d3aab50"
     },
     {
       "file": "data/proteasome-evidence.json",
@@ -404,13 +444,13 @@
     },
     {
       "file": "data/review-register.json",
-      "bytes": 42648,
-      "sha256": "7a729453b8f6db2a74eada6a932f897f074c6689c2649fbd28dc0f9ebf5ed542"
+      "bytes": 46028,
+      "sha256": "d7e005f41ee7cc60940a45f9b9709eee213308dbd74e0b48bcaa76959db03263"
     },
     {
       "file": "data/review-targets.json",
-      "bytes": 176775,
-      "sha256": "03e7f8c94e5e1946de707f60d4540f4205feb619195bf310319e10005a980e12"
+      "bytes": 208198,
+      "sha256": "228ab2716ebd9e8648a736d98959940d395c73784334814a0e57b0439e5aa5f7"
     },
     {
       "file": "data/shoulder-check.json",
@@ -439,8 +479,8 @@
     },
     {
       "file": "data/sources.json",
-      "bytes": 37876,
-      "sha256": "97209a2700e76e3f64d59f884841b712e0b1ae2e594ccdb05dc97f1ca7bb7439"
+      "bytes": 41445,
+      "sha256": "a4d31c2698777e9ba38fe5e0d23d9e962f7044f300a9043423cc9c95e7f5c558"
     },
     {
       "file": "data/structures.json",
@@ -549,13 +589,13 @@
     },
     {
       "file": "heart.css",
-      "bytes": 1499,
-      "sha256": "1ebba23fc83e90bd175c941f6864d38b05b6b581c6bdda75d697513a330fdb80"
+      "bytes": 1718,
+      "sha256": "afc0196b1511713645fc723c75ffbe6def0eb07a379d91684c3f23a03ea77f24"
     },
     {
       "file": "heart.html",
       "bytes": 8789,
-      "sha256": "669e8b8cc95f00dd1929e9b3eef5c9e3863d88414d1b882da08b832de50ab5c3"
+      "sha256": "c56eecbb339ffd611cf0c8f5db209b92c916e0af5899d6a6f812e12c0868cf69"
     },
     {
       "file": "heart.js",
@@ -569,8 +609,8 @@
     },
     {
       "file": "index.html",
-      "bytes": 11876,
-      "sha256": "a4592c340f57e4d4a3b5234c994aacb0be3ff6334c51746a96a99266aab1c895"
+      "bytes": 12014,
+      "sha256": "496e9ac297377a549efaeb7874b6af2013875f1f4f5d3c1c743c514f56c5ad98"
     },
     {
       "file": "joints-state.js",
@@ -610,7 +650,7 @@
     {
       "file": "learn.html",
       "bytes": 2624,
-      "sha256": "9f45d50c5092423bbd0ac25bef12afaf347a5933a783db340b064c240c5d198d"
+      "sha256": "3eee3f16960cd6980f097ef6b7226b7910ac35645792e45f9f98c785d53893d2"
     },
     {
       "file": "learning-state.js",
@@ -651,6 +691,41 @@
       "file": "lower-body.js",
       "bytes": 6373,
       "sha256": "564716ad8ecffeb1d2939e1c5543eb7ef76dd36eb62e890c818e8e37672f6ba5"
+    },
+    {
+      "file": "lungs-content.js",
+      "bytes": 4932,
+      "sha256": "626c94179ecc3fc9d454951404d075906cc9bc02f8fa6038ce8ef229e5ffe6a0"
+    },
+    {
+      "file": "lungs-map.js",
+      "bytes": 4630,
+      "sha256": "71e92c4f3571fb842e418ddfbd12844162b079fc35710cb55c7d5ee18f2b4cfd"
+    },
+    {
+      "file": "lungs-state.js",
+      "bytes": 4677,
+      "sha256": "1b137140f9acf20fd115c5cabcbffe6424c2275812b22144992fe02894312429"
+    },
+    {
+      "file": "lungs-viewer.js",
+      "bytes": 2176,
+      "sha256": "3794b681784d7346293509a30f49317142af5f932f43fc26203624c5fb752381"
+    },
+    {
+      "file": "lungs.css",
+      "bytes": 1438,
+      "sha256": "69a953ee70d16901770f58271f77fb0d9f8dc81e07dc554707d9e65a062e9d44"
+    },
+    {
+      "file": "lungs.html",
+      "bytes": 8916,
+      "sha256": "035ce64c48d57e7a39badc49435d0b4cbe459fa1e3a4d6d2b72113529f2a56e7"
+    },
+    {
+      "file": "lungs.js",
+      "bytes": 18640,
+      "sha256": "27d473e774c5a01b337afba63d93c52dffe4c667da887f1bfe2c3a89c74d5a2d"
     },
     {
       "file": "male-bones.css",
@@ -740,7 +815,7 @@
     {
       "file": "review.html",
       "bytes": 4640,
-      "sha256": "8846137fc395c846dfc0bac25caaf1809742810227f3a678f176cadeaa3e8f06"
+      "sha256": "565a9dcd8c8860a046e139be9cf9259306d8f32ef77441341ef1345ad4c0305b"
     },
     {
       "file": "review.js",
@@ -1241,6 +1316,46 @@
       "file": "sources/hra-knee/VH_F_Knee_L.glb",
       "bytes": 347952,
       "sha256": "7cf9a73e1332ba674d92577b50ace274a774c3044d990463dc37338bc119125f"
+    },
+    {
+      "file": "sources/hra-lungs/baseline-0.14-assets.json",
+      "bytes": 8517,
+      "sha256": "1c362146a32f1bb9d38529418f2bd48caba61127a0921751a401f14962b94f49"
+    },
+    {
+      "file": "sources/hra-lungs/CREDIT.md",
+      "bytes": 1403,
+      "sha256": "69fcc451f3b239fd8ed28290c5d6ea74c44194325b0b0a73eaa244a8dd207075"
+    },
+    {
+      "file": "sources/hra-lungs/lung-female.md",
+      "bytes": 1748,
+      "sha256": "7e0d162ffcf8f9cc9e51d04ae04ed86c96aa0385833c6e71316d8fd5b9df1915"
+    },
+    {
+      "file": "sources/hra-lungs/lung-male.md",
+      "bytes": 1739,
+      "sha256": "88949ea7a84da892d91ebfa38bf4b7159054469ff840e1bfe5287574792f6cdf"
+    },
+    {
+      "file": "sources/hra-lungs/source-hierarchy.json",
+      "bytes": 64366,
+      "sha256": "6a42b9973ff4762177e6435e36290c4f2256e07f1ce77b6e303270ecba73ff1c"
+    },
+    {
+      "file": "sources/hra-lungs/source-primitives.json",
+      "bytes": 139382,
+      "sha256": "3ffc899541b348e8c2062dabaa93eb06375f8fd42756a62255a446ce20d2e844"
+    },
+    {
+      "file": "sources/hra-lungs/VH_F_Lung.glb",
+      "bytes": 11240608,
+      "sha256": "a6a81718f4d0974bcbab47c6dc38efc941ad5c7f5f256bf7ff112c710a7fd932"
+    },
+    {
+      "file": "sources/hra-lungs/VH_M_Lung.glb",
+      "bytes": 6355840,
+      "sha256": "e64351b72b0bc5289a4dc32ba2b402b9c974f9ec0b1972bf06b436864f917913"
     },
     {
       "file": "sources/hra-urinary/baseline-0.12-assets.json",

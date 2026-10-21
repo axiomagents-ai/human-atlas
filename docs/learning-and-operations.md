@@ -1,17 +1,17 @@
-# Guided study, corrections and release maintenance — 0.14.0
+# Guided study, corrections and release maintenance — 0.15.0
 
 Partial Phase 8–10 engineering. No learning, scientific, accessibility/device,
 staffed correction service or production acceptance is claimed.
 
 ## Learning tools
 
-`learn.html` has five curated routes with 24 explicit steps: bone-to-cell,
+`learn.html` has six curated routes with 29 explicit steps: bone-to-cell,
 kidney-to-filtration interface, shoulder layers and experimental molecular
-context, plus heart surfaces/circulation. Study links open separately so the checklist remains available.
+context, plus heart surfaces/circulation and lung/alveolar concepts. Study links open separately so the checklist remains available.
 Marking a step records the learner's explicit review, not automatic observation
 of another tab or evidence of competence.
 
-Sixteen source-linked draft questions provide one-answer self-check practice,
+Twenty source-linked draft questions provide one-answer self-check practice,
 short explanations and direct study/source links. All records remain draft with
 null reviewer/date. Correctness evaluation follows the curated answer packet;
 automated tests validate keys/options/links, not medical knowledge. Formal
@@ -25,8 +25,8 @@ service, network progress sync or qualification record exists.
 ## Local corrections
 
 `review.html` displays current phase status, remaining requirements and open
-gates. A correction form offers 800 whitelisted structure/question contexts
-across 17 modules. The chosen context resolves to a known source-specific URL;
+gates. A correction form offers 943 whitelisted structure/question contexts
+across 18 modules. The chosen context resolves to a known source-specific URL;
 unknown or cross-module IDs are not exported as scene targets.
 
 The form can save a local draft and prepare/copy/download a JSON packet with:
@@ -69,8 +69,8 @@ are complete. The supported helper's archive is independently compared to this
 inventory before deployment. This is a manual process, not a backup/monitoring
 service or a scheduled source-freshness task.
 
-`check-learning-review.mjs` passes 840 known study links, 768 learning routes,
-64 answer-option evaluations, version invalidation and 800 correction contexts.
+`check-learning-review.mjs` passes 992 known study links, 1160 learning routes,
+80 answer-option evaluations, version invalidation and 943 correction contexts.
 Reports remain unsubmitted and cannot self-approve content. Final device,
 learner/accessibility, actual backup/hosted rollback and operational ownership
 evidence remain outstanding. All accepted phases remain empty.

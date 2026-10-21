@@ -748,5 +748,79 @@
     "section": "TAH:U3692 / FMA:7264 crosswalk · dated 21 June 2025; work in progress",
     "use": "FMA:7264 is a left-ventricular papillary term. This verifies terminology correspondence, not geometry placement. Link-only; no terminology artwork copied.",
     "accessed": "2026-10-21"
+  },
+  {
+    "id": "hra-lungs-female",
+    "title": "HRA · Female lung v1.2",
+    "url": "https://doi.org/10.48539/HBM733.JCZJ.647",
+    "section": "6 May 2022 · pinned v1.3 release container",
+    "use": "Original source geometry/labels. CC BY 4.0. Selected derivatives keep source identity; upstream review is separate from Human Atlas approval.",
+    "license": "CC BY 4.0",
+    "accessed": "2026-10-21"
+  },
+  {
+    "id": "hra-lungs-male",
+    "title": "HRA · Male lung v1.2",
+    "url": "https://doi.org/10.48539/HBM787.FWXN.723",
+    "section": "6 May 2022 · pinned v1.3 release container",
+    "use": "Original source geometry/labels. CC BY 4.0. Selected derivatives keep source identity; upstream review is separate from Human Atlas approval.",
+    "license": "CC BY 4.0",
+    "accessed": "2026-10-21"
+  },
+  {
+    "id": "nhlbi-respiratory",
+    "title": "NHLBI · The Respiratory System",
+    "url": "https://www.nhlbi.nih.gov/health/lungs/respiratory-system",
+    "section": "Lobes, branching airways, alveoli and surfactant · 24 March 2022",
+    "use": "Original concise organ/airway facts. No media or passages copied. No universal segment or alveolar count is inferred.",
+    "accessed": "2026-10-21"
+  },
+  {
+    "id": "nhlbi-gas-exchange",
+    "title": "NHLBI · What Breathing Does for the Body",
+    "url": "https://www.nhlbi.nih.gov/health/lungs/breathing-benefits",
+    "section": "Breathing in/out and gas exchange · updated 27 June 2025",
+    "use": "Air movement, gas-transfer directions and pulmonary blood return as separate concepts. No copyrighted NHLBI/Nucleus artwork or video copied.",
+    "accessed": "2026-10-21"
+  },
+  {
+    "id": "mesh-air-blood",
+    "title": "NLM MeSH · Blood–Air Barrier",
+    "url": "https://www.ncbi.nlm.nih.gov/mesh/68015824",
+    "section": "D015824 · epithelial, basement-membrane and endothelial interface",
+    "use": "Supports original simplified barrier organisation; no measured thickness or universal fused-membrane detail is claimed.",
+    "accessed": "2026-10-21"
+  },
+  {
+    "id": "mesh-lamellar",
+    "title": "NLM MeSH · Lamellar Bodies",
+    "url": "https://www.ncbi.nlm.nih.gov/mesh/2101086",
+    "section": "Type II pneumocyte surfactant-secretion context",
+    "use": "Original type II cell/surfactant explanation, without molecular or vesicle reconstruction.",
+    "accessed": "2026-10-21"
+  },
+  {
+    "id": "mesh-alveolar-macrophage",
+    "title": "NLM MeSH · Alveolar Macrophages",
+    "url": "https://www.ncbi.nlm.nih.gov/mesh/68016676",
+    "section": "D016676 · pulmonary airspace phagocytes",
+    "use": "Macrophage as immune context, not an extra layer of the air–blood barrier.",
+    "accessed": "2026-10-21"
+  },
+  {
+    "id": "travaglini-lung-atlas",
+    "title": "Travaglini et al. · A molecular cell atlas of the human lung",
+    "url": "https://doi.org/10.1038/s41586-020-2922-4",
+    "section": "Nature 587:619–625 (2020) · human AT1/AT2 and resident macrophages",
+    "use": "Primary human cell context, link-only. One schematic AT2 symbol is not a complete cell atlas or a registered HRA cell. No manuscript figure/prose copied.",
+    "accessed": "2026-10-21"
+  },
+  {
+    "id": "fma-lung-conflicts",
+    "title": "FMA via EMBL-EBI OLS · Source respiratory identity checks",
+    "url": "https://www.ebi.ac.uk/ols4/ontologies/fma",
+    "section": "FMA7508/7380, 7416/7398 and 7399/7418",
+    "use": "Confirms bronchus/segment and branch-label differences. Does not independently approve mesh placement or supply corrected IDs.",
+    "accessed": "2026-10-21"
   }
 ]

@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "version": "0.15.0",
+  "entries": 128,
+  "originalFiles": 2,
+  "verticesCompared": 337302,
+  "normalsCompared": 337302,
+  "orderedTrianglesCompared": 659443,
+  "allInterleavedSourceAccessorsPreserved": true,
+  "earlier3DAssetsPreserved": 17,
+  "assets": {
+    "assets/female-lungs.glb": "b291f039540b44625e110d2352980c3cf2c5f5c460f79b8691c0f36e31577567",
+    "assets/male-lungs.glb": "efd3d823ad3689fcff9380e81e4e8dd6df44a2d81cc05878a6a5fec95ba11761"
+  },
+  "medicalApproval": false,
+  "browserTested": false
+}

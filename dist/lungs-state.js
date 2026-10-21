@@ -1,0 +1,23 @@
+import {lungsStages,alveolarParts} from './lungs-content.js';
+export const REFERENCES=['female','male'];
+export const GROUPS=['segment','airway','cartilage','hilum'];
+export const LABELS={segment:'Source segment surfaces',airway:'Airway surfaces',cartilage:'Laryngeal & airway cartilage',hilum:'Lobar hilar patches'};
+export const COLOURS={segment:0xba948c,airway:0xd6b477,cartilage:0x9fb4ae,hilum:0x879b97};
+export const LOBE_COLOURS={'left-upper':0xc98e82,'left-lower':0x92a18b,'right-upper':0xc8aa7f,'right-middle':0xae8195,'right-lower':0x8faaa9};
+export const REGIONS=['system','left','right','left-upper','left-lower','right-upper','right-middle','right-lower'];
+export const REGION_LABELS={system:'Whole reference',left:'Left side',right:'Right side','left-upper':'Left upper lobe group','left-lower':'Left lower lobe group','right-upper':'Right upper lobe group','right-middle':'Right middle lobe group','right-lower':'Right lower lobe group'};
+export const VIEWS=['lobes','airways','cartilage','all'];
+export const inRegion=(r,region)=>region==='system'||(region==='left'||region==='right'?r.side===region:r.lobe===region);
+export function normaliseLungs(input={},records){
+ const chosen=records.find(r=>r.id===input.selected),reference=chosen?.reference||(REFERENCES.includes(input.reference)?input.reference:'female');let region=REGIONS.includes(input.region)?input.region:'system';if(chosen&&!inRegion(chosen,region))region=chosen.lobe||(['left','right'].includes(chosen.side)?chosen.side:'system');
+ const groups=Array.isArray(input.groups)?input.groups:GROUPS,hidden=new Set(Array.isArray(input.hidden)?input.hidden:[]);hidden.delete(chosen?.id);
+ return {reference,region,stage:lungsStages.some(s=>s.id===input.stage)?input.stage:'anatomy',view:VIEWS.includes(input.view)?input.view:'lobes',selected:chosen?.id||null,groups:GROUPS.filter(g=>groups.includes(g)||chosen?.group===g),hidden:records.filter(r=>r.reference===reference&&hidden.has(r.id)).map(r=>r.id),part:alveolarParts.some(p=>p.id===input.part)?input.part:alveolarParts[0].id,level:input.level==='detail'?'detail':'plain'};
+}
+export function preset(view,reference,region,records){return normaliseLungs({view,reference,region,groups:view==='airways'?['airway']:view==='cartilage'?['cartilage','airway']:view==='all'?GROUPS:['segment'],hidden:[],stage:'anatomy'},records);}
+export function parseLungs(hash='',records){const q=new URLSearchParams(hash.replace(/^#/,'')),r=records.find(r=>r.id===q.get('structure')),base=preset(q.get('view'),r?.reference||q.get('reference'),q.get('region'),records),s=normaliseLungs({...base,stage:q.get('stage'),selected:q.get('structure'),part:q.get('part'),level:q.get('level'),groups:q.has('groups')?q.get('groups').split(','):base.groups,hidden:q.has('hidden')?q.get('hidden').split(','):base.hidden},records);return s.selected&&!q.has('groups')&&!q.has('hidden')?selectLungs(s,s.selected,records):s;}
+export function encodeLungs(s){const q=new URLSearchParams({reference:s.reference,region:s.region,stage:s.stage,view:s.view,groups:s.groups.join(','),hidden:s.hidden.join(','),part:s.part,level:s.level});if(s.selected)q.set('structure',s.selected);return '#'+q;}
+export const recordVisible=(r,s)=>r.reference===s.reference&&inRegion(r,s.region)&&s.groups.includes(r.group)&&!s.hidden.includes(r.id);
+export function selectLungs(s,id,records){const r=records.find(r=>r.id===id);if(!r)return s;const hidden=new Set(s.reference===r.reference?s.hidden:[]);if(r.group!=='segment')for(const o of records.filter(o=>o.reference===r.reference&&(o.group==='segment'||r.group==='airway'&&o.group==='cartilage')))hidden.add(o.id);hidden.delete(id);return normaliseLungs({...s,selected:id,hidden:[...hidden]},records);}
+export function switchReference(s,reference,records){if(!REFERENCES.includes(reference))return s;const old=records.find(r=>r.id===s.selected),matches=old&&!old.identityUncertain?records.filter(r=>r.reference===reference&&r.group===old.group&&r.sourceConcept===old.sourceConcept&&r.lobe===old.lobe&&!r.identityUncertain):[];const next=normaliseLungs({...preset(s.view,reference,s.region,records),groups:s.groups,stage:s.stage,part:s.part,level:s.level,selected:matches.length===1?matches[0].id:null},records);return next.selected?selectLungs(next,next.selected,records):next;}
+export function setGroup(s,group,on,records){const r=records.find(r=>r.id===s.selected);return normaliseLungs({...s,selected:!on&&r?.group===group?null:s.selected,groups:GROUPS.filter(g=>g===group?on:s.groups.includes(g))},records);}
+export function hideRecord(s,id,records){return normaliseLungs({...s,selected:s.selected===id?null:s.selected,hidden:[...s.hidden,id]},records);}

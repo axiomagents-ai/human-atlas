@@ -8,7 +8,7 @@ audience, or claim medical approval. Explain material choices and uncertainty.
 ## Resume from durable source
 
 This repository is the authoritative checkpoint. The Site is
-`appgprj_6ad6f22ed1848191a7fa4d669f5bd1d1`, currently at research edition 0.14.0.
+`appgprj_6ad6f22ed1848191a7fa4d669f5bd1d1`, currently at research edition 0.15.0.
 Use Sites `get_site` and a fresh write credential, then the supported Sites
 source helper before editing. Never rely on scratch paths from a prior run.
 Read README, CHANGELOG, the phase documents, `dist/data/phase-status.json` and
@@ -27,7 +27,55 @@ another session owns uncommitted changes, do not overwrite them: leave that run
 undisturbed and report deferred work. Never force-push to resolve concurrent
 changes. Re-read newer checkpoints and reconcile through the supported helper.
 
-## Current heart checkpoint (0.14.0)
+## Current respiratory checkpoint (0.15.0)
+
+Read `docs/phase-5-respiratory.md`. `lungs.html` supplies 63 female and 65 male
+selected HRA respiratory objects from the same pinned repository, kept in
+separate source frames. Preserve all 337302 selected positions/normals and 659443
+ordered triangles. Five source lobe groups are scopes, not extra meshes. Four
+whole hilar aggregates remain only in original source GLBs; five regional hilar
+patches per reference are retained. Male aggregates are exact unions, female
+aggregates are near-coincident but not byte-exact. Never claim female exact
+geometric deduplication. All 17 earlier GLB hashes are unchanged (19 total now).
+
+Male16/84/85 have name versus label/concept conflicts; 37/63 have placeholders,
+including source_spatial_entity for37. Generic bronchus86 is unspecified. Preserve
+qualified names/extras and clear cross-reference selection for all six; never
+invent a repaired ontology identity or exact airway-to-segment connection. The
+female embedded reference is v1.1 versus metadata v1.2, male unversioned.
+
+An original 11-target alveolar concept separates airspace, type I/type II cells,
+surfactant, extracellular/endothelial interfaces, blood, macrophage and the three
+processes ventilation/diffusion/perfusion. No measured microscopic geometry,
+registered histology, physiology or copied source figure is supplied. Six tours/
+29 steps, 20 draft self-checks and 943 local correction contexts remain unapproved
+and unsubmitted. All acceptedPhases stay empty; G25 and every earlier gate open.
+
+The Sites skill/helper is now installed at
+`/root/.codex/plugins/cache/openai-curated-remote/sites/1.1.0/`; discover again if
+moved. Source helper still owns opening, commit/push and packaging. Its managed
+static archive includes `dist/.openai/hosting.json` as one helper-owned extra,
+matching the root source manifest; compare all other archive files to dist.
+Use a fresh /tmp archive directory, verify gzip/SHA stability and every file.
+Do not reuse expired credentials or an older supported-helper result.
+
+Browser capability changed in this session: `cua_repl.js` is available and the
+current Sites skill directs `sites-preview start /workspace/sites/human-atlas`.
+Read its managed preview reference and CUA documentation before any use. Open
+only http://terminal.local:4173/ in the cloud browser; hosted URLs are unreachable
+there. The cloud Chrome cannot start WebGL, but DOM/SVG/fallback tests pass with
+specific evidence in lungs-browser-check.json. This does not accept actual 3D,
+Safari, Mac/iPad, screen-reader, learner or scientific content. Do not install
+browsers, change graphics flags or use an alternative browser-control path.
+
+Next runnable bounded Phase5 task: licensed liver/digestive-organ source audit,
+including any actually supplied subregions/vessels, exact identities and separate
+source frames. Do not invent vascular joins, registered lobules/cells or bile
+flow/physiology measurements. Do not repeat completed respiratory/heart/urinary/
+molecular audits as new progress. Keep the owner-only audience and disabled
+schedules. Do not contact/appoint reviewers or spend money.
+
+## Retained heart checkpoint (0.14.0)
 
 Read `docs/phase-5-heart.md`. `heart.html` now supplies 14 female and 14 male
 HRA source selections: four chamber surfaces, one septum, four static valves
@@ -58,14 +106,9 @@ G24 and all earlier gates remain open. Source/CPU checks and eight offline heart
 projections/map inspection are not expert, browser/WebGL, learner, accessibility
 or Mac/iPad acceptance. Keep acceptedPhases empty and medicalApproval false.
 
-The next runnable bounded Phase 5 milestone is a respiratory asset/source audit:
-lungs and any actually supplied airway/region objects. Verify source frames,
-sex/reference coverage, actual labels/geometry and lawful versions before
-implementation. Do not invent alveoli, ventilation, vascular connections or
-registered histological depth. Do not repeat completed heart/urinary/molecular
-research as new progress. Broad organ coverage and all independent acceptance
-remain open. Continue private publication within the same owner-only audience;
-do not extend disabled schedules or contact/appoint reviewers.
+The respiratory task proposed at this checkpoint is implemented in 0.15.0 above.
+Continue with the digestive-organ nextRunnable record. Broad organ coverage and
+all independent acceptance remain open; preserve the private audience and gates.
 
 ## Retained urinary, molecular and learning checkpoint (0.13.0)
 
