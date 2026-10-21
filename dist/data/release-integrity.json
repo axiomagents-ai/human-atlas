@@ -1,11 +1,11 @@
 {
-  "release": "0.20.0",
+  "release": "0.21.0",
   "asOf": "2026-10-21",
   "files": [
     {
       "file": "app.js",
-      "bytes": 58728,
-      "sha256": "b93c1160dd2031cecb29f86d5f0220554e40b27d48c5b654bc58ef00aef85f90"
+      "bytes": 59121,
+      "sha256": "8ed459a5d42b153d4490bb99ab804f89f69c9c2e0c52255f2e8af11f337745d4"
     },
     {
       "file": "assets/bone-tissue/genthial-2017-figure8.jpg",
@@ -81,6 +81,11 @@
       "file": "assets/female-urinary.glb",
       "bytes": 6351420,
       "sha256": "d39e30995d5914effcafc3abfab3051518a49434c9b4f1213907b1dc59a9c694"
+    },
+    {
+      "file": "assets/male-biliary.glb",
+      "bytes": 128072,
+      "sha256": "f2cb34c851bd217e5e50c693d57774b9ab065144e69926ef2877afec464504c5"
     },
     {
       "file": "assets/male-bones.glb",
@@ -213,6 +218,41 @@
       "sha256": "acdea4e97ebad4f74a05eeba425401b740c127b38e67f98e30215370f2ee6db4"
     },
     {
+      "file": "biliary-content.js",
+      "bytes": 6664,
+      "sha256": "df6c5d3074e97dbe8545daef420bafd93747f2e9e1e3ec9b338c742d154269f9"
+    },
+    {
+      "file": "biliary-map.js",
+      "bytes": 5033,
+      "sha256": "24726fe71618a40d76773ca0ca2232bac79e3fe69335a123c0c43bbb9ad7c6f4"
+    },
+    {
+      "file": "biliary-state.js",
+      "bytes": 3430,
+      "sha256": "fae0e28a5fb0032f8cb5d80e923cde6f5ce5e55e9d65df14a480413d3ca1457e"
+    },
+    {
+      "file": "biliary-viewer.js",
+      "bytes": 1967,
+      "sha256": "97d4321a5c453ec482bffbeb4db84a5a7eaa0f3a73bad21aa23c722c6751a5ef"
+    },
+    {
+      "file": "biliary.css",
+      "bytes": 1761,
+      "sha256": "871566cfbb2805d7a152087289e005f48706edadc5a7dd41769fe523def7a2e2"
+    },
+    {
+      "file": "biliary.html",
+      "bytes": 8130,
+      "sha256": "32198d38c93edfed980ec3b6f2882211e932ae176074550601e0fd2ae9f82446"
+    },
+    {
+      "file": "biliary.js",
+      "bytes": 16611,
+      "sha256": "e09dc92c663e3e346c8b9b6963675ff9633a541bae94d2f83b1288dc60c66452"
+    },
+    {
       "file": "bone-tissue-data.js",
       "bytes": 7165,
       "sha256": "dad74c24db9ce66de49345a3f519d23bf44d52162bbfde1210b9b5f651dfc3c0"
@@ -265,7 +305,7 @@
     {
       "file": "colon.html",
       "bytes": 8315,
-      "sha256": "a0d45289df3c831d9f1a7d2826e012bfe08ff81bc997176c2e99c0ee7a7696d8"
+      "sha256": "3b28235eb0abc079bd131e3c8c3be4cd4b1d2ae182e793e9b6950e43a73b5c9c"
     },
     {
       "file": "colon.js",
@@ -284,8 +324,38 @@
     },
     {
       "file": "data/assets.json",
-      "bytes": 12812,
-      "sha256": "3dc0b8cb4579742ae3fb33ad79fa75520101398dbfc9bf3de2df99ba5ea247e0"
+      "bytes": 13261,
+      "sha256": "e16d3e004e14d596fbed827afb2b1fac8454b1f15e9ac016fd55d867fd917093"
+    },
+    {
+      "file": "data/biliary-browser-check.json",
+      "bytes": 882,
+      "sha256": "5dc22c89cc93d0de687f330bd15785717091641455750be95a24c57d449e3e40"
+    },
+    {
+      "file": "data/biliary-check.json",
+      "bytes": 736,
+      "sha256": "6c464ba61478032e2fcd5d2183875eeb72ca7c2cbdd5c4daf90f8fd40e5715ff"
+    },
+    {
+      "file": "data/biliary-evidence.json",
+      "bytes": 4854,
+      "sha256": "b8ef799be344594798bdd6843abd6e98896a9681a28692dcbdf7da22e22b9498"
+    },
+    {
+      "file": "data/biliary-source-check.json",
+      "bytes": 938,
+      "sha256": "b2f96787fe69079d6a6104a3455a9ce083060bee66d20e4f8226cceb210c10ed"
+    },
+    {
+      "file": "data/biliary-sources.json",
+      "bytes": 5213,
+      "sha256": "b056027b6d6588b6cb31c6910cd3a5e2947278234a9d261b23d2525b95ae67bb"
+    },
+    {
+      "file": "data/biliary.json",
+      "bytes": 12450,
+      "sha256": "cbde84b21e7f41e3f2f7ceb79c84cf4d406fa1b01abaa66d3e0608b139e8df19"
     },
     {
       "file": "data/bone-tissue-assets.json",
@@ -295,7 +365,7 @@
     {
       "file": "data/bone-tissue-check.json",
       "bytes": 831,
-      "sha256": "9fd520a14c2607982c6450bfc54d80e07a41e4188ef5181884acd149d8c186a6"
+      "sha256": "5cf963249f0512c148c829ea5be8c2e10c5f2fe917a305947baeee4d66630d42"
     },
     {
       "file": "data/bone-tissue-evidence.json",
@@ -335,7 +405,7 @@
     {
       "file": "data/coverage-evidence.json",
       "bytes": 7142,
-      "sha256": "4c4cf3760d9128380395b7ef2dc852024ae54c10519b8cab41649d65914de92b"
+      "sha256": "ee53e5f1f126896dc35a87cbf24fd4b8164cb96e0c6f1197528f4204804bd5f5"
     },
     {
       "file": "data/eye.json",
@@ -440,12 +510,12 @@
     {
       "file": "data/learning-review-check.json",
       "bytes": 529,
-      "sha256": "aab7708b0f548902f02163551fee5e29a881a875cc6df3dcca91d813f3b8f8c7"
+      "sha256": "436f0a332b3d4f40edc00e2d5a2b5c0bb2cc937cfb2bcae1881b8019e3febe09"
     },
     {
       "file": "data/learning.json",
-      "bytes": 78214,
-      "sha256": "597be336030ad5546244978c77b793850fdaa7622fdc7c807cbf73a6b188afff"
+      "bytes": 85751,
+      "sha256": "094663a7e048aac44b4bc3ad17cbbaa48d87a8c7256feb5b81e3684e127703c8"
     },
     {
       "file": "data/limb-check.json",
@@ -629,8 +699,8 @@
     },
     {
       "file": "data/phase-status.json",
-      "bytes": 21404,
-      "sha256": "70e5ca8910ebb224a509fd571f7dd1834c7a24cf498d74225d0da4c88c8882a3"
+      "bytes": 21855,
+      "sha256": "73a0c9c1a4cdee2e3dda0640cb06c29486d735fcb67a055cbf10d8142fc30c45"
     },
     {
       "file": "data/proteasome-evidence.json",
@@ -644,13 +714,13 @@
     },
     {
       "file": "data/review-register.json",
-      "bytes": 59013,
-      "sha256": "0607d5bd798ed325266760db6895753dfcdf4157481863d1459c3c32d662c7d7"
+      "bytes": 60659,
+      "sha256": "62b0921ed1245a1dddbebc29957b6186e0b4302b9e44f6935284d0e88cc9f680"
     },
     {
       "file": "data/review-targets.json",
-      "bytes": 246669,
-      "sha256": "c7ef936883d462a5acea5e00ce2997123e4c8de4d88739d1101c08c6dabda5ac"
+      "bytes": 250971,
+      "sha256": "08472886fb42d6f3e756bcfcb3b1167f02dbf7772583a410936e72c79e47c613"
     },
     {
       "file": "data/shoulder-check.json",
@@ -679,8 +749,8 @@
     },
     {
       "file": "data/sources.json",
-      "bytes": 59873,
-      "sha256": "a389a17dc936e22f2240916f5cc7cb071efac38f3a4d6b74dd794a16f41d6aee"
+      "bytes": 64189,
+      "sha256": "6b75af3c8b5246bef0cf1dfcfc8c50c5dd076725b7771fd427a7c59984828930"
     },
     {
       "file": "data/stomach-browser-check.json",
@@ -825,7 +895,7 @@
     {
       "file": "heart.html",
       "bytes": 8789,
-      "sha256": "ab40a6801f0413b14881c6809367290f881ecee30dffe78ecd1d84aa60eaf79e"
+      "sha256": "63864f8f07d619977fb75a0e5a00d18ee7773a1994f88e6e34affef0bdedf35d"
     },
     {
       "file": "heart.js",
@@ -839,8 +909,8 @@
     },
     {
       "file": "index.html",
-      "bytes": 12719,
-      "sha256": "5d69423da1e3220c938e43d0de57527e4487362c95848502c051a80414d5fca6"
+      "bytes": 12874,
+      "sha256": "fff4ea7beb6770f8fdd1731ca2eca30ba94215545436b617e57e994a02677b52"
     },
     {
       "file": "intestine-content.js",
@@ -870,7 +940,7 @@
     {
       "file": "intestine.html",
       "bytes": 8252,
-      "sha256": "4493ac5d02f525533c6193faa93a00708cc3a4f0741d557ba090d6ebcb1061bb"
+      "sha256": "31e7b6cc85e0b2d62d5a8eb3d3b998a63c76e87ecc1ad3462c6a8f8e3b11e7e8"
     },
     {
       "file": "intestine.js",
@@ -915,7 +985,7 @@
     {
       "file": "learn.html",
       "bytes": 2624,
-      "sha256": "ecf2042c339c0a9c0fab4613b625ceed64ba8ecff3d7aae8bb18e942fd622da4"
+      "sha256": "fb187aa42fdb0be217f9c8c7adc6bfee949e33017c3db03bb8b09ca159961c3e"
     },
     {
       "file": "learning-state.js",
@@ -980,7 +1050,7 @@
     {
       "file": "liver.html",
       "bytes": 8717,
-      "sha256": "eaec6ebdb6affe7fb41082a755559c3848e1dad61b7e564ee9b731188ee75d12"
+      "sha256": "c57f280b920f8214813b50578a7a74199b822bb8228c95f8c42a683cbda44324"
     },
     {
       "file": "liver.js",
@@ -1020,7 +1090,7 @@
     {
       "file": "lungs.html",
       "bytes": 8916,
-      "sha256": "dbb95aa54c3eada67b1782e152934cccc0a33e34da2c1d51b39016959227f5ba"
+      "sha256": "510ff123f8513d35810b4c20aff1d1e3046543f68c06c064ea9675188939252e"
     },
     {
       "file": "lungs.js",
@@ -1100,7 +1170,7 @@
     {
       "file": "pancreas.html",
       "bytes": 8100,
-      "sha256": "160526f64fff0e7c2397550d68b2afdb07c302026b2c57f3c7ea385cfee814ae"
+      "sha256": "500de69ae0842de12805eccae4e6b65fd0b44a7ee553237fbac411fc67dae8d1"
     },
     {
       "file": "pancreas.js",
@@ -1150,7 +1220,7 @@
     {
       "file": "review.html",
       "bytes": 4640,
-      "sha256": "95c3e8f7ce018f8da1925dcd5cc9469420c59d5abf2d2af92aacab593471bf68"
+      "sha256": "2fcccf728aee4c9da89159778e79d62d486d0748c0c2ad0e7aa48ef44ba0b885"
     },
     {
       "file": "review.js",
@@ -1206,6 +1276,96 @@
       "file": "sources/BMFToolkit-README.txt",
       "bytes": 1570,
       "sha256": "af35e31d146bf45b1d763ec4b6fd5bbb7ea12ec31d8ac55320326e5a53c29462"
+    },
+    {
+      "file": "sources/bp3d-biliary/audit-summary.md",
+      "bytes": 2254,
+      "sha256": "7bad7344783f7d940d1c11603fab09abb126c0a1e5f8821826c23ad09342e9a4"
+    },
+    {
+      "file": "sources/bp3d-biliary/audit.json",
+      "bytes": 16153,
+      "sha256": "441a9c4d0d315ec365070bad5428c3d0e84da9559427be7c4ce044987403da98"
+    },
+    {
+      "file": "sources/bp3d-biliary/baseline-0.20-assets.json",
+      "bytes": 13973,
+      "sha256": "77f5b624d4e8f5d9d536665b3657155266bcc8fcc2735ea6cd079dfa7636035c"
+    },
+    {
+      "file": "sources/bp3d-biliary/concept-sources.json",
+      "bytes": 4222,
+      "sha256": "d48bdc00e0fbc5cd0087b6342202b2837ac7b1ba15fba56ed77cbb8ea011352d"
+    },
+    {
+      "file": "sources/bp3d-biliary/CREDIT.md",
+      "bytes": 778,
+      "sha256": "5014c7ac5122876254465ba778b58809d2619d743b642e0f91ee46a2b19d7432"
+    },
+    {
+      "file": "sources/bp3d-biliary/FJ2817.obj",
+      "bytes": 144859,
+      "sha256": "6ac50f710bc24344ce81bf63bcf2bb1250b2c765bd3d3feb6a893840c1434918"
+    },
+    {
+      "file": "sources/bp3d-biliary/FJ3079.obj",
+      "bytes": 80800,
+      "sha256": "31a8cf303123987ddd1a3092b9a7c5ceb092fc10afce61193f40e1fe43af845f"
+    },
+    {
+      "file": "sources/bp3d-biliary/FJ3080.obj",
+      "bytes": 17016,
+      "sha256": "8f7a2604f762392129842c1a7251be006b00bfe9211698d48d0e6dd2bd512d28"
+    },
+    {
+      "file": "sources/bp3d-biliary/FJ3096.obj",
+      "bytes": 49991,
+      "sha256": "11a5891a14162d16c8f919d5a8da6d1e7ca243f7c0d8697f6f10aceed587e97a"
+    },
+    {
+      "file": "sources/bp3d-biliary/FJ3123.obj",
+      "bytes": 12973,
+      "sha256": "5a14237d388e8c716a56c54e51dcccc3f89d187f1cf0d4eb4e0e04c1a7aac405"
+    },
+    {
+      "file": "sources/bp3d-biliary/hra-availability.json",
+      "bytes": 336,
+      "sha256": "3aa7cddffc7c8b2902c080b2f33c08ed70d9b93955225d0be70e64622710cafd"
+    },
+    {
+      "file": "sources/bp3d-biliary/isa_element_parts.txt",
+      "bytes": 1081344,
+      "sha256": "ff0df5b446ab3cf5e6f7edeff2ee6ec181bee18ec6e71c0e964c7d72681e8761"
+    },
+    {
+      "file": "sources/bp3d-biliary/ontology-check.json",
+      "bytes": 2300,
+      "sha256": "f5cc768a0d1cea0df26dc1535e2405a8210d13eaa96da928d65b071be793edde"
+    },
+    {
+      "file": "sources/bp3d-biliary/ontology/FMA14539.json",
+      "bytes": 3228,
+      "sha256": "540130de843c7bdc145d9543c9e4140dbb7fa80ca7d37edead9694d3a501d56e"
+    },
+    {
+      "file": "sources/bp3d-biliary/ontology/FMA14668.json",
+      "bytes": 3053,
+      "sha256": "40179713ecf9b1847fb8609f01e89a4f8b2e452ff6658198e247a516cc1763ca"
+    },
+    {
+      "file": "sources/bp3d-biliary/ontology/FMA14669.json",
+      "bytes": 3008,
+      "sha256": "6817fe7ad776a42a3977457a941ff37878b2d6cba229459f5e41e7d3d843fc0d"
+    },
+    {
+      "file": "sources/bp3d-biliary/ontology/FMA14670.json",
+      "bytes": 3009,
+      "sha256": "6b950659f2bcfcc87fce6c87bcb8e6f5921879f96fc23dd890b5318ce71486f0"
+    },
+    {
+      "file": "sources/bp3d-biliary/ontology/FMA7202.json",
+      "bytes": 6886,
+      "sha256": "b028f810f0df5f074c879693b2dcb85f59649f969639657c8bd48185ccd3c87c"
     },
     {
       "file": "sources/bp3d-detail/isa_element_parts.txt",
@@ -2975,7 +3135,7 @@
     {
       "file": "stomach.html",
       "bytes": 8023,
-      "sha256": "cb70df437188bb4c43ed570c48fbda76a3f53ca3b6a87707e564b534afc7af6e"
+      "sha256": "59a29d224e62f514bb7623c640068d24bcd9fdb286763ee68e9055f0c0b4575a"
     },
     {
       "file": "stomach.js",

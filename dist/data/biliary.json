@@ -1,0 +1,327 @@
+[
+  {
+    "id": "gb-male-fj2817",
+    "name": "Gallbladder",
+    "reference": "male",
+    "group": "region",
+    "role": "FMA7202",
+    "sourceName": "Gallbladder",
+    "sourceLabel": "Gallbladder",
+    "sourceConcept": "FMA7202",
+    "sourceFile": "FJ2817.obj",
+    "sourceMesh": "FJ2817",
+    "sourceNode": null,
+    "sourceParent": null,
+    "sourceExtras": {
+      "Compatibility version": "4.0",
+      "File ID": "FJ2817",
+      "Representation ID": "BP9029",
+      "Build-up logic": "FMA 3.0 is_a",
+      "Concept ID": "FMA7202",
+      "English name": "Gallbladder"
+    },
+    "sourceAttributes": {
+      "positions": "v",
+      "normals": "vn",
+      "faces": "f"
+    },
+    "sourceSHA256": "6ac50f710bc24344ce81bf63bcf2bb1250b2c765bd3d3feb6a893840c1434918",
+    "identityUncertain": false,
+    "summary": "A complete supplied reduced male BodyParts3D source surface. No functional lumen, wall layers, flow, junction patency or microscopic epithelium is reconstructed.",
+    "labelNote": "Male source only; no female counterpart is supplied here. Original surface and source normals are retained with the documented millimetre-to-metre axis conversion. Source labels are retained: no separately identified common bile duct is supplied. Common hepatic duct is not relabelled. Surface proximity does not establish a functional or watertight junction.",
+    "synonyms": [
+      "gallbladder",
+      "bile",
+      "gall bladder"
+    ],
+    "sources": [
+      "bp3d-biliary",
+      "bp3d-construction"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.21.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 1202,
+    "triangles": 2396,
+    "sourcePositionFloat64SHA256": "be994ac89330673cfcae1be68b8666140a9e50a7173851f10bf248695ff13f69",
+    "sourceNormalFloat64SHA256": "719c13db3cb8b5cd43ee2d82d7e522031e89059b87c1b1ca0c566aec3d0fd016",
+    "positionSHA256": "8bb02b7919124696fa421dbbc231d3141a44a2f176929513c368fb4e4afaf063",
+    "normalSHA256": "d9fe7fb02c5531b9bdf66054dd31e58cd8f330f4f0258235d5bf0c34913e764c",
+    "indexSHA256": "dc54731d97668ffe0dac985c7bccc490be87f5b5fe55fad6eda0e171b1797a42",
+    "bounds": [
+      [
+        -0.06328170001506805,
+        1.051069974899292,
+        0.13015100359916687
+      ],
+      [
+        -0.02684039995074272,
+        1.091480016708374,
+        0.17856000363826752
+      ]
+    ]
+  },
+  {
+    "id": "gb-male-fj3080",
+    "name": "Cystic duct",
+    "reference": "male",
+    "group": "region",
+    "role": "FMA14539",
+    "sourceName": "Cystic duct",
+    "sourceLabel": "Cystic duct",
+    "sourceConcept": "FMA14539",
+    "sourceFile": "FJ3080.obj",
+    "sourceMesh": "FJ3080",
+    "sourceNode": null,
+    "sourceParent": null,
+    "sourceExtras": {
+      "Compatibility version": "4.0",
+      "File ID": "FJ3080",
+      "Representation ID": "BP9078",
+      "Build-up logic": "FMA 3.0 is_a",
+      "Concept ID": "FMA14539",
+      "English name": "Cystic duct"
+    },
+    "sourceAttributes": {
+      "positions": "v",
+      "normals": "vn",
+      "faces": "f"
+    },
+    "sourceSHA256": "8f7a2604f762392129842c1a7251be006b00bfe9211698d48d0e6dd2bd512d28",
+    "identityUncertain": false,
+    "summary": "A complete supplied reduced male BodyParts3D source surface. No functional lumen, wall layers, flow, junction patency or microscopic epithelium is reconstructed.",
+    "labelNote": "Male source only; no female counterpart is supplied here. Original surface and source normals are retained with the documented millimetre-to-metre axis conversion. Source labels are retained: no separately identified common bile duct is supplied. Common hepatic duct is not relabelled. Surface proximity does not establish a functional or watertight junction.",
+    "synonyms": [
+      "cystic duct",
+      "bile",
+      "biliary duct"
+    ],
+    "sources": [
+      "bp3d-biliary",
+      "bp3d-construction"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.21.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 156,
+    "triangles": 278,
+    "sourcePositionFloat64SHA256": "66916b437b1b2fd5cb533f78326c2390d49da6d9777f45206115cd16c38c3643",
+    "sourceNormalFloat64SHA256": "46f54fd6d744f18159ae32d07efd1385fcec08eb33ebc35abbca711a1342a9e1",
+    "positionSHA256": "c6d5da9340660b20bf26f05190473fc4cd7a257c89611ce339185fa3d0b7fbec",
+    "normalSHA256": "61d36baf8a6be35a7c261487c7147d541adf0ea7b93dade0bca362c961334166",
+    "indexSHA256": "3aab38e38a58ed130aaaa0fa1b14abf243502aa641138c02b05eccd37d930220",
+    "bounds": [
+      [
+        -0.029680199921131134,
+        1.0791599750518799,
+        0.1284410059452057
+      ],
+      [
+        -0.0208979994058609,
+        1.0913499593734741,
+        0.13778600096702576
+      ]
+    ]
+  },
+  {
+    "id": "gb-male-fj3079",
+    "name": "Common hepatic duct",
+    "reference": "male",
+    "group": "region",
+    "role": "FMA14668",
+    "sourceName": "Common hepatic duct",
+    "sourceLabel": "Common hepatic duct",
+    "sourceConcept": "FMA14668",
+    "sourceFile": "FJ3079.obj",
+    "sourceMesh": "FJ3079",
+    "sourceNode": null,
+    "sourceParent": null,
+    "sourceExtras": {
+      "Compatibility version": "4.0",
+      "File ID": "FJ3079",
+      "Representation ID": "BP9079",
+      "Build-up logic": "FMA 3.0 is_a",
+      "Concept ID": "FMA14668",
+      "English name": "Common hepatic duct"
+    },
+    "sourceAttributes": {
+      "positions": "v",
+      "normals": "vn",
+      "faces": "f"
+    },
+    "sourceSHA256": "31a8cf303123987ddd1a3092b9a7c5ceb092fc10afce61193f40e1fe43af845f",
+    "identityUncertain": false,
+    "summary": "A complete supplied reduced male BodyParts3D source surface. No functional lumen, wall layers, flow, junction patency or microscopic epithelium is reconstructed.",
+    "labelNote": "Male source only; no female counterpart is supplied here. Original surface and source normals are retained with the documented millimetre-to-metre axis conversion. Source labels are retained: no separately identified common bile duct is supplied. Common hepatic duct is not relabelled. Surface proximity does not establish a functional or watertight junction.",
+    "synonyms": [
+      "common hepatic duct",
+      "bile",
+      "biliary duct"
+    ],
+    "sources": [
+      "bp3d-biliary",
+      "bp3d-construction"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.21.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 684,
+    "triangles": 1364,
+    "sourcePositionFloat64SHA256": "560d95249d3e7008220a15909c127f01a2b454da962d85b02dc48080f19de96c",
+    "sourceNormalFloat64SHA256": "99fd55a487a82b3a56ee998d7c3d0db67703c0bf2f27e45bbb3399488af20221",
+    "positionSHA256": "bc8df8b23c6b1f23c6e79f6f0a6dfa6f4c0f3f5ca1e4e4b030b3c2adb1b98d70",
+    "normalSHA256": "9a3ae8f9ad93d46838a7d181df68ef45dfada2badbe1610fc66e5963a1f8d036",
+    "indexSHA256": "bb120bd7b5bf01ffa2797bd5dbe301c875ba662aae41a5001c9ffb3ef886f0c5",
+    "bounds": [
+      [
+        -0.043682001531124115,
+        1.0195800065994263,
+        0.1070370003581047
+      ],
+      [
+        -0.017862999811768532,
+        1.1038700342178345,
+        0.1445080041885376
+      ]
+    ]
+  },
+  {
+    "id": "gb-male-fj3123",
+    "name": "Right hepatic duct",
+    "reference": "male",
+    "group": "region",
+    "role": "FMA14669",
+    "sourceName": "Right hepatic duct",
+    "sourceLabel": "Right hepatic duct",
+    "sourceConcept": "FMA14669",
+    "sourceFile": "FJ3123.obj",
+    "sourceMesh": "FJ3123",
+    "sourceNode": null,
+    "sourceParent": null,
+    "sourceExtras": {
+      "Compatibility version": "4.0",
+      "File ID": "FJ3123",
+      "Representation ID": "BP9268",
+      "Build-up logic": "FMA 3.0 is_a",
+      "Concept ID": "FMA14669",
+      "English name": "Right hepatic duct"
+    },
+    "sourceAttributes": {
+      "positions": "v",
+      "normals": "vn",
+      "faces": "f"
+    },
+    "sourceSHA256": "5a14237d388e8c716a56c54e51dcccc3f89d187f1cf0d4eb4e0e04c1a7aac405",
+    "identityUncertain": false,
+    "summary": "A complete supplied reduced male BodyParts3D source surface. No functional lumen, wall layers, flow, junction patency or microscopic epithelium is reconstructed.",
+    "labelNote": "Male source only; no female counterpart is supplied here. Original surface and source normals are retained with the documented millimetre-to-metre axis conversion. Source labels are retained: no separately identified common bile duct is supplied. Common hepatic duct is not relabelled. Surface proximity does not establish a functional or watertight junction.",
+    "synonyms": [
+      "right hepatic duct",
+      "bile",
+      "biliary duct"
+    ],
+    "sources": [
+      "bp3d-biliary",
+      "bp3d-construction"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.21.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 115,
+    "triangles": 226,
+    "sourcePositionFloat64SHA256": "a50de0492a331f447a023150a52eb988f3011e60c2bbfe4205be2bcc4151f2da",
+    "sourceNormalFloat64SHA256": "2c1df343422dc0fc0238f9faacf3cb6b98034115ba0b3e99b3868b1b5ae847ff",
+    "positionSHA256": "28589e60e09aff5b6eb0e4383ff195425dc4b503019ffdb6ffb73ed47732311a",
+    "normalSHA256": "14eff8f7046713116ebafe01526aafe753dda3861828f20415f07ec6fe57af43",
+    "indexSHA256": "06ec13e02f576dcacd419d800eecd31827ff855875aec35c30c675a125449c0d",
+    "bounds": [
+      [
+        -0.03128410130739212,
+        1.0993499755859375,
+        0.1400109976530075
+      ],
+      [
+        -0.021766599267721176,
+        1.107509970664978,
+        0.14747099578380585
+      ]
+    ]
+  },
+  {
+    "id": "gb-male-fj3096",
+    "name": "Left hepatic duct",
+    "reference": "male",
+    "group": "region",
+    "role": "FMA14670",
+    "sourceName": "Left hepatic duct",
+    "sourceLabel": "Left hepatic duct",
+    "sourceConcept": "FMA14670",
+    "sourceFile": "FJ3096.obj",
+    "sourceMesh": "FJ3096",
+    "sourceNode": null,
+    "sourceParent": null,
+    "sourceExtras": {
+      "Compatibility version": "4.0",
+      "File ID": "FJ3096",
+      "Representation ID": "BP8715",
+      "Build-up logic": "FMA 3.0 is_a",
+      "Concept ID": "FMA14670",
+      "English name": "Left hepatic duct"
+    },
+    "sourceAttributes": {
+      "positions": "v",
+      "normals": "vn",
+      "faces": "f"
+    },
+    "sourceSHA256": "11a5891a14162d16c8f919d5a8da6d1e7ca243f7c0d8697f6f10aceed587e97a",
+    "identityUncertain": false,
+    "summary": "A complete supplied reduced male BodyParts3D source surface. No functional lumen, wall layers, flow, junction patency or microscopic epithelium is reconstructed.",
+    "labelNote": "Male source only; no female counterpart is supplied here. Original surface and source normals are retained with the documented millimetre-to-metre axis conversion. Source labels are retained: no separately identified common bile duct is supplied. Common hepatic duct is not relabelled. Surface proximity does not establish a functional or watertight junction.",
+    "synonyms": [
+      "left hepatic duct",
+      "bile",
+      "biliary duct"
+    ],
+    "sources": [
+      "bp3d-biliary",
+      "bp3d-construction"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.21.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 428,
+    "triangles": 848,
+    "sourcePositionFloat64SHA256": "cd85c84738ae4b079712b72fb069aeb9193c3e4b0081cfacedb989ea20dd447e",
+    "sourceNormalFloat64SHA256": "8e7740474942e4ccb76d3ef3a36911c9d08b7739b8d6e675c6379a875a674e82",
+    "positionSHA256": "3cbc48c04e5b43e07e4c7cd01d77368b3e60876d2151d239e25192142a520a45",
+    "normalSHA256": "45b06d6bf4e7a822e1d8d17d58c8feadb81bbd2ef85e964c8b783a552a8bf690",
+    "indexSHA256": "1e8f068becb4794fe4d86486c75cfce9ff4138238786e213e0dba15889bc01dd",
+    "bounds": [
+      [
+        -0.02577259950339794,
+        1.0992900133132935,
+        0.14004099369049072
+      ],
+      [
+        0.0073944698087871075,
+        1.1299999952316284,
+        0.15742899477481842
+      ]
+    ]
+  }
+]

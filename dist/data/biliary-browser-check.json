@@ -1,0 +1,20 @@
+{
+  "release": "0.21.0",
+  "date": "2026-10-21",
+  "browserTested": true,
+  "scope": "Supported Chrome preview DOM, SVG and WebGL failure fallback only",
+  "schematicPointerTargetsPassed": 12,
+  "keyboard": "End and ArrowUp focus navigation; Enter activates list and SVG targets",
+  "sourceIdentity": "Common hepatic duct FJ3079 / FMA14668 retained; focus and isolate disabled after WebGL failure",
+  "femaleUnavailable": true,
+  "savedViewSurvivesReload": true,
+  "explanationDepthSurvivesReload": true,
+  "guidedRoute": "Five steps visible; totals 59 steps / 44 questions",
+  "clipboard": "Copy failed gracefully with copy-browser-address fallback; clipboard success not verified",
+  "screenshot": "docs/qa/biliary-concept-browser.jpg",
+  "browser3DTested": false,
+  "webglAvailable": false,
+  "browserAcceptance": false,
+  "deviceAcceptance": false,
+  "medicalApproval": false
+}

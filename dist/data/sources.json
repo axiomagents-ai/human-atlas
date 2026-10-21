@@ -1006,14 +1006,6 @@
     "accessed": "2026-10-21"
   },
   {
-    "id": "niddk-digestion",
-    "title": "NIDDK — Your Digestive System & How it Works",
-    "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works",
-    "section": "What happens to the digested food?",
-    "use": "Absorbed simple sugars and amino acids are carried by blood toward liver; distinct lymph transport of dietary lipid. Avoid blanket nutrient rules.",
-    "accessed": "2026-10-21"
-  },
-  {
     "id": "siu-lacteals",
     "title": "Southern Illinois University School of Medicine — Histology of the Gastrointestinal System",
     "url": "https://histology.siu.edu/erg/giguide.htm",
@@ -1129,14 +1121,6 @@
     "accessed": "2026-10-21"
   },
   {
-    "id": "bp3d-construction",
-    "title": "Mitsuhashi et al. — BodyParts3D construction",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2686534/",
-    "section": "Nucleic Acids Research 37, D782–D785; Construction process",
-    "use": "An MRI-based framework supplemented and edited with anatomical references. Source-derived reconstruction is distinct from a raw scan.",
-    "accessed": "2026-10-20"
-  },
-  {
     "id": "niddk-stomach-digestion",
     "title": "NIDDK — Your Digestive System & How it Works",
     "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works",
@@ -1191,5 +1175,128 @@
     "section": "Pyloric-antrum gland description and answer",
     "use": "G-cell/gastrin example explicitly separated from the fundic/body gland: blood destination, not gastric lumen.",
     "accessed": "2026-10-21"
+  },
+  {
+    "id": "bp3d-biliary",
+    "title": "BodyParts3D 4.0 · male gallbladder and four named duct surfaces",
+    "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+    "section": "IS-A 99% polygon-reduction archive; FJ2817/FMA7202; FJ3080/FMA14539; FJ3079/FMA14668; FJ3123/FMA14669; FJ3096/FMA14670",
+    "use": "Complete supplied reduced surfaces. Current publisher licence CC BY4.0; legacy OBJ headers retain earlier CC BY-SA2.1 Japan text. No app approval.",
+    "license": "CC BY 4.0",
+    "accessed": "2026-10-21"
+  },
+  {
+    "id": "bp3d-construction",
+    "title": "Mitsuhashi et al. — BodyParts3D construction",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2686534/",
+    "section": "Nucleic Acids Research 37, D782–D785; Construction process",
+    "use": "An MRI-based framework supplemented and edited with anatomical references. Source-derived reconstruction is distinct from a raw scan.",
+    "accessed": "2026-10-20"
+  },
+  {
+    "id": "niddk-digestion",
+    "title": "Your Digestive System & How it Works",
+    "organization": "NIDDK, NIH",
+    "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works",
+    "section": "Liver; Gallbladder",
+    "supports": [
+      "Liver makes bile",
+      "Bile can travel to gallbladder for storage or small intestine for use",
+      "Gallbladder stores bile and releases it during eating"
+    ],
+    "accessed": "2026-10-21",
+    "derivedTargetWords": 36,
+    "reviewState": "draft",
+    "reviewer": null,
+    "reviewedAt": null
+  },
+  {
+    "id": "niddk-biliary",
+    "title": "Definition & Facts for Gallstones",
+    "organization": "NIDDK, NIH",
+    "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/gallstones/definition-facts",
+    "section": "What is the biliary tract?",
+    "supports": [
+      "Gallbladder stores bile",
+      "Biliary ducts carry bile to duodenum"
+    ],
+    "limitations": "Only normal anatomy facts used; no disease or treatment guidance.",
+    "accessed": "2026-10-21",
+    "derivedTargetWords": 41,
+    "reviewState": "draft",
+    "reviewer": null,
+    "reviewedAt": null
+  },
+  {
+    "id": "hopkins-biliary",
+    "title": "Biliary System Anatomy and Functions",
+    "organization": "Johns Hopkins Medicine",
+    "url": "https://www.hopkinsmedicine.org/health/conditions-and-diseases/biliary-system-anatomy-and-functions",
+    "section": "Anatomy of the biliary system",
+    "supports": [
+      "Right and left hepatic ducts form common hepatic duct",
+      "Common hepatic and cystic ducts join to form common bile duct",
+      "Common bile duct travels toward duodenum",
+      "Not all bile is routed through gallbladder"
+    ],
+    "limitations": "Usual simplified route, not universal duct anatomy; numeric storage fraction omitted.",
+    "accessed": "2026-10-21",
+    "derivedTargetWords": 45,
+    "reviewState": "draft",
+    "reviewer": null,
+    "reviewedAt": null
+  },
+  {
+    "id": "glasgow-cystic",
+    "title": "Investigation of the functional three-dimensional anatomy of the human cystic duct: A single helix?",
+    "organization": "University of Glasgow repository; Bird et al., Clinical Anatomy 19, 528–534 (2006)",
+    "url": "https://eprints.gla.ac.uk/13231/",
+    "section": "Abstract",
+    "doi": "10.1002/ca.20219",
+    "supports": [
+      "Cystic duct allows hepatic bile entry and gallbladder bile expulsion",
+      "Flow may occur in both directions"
+    ],
+    "limitations": "Abstract only; no flow rates, valve mechanics, or generalized cast geometry reproduced.",
+    "accessed": "2026-10-21",
+    "derivedTargetWords": 24,
+    "reviewState": "draft",
+    "reviewer": null,
+    "reviewedAt": null
+  },
+  {
+    "id": "columbia-gallbladder",
+    "title": "Gall Bladder — Histology Lab Manual",
+    "organization": "Columbia University",
+    "url": "https://histologylab.ctl.columbia.edu/lab17/gall-bladder/",
+    "section": "Slide 115, Gallbladder H&E",
+    "supports": [
+      "Convoluted mucosa",
+      "Simple columnar epithelium with microvillus border",
+      "Lamina propria with blood vessels"
+    ],
+    "limitations": "Human slide confirmed by slide index; no image reproduced. Not a full wall or cell inventory.",
+    "specimenVerificationUrl": "https://histologylab.ctl.columbia.edu/slide_index/",
+    "accessed": "2026-10-21",
+    "derivedTargetWords": 87,
+    "reviewState": "draft",
+    "reviewer": null,
+    "reviewedAt": null
+  },
+  {
+    "id": "pennstate-transport",
+    "title": "EM083 Gallbladder — Simple Columnar Epithelium",
+    "organization": "Penn State-hosted Histology Guide; T. Clark Brelje and Robert L. Sorenson",
+    "url": "https://histopathology.pennstatehealth.net/EM-view/EM-083-gallbladder/02-photo-1.html",
+    "section": "Description of epithelial transport",
+    "supports": [
+      "Water and electrolytes move across epithelial lining as bile is concentrated"
+    ],
+    "limitations": "TEM specimen is dog; only qualitative explanatory prose used. No media copied and no human specimen claim.",
+    "accessed": "2026-10-21",
+    "derivedTargetWords": 25,
+    "reviewState": "draft",
+    "reviewer": null,
+    "reviewedAt": null
   }
 ]

@@ -1,0 +1,67 @@
+[
+  {
+    "curie": "FMA:7202",
+    "canonicalLookupIRI": "http://purl.org/sig/ont/fma/fma7202",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma7202",
+    "sha256": "b028f810f0df5f074c879693b2dcb85f59649f969639657c8bd48185ccd3c87c",
+    "terms": [
+      {
+        "label": "Gallbladder",
+        "iri": "http://purl.org/sig/ont/fma/fma7202",
+        "isObsolete": false
+      }
+    ]
+  },
+  {
+    "curie": "FMA:14539",
+    "canonicalLookupIRI": "http://purl.org/sig/ont/fma/fma14539",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma14539",
+    "sha256": "540130de843c7bdc145d9543c9e4140dbb7fa80ca7d37edead9694d3a501d56e",
+    "terms": [
+      {
+        "label": "Cystic duct",
+        "iri": "http://purl.org/sig/ont/fma/fma14539",
+        "isObsolete": false
+      }
+    ]
+  },
+  {
+    "curie": "FMA:14668",
+    "canonicalLookupIRI": "http://purl.org/sig/ont/fma/fma14668",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma14668",
+    "sha256": "40179713ecf9b1847fb8609f01e89a4f8b2e452ff6658198e247a516cc1763ca",
+    "terms": [
+      {
+        "label": "Common hepatic duct",
+        "iri": "http://purl.org/sig/ont/fma/fma14668",
+        "isObsolete": false
+      }
+    ]
+  },
+  {
+    "curie": "FMA:14669",
+    "canonicalLookupIRI": "http://purl.org/sig/ont/fma/fma14669",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma14669",
+    "sha256": "6817fe7ad776a42a3977457a941ff37878b2d6cba229459f5e41e7d3d843fc0d",
+    "terms": [
+      {
+        "label": "Right hepatic duct",
+        "iri": "http://purl.org/sig/ont/fma/fma14669",
+        "isObsolete": false
+      }
+    ]
+  },
+  {
+    "curie": "FMA:14670",
+    "canonicalLookupIRI": "http://purl.org/sig/ont/fma/fma14670",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma14670",
+    "sha256": "6b950659f2bcfcc87fce6c87bcb8e6f5921879f96fc23dd890b5318ce71486f0",
+    "terms": [
+      {
+        "label": "Left hepatic duct",
+        "iri": "http://purl.org/sig/ont/fma/fma14670",
+        "isObsolete": false
+      }
+    ]
+  }
+]

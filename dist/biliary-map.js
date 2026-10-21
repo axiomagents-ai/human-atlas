@@ -1,0 +1,25 @@
+import {biliaryParts} from './biliary-content.js';
+export function biliaryMap(){
+ const p=(id,body)=>{const r=biliaryParts.find(p=>p.id==='gb-s-'+id);return `<g data-part="${r.id}" role="button" tabindex="0" aria-label="${r.name}" aria-pressed="false">${body}</g>`;};
+ const box=(x,y,w,h,fill,lines)=>`<rect class="focus" x="${x}" y="${y}" width="${w}" height="${h}" rx="10" fill="${fill}" stroke="#aebbab"/>${lines.map((s,i)=>`<text x="${x+13}" y="${y+25+i*20}" font-size="14">${s}</text>`).join('')}`;
+ return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1000" role="group" aria-labelledby="gb-title gb-desc"><title id="gb-title">Bile production, storage, release and concentration</title><desc id="gb-desc">Original usual-route concept. Liver bile can reach duodenum without gallbladder storage. Cystic branch storage and release arrows represent different states. Separate epithelial concepts distinguish folds, cell microvilli and water/electrolyte absorption. No source joints, measured flow or universal duct arrangement.</desc><defs><marker id="gb-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#6e8e7d"/></marker></defs><rect width="900" height="1000" fill="#f6f5eb"/><g fill="#36503f" font-family="Arial,sans-serif"><text x="35" y="32" font-size="14" letter-spacing="1.5">BILIARY ROUTES · PRODUCTION, STORAGE AND RELEASE</text><text x="35" y="55" font-size="11" fill="#72816e">Original usual-route map · no measured lumen, donor registration or universal duct configuration</text>
+ ${p('hepatic-bile',box(35,82,300,75,'#d3bc9e',['Hepatic bile production','The liver makes bile']))}
+ ${p('common-hepatic',box(390,82,280,75,'#d6d9bd',['Common hepatic duct','After right + left hepatic ducts']))}
+ <path d="M340 120H382 M675 120H744V202" fill="none" stroke="#829b80" stroke-width="3" marker-end="url(#gb-arrow)" pointer-events="none"/>
+ ${p('common-bile',box(635,212,225,75,'#d4dabb',['Common bile duct','Concept-only downstream route']))}
+ ${p('duodenum',box(635,358,225,70,'#dcc4b4',['Duodenal destination','No pancreatic join drawn']))}
+ <path d="M746 292V350" stroke="#829b80" stroke-width="3" marker-end="url(#gb-arrow)" pointer-events="none"/>
+ ${p('storage-release',box(35,212,270,75,'#c8d9b8',['Gallbladder storage / release','Stores bile, does not make it']))}
+ ${p('cystic',box(360,212,215,75,'#d8d9bd',['Cystic duct','Branch to / from gallbladder']))}
+ <path d="M630 237H580 M355 237H312" stroke="#a6a872" stroke-width="3" marker-end="url(#gb-arrow)" pointer-events="none"/><path d="M310 270H352 M580 270H628" stroke="#6e9c8a" stroke-width="3" marker-end="url(#gb-arrow)" pointer-events="none"/>
+ <text x="35" y="320" font-size="12">← Storage context</text><text x="270" y="320" font-size="12">Release context →</text><text x="35" y="344" font-size="11" fill="#72816e">Cystic directions represent different states; no simultaneous measured flows.</text>
+ ${p('lumen',box(35,373,540,65,'#e8dfbf',['Gallbladder lumen · the bile-filled space','Cavity and epithelial lining are distinct concepts']))}
+ <text x="35" y="470" font-size="11">Liver bile can reach the intestine directly; gallbladder storage is not obligatory.</text>
+ <line x1="35" x2="860" y1="492" y2="492" stroke="#c6cdb7"/><text x="35" y="525" font-size="14" letter-spacing="1.3">SEPARATE LINING CONCEPT · DIFFERENT STRUCTURAL LEVELS</text>
+ ${p('folds',`<rect class="focus" x="35" y="550" width="270" height="150" rx="10" fill="#e2d8bf" stroke="#aebbab"/><path d="M55 637Q75 636 87 602Q102 566 119 603Q134 642 156 636Q174 630 189 604Q210 580 248 638H285V660H55Z" fill="#d6b49c" stroke="#aa8d78" stroke-width="3"/><text x="50" y="679" font-size="14">Mucosal folds · tissue contours</text>`)}
+ ${p('epithelium',box(340,550,250,75,'#d6b49c',['Columnar epithelium','A lining, not its lumen']))}
+ ${p('microvilli',box(625,550,235,75,'#d2ddc6',['Apical microvilli','Small cell-surface projections']))}
+ ${p('lamina',box(340,651,520,65,'#d2ddc6',['Lamina propria','Connective tissue supports the folded lining']))}
+ ${p('water',`<rect class="focus" x="35" y="754" width="825" height="180" rx="10" fill="#d2e0d6" stroke="#aebbab"/><text x="50" y="781" font-size="14">Bile concentration · qualitative water/electrolyte absorption</text><text x="50" y="813" font-size="12">Gallbladder lumen</text><rect x="295" y="837" width="520" height="20" fill="#d5b19a"/><text x="50" y="853" font-size="12">Epithelial lining</text><path d="M565 807V894" stroke="#6e8e7d" stroke-width="4" marker-end="url(#gb-arrow)"/><text x="50" y="911" font-size="12">Underlying tissue · no calibrated transport or fluid model</text>`)}
+ <text x="35" y="964" font-size="11" fill="#72816e">No fixed cell counts, wall thickness, concentration factor, flow, contraction or hormone-response simulation.</text><text x="35" y="986" font-size="11" fill="#72816e">Source geometry remains separate; common bile duct and duodenal destination are concepts, not supplied meshes.</text></g></svg>`;
+}

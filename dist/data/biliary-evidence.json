@@ -1,0 +1,100 @@
+{
+  "version": "0.21.0",
+  "reviewStatus": "draft",
+  "expertReviewer": null,
+  "expertReviewedAt": null,
+  "medicalApproval": false,
+  "browserTested": false,
+  "accessed": "2026-10-21",
+  "referenceCoverage": {
+    "male": 5,
+    "female": 0
+  },
+  "assets": [
+    {
+      "file": "assets/male-biliary.glb",
+      "bytes": 128072,
+      "sha256": "f2cb34c851bd217e5e50c693d57774b9ab065144e69926ef2877afec464504c5",
+      "objects": 5,
+      "triangles": 5112,
+      "source": "bp3d-biliary",
+      "bounds": [
+        [
+          -0.06328170001506805,
+          1.0195800065994263,
+          0.1070370003581047
+        ],
+        [
+          0.0073944698087871075,
+          1.1299999952316284,
+          0.17856000363826752
+        ]
+      ]
+    }
+  ],
+  "inputs": [
+    {
+      "file": "FJ2817.obj",
+      "sha256": "6ac50f710bc24344ce81bf63bcf2bb1250b2c765bd3d3feb6a893840c1434918",
+      "bytes": 144859,
+      "concept": "FMA7202",
+      "archiveMember": "FJ2817.obj"
+    },
+    {
+      "file": "FJ3080.obj",
+      "sha256": "8f7a2604f762392129842c1a7251be006b00bfe9211698d48d0e6dd2bd512d28",
+      "bytes": 17016,
+      "concept": "FMA14539",
+      "archiveMember": "FJ3080.obj"
+    },
+    {
+      "file": "FJ3079.obj",
+      "sha256": "31a8cf303123987ddd1a3092b9a7c5ceb092fc10afce61193f40e1fe43af845f",
+      "bytes": 80800,
+      "concept": "FMA14668",
+      "archiveMember": "FJ3079.obj"
+    },
+    {
+      "file": "FJ3123.obj",
+      "sha256": "5a14237d388e8c716a56c54e51dcccc3f89d187f1cf0d4eb4e0e04c1a7aac405",
+      "bytes": 12973,
+      "concept": "FMA14669",
+      "archiveMember": "FJ3123.obj"
+    },
+    {
+      "file": "FJ3096.obj",
+      "sha256": "11a5891a14162d16c8f919d5a8da6d1e7ca243f7c0d8697f6f10aceed587e97a",
+      "bytes": 49991,
+      "concept": "FMA14670",
+      "archiveMember": "FJ3096.obj"
+    }
+  ],
+  "archive": {
+    "file": "isa_BP3D_4.0_obj_99.zip",
+    "sha256": "40665852c49f218326590e204db91064a1ecfc3c6f8cbd7bbbcaac62c7cd409e",
+    "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_BP3D_4.0_obj_99.zip"
+  },
+  "metadata": {
+    "file": "isa_element_parts.txt",
+    "sha256": "ff0df5b446ab3cf5e6f7edeff2ee6ec181bee18ec6e71c0e964c7d72681e8761"
+  },
+  "preservation": {
+    "baseline": "sources/bp3d-biliary/baseline-0.20-assets.json",
+    "sha256": "77f5b624d4e8f5d9d536665b3657155266bcc8fcc2735ea6cd079dfa7636035c",
+    "priorAssets": 28
+  },
+  "transformations": [
+    "Exact OBJ vertex and source-normal order retained. Positions: (x,z,-y)/1000 from source millimetres to metres, then Float32. Normals: (nx,nz,-ny), then Float32; no recomputation. Every ordered triangle index retained as UInt32.",
+    "No smoothing, decimation, repair, welding, mirroring, organ clipping, registration or invented biliary branches. Teaching material replaces source material; display root recentering does not change stored coordinates."
+  ],
+  "limitations": [
+    "Checked HRA tree b036a91aaf7234f462b1249d4a5f4fb0e982f412 has no gallbladder/biliary path. Five male BodyParts3D elements are used; female geometry is unavailable, never mirrored or substituted.",
+    "Five unique elements: gallbladder, cystic duct, common hepatic duct, right hepatic duct and left hepatic duct. Generic bile-duct concepts aggregate these same duct meshes and are not imported again. No separately identified common bile duct exists in this mapping; do not relabel or extend common hepatic geometry.",
+    "Source-index boundary edges: gallbladder6, cystic46, left hepatic8; common and right hepatic0. These counts do not establish anatomical closure, tissue volume, lumen patency, connections or flow. No repairs, trimming, joins or wall-layer invention. Source header volumes are retained raw metadata, not app measurements.",
+    "Original bile-route and epithelial-concentration concepts are separate from source geometry, not registered tissue or a functional duct reconstruction. Liver produces bile; gallbladder stores and concentrates it. Cystic route includes storage and release directions, not a universal one-way pipe.",
+    "Usual duct topology is illustrative, with common bile duct and duodenal destination concept-only. No universal pancreatic-duct junction, microscopic layer inventory, fixed cell counts, transport rate, concentration, contraction or hormone-response simulation.",
+    "The male source is a constructed reference, not population norms or evidence of sex differences. No registration to HRA liver/pancreas/intestine modules. Current publisher licence CC BY4.0 is linked; legacy CC BY-SA2.1 Japan OBJ header wording is retained unchanged.",
+    "All content remains draft. No external art/micrograph/prose passage copied; independent scientific, actual WebGL/device, accessibility and learner acceptance remain open."
+  ],
+  "browserInspectionRecord": "data/biliary-browser-check.json"
+}

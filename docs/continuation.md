@@ -8,7 +8,7 @@ audience, or claim medical approval. Explain material choices and uncertainty.
 ## Resume from durable source
 
 This repository is the authoritative checkpoint. The Site is
-`appgprj_6ad6f22ed1848191a7fa4d669f5bd1d1`, currently at research edition 0.20.0.
+`appgprj_6ad6f22ed1848191a7fa4d669f5bd1d1`, currently at research edition 0.21.0.
 Use Sites `get_site` and a fresh write credential, then the supported Sites
 source helper before editing. Never rely on scratch paths from a prior run.
 Read README, CHANGELOG, the phase documents, `dist/data/phase-status.json` and
@@ -27,7 +27,11 @@ another session owns uncommitted changes, do not overwrite them: leave that run
 undisturbed and report deferred work. Never force-push to resolve concurrent
 changes. Re-read newer checkpoints and reconcile through the supported helper.
 
-## Current stomach/upper-GI checkpoint (0.20.0)
+## Current biliary checkpoint (0.21.0)
+
+Read docs/phase-5-biliary.md and data/biliary evidence/check reports. Five male surfaces, 12 separate concepts, no female or separately identified common bile duct geometry. All 31 gates remain open. Current totals: 12 tours / 59 steps / 44 questions / 1148 correction contexts. Next runnable audit: bounded spleen/lymphatic sources.
+
+## Previous stomach/upper-GI checkpoint (0.20.0)
 
 Read docs/phase-5-stomach.md. Pinned HRA tree has no stomach/esophagus files.
 The bounded alternative is male BodyParts3D 4.0 IS-A99 source: FJ2564/FMA7148
@@ -621,3 +625,7 @@ in a concise update with the literal Site URL. If all remaining tasks require a
 person, unavailable assets/capabilities or a decision, record that clearly and
 pause continuation rather than repeatedly claiming progress. The owner's
 overnight continuation schedule is bounded; do not extend it without a request.
+
+## Latest checkpoint · 0.21.0
+
+Biliary milestone complete as a draft; see phase-5-biliary.md. Next runnable task is a bounded spleen/lymphatic source audit. All acceptance gates remain open.

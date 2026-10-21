@@ -1,6 +1,6 @@
 {
   "name": "human-atlas",
-  "version": "0.20.0",
+  "version": "0.21.0",
   "private": true,
   "type": "module",
   "description": "Private, source-linked anatomy research prototype",
@@ -22,6 +22,7 @@
     "check:pancreas": "python scripts/check-pancreas-source.py && node scripts/check-pancreas.mjs",
     "check:intestine": "python scripts/check-intestine-source.py && node scripts/check-intestine.mjs",
     "check:colon": "python scripts/check-colon-source.py && node scripts/check-colon.mjs",
-    "check:stomach": "python scripts/check-stomach-source.py && node scripts/check-stomach.mjs"
+    "check:stomach": "python scripts/check-stomach-source.py && node scripts/check-stomach.mjs",
+    "check:biliary": "python scripts/check-biliary-source.py && node scripts/check-biliary.mjs"
   }
 }

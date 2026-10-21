@@ -1,5 +1,5 @@
 {
-  "version": "0.20.0",
+  "version": "0.21.0",
   "modules": [
     {
       "id": "body",
@@ -6472,6 +6472,115 @@
       ]
     },
     {
+      "id": "biliary",
+      "title": "Gallbladder, ducts & concentration",
+      "href": "biliary.html",
+      "targets": [
+        {
+          "id": "gb-male-fj2817",
+          "name": "Gallbladder",
+          "href": "biliary.html#stage=anatomy&reference=male&structure=gb-male-fj2817",
+          "reference": "male"
+        },
+        {
+          "id": "gb-male-fj3080",
+          "name": "Cystic duct",
+          "href": "biliary.html#stage=anatomy&reference=male&structure=gb-male-fj3080",
+          "reference": "male"
+        },
+        {
+          "id": "gb-male-fj3079",
+          "name": "Common hepatic duct",
+          "href": "biliary.html#stage=anatomy&reference=male&structure=gb-male-fj3079",
+          "reference": "male"
+        },
+        {
+          "id": "gb-male-fj3123",
+          "name": "Right hepatic duct",
+          "href": "biliary.html#stage=anatomy&reference=male&structure=gb-male-fj3123",
+          "reference": "male"
+        },
+        {
+          "id": "gb-male-fj3096",
+          "name": "Left hepatic duct",
+          "href": "biliary.html#stage=anatomy&reference=male&structure=gb-male-fj3096",
+          "reference": "male"
+        },
+        {
+          "id": "gb-s-hepatic-bile",
+          "name": "Hepatic bile production",
+          "href": "biliary.html#stage=micro&part=gb-s-hepatic-bile",
+          "reference": null
+        },
+        {
+          "id": "gb-s-common-hepatic",
+          "name": "Common hepatic duct",
+          "href": "biliary.html#stage=micro&part=gb-s-common-hepatic",
+          "reference": null
+        },
+        {
+          "id": "gb-s-cystic",
+          "name": "Cystic duct",
+          "href": "biliary.html#stage=micro&part=gb-s-cystic",
+          "reference": null
+        },
+        {
+          "id": "gb-s-common-bile",
+          "name": "Common bile duct",
+          "href": "biliary.html#stage=micro&part=gb-s-common-bile",
+          "reference": null
+        },
+        {
+          "id": "gb-s-lumen",
+          "name": "Gallbladder lumen",
+          "href": "biliary.html#stage=micro&part=gb-s-lumen",
+          "reference": null
+        },
+        {
+          "id": "gb-s-storage-release",
+          "name": "Storage and release",
+          "href": "biliary.html#stage=micro&part=gb-s-storage-release",
+          "reference": null
+        },
+        {
+          "id": "gb-s-duodenum",
+          "name": "Duodenal destination",
+          "href": "biliary.html#stage=micro&part=gb-s-duodenum",
+          "reference": null
+        },
+        {
+          "id": "gb-s-folds",
+          "name": "Mucosal folds",
+          "href": "biliary.html#stage=micro&part=gb-s-folds",
+          "reference": null
+        },
+        {
+          "id": "gb-s-epithelium",
+          "name": "Columnar epithelium",
+          "href": "biliary.html#stage=micro&part=gb-s-epithelium",
+          "reference": null
+        },
+        {
+          "id": "gb-s-microvilli",
+          "name": "Apical microvilli",
+          "href": "biliary.html#stage=micro&part=gb-s-microvilli",
+          "reference": null
+        },
+        {
+          "id": "gb-s-water",
+          "name": "Bile concentration",
+          "href": "biliary.html#stage=micro&part=gb-s-water",
+          "reference": null
+        },
+        {
+          "id": "gb-s-lamina",
+          "name": "Lamina propria",
+          "href": "biliary.html#stage=micro&part=gb-s-lamina",
+          "reference": null
+        }
+      ]
+    },
+    {
       "id": "proteasome",
       "title": "Human 20S proteasome",
       "href": "molecular.html#entry=proteasome",
@@ -6888,6 +6997,30 @@
           "id": "stomach-source",
           "name": "What geometry is supplied in this module?",
           "href": "learn.html#mode=practice&question=stomach-source",
+          "reference": null
+        },
+        {
+          "id": "biliary-production",
+          "name": "Which organ produces bile?",
+          "href": "learn.html#mode=practice&question=biliary-production",
+          "reference": null
+        },
+        {
+          "id": "biliary-cystic",
+          "name": "How is the cystic route used?",
+          "href": "learn.html#mode=practice&question=biliary-cystic",
+          "reference": null
+        },
+        {
+          "id": "biliary-water",
+          "name": "What contributes to concentrating stored bile?",
+          "href": "learn.html#mode=practice&question=biliary-water",
+          "reference": null
+        },
+        {
+          "id": "biliary-source",
+          "name": "Which geometry is missing from this module?",
+          "href": "learn.html#mode=practice&question=biliary-source",
           "reference": null
         }
       ]

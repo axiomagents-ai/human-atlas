@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "version": "0.21.0",
+  "entries": 5,
+  "originalFiles": 5,
+  "verticesCompared": 2585,
+  "normalsCompared": 2585,
+  "orderedTrianglesCompared": 5112,
+  "topology": {
+    "gb-male-fj2817": {
+      "sourceIndexBoundaryEdges": 6,
+      "sourceIndexNonManifoldEdges": 0
+    },
+    "gb-male-fj3080": {
+      "sourceIndexBoundaryEdges": 46,
+      "sourceIndexNonManifoldEdges": 0
+    },
+    "gb-male-fj3079": {
+      "sourceIndexBoundaryEdges": 0,
+      "sourceIndexNonManifoldEdges": 0
+    },
+    "gb-male-fj3123": {
+      "sourceIndexBoundaryEdges": 0,
+      "sourceIndexNonManifoldEdges": 0
+    },
+    "gb-male-fj3096": {
+      "sourceIndexBoundaryEdges": 8,
+      "sourceIndexNonManifoldEdges": 0
+    }
+  },
+  "earlier3DAssetsPreserved": 28,
+  "assets": {
+    "assets/male-biliary.glb": "f2cb34c851bd217e5e50c693d57774b9ab065144e69926ef2877afec464504c5"
+  },
+  "medicalApproval": false,
+  "browserTested": false
+}

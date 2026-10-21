@@ -1,5 +1,5 @@
 {
-  "version": "0.20.0",
+  "version": "0.21.0",
   "reviewStatus": "draft",
   "medicalApproval": false,
   "browserTested": false,
@@ -403,6 +403,43 @@
           "title": "Keep the endocrine example regional",
           "task": "Pyloric/antral G-cell context is separate from the fundic/body gland. Gastrin is directed toward blood.",
           "href": "stomach.html#stage=micro&part=st-s-g-cell&level=detail"
+        }
+      ]
+    },
+    {
+      "id": "biliary-depth",
+      "title": "Bile production \u2192 storage \u2192 lining",
+      "intro": "Keep male source surfaces separate from a qualitative route and epithelial concept.",
+      "steps": [
+        {
+          "id": "source",
+          "title": "Inspect five named surfaces",
+          "task": "Female geometry and a separately identified common bile duct surface are unavailable.",
+          "href": "biliary.html"
+        },
+        {
+          "id": "production",
+          "title": "Locate bile production",
+          "task": "The liver produces bile; the gallbladder stores and concentrates it.",
+          "href": "biliary.html#stage=micro&part=gb-s-hepatic-bile"
+        },
+        {
+          "id": "cystic",
+          "title": "Compare storage and release",
+          "task": "The cystic route carries bile in different directions at different times.",
+          "href": "biliary.html#stage=micro&part=gb-s-cystic"
+        },
+        {
+          "id": "lining",
+          "title": "Separate cell and cavity",
+          "task": "Simple columnar epithelium lines the gallbladder lumen.",
+          "href": "biliary.html#stage=micro&part=gb-s-epithelium"
+        },
+        {
+          "id": "water",
+          "title": "Understand concentration",
+          "task": "Qualitative absorption of water and electrolytes concentrates stored bile; no transport rate is simulated.",
+          "href": "biliary.html#stage=micro&part=gb-s-water"
         }
       ]
     }
@@ -1699,6 +1736,134 @@
       "expertReviewer": null,
       "expertReviewedAt": null,
       "contentVersion": "0.17.0"
+    },
+    {
+      "id": "biliary-production",
+      "prompt": "Which organ produces bile?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Liver"
+        },
+        {
+          "id": "1",
+          "text": "Gallbladder"
+        },
+        {
+          "id": "2",
+          "text": "Cystic duct"
+        },
+        {
+          "id": "3",
+          "text": "Duodenum"
+        }
+      ],
+      "answer": "0",
+      "explanation": "The liver produces bile. The gallbladder stores and concentrates it.",
+      "sources": [
+        "niddk-digestion"
+      ],
+      "href": "biliary.html#stage=micro&part=gb-s-hepatic-bile",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.17.0"
+    },
+    {
+      "id": "biliary-cystic",
+      "prompt": "How is the cystic route used?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Only toward the intestine"
+        },
+        {
+          "id": "1",
+          "text": "Toward storage and toward release at different times"
+        },
+        {
+          "id": "2",
+          "text": "Only toward liver cells"
+        },
+        {
+          "id": "3",
+          "text": "As a blood vessel"
+        }
+      ],
+      "answer": "1",
+      "explanation": "Storage and release involve different directions through the cystic route.",
+      "sources": [
+        "glasgow-cystic"
+      ],
+      "href": "biliary.html#stage=micro&part=gb-s-cystic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.17.0"
+    },
+    {
+      "id": "biliary-water",
+      "prompt": "What contributes to concentrating stored bile?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Making bile in the gallbladder"
+        },
+        {
+          "id": "1",
+          "text": "Adding red blood cells"
+        },
+        {
+          "id": "2",
+          "text": "Absorbing water and electrolytes"
+        },
+        {
+          "id": "3",
+          "text": "Turning folds into glands"
+        }
+      ],
+      "answer": "2",
+      "explanation": "The epithelial concept describes qualitative water and electrolyte absorption.",
+      "sources": [
+        "pennstate-transport"
+      ],
+      "href": "biliary.html#stage=micro&part=gb-s-water",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.17.0"
+    },
+    {
+      "id": "biliary-source",
+      "prompt": "Which geometry is missing from this module?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Gallbladder"
+        },
+        {
+          "id": "1",
+          "text": "Cystic duct"
+        },
+        {
+          "id": "2",
+          "text": "Common hepatic duct"
+        },
+        {
+          "id": "3",
+          "text": "A separately identified common bile duct"
+        }
+      ],
+      "answer": "3",
+      "explanation": "The common hepatic duct retains its source label; it is not relabelled as common bile duct.",
+      "sources": [
+        "bp3d-biliary"
+      ],
+      "href": "biliary.html",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.17.0"
     }
   ],
   "sources": [
@@ -2083,6 +2248,66 @@
       "title": "BodyParts3D 4.0 \u00b7 male stomach and esophagus",
       "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
       "section": "IS-A 99% polygon-reduction archive; FJ2564/FMA7148 and FJ2563/FMA7131",
+      "use": "Complete supplied reduced surfaces. Current publisher licence CC BY4.0; legacy OBJ headers retain earlier CC BY-SA2.1 Japan text. No app approval.",
+      "license": "CC BY 4.0",
+      "accessed": "2026-10-21"
+    },
+    {
+      "id": "niddk-digestion",
+      "title": "Your Digestive System & How it Works",
+      "organization": "NIDDK, NIH",
+      "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works",
+      "section": "Liver; Gallbladder",
+      "supports": [
+        "Liver makes bile",
+        "Bile can travel to gallbladder for storage or small intestine for use",
+        "Gallbladder stores bile and releases it during eating"
+      ],
+      "accessed": "2026-10-21",
+      "derivedTargetWords": 36,
+      "reviewState": "draft",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "glasgow-cystic",
+      "title": "Investigation of the functional three-dimensional anatomy of the human cystic duct: A single helix?",
+      "organization": "University of Glasgow repository; Bird et al., Clinical Anatomy 19, 528\u2013534 (2006)",
+      "url": "https://eprints.gla.ac.uk/13231/",
+      "section": "Abstract",
+      "doi": "10.1002/ca.20219",
+      "supports": [
+        "Cystic duct allows hepatic bile entry and gallbladder bile expulsion",
+        "Flow may occur in both directions"
+      ],
+      "limitations": "Abstract only; no flow rates, valve mechanics, or generalized cast geometry reproduced.",
+      "accessed": "2026-10-21",
+      "derivedTargetWords": 24,
+      "reviewState": "draft",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "pennstate-transport",
+      "title": "EM083 Gallbladder \u2014 Simple Columnar Epithelium",
+      "organization": "Penn State-hosted Histology Guide; T. Clark Brelje and Robert L. Sorenson",
+      "url": "https://histopathology.pennstatehealth.net/EM-view/EM-083-gallbladder/02-photo-1.html",
+      "section": "Description of epithelial transport",
+      "supports": [
+        "Water and electrolytes move across epithelial lining as bile is concentrated"
+      ],
+      "limitations": "TEM specimen is dog; only qualitative explanatory prose used. No media copied and no human specimen claim.",
+      "accessed": "2026-10-21",
+      "derivedTargetWords": 25,
+      "reviewState": "draft",
+      "reviewer": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "bp3d-biliary",
+      "title": "BodyParts3D 4.0 \u00b7 male gallbladder and four named duct surfaces",
+      "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+      "section": "IS-A 99% polygon-reduction archive; FJ2817/FMA7202; FJ3080/FMA14539; FJ3079/FMA14668; FJ3123/FMA14669; FJ3096/FMA14670",
       "use": "Complete supplied reduced surfaces. Current publisher licence CC BY4.0; legacy OBJ headers retain earlier CC BY-SA2.1 Japan text. No app approval.",
       "license": "CC BY 4.0",
       "accessed": "2026-10-21"
