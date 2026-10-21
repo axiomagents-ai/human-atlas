@@ -1,5 +1,5 @@
 {
-  "version": "0.22.0",
+  "version": "0.23.0",
   "modules": [
     {
       "id": "body",
@@ -6720,6 +6720,169 @@
       ]
     },
     {
+      "id": "lymph",
+      "title": "Lymph node, lymph routes & immune tissue",
+      "href": "lymph.html",
+      "targets": [
+        {
+          "id": "ln-female-1",
+          "name": "Afferent lymphatic vessel",
+          "href": "lymph.html#stage=anatomy&reference=female&structure=ln-female-1",
+          "reference": "female"
+        },
+        {
+          "id": "ln-female-2",
+          "name": "Capsule of lymph node",
+          "href": "lymph.html#stage=anatomy&reference=female&structure=ln-female-2",
+          "reference": "female"
+        },
+        {
+          "id": "ln-female-3",
+          "name": "Lymph node follicle",
+          "href": "lymph.html#stage=anatomy&reference=female&structure=ln-female-3",
+          "reference": "female"
+        },
+        {
+          "id": "ln-female-4",
+          "name": "Efferent lymphatic vessel",
+          "href": "lymph.html#stage=anatomy&reference=female&structure=ln-female-4",
+          "reference": "female"
+        },
+        {
+          "id": "ln-female-5",
+          "name": "Medulla of lymph node",
+          "href": "lymph.html#stage=anatomy&reference=female&structure=ln-female-5",
+          "reference": "female"
+        },
+        {
+          "id": "ln-female-6",
+          "name": "Lymph node T cell domain",
+          "href": "lymph.html#stage=anatomy&reference=female&structure=ln-female-6",
+          "reference": "female"
+        },
+        {
+          "id": "ln-female-7",
+          "name": "Unresolved vascular aggregate · Yao_blood_vasculature",
+          "href": "lymph.html#stage=anatomy&reference=female&structure=ln-female-7",
+          "reference": "female"
+        },
+        {
+          "id": "ln-male-1",
+          "name": "Afferent lymphatic vessel",
+          "href": "lymph.html#stage=anatomy&reference=male&structure=ln-male-1",
+          "reference": "male"
+        },
+        {
+          "id": "ln-male-2",
+          "name": "Capsule of lymph node",
+          "href": "lymph.html#stage=anatomy&reference=male&structure=ln-male-2",
+          "reference": "male"
+        },
+        {
+          "id": "ln-male-3",
+          "name": "Lymph node follicle",
+          "href": "lymph.html#stage=anatomy&reference=male&structure=ln-male-3",
+          "reference": "male"
+        },
+        {
+          "id": "ln-male-4",
+          "name": "Efferent lymphatic vessel",
+          "href": "lymph.html#stage=anatomy&reference=male&structure=ln-male-4",
+          "reference": "male"
+        },
+        {
+          "id": "ln-male-5",
+          "name": "Medulla of lymph node",
+          "href": "lymph.html#stage=anatomy&reference=male&structure=ln-male-5",
+          "reference": "male"
+        },
+        {
+          "id": "ln-male-6",
+          "name": "Lymph node T cell domain",
+          "href": "lymph.html#stage=anatomy&reference=male&structure=ln-male-6",
+          "reference": "male"
+        },
+        {
+          "id": "ln-male-7",
+          "name": "Unresolved vascular aggregate · Yao_blood_vasculature",
+          "href": "lymph.html#stage=anatomy&reference=male&structure=ln-male-7",
+          "reference": "male"
+        },
+        {
+          "id": "ln-s-lymph",
+          "name": "Lymph surveillance",
+          "href": "lymph.html#stage=micro&part=ln-s-lymph",
+          "reference": null
+        },
+        {
+          "id": "ln-s-afferent",
+          "name": "Afferent lymphatic route",
+          "href": "lymph.html#stage=micro&part=ln-s-afferent",
+          "reference": null
+        },
+        {
+          "id": "ln-s-capsule",
+          "name": "Capsule",
+          "href": "lymph.html#stage=micro&part=ln-s-capsule",
+          "reference": null
+        },
+        {
+          "id": "ln-s-subcapsular",
+          "name": "Subcapsular sinus",
+          "href": "lymph.html#stage=micro&part=ln-s-subcapsular",
+          "reference": null
+        },
+        {
+          "id": "ln-s-follicle",
+          "name": "B-cell follicle",
+          "href": "lymph.html#stage=micro&part=ln-s-follicle",
+          "reference": null
+        },
+        {
+          "id": "ln-s-germinal",
+          "name": "Germinal centre",
+          "href": "lymph.html#stage=micro&part=ln-s-germinal",
+          "reference": null
+        },
+        {
+          "id": "ln-s-paracortex",
+          "name": "Paracortex",
+          "href": "lymph.html#stage=micro&part=ln-s-paracortex",
+          "reference": null
+        },
+        {
+          "id": "ln-s-hev",
+          "name": "High endothelial venule",
+          "href": "lymph.html#stage=micro&part=ln-s-hev",
+          "reference": null
+        },
+        {
+          "id": "ln-s-cords",
+          "name": "Medullary cords",
+          "href": "lymph.html#stage=micro&part=ln-s-cords",
+          "reference": null
+        },
+        {
+          "id": "ln-s-sinuses",
+          "name": "Medullary sinuses",
+          "href": "lymph.html#stage=micro&part=ln-s-sinuses",
+          "reference": null
+        },
+        {
+          "id": "ln-s-efferent",
+          "name": "Efferent lymphatic route",
+          "href": "lymph.html#stage=micro&part=ln-s-efferent",
+          "reference": null
+        },
+        {
+          "id": "ln-s-macrophage",
+          "name": "Macrophage context",
+          "href": "lymph.html#stage=micro&part=ln-s-macrophage",
+          "reference": null
+        }
+      ]
+    },
+    {
       "id": "proteasome",
       "title": "Human 20S proteasome",
       "href": "molecular.html#entry=proteasome",
@@ -7184,6 +7347,30 @@
           "id": "spleen-support",
           "name": "Which structure extends inward from the splenic capsule?",
           "href": "learn.html#mode=practice&question=spleen-support",
+          "reference": null
+        },
+        {
+          "id": "lymph-fluid",
+          "name": "Which fluid enters through afferent lymphatic vessels?",
+          "href": "learn.html#mode=practice&question=lymph-fluid",
+          "reference": null
+        },
+        {
+          "id": "lymph-hev",
+          "name": "What is a high endothelial venule?",
+          "href": "learn.html#mode=practice&question=lymph-hev",
+          "reference": null
+        },
+        {
+          "id": "lymph-cords",
+          "name": "Which description matches medullary cords?",
+          "href": "learn.html#mode=practice&question=lymph-cords",
+          "reference": null
+        },
+        {
+          "id": "lymph-follicle",
+          "name": "What distinguishes a secondary follicle?",
+          "href": "learn.html#mode=practice&question=lymph-follicle",
           "reference": null
         }
       ]

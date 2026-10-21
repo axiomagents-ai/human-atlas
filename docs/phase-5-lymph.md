@@ -1,0 +1,15 @@
+# Lymph-node milestone · 0.23.0
+
+Seven objects per HRA catalogue female/male file: afferent vessel, capsule, follicle aggregate, efferent vessel, medulla, T-cell domain/paracortex and unresolved vascular aggregate. All 252530 positions/normals and 509326 ordered triangles preserve exact source payloads; all 31 prior GLBs unchanged. Source frames remain separate, without registration or donor-sex comparison.
+
+Metadata cites NIH Ce3D research with mouse/human caveats. The cited primary paper documents mouse research; exact GLB-to-specimen mapping, age and human donor identity remain unverified. File names and body-reference fields do not establish human specimen provenance. The source Yao_blood_vasculature name conflicts with Lymph vasculature label and UBERON:0004536 preferred lymph-vasculature term. All fields retained. The aggregate is qualified as unresolved, omitted from default overview/internal presets and never selected as a counterpart after file switching.
+
+Female medulla has 118 source-index nonmanifold edges and vascular aggregate 636. Male corresponding counts are zero. Boundaries remain explicit; zero boundaries do not establish functional closure, patency or measured tissue volume. No repairs/welding/movement. Male COLOR_0 and original UV/material attributes remain in original GLBs; runtime omits them for teaching colours. Original hierarchy, metadata, 7 nonobsolete ontology terms and primary Ce3D provenance are retained. All source objects remain single selections; no follicle/cell counts inferred.
+
+Three source presets, group hide/restore, qualified switching, source identity, focus/isolation/framing and canonical saved views. Original 12-target map distinguishes afferent/sinus/efferent lymph routes from HEV blood-cell entry; follicles, paracortex and medullary cords remain tissue rather than a serial pipe. No fixed proportions, cell tracking, source tissue registration, measured flow or immune simulation. Four university teaching sources linked; no copied media/passages. HRA metadata v1.2 in pinned v1.3 container b036a91aaf7234f462b1249d4a5f4fb0e982f412, CC BY4.0.
+
+Adds five guided steps and four questions. Totals: 14 tours, 69 steps, 52 questions, 1204 correction contexts across 26 modules. G33/A31 open; all 33 review gates open, reviewers null, acceptedPhases empty, medicalApproval false.
+
+Independent original/runtime comparisons pass. Actual Three.js CPU: 870 routes, 224 mesh-visibility cases, 28 triangle picks and 78 framing cases. Six offline source projections inspected. Supported Chrome: all 12 SVG targets, keyboard, identity/provenance, unmatched vascular selection, identified follicle switch, internal preset, hide/restore, saved/reloaded state and correction context pass. Clipboard gracefully falls back. Two missing route arrowheads corrected and final loaded SVG inspected. WebGL could not start; actual 3D/device/accessibility/learner/scientific acceptance remain open.
+
+Next runnable milestone: bounded thymus source audit, including specimen/age provenance and separate T-cell development/tolerance concepts. This does not complete the lymphatic/immune system.

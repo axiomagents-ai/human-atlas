@@ -1,0 +1,133 @@
+{
+  "_embedded" : {
+    "terms" : [ {
+      "iri" : "http://purl.obolibrary.org/obo/UBERON_0010417",
+      "lang" : "en",
+      "description" : [ "The paracortex and interfollicular cortex of the lymph node in which T lymphocytes home to survey dendritic cells." ],
+      "synonyms" : [ "T cell zone of lymph node", "T zone of lymph node", "lymph node T zone", "lymph node T cell dependent paracortex", "lymph node T-cell domain", "lymph node deep cortex" ],
+      "annotation" : {
+        "database_cross_reference" : [ "MA:0002852", "SCTID:326870003", "EMAPA:37663" ],
+        "depiction" : [ "https://cdn.humanatlas.io/digital-objects/ref-organ/lymph-node-female/v1.4/assets/3d-nih-f-lymph-node.glb", "https://cdn.humanatlas.io/digital-objects/ref-organ/lymph-node-male/v1.4/assets/3d-nih-m-lymph-node.glb" ],
+        "id" : [ "UBERON:0010417" ]
+      },
+      "label" : "lymph node T cell domain",
+      "ontology_name" : "uberon",
+      "ontology_prefix" : "UBERON",
+      "ontology_iri" : "http://purl.obolibrary.org/obo/uberon.owl",
+      "is_obsolete" : false,
+      "term_replaced_by" : null,
+      "is_defining_ontology" : true,
+      "has_children" : true,
+      "is_root" : false,
+      "short_form" : "UBERON_0010417",
+      "obo_id" : "UBERON:0010417",
+      "in_subset" : [ "human_subset", "mouse_subset", "pheno_slim" ],
+      "obo_definition_citation" : [ {
+        "definition" : "The paracortex and interfollicular cortex of the lymph node in which T lymphocytes home to survey dendritic cells.",
+        "oboXrefs" : [ {
+          "database" : "MP",
+          "id" : "0002347",
+          "description" : null,
+          "url" : "http://purl.obolibrary.org/obo/MP_0002347"
+        } ]
+      } ],
+      "obo_xref" : [ {
+        "database" : "MA",
+        "id" : "0002852",
+        "description" : null,
+        "url" : "http://www.informatics.jax.org/searches/AMA.cgi?id=MA:0002852"
+      }, {
+        "database" : "SCTID",
+        "id" : "326870003",
+        "description" : null,
+        "url" : "http://purl.bioontology.org/ontology/SNOMEDCT/326870003"
+      }, {
+        "database" : "EMAPA",
+        "id" : "37663",
+        "description" : "MA:th",
+        "url" : "http://www.informatics.jax.org/vocab/gxd/anatomy/EMAPA:37663"
+      } ],
+      "obo_synonym" : [ {
+        "name" : "lymph node T cell dependent paracortex",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "MP",
+          "id" : "0002347",
+          "description" : null,
+          "url" : "http://purl.obolibrary.org/obo/MP_0002347"
+        } ]
+      }, {
+        "name" : "lymph node T-cell domain",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "MP",
+          "id" : "0002347",
+          "description" : null,
+          "url" : "http://purl.obolibrary.org/obo/MP_0002347"
+        } ]
+      }, {
+        "name" : "lymph node deep cortex",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "MP",
+          "id" : "0002347",
+          "description" : null,
+          "url" : "http://purl.obolibrary.org/obo/MP_0002347"
+        } ]
+      } ],
+      "is_preferred_root" : false,
+      "_links" : {
+        "self" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0010417?lang=en"
+        },
+        "parents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0010417/parents"
+        },
+        "ancestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0010417/ancestors"
+        },
+        "hierarchicalParents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0010417/hierarchicalParents"
+        },
+        "hierarchicalAncestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0010417/hierarchicalAncestors"
+        },
+        "jstree" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0010417/jstree"
+        },
+        "children" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0010417/children"
+        },
+        "descendants" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0010417/descendants"
+        },
+        "hierarchicalChildren" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0010417/hierarchicalChildren"
+        },
+        "hierarchicalDescendants" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0010417/hierarchicalDescendants"
+        },
+        "graph" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0010417/graph"
+        },
+        "part_of" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0010417/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FBFO_0000050"
+        }
+      }
+    } ]
+  },
+  "_links" : {
+    "self" : {
+      "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0010417"
+    }
+  },
+  "page" : {
+    "size" : 1,
+    "totalElements" : 1,
+    "totalPages" : 1,
+    "number" : 0
+  }
+}

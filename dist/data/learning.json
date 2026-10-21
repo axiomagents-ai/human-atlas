@@ -1,5 +1,5 @@
 {
-  "version": "0.22.0",
+  "version": "0.23.0",
   "reviewStatus": "draft",
   "medicalApproval": false,
   "browserTested": false,
@@ -477,6 +477,43 @@
           "title": "Separate immune areas",
           "task": "Compare T-cell-rich PALS and B-cell follicles without assuming fixed geometry.",
           "href": "spleen.html#stage=micro&part=sp-s-pals"
+        }
+      ]
+    },
+    {
+      "id": "lymph-depth",
+      "title": "Lymph node \u2192 sinuses \u2192 immune areas",
+      "intro": "Qualified source geometry and a separate tissue/route concept.",
+      "steps": [
+        {
+          "id": "source",
+          "title": "Read the source qualification",
+          "task": "Inspect the source names and provenance before comparing tissue concepts. Model coverage does not establish a human specimen or functional flow.",
+          "href": "lymph.html"
+        },
+        {
+          "id": "lymph",
+          "title": "Distinguish lymph from blood",
+          "task": "Follow lymph entering the node separately from lymphocytes arriving through blood venules.",
+          "href": "lymph.html#stage=micro&part=ln-s-afferent"
+        },
+        {
+          "id": "spaces",
+          "title": "Separate tissue and spaces",
+          "task": "Compare cellular medullary cords with lymph-containing sinus spaces.",
+          "href": "lymph.html#stage=micro&part=ln-s-cords"
+        },
+        {
+          "id": "zones",
+          "title": "Compare immune areas",
+          "task": "Distinguish B-cell-rich follicles from the T-cell-rich paracortex.",
+          "href": "lymph.html#stage=micro&part=ln-s-paracortex"
+        },
+        {
+          "id": "hev",
+          "title": "Read the second entry route",
+          "task": "HEVs admit circulating lymphocytes from blood; they are not afferent lymphatic vessels.",
+          "href": "lymph.html#stage=micro&part=ln-s-hev"
         }
       ]
     }
@@ -2029,6 +2066,134 @@
       "expertReviewer": null,
       "expertReviewedAt": null,
       "contentVersion": "0.17.0"
+    },
+    {
+      "id": "lymph-fluid",
+      "prompt": "Which fluid enters through afferent lymphatic vessels?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Lymph"
+        },
+        {
+          "id": "1",
+          "text": "Bile"
+        },
+        {
+          "id": "2",
+          "text": "Urine"
+        },
+        {
+          "id": "3",
+          "text": "Gastric juice"
+        }
+      ],
+      "answer": "0",
+      "explanation": "Afferent vessels bring tissue-draining lymph into the node.",
+      "sources": [
+        "leeds-lymph"
+      ],
+      "href": "lymph.html#stage=micro&part=ln-s-afferent",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.17.0"
+    },
+    {
+      "id": "lymph-hev",
+      "prompt": "What is a high endothelial venule?",
+      "options": [
+        {
+          "id": "0",
+          "text": "An afferent lymph vessel"
+        },
+        {
+          "id": "1",
+          "text": "A specialised blood venule"
+        },
+        {
+          "id": "2",
+          "text": "A medullary cord"
+        },
+        {
+          "id": "3",
+          "text": "A germinal centre"
+        }
+      ],
+      "answer": "1",
+      "explanation": "HEVs let circulating lymphocytes enter tissue from blood.",
+      "sources": [
+        "yale-lymph-paracortex"
+      ],
+      "href": "lymph.html#stage=micro&part=ln-s-hev",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.17.0"
+    },
+    {
+      "id": "lymph-cords",
+      "prompt": "Which description matches medullary cords?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Empty lymph channels"
+        },
+        {
+          "id": "1",
+          "text": "A measured blood lumen"
+        },
+        {
+          "id": "2",
+          "text": "Cell-rich tissue containing immune cells"
+        },
+        {
+          "id": "3",
+          "text": "An outer capsule only"
+        }
+      ],
+      "answer": "2",
+      "explanation": "Cellular cords differ from neighbouring sinus spaces.",
+      "sources": [
+        "columbia-lymph"
+      ],
+      "href": "lymph.html#stage=micro&part=ln-s-cords",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.17.0"
+    },
+    {
+      "id": "lymph-follicle",
+      "prompt": "What distinguishes a secondary follicle?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Its fixed size"
+        },
+        {
+          "id": "1",
+          "text": "Its complete absence of B cells"
+        },
+        {
+          "id": "2",
+          "text": "Its connection to a bile duct"
+        },
+        {
+          "id": "3",
+          "text": "A germinal centre"
+        }
+      ],
+      "answer": "3",
+      "explanation": "A secondary follicle contains a germinal centre with proliferating B cells.",
+      "sources": [
+        "yale-lymph-follicle"
+      ],
+      "href": "lymph.html#stage=micro&part=ln-s-germinal",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.17.0"
     }
   ],
   "sources": [
@@ -2499,6 +2664,38 @@
       "url": "https://medcell.org/histology/immune_system_lab/spleen_white_pulp.php",
       "section": "White pulp \u00b7 PALS, follicles and germinal centre context",
       "use": "Primary university teaching source for selected immune-cell compartments. No fixed cell distribution or copied image.",
+      "accessed": "2026-10-21"
+    },
+    {
+      "id": "leeds-lymph",
+      "title": "University of Leeds \u00b7 Lymph nodes",
+      "url": "https://histology.leeds.ac.uk/home/lymphoid/lymphnodes/",
+      "section": "Afferent/subcapsular/medullary/efferent lymph route and lymph-node organisation",
+      "use": "Primary university teaching source for qualitative lymph drainage. No numerical flow, size, count or copied media.",
+      "accessed": "2026-10-21"
+    },
+    {
+      "id": "yale-lymph-paracortex",
+      "title": "Histology@Yale \u00b7 Lymph node paracortex",
+      "url": "https://medcell.org/histology/immune_system_lab/lymph_node_paracortex.php",
+      "section": "T-cell region and high endothelial blood venules",
+      "use": "Primary university teaching source for separate blood-to-tissue lymphocyte entry, not afferent lymph flow. No image reused.",
+      "accessed": "2026-10-21"
+    },
+    {
+      "id": "columbia-lymph",
+      "title": "Columbia University \u00b7 Lymph nodes",
+      "url": "https://histologylab.ctl.columbia.edu/lab08/lymph-nodes/",
+      "section": "Slides 22, 31 and 24 \u00b7 capsule, sinus spaces, medullary cords and macrophages",
+      "use": "Primary university teaching source for support/tissue/space and macrophage distinctions. Images and passages are linked, not copied.",
+      "accessed": "2026-10-21"
+    },
+    {
+      "id": "yale-lymph-follicle",
+      "title": "Histology@Yale \u00b7 Lymph node secondary follicle",
+      "url": "https://medcell.org/histology/immune_system_lab/lymph_node_secondary_follicle.php",
+      "section": "Follicle, germinal centre and B-cell context",
+      "use": "Primary university teaching source for selected follicular concepts. No fixed cell distribution, immune simulation or copied image.",
       "accessed": "2026-10-21"
     }
   ]

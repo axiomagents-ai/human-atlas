@@ -1,0 +1,212 @@
+{
+  "female": [
+    {
+      "children": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "name": "Yao_lymph_node"
+    },
+    {
+      "mesh": 0,
+      "name": "Yao_afferent_lymphatic_vessel",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFLymphNode",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "afferent lymphatic vessel",
+        "ontologyid": "UBERON:0010396",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0010396",
+        "glb_file_of_single_organs": "NIH_F_Lymph_Node&lf;"
+      }
+    },
+    {
+      "mesh": 1,
+      "name": "Yao_capsule_of_lymph_node",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFLymphNode",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "capsule of lymph node",
+        "ontologyid": "UBERON:0002194",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002194",
+        "glb_file_of_single_organs": "NIH_F_Lymph_Node&lf;"
+      }
+    },
+    {
+      "mesh": 2,
+      "name": "Yao_follicles",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFLymphNode",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "lymph node follicle",
+        "ontologyid": "UBERON:0010748",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0010748",
+        "glb_file_of_single_organs": "NIH_F_Lymph_Node&lf;"
+      }
+    },
+    {
+      "mesh": 3,
+      "name": "Yao_efferent_lymph_node",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFLymphNode",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "efferent lymphatic vessel",
+        "ontologyid": "UBERON:0010397",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0010397",
+        "glb_file_of_single_organs": "NIH_F_Lymph_Node&lf;"
+      }
+    },
+    {
+      "mesh": 4,
+      "name": "Yao_medulla_of_lymph_node",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFLymphNode",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "medulla of lymph node",
+        "ontologyid": "UBERON:0002007",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002007",
+        "glb_file_of_single_organs": "NIH_F_Lymph_Node&lf;"
+      }
+    },
+    {
+      "mesh": 5,
+      "name": "Yao_paracortex",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFLymphNode",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "lymph node T cell domain",
+        "ontologyid": "UBERON:0010417",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0010417",
+        "glb_file_of_single_organs": "NIH_F_Lymph_Node&lf;"
+      }
+    },
+    {
+      "mesh": 6,
+      "name": "Yao_blood_vasculature",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFLymphNode",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "Lymph vasculature",
+        "ontologyid": "UBERON:0004536",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0004536",
+        "glb_file_of_single_organs": "NIH_F_Lymph_Node&lf;"
+      }
+    }
+  ],
+  "male": [
+    {
+      "children": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "name": "Yao_lymph_node"
+    },
+    {
+      "mesh": 0,
+      "name": "Yao_afferent_lymphatic_vessel",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLymphNode",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "afferent lymphatic vessel",
+        "ontologyid": "UBERON:0010396",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0010396",
+        "glb_file_of_single_organs": "NIH_M_Lymph_Node&lf;"
+      }
+    },
+    {
+      "mesh": 1,
+      "name": "Yao_capsule_of_lymph_node",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLymphNode",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "capsule of lymph node",
+        "ontologyid": "UBERON:0002194",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002194",
+        "glb_file_of_single_organs": "NIH_M_Lymph_Node&lf;"
+      }
+    },
+    {
+      "mesh": 2,
+      "name": "Yao_follicles",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLymphNode",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "lymph node follicle",
+        "ontologyid": "UBERON:0010748",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0010748",
+        "glb_file_of_single_organs": "NIH_M_Lymph_Node&lf;"
+      }
+    },
+    {
+      "mesh": 3,
+      "name": "Yao_efferent_lymph_node",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLymphNode",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "efferent lymphatic vessel",
+        "ontologyid": "UBERON:0010397",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0010397",
+        "glb_file_of_single_organs": "NIH_M_Lymph_Node&lf;"
+      }
+    },
+    {
+      "mesh": 4,
+      "name": "Yao_medulla_of_lymph_node",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLymphNode",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "medulla of lymph node",
+        "ontologyid": "UBERON:0002007",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002007",
+        "glb_file_of_single_organs": "NIH_M_Lymph_Node&lf;"
+      }
+    },
+    {
+      "mesh": 5,
+      "name": "Yao_paracortex",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLymphNode",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "lymph node T cell domain",
+        "ontologyid": "UBERON:0010417",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0010417",
+        "glb_file_of_single_organs": "NIH_M_Lymph_Node&lf;"
+      }
+    },
+    {
+      "mesh": 6,
+      "name": "Yao_blood_vasculature",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLymphNode",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "Lymph vasculature",
+        "ontologyid": "UBERON:0004536",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0004536",
+        "glb_file_of_single_organs": "NIH_M_Lymph_Node&lf;"
+      }
+    }
+  ]
+}

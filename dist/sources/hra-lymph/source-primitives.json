@@ -1,0 +1,429 @@
+[
+  {
+    "id": "ln-female-1",
+    "sourceFile": "NIH_F_Lymph_Node.glb",
+    "sourceNode": 1,
+    "sourceMesh": 0,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "Yao_afferent_lymphatic_vessel",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFLymphNode",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "afferent lymphatic vessel",
+      "ontologyid": "UBERON:0010396",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0010396",
+      "glb_file_of_single_organs": "NIH_F_Lymph_Node&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 1,
+      "NORMAL": 2
+    },
+    "vertices": 2266,
+    "triangles": 4526,
+    "positionSHA256": "69ce9fb767caa1faa695e0c45ce53c66df4863e72440328cd6e6b63526239cc5",
+    "normalSHA256": "85016170a6ed3d7b1282883953c22d393c5d56cf42b19e48ab1e962a7971ba3b",
+    "indexSHA256": "b6c5632c6950294d457d4b6b8a0e36fbef2056862b39b50ad454e9c694d59927",
+    "retained": true
+  },
+  {
+    "id": "ln-female-2",
+    "sourceFile": "NIH_F_Lymph_Node.glb",
+    "sourceNode": 2,
+    "sourceMesh": 1,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "Yao_capsule_of_lymph_node",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFLymphNode",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "capsule of lymph node",
+      "ontologyid": "UBERON:0002194",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002194",
+      "glb_file_of_single_organs": "NIH_F_Lymph_Node&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 4,
+      "NORMAL": 5
+    },
+    "vertices": 4744,
+    "triangles": 9442,
+    "positionSHA256": "676fa0041613ac44d579579c63f38b387dbb5461ca292d3af73703188aeea205",
+    "normalSHA256": "26c3ba594de936ce31bd8f92099189244a68fd608bb3588af9f7d4a5641c26c2",
+    "indexSHA256": "74d7e3c0fc627d2523957a66455ea9705d8fd90332206cc938a72742a81f1141",
+    "retained": true
+  },
+  {
+    "id": "ln-female-3",
+    "sourceFile": "NIH_F_Lymph_Node.glb",
+    "sourceNode": 3,
+    "sourceMesh": 2,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "Yao_follicles",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFLymphNode",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "lymph node follicle",
+      "ontologyid": "UBERON:0010748",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0010748",
+      "glb_file_of_single_organs": "NIH_F_Lymph_Node&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 7,
+      "NORMAL": 8
+    },
+    "vertices": 2907,
+    "triangles": 5758,
+    "positionSHA256": "e8b4939aa9623c2aa3f9e0929f060ffb10324f8cd83baa43db4fdf4f8478d1dc",
+    "normalSHA256": "e15c14662e1c9ca2df3c1d238e45bef3cc5a50be7b578f6780c69dbe1844966a",
+    "indexSHA256": "fa011719bd574dd42286c4cfc3b70a7c2781f2a9e4fc59fef867395f345eda0b",
+    "retained": true
+  },
+  {
+    "id": "ln-female-4",
+    "sourceFile": "NIH_F_Lymph_Node.glb",
+    "sourceNode": 4,
+    "sourceMesh": 3,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "Yao_efferent_lymph_node",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFLymphNode",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "efferent lymphatic vessel",
+      "ontologyid": "UBERON:0010397",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0010397",
+      "glb_file_of_single_organs": "NIH_F_Lymph_Node&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 10,
+      "NORMAL": 11
+    },
+    "vertices": 2077,
+    "triangles": 4154,
+    "positionSHA256": "d0bb85942d0cccf1fb450c523d4e24dc77277ac7359d4879f74101782deaabbe",
+    "normalSHA256": "844e1c2962d1d9a33b854b28f103c257d6a78a308d7ed58a222c410d0b43035c",
+    "indexSHA256": "df9c440142bdb644eb05fb51bb5063b7b2d003d0c4a6062cc3fc58dd2c9faaf9",
+    "retained": true
+  },
+  {
+    "id": "ln-female-5",
+    "sourceFile": "NIH_F_Lymph_Node.glb",
+    "sourceNode": 5,
+    "sourceMesh": 4,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "Yao_medulla_of_lymph_node",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFLymphNode",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "medulla of lymph node",
+      "ontologyid": "UBERON:0002007",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002007",
+      "glb_file_of_single_organs": "NIH_F_Lymph_Node&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 13,
+      "NORMAL": 14
+    },
+    "vertices": 43881,
+    "triangles": 88388,
+    "positionSHA256": "8d023f28c058d78d439649eecf3dbf85e7032a6274d924b6f03ad7d43f05f9b9",
+    "normalSHA256": "983499876c637fe581f2fad5371e9dd8fd122f79f829c92debd2faf23ba0229c",
+    "indexSHA256": "10c609547b65e09f384a39f8b3086e31e5ff66230cd015cdf39e29ec99d08dd8",
+    "retained": true
+  },
+  {
+    "id": "ln-female-6",
+    "sourceFile": "NIH_F_Lymph_Node.glb",
+    "sourceNode": 6,
+    "sourceMesh": 5,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "Yao_paracortex",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFLymphNode",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "lymph node T cell domain",
+      "ontologyid": "UBERON:0010417",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0010417",
+      "glb_file_of_single_organs": "NIH_F_Lymph_Node&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 16,
+      "NORMAL": 17
+    },
+    "vertices": 5451,
+    "triangles": 10910,
+    "positionSHA256": "236193d8ee842ee47b55a6aeb2ee8b3b92c8eae3fb3b8c95cdb53fa9f6c8881d",
+    "normalSHA256": "794decca8c794943a37b57b3ed66640948e51103226bc4756403c7018aea92b4",
+    "indexSHA256": "446e68b65c3a21ee34cd24c18eee9b702d74fe315d6fb5e2e505e975b62db3d3",
+    "retained": true
+  },
+  {
+    "id": "ln-female-7",
+    "sourceFile": "NIH_F_Lymph_Node.glb",
+    "sourceNode": 7,
+    "sourceMesh": 6,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "Yao_blood_vasculature",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFLymphNode",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "Lymph vasculature",
+      "ontologyid": "UBERON:0004536",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0004536",
+      "glb_file_of_single_organs": "NIH_F_Lymph_Node&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 19,
+      "NORMAL": 20
+    },
+    "vertices": 63986,
+    "triangles": 131485,
+    "positionSHA256": "3ce2c315dc513c13cb12f9bc0518cca393ff0fa4757c7ba99bafc8781968c337",
+    "normalSHA256": "c32e6de0da5fe88084ebc27b55e0ff2e2b64786813e89184d617194a3ce2f649",
+    "indexSHA256": "b8fc5e115e1a5b0449ace39ce0f03534483e7c44b93021f583de9220724be62a",
+    "retained": true
+  },
+  {
+    "id": "ln-male-1",
+    "sourceFile": "NIH_M_Lymph_Node.glb",
+    "sourceNode": 1,
+    "sourceMesh": 0,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "Yao_afferent_lymphatic_vessel",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMLymphNode",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "afferent lymphatic vessel",
+      "ontologyid": "UBERON:0010396",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0010396",
+      "glb_file_of_single_organs": "NIH_M_Lymph_Node&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 1,
+      "NORMAL": 2,
+      "COLOR_0": 3
+    },
+    "vertices": 2266,
+    "triangles": 4526,
+    "positionSHA256": "4c6da28fbfe59224a8d32cdcdbc7509ddcd20b2f3f3a3197c4291dd66ae09b32",
+    "normalSHA256": "3b49c35a3c4bdf966a885c7e9a6a3c01309961821a4e1e3904141417c0ef2fc1",
+    "indexSHA256": "282ce59c5658246c7a06176cdfa877d163bd0ef206933ae7d55c01fe87030cc9",
+    "retained": true
+  },
+  {
+    "id": "ln-male-2",
+    "sourceFile": "NIH_M_Lymph_Node.glb",
+    "sourceNode": 2,
+    "sourceMesh": 1,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "Yao_capsule_of_lymph_node",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMLymphNode",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "capsule of lymph node",
+      "ontologyid": "UBERON:0002194",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002194",
+      "glb_file_of_single_organs": "NIH_M_Lymph_Node&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 5,
+      "NORMAL": 6,
+      "COLOR_0": 7
+    },
+    "vertices": 4744,
+    "triangles": 9442,
+    "positionSHA256": "b1ff915b939528b79f9c36019c82f112fccf58d51963375c76362bab88e015d3",
+    "normalSHA256": "19bfca3c9ec1f83e47323eab59022f30bca12156ddaf4fb977c704692e6e7225",
+    "indexSHA256": "59e055aa312e430e119aefa6ba81767d6c766240471576b55d56c06a2f6ee739",
+    "retained": true
+  },
+  {
+    "id": "ln-male-3",
+    "sourceFile": "NIH_M_Lymph_Node.glb",
+    "sourceNode": 3,
+    "sourceMesh": 2,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "Yao_follicles",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMLymphNode",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "lymph node follicle",
+      "ontologyid": "UBERON:0010748",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0010748",
+      "glb_file_of_single_organs": "NIH_M_Lymph_Node&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 9,
+      "NORMAL": 10,
+      "COLOR_0": 11
+    },
+    "vertices": 2907,
+    "triangles": 5758,
+    "positionSHA256": "e74e9579ae8744280db352388a203a19b6d5190757533364d3949ba1385f90a1",
+    "normalSHA256": "49c086ef5bd29dc1079a370969cdfe847f40ab30e64ddef620b100f4f7904cd7",
+    "indexSHA256": "fa011719bd574dd42286c4cfc3b70a7c2781f2a9e4fc59fef867395f345eda0b",
+    "retained": true
+  },
+  {
+    "id": "ln-male-4",
+    "sourceFile": "NIH_M_Lymph_Node.glb",
+    "sourceNode": 4,
+    "sourceMesh": 3,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "Yao_efferent_lymph_node",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMLymphNode",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "efferent lymphatic vessel",
+      "ontologyid": "UBERON:0010397",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0010397",
+      "glb_file_of_single_organs": "NIH_M_Lymph_Node&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 13,
+      "NORMAL": 14,
+      "COLOR_0": 15
+    },
+    "vertices": 2077,
+    "triangles": 4154,
+    "positionSHA256": "8f52d6fee83084d892b9aa8be451bb2e37b398ccb51378f36d3367b2ce9b74fd",
+    "normalSHA256": "b80c06a3d2ba832875a97a738ded8882a93d2da48f5da9540b055e7149b87fcf",
+    "indexSHA256": "2fee90da2e00dac40cc89d0d370aada2d5f422ffce203d261b850d6976e74cc4",
+    "retained": true
+  },
+  {
+    "id": "ln-male-5",
+    "sourceFile": "NIH_M_Lymph_Node.glb",
+    "sourceNode": 5,
+    "sourceMesh": 4,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "Yao_medulla_of_lymph_node",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMLymphNode",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "medulla of lymph node",
+      "ontologyid": "UBERON:0002007",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002007",
+      "glb_file_of_single_organs": "NIH_M_Lymph_Node&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 17,
+      "NORMAL": 18,
+      "COLOR_0": 19
+    },
+    "vertices": 44194,
+    "triangles": 88388,
+    "positionSHA256": "53458012a0424f204aa9071ec04f26cb78eebf4fde1f66a13549b8fa4f59feec",
+    "normalSHA256": "9c8d851a8f935a3cc527d4c7a5f9316e7a21380edc142cb2dcaae104b85dfa8f",
+    "indexSHA256": "585b90d20927db8c51389978fc88a1c2c7f6ffc548ca34feac9d44a28a33ae57",
+    "retained": true
+  },
+  {
+    "id": "ln-male-6",
+    "sourceFile": "NIH_M_Lymph_Node.glb",
+    "sourceNode": 6,
+    "sourceMesh": 5,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "Yao_paracortex",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMLymphNode",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "lymph node T cell domain",
+      "ontologyid": "UBERON:0010417",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0010417",
+      "glb_file_of_single_organs": "NIH_M_Lymph_Node&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 21,
+      "NORMAL": 22,
+      "COLOR_0": 23
+    },
+    "vertices": 5451,
+    "triangles": 10910,
+    "positionSHA256": "421f00bed43f9ac3473ed048e1645e10f8543ab9e1bb1154ddaa31057af07ec3",
+    "normalSHA256": "f8c67fe4ba35b8129e132b44f5fa2e4b1ab53fc1cb308299b50b583dbcb263eb",
+    "indexSHA256": "446e68b65c3a21ee34cd24c18eee9b702d74fe315d6fb5e2e505e975b62db3d3",
+    "retained": true
+  },
+  {
+    "id": "ln-male-7",
+    "sourceFile": "NIH_M_Lymph_Node.glb",
+    "sourceNode": 7,
+    "sourceMesh": 6,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "Yao_blood_vasculature",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMLymphNode",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "Lymph vasculature",
+      "ontologyid": "UBERON:0004536",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0004536",
+      "glb_file_of_single_organs": "NIH_M_Lymph_Node&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 25,
+      "NORMAL": 26,
+      "COLOR_0": 27
+    },
+    "vertices": 65579,
+    "triangles": 131485,
+    "positionSHA256": "7ca2cb49f9b55e6d6f46c91de91253daaf599eacadae59fcca721205870e34f5",
+    "normalSHA256": "bcbade21c48327af6c08cc1451af50f4532a563b4f4701061fad43f989caf45c",
+    "indexSHA256": "c24ec65f5e54495a9ad23de57fb34bd6ebd2713fe6d61eaf14c1529967ba6f18",
+    "retained": true
+  }
+]

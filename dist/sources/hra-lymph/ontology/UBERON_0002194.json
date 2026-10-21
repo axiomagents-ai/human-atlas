@@ -1,0 +1,145 @@
+{
+  "_embedded" : {
+    "terms" : [ {
+      "iri" : "http://purl.obolibrary.org/obo/UBERON_0002194",
+      "lang" : "en",
+      "description" : [ "Capsule surrounding lymph node composed of connective tissue with some plain muscle fibers." ],
+      "synonyms" : [ "lymph node capsule", "capsula nodi lymphoidei" ],
+      "annotation" : {
+        "database_cross_reference" : [ "EMAPA:35524", "FMA:74604", "MA:0000739", "NCIT:C33028", "SCTID:327532004", "Wikipedia:Lymph_node_capsule", "UMLS:C0229699" ],
+        "depiction" : [ "https://cdn.humanatlas.io/digital-objects/ref-organ/lymph-node-female/v1.4/assets/3d-nih-f-lymph-node.glb", "https://cdn.humanatlas.io/digital-objects/ref-organ/lymph-node-male/v1.4/assets/3d-nih-m-lymph-node.glb", "https://upload.wikimedia.org/wikipedia/commons/9/92/Lymphknoten_(Schwein).jpg" ],
+        "id" : [ "UBERON:0002194" ],
+        "taxon_notes" : [ "from its internal surface are given off a number of membranous processes or trabeculae, consisting, in man, of connective tissue, with a small admixture of plain muscle fibers; but in many of the lower animals composed almost entirely of involuntary muscle[WP]" ]
+      },
+      "label" : "capsule of lymph node",
+      "ontology_name" : "uberon",
+      "ontology_prefix" : "UBERON",
+      "ontology_iri" : "http://purl.obolibrary.org/obo/uberon.owl",
+      "is_obsolete" : false,
+      "term_replaced_by" : null,
+      "is_defining_ontology" : true,
+      "has_children" : true,
+      "is_root" : false,
+      "short_form" : "UBERON_0002194",
+      "obo_id" : "UBERON:0002194",
+      "in_subset" : [ "human_reference_atlas", "human_subset", "mouse_subset", "uberon_slim" ],
+      "obo_definition_citation" : [ {
+        "definition" : "Capsule surrounding lymph node composed of connective tissue with some plain muscle fibers.",
+        "oboXrefs" : [ {
+          "database" : "Wikipedia",
+          "id" : "Lymph_node#Capsule",
+          "description" : null,
+          "url" : null
+        } ]
+      } ],
+      "obo_xref" : [ {
+        "database" : "EMAPA",
+        "id" : "35524",
+        "description" : null,
+        "url" : "http://www.informatics.jax.org/vocab/gxd/anatomy/EMAPA:35524"
+      }, {
+        "database" : "FMA",
+        "id" : "74604",
+        "description" : null,
+        "url" : "http://purl.org/sig/ont/fma/74604"
+      }, {
+        "database" : "MA",
+        "id" : "0000739",
+        "description" : null,
+        "url" : "http://www.informatics.jax.org/searches/AMA.cgi?id=MA:0000739"
+      }, {
+        "database" : "NCIT",
+        "id" : "C33028",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/NCIT_C33028"
+      }, {
+        "database" : "SCTID",
+        "id" : "327532004",
+        "description" : null,
+        "url" : "http://purl.bioontology.org/ontology/SNOMEDCT/327532004"
+      }, {
+        "database" : "Wikipedia",
+        "id" : "Lymph_node_capsule",
+        "description" : null,
+        "url" : "http://en.wikipedia.org/wiki/Lymph_node_capsule"
+      }, {
+        "database" : "UMLS",
+        "id" : "C0229699",
+        "description" : "ncithesaurus:Lymph_Node_Capsule",
+        "url" : "https://uts.nlm.nih.gov/uts/umls/concept/C0229699"
+      } ],
+      "obo_synonym" : [ {
+        "name" : "capsula nodi lymphoidei",
+        "scope" : "hasExactSynonym",
+        "type" : "latin term",
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "74604",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/74604"
+        }, {
+          "database" : "FMA",
+          "id" : "TA",
+          "description" : null,
+          "url" : null
+        } ]
+      } ],
+      "is_preferred_root" : false,
+      "_links" : {
+        "self" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002194?lang=en"
+        },
+        "parents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002194/parents"
+        },
+        "ancestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002194/ancestors"
+        },
+        "hierarchicalParents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002194/hierarchicalParents"
+        },
+        "hierarchicalAncestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002194/hierarchicalAncestors"
+        },
+        "jstree" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002194/jstree"
+        },
+        "children" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002194/children"
+        },
+        "descendants" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002194/descendants"
+        },
+        "hierarchicalChildren" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002194/hierarchicalChildren"
+        },
+        "hierarchicalDescendants" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002194/hierarchicalDescendants"
+        },
+        "graph" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002194/graph"
+        },
+        "part_of" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002194/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FBFO_0000050"
+        },
+        "bounding_layer_of" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002194/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002007"
+        },
+        "composed_primarily_of" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002194/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002473"
+        }
+      }
+    } ]
+  },
+  "_links" : {
+    "self" : {
+      "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0002194"
+    }
+  },
+  "page" : {
+    "size" : 1,
+    "totalElements" : 1,
+    "totalPages" : 1,
+    "number" : 0
+  }
+}

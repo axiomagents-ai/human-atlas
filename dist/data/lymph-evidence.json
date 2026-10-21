@@ -1,0 +1,118 @@
+{
+  "version": "0.23.0",
+  "accessed": "2026-10-21",
+  "reviewStatus": "draft",
+  "expertReviewer": null,
+  "expertReviewedAt": null,
+  "medicalApproval": false,
+  "browserTested": false,
+  "upstreamCommit": "b036a91aaf7234f462b1249d4a5f4fb0e982f412",
+  "license": "CC BY 4.0",
+  "inputs": [
+    {
+      "file": "NIH_F_Lymph_Node.glb",
+      "bytes": 4542832,
+      "sha256": "4c2bf104b7b6ec1aabaa68014411b3df383846480d040c5547c0a1a05a18c563",
+      "metadata": "lymph-node-female.md",
+      "metadataSHA256": "5a6d4424d55a791011b88577b2f5b8e0f76e863356edf401409d710d3e9e2e3e",
+      "reference": "female",
+      "sourceId": "hra-lymph-female",
+      "sourceVersion": "1.2",
+      "date": "2022-05-06",
+      "doi": "https://doi.org/10.48539/HBM463.LFHF.874",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/models/NIH_F_Lymph_Node.glb",
+      "metadataURL": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/markdown/ref-organs/lymph-node-female.md"
+    },
+    {
+      "file": "NIH_M_Lymph_Node.glb",
+      "bytes": 7413900,
+      "sha256": "7b047002cbb1dc06f37baa441783390d76cdb444b6144d6caa623923707953fd",
+      "metadata": "lymph-node-male.md",
+      "metadataSHA256": "3cfed0bd527c589b695261c36949c7ae5e37a289d9beed3579881645b86e0f9d",
+      "reference": "male",
+      "sourceId": "hra-lymph-male",
+      "sourceVersion": "1.2",
+      "date": "2022-05-06",
+      "doi": "https://doi.org/10.48539/HBM299.VVXH.634",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/models/NIH_M_Lymph_Node.glb",
+      "metadataURL": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/markdown/ref-organs/lymph-node-male.md"
+    }
+  ],
+  "assets": [
+    {
+      "file": "assets/female-lymph.glb",
+      "bytes": 6070072,
+      "sha256": "1b84c9bc5a11e46bc2d57a3e4de9565dceba24a1306ac44f392c0d3835703f3b",
+      "objects": 7,
+      "triangles": 254663,
+      "source": "hra-lymph-female",
+      "bounds": [
+        [
+          0.01007393840700388,
+          0.21688324213027954,
+          -0.017587807029485703
+        ],
+        [
+          0.029705533757805824,
+          0.22821658849716187,
+          -0.005074875429272652
+        ]
+      ]
+    },
+    {
+      "file": "assets/male-lymph.glb",
+      "bytes": 6115744,
+      "sha256": "c910789f0aa6ed74d7c474cbdf87efbbf391a505f38ca073423efa37e40b3f55",
+      "objects": 7,
+      "triangles": 254663,
+      "source": "hra-lymph-male",
+      "bounds": [
+        [
+          -0.010057964362204075,
+          0.32302752137184143,
+          0.06507834047079086
+        ],
+        [
+          0.008260306902229786,
+          0.33370018005371094,
+          0.0780453011393547
+        ]
+      ]
+    }
+  ],
+  "counts": {
+    "female": {
+      "objects": 7,
+      "vertices": 125312,
+      "normals": 125312,
+      "triangles": 254663
+    },
+    "male": {
+      "objects": 7,
+      "vertices": 127218,
+      "normals": 127218,
+      "triangles": 254663
+    }
+  },
+  "preservation": {
+    "baseline": "sources/hra-lymph/baseline-0.22-assets.json",
+    "sha256": "3f6425e1bca498287ac0f7cb65fda31dcffc90e8804f1d1f29d5afba4cdf4e1c",
+    "priorAssets": 31
+  },
+  "transformations": [
+    "All fourteen source objects retained: Float32 positions/normals byte for byte, respecting byteStride; every ordered triangle index value retained as UInt32.",
+    "Source metre coordinates and axes retained. No node transforms, decimation, smoothing, repair, weld, mirroring, rescaling, registration or source movement. Active scene recentered only for display.",
+    "Original UVs/materials and male COLOR_0 vertex colours omitted or replaced for teaching colours. Complete attributes and exact hierarchy remain in retained original GLBs and source catalogue."
+  ],
+  "limitations": [
+    "HRA catalogue female and male lymph-node files are separate source models. Metadata cites NIH Ce3D with explicit mouse/human caveats, not verified human donor surfaces. No population norms, sex comparison or whole-body registration.",
+    "Seven source objects per file: afferent vessel, capsule, follicle aggregate, efferent vessel, medulla, T-cell domain/paracortex and one unresolved vascular aggregate. Aggregates remain single selections; no cell or follicle counts inferred.",
+    "Source Yao_blood_vasculature conflicts with Lymph vasculature label and lymph-vasculature ontology term. All original fields remain unchanged; qualified unresolved display, excluded from default overview/internal views, no counterpart switching or functional blood/lymph attribution.",
+    "Female medulla has 118 source-index nonmanifold edges and vascular aggregate 636; male corresponding counts are zero. Original topology is retained. Source surfaces and vessel objects do not establish tissue volumes, connected patent lumens, complete sinus anatomy, microscopic cells, functional valves or measured flow. No repair, smoothing, welding, source movement or registration.",
+    "Original 12-target lymph-route and tissue concepts remain separate from source geometry. No cell tracking, fixed follicle/zone proportions, universal germinal-centre presence, antigen-response simulation or calibrated transport. Blood HEV entry remains separate from lymph entry.",
+    "No complete lymphatic system, nodal chains, thymus or anatomically situated body placement is supplied. Cross-organ spleen/node comparison is conceptual, not donor registration.",
+    "Metadata titles identify organ v1.2 in pinned v1.3 release container. Source Yao names and source_spatial_entity/anatomical_structure_of fields are preserved, without inferring human specimen provenance from naming.",
+    "Earlier 31 GLBs unchanged. Original text/SVG; institutional references linked with no third-party images or passages copied. Upstream reviewers do not approve Human Atlas; independent scientific, actual WebGL/device, accessibility and learner acceptance remain open."
+  ],
+  "browserInspectionRecord": "data/lymph-browser-check.json"
+}

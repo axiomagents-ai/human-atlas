@@ -1,0 +1,48 @@
+{
+  "status": "passed",
+  "version": "0.23.0",
+  "entries": 10,
+  "originalFiles": 2,
+  "verticesCompared": 252530,
+  "normalsCompared": 252530,
+  "orderedTrianglesCompared": 509326,
+  "sourceIndexBoundaryEdges": {
+    "ln-female-1": 4,
+    "ln-female-2": 48,
+    "ln-female-3": 0,
+    "ln-female-4": 0,
+    "ln-female-5": 72,
+    "ln-female-6": 0,
+    "ln-female-7": 296,
+    "ln-male-1": 4,
+    "ln-male-2": 48,
+    "ln-male-3": 0,
+    "ln-male-4": 0,
+    "ln-male-5": 362,
+    "ln-male-6": 0,
+    "ln-male-7": 1379
+  },
+  "sourceIndexNonManifoldEdges": {
+    "ln-female-1": 0,
+    "ln-female-2": 0,
+    "ln-female-3": 0,
+    "ln-female-4": 0,
+    "ln-female-5": 118,
+    "ln-female-6": 0,
+    "ln-female-7": 636,
+    "ln-male-1": 0,
+    "ln-male-2": 0,
+    "ln-male-3": 0,
+    "ln-male-4": 0,
+    "ln-male-5": 0,
+    "ln-male-6": 0,
+    "ln-male-7": 0
+  },
+  "earlier3DAssetsPreserved": 31,
+  "assets": {
+    "assets/female-lymph.glb": "1b84c9bc5a11e46bc2d57a3e4de9565dceba24a1306ac44f392c0d3835703f3b",
+    "assets/male-lymph.glb": "c910789f0aa6ed74d7c474cbdf87efbbf391a505f38ca073423efa37e40b3f55"
+  },
+  "medicalApproval": false,
+  "browserTested": false
+}

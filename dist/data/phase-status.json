@@ -1,5 +1,5 @@
 {
-  "release": "0.22.0",
+  "release": "0.23.0",
   "asOf": "2026-10-21",
   "acceptedPhases": [],
   "medicalApproval": false,
@@ -93,6 +93,7 @@
       "title": "Organ systems and expanded eye",
       "status": "partial_prototype",
       "remaining": [
+        "Lymph-node coverage is partial: Ce3D mouse/human provenance and exact specimen mapping unresolved, blood-name versus lymph-label vascular identity conflict, female medulla/vascular nonmanifold source topology. No human donor, complete nodal network, connected sinus/vascular lumens, cell registration or functional immune/flow model. Independent scientific/WebGL/device acceptance open.",
         "Spleen coverage remains partial: no vascular tree, lymphatic vessels, capsule/pulp/cell geometry or functional circulation. Source identity/version details and independent tissue/illustration/WebGL/device interpretation remain open. Broader lymphatic/immune coverage is unfinished.",
         "Biliary study remains partial: female geometry, common bile duct surface, functional joins/lumens, walls and registered microscopic geometry absent. Source topology, teaching content and actual WebGL/device/expert acceptance remain open.",
         "Upper-GI coverage remains partial: female stomach/esophagus geometry, gastric subregions, wall layers, sphincters, measured luminal continuity and motility are unavailable. Independent anatomy/histology/illustration acceptance remain unfinished.",
@@ -120,7 +121,8 @@
         "Separate custom SBU-derived HRA large-intestine references: ten surfaces each, preserving all 28163 positions/normals and 54599 ordered triangles. Exact partial male flexure overlaps are guarded with alternate surface views; no geometry deletion or donor-sex comparison. Original 12-target colon concept distinguishes crypt/cell/spaces, mucus and qualitative water/sodium handling without microscopic registration.",
         "Bounded male BodyParts3D stomach/esophagus module: two complete supplied reduced surfaces, 1237 source positions/normals and 2388 ordered triangles with documented axis/unit conversion. Female geometry explicitly unavailable. Original 12-target fundic/body gland concept with separate pyloric/antral endocrine context. No segmented gastric regions, wall layers or microscopic registration.",
         "Bounded male BodyParts3D gallbladder/biliary study: five unique source surfaces, 2585 positions/normals and 5112 ordered triangles retained. Female geometry and separately identified common bile duct absent. Original 12-target qualitative bile-route and lining concept, separate from source surfaces.",
-        "Separate female/male HRA spleen references: five source surface patches each, 13579 positions/normals and 25416 ordered triangles preserved. Open patch boundaries, source surface versus FMA impression wording and female source-version mismatch remain explicit. Original 12-target blood/pulp/immune tissue concept has no microscopic registration or universal microcirculation model."
+        "Separate female/male HRA spleen references: five source surface patches each, 13579 positions/normals and 25416 ordered triangles preserved. Open patch boundaries, source surface versus FMA impression wording and female source-version mismatch remain explicit. Original 12-target blood/pulp/immune tissue concept has no microscopic registration or universal microcirculation model.",
+        "Qualified HRA lymph-node catalogue models: seven objects each, 252530 exact source positions/normals and 509326 triangles preserved. Ce3D mouse-research provenance is distinct from human donor anatomy. Conflicting vascular identity is unresolved, omitted from default presets and unmatched on reference switch. Original 12-target lymph-space/immune-tissue/HEV concept remains separate from source models."
       ]
     },
     {
@@ -162,8 +164,8 @@
       ],
       "acceptance": "Progressive lessons and meaningful assessments; optional tutor only with approved retrieval/citations and an authorized service.",
       "implemented": [
-        "Thirteen guided study routes with 64 explicit steps, valid source-specific study links and browser-local marks.",
-        "Forty-eight source-linked draft self-check questions with deterministic answer evaluation, explanations, related-study links and local progress invalidated on content-version change. Core learning uses no AI backend."
+        "Fourteen guided study routes with 69 explicit steps, valid source-specific study links and browser-local marks.",
+        "Fifty-two source-linked draft self-check questions with deterministic answer evaluation, explanations, related-study links and local progress invalidated on content-version change. Core learning uses no AI backend."
       ]
     },
     {
@@ -177,7 +179,7 @@
       ],
       "acceptance": "All relevant review gates pass with evidence, accessibility/performance acceptance, corrections process and verified rollback.",
       "implemented": [
-        "Review/remaining-work page and local correction form with 1174 whitelisted contexts across 25 modules. Download/copy exports are explicitly not submitted or assigned.",
+        "Review/remaining-work page and local correction form with 1204 whitelisted contexts across 26 modules. Download/copy exports are explicitly not submitted or assigned.",
         "Dated release file inventory and local byte-integrity/per-object-size checks. Supported-helper package bytes and extraction are verified before native private deployment."
       ]
     },
@@ -202,14 +204,14 @@
       9,
       10
     ],
-    "title": "Separate spleen surfaces and blood/pulp/immune tissue concepts",
+    "title": "Qualified Ce3D lymph-node models and separate lymph/tissue/HEV concepts",
     "status": "partial_requirements_implemented_integrity_checked",
-    "release": "0.22.0",
-    "evidence": "data/spleen-evidence.json",
+    "release": "0.23.0",
+    "evidence": "data/lymph-evidence.json",
     "additionalEvidence": [
-      "data/spleen-source-check.json",
-      "data/spleen-check.json",
-      "data/spleen-browser-check.json",
+      "data/lymph-source-check.json",
+      "data/lymph-check.json",
+      "data/lymph-browser-check.json",
       "data/learning-review-check.json",
       "data/release-integrity.json"
     ],
@@ -220,7 +222,7 @@
   },
   "nextRunnable": {
     "phase": 5,
-    "requirement": "Audit a bounded lymph-node or thymus source module, checking actual source availability, sex coverage, identities and topology. Keep lymph flow or immune tissue concepts separate from gross surfaces; no invented lymphatic network, cell registration or immune simulation.",
+    "requirement": "Audit a bounded thymus source module: actual availability, sex/specimen/age provenance, identities, source topology and missing layers. Keep T-cell development/tolerance and epithelial concepts separate from gross geometry, without invented registration or immune simulation.",
     "earlierOpenGates": [
       "Complete female whole-body coverage and lumbar numbering",
       "Complete bone/joint inventory, source-role interpretation and regional acceptance",

@@ -1,0 +1,20 @@
+{
+  "checkedDate": "2026-10-21",
+  "paper": {
+    "title": "Multiplex, quantitative cellular analysis in large tissue volumes with clearing-enhanced 3D microscopy (Ce3D)",
+    "authors": [
+      "Weizhe Li",
+      "Ronald N Germain",
+      "Michael Y Gerner"
+    ],
+    "year": 2017,
+    "doi": "10.1073/pnas.1708981114",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5584454/",
+    "verification": "Primary article search results expose Methods Mice and murine lymph-node tissue screening. Direct PMC open returned a verification interstitial; search index yielded full methods text. No article art or passage copied."
+  },
+  "interpretation": "Linked Ce3D research uses mice, including male/female animals aged two to six months. HRA metadata credits this method/data and explicitly warns that mouse and human node size and cellular composition differ. Female/male GLB names and body-reference identifiers do not establish human donor specimens, donor sex differences, actual source specimen age or a direct GLB-to-experimental-sample mapping. Source frame and exact metadata must remain distinct from generic human teaching concepts.",
+  "limits": [
+    "The precise experimental specimen, strain, age and sex underlying these GLBs are not established by their file names.",
+    "No source-derived clinical measurements, functional lumen patency, immune dynamics or human body registration are validated."
+  ]
+}
