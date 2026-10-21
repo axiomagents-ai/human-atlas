@@ -8,7 +8,7 @@ audience, or claim medical approval. Explain material choices and uncertainty.
 ## Resume from durable source
 
 This repository is the authoritative checkpoint. The Site is
-`appgprj_6ad6f22ed1848191a7fa4d669f5bd1d1`, currently at research edition 0.19.0.
+`appgprj_6ad6f22ed1848191a7fa4d669f5bd1d1`, currently at research edition 0.20.0.
 Use Sites `get_site` and a fresh write credential, then the supported Sites
 source helper before editing. Never rely on scratch paths from a prior run.
 Read README, CHANGELOG, the phase documents, `dist/data/phase-status.json` and
@@ -27,7 +27,27 @@ another session owns uncommitted changes, do not overwrite them: leave that run
 undisturbed and report deferred work. Never force-push to resolve concurrent
 changes. Re-read newer checkpoints and reconcile through the supported helper.
 
-## Current large-intestine checkpoint (0.19.0)
+## Current stomach/upper-GI checkpoint (0.20.0)
+
+Read docs/phase-5-stomach.md. Pinned HRA tree has no stomach/esophagus files.
+The bounded alternative is male BodyParts3D 4.0 IS-A99 source: FJ2564/FMA7148
+stomach and FJ2563/FMA7131 esophagus. Female source unavailable; disabled control
+and permanent coverage note. No gastric subregions, walls or microscopic meshes.
+Every source position/normal and ordered triangle retained: 1237p/n, 2388 triangles.
+Positions transform (x,z,-y)/1000 to metres; normals (nx,nz,-ny), then Float32.
+No recomputation, decimation or repair. Original OBJ headers retain legacy licence
+wording; current publisher CC BY4.0 linked. All 27 prior GLBs unchanged.
+
+Source-index boundary edges: stomach22, esophagus72; no measured closed volume or
+functional junction. Original 12-target gastric map scopes fundic/body glands and
+separate pyloric/antral G cells. No universal cell pattern, fixed proportions,
+measured pH, rates or microscopic source registration. Eleven tours/54 steps,
+40 draft questions, 1127 local contexts. All 30 gates open/reviewers null.
+Supported Chrome controls/SVG/fallback pass, but WebGL unavailable. No actual
+3D/device/accessibility/learner/scientific acceptance. Next bounded gallbladder/
+biliary source audit with actual sex coverage and absent ducts/layers explicit.
+
+## Previous large-intestine checkpoint (0.19.0)
 
 Read docs/phase-5-colon.md. Ten source surfaces per reference retain all 28163
 positions/normals and 54599 ordered triangles; all 25 prior GLBs are unchanged.

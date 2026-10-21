@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "version": "0.20.0",
+  "entries": 2,
+  "originalFiles": 2,
+  "verticesCompared": 1237,
+  "normalsCompared": 1237,
+  "orderedTrianglesCompared": 2388,
+  "topology": {
+    "st-male-fj2564": {
+      "sourceIndexBoundaryEdges": 22,
+      "sourceIndexNonManifoldEdges": 0
+    },
+    "st-male-fj2563": {
+      "sourceIndexBoundaryEdges": 72,
+      "sourceIndexNonManifoldEdges": 0
+    }
+  },
+  "earlier3DAssetsPreserved": 27,
+  "assets": {
+    "assets/male-stomach.glb": "d59073e725fea1e04d76f15c90c9640c12d11f3a6200e286a5e72db35ad0383c"
+  },
+  "medicalApproval": false,
+  "browserTested": false
+}

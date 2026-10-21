@@ -1,5 +1,5 @@
 {
-  "version": "0.19.0",
+  "version": "0.20.0",
   "reviewStatus": "draft",
   "medicalApproval": false,
   "browserTested": false,
@@ -366,6 +366,43 @@
           "title": "Follow qualitative absorption",
           "task": "Water crosses the lining toward underlying tissue/blood. Sodium context is qualitative, without a transporter model or measured rate.",
           "href": "colon.html#stage=micro&part=co-s-water&level=detail"
+        }
+      ]
+    },
+    {
+      "id": "stomach-depth",
+      "title": "Stomach \u2192 pits \u2192 secretory roles",
+      "intro": "Male gross source anatomy and a separate region-qualified gastric concept.",
+      "steps": [
+        {
+          "id": "source",
+          "title": "Explore the two source organs",
+          "task": "Stomach and esophagus use the male BodyParts3D reference. Female coverage and gastric subregion segmentation are unavailable.",
+          "href": "stomach.html"
+        },
+        {
+          "id": "pit",
+          "title": "Distinguish pit and gland",
+          "task": "A pit receives gland secretions. This is a separate fundic/body concept, not a measured tissue section.",
+          "href": "stomach.html#stage=micro&part=st-s-pit"
+        },
+        {
+          "id": "parietal",
+          "title": "Compare a cell with its products",
+          "task": "Inspect parietal-cell acid and intrinsic-factor roles without calculating concentrations or secretion rates.",
+          "href": "stomach.html#stage=micro&part=st-s-parietal"
+        },
+        {
+          "id": "chief",
+          "title": "Separate precursor from active enzyme",
+          "task": "Chief cells release pepsinogen; the concept distinguishes it from active pepsin without simulating digestion.",
+          "href": "stomach.html#stage=micro&part=st-s-pepsinogen"
+        },
+        {
+          "id": "regional",
+          "title": "Keep the endocrine example regional",
+          "task": "Pyloric/antral G-cell context is separate from the fundic/body gland. Gastrin is directed toward blood.",
+          "href": "stomach.html#stage=micro&part=st-s-g-cell&level=detail"
         }
       ]
     }
@@ -1534,6 +1571,134 @@
       "expertReviewer": null,
       "expertReviewedAt": null,
       "contentVersion": "0.17.0"
+    },
+    {
+      "id": "stomach-pit",
+      "prompt": "How does a gastric pit relate to a gland?",
+      "options": [
+        {
+          "id": "0",
+          "text": "It receives secretions from deeper glands"
+        },
+        {
+          "id": "1",
+          "text": "It is an individual parietal cell"
+        },
+        {
+          "id": "2",
+          "text": "It is capillary blood"
+        },
+        {
+          "id": "3",
+          "text": "It is a segmented source vessel"
+        }
+      ],
+      "answer": "0",
+      "explanation": "Pit, gland and cell are different structural levels in the separate concept diagram.",
+      "sources": [
+        "columbia-stomach"
+      ],
+      "href": "stomach.html#stage=micro&part=st-s-pit",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.17.0"
+    },
+    {
+      "id": "stomach-parietal",
+      "prompt": "Which products are associated with parietal cells?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Gastrin and bile"
+        },
+        {
+          "id": "1",
+          "text": "Hydrochloric acid and intrinsic factor"
+        },
+        {
+          "id": "2",
+          "text": "Pepsinogen and insulin"
+        },
+        {
+          "id": "3",
+          "text": "A measured mucus barrier"
+        }
+      ],
+      "answer": "1",
+      "explanation": "The cell example identifies secretory roles without a quantitative secretion model.",
+      "sources": [
+        "leeds-stomach"
+      ],
+      "href": "stomach.html#stage=micro&part=st-s-parietal",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.17.0"
+    },
+    {
+      "id": "stomach-chief",
+      "prompt": "What does the chief-cell example release?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Gastrin into the gastric lumen"
+        },
+        {
+          "id": "1",
+          "text": "Bile into a canaliculus"
+        },
+        {
+          "id": "2",
+          "text": "Pepsinogen precursor"
+        },
+        {
+          "id": "3",
+          "text": "A complete activated digestion simulation"
+        }
+      ],
+      "answer": "2",
+      "explanation": "The precursor and active enzyme are distinguished; the diagram calculates no activation or protein breakdown rate.",
+      "sources": [
+        "edinburgh-stomach"
+      ],
+      "href": "stomach.html#stage=micro&part=st-s-chief",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.17.0"
+    },
+    {
+      "id": "stomach-source",
+      "prompt": "What geometry is supplied in this module?",
+      "options": [
+        {
+          "id": "0",
+          "text": "A complete female gastric-region atlas"
+        },
+        {
+          "id": "1",
+          "text": "Registered microscopic glands"
+        },
+        {
+          "id": "2",
+          "text": "A functional closed stomach lumen"
+        },
+        {
+          "id": "3",
+          "text": "Two reduced male organ surfaces"
+        }
+      ],
+      "answer": "3",
+      "explanation": "The male source supplies stomach and esophagus. Female geometry, subregions and wall layers are not supplied here.",
+      "sources": [
+        "bp3d-stomach"
+      ],
+      "href": "stomach.html",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.17.0"
     }
   ],
   "sources": [
@@ -1886,6 +2051,39 @@
       "url": "https://doi.org/10.48539/HBM334.LVTH.937",
       "section": "6 May 2022 \u00b7 pinned v1.3 release container",
       "use": "Source geometry and exact metadata, CC BY 4.0. Upstream review is separate from Human Atlas approval.",
+      "license": "CC BY 4.0",
+      "accessed": "2026-10-21"
+    },
+    {
+      "id": "columbia-stomach",
+      "title": "Columbia University Histology Lab Manual \u2014 Stomach",
+      "url": "https://histologylab.ctl.columbia.edu/lab16/stomach/",
+      "section": "Opening paragraphs and secretory cell types; slide 34",
+      "use": "Pit/gland distinction and mucous-neck context in fundus/body; no fixed cell arrangement or gland count.",
+      "accessed": "2026-10-21"
+    },
+    {
+      "id": "leeds-stomach",
+      "title": "University of Leeds Histology Guide \u2014 Stomach",
+      "url": "https://histology.leeds.ac.uk/home/digestive/stomach/",
+      "section": "Gastric glands in the fundus/body",
+      "use": "Parietal hydrochloric acid/intrinsic factor, vitamin B12 destination; no measured secretion or transport model.",
+      "accessed": "2026-10-21"
+    },
+    {
+      "id": "edinburgh-stomach",
+      "title": "University of Edinburgh Pathologia \u2014 GI: Stomach",
+      "url": "https://pathologia.ed.ac.uk/topic/gi-stomach-normal-histology/",
+      "section": "Part 2 \u2014 Oxyntic mucosa",
+      "use": "Chief-cell pepsinogen and active-pepsin distinction.",
+      "accessed": "2026-10-21"
+    },
+    {
+      "id": "bp3d-stomach",
+      "title": "BodyParts3D 4.0 \u00b7 male stomach and esophagus",
+      "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+      "section": "IS-A 99% polygon-reduction archive; FJ2564/FMA7148 and FJ2563/FMA7131",
+      "use": "Complete supplied reduced surfaces. Current publisher licence CC BY4.0; legacy OBJ headers retain earlier CC BY-SA2.1 Japan text. No app approval.",
       "license": "CC BY 4.0",
       "accessed": "2026-10-21"
     }

@@ -1,5 +1,5 @@
 {
-  "release": "0.19.0",
+  "release": "0.20.0",
   "asOf": "2026-10-21",
   "acceptedPhases": [],
   "medicalApproval": false,
@@ -93,6 +93,7 @@
       "title": "Organ systems and expanded eye",
       "status": "partial_prototype",
       "remaining": [
+        "Upper-GI coverage remains partial: female stomach/esophagus geometry, gastric subregions, wall layers, sphincters, measured luminal continuity and motility are unavailable. Gallbladder/biliary coverage and independent anatomy/histology/illustration acceptance remain unfinished.",
         "Large-intestine coverage remains partial: custom-model provenance, male partial overlaps and source-index boundaries require review. No microscopic wall, complete anal canal/sphincters, functional valve, microbiome or transport/motility model. Stomach/upper-GI coverage remains unfinished.",
         "Small-intestine coverage is partial: superior-duodenum identity conflicts and papilla interpretation need review. No microscopic geometry, complete wall layers, supplied measurement markers, bowel continuity or motility model. Other digestive modules remain unfinished.",
         "Pancreas coverage remains partial: no ducts/vessels/islets/acini or measured secretion; source topology and independent anatomical/teaching interpretation remain open.",
@@ -114,7 +115,8 @@
         "Original 13-target portal-to-central and liver-cell relationship diagram separates blood, canaliculi, duct drainage, Disse and endothelial/immune/stellate context. No vascular/duct/cellular mesh or measured flow is invented.",
         "Separate HRA pancreas references: five region surfaces each, preserving all13246 positions/normals and25650 ordered triangles. Open boundaries and male-head source topology remain qualified. Original12-target exocrine/endocrine map distinguishes duct-to-intestine from hormones-to-blood; no microscopic registration.",
         "Separate HRA small-intestine references: nine female and ten male gross surfaces preserve all 39223 positions/normals and 77276 ordered triangles. Two superior-duodenum identity conflicts and one male-only qualified papilla remain explicit. Twelve original lining/absorption concepts distinguish folds, villi, microvilli and selected blood/lymph routes without registration or measured transport.",
-        "Separate custom SBU-derived HRA large-intestine references: ten surfaces each, preserving all 28163 positions/normals and 54599 ordered triangles. Exact partial male flexure overlaps are guarded with alternate surface views; no geometry deletion or donor-sex comparison. Original 12-target colon concept distinguishes crypt/cell/spaces, mucus and qualitative water/sodium handling without microscopic registration."
+        "Separate custom SBU-derived HRA large-intestine references: ten surfaces each, preserving all 28163 positions/normals and 54599 ordered triangles. Exact partial male flexure overlaps are guarded with alternate surface views; no geometry deletion or donor-sex comparison. Original 12-target colon concept distinguishes crypt/cell/spaces, mucus and qualitative water/sodium handling without microscopic registration.",
+        "Bounded male BodyParts3D stomach/esophagus module: two complete supplied reduced surfaces, 1237 source positions/normals and 2388 ordered triangles with documented axis/unit conversion. Female geometry explicitly unavailable. Original 12-target fundic/body gland concept with separate pyloric/antral endocrine context. No segmented gastric regions, wall layers or microscopic registration."
       ]
     },
     {
@@ -156,8 +158,8 @@
       ],
       "acceptance": "Progressive lessons and meaningful assessments; optional tutor only with approved retrieval/citations and an authorized service.",
       "implemented": [
-        "Ten guided study routes with 49 explicit steps, valid source-specific study links and browser-local marks.",
-        "Thirty-six source-linked draft self-check questions with deterministic answer evaluation, explanations, related-study links and local progress invalidated on content-version change. Core learning uses no AI backend."
+        "Eleven guided study routes with 54 explicit steps, valid source-specific study links and browser-local marks.",
+        "Forty source-linked draft self-check questions with deterministic answer evaluation, explanations, related-study links and local progress invalidated on content-version change. Core learning uses no AI backend."
       ]
     },
     {
@@ -171,7 +173,7 @@
       ],
       "acceptance": "All relevant review gates pass with evidence, accessibility/performance acceptance, corrections process and verified rollback.",
       "implemented": [
-        "Review/remaining-work page and local correction form with 1109 whitelisted contexts across 22 modules. Download/copy exports are explicitly not submitted or assigned.",
+        "Review/remaining-work page and local correction form with 1127 whitelisted contexts across 23 modules. Download/copy exports are explicitly not submitted or assigned.",
         "Dated release file inventory and local byte-integrity/per-object-size checks. Supported-helper package bytes and extraction are verified before native private deployment."
       ]
     },
@@ -196,14 +198,14 @@
       9,
       10
     ],
-    "title": "Large-intestine source surfaces and original colon-lining concepts",
+    "title": "Male stomach/esophagus source surfaces and gastric gland concepts",
     "status": "partial_requirements_implemented_integrity_checked",
-    "release": "0.19.0",
-    "evidence": "data/colon-evidence.json",
+    "release": "0.20.0",
+    "evidence": "data/stomach-evidence.json",
     "additionalEvidence": [
-      "data/colon-source-check.json",
-      "data/colon-check.json",
-      "data/colon-browser-check.json",
+      "data/stomach-source-check.json",
+      "data/stomach-check.json",
+      "data/stomach-browser-check.json",
       "data/learning-review-check.json",
       "data/release-integrity.json"
     ],
@@ -214,7 +216,7 @@
   },
   "nextRunnable": {
     "phase": 5,
-    "requirement": "Audit a bounded stomach/upper-GI source module. Verify actual source availability, sex coverage, identities, original frames and topology; record absent assets explicitly. Keep gastric gland/cell concepts separate from gross source surfaces, without invented wall layers, luminal continuity, donor registration or measured digestion/motility.",
+    "requirement": "Audit a bounded gallbladder/biliary source module. Verify actual source availability, sex coverage, identities, frames and topology; record missing ducts or layers. Keep storage/concentration and epithelial concepts separate from gross surfaces, without invented source joins, donor registration, measured flow or motility.",
     "earlierOpenGates": [
       "Complete female whole-body coverage and lumbar numbering",
       "Complete bone/joint inventory, source-role interpretation and regional acceptance",

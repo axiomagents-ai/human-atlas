@@ -1,5 +1,11 @@
 # Change log
 
+## 0.20.0 — 21 October 2026
+
+- Added two reduced male BodyParts3D upper-GI surfaces, stomach/FJ2564 and esophagus/FJ2563. Preserved 1237 source positions/normals with documented axis/unit conversion and 2388 ordered triangles. All 27 earlier GLBs unchanged. Female geometry and gastric subregions remain unavailable; no functional lumen or measured volume inferred.
+- Added an original 12-target gastric map, distinguishing fundic/body pit/gland roles and secretory products from a separate pyloric/antral endocrine example. Five study steps/four draft questions bring totals to eleven tours/54 steps, 40 questions and 1127 local contexts across 23 modules.
+- Independent OBJ/runtime, Three.js CPU and scoped Chrome DOM/SVG/fallback checks pass. No actual WebGL/device/scientific acceptance. G30/A28 remain open with every reviewer null. Next bounded gallbladder/biliary source audit.
+
 ## 0.19.0 — 21 October 2026
 
 - Added twenty custom SBU-derived large-intestine surfaces, ten per reference: 28,163 exact positions/normals and 54,599 ordered triangles. All 25 earlier GLBs remain unchanged. Four partial male flexure overlap pairs are guarded through canonical visibility and flexure-only views; no geometry deleted or repaired.

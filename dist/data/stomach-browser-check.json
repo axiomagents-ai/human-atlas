@@ -1,0 +1,35 @@
+{
+  "release": "0.20.0",
+  "date": "2026-10-21",
+  "environment": "Supported Chrome managed preview",
+  "browserTested": true,
+  "scope": "DOM/SVG/controls and WebGL fallback only",
+  "browser3DTested": false,
+  "webglAvailable": false,
+  "browserAcceptance": false,
+  "medicalApproval": false,
+  "deviceAccepted": false,
+  "checks": {
+    "regionalEntries": 18,
+    "sourceSelections": 2,
+    "femaleControlDisabled": true,
+    "sourceDetail": true,
+    "hideRestore": true,
+    "svgPointerTargets": 12,
+    "listEndArrowUp": true,
+    "svgEnter": true,
+    "moreDetail": true,
+    "savedViewAfterReload": true,
+    "clipboardCanonicalURL": true,
+    "guidedStudySteps": 5,
+    "correctionContext": "stomach / st-s-parietal",
+    "correctionSubmitted": false,
+    "captionPlacementVerifiedAfterReload": true
+  },
+  "screenshot": "docs/qa/stomach-concept-browser.jpg",
+  "screenshotSHA256": "1049b97ff05f5073828cd4470f06164fadffd97c1b7e2fb988a89ab5af2af48e",
+  "limitations": [
+    "Cloud WebGL could not initialize. No actual 3D browser/device acceptance.",
+    "Scientific, accessibility, actual Mac/iPad/Safari and learner review remain open."
+  ]
+}

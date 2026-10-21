@@ -1,5 +1,5 @@
 {
-  "version": "0.19.0",
+  "version": "0.20.0",
   "modules": [
     {
       "id": "body",
@@ -6381,6 +6381,97 @@
       ]
     },
     {
+      "id": "stomach",
+      "title": "Stomach, pits & glands",
+      "href": "stomach.html",
+      "targets": [
+        {
+          "id": "st-male-fj2564",
+          "name": "Stomach",
+          "href": "stomach.html#stage=anatomy&reference=male&structure=st-male-fj2564",
+          "reference": "male"
+        },
+        {
+          "id": "st-male-fj2563",
+          "name": "Esophagus",
+          "href": "stomach.html#stage=anatomy&reference=male&structure=st-male-fj2563",
+          "reference": "male"
+        },
+        {
+          "id": "st-s-lumen",
+          "name": "Gastric lumen",
+          "href": "stomach.html#stage=micro&part=st-s-lumen",
+          "reference": null
+        },
+        {
+          "id": "st-s-pit",
+          "name": "Gastric pit",
+          "href": "stomach.html#stage=micro&part=st-s-pit",
+          "reference": null
+        },
+        {
+          "id": "st-s-gland",
+          "name": "Fundic/body gastric gland",
+          "href": "stomach.html#stage=micro&part=st-s-gland",
+          "reference": null
+        },
+        {
+          "id": "st-s-surface",
+          "name": "Surface mucous cell",
+          "href": "stomach.html#stage=micro&part=st-s-surface",
+          "reference": null
+        },
+        {
+          "id": "st-s-mucus",
+          "name": "Mucus–bicarbonate protection",
+          "href": "stomach.html#stage=micro&part=st-s-mucus",
+          "reference": null
+        },
+        {
+          "id": "st-s-neck",
+          "name": "Mucous neck cell",
+          "href": "stomach.html#stage=micro&part=st-s-neck",
+          "reference": null
+        },
+        {
+          "id": "st-s-parietal",
+          "name": "Parietal cell",
+          "href": "stomach.html#stage=micro&part=st-s-parietal",
+          "reference": null
+        },
+        {
+          "id": "st-s-chief",
+          "name": "Chief cell",
+          "href": "stomach.html#stage=micro&part=st-s-chief",
+          "reference": null
+        },
+        {
+          "id": "st-s-pepsinogen",
+          "name": "Pepsinogen → pepsin context",
+          "href": "stomach.html#stage=micro&part=st-s-pepsinogen",
+          "reference": null
+        },
+        {
+          "id": "st-s-lamina",
+          "name": "Lamina propria",
+          "href": "stomach.html#stage=micro&part=st-s-lamina",
+          "reference": null
+        },
+        {
+          "id": "st-s-renewal",
+          "name": "Epithelial renewal context",
+          "href": "stomach.html#stage=micro&part=st-s-renewal",
+          "reference": null
+        },
+        {
+          "id": "st-s-g-cell",
+          "name": "Pyloric/antral G-cell context",
+          "href": "stomach.html#stage=micro&part=st-s-g-cell",
+          "reference": null
+        }
+      ]
+    },
+    {
       "id": "proteasome",
       "title": "Human 20S proteasome",
       "href": "molecular.html#entry=proteasome",
@@ -6773,6 +6864,30 @@
           "id": "colon-source",
           "name": "Why are overlapping male flexure surfaces display-guarded?",
           "href": "learn.html#mode=practice&question=colon-source",
+          "reference": null
+        },
+        {
+          "id": "stomach-pit",
+          "name": "How does a gastric pit relate to a gland?",
+          "href": "learn.html#mode=practice&question=stomach-pit",
+          "reference": null
+        },
+        {
+          "id": "stomach-parietal",
+          "name": "Which products are associated with parietal cells?",
+          "href": "learn.html#mode=practice&question=stomach-parietal",
+          "reference": null
+        },
+        {
+          "id": "stomach-chief",
+          "name": "What does the chief-cell example release?",
+          "href": "learn.html#mode=practice&question=stomach-chief",
+          "reference": null
+        },
+        {
+          "id": "stomach-source",
+          "name": "What geometry is supplied in this module?",
+          "href": "learn.html#mode=practice&question=stomach-source",
           "reference": null
         }
       ]

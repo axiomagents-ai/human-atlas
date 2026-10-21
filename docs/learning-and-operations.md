@@ -1,17 +1,17 @@
-# Guided study, corrections and release maintenance — 0.19.0
+# Guided study, corrections and release maintenance — 0.20.0
 
 Partial Phase 8–10 engineering. No learning, scientific, accessibility/device,
 staffed correction service or production acceptance is claimed.
 
 ## Learning tools
 
-`learn.html` has ten curated routes with 49 explicit steps: bone-to-cell,
+`learn.html` has eleven curated routes with 54 explicit steps: bone-to-cell,
 kidney-to-filtration interface, shoulder layers and experimental molecular
-context, plus heart surfaces/circulation, lung/alveolar concepts and liver blood/bile relationships and pancreatic secretory destinations and intestinal lining/absorption concepts and colon crypt/water-handling concepts. Study links open separately so the checklist remains available.
+context, plus heart surfaces/circulation, lung/alveolar concepts and liver blood/bile relationships and pancreatic secretory destinations and intestinal lining/absorption concepts and colon crypt/water-handling concepts, plus gastric pit/gland/secretory roles. Study links open separately so the checklist remains available.
 Marking a step records the learner's explicit review, not automatic observation
 of another tab or evidence of competence.
 
-Thirty-six source-linked draft questions provide one-answer self-check practice,
+Forty source-linked draft questions provide one-answer self-check practice,
 short explanations and direct study/source links. All records remain draft with
 null reviewer/date. Correctness evaluation follows the curated answer packet;
 automated tests validate keys/options/links, not medical knowledge. Formal
@@ -25,8 +25,8 @@ service, network progress sync or qualification record exists.
 ## Local corrections
 
 `review.html` displays current phase status, remaining requirements and open
-gates. A correction form offers 1109 whitelisted structure/question contexts
-across 22 modules. The chosen context resolves to a known source-specific URL;
+gates. A correction form offers 1127 whitelisted structure/question contexts
+across 23 modules. The chosen context resolves to a known source-specific URL;
 unknown or cross-module IDs are not exported as scene targets.
 
 The form can save a local draft and prepare/copy/download a JSON packet with:

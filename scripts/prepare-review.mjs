@@ -1,6 +1,7 @@
 import fs from 'node:fs';import {layers,rodParts} from '../dist/pathway-data.js';import {boneParts} from '../dist/bone-tissue-data.js';import {heartRoute} from '../dist/heart-content.js';import {alveolarParts} from '../dist/lungs-content.js';import {hepaticParts} from '../dist/liver-content.js';import {pancreaticParts} from '../dist/pancreas-content.js';
 import {intestinalParts} from '../dist/intestine-content.js';
 import {colonicParts} from '../dist/colon-content.js';
+import {gastricParts} from '../dist/stomach-content.js';
 const read=n=>JSON.parse(fs.readFileSync('dist/data/'+n+'.json','utf8')),modules=[];
 const add=(id,title,href,items,link)=>modules.push({id,title,href,targets:items.map(r=>({id:r.id,name:r.name||r.prompt,href:link(r),reference:r.reference||null}))});
 add('body','Whole-body references','index.html',read('structures'),r=>'index.html#body=male&layer='+r.layer+'&scene=body&structure='+r.id);
@@ -18,6 +19,7 @@ add('liver','Liver, blood & bile','liver.html',[...read('liver'),...hepaticParts
 add('pancreas','Pancreas, digestion & hormones','pancreas.html',[...read('pancreas'),...pancreaticParts],r=>r.representation==='original schematic'?'pancreas.html#stage=micro&part='+r.id:'pancreas.html#stage=anatomy&reference='+r.reference+'&structure='+r.id);
 add('intestine','Small intestine, lining & absorption','intestine.html',[...read('intestine'),...intestinalParts],r=>r.representation==='original schematic'?'intestine.html#stage=micro&part='+r.id:'intestine.html#stage=anatomy&reference='+r.reference+'&structure='+r.id);
 add('colon','Large intestine, crypts & water handling','colon.html',[...read('colon'),...colonicParts],r=>r.representation==='original schematic'?'colon.html#stage=micro&part='+r.id:'colon.html#stage=anatomy&reference='+r.reference+'&structure='+r.id);
+add('stomach','Stomach, pits & glands','stomach.html',[...read('stomach'),...gastricParts],r=>r.representation==='original schematic'?'stomach.html#stage=micro&part='+r.id:'stomach.html#stage=anatomy&reference=male&structure='+r.id);
 for(const entry of read('molecular-catalogue'))add(entry.id,entry.title,'molecular.html#entry='+entry.id,entry.focuses,r=>'molecular.html#entry='+entry.id+'&section=structure&focus='+r.id);
 add('learning','Guided routes & practice','learn.html',read('learning').questions,r=>'learn.html#mode=practice&question='+r.id);
-fs.writeFileSync('dist/data/review-targets.json',JSON.stringify({version:'0.19.0',modules},null,2)+'\n');console.log(JSON.stringify({modules:modules.length,targets:modules.reduce((n,m)=>n+m.targets.length,0)}));
+fs.writeFileSync('dist/data/review-targets.json',JSON.stringify({version:'0.20.0',modules},null,2)+'\n');console.log(JSON.stringify({modules:modules.length,targets:modules.reduce((n,m)=>n+m.targets.length,0)}));
