@@ -1,0 +1,42 @@
+{
+  "release": "0.19.0",
+  "date": "2026-10-21",
+  "environment": "Supported Chrome managed local preview",
+  "browserTested": true,
+  "scope": "DOM, SVG, controls and WebGL fallback only",
+  "webglAvailable": false,
+  "browser3DTested": false,
+  "browserAcceptance": false,
+  "medicalApproval": false,
+  "deviceAccepted": false,
+  "checks": {
+    "regionalNavigationEntries": 17,
+    "sourceSelectionsPerReference": 10,
+    "uniqueAscendingTransfer": "co-female-3 to co-male-1",
+    "maleDefaultFlexuresHidden": [
+      "co-male-3",
+      "co-male-6"
+    ],
+    "hepaticSelectionHidesAscendingAndTransverse": true,
+    "transverseSelectionHidesBothFlexures": true,
+    "flexurePresetShowsOnlyTwo": true,
+    "presetPressedState": true,
+    "search": true,
+    "hideRestore": true,
+    "svgPointerTargets": 12,
+    "keyboardListEndArrowUp": true,
+    "svgEnterSelection": true,
+    "detailText": true,
+    "savedViewAfterReload": true,
+    "clipboardCanonicalURL": true,
+    "guidedColonSteps": 5,
+    "correctionContext": "colon / co-s-water",
+    "correctionSubmitted": false
+  },
+  "screenshot": "docs/qa/colon-concept-browser.jpg",
+  "screenshotSHA256": "2b90cd60896dadc7b269493cf700b80cc2c1e779b941b551d923ce765fe5b68e",
+  "limitations": [
+    "THREE.WebGLRenderer could not create a context; no actual browser 3D rendering acceptance.",
+    "Safari, actual Mac/iPad, accessibility, learner and independent scientific acceptance remain open."
+  ]
+}

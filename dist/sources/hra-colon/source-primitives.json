@@ -1,0 +1,604 @@
+[
+  {
+    "id": "co-female-1",
+    "sourceFile": "SBU_F_Intestine_Large.glb",
+    "sourceNode": 1,
+    "sourceMesh": 0,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "VH_F_hepatic_flexure_of_colon",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFLargeIntestine",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "hepatic flexure of colon",
+      "ontologyid": "UBERON:0022277",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0022277",
+      "glb_file_of_single_organs": "SBU_F_Intestine_Large&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 1,
+      "NORMAL": 2
+    },
+    "vertices": 792,
+    "triangles": 1479,
+    "positionSHA256": "2bd86fb958cf8df66f7dc889acb722a84f1ecf8ad1cf31e72ef94032412cf996",
+    "normalSHA256": "6b7fc5dca0b9ed2a4cce38f38f01efb4cbc71f8026e6e4d13faa120dc2d9b1e2",
+    "indexSHA256": "2742707028deae35dac6d37c0d5360c17241ca1a8ad49d76c6b79fb270e41782",
+    "retained": true
+  },
+  {
+    "id": "co-female-2",
+    "sourceFile": "SBU_F_Intestine_Large.glb",
+    "sourceNode": 2,
+    "sourceMesh": 1,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "VH_F_transverse_colon",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFLargeIntestine",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "transverse colon",
+      "ontologyid": "UBERON:0001157",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001157",
+      "glb_file_of_single_organs": "SBU_F_Intestine_Large&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 4,
+      "NORMAL": 5
+    },
+    "vertices": 2557,
+    "triangles": 5001,
+    "positionSHA256": "9c9004451529a029675ac6017fea1cebb21f95b35f7bce785fe8afff09a3e4de",
+    "normalSHA256": "c09f542cc3555be2e64deee61e21930d66ba52c520fa2385a09a0eb65a0381b3",
+    "indexSHA256": "ac1d4e81bd39b8498122ea0eca56d5da4ebe111134de04d73dd1ff3bef3932e7",
+    "retained": true
+  },
+  {
+    "id": "co-female-3",
+    "sourceFile": "SBU_F_Intestine_Large.glb",
+    "sourceNode": 3,
+    "sourceMesh": 2,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "VH_F_ascending_colon",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFLargeIntestine",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "ascending colon",
+      "ontologyid": "UBERON:0001156",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001156",
+      "glb_file_of_single_organs": "SBU_F_Intestine_Large&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 7,
+      "NORMAL": 8
+    },
+    "vertices": 879,
+    "triangles": 1656,
+    "positionSHA256": "96fe0408cf8c931a7f19634edb470ca2f36b067ea7acd90683062ab0385d6032",
+    "normalSHA256": "b121857d5fc893bddbcce66ca6f4a37d8a984bcd4bc7601c1ef92e46fe2c67d1",
+    "indexSHA256": "8af7d3940bb2309e623f503d8165009762676d2836e79799763992ecf468d93b",
+    "retained": true
+  },
+  {
+    "id": "co-female-4",
+    "sourceFile": "SBU_F_Intestine_Large.glb",
+    "sourceNode": 4,
+    "sourceMesh": 3,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "VH_F_vermiform_appendix",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFLargeIntestine",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "vermiform appendix",
+      "ontologyid": "UBERON:0001154",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001154",
+      "glb_file_of_single_organs": "SBU_F_Intestine_Large&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 10,
+      "NORMAL": 11
+    },
+    "vertices": 144,
+    "triangles": 264,
+    "positionSHA256": "c753ca8fed0e81532f40a1978a25e90d6b74f344f068c75dd71527c7c9474d96",
+    "normalSHA256": "ac853690651782fa9f09e009cd9744b5e29cd3ee8f479057dfd8f4aae06b3e8c",
+    "indexSHA256": "f6cbb4e3f3b2cdcb6f69de1dc710e966afbab0e951f0d69f8a3ca53ea38d5e2a",
+    "retained": true
+  },
+  {
+    "id": "co-female-5",
+    "sourceFile": "SBU_F_Intestine_Large.glb",
+    "sourceNode": 5,
+    "sourceMesh": 4,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "VH_F_descending_colon",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFLargeIntestine",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "descending colon",
+      "ontologyid": "UBERON:0001158",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001158",
+      "glb_file_of_single_organs": "SBU_F_Intestine_Large&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 13,
+      "NORMAL": 14
+    },
+    "vertices": 2496,
+    "triangles": 4871,
+    "positionSHA256": "7008ade5b717161ab2260f7c48200b0c024b7c64521444e69811450e069837ad",
+    "normalSHA256": "7852b176bbc1e4ea7dcf674522223079d949df76db517c595aa2ac1b64b8a2cd",
+    "indexSHA256": "5e2a2f9cd0aa3607e99c95ed7ee7a394724f814be914cf649104e9caa55a5fde",
+    "retained": true
+  },
+  {
+    "id": "co-female-6",
+    "sourceFile": "SBU_F_Intestine_Large.glb",
+    "sourceNode": 6,
+    "sourceMesh": 5,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "VH_F_ileocecal_valve",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFLargeIntestine",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "ileocecal valve",
+      "ontologyid": "UBERON:0000569",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0000569",
+      "glb_file_of_single_organs": "SBU_F_Intestine_Large&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 16,
+      "NORMAL": 17
+    },
+    "vertices": 35,
+    "triangles": 46,
+    "positionSHA256": "6636a46f9a4ddf939f95aff052926e76ae8c13466ba90d90701621123208f6bb",
+    "normalSHA256": "3e61515ce140a2342ed8252fc32b0c88692c1fbb5fc4adbf4748619b11bc2702",
+    "indexSHA256": "aff9792d8d03bdb7ba5c05dc5fcbbb57986102e729ea3558fa31df2a4540d129",
+    "retained": true
+  },
+  {
+    "id": "co-female-7",
+    "sourceFile": "SBU_F_Intestine_Large.glb",
+    "sourceNode": 7,
+    "sourceMesh": 6,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "VH_F_caecum",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFLargeIntestine",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "caecum",
+      "ontologyid": "UBERON:0001153",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001153",
+      "glb_file_of_single_organs": "SBU_F_Intestine_Large&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 19,
+      "NORMAL": 20
+    },
+    "vertices": 463,
+    "triangles": 840,
+    "positionSHA256": "b2f13484ac8576b9b83eebcc233271a5823fa143f921540cf9a86a489e6ee989",
+    "normalSHA256": "f8e9a8a47f2e64700d9fa3ec16e7df344b4bb776c7be9506d6d5c5a0a8d5d187",
+    "indexSHA256": "df6bc6b0062c96cc8d1cfd9f2ffa638383739297ce703468f9ab1035ddee2116",
+    "retained": true
+  },
+  {
+    "id": "co-female-8",
+    "sourceFile": "SBU_F_Intestine_Large.glb",
+    "sourceNode": 8,
+    "sourceMesh": 7,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "VH_F_rectum",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFLargeIntestine",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "rectum",
+      "ontologyid": "UBERON:0001052",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001052",
+      "glb_file_of_single_organs": "SBU_F_Intestine_Large&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 22,
+      "NORMAL": 23
+    },
+    "vertices": 965,
+    "triangles": 1880,
+    "positionSHA256": "265c2ad30f770a4fe0ecf95178330835e3d3643bb75c652de4d40c43fa02bac8",
+    "normalSHA256": "af8f77d35eabcec003c94a07dd6e6322576e33348d774852a8ac41cf2154e3fc",
+    "indexSHA256": "aa89b45cfc102c76ea8ee263a55e4f477d3570a66c890d37d73f8b02bdb75c54",
+    "retained": true
+  },
+  {
+    "id": "co-female-9",
+    "sourceFile": "SBU_F_Intestine_Large.glb",
+    "sourceNode": 9,
+    "sourceMesh": 8,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "VH_F_sigmoid_colon",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFLargeIntestine",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "sigmoid colon",
+      "ontologyid": "UBERON:0001159",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001159",
+      "glb_file_of_single_organs": "SBU_F_Intestine_Large&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 25,
+      "NORMAL": 26
+    },
+    "vertices": 1477,
+    "triangles": 2848,
+    "positionSHA256": "4c30f032d3b850e8ef12c048cabf28604d644b11fb953b9df55fb38ed4ccc885",
+    "normalSHA256": "80dbdc99b01bd4867fc0b56d394ca41aa98b00d21b3d74d64b38bb40a9762ef1",
+    "indexSHA256": "7b7bd6674f12ad58d8f555a3eae5fbc2f1a982094a8c16b44a4ec47edf7845e1",
+    "retained": true
+  },
+  {
+    "id": "co-female-10",
+    "sourceFile": "SBU_F_Intestine_Large.glb",
+    "sourceNode": 10,
+    "sourceMesh": 9,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "VH_F_splenic_flexure_of_colon",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFLargeIntestine",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "splenic flexure of colon",
+      "ontologyid": "UBERON:0022276",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0022276",
+      "glb_file_of_single_organs": "SBU_F_Intestine_Large&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 28,
+      "NORMAL": 29
+    },
+    "vertices": 828,
+    "triangles": 1536,
+    "positionSHA256": "29b3460544e9c628e650febf7b1195ff9a80ab1a6626b52b797a419b4bdca604",
+    "normalSHA256": "bf4f49f37774f9d77f65c25fd537ca2afda650d86f0bd4512bfa33b4c93bcd42",
+    "indexSHA256": "238b980ff9420f2129297f9f42f8f6bd6c9ea6e8b10849d49abf62a3dae40343",
+    "retained": true
+  },
+  {
+    "id": "co-male-1",
+    "sourceFile": "SBU_M_Intestine_Large.glb",
+    "sourceNode": 1,
+    "sourceMesh": 0,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "VH_M_ascending_colon",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMColon",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "ascending colon",
+      "ontologyid": "UBERON:0001156",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001156",
+      "glb_file_of_single_organs": "SBU_M_Intestine_Large&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 1,
+      "NORMAL": 2
+    },
+    "vertices": 2274,
+    "triangles": 4451,
+    "positionSHA256": "5a6180390e6880db7f021458627337c2630dc26e18993e5bf6993d556b17eafe",
+    "normalSHA256": "4bafcdc087af53a03ff1fa8fdd768a54112afd01357dd5d5e1d56a77d70da723",
+    "indexSHA256": "8e2a8f95cc6f24c70e8377dc3df07a91881ca3db477b7d92a9607f27a0620163",
+    "retained": true
+  },
+  {
+    "id": "co-male-2",
+    "sourceFile": "SBU_M_Intestine_Large.glb",
+    "sourceNode": 2,
+    "sourceMesh": 1,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "VH_M_descending_colon",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMColon",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "descending colon",
+      "ontologyid": "UBERON:0001158",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001158",
+      "glb_file_of_single_organs": "SBU_M_Intestine_Large&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 4,
+      "NORMAL": 5
+    },
+    "vertices": 1704,
+    "triangles": 3304,
+    "positionSHA256": "3b4b05136521eb90c3f87491d8439a77cdda5c0d63ce4a16c83dc620c745fe32",
+    "normalSHA256": "2ff2fb52fbee5189092e3a37aa8d0482b549265bde758d3aefa436d340409111",
+    "indexSHA256": "75e8422705e95692a14f16cd7630dd5c6af6c2a9cc5c04244b40ccabbc46d25d",
+    "retained": true
+  },
+  {
+    "id": "co-male-3",
+    "sourceFile": "SBU_M_Intestine_Large.glb",
+    "sourceNode": 3,
+    "sourceMesh": 2,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "VH_M_hepatic_flexure_of_colon",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMColon",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "hepatic flexure of colon",
+      "ontologyid": "UBERON:0022277",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0022277",
+      "glb_file_of_single_organs": "SBU_M_Intestine_Large&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 7,
+      "NORMAL": 8
+    },
+    "vertices": 1213,
+    "triangles": 2332,
+    "positionSHA256": "9fa780dd13cec3256626d568f548c528a7d565ee0bbd5757826fbf3dd682c18f",
+    "normalSHA256": "2d69b17e66ed3ed7032f0f599f4337e38ebc45e4f6d26e1c7e1f301024942d86",
+    "indexSHA256": "4a3e2e42ccef8e0a38c355f07b1e35e67e01c06e39b99d362f3bc02a0d213ebc",
+    "retained": true
+  },
+  {
+    "id": "co-male-4",
+    "sourceFile": "SBU_M_Intestine_Large.glb",
+    "sourceNode": 4,
+    "sourceMesh": 3,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "VH_M_rectum",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMColon",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "rectum",
+      "ontologyid": "UBERON:0001052",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001052",
+      "glb_file_of_single_organs": "SBU_M_Intestine_Large&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 10,
+      "NORMAL": 11
+    },
+    "vertices": 966,
+    "triangles": 1890,
+    "positionSHA256": "7ebc1585e3f4a8d987142c6ae6483cd10d2a7228cc9eddee8045a87788cd5e40",
+    "normalSHA256": "0ddc99995b166a12edede4fe01791f171723ff23867c47da8abf7c2f655bb328",
+    "indexSHA256": "876ea3d3d6b9096955f8515fc088b3ff058c6d652a2d915e9d4cfa415c19adee",
+    "retained": true
+  },
+  {
+    "id": "co-male-5",
+    "sourceFile": "SBU_M_Intestine_Large.glb",
+    "sourceNode": 5,
+    "sourceMesh": 4,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "VH_M_sigmoid_colon",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMColon",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "sigmoid colon",
+      "ontologyid": "UBERON:0001159",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001159",
+      "glb_file_of_single_organs": "SBU_M_Intestine_Large&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 13,
+      "NORMAL": 14
+    },
+    "vertices": 1883,
+    "triangles": 3694,
+    "positionSHA256": "4df370169f736f311d0d05c5ef739df3212ce9da09a2c553e0918aa975682fb2",
+    "normalSHA256": "e144bfb4b626eef6de4a152545680c2d2ae20227c44e5d797da0cfa69c45049a",
+    "indexSHA256": "281519e7792530f86d1c4b198b3b87b553c6ed91f0ea2e7e966c8ef3ad884979",
+    "retained": true
+  },
+  {
+    "id": "co-male-6",
+    "sourceFile": "SBU_M_Intestine_Large.glb",
+    "sourceNode": 6,
+    "sourceMesh": 5,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "VH_M_splenic_flexure_of_colon",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMColon",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "splenic flexure of colon",
+      "ontologyid": "UBERON:0022276",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0022276",
+      "glb_file_of_single_organs": "SBU_M_Intestine_Large&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 16,
+      "NORMAL": 17
+    },
+    "vertices": 1045,
+    "triangles": 2000,
+    "positionSHA256": "b1f7a1536d4bd7de1a1986741a81ba876472f187d630285f011cc4ab66c75abf",
+    "normalSHA256": "65cfd8d3851b9bc2a778954119dd70a2524dad9ad58bf377131f45ee9999c408",
+    "indexSHA256": "049037c59f7fc2744c2aef0bf66281e07afc462b11db84d7c78bd6c2cc06f408",
+    "retained": true
+  },
+  {
+    "id": "co-male-7",
+    "sourceFile": "SBU_M_Intestine_Large.glb",
+    "sourceNode": 7,
+    "sourceMesh": 6,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "VH_M_transverse_colon",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMColon",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "transverse colon",
+      "ontologyid": "UBERON:0001157",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001157",
+      "glb_file_of_single_organs": "SBU_M_Intestine_Large&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 19,
+      "NORMAL": 20
+    },
+    "vertices": 4502,
+    "triangles": 8888,
+    "positionSHA256": "7aabfe39bb6362e1fb2c6b96757af02647b816032ebaed3819b8f2e3c8f81a15",
+    "normalSHA256": "8ea8aafd794d8e30eda5352e4f22f451421d7f6ad5e69771db6450ffdb767478",
+    "indexSHA256": "0df1683cd21d6103ab8924fd8fb17fda4b6eafcf78ccc5c0cc24933c8f374aed",
+    "retained": true
+  },
+  {
+    "id": "co-male-8",
+    "sourceFile": "SBU_M_Intestine_Large.glb",
+    "sourceNode": 8,
+    "sourceMesh": 7,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "VH_M_ileocecal_valve",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMColon",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "ileocecal valve",
+      "ontologyid": "UBERON:0000569",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0000569",
+      "glb_file_of_single_organs": "SBU_M_Intestine_Large&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 22,
+      "TANGENT": 23,
+      "NORMAL": 24,
+      "TEXCOORD_0": 25
+    },
+    "vertices": 2145,
+    "triangles": 4096,
+    "positionSHA256": "36c98cac50d63389378e49c8a9e2b8054b0e082a76cdf601ea339a839a75b750",
+    "normalSHA256": "130a26b2543d51901c249a7d050ffd3d57a3367b5708a9c096c99025591361ff",
+    "indexSHA256": "036a1e207db70e0c38d24e0709c441a615dbd5dcc3f93ec5538e159fb52c4ca1",
+    "retained": true
+  },
+  {
+    "id": "co-male-9",
+    "sourceFile": "SBU_M_Intestine_Large.glb",
+    "sourceNode": 9,
+    "sourceMesh": 8,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "VH_M_caecum",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMColon",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "caecum",
+      "ontologyid": "UBERON:0001153",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001153",
+      "glb_file_of_single_organs": "SBU_M_Intestine_Large&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 27,
+      "NORMAL": 28
+    },
+    "vertices": 1694,
+    "triangles": 3331,
+    "positionSHA256": "004f866358ed210ed554d0de511983f0f725ea21076c0ffe96775353bc80beaf",
+    "normalSHA256": "01b051eca1ad5b42af79f075738c8e7f3377b00a2c33756474317bde7be5ca8a",
+    "indexSHA256": "2c948bde721cea9458016281a25e019c35f89eca3021b7125c0c161f7ba9d160",
+    "retained": true
+  },
+  {
+    "id": "co-male-10",
+    "sourceFile": "SBU_M_Intestine_Large.glb",
+    "sourceNode": 10,
+    "sourceMesh": 9,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "VH_M_vermiform_appendix",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMColon",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "vermiform appendix",
+      "ontologyid": "UBERON:0001154",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001154",
+      "glb_file_of_single_organs": "SBU_M_Intestine_Large&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 30,
+      "NORMAL": 31
+    },
+    "vertices": 101,
+    "triangles": 192,
+    "positionSHA256": "96ca177625181923156a423ba36fe3f483628fc79dc703d5f13493fc0af22ed8",
+    "normalSHA256": "658b1de977a4909ef3fdf4f4fead2e6092b1bd95e8a6a89b6b4f1f518a1b3389",
+    "indexSHA256": "638d7636ba751b75eece3152fd394987154c409888b8d787cfbc414c9ca9010e",
+    "retained": true
+  }
+]

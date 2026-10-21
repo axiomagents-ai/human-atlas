@@ -1,0 +1,296 @@
+{
+  "female": [
+    {
+      "children": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "name": "VH_F_colon"
+    },
+    {
+      "mesh": 0,
+      "name": "VH_F_hepatic_flexure_of_colon",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFLargeIntestine",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "hepatic flexure of colon",
+        "ontologyid": "UBERON:0022277",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0022277",
+        "glb_file_of_single_organs": "SBU_F_Intestine_Large&lf;"
+      }
+    },
+    {
+      "mesh": 1,
+      "name": "VH_F_transverse_colon",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFLargeIntestine",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "transverse colon",
+        "ontologyid": "UBERON:0001157",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001157",
+        "glb_file_of_single_organs": "SBU_F_Intestine_Large&lf;"
+      }
+    },
+    {
+      "mesh": 2,
+      "name": "VH_F_ascending_colon",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFLargeIntestine",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "ascending colon",
+        "ontologyid": "UBERON:0001156",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001156",
+        "glb_file_of_single_organs": "SBU_F_Intestine_Large&lf;"
+      }
+    },
+    {
+      "mesh": 3,
+      "name": "VH_F_vermiform_appendix",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFLargeIntestine",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "vermiform appendix",
+        "ontologyid": "UBERON:0001154",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001154",
+        "glb_file_of_single_organs": "SBU_F_Intestine_Large&lf;"
+      }
+    },
+    {
+      "mesh": 4,
+      "name": "VH_F_descending_colon",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFLargeIntestine",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "descending colon",
+        "ontologyid": "UBERON:0001158",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001158",
+        "glb_file_of_single_organs": "SBU_F_Intestine_Large&lf;"
+      }
+    },
+    {
+      "mesh": 5,
+      "name": "VH_F_ileocecal_valve",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFLargeIntestine",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "ileocecal valve",
+        "ontologyid": "UBERON:0000569",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0000569",
+        "glb_file_of_single_organs": "SBU_F_Intestine_Large&lf;"
+      }
+    },
+    {
+      "mesh": 6,
+      "name": "VH_F_caecum",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFLargeIntestine",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "caecum",
+        "ontologyid": "UBERON:0001153",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001153",
+        "glb_file_of_single_organs": "SBU_F_Intestine_Large&lf;"
+      }
+    },
+    {
+      "mesh": 7,
+      "name": "VH_F_rectum",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFLargeIntestine",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "rectum",
+        "ontologyid": "UBERON:0001052",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001052",
+        "glb_file_of_single_organs": "SBU_F_Intestine_Large&lf;"
+      }
+    },
+    {
+      "mesh": 8,
+      "name": "VH_F_sigmoid_colon",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFLargeIntestine",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "sigmoid colon",
+        "ontologyid": "UBERON:0001159",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001159",
+        "glb_file_of_single_organs": "SBU_F_Intestine_Large&lf;"
+      }
+    },
+    {
+      "mesh": 9,
+      "name": "VH_F_splenic_flexure_of_colon",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFLargeIntestine",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "splenic flexure of colon",
+        "ontologyid": "UBERON:0022276",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0022276",
+        "glb_file_of_single_organs": "SBU_F_Intestine_Large&lf;"
+      }
+    }
+  ],
+  "male": [
+    {
+      "children": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "name": "VH_M_colon"
+    },
+    {
+      "mesh": 0,
+      "name": "VH_M_ascending_colon",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMColon",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "ascending colon",
+        "ontologyid": "UBERON:0001156",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001156",
+        "glb_file_of_single_organs": "SBU_M_Intestine_Large&lf;"
+      }
+    },
+    {
+      "mesh": 1,
+      "name": "VH_M_descending_colon",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMColon",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "descending colon",
+        "ontologyid": "UBERON:0001158",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001158",
+        "glb_file_of_single_organs": "SBU_M_Intestine_Large&lf;"
+      }
+    },
+    {
+      "mesh": 2,
+      "name": "VH_M_hepatic_flexure_of_colon",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMColon",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "hepatic flexure of colon",
+        "ontologyid": "UBERON:0022277",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0022277",
+        "glb_file_of_single_organs": "SBU_M_Intestine_Large&lf;"
+      }
+    },
+    {
+      "mesh": 3,
+      "name": "VH_M_rectum",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMColon",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "rectum",
+        "ontologyid": "UBERON:0001052",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001052",
+        "glb_file_of_single_organs": "SBU_M_Intestine_Large&lf;"
+      }
+    },
+    {
+      "mesh": 4,
+      "name": "VH_M_sigmoid_colon",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMColon",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "sigmoid colon",
+        "ontologyid": "UBERON:0001159",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001159",
+        "glb_file_of_single_organs": "SBU_M_Intestine_Large&lf;"
+      }
+    },
+    {
+      "mesh": 5,
+      "name": "VH_M_splenic_flexure_of_colon",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMColon",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "splenic flexure of colon",
+        "ontologyid": "UBERON:0022276",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0022276",
+        "glb_file_of_single_organs": "SBU_M_Intestine_Large&lf;"
+      }
+    },
+    {
+      "mesh": 6,
+      "name": "VH_M_transverse_colon",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMColon",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "transverse colon",
+        "ontologyid": "UBERON:0001157",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001157",
+        "glb_file_of_single_organs": "SBU_M_Intestine_Large&lf;"
+      }
+    },
+    {
+      "mesh": 7,
+      "name": "VH_M_ileocecal_valve",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMColon",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "ileocecal valve",
+        "ontologyid": "UBERON:0000569",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0000569",
+        "glb_file_of_single_organs": "SBU_M_Intestine_Large&lf;"
+      }
+    },
+    {
+      "mesh": 8,
+      "name": "VH_M_caecum",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMColon",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "caecum",
+        "ontologyid": "UBERON:0001153",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001153",
+        "glb_file_of_single_organs": "SBU_M_Intestine_Large&lf;"
+      }
+    },
+    {
+      "mesh": 9,
+      "name": "VH_M_vermiform_appendix",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMColon",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "vermiform appendix",
+        "ontologyid": "UBERON:0001154",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001154",
+        "glb_file_of_single_organs": "SBU_M_Intestine_Large&lf;"
+      }
+    }
+  ]
+}

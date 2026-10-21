@@ -1,0 +1,154 @@
+{
+  "_embedded" : {
+    "terms" : [ {
+      "iri" : "http://purl.obolibrary.org/obo/UBERON_0022277",
+      "lang" : "en",
+      "description" : [ "Hepatic (or the right colic) flexure is the sharp bend between the ascending and the transverse colon. The right colic flexure is adjacent to the liver, and is therefore also known as the hepatic flexure. Thus, the left colic flexure is also known as the splenic flexure (as it is close to the spleen). The hepatic flexure lies in the right upper quadrant of the abdomen in humans." ],
+      "synonyms" : [ "flexura coli heaptica", "hepatic flexure of colon", "hepatic flexure", "right colic flexure", "right colic flexure" ],
+      "annotation" : {
+        "database_cross_reference" : [ "FMA:14550", "NCIT:C12266", "SCTID:245427008", "UMLS:C0227385", "Wikipedia:Hepatic_flexure" ],
+        "depiction" : [ "https://cdn.humanatlas.io/digital-objects/ref-organ/large-intestine-female/v1.3/assets/3d-sbu-f-large-intestine.glb", "https://cdn.humanatlas.io/digital-objects/ref-organ/large-intestine-male/v1.3/assets/3d-sbu-m-large-intestine.glb" ],
+        "id" : [ "UBERON:0022277" ]
+      },
+      "label" : "hepatic flexure of colon",
+      "ontology_name" : "uberon",
+      "ontology_prefix" : "UBERON",
+      "ontology_iri" : "http://purl.obolibrary.org/obo/uberon.owl",
+      "is_obsolete" : false,
+      "term_replaced_by" : null,
+      "is_defining_ontology" : true,
+      "has_children" : false,
+      "is_root" : false,
+      "short_form" : "UBERON_0022277",
+      "obo_id" : "UBERON:0022277",
+      "in_subset" : [ "human_reference_atlas", "human_subset", "mouse_subset" ],
+      "obo_definition_citation" : [ {
+        "definition" : "Hepatic (or the right colic) flexure is the sharp bend between the ascending and the transverse colon. The right colic flexure is adjacent to the liver, and is therefore also known as the hepatic flexure. Thus, the left colic flexure is also known as the splenic flexure (as it is close to the spleen). The hepatic flexure lies in the right upper quadrant of the abdomen in humans.",
+        "oboXrefs" : [ {
+          "database" : "Wikipedia",
+          "id" : "Hepatic_flexure",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Hepatic_flexure"
+        } ]
+      } ],
+      "obo_xref" : [ {
+        "database" : "FMA",
+        "id" : "14550",
+        "description" : null,
+        "url" : "http://purl.org/sig/ont/fma/14550"
+      }, {
+        "database" : "NCIT",
+        "id" : "C12266",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/NCIT_C12266"
+      }, {
+        "database" : "SCTID",
+        "id" : "245427008",
+        "description" : null,
+        "url" : "http://purl.bioontology.org/ontology/SNOMEDCT/245427008"
+      }, {
+        "database" : "UMLS",
+        "id" : "C0227385",
+        "description" : null,
+        "url" : "https://uts.nlm.nih.gov/uts/umls/concept/C0227385"
+      }, {
+        "database" : "Wikipedia",
+        "id" : "Hepatic_flexure",
+        "description" : null,
+        "url" : "http://en.wikipedia.org/wiki/Hepatic_flexure"
+      } ],
+      "obo_synonym" : [ {
+        "name" : "flexura coli heaptica",
+        "scope" : "hasExactSynonym",
+        "type" : "latin term",
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "TA",
+          "description" : null,
+          "url" : null
+        } ]
+      }, {
+        "name" : "hepatic flexure of colon",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "14550",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/14550"
+        } ]
+      }, {
+        "name" : "hepatic flexure",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "14550",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/14550"
+        } ]
+      }, {
+        "name" : "right colic flexure",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "14550",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/14550"
+        } ]
+      }, {
+        "name" : "right colic flexure",
+        "scope" : "hasRelatedSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "Wikipedia",
+          "id" : "Hepatic_flexure",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Hepatic_flexure"
+        } ]
+      } ],
+      "is_preferred_root" : false,
+      "_links" : {
+        "self" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0022277?lang=en"
+        },
+        "parents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0022277/parents"
+        },
+        "ancestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0022277/ancestors"
+        },
+        "hierarchicalParents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0022277/hierarchicalParents"
+        },
+        "hierarchicalAncestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0022277/hierarchicalAncestors"
+        },
+        "jstree" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0022277/jstree"
+        },
+        "graph" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0022277/graph"
+        },
+        "overlaps" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0022277/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002131"
+        },
+        "develops_from" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0022277/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002202"
+        }
+      }
+    } ]
+  },
+  "_links" : {
+    "self" : {
+      "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0022277"
+    }
+  },
+  "page" : {
+    "size" : 1,
+    "totalElements" : 1,
+    "totalPages" : 1,
+    "number" : 0
+  }
+}

@@ -1,0 +1,273 @@
+{
+  "_embedded" : {
+    "terms" : [ {
+      "iri" : "http://purl.obolibrary.org/obo/UBERON_0001153",
+      "lang" : "en",
+      "description" : [ "Taxon notes: in some herbivorous lizards, a cecum is present between small and large intestines[Kardong]", "A pouch in the digestive tract that connects the ileum with the ascending colon of the large intestine. It is separated from the ileum by the ileocecal valve, and is the beginning of the large intestine. It is also separated from the colon by the cecocolic junction." ],
+      "synonyms" : [ "intestinum crassum caecum", "blind intestine", "blindgut", "caeca", "caecum", "ceca", "cecum", "intestinum caecum", "intestinum crassum cecum" ],
+      "annotation" : {
+        "database_cross_reference" : [ "BTO:0000166", "CALOHA:TS-0122", "EFO:0000850", "EHDAA2:0000206", "EHDAA:3913", "EMAPA:35197", "EV:0100397", "FMA:14541", "GAID:307", "MA:0000334", "MESH:D002432", "MIAA:0000288", "NCIT:C12381", "SCTID:181256004", "VHOG:0001559", "Wikipedia:Cecum", "galen:Cecum", "UMLS:C0007531" ],
+        "depiction" : [ "http://upload.wikimedia.org/wikipedia/commons/8/82/Stomach_colon_rectum_diagram.svg", "https://cdn.humanatlas.io/digital-objects/ref-organ/large-intestine-female/v1.3/assets/3d-sbu-f-large-intestine.glb", "https://cdn.humanatlas.io/digital-objects/ref-organ/large-intestine-male/v1.3/assets/3d-sbu-m-large-intestine.glb" ],
+        "has_relational_adjective" : [ "caecal" ],
+        "id" : [ "UBERON:0001153" ],
+        "never in taxon" : [ "http://purl.obolibrary.org/obo/NCBITaxon_32443" ],
+        "taxon_notes" : [ "A cecum is present in most amniote species, and also in lungfish, but not in any living species of amphibian. In reptiles, it is usually a single median structure, arising from the dorsal side of the large intestine. Birds typically have two paired ceca, as, unlike other mammals, do hyraxes. Most mammalian herbivores have a relatively large cecum, hosting a large number of bacteria, which aid in the enzymatic breakdown of plant materials such as cellulose; in many species, it is considerably wider than the colon. In contrast, obligatory carnivores, whose diets contain little or no plant material, have a reduced cecum, which is often partially or wholly replaced by the vermiform appendix. Many fish have a number of small outpocketings, called pyloric ceca, along their intestine; despite the name they are not homologous with the cecum of amniotes, and their purpose is to increase the overall area of the digestive epithelium.[2] Some invertebrates, such as squid,[3] may also have structures with the same name, but these have no relationship with those of vertebrates." ]
+      },
+      "label" : "caecum",
+      "ontology_name" : "uberon",
+      "ontology_prefix" : "UBERON",
+      "ontology_iri" : "http://purl.obolibrary.org/obo/uberon.owl",
+      "is_obsolete" : false,
+      "term_replaced_by" : null,
+      "is_defining_ontology" : true,
+      "has_children" : true,
+      "is_root" : false,
+      "short_form" : "UBERON_0001153",
+      "obo_id" : "UBERON:0001153",
+      "in_subset" : [ "efo_slim", "human_reference_atlas", "human_subset", "mouse_subset", "pheno_slim", "uberon_slim" ],
+      "obo_definition_citation" : [ {
+        "definition" : "A pouch in the digestive tract that connects the ileum with the ascending colon of the large intestine. It is separated from the ileum by the ileocecal valve, and is the beginning of the large intestine. It is also separated from the colon by the cecocolic junction.",
+        "oboXrefs" : [ {
+          "database" : "Wikipedia",
+          "id" : "Cecum",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Cecum"
+        } ]
+      } ],
+      "obo_xref" : [ {
+        "database" : "BTO",
+        "id" : "0000166",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/BTO_0000166"
+      }, {
+        "database" : "CALOHA",
+        "id" : "TS-0122",
+        "description" : null,
+        "url" : "https://www.nextprot.org/term/TS-0122"
+      }, {
+        "database" : "EFO",
+        "id" : "0000850",
+        "description" : null,
+        "url" : "http://www.ebi.ac.uk/efo/EFO_0000850"
+      }, {
+        "database" : "EHDAA2",
+        "id" : "0000206",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/EHDAA2_0000206"
+      }, {
+        "database" : "EHDAA",
+        "id" : "3913",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/EHDAA_3913"
+      }, {
+        "database" : "EMAPA",
+        "id" : "35197",
+        "description" : null,
+        "url" : "http://www.informatics.jax.org/vocab/gxd/anatomy/EMAPA:35197"
+      }, {
+        "database" : "EV",
+        "id" : "0100397",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/EV_0100397"
+      }, {
+        "database" : "FMA",
+        "id" : "14541",
+        "description" : null,
+        "url" : "http://purl.org/sig/ont/fma/14541"
+      }, {
+        "database" : "GAID",
+        "id" : "307",
+        "description" : null,
+        "url" : null
+      }, {
+        "database" : "MA",
+        "id" : "0000334",
+        "description" : null,
+        "url" : "http://www.informatics.jax.org/searches/AMA.cgi?id=MA:0000334"
+      }, {
+        "database" : "MESH",
+        "id" : "D002432",
+        "description" : null,
+        "url" : "http://id.nlm.nih.gov/mesh/D002432"
+      }, {
+        "database" : "MIAA",
+        "id" : "0000288",
+        "description" : null,
+        "url" : null
+      }, {
+        "database" : "NCIT",
+        "id" : "C12381",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/NCIT_C12381"
+      }, {
+        "database" : "SCTID",
+        "id" : "181256004",
+        "description" : null,
+        "url" : "http://purl.bioontology.org/ontology/SNOMEDCT/181256004"
+      }, {
+        "database" : "VHOG",
+        "id" : "0001559",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/VHOG_0001559"
+      }, {
+        "database" : "Wikipedia",
+        "id" : "Cecum",
+        "description" : null,
+        "url" : "http://en.wikipedia.org/wiki/Cecum"
+      }, {
+        "database" : "galen",
+        "id" : "Cecum",
+        "description" : null,
+        "url" : null
+      }, {
+        "database" : "UMLS",
+        "id" : "C0007531",
+        "description" : "ncithesaurus:Cecum",
+        "url" : "https://uts.nlm.nih.gov/uts/umls/concept/C0007531"
+      } ],
+      "obo_synonym" : [ {
+        "name" : "caecum",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "VHOG",
+          "id" : "0001559",
+          "description" : null,
+          "url" : "http://purl.obolibrary.org/obo/VHOG_0001559"
+        } ]
+      }, {
+        "name" : "cecum",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "14541",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/14541"
+        } ]
+      }, {
+        "name" : "blind intestine",
+        "scope" : "hasRelatedSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "BTO",
+          "id" : "0000166",
+          "description" : null,
+          "url" : "http://purl.obolibrary.org/obo/BTO_0000166"
+        } ]
+      }, {
+        "name" : "blindgut",
+        "scope" : "hasRelatedSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "BTO",
+          "id" : "0000166",
+          "description" : null,
+          "url" : "http://purl.obolibrary.org/obo/BTO_0000166"
+        } ]
+      }, {
+        "name" : "intestinum caecum",
+        "scope" : "hasRelatedSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "BTO",
+          "id" : "0000166",
+          "description" : null,
+          "url" : "http://purl.obolibrary.org/obo/BTO_0000166"
+        } ]
+      }, {
+        "name" : "intestinum crassum cecum",
+        "scope" : "hasRelatedSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "BTO",
+          "id" : "0000166",
+          "description" : null,
+          "url" : "http://purl.obolibrary.org/obo/BTO_0000166"
+        } ]
+      }, {
+        "name" : "caeca",
+        "scope" : "hasNarrowSynonym",
+        "type" : "plural form",
+        "xrefs" : [ {
+          "database" : "NCBITaxon",
+          "id" : "8782",
+          "description" : null,
+          "url" : "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8782"
+        } ]
+      }, {
+        "name" : "ceca",
+        "scope" : "hasNarrowSynonym",
+        "type" : "plural form",
+        "xrefs" : [ {
+          "database" : "NCBITaxon",
+          "id" : "8782",
+          "description" : null,
+          "url" : "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8782"
+        } ]
+      } ],
+      "is_preferred_root" : false,
+      "_links" : {
+        "self" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001153?lang=en"
+        },
+        "parents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001153/parents"
+        },
+        "ancestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001153/ancestors"
+        },
+        "hierarchicalParents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001153/hierarchicalParents"
+        },
+        "hierarchicalAncestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001153/hierarchicalAncestors"
+        },
+        "jstree" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001153/jstree"
+        },
+        "children" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001153/children"
+        },
+        "descendants" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001153/descendants"
+        },
+        "hierarchicalChildren" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001153/hierarchicalChildren"
+        },
+        "hierarchicalDescendants" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001153/hierarchicalDescendants"
+        },
+        "graph" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001153/graph"
+        },
+        "part_of" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001153/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FBFO_0000050"
+        },
+        "continuous_with" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001153/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002150"
+        },
+        "in_taxon" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001153/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002162"
+        },
+        "develops_from" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001153/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002202"
+        },
+        "contributes_to_morphology_of" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001153/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002433"
+        }
+      }
+    } ]
+  },
+  "_links" : {
+    "self" : {
+      "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0001153"
+    }
+  },
+  "page" : {
+    "size" : 1,
+    "totalElements" : 1,
+    "totalPages" : 1,
+    "number" : 0
+  }
+}

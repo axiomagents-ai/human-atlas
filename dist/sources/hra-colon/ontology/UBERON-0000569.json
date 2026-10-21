@@ -1,0 +1,141 @@
+{
+  "_embedded" : {
+    "terms" : [ {
+      "iri" : "http://purl.obolibrary.org/obo/UBERON_0000569",
+      "lang" : "en",
+      "description" : [ "The ileocecal valve is a sphincter muscle situated at the junction of the small intestine (ileum) and the large intestine. Its critical function is to limit the reflux of colonic contents into the ileum." ],
+      "synonyms" : [ "Tulp's valve", "valva ileocaecalis (valva ilealis)", "valva ileocaecalis" ],
+      "annotation" : {
+        "database_cross_reference" : [ "FMA:15973", "NCIT:C13066", "SCTID:362153007", "Wikipedia:Ileocecal_valve", "galen:IleocecalValve", "MESH:D007080", "UMLS:C0020880" ],
+        "depiction" : [ "http://upload.wikimedia.org/wikipedia/commons/f/fc/Gray1075.png", "https://cdn.humanatlas.io/digital-objects/ref-organ/large-intestine-female/v1.3/assets/3d-sbu-f-large-intestine.glb", "https://cdn.humanatlas.io/digital-objects/ref-organ/large-intestine-male/v1.3/assets/3d-sbu-m-large-intestine.glb" ],
+        "id" : [ "UBERON:0000569" ]
+      },
+      "label" : "ileocecal valve",
+      "ontology_name" : "uberon",
+      "ontology_prefix" : "UBERON",
+      "ontology_iri" : "http://purl.obolibrary.org/obo/uberon.owl",
+      "is_obsolete" : false,
+      "term_replaced_by" : null,
+      "is_defining_ontology" : true,
+      "has_children" : false,
+      "is_root" : false,
+      "short_form" : "UBERON_0000569",
+      "obo_id" : "UBERON:0000569",
+      "in_subset" : [ "human_reference_atlas", "human_subset", "mouse_subset" ],
+      "obo_definition_citation" : [ {
+        "definition" : "The ileocecal valve is a sphincter muscle situated at the junction of the small intestine (ileum) and the large intestine. Its critical function is to limit the reflux of colonic contents into the ileum.",
+        "oboXrefs" : [ {
+          "database" : "Wikipedia",
+          "id" : "Ileocecal_valve",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Ileocecal_valve"
+        } ]
+      } ],
+      "obo_xref" : [ {
+        "database" : "FMA",
+        "id" : "15973",
+        "description" : null,
+        "url" : "http://purl.org/sig/ont/fma/15973"
+      }, {
+        "database" : "NCIT",
+        "id" : "C13066",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/NCIT_C13066"
+      }, {
+        "database" : "SCTID",
+        "id" : "362153007",
+        "description" : null,
+        "url" : "http://purl.bioontology.org/ontology/SNOMEDCT/362153007"
+      }, {
+        "database" : "Wikipedia",
+        "id" : "Ileocecal_valve",
+        "description" : null,
+        "url" : "http://en.wikipedia.org/wiki/Ileocecal_valve"
+      }, {
+        "database" : "galen",
+        "id" : "IleocecalValve",
+        "description" : null,
+        "url" : null
+      }, {
+        "database" : "MESH",
+        "id" : "D007080",
+        "description" : null,
+        "url" : "http://id.nlm.nih.gov/mesh/D007080"
+      }, {
+        "database" : "UMLS",
+        "id" : "C0020880",
+        "description" : "ncithesaurus:Ileocecal_Valve",
+        "url" : "https://uts.nlm.nih.gov/uts/umls/concept/C0020880"
+      } ],
+      "obo_synonym" : [ {
+        "name" : "valva ileocaecalis (valva ilealis)",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "15973",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/15973"
+        } ]
+      }, {
+        "name" : "Tulp's valve",
+        "scope" : "hasRelatedSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "Wikipedia",
+          "id" : "Ileocecal_valve",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Ileocecal_valve"
+        } ]
+      }, {
+        "name" : "valva ileocaecalis",
+        "scope" : "hasRelatedSynonym",
+        "type" : "latin term",
+        "xrefs" : [ {
+          "database" : "Wikipedia",
+          "id" : "Ileocecal_valve",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Ileocecal_valve"
+        } ]
+      } ],
+      "is_preferred_root" : false,
+      "_links" : {
+        "self" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000569?lang=en"
+        },
+        "parents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000569/parents"
+        },
+        "ancestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000569/ancestors"
+        },
+        "hierarchicalParents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000569/hierarchicalParents"
+        },
+        "hierarchicalAncestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000569/hierarchicalAncestors"
+        },
+        "jstree" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000569/jstree"
+        },
+        "graph" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000569/graph"
+        },
+        "part_of" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000569/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FBFO_0000050"
+        }
+      }
+    } ]
+  },
+  "_links" : {
+    "self" : {
+      "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0000569"
+    }
+  },
+  "page" : {
+    "size" : 1,
+    "totalElements" : 1,
+    "totalPages" : 1,
+    "number" : 0
+  }
+}

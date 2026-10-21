@@ -1,0 +1,154 @@
+{
+  "_embedded" : {
+    "terms" : [ {
+      "iri" : "http://purl.obolibrary.org/obo/UBERON_0022276",
+      "lang" : "en",
+      "description" : [ "The splenic (or left colic) flexure is a sharp bend between the transverse and the descending colon in the left upper quadrant of humans. The left colic flexure is near the spleen, and hence called the splenic flexure. There are two colic flexures in the transverse colon &mdash; the other being the hepatic flexure in the right upper quadrant." ],
+      "synonyms" : [ "flexura coli splenica", "left colic flexure", "left colic flexure", "splenic flexure of colon", "splenic flexure" ],
+      "annotation" : {
+        "database_cross_reference" : [ "FMA:14551", "NCIT:C12267", "SCTID:245428003", "UMLS:C0227387", "Wikipedia:Splenic_flexure" ],
+        "depiction" : [ "https://cdn.humanatlas.io/digital-objects/ref-organ/large-intestine-female/v1.3/assets/3d-sbu-f-large-intestine.glb", "https://cdn.humanatlas.io/digital-objects/ref-organ/large-intestine-male/v1.3/assets/3d-sbu-m-large-intestine.glb" ],
+        "id" : [ "UBERON:0022276" ]
+      },
+      "label" : "splenic flexure of colon",
+      "ontology_name" : "uberon",
+      "ontology_prefix" : "UBERON",
+      "ontology_iri" : "http://purl.obolibrary.org/obo/uberon.owl",
+      "is_obsolete" : false,
+      "term_replaced_by" : null,
+      "is_defining_ontology" : true,
+      "has_children" : false,
+      "is_root" : false,
+      "short_form" : "UBERON_0022276",
+      "obo_id" : "UBERON:0022276",
+      "in_subset" : [ "human_reference_atlas", "human_subset", "mouse_subset" ],
+      "obo_definition_citation" : [ {
+        "definition" : "The splenic (or left colic) flexure is a sharp bend between the transverse and the descending colon in the left upper quadrant of humans. The left colic flexure is near the spleen, and hence called the splenic flexure. There are two colic flexures in the transverse colon &mdash; the other being the hepatic flexure in the right upper quadrant.",
+        "oboXrefs" : [ {
+          "database" : "Wikipedia",
+          "id" : "Splenic_flexure",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Splenic_flexure"
+        } ]
+      } ],
+      "obo_xref" : [ {
+        "database" : "FMA",
+        "id" : "14551",
+        "description" : null,
+        "url" : "http://purl.org/sig/ont/fma/14551"
+      }, {
+        "database" : "NCIT",
+        "id" : "C12267",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/NCIT_C12267"
+      }, {
+        "database" : "SCTID",
+        "id" : "245428003",
+        "description" : null,
+        "url" : "http://purl.bioontology.org/ontology/SNOMEDCT/245428003"
+      }, {
+        "database" : "UMLS",
+        "id" : "C0227387",
+        "description" : null,
+        "url" : "https://uts.nlm.nih.gov/uts/umls/concept/C0227387"
+      }, {
+        "database" : "Wikipedia",
+        "id" : "Splenic_flexure",
+        "description" : null,
+        "url" : "http://en.wikipedia.org/wiki/Splenic_flexure"
+      } ],
+      "obo_synonym" : [ {
+        "name" : "flexura coli splenica",
+        "scope" : "hasExactSynonym",
+        "type" : "latin term",
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "TA",
+          "description" : null,
+          "url" : null
+        } ]
+      }, {
+        "name" : "left colic flexure",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "14551",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/14551"
+        } ]
+      }, {
+        "name" : "splenic flexure of colon",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "14551",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/14551"
+        } ]
+      }, {
+        "name" : "splenic flexure",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "14551",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/14551"
+        } ]
+      }, {
+        "name" : "left colic flexure",
+        "scope" : "hasRelatedSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "Wikipedia",
+          "id" : "Splenic_flexure",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Splenic_flexure"
+        } ]
+      } ],
+      "is_preferred_root" : false,
+      "_links" : {
+        "self" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0022276?lang=en"
+        },
+        "parents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0022276/parents"
+        },
+        "ancestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0022276/ancestors"
+        },
+        "hierarchicalParents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0022276/hierarchicalParents"
+        },
+        "hierarchicalAncestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0022276/hierarchicalAncestors"
+        },
+        "jstree" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0022276/jstree"
+        },
+        "graph" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0022276/graph"
+        },
+        "overlaps" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0022276/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002131"
+        },
+        "develops_from" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0022276/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002202"
+        }
+      }
+    } ]
+  },
+  "_links" : {
+    "self" : {
+      "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0022276"
+    }
+  },
+  "page" : {
+    "size" : 1,
+    "totalElements" : 1,
+    "totalPages" : 1,
+    "number" : 0
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "version": "0.18.0",
+  "version": "0.19.0",
   "modules": [
     {
       "id": "body",
@@ -6182,6 +6182,205 @@
       ]
     },
     {
+      "id": "colon",
+      "title": "Large intestine, crypts & water handling",
+      "href": "colon.html",
+      "targets": [
+        {
+          "id": "co-female-1",
+          "name": "Hepatic flexure of colon",
+          "href": "colon.html#stage=anatomy&reference=female&structure=co-female-1",
+          "reference": "female"
+        },
+        {
+          "id": "co-female-2",
+          "name": "Transverse colon",
+          "href": "colon.html#stage=anatomy&reference=female&structure=co-female-2",
+          "reference": "female"
+        },
+        {
+          "id": "co-female-3",
+          "name": "Ascending colon",
+          "href": "colon.html#stage=anatomy&reference=female&structure=co-female-3",
+          "reference": "female"
+        },
+        {
+          "id": "co-female-4",
+          "name": "Vermiform appendix",
+          "href": "colon.html#stage=anatomy&reference=female&structure=co-female-4",
+          "reference": "female"
+        },
+        {
+          "id": "co-female-5",
+          "name": "Descending colon",
+          "href": "colon.html#stage=anatomy&reference=female&structure=co-female-5",
+          "reference": "female"
+        },
+        {
+          "id": "co-female-6",
+          "name": "Ileocecal valve",
+          "href": "colon.html#stage=anatomy&reference=female&structure=co-female-6",
+          "reference": "female"
+        },
+        {
+          "id": "co-female-7",
+          "name": "Caecum",
+          "href": "colon.html#stage=anatomy&reference=female&structure=co-female-7",
+          "reference": "female"
+        },
+        {
+          "id": "co-female-8",
+          "name": "Rectum",
+          "href": "colon.html#stage=anatomy&reference=female&structure=co-female-8",
+          "reference": "female"
+        },
+        {
+          "id": "co-female-9",
+          "name": "Sigmoid colon",
+          "href": "colon.html#stage=anatomy&reference=female&structure=co-female-9",
+          "reference": "female"
+        },
+        {
+          "id": "co-female-10",
+          "name": "Splenic flexure of colon",
+          "href": "colon.html#stage=anatomy&reference=female&structure=co-female-10",
+          "reference": "female"
+        },
+        {
+          "id": "co-male-1",
+          "name": "Ascending colon",
+          "href": "colon.html#stage=anatomy&reference=male&structure=co-male-1",
+          "reference": "male"
+        },
+        {
+          "id": "co-male-2",
+          "name": "Descending colon",
+          "href": "colon.html#stage=anatomy&reference=male&structure=co-male-2",
+          "reference": "male"
+        },
+        {
+          "id": "co-male-3",
+          "name": "Hepatic flexure of colon",
+          "href": "colon.html#stage=anatomy&reference=male&structure=co-male-3",
+          "reference": "male"
+        },
+        {
+          "id": "co-male-4",
+          "name": "Rectum",
+          "href": "colon.html#stage=anatomy&reference=male&structure=co-male-4",
+          "reference": "male"
+        },
+        {
+          "id": "co-male-5",
+          "name": "Sigmoid colon",
+          "href": "colon.html#stage=anatomy&reference=male&structure=co-male-5",
+          "reference": "male"
+        },
+        {
+          "id": "co-male-6",
+          "name": "Splenic flexure of colon",
+          "href": "colon.html#stage=anatomy&reference=male&structure=co-male-6",
+          "reference": "male"
+        },
+        {
+          "id": "co-male-7",
+          "name": "Transverse colon",
+          "href": "colon.html#stage=anatomy&reference=male&structure=co-male-7",
+          "reference": "male"
+        },
+        {
+          "id": "co-male-8",
+          "name": "Ileocecal valve",
+          "href": "colon.html#stage=anatomy&reference=male&structure=co-male-8",
+          "reference": "male"
+        },
+        {
+          "id": "co-male-9",
+          "name": "Caecum",
+          "href": "colon.html#stage=anatomy&reference=male&structure=co-male-9",
+          "reference": "male"
+        },
+        {
+          "id": "co-male-10",
+          "name": "Vermiform appendix",
+          "href": "colon.html#stage=anatomy&reference=male&structure=co-male-10",
+          "reference": "male"
+        },
+        {
+          "id": "co-s-lumen",
+          "name": "Colonic lumen",
+          "href": "colon.html#stage=micro&part=co-s-lumen",
+          "reference": null
+        },
+        {
+          "id": "co-s-surface",
+          "name": "Surface epithelium",
+          "href": "colon.html#stage=micro&part=co-s-surface",
+          "reference": null
+        },
+        {
+          "id": "co-s-crypt",
+          "name": "Colonic crypt",
+          "href": "colon.html#stage=micro&part=co-s-crypt",
+          "reference": null
+        },
+        {
+          "id": "co-s-crypt-lumen",
+          "name": "Crypt lumen",
+          "href": "colon.html#stage=micro&part=co-s-crypt-lumen",
+          "reference": null
+        },
+        {
+          "id": "co-s-colonocyte",
+          "name": "Absorptive cell · colonocyte",
+          "href": "colon.html#stage=micro&part=co-s-colonocyte",
+          "reference": null
+        },
+        {
+          "id": "co-s-goblet",
+          "name": "Goblet cell",
+          "href": "colon.html#stage=micro&part=co-s-goblet",
+          "reference": null
+        },
+        {
+          "id": "co-s-mucus",
+          "name": "Mucus",
+          "href": "colon.html#stage=micro&part=co-s-mucus",
+          "reference": null
+        },
+        {
+          "id": "co-s-stem",
+          "name": "Crypt renewal context",
+          "href": "colon.html#stage=micro&part=co-s-stem",
+          "reference": null
+        },
+        {
+          "id": "co-s-lamina",
+          "name": "Lamina propria",
+          "href": "colon.html#stage=micro&part=co-s-lamina",
+          "reference": null
+        },
+        {
+          "id": "co-s-sodium",
+          "name": "Sodium absorption context",
+          "href": "colon.html#stage=micro&part=co-s-sodium",
+          "reference": null
+        },
+        {
+          "id": "co-s-water",
+          "name": "Water absorption route",
+          "href": "colon.html#stage=micro&part=co-s-water",
+          "reference": null
+        },
+        {
+          "id": "co-s-bacteria",
+          "name": "Bacterial context",
+          "href": "colon.html#stage=micro&part=co-s-bacteria",
+          "reference": null
+        }
+      ]
+    },
+    {
       "id": "proteasome",
       "title": "Human 20S proteasome",
       "href": "molecular.html#entry=proteasome",
@@ -6550,6 +6749,30 @@
           "id": "intestine-source",
           "name": "How is the superior-duodenum identity conflict handled?",
           "href": "learn.html#mode=practice&question=intestine-source",
+          "reference": null
+        },
+        {
+          "id": "colon-crypt",
+          "name": "What is the crypt lumen?",
+          "href": "learn.html#mode=practice&question=colon-crypt",
+          "reference": null
+        },
+        {
+          "id": "colon-mucus",
+          "name": "Which direction describes the goblet-cell secretion example?",
+          "href": "learn.html#mode=practice&question=colon-mucus",
+          "reference": null
+        },
+        {
+          "id": "colon-water",
+          "name": "Which description matches the water arrow?",
+          "href": "learn.html#mode=practice&question=colon-water",
+          "reference": null
+        },
+        {
+          "id": "colon-source",
+          "name": "Why are overlapping male flexure surfaces display-guarded?",
+          "href": "learn.html#mode=practice&question=colon-source",
           "reference": null
         }
       ]

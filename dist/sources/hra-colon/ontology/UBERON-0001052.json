@@ -1,0 +1,225 @@
+{
+  "_embedded" : {
+    "terms" : [ {
+      "iri" : "http://purl.obolibrary.org/obo/UBERON_0001052",
+      "lang" : "en",
+      "description" : [ "The terminal portion of the intestinal tube, terminating with the anus." ],
+      "synonyms" : [ "rectal sac", "terminal portion of intestine", "terminal portion of large intestine", "intestinum rectum" ],
+      "annotation" : {
+        "database_cross_reference" : [ "AAO:0010401", "BTO:0001158", "CALOHA:TS-1180", "EFO:0000848", "EHDAA2:0001592", "EHDAA:5836", "EMAPA:17896", "EV:0100081", "FMA:14544", "GAID:311", "MA:0000336", "MAT:0000050", "MESH:D012007", "MIAA:0000050", "NCIT:C12390", "SCTID:181261002", "VHOG:0001751", "Wikipedia:Rectum", "XAO:0000238", "galen:Rectum", "UMLS:C0034896" ],
+        "depiction" : [ "http://upload.wikimedia.org/wikipedia/commons/7/75/Anorectum.gif", "https://cdn.humanatlas.io/digital-objects/ref-organ/large-intestine-female/v1.3/assets/3d-sbu-f-large-intestine.glb", "https://cdn.humanatlas.io/digital-objects/ref-organ/large-intestine-male/v1.3/assets/3d-sbu-m-large-intestine.glb" ],
+        "external_definition" : [ "The terminal portion of the large intestine between the ileo-pelvic colon and the anus. [Dorian_AF, Elsevier's_encyclopaedic_dictionary_of_medicine, Part_B:_Anatomy_(1988)_Amsterdam_etc.:_Elsevier][VHOG]" ],
+        "has_relational_adjective" : [ "rectal" ],
+        "id" : [ "UBERON:0001052" ],
+        "taxon_notes" : [ "In the lungfish, sharks and rays the rectum opens into the cloaca which also receives wastes (urine) from the kidneys and material from the reproductive organs. In bony fish the rectum reaches the outside environment through the anus, which is normally situated just in front the urinary and reproductive openings. However in some fish the digestive tract may be curled back on itself, and in the Electric Eel (Electrophorus electricus) the anus is situated in the fish's throat. -- http://www.earthlife.net/fish/digestion.html" ]
+      },
+      "label" : "rectum",
+      "ontology_name" : "uberon",
+      "ontology_prefix" : "UBERON",
+      "ontology_iri" : "http://purl.obolibrary.org/obo/uberon.owl",
+      "is_obsolete" : false,
+      "term_replaced_by" : null,
+      "is_defining_ontology" : true,
+      "has_children" : true,
+      "is_root" : false,
+      "short_form" : "UBERON_0001052",
+      "obo_id" : "UBERON:0001052",
+      "in_subset" : [ "efo_slim", "human_reference_atlas", "human_subset", "mouse_subset", "pheno_slim", "uberon_slim" ],
+      "obo_definition_citation" : [ {
+        "definition" : "The terminal portion of the intestinal tube, terminating with the anus.",
+        "oboXrefs" : [ {
+          "database" : "ISBN",
+          "id" : "0-683-40008-8",
+          "description" : null,
+          "url" : "https://www.worldcat.org/search?q=bn%3A0-683-40008-8"
+        }, {
+          "database" : "MP",
+          "id" : "0000492",
+          "description" : null,
+          "url" : "http://purl.obolibrary.org/obo/MP_0000492"
+        }, {
+          "database" : null,
+          "id" : "http://orcid.org/0000-0002-6601-2165",
+          "description" : null,
+          "url" : "http://orcid.org/0000-0002-6601-2165"
+        } ]
+      } ],
+      "obo_xref" : [ {
+        "database" : "AAO",
+        "id" : "0010401",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/AAO_0010401"
+      }, {
+        "database" : "BTO",
+        "id" : "0001158",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/BTO_0001158"
+      }, {
+        "database" : "CALOHA",
+        "id" : "TS-1180",
+        "description" : null,
+        "url" : "https://www.nextprot.org/term/TS-1180"
+      }, {
+        "database" : "EFO",
+        "id" : "0000848",
+        "description" : null,
+        "url" : "http://www.ebi.ac.uk/efo/EFO_0000848"
+      }, {
+        "database" : "EHDAA2",
+        "id" : "0001592",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/EHDAA2_0001592"
+      }, {
+        "database" : "EHDAA",
+        "id" : "5836",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/EHDAA_5836"
+      }, {
+        "database" : "EMAPA",
+        "id" : "17896",
+        "description" : null,
+        "url" : "http://www.informatics.jax.org/vocab/gxd/anatomy/EMAPA:17896"
+      }, {
+        "database" : "EV",
+        "id" : "0100081",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/EV_0100081"
+      }, {
+        "database" : "FMA",
+        "id" : "14544",
+        "description" : null,
+        "url" : "http://purl.org/sig/ont/fma/14544"
+      }, {
+        "database" : "GAID",
+        "id" : "311",
+        "description" : null,
+        "url" : null
+      }, {
+        "database" : "MA",
+        "id" : "0000336",
+        "description" : null,
+        "url" : "http://www.informatics.jax.org/searches/AMA.cgi?id=MA:0000336"
+      }, {
+        "database" : "MAT",
+        "id" : "0000050",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/MAT_0000050"
+      }, {
+        "database" : "MESH",
+        "id" : "D012007",
+        "description" : null,
+        "url" : "http://id.nlm.nih.gov/mesh/D012007"
+      }, {
+        "database" : "MIAA",
+        "id" : "0000050",
+        "description" : null,
+        "url" : null
+      }, {
+        "database" : "NCIT",
+        "id" : "C12390",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/NCIT_C12390"
+      }, {
+        "database" : "SCTID",
+        "id" : "181261002",
+        "description" : null,
+        "url" : "http://purl.bioontology.org/ontology/SNOMEDCT/181261002"
+      }, {
+        "database" : "VHOG",
+        "id" : "0001751",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/VHOG_0001751"
+      }, {
+        "database" : "Wikipedia",
+        "id" : "Rectum",
+        "description" : null,
+        "url" : "http://en.wikipedia.org/wiki/Rectum"
+      }, {
+        "database" : "XAO",
+        "id" : "0000238",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/XAO_0000238"
+      }, {
+        "database" : "galen",
+        "id" : "Rectum",
+        "description" : null,
+        "url" : null
+      }, {
+        "database" : "UMLS",
+        "id" : "C0034896",
+        "description" : "ncithesaurus:Rectum",
+        "url" : "https://uts.nlm.nih.gov/uts/umls/concept/C0034896"
+      } ],
+      "obo_synonym" : [ {
+        "name" : "intestinum rectum",
+        "scope" : "hasRelatedSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "BTO",
+          "id" : "0001158",
+          "description" : null,
+          "url" : "http://purl.obolibrary.org/obo/BTO_0001158"
+        } ]
+      } ],
+      "is_preferred_root" : false,
+      "_links" : {
+        "self" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001052?lang=en"
+        },
+        "parents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001052/parents"
+        },
+        "ancestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001052/ancestors"
+        },
+        "hierarchicalParents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001052/hierarchicalParents"
+        },
+        "hierarchicalAncestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001052/hierarchicalAncestors"
+        },
+        "jstree" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001052/jstree"
+        },
+        "children" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001052/children"
+        },
+        "descendants" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001052/descendants"
+        },
+        "hierarchicalChildren" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001052/hierarchicalChildren"
+        },
+        "hierarchicalDescendants" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001052/hierarchicalDescendants"
+        },
+        "graph" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001052/graph"
+        },
+        "part_of" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001052/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FBFO_0000050"
+        },
+        "distalmost_part_of" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001052/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FBSPO_0001108"
+        },
+        "continuous_with" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001052/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002150"
+        },
+        "contributes_to_morphology_of" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001052/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002433"
+        }
+      }
+    } ]
+  },
+  "_links" : {
+    "self" : {
+      "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0001052"
+    }
+  },
+  "page" : {
+    "size" : 1,
+    "totalElements" : 1,
+    "totalPages" : 1,
+    "number" : 0
+  }
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "hra-colon-source-study",
+    "title": "Anatomical Structures, Cell Types, and Biomarkers Tables Plus 3D Reference Organs in Support of a Human Reference Atlas",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10079270/",
+    "section": "3D reference organ construction",
+    "use": "SBU male model modified to fit the VH male body and used to guide female model design. This supports constructed-reference provenance, not independent female donor segmentation.",
+    "accessed": "2026-10-21"
+  },
+  {
+    "id": "nih3d-colon-female",
+    "title": "NIH 3D \u00b7 Large Intestine, Female",
+    "url": "https://3d.nih.gov/entries/20971?version=1",
+    "section": "Description / reference v1.2",
+    "use": "Confirms Arie Kaufman, Stony Brook University base and custom ZBrush model; not a new asset or app approval.",
+    "accessed": "2026-10-21"
+  },
+  {
+    "id": "nih3d-colon-male",
+    "title": "NIH 3D \u00b7 Large Intestine, Male",
+    "url": "https://3d.nih.gov/entries/21005?version=1",
+    "section": "Description / reference v1.2",
+    "use": "Confirms SBU/custom-model provenance without replacing pinned original source.",
+    "accessed": "2026-10-21"
+  }
+]

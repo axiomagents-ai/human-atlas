@@ -1,0 +1,243 @@
+{
+  "_embedded" : {
+    "terms" : [ {
+      "iri" : "http://purl.obolibrary.org/obo/UBERON_0001154",
+      "lang" : "en",
+      "description" : [ "A blind-ended tube connected to the cecum, from which it develops embryologically[WP]." ],
+      "synonyms" : [ "appendix", "caecal appendix", "cecal appendix", "vermix", "apex of caecum", "apex of cecum", "appendix vermiformis", "appendix vermiformis" ],
+      "annotation" : {
+        "database_cross_reference" : [ "BTO:0000084", "CALOHA:TS-1267", "EFO:0000849", "EHDAA2:0000588", "EMAPA:35140", "EV:0100076", "EV:0100080", "FMA:14542", "GAID:308", "MA:0001540", "MAT:0000287", "MESH:D001065", "MIAA:0000287", "NCIT:C12380", "SCTID:181255000", "VHOG:0001306", "Wikipedia:Vermiform_appendix", "galen:AppendixVermiformis", "UMLS:C0003617" ],
+        "depiction" : [ "http://upload.wikimedia.org/wikipedia/commons/a/ad/Gray536.png", "https://cdn.humanatlas.io/digital-objects/ref-organ/large-intestine-female/v1.3/assets/3d-sbu-f-large-intestine.glb", "https://cdn.humanatlas.io/digital-objects/ref-organ/large-intestine-male/v1.3/assets/3d-sbu-m-large-intestine.glb" ],
+        "external_definition" : [ "Organ with organ cavity which is continuous proximally with the cecum and distally terminates in the tip of the appendix. Examples: There is only one appendix[FMA:14542]." ],
+        "has_relational_adjective" : [ "appendiceal" ],
+        "homology_notes" : [ "A comparative anatomical approach reveals three apparent morphotypes of the cecal appendix, as well as appendix-like structures in some species that lack a true cecal appendix. Cladistic analyses indicate that the appendix has evolved independently at least twice (at least once in diprotodont marsupials and at least once in Euarchontoglires), shows a highly significant (P < 0.0001) phylogenetic signal in its distribution, and has been maintained in mammalian evolution for 80 million years or longer.[well established][VHOG]" ],
+        "id" : [ "UBERON:0001154" ],
+        "present in taxon" : [ "http://purl.obolibrary.org/obo/NCBITaxon_40674" ]
+      },
+      "label" : "vermiform appendix",
+      "ontology_name" : "uberon",
+      "ontology_prefix" : "UBERON",
+      "ontology_iri" : "http://purl.obolibrary.org/obo/uberon.owl",
+      "is_obsolete" : false,
+      "term_replaced_by" : null,
+      "is_defining_ontology" : true,
+      "has_children" : true,
+      "is_root" : false,
+      "short_form" : "UBERON_0001154",
+      "obo_id" : "UBERON:0001154",
+      "in_subset" : [ "efo_slim", "human_reference_atlas", "human_subset", "mouse_subset", "organ_slim", "uberon_slim" ],
+      "obo_definition_citation" : [ {
+        "definition" : "A blind-ended tube connected to the cecum, from which it develops embryologically[WP].",
+        "oboXrefs" : [ {
+          "database" : "Wikipedia",
+          "id" : "Vermiform_appendix",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Vermiform_appendix"
+        }, {
+          "database" : null,
+          "id" : "https://orcid.org/0000-0002-6826-8770",
+          "description" : null,
+          "url" : "https://orcid.org/0000-0002-6826-8770"
+        } ]
+      } ],
+      "obo_xref" : [ {
+        "database" : "BTO",
+        "id" : "0000084",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/BTO_0000084"
+      }, {
+        "database" : "CALOHA",
+        "id" : "TS-1267",
+        "description" : null,
+        "url" : "https://www.nextprot.org/term/TS-1267"
+      }, {
+        "database" : "EFO",
+        "id" : "0000849",
+        "description" : null,
+        "url" : "http://www.ebi.ac.uk/efo/EFO_0000849"
+      }, {
+        "database" : "EHDAA2",
+        "id" : "0000588",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/EHDAA2_0000588"
+      }, {
+        "database" : "EMAPA",
+        "id" : "35140",
+        "description" : null,
+        "url" : "http://www.informatics.jax.org/vocab/gxd/anatomy/EMAPA:35140"
+      }, {
+        "database" : "EV",
+        "id" : "0100076",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/EV_0100076"
+      }, {
+        "database" : "EV",
+        "id" : "0100080",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/EV_0100080"
+      }, {
+        "database" : "FMA",
+        "id" : "14542",
+        "description" : null,
+        "url" : "http://purl.org/sig/ont/fma/14542"
+      }, {
+        "database" : "GAID",
+        "id" : "308",
+        "description" : null,
+        "url" : null
+      }, {
+        "database" : "MA",
+        "id" : "0001540",
+        "description" : null,
+        "url" : "http://www.informatics.jax.org/searches/AMA.cgi?id=MA:0001540"
+      }, {
+        "database" : "MAT",
+        "id" : "0000287",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/MAT_0000287"
+      }, {
+        "database" : "MESH",
+        "id" : "D001065",
+        "description" : null,
+        "url" : "http://id.nlm.nih.gov/mesh/D001065"
+      }, {
+        "database" : "MIAA",
+        "id" : "0000287",
+        "description" : null,
+        "url" : null
+      }, {
+        "database" : "NCIT",
+        "id" : "C12380",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/NCIT_C12380"
+      }, {
+        "database" : "SCTID",
+        "id" : "181255000",
+        "description" : null,
+        "url" : "http://purl.bioontology.org/ontology/SNOMEDCT/181255000"
+      }, {
+        "database" : "VHOG",
+        "id" : "0001306",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/VHOG_0001306"
+      }, {
+        "database" : "Wikipedia",
+        "id" : "Vermiform_appendix",
+        "description" : null,
+        "url" : "http://en.wikipedia.org/wiki/Vermiform_appendix"
+      }, {
+        "database" : "galen",
+        "id" : "AppendixVermiformis",
+        "description" : null,
+        "url" : null
+      }, {
+        "database" : "UMLS",
+        "id" : "C0003617",
+        "description" : "ncithesaurus:Vermiform_Appendix",
+        "url" : "https://uts.nlm.nih.gov/uts/umls/concept/C0003617"
+      } ],
+      "obo_synonym" : [ {
+        "name" : "appendix vermiformis",
+        "scope" : "hasExactSynonym",
+        "type" : "latin term",
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "14542",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/14542"
+        }, {
+          "database" : "FMA",
+          "id" : "TA",
+          "description" : null,
+          "url" : null
+        } ]
+      }, {
+        "name" : "apex of caecum",
+        "scope" : "hasRelatedSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "EMAPA",
+          "id" : "35140",
+          "description" : null,
+          "url" : "http://www.informatics.jax.org/vocab/gxd/anatomy/EMAPA:35140"
+        } ]
+      }, {
+        "name" : "apex of cecum",
+        "scope" : "hasRelatedSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "VHOG",
+          "id" : "0001306",
+          "description" : null,
+          "url" : "http://purl.obolibrary.org/obo/VHOG_0001306"
+        } ]
+      }, {
+        "name" : "appendix vermiformis",
+        "scope" : "hasRelatedSynonym",
+        "type" : "latin term",
+        "xrefs" : [ {
+          "database" : "Wikipedia",
+          "id" : "Vermiform_appendix",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Vermiform_appendix"
+        } ]
+      } ],
+      "is_preferred_root" : false,
+      "_links" : {
+        "self" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001154?lang=en"
+        },
+        "parents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001154/parents"
+        },
+        "ancestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001154/ancestors"
+        },
+        "hierarchicalParents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001154/hierarchicalParents"
+        },
+        "hierarchicalAncestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001154/hierarchicalAncestors"
+        },
+        "jstree" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001154/jstree"
+        },
+        "children" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001154/children"
+        },
+        "descendants" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001154/descendants"
+        },
+        "hierarchicalChildren" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001154/hierarchicalChildren"
+        },
+        "hierarchicalDescendants" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001154/hierarchicalDescendants"
+        },
+        "graph" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001154/graph"
+        },
+        "part_of" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001154/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FBFO_0000050"
+        },
+        "continuous_with" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001154/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002150"
+        },
+        "develops_from" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001154/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002202"
+        }
+      }
+    } ]
+  },
+  "_links" : {
+    "self" : {
+      "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0001154"
+    }
+  },
+  "page" : {
+    "size" : 1,
+    "totalElements" : 1,
+    "totalPages" : 1,
+    "number" : 0
+  }
+}

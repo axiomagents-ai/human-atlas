@@ -1,0 +1,92 @@
+[
+  {
+    "id": "hra-colon-female",
+    "title": "HRA \u00b7 Female large intestine v1.2",
+    "url": "https://doi.org/10.48539/HBM637.SRWT.828",
+    "section": "6 May 2022 \u00b7 pinned v1.3 release container",
+    "use": "Source geometry and exact metadata, CC BY 4.0. Upstream review is separate from Human Atlas approval.",
+    "license": "CC BY 4.0",
+    "accessed": "2026-10-21"
+  },
+  {
+    "id": "hra-colon-male",
+    "title": "HRA \u00b7 Male large intestine v1.2",
+    "url": "https://doi.org/10.48539/HBM334.LVTH.937",
+    "section": "6 May 2022 \u00b7 pinned v1.3 release container",
+    "use": "Source geometry and exact metadata, CC BY 4.0. Upstream review is separate from Human Atlas approval.",
+    "license": "CC BY 4.0",
+    "accessed": "2026-10-21"
+  },
+  {
+    "id": "columbia-colon",
+    "title": "Columbia University Histology Lab Manual \u2014 Large Intestine",
+    "url": "https://histologylab.ctl.columbia.edu/lab16/large-intestine/",
+    "section": "Colon slide 39; rectum/anal canal slide 48",
+    "use": "Colon crypts, absence of villi, goblet cells; boundary of applicability at recto-anal transition.",
+    "accessed": "2026-10-21"
+  },
+  {
+    "id": "duke-colon",
+    "title": "Duke University School of Medicine \u2014 Gastrointestinal Tract",
+    "url": "https://histology.oit.duke.edu/NormalBody/GItract/GItract.html",
+    "section": "Overview 3\u20135; IV Large Intestine / Colon, slide UMich176",
+    "use": "Simple columnar surface, straight crypt glands, epithelial wall versus internal gland lumen; thin brush border.",
+    "accessed": "2026-10-21"
+  },
+  {
+    "id": "siu-colon",
+    "title": "Southern Illinois University School of Medicine \u2014 Colon",
+    "url": "https://histology.siu.edu/erg/colon.htm",
+    "section": "Layers of the lower tract",
+    "use": "Crypt renewal context and intervening lamina propria; regional qualifications for Paneth cells and anal canal.",
+    "accessed": "2026-10-21"
+  },
+  {
+    "id": "siu-gi-cells",
+    "title": "Southern Illinois University School of Medicine \u2014 Specialized Cells of the GI System",
+    "url": "https://histology.siu.edu/erg/gicells.htm",
+    "section": "Intestinal absorptive cells; Goblet cells; Stem cells",
+    "use": "Absorptive cell polarity, mucus secretion and epithelial replenishment without fixed rates or proportions.",
+    "accessed": "2026-10-21"
+  },
+  {
+    "id": "basel-colon",
+    "title": "University of Basel Histology \u2014 Human Colon",
+    "url": "https://tales.nmc.unibas.ch/en/histology-12/verdauungsorgane-magen-darm-trakt-anatomische-mikroskopie-55/colon-356",
+    "section": "Human H&E specimen; Special Features, Tasks",
+    "use": "Colon absorptive cells, water reabsorption coupled to sodium transport; microvilli present without mucosal villi.",
+    "accessed": "2026-10-21"
+  },
+  {
+    "id": "niddk-colon-digestion",
+    "title": "NIDDK \u2014 Your Digestive System & How it Works",
+    "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works",
+    "section": "Large intestine in food movement and food breakdown",
+    "use": "Lumen contents, water moving toward bloodstream, stool formation and bacterial digestive contribution.",
+    "accessed": "2026-10-21"
+  },
+  {
+    "id": "hra-colon-source-study",
+    "title": "Anatomical Structures, Cell Types, and Biomarkers Tables Plus 3D Reference Organs in Support of a Human Reference Atlas",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10079270/",
+    "section": "3D reference organ construction",
+    "use": "SBU male model modified to fit the VH male body and used to guide female model design. This supports constructed-reference provenance, not independent female donor segmentation.",
+    "accessed": "2026-10-21"
+  },
+  {
+    "id": "nih3d-colon-female",
+    "title": "NIH 3D \u00b7 Large Intestine, Female",
+    "url": "https://3d.nih.gov/entries/20971?version=1",
+    "section": "Description / reference v1.2",
+    "use": "Confirms Arie Kaufman, Stony Brook University base and custom ZBrush model; not a new asset or app approval.",
+    "accessed": "2026-10-21"
+  },
+  {
+    "id": "nih3d-colon-male",
+    "title": "NIH 3D \u00b7 Large Intestine, Male",
+    "url": "https://3d.nih.gov/entries/21005?version=1",
+    "section": "Description / reference v1.2",
+    "use": "Confirms SBU/custom-model provenance without replacing pinned original source.",
+    "accessed": "2026-10-21"
+  }
+]

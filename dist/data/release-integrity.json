@@ -1,11 +1,11 @@
 {
-  "release": "0.18.0",
+  "release": "0.19.0",
   "asOf": "2026-10-21",
   "files": [
     {
       "file": "app.js",
-      "bytes": 57811,
-      "sha256": "65bfcc7b26de48e7d1bd93a36a43750b73db3f611e0984aa5a819f47625249a6"
+      "bytes": 58289,
+      "sha256": "e80291bf67fbce35de418fa415d4115042c07e0cba7de0a5df66399384a774a6"
     },
     {
       "file": "assets/bone-tissue/genthial-2017-figure8.jpg",
@@ -26,6 +26,11 @@
       "file": "assets/eye-sample.glb",
       "bytes": 2139048,
       "sha256": "3c90c4e057586dbf6244af17d639d5b2b9bf0c6bae2294ab2770b8b874a818e0"
+    },
+    {
+      "file": "assets/female-colon.glb",
+      "bytes": 509568,
+      "sha256": "bbbfb3bd28d7eb436955f8f06a649cba2f410cc08a051eefe360ac91d398a3fa"
     },
     {
       "file": "assets/female-heart.glb",
@@ -81,6 +86,11 @@
       "file": "assets/male-bones.glb",
       "bytes": 13095604,
       "sha256": "78e386fed232234dcc9c07e71768fd9a450df11d0cfde8d05f960b062ca03e3f"
+    },
+    {
+      "file": "assets/male-colon.glb",
+      "bytes": 839976,
+      "sha256": "5598e81f1179b73a41a8ecd4fd516685ac1d95c28622ddceca203a14b10a2b39"
     },
     {
       "file": "assets/male-heart.glb",
@@ -223,6 +233,41 @@
       "sha256": "3934bbf4717d70a8614292af2784be91fdfa097b2269751b9cf7ab46df07a384"
     },
     {
+      "file": "colon-content.js",
+      "bytes": 7076,
+      "sha256": "ecb1a8b7fddde4751ae48afd27d8afc37536c3aba86080137d583076c3981dcc"
+    },
+    {
+      "file": "colon-map.js",
+      "bytes": 4741,
+      "sha256": "4f33026c402e8f0d30d1278a0b438da9ca3773d4ec9b86fb9b930b853b69e815"
+    },
+    {
+      "file": "colon-state.js",
+      "bytes": 3886,
+      "sha256": "debdf7488aebf153a13eca7fd414630693fad10f8e1894b1028c7ede9c2b573b"
+    },
+    {
+      "file": "colon-viewer.js",
+      "bytes": 1959,
+      "sha256": "e794a6ec90bbfd39ac03c8d142452e25c31339292c177da4a0fc730db9cc16ea"
+    },
+    {
+      "file": "colon.css",
+      "bytes": 1745,
+      "sha256": "efa8fc6aa8cb645d0e1862c80ea7a2146efd357b55e8957fde286415b05cb249"
+    },
+    {
+      "file": "colon.html",
+      "bytes": 8315,
+      "sha256": "b20cb7fcb2577f4d193be1189490d8547f5a5aab30c68d5939510ec40e5e4495"
+    },
+    {
+      "file": "colon.js",
+      "bytes": 17010,
+      "sha256": "1c2f3acba48273df92d5fdd14f86471c0d0e57b63e36820dcec2c84b68cc5713"
+    },
+    {
       "file": "coverage.js",
       "bytes": 4629,
       "sha256": "06dd3386fa7f0833b2d584edd81af9364458c63d8b31fc7e12b9037295942a69"
@@ -234,8 +279,8 @@
     },
     {
       "file": "data/assets.json",
-      "bytes": 11457,
-      "sha256": "7a8cfbe623b315f1f0b4cd4bfbe2103eb3b64497704da28279e7130af9843051"
+      "bytes": 12364,
+      "sha256": "75de2facbce1b54dd85755e54d2a665e3643c8e8b73a6ed59a9663184d21f997"
     },
     {
       "file": "data/bone-tissue-assets.json",
@@ -245,7 +290,7 @@
     {
       "file": "data/bone-tissue-check.json",
       "bytes": 831,
-      "sha256": "34bf706c43d7f42cd2f1f5ce9cbaa85d859dd08d0550ae8857ea7f0a3f70a880"
+      "sha256": "ffa9fa2e7d80743865d4579c95d3ab7802f4d9d6c6c282837d297fa6dd4bbf57"
     },
     {
       "file": "data/bone-tissue-evidence.json",
@@ -253,9 +298,39 @@
       "sha256": "3f0ee100c2b9cb96f2165b9429ea7012b02331d4860470a3c37cc7d6c8538ca9"
     },
     {
+      "file": "data/colon-browser-check.json",
+      "bytes": 1454,
+      "sha256": "d36e53fbf32c0662d81a43d355e633d6ae24a25eb766fe20399c553e26168747"
+    },
+    {
+      "file": "data/colon-check.json",
+      "bytes": 759,
+      "sha256": "613aec343d1f50166aa716fb13504dd8b0ba332b90f68a742a837ce7f7c280ac"
+    },
+    {
+      "file": "data/colon-evidence.json",
+      "bytes": 6164,
+      "sha256": "5461e6672f206f864f506ae01214610a726c34d107be3979e402cc8538d87e86"
+    },
+    {
+      "file": "data/colon-source-check.json",
+      "bytes": 1636,
+      "sha256": "1a81597399a774ae97ef24ca58f1551f33d398a8debfc18abc99b99df25331b2"
+    },
+    {
+      "file": "data/colon-sources.json",
+      "bytes": 4441,
+      "sha256": "7f56049007ee2e6b239feaa438070aa71e1b1234ff966f347bc87b8049aa1a26"
+    },
+    {
+      "file": "data/colon.json",
+      "bytes": 47133,
+      "sha256": "c9c260a4db7b46efd1753a901024f39e454dad9cdac95338141d34c5e82c1ce0"
+    },
+    {
       "file": "data/coverage-evidence.json",
       "bytes": 7142,
-      "sha256": "8fdb85e48d4e3cff046163af442a9e3609eb42d39ddfa7e2ec4e243b327104b5"
+      "sha256": "06795f27fb187a1faa6ba46f464438ee81c70485441c47686b377eb33d751b2e"
     },
     {
       "file": "data/eye.json",
@@ -359,13 +434,13 @@
     },
     {
       "file": "data/learning-review-check.json",
-      "bytes": 528,
-      "sha256": "2be7b1ab3a1959a50f23a3ae44c76ad06d9c6bce917e1cac90dd475a80a5cd36"
+      "bytes": 529,
+      "sha256": "8e1e4de4bf1d0051bfa96bdbba98660f985f3b55e00f55c53205d88c123f4aaa"
     },
     {
       "file": "data/learning.json",
-      "bytes": 63717,
-      "sha256": "544bf642e39c448673c0edf4f6668c78c36d1c91783565d84b8ef6c7bdf0487b"
+      "bytes": 71363,
+      "sha256": "5e8f9fc576126c0258277db9e5ed7e31d215d7d533c282e5bc02eac9b28f6f96"
     },
     {
       "file": "data/limb-check.json",
@@ -549,8 +624,8 @@
     },
     {
       "file": "data/phase-status.json",
-      "bytes": 20010,
-      "sha256": "c5713dd03db4c93f50cfca432e4f92505429440c00cb76339c8cdbd6a2eaddde"
+      "bytes": 20727,
+      "sha256": "9332727ea5870c0488c6d9f4a7fe6cf8a293ad67442f96fafa10b85f8b3bcc2d"
     },
     {
       "file": "data/proteasome-evidence.json",
@@ -564,13 +639,13 @@
     },
     {
       "file": "data/review-register.json",
-      "bytes": 53793,
-      "sha256": "7faeedfbd82a6469e33589fbb96ec537660c3819a221f379c9d1329df7e09aaf"
+      "bytes": 56455,
+      "sha256": "82012953585ba44bb9c998a4e023d8e07546f7971f17058a8a7cf0c940a39bd4"
     },
     {
       "file": "data/review-targets.json",
-      "bytes": 235822,
-      "sha256": "6fdd25955f4fa600e1ab5fb90d6e9d9ff44559bd680de1896f8a41a134302a8f"
+      "bytes": 243048,
+      "sha256": "46121375fc118620b5d1f7f2af2e25a3b4d8df7608937d690145c7a93d55e2ae"
     },
     {
       "file": "data/shoulder-check.json",
@@ -599,8 +674,8 @@
     },
     {
       "file": "data/sources.json",
-      "bytes": 52431,
-      "sha256": "809cecca368f3cb7aa2432a3d62e7de6e81e9d8b63623e004620c3b66fc0620f"
+      "bytes": 56824,
+      "sha256": "b85eae5798ec65d2c0773bbb510414ce64ed0aa830a67925d9219efac491adee"
     },
     {
       "file": "data/structures.json",
@@ -715,7 +790,7 @@
     {
       "file": "heart.html",
       "bytes": 8789,
-      "sha256": "40a3b6bb24648b641c028fbd3897d3ec6bbb002d24aa18209cc496400c3ab038"
+      "sha256": "738d7d988f1c13a159dc625e701b84470531ed9cd87b8d9458d1a8c8274e010b"
     },
     {
       "file": "heart.js",
@@ -729,8 +804,8 @@
     },
     {
       "file": "index.html",
-      "bytes": 12442,
-      "sha256": "a0b5aef984cf6ed266c15013dff8495f6ea72d706e4d84d9ac2e60eac653a3a0"
+      "bytes": 12579,
+      "sha256": "7b482f226eac90b1b54acfe55b7b9e21959afde36cf1f1750c263b24f0572b85"
     },
     {
       "file": "intestine-content.js",
@@ -760,7 +835,7 @@
     {
       "file": "intestine.html",
       "bytes": 8252,
-      "sha256": "d59631ac46d3b9cc2296fca629a129720bc433359096f2b9461ae7a65a4b0d47"
+      "sha256": "98ac586dcc8cc03b5ff07f8adb90b73d495c4a2a62c6eccd736ea467a0eed69d"
     },
     {
       "file": "intestine.js",
@@ -805,7 +880,7 @@
     {
       "file": "learn.html",
       "bytes": 2624,
-      "sha256": "4082328d48c65d1d411ffe2ed555abb45441a15f5d50a613ae902e4a8affe629"
+      "sha256": "6cd1990a207cebfa80221e43474810c02a8214fce0622472e20cb39d594517c9"
     },
     {
       "file": "learning-state.js",
@@ -870,7 +945,7 @@
     {
       "file": "liver.html",
       "bytes": 8717,
-      "sha256": "336683a50b1fe873e8f15145fcd993abbe48424e68657e37fccea999c462f787"
+      "sha256": "85b53b0c8453fb24abecc796fe394116c416a0032be85a94ecc51009ffc9bb49"
     },
     {
       "file": "liver.js",
@@ -910,7 +985,7 @@
     {
       "file": "lungs.html",
       "bytes": 8916,
-      "sha256": "76215a8efec604612d12d7b72790bea4d86a643391d63a0db6ce3d02e2e6fd5f"
+      "sha256": "f4aba2bf094da74ba49b55968b1cbc850b8bc1fbfb53200eb31da4e7e06b9948"
     },
     {
       "file": "lungs.js",
@@ -990,7 +1065,7 @@
     {
       "file": "pancreas.html",
       "bytes": 8100,
-      "sha256": "2aa0c68af2bac7284d33ba03bedea83b2bb7802099f7fa2d729dbec172a22215"
+      "sha256": "d1df5ae80f61393e7f155e3bad886b46602455bbc80754b1f377ee8c08031568"
     },
     {
       "file": "pancreas.js",
@@ -1040,7 +1115,7 @@
     {
       "file": "review.html",
       "bytes": 4640,
-      "sha256": "59de2c6834edd1d6a0b4084ca0bb15263aa09ce84a5fbe8dcb814117864399d0"
+      "sha256": "eb0c690ac3ec95fea9889467f67aaa2e9c2c5e4c42c69c250ffda353c3ddc5eb"
     },
     {
       "file": "review.js",
@@ -1491,6 +1566,126 @@
       "file": "sources/eye-male-left.md",
       "bytes": 1840,
       "sha256": "b528b74cccbd83a483cf0106bc62104dd509886b5659c2763e59af075607d6d3"
+    },
+    {
+      "file": "sources/hra-colon/audit-summary.md",
+      "bytes": 3952,
+      "sha256": "82ba7fffea04ff57a47d3bd745e2dcdb3d17ec85e4b03750c431132a32fc5d4f"
+    },
+    {
+      "file": "sources/hra-colon/audit.json",
+      "bytes": 63504,
+      "sha256": "397ea32cadeedc886acf863840289b55819172422afc215dedffe6d16e81a481"
+    },
+    {
+      "file": "sources/hra-colon/baseline-0.18-assets.json",
+      "bytes": 12498,
+      "sha256": "69ce140057a2324c3d18fc81bf58d7d28fb6aa5798c83b69e1cded9778fdca16"
+    },
+    {
+      "file": "sources/hra-colon/concept-source-audit.md",
+      "bytes": 2148,
+      "sha256": "eb82bf290a5e79229ebe0c69d99339b13f41e09f3e8045afeb86f965dd7f358e"
+    },
+    {
+      "file": "sources/hra-colon/concept-sources.json",
+      "bytes": 3669,
+      "sha256": "fb1313403e6890c04ac9eab277e5cd51da1d76ed785cd9527f96af5032cb28e7"
+    },
+    {
+      "file": "sources/hra-colon/CREDIT.md",
+      "bytes": 852,
+      "sha256": "9beb24daf35041a3a30ac54ec396e69cc195972b62a75ee89fd1d55467642279"
+    },
+    {
+      "file": "sources/hra-colon/large-intestine-female.md",
+      "bytes": 1818,
+      "sha256": "d99d72466fb16a97e2b2a66a04ba826be3f6d98764f5209d7c3695259324e3c8"
+    },
+    {
+      "file": "sources/hra-colon/large-intestine-male.md",
+      "bytes": 1811,
+      "sha256": "2fb688206e1f3559892cf4ea96e81f2211868e646f90ac43598343cf3258288c"
+    },
+    {
+      "file": "sources/hra-colon/ontology-check.json",
+      "bytes": 4916,
+      "sha256": "1a0474b9218f790ba67a70f29b4059b34caf2e42c18eed0be4401748134cd293"
+    },
+    {
+      "file": "sources/hra-colon/ontology/UBERON-0000569.json",
+      "bytes": 5988,
+      "sha256": "af4cc28106a9c24943c25ebde5c24dbc3657429ac4c988f1a5f610e956b970a6"
+    },
+    {
+      "file": "sources/hra-colon/ontology/UBERON-0001052.json",
+      "bytes": 10197,
+      "sha256": "da0856ccfa5d4bf3a7487331e6ba7b0fb9eb35674469614779fe4728dc81e3e9"
+    },
+    {
+      "file": "sources/hra-colon/ontology/UBERON-0001153.json",
+      "bytes": 12566,
+      "sha256": "c0c5d26481f06aa1f7f6075a9dd7deabc1fe12fada3b4c28c18713c4fe7b8765"
+    },
+    {
+      "file": "sources/hra-colon/ontology/UBERON-0001154.json",
+      "bytes": 10701,
+      "sha256": "ffb3646cd452b8426b8aec1bd1102a9bf735d5eeca77926b256611b1bf087498"
+    },
+    {
+      "file": "sources/hra-colon/ontology/UBERON-0001156.json",
+      "bytes": 7944,
+      "sha256": "dde9542f516588c72d27a54e31d99431c77bdba30e3bdd916680a3fc0587ca44"
+    },
+    {
+      "file": "sources/hra-colon/ontology/UBERON-0001157.json",
+      "bytes": 7747,
+      "sha256": "3e36a357b45149d69a18be5ede932a723cb2e82c426de0dd12dbaba04a58459b"
+    },
+    {
+      "file": "sources/hra-colon/ontology/UBERON-0001158.json",
+      "bytes": 7564,
+      "sha256": "ba8507616ff90a2b9b20b153ad76835aaed96c655376592d3c3864e55d801e85"
+    },
+    {
+      "file": "sources/hra-colon/ontology/UBERON-0001159.json",
+      "bytes": 7921,
+      "sha256": "c2b0cbb18ce708e00d79ec42a79d14e6d77fe2c4a473eedbcca1d79ed8ffc362"
+    },
+    {
+      "file": "sources/hra-colon/ontology/UBERON-0022276.json",
+      "bytes": 6659,
+      "sha256": "805583e3472ccd4a2843c0e2a98ac327d383766158a8fd07ad14696955f012d0"
+    },
+    {
+      "file": "sources/hra-colon/ontology/UBERON-0022277.json",
+      "bytes": 6737,
+      "sha256": "8117e83a6c161a8c80ccbc2e27a89258d6a187621654f6cc4db09d7e538accf4"
+    },
+    {
+      "file": "sources/hra-colon/provenance-sources.json",
+      "bytes": 1188,
+      "sha256": "41e8b0688c4feed501c23beed0a3c2313c879fbe2cabe8e89ac7ddeabed7d6d4"
+    },
+    {
+      "file": "sources/hra-colon/SBU_F_Intestine_Large.glb",
+      "bytes": 387184,
+      "sha256": "a14bca59d855546b8343e732c1bf0a146fbdb8ef4d73a3eac333fc298ecb5d1d"
+    },
+    {
+      "file": "sources/hra-colon/SBU_M_Intestine_Large.glb",
+      "bytes": 686888,
+      "sha256": "84a66fb4e2dd07dffc284435da896284c3bddc5b6eb6f8e2f8c1b9130387b66b"
+    },
+    {
+      "file": "sources/hra-colon/source-hierarchy.json",
+      "bytes": 9377,
+      "sha256": "c434b3d21fe82321698bc80fdbb9b296af9a6f05cbad073c9a5303dbf141632c"
+    },
+    {
+      "file": "sources/hra-colon/source-primitives.json",
+      "bytes": 20067,
+      "sha256": "4d5f3db5cc865850745daa0c96d1f8215761bb4978a1e128e0fe8f830effb912"
     },
     {
       "file": "sources/hra-heart/baseline-0.13-assets.json",

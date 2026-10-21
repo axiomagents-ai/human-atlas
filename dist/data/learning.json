@@ -1,5 +1,5 @@
 {
-  "version": "0.18.0",
+  "version": "0.19.0",
   "reviewStatus": "draft",
   "medicalApproval": false,
   "browserTested": false,
@@ -329,6 +329,43 @@
           "title": "Compare blood and lymph destinations",
           "task": "Follow selected nutrient examples after epithelial uptake. The routes are distinct and are not universal nutrient rules.",
           "href": "intestine.html#stage=micro&part=si-s-lacteal&level=detail"
+        }
+      ]
+    },
+    {
+      "id": "colon-depth",
+      "title": "Large intestine \u2192 crypts \u2192 water handling",
+      "intro": "Separate gross custom references from original colon-lining concepts.",
+      "steps": [
+        {
+          "id": "regions",
+          "title": "Explore ten source surfaces",
+          "task": "Compare the separate custom references. Their construction is not independent donor segmentation or evidence of general sex differences.",
+          "href": "colon.html#reference=female"
+        },
+        {
+          "id": "overlap",
+          "title": "Inspect a male flexure alternative",
+          "task": "Select the hepatic flexure. The display guard hides overlapping ascending/transverse source surfaces without deleting geometry.",
+          "href": "colon.html#structure=co-male-3&level=detail"
+        },
+        {
+          "id": "crypt",
+          "title": "Distinguish gland and space",
+          "task": "Compare the crypt epithelial wall with its internal lumen. The colon concept has no small-intestinal villi.",
+          "href": "colon.html#stage=micro&part=co-s-crypt-lumen"
+        },
+        {
+          "id": "mucus",
+          "title": "Separate a cell from its secretion",
+          "task": "Compare the goblet-cell example and mucus directed toward the gut lumen. No thickness or fixed cell proportions.",
+          "href": "colon.html#stage=micro&part=co-s-goblet"
+        },
+        {
+          "id": "water",
+          "title": "Follow qualitative absorption",
+          "task": "Water crosses the lining toward underlying tissue/blood. Sodium context is qualitative, without a transporter model or measured rate.",
+          "href": "colon.html#stage=micro&part=co-s-water&level=detail"
         }
       ]
     }
@@ -1368,6 +1405,135 @@
       "expertReviewer": null,
       "expertReviewedAt": null,
       "contentVersion": "0.17.0"
+    },
+    {
+      "id": "colon-crypt",
+      "prompt": "What is the crypt lumen?",
+      "options": [
+        {
+          "id": "0",
+          "text": "A space within the gland communicating with the gut lumen"
+        },
+        {
+          "id": "1",
+          "text": "The entire connective-tissue layer"
+        },
+        {
+          "id": "2",
+          "text": "A mucosal villus"
+        },
+        {
+          "id": "3",
+          "text": "A measured blood vessel"
+        }
+      ],
+      "answer": "0",
+      "explanation": "The internal space is distinct from the gland wall and individual cells.",
+      "sources": [
+        "duke-colon"
+      ],
+      "href": "colon.html#stage=micro&part=co-s-crypt-lumen",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.17.0"
+    },
+    {
+      "id": "colon-mucus",
+      "prompt": "Which direction describes the goblet-cell secretion example?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Water directly into a vessel through an open pipe"
+        },
+        {
+          "id": "1",
+          "text": "Mucus toward the gut lumen"
+        },
+        {
+          "id": "2",
+          "text": "Mucus toward a bone canal"
+        },
+        {
+          "id": "3",
+          "text": "A simulated whole-bowel contraction"
+        }
+      ],
+      "answer": "1",
+      "explanation": "The cell and its secretion are separate concepts, with no calibrated mucus thickness.",
+      "sources": [
+        "siu-gi-cells"
+      ],
+      "href": "colon.html#stage=micro&part=co-s-mucus",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.17.0"
+    },
+    {
+      "id": "colon-water",
+      "prompt": "Which description matches the water arrow?",
+      "options": [
+        {
+          "id": "0",
+          "text": "A fixed absorption rate"
+        },
+        {
+          "id": "1",
+          "text": "A complete ion-transporter mechanism"
+        },
+        {
+          "id": "2",
+          "text": "Qualitative movement across lining toward tissue/blood"
+        },
+        {
+          "id": "3",
+          "text": "A direct gut-lumen-to-vein conduit"
+        }
+      ],
+      "answer": "2",
+      "explanation": "The concept shows direction while leaving concentrations, regional transport balance and rates unspecified.",
+      "sources": [
+        "niddk-colon-digestion",
+        "basel-colon"
+      ],
+      "href": "colon.html#stage=micro&part=co-s-water",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.17.0"
+    },
+    {
+      "id": "colon-source",
+      "prompt": "Why are overlapping male flexure surfaces display-guarded?",
+      "options": [
+        {
+          "id": "0",
+          "text": "The original triangles were deleted"
+        },
+        {
+          "id": "1",
+          "text": "The female model proves a universal sex difference"
+        },
+        {
+          "id": "2",
+          "text": "They were repaired into a measured lumen"
+        },
+        {
+          "id": "3",
+          "text": "Exact partial source overlaps would compete visually"
+        }
+      ],
+      "answer": "3",
+      "explanation": "Alternate visibility preserves every original payload and source identity without claiming deduplication, anatomical joining or repaired volumes.",
+      "sources": [
+        "hra-colon-male"
+      ],
+      "href": "colon.html#structure=co-male-3&level=detail",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.17.0"
     }
   ],
   "sources": [
@@ -1677,6 +1843,47 @@
       "id": "hra-intestine-female",
       "title": "HRA \u00b7 Female intestine v1.1",
       "url": "https://doi.org/10.48539/HBM887.PSNL.257",
+      "section": "6 May 2022 \u00b7 pinned v1.3 release container",
+      "use": "Source geometry and exact metadata, CC BY 4.0. Upstream review is separate from Human Atlas approval.",
+      "license": "CC BY 4.0",
+      "accessed": "2026-10-21"
+    },
+    {
+      "id": "duke-colon",
+      "title": "Duke University School of Medicine \u2014 Gastrointestinal Tract",
+      "url": "https://histology.oit.duke.edu/NormalBody/GItract/GItract.html",
+      "section": "Overview 3\u20135; IV Large Intestine / Colon, slide UMich176",
+      "use": "Simple columnar surface, straight crypt glands, epithelial wall versus internal gland lumen; thin brush border.",
+      "accessed": "2026-10-21"
+    },
+    {
+      "id": "siu-gi-cells",
+      "title": "Southern Illinois University School of Medicine \u2014 Specialized Cells of the GI System",
+      "url": "https://histology.siu.edu/erg/gicells.htm",
+      "section": "Intestinal absorptive cells; Goblet cells; Stem cells",
+      "use": "Absorptive cell polarity, mucus secretion and epithelial replenishment without fixed rates or proportions.",
+      "accessed": "2026-10-21"
+    },
+    {
+      "id": "niddk-colon-digestion",
+      "title": "NIDDK \u2014 Your Digestive System & How it Works",
+      "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works",
+      "section": "Large intestine in food movement and food breakdown",
+      "use": "Lumen contents, water moving toward bloodstream, stool formation and bacterial digestive contribution.",
+      "accessed": "2026-10-21"
+    },
+    {
+      "id": "basel-colon",
+      "title": "University of Basel Histology \u2014 Human Colon",
+      "url": "https://tales.nmc.unibas.ch/en/histology-12/verdauungsorgane-magen-darm-trakt-anatomische-mikroskopie-55/colon-356",
+      "section": "Human H&E specimen; Special Features, Tasks",
+      "use": "Colon absorptive cells, water reabsorption coupled to sodium transport; microvilli present without mucosal villi.",
+      "accessed": "2026-10-21"
+    },
+    {
+      "id": "hra-colon-male",
+      "title": "HRA \u00b7 Male large intestine v1.2",
+      "url": "https://doi.org/10.48539/HBM334.LVTH.937",
       "section": "6 May 2022 \u00b7 pinned v1.3 release container",
       "use": "Source geometry and exact metadata, CC BY 4.0. Upstream review is separate from Human Atlas approval.",
       "license": "CC BY 4.0",

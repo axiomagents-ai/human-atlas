@@ -1,5 +1,12 @@
 # Change log
 
+## 0.19.0 — 21 October 2026
+
+- Added twenty custom SBU-derived large-intestine surfaces, ten per reference: 28,163 exact positions/normals and 54,599 ordered triangles. All 25 earlier GLBs remain unchanged. Four partial male flexure overlap pairs are guarded through canonical visibility and flexure-only views; no geometry deleted or repaired.
+- Preserved source construction provenance: male design guided female modelling; no independent donor or sex-difference claim. All meshes have source-index boundaries. No measured wall/lumen, anal canal, functional valve or microscopic geometry inferred.
+- Added an original 12-target colon concept map and five guided steps/four draft questions. Totals: ten tours/49 steps, 36 questions, 1109 local correction contexts across 22 modules.
+- Independent source, actual Three.js CPU and scoped Chrome DOM/SVG/fallback checks pass. WebGL/device/accessibility/learner/scientific acceptance remain open. Added G29/A27, all gates open/reviewers null; next bounded stomach/upper-GI audit.
+
 ## 0.18.0 — 21 October 2026
 
 - Added 19 small-intestine source surfaces: nine female / ten male, retaining 39,223 positions/normals and 77,276 ordered triangles. All 23 earlier GLBs remain unchanged. Two superior-duodenum field conflicts and a male-only papilla remain qualified; metadata-described markers are absent from the supplied meshes.

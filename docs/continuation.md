@@ -8,7 +8,7 @@ audience, or claim medical approval. Explain material choices and uncertainty.
 ## Resume from durable source
 
 This repository is the authoritative checkpoint. The Site is
-`appgprj_6ad6f22ed1848191a7fa4d669f5bd1d1`, currently at research edition 0.18.0.
+`appgprj_6ad6f22ed1848191a7fa4d669f5bd1d1`, currently at research edition 0.19.0.
 Use Sites `get_site` and a fresh write credential, then the supported Sites
 source helper before editing. Never rely on scratch paths from a prior run.
 Read README, CHANGELOG, the phase documents, `dist/data/phase-status.json` and
@@ -27,7 +27,38 @@ another session owns uncommitted changes, do not overwrite them: leave that run
 undisturbed and report deferred work. Never force-push to resolve concurrent
 changes. Re-read newer checkpoints and reconcile through the supported helper.
 
-## Current small-intestine checkpoint (0.18.0)
+## Current large-intestine checkpoint (0.19.0)
+
+Read docs/phase-5-colon.md. Ten source surfaces per reference retain all 28163
+positions/normals and 54599 ordered triangles; all 25 prior GLBs are unchanged.
+These are custom SBU-derived models, not independent donor segmentations or
+measured sex differences. Metadata and source-study provenance remain explicit.
+All ten unique UBERON concepts occur once per reference; payloads and original
+hierarchy/extras are retained. Every mesh has source-index boundary edges.
+
+Male partial exact oriented position/normal triangle overlaps: ascending1 versus
+hepatic3=1025; descending2 versus splenic6=156; hepatic3 versus transverse7=932;
+splenic6 versus transverse7=588. Preserve all triangles. Canonical overview hides
+male flexures3/6; selecting a flexure hides its competing source surfaces. Selecting
+transverse hides both flexures. Restore controls must keep the guard. Flexure-only
+preset shows two objects per reference. No repaired join, closed volume or full
+object deduplication claim. No exact female pairwise overlap found; this does not
+validate female anatomy or absence of geometric intersections.
+
+The separate original 12-target colon concept has no villi, distinguishes crypt
+gland from lumen, absorptive/goblet cells from secretions, and qualitative water/
+sodium uptake from mucus secretion. No measured wall, fixed cell inventory,
+Paneth-absence universal, microbial composition, transport or motility model.
+Ten tours/49 steps, 36 draft questions, 1109 local contexts remain unapproved and
+unsubmitted. All 29 gates open; reviewers null. Scoped supported Chrome controls/
+SVG/fallback checks pass, but WebGL cannot start. No actual 3D/device acceptance.
+
+Next runnable: bounded stomach/upper-GI source audit. Verify source availability,
+actual sex coverage, identities, frames and topology. Record missing assets;
+keep gastric gland/cell concepts separate without imagined wall layers, complete
+lumen continuity, donor registration or measured digestion/motility.
+
+## Previous small-intestine checkpoint (0.18.0)
 
 Read docs/phase-5-intestine.md. Nineteen HRA source surfaces preserve 39223
 positions/normals and 77276 ordered triangles. All 23 prior GLBs are unchanged.
