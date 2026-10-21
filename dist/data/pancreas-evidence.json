@@ -1,0 +1,117 @@
+{
+  "version": "0.17.0",
+  "accessed": "2026-10-21",
+  "reviewStatus": "draft",
+  "expertReviewer": null,
+  "expertReviewedAt": null,
+  "medicalApproval": false,
+  "browserTested": false,
+  "upstreamCommit": "b036a91aaf7234f462b1249d4a5f4fb0e982f412",
+  "license": "CC BY 4.0",
+  "inputs": [
+    {
+      "file": "VH_F_Pancreas.glb",
+      "bytes": 216380,
+      "sha256": "7aed6a1c35d5bd8514a8b6c77a8b57f02ffd61ba555e83405d037b8ee4e3d2f3",
+      "metadata": "pancreas-female.md",
+      "metadataSHA256": "b6adde0ce3677384964589b3ef0c522557b30a17f7289eccce2e22de55ce3d9c",
+      "reference": "female",
+      "sourceId": "hra-pancreas-female",
+      "sourceVersion": "1.1",
+      "date": "2022-05-06",
+      "doi": "https://doi.org/10.48539/HBM338.VKSF.574",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/models/VH_F_Pancreas.glb",
+      "metadataURL": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/markdown/ref-organs/pancreas-female.md"
+    },
+    {
+      "file": "VH_M_Pancreas.glb",
+      "bytes": 265276,
+      "sha256": "ff05d94c539ec8f6ea4620d2a0128ce9911a2c3674330c8eafdb0c96b9999ea3",
+      "metadata": "pancreas-male.md",
+      "metadataSHA256": "00a8c348415bf1edb07792889ba965ce4737f96b6ebde9cb5c65b9c8bfb03ca1",
+      "reference": "male",
+      "sourceId": "hra-pancreas-male",
+      "sourceVersion": "1.1",
+      "date": "2022-05-06",
+      "doi": "https://doi.org/10.48539/HBM992.BMVW.775",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/models/VH_M_Pancreas.glb",
+      "metadataURL": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/markdown/ref-organs/pancreas-male.md"
+    }
+  ],
+  "assets": [
+    {
+      "file": "assets/female-pancreas.glb",
+      "bytes": 285112,
+      "sha256": "d373f792f17a997ad7c60bcb85cfe785a42efc6aee3b75cf7f900bbaf79880f5",
+      "objects": 5,
+      "triangles": 11480,
+      "source": "hra-pancreas-female",
+      "bounds": [
+        [
+          -0.05398125573992729,
+          0.2375333309173584,
+          -0.11208522319793701
+        ],
+        [
+          0.11811287701129913,
+          0.29543086886405945,
+          -0.027650872245430946
+        ]
+      ]
+    },
+    {
+      "file": "assets/male-pancreas.glb",
+      "bytes": 350092,
+      "sha256": "a58cc20f203e07dd707743b1f35738dddd9b3bfe09ca89ff94e23765b4011cdb",
+      "objects": 5,
+      "triangles": 14170,
+      "source": "hra-pancreas-male",
+      "bounds": [
+        [
+          -0.03396104648709297,
+          0.3035663664340973,
+          -0.0326540544629097
+        ],
+        [
+          0.07751616090536118,
+          0.3755899667739868,
+          0.05098636448383331
+        ]
+      ]
+    }
+  ],
+  "counts": {
+    "female": {
+      "objects": 5,
+      "vertices": 5941,
+      "normals": 5941,
+      "triangles": 11480
+    },
+    "male": {
+      "objects": 5,
+      "vertices": 7305,
+      "normals": 7305,
+      "triangles": 14170
+    }
+  },
+  "preservation": {
+    "baseline": "sources/hra-pancreas/baseline-0.16-assets.json",
+    "sha256": "c9dace05068ed43ef5972a6920f86da61fc01f045bc104ed302b7d1c975f2da7",
+    "priorAssets": 21
+  },
+  "transformations": [
+    "All ten source objects retained: Float32 positions/normals byte for byte, respecting byteStride; every ordered triangle index value retained as UInt32.",
+    "Source metre coordinates and axes retained. No node transforms, decimation, smoothing, repair, weld, mirroring, rescaling, registration or source movement. Active scene recentered only for display.",
+    "Original UVs/materials replaced or omitted for teaching colours. Complete attributes and exact hierarchy remain in retained original GLBs and source catalogue."
+  ],
+  "limitations": [
+    "Separate female and male Visible Human-derived references, not population norms, evidence of sex differences or registration to the whole-body/liver references.",
+    "This pinned export supplies head, neck, body, tail and uncinate surfaces only. It is not a complete digestive-system, vascular or microscopic reference. Current HRA releases may have different objects; no latest-release completeness claim.",
+    "Every subregion has source-index boundary edges; these are open source patches, not measured closed volumes. Male head node3 also has12 source-index edges with incidence above two (maximum four). Payloads are not repaired; no manifoldness claim.",
+    "No pancreatic or bile duct, duodenum, vessels, acini, islets, cells, nerves, tissue thickness, measured volumes, enzyme activation, hormone dynamics or secretion rates are supplied by these GLBs.",
+    "The original exocrine/endocrine concept map is separate from the source. Enzymes and ductal bicarbonate are directed to the duct system; islet hormones enter capillary blood. No source registration, fixed human islet arrangement, cell proportions or anatomical capsule is drawn.",
+    "All teaching text and SVG are original; institutional references are linked. No third-party image, micrograph, video or passage is copied.",
+    "Source creators and upstream reviewers are credited in original metadata; they have not reviewed Human Atlas. Independent anatomy/histology/illustration, WebGL, accessibility, learner and actual Mac/iPad acceptance remain open."
+  ],
+  "browserInspectionRecord": "data/pancreas-browser-check.json"
+}

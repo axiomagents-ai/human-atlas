@@ -1,0 +1,302 @@
+[
+  {
+    "id": "pc-female-1",
+    "sourceFile": "VH_F_Pancreas.glb",
+    "sourceNode": 1,
+    "sourceMesh": 0,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "VH_F_tail_of_pancreas",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFPancreas",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "tail of pancreas",
+      "ontologyid": "UBERON:0001151",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001151",
+      "glb_file_of_single_organs": "VH_F_Pancreas&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 1,
+      "NORMAL": 2
+    },
+    "vertices": 1355,
+    "triangles": 2668,
+    "positionSHA256": "723eab8649fd13df8444ef0fa4ac37bf53f418949fcdac1e822851649585c77b",
+    "normalSHA256": "37d5a22660cefc6c2d905ed771c22bad1a6fc78105124fdafb624ec0c318ec39",
+    "indexSHA256": "39709a094fe6258682698d9e85c1f30eb988af656339be2472ebe5e7f9b4c518",
+    "retained": true
+  },
+  {
+    "id": "pc-female-2",
+    "sourceFile": "VH_F_Pancreas.glb",
+    "sourceNode": 2,
+    "sourceMesh": 1,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "VH_F_body_of_pancreas",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFPancreas",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "body of pancreas",
+      "ontologyid": "UBERON:0001150",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001150",
+      "glb_file_of_single_organs": "VH_F_Pancreas&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 4,
+      "NORMAL": 5
+    },
+    "vertices": 1773,
+    "triangles": 3456,
+    "positionSHA256": "99056c43ceae8fb913de0a2339199e749b94dceec59a78493d00f2b43ca85d63",
+    "normalSHA256": "0bf9fa0344fc9250a16e01c05c8bf4cf96cca9dd19d47f09ba293359cdb59fec",
+    "indexSHA256": "0468023155df7cbc9e52fe4aa8a793c07b4e1f76c284d95288bbc4d1ef1d42b5",
+    "retained": true
+  },
+  {
+    "id": "pc-female-3",
+    "sourceFile": "VH_F_Pancreas.glb",
+    "sourceNode": 3,
+    "sourceMesh": 2,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "VH_F_uncinate_process",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFPancreas",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "uncinate process of pancreas",
+      "ontologyid": "UBERON:0010373",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0010373",
+      "glb_file_of_single_organs": "VH_F_Pancreas&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 7,
+      "NORMAL": 8
+    },
+    "vertices": 469,
+    "triangles": 878,
+    "positionSHA256": "156fe4d87dafc619e530ffcdc6d30936aef6b769f2f17301aa7410afcf4cfc6a",
+    "normalSHA256": "28723013a93e617435d5b0f50307601266c5ff3b6243d43152891d3054eec958",
+    "indexSHA256": "aedd0434918142a6519f0722ac021201f01863295d627fb7bc425fb17134ca63",
+    "retained": true
+  },
+  {
+    "id": "pc-female-4",
+    "sourceFile": "VH_F_Pancreas.glb",
+    "sourceNode": 4,
+    "sourceMesh": 3,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "VH_F_head_of_pancreas",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFPancreas",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "head of pancreas",
+      "ontologyid": "UBERON:0001069",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001069",
+      "glb_file_of_single_organs": "VH_F_Pancreas&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 10,
+      "NORMAL": 11
+    },
+    "vertices": 1750,
+    "triangles": 3384,
+    "positionSHA256": "ee7a2227cee56e4706703abeb6f26dc51b0011687d585984a4a0d604e61836e7",
+    "normalSHA256": "5c6958cf4ef4513f51ade0b7121978c542597cc90996805cbdc41f06f876e1bb",
+    "indexSHA256": "1c9dafddb2d7a3c5d9206893395b38914cd82dfbd1f5cabfb62415b24c4d5da9",
+    "retained": true
+  },
+  {
+    "id": "pc-female-5",
+    "sourceFile": "VH_F_Pancreas.glb",
+    "sourceNode": 5,
+    "sourceMesh": 4,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "VH_F_neck_of_pancreas",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFPancreas",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "Neck of pancreas",
+      "ontologyid": "FMA:14517",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_14517",
+      "glb_file_of_single_organs": "VH_F_Pancreas&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 13,
+      "NORMAL": 14
+    },
+    "vertices": 594,
+    "triangles": 1094,
+    "positionSHA256": "9b8ca28f9fdbeab7e8cfa47bd01f541ef1dbf3c97084d8bd2e177e1908f92cad",
+    "normalSHA256": "ded8834c08f071c5464a5850dd6b67c003ec207f51bbad166362e5cb57cfd44b",
+    "indexSHA256": "6abb217ddbea624daf4889aa4710ad683f180d033310fe92f549fc760a2b1e8f",
+    "retained": true
+  },
+  {
+    "id": "pc-male-1",
+    "sourceFile": "VH_M_Pancreas.glb",
+    "sourceNode": 1,
+    "sourceMesh": 0,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "VH_M_body_of_pancreas",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMPancreas",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "body of pancreas",
+      "ontologyid": "UBERON:0001150",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001150",
+      "glb_file_of_single_organs": "VH_M_Pancreas&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 1,
+      "NORMAL": 2
+    },
+    "vertices": 2870,
+    "triangles": 5632,
+    "positionSHA256": "abffd033bd63bed3fb72d681c016309f7472d95c248c5dee332f5f311e9cf0c3",
+    "normalSHA256": "f4c87321df32b63db87e754056a3b86fc16ea4fa6e3b71234eef48c1403f6b42",
+    "indexSHA256": "3b7490c25867973f74ef651e919e72d951b002fbe3c7199ae1a1626a2dd61898",
+    "retained": true
+  },
+  {
+    "id": "pc-male-2",
+    "sourceFile": "VH_M_Pancreas.glb",
+    "sourceNode": 2,
+    "sourceMesh": 1,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "VH_M_tail_of_pancreas",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMPancreas",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "tail of pancreas",
+      "ontologyid": "UBERON:0001151",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001151",
+      "glb_file_of_single_organs": "VH_M_Pancreas&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 4,
+      "NORMAL": 5
+    },
+    "vertices": 1066,
+    "triangles": 2078,
+    "positionSHA256": "62847e26846a3533d7de24da82a242ac10bd8a7736e92af7b5e95b3e6405aaa1",
+    "normalSHA256": "bfa0fa0622002a24eee87a6aedd8dceaa8106eaf06c57025a194059a5b16fb2d",
+    "indexSHA256": "ca06f194ef9001fa0180fcb5f43ca96faefc2fbd2ac95813d0ddf3051cfe74ed",
+    "retained": true
+  },
+  {
+    "id": "pc-male-3",
+    "sourceFile": "VH_M_Pancreas.glb",
+    "sourceNode": 3,
+    "sourceMesh": 2,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "VH_M_head_of_pancreas",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMPancreas",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "head of pancreas",
+      "ontologyid": "UBERON:0001069",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001069",
+      "glb_file_of_single_organs": "VH_M_Pancreas&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 7,
+      "NORMAL": 8
+    },
+    "vertices": 2010,
+    "triangles": 3912,
+    "positionSHA256": "aaba8b23a54d277fbced55b85e6641aff3c4820228e04e55c869df14cf4e88d2",
+    "normalSHA256": "9cd9a1c661806b9ae6dccd3cab9af2a7b7b006d7ef1a2735d4906947592373bc",
+    "indexSHA256": "a8ce99841dd29b2e5e2e1055edf3710e3c83f3285191a4ee02abce604525c0c0",
+    "retained": true
+  },
+  {
+    "id": "pc-male-4",
+    "sourceFile": "VH_M_Pancreas.glb",
+    "sourceNode": 4,
+    "sourceMesh": 3,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "VH_M_neck_of_pancreas",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMPancreas",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "Neck of pancreas",
+      "ontologyid": "FMA:14517",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_14517",
+      "glb_file_of_single_organs": "VH_M_Pancreas&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 10,
+      "NORMAL": 11
+    },
+    "vertices": 729,
+    "triangles": 1346,
+    "positionSHA256": "fce2c17460b7c80dc229e37cc67b16167557ec655ea38d2d28b89ee5a0a0b90a",
+    "normalSHA256": "f601897bf1d1d1072f6a25ffdea53355890409b343471eab0992f58d66670ecb",
+    "indexSHA256": "7395d191216efe14d6cca1b5cc0e018faa906bdc6f8af0c909192a5fcdbe1461",
+    "retained": true
+  },
+  {
+    "id": "pc-male-5",
+    "sourceFile": "VH_M_Pancreas.glb",
+    "sourceNode": 5,
+    "sourceMesh": 4,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "VH_M_uncinate_process_of_the_pancreas",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMPancreas",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "uncinate process of pancreas",
+      "ontologyid": "UBERON:0010373",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0010373",
+      "glb_file_of_single_organs": "VH_M_Pancreas&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 13,
+      "NORMAL": 14
+    },
+    "vertices": 630,
+    "triangles": 1202,
+    "positionSHA256": "fadf33bc4c8cb8a451e2c97d3063c98de7c6e7f1982567eb7481c635861b15c0",
+    "normalSHA256": "e29239729c8a19bdecc6bb356ca4f6c433499a87acd4f6ef89d37ddbada7237f",
+    "indexSHA256": "3fd364e7491db174aff42af4ab3f38dedcb278509ac28722772cb2be10e9c36e",
+    "retained": true
+  }
+]

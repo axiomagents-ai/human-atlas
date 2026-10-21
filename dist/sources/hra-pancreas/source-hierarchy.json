@@ -1,0 +1,156 @@
+{
+  "female": [
+    {
+      "children": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "name": "VH_F_pancreas"
+    },
+    {
+      "mesh": 0,
+      "name": "VH_F_tail_of_pancreas",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFPancreas",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "tail of pancreas",
+        "ontologyid": "UBERON:0001151",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001151",
+        "glb_file_of_single_organs": "VH_F_Pancreas&lf;"
+      }
+    },
+    {
+      "mesh": 1,
+      "name": "VH_F_body_of_pancreas",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFPancreas",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "body of pancreas",
+        "ontologyid": "UBERON:0001150",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001150",
+        "glb_file_of_single_organs": "VH_F_Pancreas&lf;"
+      }
+    },
+    {
+      "mesh": 2,
+      "name": "VH_F_uncinate_process",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFPancreas",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "uncinate process of pancreas",
+        "ontologyid": "UBERON:0010373",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0010373",
+        "glb_file_of_single_organs": "VH_F_Pancreas&lf;"
+      }
+    },
+    {
+      "mesh": 3,
+      "name": "VH_F_head_of_pancreas",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFPancreas",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "head of pancreas",
+        "ontologyid": "UBERON:0001069",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001069",
+        "glb_file_of_single_organs": "VH_F_Pancreas&lf;"
+      }
+    },
+    {
+      "mesh": 4,
+      "name": "VH_F_neck_of_pancreas",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFPancreas",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "Neck of pancreas",
+        "ontologyid": "FMA:14517",
+        "representation_of": "http://purl.obolibrary.org/obo/FMA_14517",
+        "glb_file_of_single_organs": "VH_F_Pancreas&lf;"
+      }
+    }
+  ],
+  "male": [
+    {
+      "children": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "name": "VH_M_pancreas"
+    },
+    {
+      "mesh": 0,
+      "name": "VH_M_body_of_pancreas",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMPancreas",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "body of pancreas",
+        "ontologyid": "UBERON:0001150",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001150",
+        "glb_file_of_single_organs": "VH_M_Pancreas&lf;"
+      }
+    },
+    {
+      "mesh": 1,
+      "name": "VH_M_tail_of_pancreas",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMPancreas",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "tail of pancreas",
+        "ontologyid": "UBERON:0001151",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001151",
+        "glb_file_of_single_organs": "VH_M_Pancreas&lf;"
+      }
+    },
+    {
+      "mesh": 2,
+      "name": "VH_M_head_of_pancreas",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMPancreas",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "head of pancreas",
+        "ontologyid": "UBERON:0001069",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001069",
+        "glb_file_of_single_organs": "VH_M_Pancreas&lf;"
+      }
+    },
+    {
+      "mesh": 3,
+      "name": "VH_M_neck_of_pancreas",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMPancreas",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "Neck of pancreas",
+        "ontologyid": "FMA:14517",
+        "representation_of": "http://purl.obolibrary.org/obo/FMA_14517",
+        "glb_file_of_single_organs": "VH_M_Pancreas&lf;"
+      }
+    },
+    {
+      "mesh": 4,
+      "name": "VH_M_uncinate_process_of_the_pancreas",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMPancreas",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "uncinate process of pancreas",
+        "ontologyid": "UBERON:0010373",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0010373",
+        "glb_file_of_single_organs": "VH_M_Pancreas&lf;"
+      }
+    }
+  ]
+}

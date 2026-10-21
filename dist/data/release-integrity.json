@@ -1,11 +1,11 @@
 {
-  "release": "0.16.0",
+  "release": "0.17.0",
   "asOf": "2026-10-21",
   "files": [
     {
       "file": "app.js",
-      "bytes": 56492,
-      "sha256": "f7b36ccf73c58a914c65ad875c3cbf9e118f6ab5fbfbb4890ef547cb82da6245"
+      "bytes": 57319,
+      "sha256": "e4e850c0277dbc54928b75fb1f7554089f23538d85f1523d3b97a1e080c7e2a7"
     },
     {
       "file": "assets/bone-tissue/genthial-2017-figure8.jpg",
@@ -53,6 +53,11 @@
       "sha256": "b291f039540b44625e110d2352980c3cf2c5f5c460f79b8691c0f36e31577567"
     },
     {
+      "file": "assets/female-pancreas.glb",
+      "bytes": 285112,
+      "sha256": "d373f792f17a997ad7c60bcb85cfe785a42efc6aee3b75cf7f900bbaf79880f5"
+    },
+    {
       "file": "assets/female-skeleton.glb",
       "bytes": 3923688,
       "sha256": "e3fbf536b3869ec464b4a8f47c839b2c62b109ea3149779d8629e46ebfabcd9a"
@@ -86,6 +91,11 @@
       "file": "assets/male-lungs.glb",
       "bytes": 7041288,
       "sha256": "efd3d823ad3689fcff9380e81e4e8dd6df44a2d81cc05878a6a5fec95ba11761"
+    },
+    {
+      "file": "assets/male-pancreas.glb",
+      "bytes": 350092,
+      "sha256": "a58cc20f203e07dd707743b1f35738dddd9b3bfe09ca89ff94e23765b4011cdb"
     },
     {
       "file": "assets/male-shoulder.glb",
@@ -214,8 +224,8 @@
     },
     {
       "file": "data/assets.json",
-      "bytes": 9616,
-      "sha256": "85171d96b40bf1d608fd7546f1c91efd71c36c36b5b8bcac314383d60904e5b0"
+      "bytes": 10534,
+      "sha256": "1d5a2fb76dc8a0c0dbdc66b9244a0c6d148de0108a50396d813302cd94dc21c4"
     },
     {
       "file": "data/bone-tissue-assets.json",
@@ -225,7 +235,7 @@
     {
       "file": "data/bone-tissue-check.json",
       "bytes": 831,
-      "sha256": "d2ce2a6d43a5c310902d34678a3dc5a401c156a62435cb5d13ac07d2560c33f5"
+      "sha256": "b23ef2b5fc43eafbdca7bf6b15653a36ff16ab9d85b0d7b2f3df6f72a44785a4"
     },
     {
       "file": "data/bone-tissue-evidence.json",
@@ -235,7 +245,7 @@
     {
       "file": "data/coverage-evidence.json",
       "bytes": 7142,
-      "sha256": "5c52bfc07256fa2b8c9ff140df3cd04b6ba528a4872e1e1045650af012833850"
+      "sha256": "d69520a1135d7b230ab2cb8cd818bfde23b9f7e87ce309c989c7364e1ec9931c"
     },
     {
       "file": "data/eye.json",
@@ -309,13 +319,13 @@
     },
     {
       "file": "data/learning-review-check.json",
-      "bytes": 527,
-      "sha256": "a4aa792d94162a26d92f9aeec7edc463f5015a51e82f2b7a432d4be505a2c68e"
+      "bytes": 528,
+      "sha256": "7cb6093a1abcff146253f1284563591a786cbacf726c90a5cdbd260bd3ae5080"
     },
     {
       "file": "data/learning.json",
-      "bytes": 48438,
-      "sha256": "98868012d0a4b7acd04c54b9389012d2fc3cbbe3d6a3576f79d3ae1c98523496"
+      "bytes": 56522,
+      "sha256": "78bbea1287e2909adc4e2340896e3a2131bde5baff9a63e8860ea0be391c233a"
     },
     {
       "file": "data/limb-check.json",
@@ -458,6 +468,36 @@
       "sha256": "ab8dec85f230b3ea02b684062f5b1876a0136ec8ae212a6dc1d54d663ddb90af"
     },
     {
+      "file": "data/pancreas-browser-check.json",
+      "bytes": 1206,
+      "sha256": "9cc472bd796e26bd443dff8b080dfcfa7bf8fa9e876d8c25ad4716a09f2e253f"
+    },
+    {
+      "file": "data/pancreas-check.json",
+      "bytes": 741,
+      "sha256": "6113c14d447d8a90d56fb783b664e9c3a89d24461818a6269ce453fd57008814"
+    },
+    {
+      "file": "data/pancreas-evidence.json",
+      "bytes": 5520,
+      "sha256": "7975f421f305d73c8a73f49a5886ccd7db9d1de90efbdb6ce005d3a5193fb69a"
+    },
+    {
+      "file": "data/pancreas-source-check.json",
+      "bytes": 999,
+      "sha256": "9a78309d8b1af63d181e0c641573ab7368591cccdd558808f712979682fa23ca"
+    },
+    {
+      "file": "data/pancreas-sources.json",
+      "bytes": 3796,
+      "sha256": "c614d110906bddbfbe43c0dfda6eccfe55ce812f9d14dbad5ba3d34415fdab43"
+    },
+    {
+      "file": "data/pancreas.json",
+      "bytes": 22609,
+      "sha256": "f71c8543050b788789f50537b0ea4b17535d57e34959c63314719f250498d0ea"
+    },
+    {
       "file": "data/pathway-assets.json",
       "bytes": 4157,
       "sha256": "50a73b5982c199da85d48c4fe638161a2b9be076f0f1572a1229854879f1a8a0"
@@ -469,8 +509,8 @@
     },
     {
       "file": "data/phase-status.json",
-      "bytes": 18798,
-      "sha256": "7648a5002b03a0447b95fe17e5ec877f3282fb0643a553efa03220c36a26d219"
+      "bytes": 19312,
+      "sha256": "c140d344090602d0a49d9a01daee95d131ec1d582ba84dc97f9e05b87075cafb"
     },
     {
       "file": "data/proteasome-evidence.json",
@@ -484,13 +524,13 @@
     },
     {
       "file": "data/review-register.json",
-      "bytes": 49217,
-      "sha256": "d964aaace2806b62938cc2ccd876cd094319c868de1be93a9fe6c4c02cc1bea8"
+      "bytes": 51280,
+      "sha256": "81fa3bf0a50cc58fa9697afaaf76961ef80c0ae320961703a2c29cda45371af7"
     },
     {
       "file": "data/review-targets.json",
-      "bytes": 223030,
-      "sha256": "440cb6fb8d71a1d2c30510a1cae36b6be4b5d2a2a84a893dd629dc7d474b8045"
+      "bytes": 228446,
+      "sha256": "8f670084a18d29af3b629d81efed84cb4ebd2a808e850fc4ddb35590d61d6ac6"
     },
     {
       "file": "data/shoulder-check.json",
@@ -519,8 +559,8 @@
     },
     {
       "file": "data/sources.json",
-      "bytes": 45397,
-      "sha256": "5d89e5a61f61a77518090f7d9a88d12373670e77606930539002096508629f7c"
+      "bytes": 49142,
+      "sha256": "b588ede58379c30bd4ca7eb151003c7f9d2de65afc2ede3820a9e55e0652072f"
     },
     {
       "file": "data/structures.json",
@@ -635,7 +675,7 @@
     {
       "file": "heart.html",
       "bytes": 8789,
-      "sha256": "fbd3b76672c76fd9e052bf01c53ce84b3dac35827e8de650ea9b4f3551e66284"
+      "sha256": "ae21456f05858c2679966d987c38fa2f51c650ad29fabe6d78210a57714d0d48"
     },
     {
       "file": "heart.js",
@@ -649,8 +689,8 @@
     },
     {
       "file": "index.html",
-      "bytes": 12149,
-      "sha256": "3f3a1fdd3035f7aff5715b21c0891cd7d3bdf62d9d9780b7b8148a2c584c0747"
+      "bytes": 12300,
+      "sha256": "6a677ad87ece06960970edcb73c65ee33ad341d88bebf0d8771cce70f76445bf"
     },
     {
       "file": "joints-state.js",
@@ -690,7 +730,7 @@
     {
       "file": "learn.html",
       "bytes": 2624,
-      "sha256": "c6979e404783f32a9ad332cfa2f2aeb04210fc05465ec77b57f5b50b62351345"
+      "sha256": "92d3811e6180157c2dd75eaf6a531c97875761eb55ca97a8765aeffb7fa6cd39"
     },
     {
       "file": "learning-state.js",
@@ -755,7 +795,7 @@
     {
       "file": "liver.html",
       "bytes": 8717,
-      "sha256": "e1ae298ebde3a47fa3e4c2fa7d008b6e03773433dd81f5b1be47a03e9a1d5ca5"
+      "sha256": "81f9d27708e2269c4c99cc3a7407edae4677e0c3f1c616cd0a0e6ee75d7cd3f5"
     },
     {
       "file": "liver.js",
@@ -795,7 +835,7 @@
     {
       "file": "lungs.html",
       "bytes": 8916,
-      "sha256": "8e2991d1aff7cbb930e8c51958deba60fef9a5ad0f929f314b40fd65ffa82917"
+      "sha256": "731d309b52d2117e80c26094d77cd23976545e07c3098c6e68faf9b4bd170eaa"
     },
     {
       "file": "lungs.js",
@@ -848,6 +888,41 @@
       "sha256": "f8523db94f63cb8a5801ea44f80eb791828e09b3b89304923bfcb2d3fff7f065"
     },
     {
+      "file": "pancreas-content.js",
+      "bytes": 7279,
+      "sha256": "7652eda493fe3ceb8b5412810b34cc84bdd5cf2ef5c013cd2ce8129acdf0e12d"
+    },
+    {
+      "file": "pancreas-map.js",
+      "bytes": 4217,
+      "sha256": "bb282192a37aedc5b8818381e19e5aa8dd4168c2876ed3d6b8b0930f3eb358a8"
+    },
+    {
+      "file": "pancreas-state.js",
+      "bytes": 3457,
+      "sha256": "24c3704f5fc571065d422ba7f4973d4c5f115f367b576b039d42f9c47fb882e1"
+    },
+    {
+      "file": "pancreas-viewer.js",
+      "bytes": 2129,
+      "sha256": "a7832104159be95354c97211dc9255c056be267b49906a06cace64ae6562adbb"
+    },
+    {
+      "file": "pancreas.css",
+      "bytes": 1769,
+      "sha256": "64c45aa88a180bdebc3c59f37c5acbc152e8cc80a171e8ebf5a5269d485b3504"
+    },
+    {
+      "file": "pancreas.html",
+      "bytes": 8100,
+      "sha256": "cfe0b1ee5b6922c74e12a8f60f66271a2af89530c671614066e1e537051a59c4"
+    },
+    {
+      "file": "pancreas.js",
+      "bytes": 16977,
+      "sha256": "31deeb3d66fb238025f36e890549ebf0c2e48fee4ea9ecea9a529e482e0068e6"
+    },
+    {
       "file": "pathway-data.js",
       "bytes": 5751,
       "sha256": "0d8ffeaa85fccd43987e99905d021ba32ecb812ff7ec35e04311293b494ae212"
@@ -890,7 +965,7 @@
     {
       "file": "review.html",
       "bytes": 4640,
-      "sha256": "4102d7284fa300433dd7ba243cdabada4f66d4ae5167d24c51887b2d7b67e6b3"
+      "sha256": "2476d02c7579f872ffa9218a19e2a7c154fd064d0533448497e5a97c207336c8"
     },
     {
       "file": "review.js",
@@ -1581,6 +1656,71 @@
       "file": "sources/hra-lungs/VH_M_Lung.glb",
       "bytes": 6355840,
       "sha256": "e64351b72b0bc5289a4dc32ba2b402b9c974f9ec0b1972bf06b436864f917913"
+    },
+    {
+      "file": "sources/hra-pancreas/audit-summary.md",
+      "bytes": 5707,
+      "sha256": "ccdf3f7214e8c04124be4b58beccfdb83c9b9cfc76df0598c6c66b07384b416f"
+    },
+    {
+      "file": "sources/hra-pancreas/audit.json",
+      "bytes": 32235,
+      "sha256": "38ee12f56a6d198531fb41cdee673109973cafa6e0660a435b9ebeb69a04a827"
+    },
+    {
+      "file": "sources/hra-pancreas/baseline-0.16-assets.json",
+      "bytes": 10497,
+      "sha256": "c9dace05068ed43ef5972a6920f86da61fc01f045bc104ed302b7d1c975f2da7"
+    },
+    {
+      "file": "sources/hra-pancreas/concept-source-audit.md",
+      "bytes": 3323,
+      "sha256": "691840e501027bec553bf94eadab0ca035730c32c58582d4ab4e2172258cdd23"
+    },
+    {
+      "file": "sources/hra-pancreas/concept-sources.json",
+      "bytes": 3032,
+      "sha256": "e14f3c6d6fa9807f31e47189515ec1b63cf33e2f8092db830ad3a5e98d0cef88"
+    },
+    {
+      "file": "sources/hra-pancreas/CREDIT.md",
+      "bytes": 778,
+      "sha256": "1368b79ac77e7a4d217aea4cee8c87613ce9773986996a48a87f3392b6e571ed"
+    },
+    {
+      "file": "sources/hra-pancreas/ontology-check.json",
+      "bytes": 2444,
+      "sha256": "aba71be15ecf13ce5b38ac35b3e289c5159bc2be87a35dcb7526f7d3fde1b596"
+    },
+    {
+      "file": "sources/hra-pancreas/pancreas-female.md",
+      "bytes": 1776,
+      "sha256": "b6adde0ce3677384964589b3ef0c522557b30a17f7289eccce2e22de55ce3d9c"
+    },
+    {
+      "file": "sources/hra-pancreas/pancreas-male.md",
+      "bytes": 1766,
+      "sha256": "00a8c348415bf1edb07792889ba965ce4737f96b6ebde9cb5c65b9c8bfb03ca1"
+    },
+    {
+      "file": "sources/hra-pancreas/source-hierarchy.json",
+      "bytes": 4719,
+      "sha256": "39800115f51b9a1ca3121000f1718a997df50ba3fffbcbf880c9d4987c0cd7d4"
+    },
+    {
+      "file": "sources/hra-pancreas/source-primitives.json",
+      "bytes": 9866,
+      "sha256": "a33ce4b707a306557ba7c16094787552f2d802156896872e06f711ebecfa9ebf"
+    },
+    {
+      "file": "sources/hra-pancreas/VH_F_Pancreas.glb",
+      "bytes": 216380,
+      "sha256": "7aed6a1c35d5bd8514a8b6c77a8b57f02ffd61ba555e83405d037b8ee4e3d2f3"
+    },
+    {
+      "file": "sources/hra-pancreas/VH_M_Pancreas.glb",
+      "bytes": 265276,
+      "sha256": "ff05d94c539ec8f6ea4620d2a0128ce9911a2c3674330c8eafdb0c96b9999ea3"
     },
     {
       "file": "sources/hra-urinary/baseline-0.12-assets.json",

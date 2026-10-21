@@ -904,5 +904,71 @@
     "section": "2018-10-22",
     "use": "Optional research context link only. No figure, dataset, inferred cell proportion, microscopy or organ registration used.",
     "accessed": "2026-10-21"
+  },
+  {
+    "id": "hra-pancreas-female",
+    "title": "HRA · Female pancreas v1.1",
+    "url": "https://doi.org/10.48539/HBM338.VKSF.574",
+    "section": "6 May 2022 · pinned v1.3 release container",
+    "use": "Source geometry and exact metadata, CC BY 4.0. Upstream review is separate from Human Atlas approval.",
+    "license": "CC BY 4.0",
+    "accessed": "2026-10-21"
+  },
+  {
+    "id": "hra-pancreas-male",
+    "title": "HRA · Male pancreas v1.1",
+    "url": "https://doi.org/10.48539/HBM992.BMVW.775",
+    "section": "6 May 2022 · pinned v1.3 release container",
+    "use": "Source geometry and exact metadata, CC BY 4.0. Upstream review is separate from Human Atlas approval.",
+    "license": "CC BY 4.0",
+    "accessed": "2026-10-21"
+  },
+  {
+    "id": "columbia-pancreas",
+    "title": "Columbia University · Exocrine and Endocrine Pancreas",
+    "url": "https://histologylab.ctl.columbia.edu/lab17/exocrine-and-endocrine-pancreas/",
+    "section": "Acini, centroacinar cells and duct system",
+    "use": "Original short explanations of acinar/duct relationships; no slide, figure or prose copied. Do not generalize every digestive enzyme as inactive.",
+    "accessed": "2026-10-21"
+  },
+  {
+    "id": "duke-pancreas",
+    "title": "Duke University · GI Glands histology",
+    "url": "https://histology.oit.duke.edu/DPT/GIglands/GIglands.html",
+    "section": "III. Pancreas · acinus lumen, centroacinar/intercalated ducts and bicarbonate; updated 16 January 2012",
+    "use": "Original explanation of acinar versus ductal roles, duct epithelial boundary and lumen. No specimen or third-party textbook images copied.",
+    "accessed": "2026-10-21"
+  },
+  {
+    "id": "columbia-islets",
+    "title": "Columbia University · Endocrine Pancreas / Islets of Langerhans",
+    "url": "https://histologylab.ctl.columbia.edu/lab13/endocrine-pancreas-islets-of-langerhans/",
+    "section": "Endocrine cell groups, capillary plexus, alpha/glucagon and beta/insulin",
+    "use": "Original cell-role and capillary context; no measured positions, percentages, fixed core/mantle layout or microscopy identification claimed. No media/prose copied.",
+    "accessed": "2026-10-21"
+  },
+  {
+    "id": "niddk-pancreas-functions",
+    "title": "NIDDK · Definition & Facts for Exocrine Pancreatic Insufficiency",
+    "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/exocrine-pancreatic-insufficiency/definition-facts",
+    "section": "Normal exocrine/endocrine distinction and digestive juice route, before disease discussion",
+    "use": "Only normal-anatomy facts about enzymes reaching small intestine and hormones; no clinical advice or disease statistics used. No artwork/prose copied.",
+    "accessed": "2026-10-21"
+  },
+  {
+    "id": "niddk-pancreatic-hormones",
+    "title": "NIDDK · Story of discovery: pancreatic hormone research",
+    "url": "https://www.niddk.nih.gov/news/archive/2021/story-discovery-medications-diabetes-obesity-emerged-research-pancreatic-hormone",
+    "section": "2021 · normal beta/insulin and alpha/glucagon roles",
+    "use": "Concise original explanation of normal hormone signals only, without treatment, dosing, glucose thresholds or a dynamic regulation model. No prose/media copied.",
+    "accessed": "2026-10-21"
+  },
+  {
+    "id": "leeds-pancreas",
+    "title": "University of Leeds · Pancreas histology",
+    "url": "https://histology.leeds.ac.uk/home/digestive/pancreas/",
+    "section": "Exocrine juice to duodenum; endocrine hormone release to capillaries",
+    "use": "Limited corroboration of the two secretory destinations. Do not use its CCK-as-enzyme wording, capsule claim, cell numbers or vessel counts. No figures/slides/prose copied.",
+    "accessed": "2026-10-21"
   }
 ]

@@ -8,7 +8,7 @@ audience, or claim medical approval. Explain material choices and uncertainty.
 ## Resume from durable source
 
 This repository is the authoritative checkpoint. The Site is
-`appgprj_6ad6f22ed1848191a7fa4d669f5bd1d1`, currently at research edition 0.16.0.
+`appgprj_6ad6f22ed1848191a7fa4d669f5bd1d1`, currently at research edition 0.17.0.
 Use Sites `get_site` and a fresh write credential, then the supported Sites
 source helper before editing. Never rely on scratch paths from a prior run.
 Read README, CHANGELOG, the phase documents, `dist/data/phase-status.json` and
@@ -27,7 +27,26 @@ another session owns uncommitted changes, do not overwrite them: leave that run
 undisturbed and report deferred work. Never force-push to resolve concurrent
 changes. Re-read newer checkpoints and reconcile through the supported helper.
 
-## Current liver checkpoint (0.16.0)
+## Current pancreas checkpoint (0.17.0)
+
+Read docs/phase-5-pancreas.md. Ten source regions preserve all original positions,
+normals and ordered triangles. All 21 previous GLBs remain unchanged. All source
+meshes are open patches; male head has 12 source-index edges with incidence above
+two. Never close, repair or infer a measured volume. Five ontology identities
+support unique reference counterparts. No microscopic or ductal geometry exists.
+
+The original 12-target map distinguishes digestive secretion through ducts to
+intestinal lumen from hormones entering capillary blood. No fixed human islet
+layout, cell proportions, islet capsule, secretion rates or source registration.
+Eight tours/39 steps, 28 draft questions and 1038 correction contexts remain draft.
+Chrome DOM/SVG/fallback checks passed; WebGL could not start. No expert, device,
+accessibility or phase acceptance is inferred. All 27 gates remain open.
+
+Next runnable: a bounded small-intestine/digestive-tract source audit, preserving
+actual sex coverage, identities, frames and topology. Keep nutrient-absorption
+concepts separate; infer no joined ducts/vessels, motility or microscopic tissue.
+
+## Previous liver checkpoint (0.16.0)
 
 Read docs/phase-5-liver.md. The source was restored from published 0.15 after
 workspace maintenance, with clean head 60573f5 before edits. liver.html keeps

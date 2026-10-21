@@ -1,0 +1,33 @@
+{
+  "release": "0.17.0",
+  "date": "2026-10-21",
+  "environment": "Supported Chrome managed local preview",
+  "browserTested": true,
+  "scope": "DOM, SVG, controls and WebGL fallback only",
+  "webglAvailable": false,
+  "browser3DTested": false,
+  "browserAcceptance": false,
+  "medicalApproval": false,
+  "deviceAccepted": false,
+  "checks": {
+    "regionalNavigationEntries": 15,
+    "sourceSelectionsPerReference": 5,
+    "referenceCounterpart": "female tail pc-female-1 to male tail pc-male-2, UBERON:0001151",
+    "hideRestore": true,
+    "svgPointerTargets": 12,
+    "keyboardListEndArrowUp": true,
+    "svgEnterSelection": true,
+    "detailText": true,
+    "savedViewAfterReload": true,
+    "clipboardCanonicalURL": true,
+    "guidedPancreasSteps": 5,
+    "correctionContext": "pancreas / pc-s-duct-cell",
+    "correctionSubmitted": false
+  },
+  "screenshot": "docs/qa/pancreas-concept-browser.jpg",
+  "screenshotSHA256": "c709291c0a128b956d381c3baf28abcb98df96a3915164d9c9cc31366250222b",
+  "limitations": [
+    "THREE.WebGLRenderer could not create a context; no actual 3D rendering acceptance.",
+    "Mac, iPad, Safari, accessibility, learner and independent scientific review remain open."
+  ]
+}

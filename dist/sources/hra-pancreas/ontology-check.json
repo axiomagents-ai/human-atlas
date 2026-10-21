@@ -1,0 +1,67 @@
+[
+  {
+    "curie": "UBERON:0001151",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0001151",
+    "sha256": "af65171d3ff9b242b39e7d43cfeb5d0e8a55ffa5126756aa7594743c1d5f356a",
+    "canonicalLookupIRI": "http://purl.obolibrary.org/obo/UBERON_0001151",
+    "terms": [
+      {
+        "label": "tail of pancreas",
+        "iri": "http://purl.obolibrary.org/obo/UBERON_0001151",
+        "isObsolete": false
+      }
+    ]
+  },
+  {
+    "curie": "UBERON:0001150",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0001150",
+    "sha256": "34465d59b2ce8c80646ce238f206a2896799fcfee5651041007a1a1794fa844f",
+    "canonicalLookupIRI": "http://purl.obolibrary.org/obo/UBERON_0001150",
+    "terms": [
+      {
+        "label": "body of pancreas",
+        "iri": "http://purl.obolibrary.org/obo/UBERON_0001150",
+        "isObsolete": false
+      }
+    ]
+  },
+  {
+    "curie": "UBERON:0010373",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0010373",
+    "sha256": "ff2267b0e4b57f037f0518da4d4566d95b2a5f2b25ad6c0b3ef1f440bf4d4a82",
+    "canonicalLookupIRI": "http://purl.obolibrary.org/obo/UBERON_0010373",
+    "terms": [
+      {
+        "label": "uncinate process of pancreas",
+        "iri": "http://purl.obolibrary.org/obo/UBERON_0010373",
+        "isObsolete": false
+      }
+    ]
+  },
+  {
+    "curie": "UBERON:0001069",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0001069",
+    "sha256": "9c76b385fcf16463a14ea49cd9081bc17b132d2f4f094f04aa499446e1e99a63",
+    "canonicalLookupIRI": "http://purl.obolibrary.org/obo/UBERON_0001069",
+    "terms": [
+      {
+        "label": "head of pancreas",
+        "iri": "http://purl.obolibrary.org/obo/UBERON_0001069",
+        "isObsolete": false
+      }
+    ]
+  },
+  {
+    "curie": "FMA:14517",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma14517",
+    "sha256": "8ad99add75bc880452afb4bd737561c0b8b9745ddca7fe1de344d19c8fcac7ab",
+    "canonicalLookupIRI": "http://purl.org/sig/ont/fma/fma14517",
+    "terms": [
+      {
+        "label": "Neck of pancreas",
+        "iri": "http://purl.org/sig/ont/fma/fma14517",
+        "isObsolete": false
+      }
+    ]
+  }
+]

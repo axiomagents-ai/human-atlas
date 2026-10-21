@@ -1,5 +1,12 @@
 # Change log
 
+## 0.17.0 — 21 October 2026
+
+- Added ten preserved pancreatic region surfaces across separate female/male references: 13,246 positions/normals and 25,650 ordered triangles. All 21 earlier GLBs remain unchanged. Open patches and 12 nonmanifold source-index edges in the male head are retained and documented.
+- Added an original 12-target diagram distinguishing digestive secretion via ducts from hormone release to blood, five guided steps and four draft questions. Totals: eight tours, 39 steps, 28 questions and 1038 local correction contexts across 20 modules.
+- Independent source comparison, actual Three.js CPU checks and scoped Chrome DOM/SVG/fallback tests pass. WebGL, devices, accessibility, learner and expert acceptance remain open. G27/A25 added with every gate open and reviewer unassigned.
+- Next runnable milestone: bounded small-intestine/digestive-tract source audit.
+
 ## 0.16.0 — 21 October 2026
 
 - Added separate liver references with all 52 source objects, 79,380 exact positions/normals and 153,672 ordered triangles. Preserved all 19 earlier GLB hashes. Alternate source-surface views and the exact male porta/bare-area overlap guard keep source identity and placement.

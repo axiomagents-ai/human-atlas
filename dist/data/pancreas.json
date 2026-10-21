@@ -1,0 +1,662 @@
+[
+  {
+    "id": "pc-female-1",
+    "name": "Tail of pancreas",
+    "reference": "female",
+    "group": "region",
+    "role": "UBERON:0001151",
+    "summary": "A source-labelled pancreatic region surface, retained in this reference frame. It does not identify microscopic acini, islets, duct lumens or measured functional tissue volumes.",
+    "sourceName": "VH_F_tail_of_pancreas",
+    "sourceLabel": "tail of pancreas",
+    "sourceConcept": "UBERON:0001151",
+    "sourceNode": 1,
+    "sourceMesh": 0,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceFile": "VH_F_Pancreas.glb",
+    "sourceSHA256": "7aed6a1c35d5bd8514a8b6c77a8b57f02ffd61ba555e83405d037b8ee4e3d2f3",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFPancreas",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "tail of pancreas",
+      "ontologyid": "UBERON:0001151",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001151",
+      "glb_file_of_single_organs": "VH_F_Pancreas&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 1,
+      "NORMAL": 2
+    },
+    "identityUncertain": false,
+    "labelNote": "The supplied five-region export is separate from the microscopic teaching diagram. Regional shape does not locate individual cells or secretion pathways.",
+    "sources": [
+      "hra-pancreas-female"
+    ],
+    "synonyms": [
+      "tail of pancreas",
+      "tail of pancreas",
+      "female"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.17.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 1355,
+    "triangles": 2668,
+    "positionSHA256": "723eab8649fd13df8444ef0fa4ac37bf53f418949fcdac1e822851649585c77b",
+    "normalSHA256": "37d5a22660cefc6c2d905ed771c22bad1a6fc78105124fdafb624ec0c318ec39",
+    "indexSHA256": "39709a094fe6258682698d9e85c1f30eb988af656339be2472ebe5e7f9b4c518",
+    "bounds": [
+      [
+        0.061949633061885834,
+        0.2509285807609558,
+        -0.11208522319793701
+      ],
+      [
+        0.11811287701129913,
+        0.28833046555519104,
+        -0.06779340654611588
+      ]
+    ]
+  },
+  {
+    "id": "pc-female-2",
+    "name": "Body of pancreas",
+    "reference": "female",
+    "group": "region",
+    "role": "UBERON:0001150",
+    "summary": "A source-labelled pancreatic region surface, retained in this reference frame. It does not identify microscopic acini, islets, duct lumens or measured functional tissue volumes.",
+    "sourceName": "VH_F_body_of_pancreas",
+    "sourceLabel": "body of pancreas",
+    "sourceConcept": "UBERON:0001150",
+    "sourceNode": 2,
+    "sourceMesh": 1,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceFile": "VH_F_Pancreas.glb",
+    "sourceSHA256": "7aed6a1c35d5bd8514a8b6c77a8b57f02ffd61ba555e83405d037b8ee4e3d2f3",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFPancreas",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "body of pancreas",
+      "ontologyid": "UBERON:0001150",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001150",
+      "glb_file_of_single_organs": "VH_F_Pancreas&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 4,
+      "NORMAL": 5
+    },
+    "identityUncertain": false,
+    "labelNote": "The supplied five-region export is separate from the microscopic teaching diagram. Regional shape does not locate individual cells or secretion pathways.",
+    "sources": [
+      "hra-pancreas-female"
+    ],
+    "synonyms": [
+      "body of pancreas",
+      "body of pancreas",
+      "female"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.17.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 1773,
+    "triangles": 3456,
+    "positionSHA256": "99056c43ceae8fb913de0a2339199e749b94dceec59a78493d00f2b43ca85d63",
+    "normalSHA256": "0bf9fa0344fc9250a16e01c05c8bf4cf96cca9dd19d47f09ba293359cdb59fec",
+    "indexSHA256": "0468023155df7cbc9e52fe4aa8a793c07b4e1f76c284d95288bbc4d1ef1d42b5",
+    "bounds": [
+      [
+        -0.003065732540562749,
+        0.248732790350914,
+        -0.0817689299583435
+      ],
+      [
+        0.07131022959947586,
+        0.29543086886405945,
+        -0.027650872245430946
+      ]
+    ]
+  },
+  {
+    "id": "pc-female-3",
+    "name": "Uncinate process of pancreas",
+    "reference": "female",
+    "group": "region",
+    "role": "UBERON:0010373",
+    "summary": "A source-labelled pancreatic region surface, retained in this reference frame. It does not identify microscopic acini, islets, duct lumens or measured functional tissue volumes.",
+    "sourceName": "VH_F_uncinate_process",
+    "sourceLabel": "uncinate process of pancreas",
+    "sourceConcept": "UBERON:0010373",
+    "sourceNode": 3,
+    "sourceMesh": 2,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceFile": "VH_F_Pancreas.glb",
+    "sourceSHA256": "7aed6a1c35d5bd8514a8b6c77a8b57f02ffd61ba555e83405d037b8ee4e3d2f3",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFPancreas",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "uncinate process of pancreas",
+      "ontologyid": "UBERON:0010373",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0010373",
+      "glb_file_of_single_organs": "VH_F_Pancreas&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 7,
+      "NORMAL": 8
+    },
+    "identityUncertain": false,
+    "labelNote": "The supplied five-region export is separate from the microscopic teaching diagram. Regional shape does not locate individual cells or secretion pathways.",
+    "sources": [
+      "hra-pancreas-female"
+    ],
+    "synonyms": [
+      "uncinate process of pancreas",
+      "uncinate process",
+      "female"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.17.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 469,
+    "triangles": 878,
+    "positionSHA256": "156fe4d87dafc619e530ffcdc6d30936aef6b769f2f17301aa7410afcf4cfc6a",
+    "normalSHA256": "28723013a93e617435d5b0f50307601266c5ff3b6243d43152891d3054eec958",
+    "indexSHA256": "aedd0434918142a6519f0722ac021201f01863295d627fb7bc425fb17134ca63",
+    "bounds": [
+      [
+        -0.03954024612903595,
+        0.2375333309173584,
+        -0.06920623779296875
+      ],
+      [
+        -0.0006526574143208563,
+        0.25748422741889954,
+        -0.04682221636176109
+      ]
+    ]
+  },
+  {
+    "id": "pc-female-4",
+    "name": "Head of pancreas",
+    "reference": "female",
+    "group": "region",
+    "role": "UBERON:0001069",
+    "summary": "A source-labelled pancreatic region surface, retained in this reference frame. It does not identify microscopic acini, islets, duct lumens or measured functional tissue volumes.",
+    "sourceName": "VH_F_head_of_pancreas",
+    "sourceLabel": "head of pancreas",
+    "sourceConcept": "UBERON:0001069",
+    "sourceNode": 4,
+    "sourceMesh": 3,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceFile": "VH_F_Pancreas.glb",
+    "sourceSHA256": "7aed6a1c35d5bd8514a8b6c77a8b57f02ffd61ba555e83405d037b8ee4e3d2f3",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFPancreas",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "head of pancreas",
+      "ontologyid": "UBERON:0001069",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001069",
+      "glb_file_of_single_organs": "VH_F_Pancreas&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 10,
+      "NORMAL": 11
+    },
+    "identityUncertain": false,
+    "labelNote": "The supplied five-region export is separate from the microscopic teaching diagram. Regional shape does not locate individual cells or secretion pathways.",
+    "sources": [
+      "hra-pancreas-female"
+    ],
+    "synonyms": [
+      "head of pancreas",
+      "head of pancreas",
+      "female"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.17.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 1750,
+    "triangles": 3384,
+    "positionSHA256": "ee7a2227cee56e4706703abeb6f26dc51b0011687d585984a4a0d604e61836e7",
+    "normalSHA256": "5c6958cf4ef4513f51ade0b7121978c542597cc90996805cbdc41f06f876e1bb",
+    "indexSHA256": "1c9dafddb2d7a3c5d9206893395b38914cd82dfbd1f5cabfb62415b24c4d5da9",
+    "bounds": [
+      [
+        -0.05398125573992729,
+        0.24758486449718475,
+        -0.07966440171003342
+      ],
+      [
+        -0.0002807079872582108,
+        0.2940695285797119,
+        -0.041414208710193634
+      ]
+    ]
+  },
+  {
+    "id": "pc-female-5",
+    "name": "Neck of pancreas",
+    "reference": "female",
+    "group": "region",
+    "role": "FMA:14517",
+    "summary": "A source-labelled pancreatic region surface, retained in this reference frame. It does not identify microscopic acini, islets, duct lumens or measured functional tissue volumes.",
+    "sourceName": "VH_F_neck_of_pancreas",
+    "sourceLabel": "Neck of pancreas",
+    "sourceConcept": "FMA:14517",
+    "sourceNode": 5,
+    "sourceMesh": 4,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceFile": "VH_F_Pancreas.glb",
+    "sourceSHA256": "7aed6a1c35d5bd8514a8b6c77a8b57f02ffd61ba555e83405d037b8ee4e3d2f3",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFPancreas",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "Neck of pancreas",
+      "ontologyid": "FMA:14517",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_14517",
+      "glb_file_of_single_organs": "VH_F_Pancreas&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 13,
+      "NORMAL": 14
+    },
+    "identityUncertain": false,
+    "labelNote": "The supplied five-region export is separate from the microscopic teaching diagram. Regional shape does not locate individual cells or secretion pathways.",
+    "sources": [
+      "hra-pancreas-female"
+    ],
+    "synonyms": [
+      "Neck of pancreas",
+      "neck of pancreas",
+      "female"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.17.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 594,
+    "triangles": 1094,
+    "positionSHA256": "9b8ca28f9fdbeab7e8cfa47bd01f541ef1dbf3c97084d8bd2e177e1908f92cad",
+    "normalSHA256": "ded8834c08f071c5464a5850dd6b67c003ec207f51bbad166362e5cb57cfd44b",
+    "indexSHA256": "6abb217ddbea624daf4889aa4710ad683f180d033310fe92f549fc760a2b1e8f",
+    "bounds": [
+      [
+        -0.0221972968429327,
+        0.25745123624801636,
+        -0.06554984301328659
+      ],
+      [
+        0.009960530325770378,
+        0.29521605372428894,
+        -0.029996102675795555
+      ]
+    ]
+  },
+  {
+    "id": "pc-male-1",
+    "name": "Body of pancreas",
+    "reference": "male",
+    "group": "region",
+    "role": "UBERON:0001150",
+    "summary": "A source-labelled pancreatic region surface, retained in this reference frame. It does not identify microscopic acini, islets, duct lumens or measured functional tissue volumes.",
+    "sourceName": "VH_M_body_of_pancreas",
+    "sourceLabel": "body of pancreas",
+    "sourceConcept": "UBERON:0001150",
+    "sourceNode": 1,
+    "sourceMesh": 0,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceFile": "VH_M_Pancreas.glb",
+    "sourceSHA256": "ff05d94c539ec8f6ea4620d2a0128ce9911a2c3674330c8eafdb0c96b9999ea3",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMPancreas",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "body of pancreas",
+      "ontologyid": "UBERON:0001150",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001150",
+      "glb_file_of_single_organs": "VH_M_Pancreas&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 1,
+      "NORMAL": 2
+    },
+    "identityUncertain": false,
+    "labelNote": "The supplied five-region export is separate from the microscopic teaching diagram. Regional shape does not locate individual cells or secretion pathways.",
+    "sources": [
+      "hra-pancreas-male"
+    ],
+    "synonyms": [
+      "body of pancreas",
+      "body of pancreas",
+      "male"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.17.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 2870,
+    "triangles": 5632,
+    "positionSHA256": "abffd033bd63bed3fb72d681c016309f7472d95c248c5dee332f5f311e9cf0c3",
+    "normalSHA256": "f4c87321df32b63db87e754056a3b86fc16ea4fa6e3b71234eef48c1403f6b42",
+    "indexSHA256": "3b7490c25867973f74ef651e919e72d951b002fbe3c7199ae1a1626a2dd61898",
+    "bounds": [
+      [
+        -0.005246276967227459,
+        0.3313506245613098,
+        -0.029031962156295776
+      ],
+      [
+        0.06486807018518448,
+        0.3755899667739868,
+        0.04884733259677887
+      ]
+    ]
+  },
+  {
+    "id": "pc-male-2",
+    "name": "Tail of pancreas",
+    "reference": "male",
+    "group": "region",
+    "role": "UBERON:0001151",
+    "summary": "A source-labelled pancreatic region surface, retained in this reference frame. It does not identify microscopic acini, islets, duct lumens or measured functional tissue volumes.",
+    "sourceName": "VH_M_tail_of_pancreas",
+    "sourceLabel": "tail of pancreas",
+    "sourceConcept": "UBERON:0001151",
+    "sourceNode": 2,
+    "sourceMesh": 1,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceFile": "VH_M_Pancreas.glb",
+    "sourceSHA256": "ff05d94c539ec8f6ea4620d2a0128ce9911a2c3674330c8eafdb0c96b9999ea3",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMPancreas",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "tail of pancreas",
+      "ontologyid": "UBERON:0001151",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001151",
+      "glb_file_of_single_organs": "VH_M_Pancreas&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 4,
+      "NORMAL": 5
+    },
+    "identityUncertain": false,
+    "labelNote": "The supplied five-region export is separate from the microscopic teaching diagram. Regional shape does not locate individual cells or secretion pathways.",
+    "sources": [
+      "hra-pancreas-male"
+    ],
+    "synonyms": [
+      "tail of pancreas",
+      "tail of pancreas",
+      "male"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.17.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 1066,
+    "triangles": 2078,
+    "positionSHA256": "62847e26846a3533d7de24da82a242ac10bd8a7736e92af7b5e95b3e6405aaa1",
+    "normalSHA256": "bfa0fa0622002a24eee87a6aedd8dceaa8106eaf06c57025a194059a5b16fb2d",
+    "indexSHA256": "ca06f194ef9001fa0180fcb5f43ca96faefc2fbd2ac95813d0ddf3051cfe74ed",
+    "bounds": [
+      [
+        0.040730562061071396,
+        0.3479767441749573,
+        -0.0326540544629097
+      ],
+      [
+        0.07751616090536118,
+        0.3751310706138611,
+        -0.007216234225779772
+      ]
+    ]
+  },
+  {
+    "id": "pc-male-3",
+    "name": "Head of pancreas",
+    "reference": "male",
+    "group": "region",
+    "role": "UBERON:0001069",
+    "summary": "A source-labelled pancreatic region surface, retained in this reference frame. It does not identify microscopic acini, islets, duct lumens or measured functional tissue volumes.",
+    "sourceName": "VH_M_head_of_pancreas",
+    "sourceLabel": "head of pancreas",
+    "sourceConcept": "UBERON:0001069",
+    "sourceNode": 3,
+    "sourceMesh": 2,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceFile": "VH_M_Pancreas.glb",
+    "sourceSHA256": "ff05d94c539ec8f6ea4620d2a0128ce9911a2c3674330c8eafdb0c96b9999ea3",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMPancreas",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "head of pancreas",
+      "ontologyid": "UBERON:0001069",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001069",
+      "glb_file_of_single_organs": "VH_M_Pancreas&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 7,
+      "NORMAL": 8
+    },
+    "identityUncertain": false,
+    "labelNote": "The supplied five-region export is separate from the microscopic teaching diagram. Regional shape does not locate individual cells or secretion pathways.",
+    "sources": [
+      "hra-pancreas-male"
+    ],
+    "synonyms": [
+      "head of pancreas",
+      "head of pancreas",
+      "male"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.17.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 2010,
+    "triangles": 3912,
+    "positionSHA256": "aaba8b23a54d277fbced55b85e6641aff3c4820228e04e55c869df14cf4e88d2",
+    "normalSHA256": "9cd9a1c661806b9ae6dccd3cab9af2a7b7b006d7ef1a2735d4906947592373bc",
+    "indexSHA256": "a8ce99841dd29b2e5e2e1055edf3710e3c83f3285191a4ee02abce604525c0c0",
+    "bounds": [
+      [
+        -0.03396104648709297,
+        0.3063099682331085,
+        0.00829610787332058
+      ],
+      [
+        0.008532180450856686,
+        0.3497714102268219,
+        0.0492490753531456
+      ]
+    ]
+  },
+  {
+    "id": "pc-male-4",
+    "name": "Neck of pancreas",
+    "reference": "male",
+    "group": "region",
+    "role": "FMA:14517",
+    "summary": "A source-labelled pancreatic region surface, retained in this reference frame. It does not identify microscopic acini, islets, duct lumens or measured functional tissue volumes.",
+    "sourceName": "VH_M_neck_of_pancreas",
+    "sourceLabel": "Neck of pancreas",
+    "sourceConcept": "FMA:14517",
+    "sourceNode": 4,
+    "sourceMesh": 3,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceFile": "VH_M_Pancreas.glb",
+    "sourceSHA256": "ff05d94c539ec8f6ea4620d2a0128ce9911a2c3674330c8eafdb0c96b9999ea3",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMPancreas",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "Neck of pancreas",
+      "ontologyid": "FMA:14517",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_14517",
+      "glb_file_of_single_organs": "VH_M_Pancreas&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 10,
+      "NORMAL": 11
+    },
+    "identityUncertain": false,
+    "labelNote": "The supplied five-region export is separate from the microscopic teaching diagram. Regional shape does not locate individual cells or secretion pathways.",
+    "sources": [
+      "hra-pancreas-male"
+    ],
+    "synonyms": [
+      "Neck of pancreas",
+      "neck of pancreas",
+      "male"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.17.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 729,
+    "triangles": 1346,
+    "positionSHA256": "fce2c17460b7c80dc229e37cc67b16167557ec655ea38d2d28b89ee5a0a0b90a",
+    "normalSHA256": "f601897bf1d1d1072f6a25ffdea53355890409b343471eab0992f58d66670ecb",
+    "indexSHA256": "7395d191216efe14d6cca1b5cc0e018faa906bdc6f8af0c909192a5fcdbe1461",
+    "bounds": [
+      [
+        -0.019278163090348244,
+        0.32515525817871094,
+        0.019940795376896858
+      ],
+      [
+        0.006224288605153561,
+        0.35760611295700073,
+        0.05098636448383331
+      ]
+    ]
+  },
+  {
+    "id": "pc-male-5",
+    "name": "Uncinate process of pancreas",
+    "reference": "male",
+    "group": "region",
+    "role": "UBERON:0010373",
+    "summary": "A source-labelled pancreatic region surface, retained in this reference frame. It does not identify microscopic acini, islets, duct lumens or measured functional tissue volumes.",
+    "sourceName": "VH_M_uncinate_process_of_the_pancreas",
+    "sourceLabel": "uncinate process of pancreas",
+    "sourceConcept": "UBERON:0010373",
+    "sourceNode": 5,
+    "sourceMesh": 4,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceFile": "VH_M_Pancreas.glb",
+    "sourceSHA256": "ff05d94c539ec8f6ea4620d2a0128ce9911a2c3674330c8eafdb0c96b9999ea3",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMPancreas",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "uncinate process of pancreas",
+      "ontologyid": "UBERON:0010373",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0010373",
+      "glb_file_of_single_organs": "VH_M_Pancreas&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 13,
+      "NORMAL": 14
+    },
+    "identityUncertain": false,
+    "labelNote": "The supplied five-region export is separate from the microscopic teaching diagram. Regional shape does not locate individual cells or secretion pathways.",
+    "sources": [
+      "hra-pancreas-male"
+    ],
+    "synonyms": [
+      "uncinate process of pancreas",
+      "uncinate process of the pancreas",
+      "male"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.17.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 630,
+    "triangles": 1202,
+    "positionSHA256": "fadf33bc4c8cb8a451e2c97d3063c98de7c6e7f1982567eb7481c635861b15c0",
+    "normalSHA256": "e29239729c8a19bdecc6bb356ca4f6c433499a87acd4f6ef89d37ddbada7237f",
+    "indexSHA256": "3fd364e7491db174aff42af4ab3f38dedcb278509ac28722772cb2be10e9c36e",
+    "bounds": [
+      [
+        -0.027244796976447105,
+        0.3035663664340973,
+        0.008658980950713158
+      ],
+      [
+        0.004024601075798273,
+        0.3214642405509949,
+        0.042397640645504
+      ]
+    ]
+  }
+]

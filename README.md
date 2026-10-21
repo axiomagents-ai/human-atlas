@@ -1,8 +1,10 @@
-# Human Atlas — private research prototype 0.16.0
+# Human Atlas — private research prototype 0.17.0
 
 The first implementation of the 20 October 2026 production roadmap. The user's goal is a university-quality visual atlas, from whole body to molecular structures. This version starts the source audit and engineering foundation. It is **not a medically approved atlas or a completed Phase 1**.
 
 ## Included
+
+- Separate pancreas references with five preserved source regions each, plus an original 12-target exocrine/endocrine relationship map and five-step guided lesson. Open source patches and the male-head topology issue remain explicit. See `docs/phase-5-pancreas.md`.
 
 - Separate HRA liver studies with 26 source surfaces per reference, explicit missing segment identities and an exact-overlap display guard. An original 13-target diagram separates blood, bile, hepatocytes, Disse and liver immune/support cells.
 
@@ -13,7 +15,7 @@ The first implementation of the 20 October 2026 production roadmap. The user's g
 - A separate female/male urinary organ study with 87/79 source selections, kidney-layer/collecting views and full source extents. Bladder-label conflicts and papilla file-organisation differences remain explicit.
 - A kidney → nephron → filtration-interface pathway with 16 selectable schematic targets and two unchanged original human microscopy figures. MCD/control specimens, staining, scale and representation changes remain explicit.
 - Original human 20S proteasome (5LE5) and adenovirus D37 knob/glycan (3N0I) experiments, with 32 exact chain targets, source constructs, missing residues and assembly limits. The infection topic stays separate from healthy anatomy.
-- Seven guided study routes (34 steps), 24 source-linked draft self-checks and local progress. A review/correction page exports local, explicitly unsubmitted packets for 1012 known contexts; no ticket service or AI backend is invented.
+- Eight guided study routes (39 steps), 28 source-linked draft self-checks and local progress. A review/correction page exports local, explicitly unsubmitted packets for 1038 known contexts; no ticket service or AI backend is invented.
 
 - A shoulder/pectoral-girdle joint study with 25 source selections across glenohumeral, acromioclavicular and sternoclavicular joints. Compare cartilage, labrum, discs, continuous capsules and selected ligaments; reveal the socket or discs without moving anatomy. Nine named annotation overlays are withheld.
 

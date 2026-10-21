@@ -1,5 +1,5 @@
 {
-  "version": "0.16.0",
+  "version": "0.17.0",
   "modules": [
     {
       "id": "body",
@@ -5850,6 +5850,145 @@
       ]
     },
     {
+      "id": "pancreas",
+      "title": "Pancreas, digestion & hormones",
+      "href": "pancreas.html",
+      "targets": [
+        {
+          "id": "pc-female-1",
+          "name": "Tail of pancreas",
+          "href": "pancreas.html#stage=anatomy&reference=female&structure=pc-female-1",
+          "reference": "female"
+        },
+        {
+          "id": "pc-female-2",
+          "name": "Body of pancreas",
+          "href": "pancreas.html#stage=anatomy&reference=female&structure=pc-female-2",
+          "reference": "female"
+        },
+        {
+          "id": "pc-female-3",
+          "name": "Uncinate process of pancreas",
+          "href": "pancreas.html#stage=anatomy&reference=female&structure=pc-female-3",
+          "reference": "female"
+        },
+        {
+          "id": "pc-female-4",
+          "name": "Head of pancreas",
+          "href": "pancreas.html#stage=anatomy&reference=female&structure=pc-female-4",
+          "reference": "female"
+        },
+        {
+          "id": "pc-female-5",
+          "name": "Neck of pancreas",
+          "href": "pancreas.html#stage=anatomy&reference=female&structure=pc-female-5",
+          "reference": "female"
+        },
+        {
+          "id": "pc-male-1",
+          "name": "Body of pancreas",
+          "href": "pancreas.html#stage=anatomy&reference=male&structure=pc-male-1",
+          "reference": "male"
+        },
+        {
+          "id": "pc-male-2",
+          "name": "Tail of pancreas",
+          "href": "pancreas.html#stage=anatomy&reference=male&structure=pc-male-2",
+          "reference": "male"
+        },
+        {
+          "id": "pc-male-3",
+          "name": "Head of pancreas",
+          "href": "pancreas.html#stage=anatomy&reference=male&structure=pc-male-3",
+          "reference": "male"
+        },
+        {
+          "id": "pc-male-4",
+          "name": "Neck of pancreas",
+          "href": "pancreas.html#stage=anatomy&reference=male&structure=pc-male-4",
+          "reference": "male"
+        },
+        {
+          "id": "pc-male-5",
+          "name": "Uncinate process of pancreas",
+          "href": "pancreas.html#stage=anatomy&reference=male&structure=pc-male-5",
+          "reference": "male"
+        },
+        {
+          "id": "pc-s-acinar",
+          "name": "Acinar cells",
+          "href": "pancreas.html#stage=micro&part=pc-s-acinar",
+          "reference": null
+        },
+        {
+          "id": "pc-s-centroacinar",
+          "name": "Centroacinar cells",
+          "href": "pancreas.html#stage=micro&part=pc-s-centroacinar",
+          "reference": null
+        },
+        {
+          "id": "pc-s-duct-cell",
+          "name": "Duct epithelial cells",
+          "href": "pancreas.html#stage=micro&part=pc-s-duct-cell",
+          "reference": null
+        },
+        {
+          "id": "pc-s-bicarbonate",
+          "name": "Bicarbonate-rich fluid",
+          "href": "pancreas.html#stage=micro&part=pc-s-bicarbonate",
+          "reference": null
+        },
+        {
+          "id": "pc-s-duct-lumen",
+          "name": "Pancreatic duct lumen",
+          "href": "pancreas.html#stage=micro&part=pc-s-duct-lumen",
+          "reference": null
+        },
+        {
+          "id": "pc-s-duodenum",
+          "name": "Duodenal destination",
+          "href": "pancreas.html#stage=micro&part=pc-s-duodenum",
+          "reference": null
+        },
+        {
+          "id": "pc-s-exocrine-route",
+          "name": "Exocrine route",
+          "href": "pancreas.html#stage=micro&part=pc-s-exocrine-route",
+          "reference": null
+        },
+        {
+          "id": "pc-s-islet",
+          "name": "Pancreatic islet",
+          "href": "pancreas.html#stage=micro&part=pc-s-islet",
+          "reference": null
+        },
+        {
+          "id": "pc-s-beta",
+          "name": "Beta cell · insulin",
+          "href": "pancreas.html#stage=micro&part=pc-s-beta",
+          "reference": null
+        },
+        {
+          "id": "pc-s-alpha",
+          "name": "Alpha cell · glucagon",
+          "href": "pancreas.html#stage=micro&part=pc-s-alpha",
+          "reference": null
+        },
+        {
+          "id": "pc-s-capillary",
+          "name": "Islet capillary blood",
+          "href": "pancreas.html#stage=micro&part=pc-s-capillary",
+          "reference": null
+        },
+        {
+          "id": "pc-s-endocrine-route",
+          "name": "Endocrine route",
+          "href": "pancreas.html#stage=micro&part=pc-s-endocrine-route",
+          "reference": null
+        }
+      ]
+    },
+    {
       "id": "proteasome",
       "title": "Human 20S proteasome",
       "href": "molecular.html#entry=proteasome",
@@ -6170,6 +6309,30 @@
           "id": "liver-cell",
           "name": "Which pairing matches the two illustrated liver cell contexts?",
           "href": "learn.html#mode=practice&question=liver-cell",
+          "reference": null
+        },
+        {
+          "id": "pancreas-exocrine",
+          "name": "Where does pancreatic exocrine secretion go?",
+          "href": "learn.html#mode=practice&question=pancreas-exocrine",
+          "reference": null
+        },
+        {
+          "id": "pancreas-duct",
+          "name": "Which contribution is associated with pancreatic duct cells?",
+          "href": "learn.html#mode=practice&question=pancreas-duct",
+          "reference": null
+        },
+        {
+          "id": "pancreas-beta",
+          "name": "Which pairing describes the beta-cell example?",
+          "href": "learn.html#mode=practice&question=pancreas-beta",
+          "reference": null
+        },
+        {
+          "id": "pancreas-source",
+          "name": "What do the supplied pancreatic GLBs reconstruct?",
+          "href": "learn.html#mode=practice&question=pancreas-source",
           "reference": null
         }
       ]

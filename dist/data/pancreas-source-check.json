@@ -1,0 +1,40 @@
+{
+  "status": "passed",
+  "version": "0.17.0",
+  "entries": 10,
+  "originalFiles": 2,
+  "verticesCompared": 13246,
+  "normalsCompared": 13246,
+  "orderedTrianglesCompared": 25650,
+  "sourceIndexBoundaryEdges": {
+    "pc-female-1": 40,
+    "pc-female-2": 90,
+    "pc-female-3": 58,
+    "pc-female-4": 118,
+    "pc-female-5": 94,
+    "pc-male-1": 108,
+    "pc-male-2": 52,
+    "pc-male-3": 112,
+    "pc-male-4": 112,
+    "pc-male-5": 56
+  },
+  "sourceIndexNonManifoldEdges": {
+    "pc-female-1": 0,
+    "pc-female-2": 0,
+    "pc-female-3": 0,
+    "pc-female-4": 0,
+    "pc-female-5": 0,
+    "pc-male-1": 0,
+    "pc-male-2": 0,
+    "pc-male-3": 12,
+    "pc-male-4": 0,
+    "pc-male-5": 0
+  },
+  "earlier3DAssetsPreserved": 21,
+  "assets": {
+    "assets/female-pancreas.glb": "d373f792f17a997ad7c60bcb85cfe785a42efc6aee3b75cf7f900bbaf79880f5",
+    "assets/male-pancreas.glb": "a58cc20f203e07dd707743b1f35738dddd9b3bfe09ca89ff94e23765b4011cdb"
+  },
+  "medicalApproval": false,
+  "browserTested": false
+}

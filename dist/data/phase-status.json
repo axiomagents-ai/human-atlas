@@ -1,5 +1,5 @@
 {
-  "release": "0.16.0",
+  "release": "0.17.0",
   "asOf": "2026-10-21",
   "acceptedPhases": [],
   "medicalApproval": false,
@@ -93,6 +93,7 @@
       "title": "Organ systems and expanded eye",
       "status": "partial_prototype",
       "remaining": [
+        "Pancreas coverage remains partial: no ducts/vessels/islets/acini or measured secretion; source topology and independent anatomical/teaching interpretation remain open.",
         "Liver coverage is partial: no vessels, ducts, gallbladder, closed segment volumes or registered microscopic geometry. Sixteen missing segment identities, hierarchy caveats, surface overlap and independent source/teaching interpretation remain open.",
         "The urinary packet has no urethra or renal vessels; it is not complete urinary-system coverage. Bladder source-label conflict and surface/tissue interpretation need review.",
         "Cardiovascular coverage remains partial: no separate great-vessel/coronary/conduction geometry or histological depth, and papillary/valve identities and representation need review. Respiratory coverage is partial: source identity conflicts, missing distal airways/alveolar/pulmonary vascular geometry and expert/actual WebGL/device interpretation remain open. Digestive, reproductive/pelvic, nervous/sensory, endocrine and lymphatic/immune modules remain unfinished; the eye remains an unapproved pilot.",
@@ -108,7 +109,8 @@
         "Separate HRA respiratory references: 63 female and 65 male source selections, five source lobe scopes per reference, segment/airway/cartilage/hilar controls. All 337302 selected positions/normals and 659443 ordered triangles preserved, with four whole hilar aggregates withheld and originals retained.",
         "Original 11-target alveolar-interface concept separates ventilation, diffusion and perfusion and distinguishes type I/type II cells, surfactant, extracellular/endothelial interface, capillary blood and an airspace macrophage. No registered microscopic geometry or copied primary figure.",
         "Separate HRA liver references with 26 selectable surfaces each, all 79380 positions/normals and 153672 ordered triangles preserved. Sixteen segment identities remain missing; female name/hierarchy conflicts and male porta/bare-area exact subset are explicit. Alternate surface views, source-qualified switching, hide/restore, framing, canonical links and local saved views.",
-        "Original 13-target portal-to-central and liver-cell relationship diagram separates blood, canaliculi, duct drainage, Disse and endothelial/immune/stellate context. No vascular/duct/cellular mesh or measured flow is invented."
+        "Original 13-target portal-to-central and liver-cell relationship diagram separates blood, canaliculi, duct drainage, Disse and endothelial/immune/stellate context. No vascular/duct/cellular mesh or measured flow is invented.",
+        "Separate HRA pancreas references: five region surfaces each, preserving all13246 positions/normals and25650 ordered triangles. Open boundaries and male-head source topology remain qualified. Original12-target exocrine/endocrine map distinguishes duct-to-intestine from hormones-to-blood; no microscopic registration."
       ]
     },
     {
@@ -150,8 +152,8 @@
       ],
       "acceptance": "Progressive lessons and meaningful assessments; optional tutor only with approved retrieval/citations and an authorized service.",
       "implemented": [
-        "Seven guided study routes with 34 explicit steps, valid source-specific study links and browser-local marks.",
-        "Twenty-four source-linked draft self-check questions with deterministic answer evaluation, explanations, related-study links and local progress invalidated on content-version change. Core learning uses no AI backend."
+        "Eight guided study routes with 39 explicit steps, valid source-specific study links and browser-local marks.",
+        "Twenty-eight source-linked draft self-check questions with deterministic answer evaluation, explanations, related-study links and local progress invalidated on content-version change. Core learning uses no AI backend."
       ]
     },
     {
@@ -165,7 +167,7 @@
       ],
       "acceptance": "All relevant review gates pass with evidence, accessibility/performance acceptance, corrections process and verified rollback.",
       "implemented": [
-        "Review/remaining-work page and local correction form with 1012 whitelisted contexts across 19 modules. Download/copy exports are explicitly not submitted or assigned.",
+        "Review/remaining-work page and local correction form with 1038 whitelisted contexts across 20 modules. Download/copy exports are explicitly not submitted or assigned.",
         "Dated release file inventory and local byte-integrity/per-object-size checks. Supported-helper package bytes and extraction are verified before native private deployment."
       ]
     },
@@ -190,14 +192,14 @@
       9,
       10
     ],
-    "title": "Separate liver source surfaces and original blood/bile cell relationships",
+    "title": "Pancreatic source regions and original exocrine/endocrine concepts",
     "status": "partial_requirements_implemented_integrity_checked",
-    "release": "0.16.0",
-    "evidence": "data/liver-evidence.json",
+    "release": "0.17.0",
+    "evidence": "data/pancreas-evidence.json",
     "additionalEvidence": [
-      "data/liver-source-check.json",
-      "data/liver-check.json",
-      "data/liver-browser-check.json",
+      "data/pancreas-source-check.json",
+      "data/pancreas-check.json",
+      "data/pancreas-browser-check.json",
       "data/learning-review-check.json",
       "data/release-integrity.json"
     ],
@@ -208,7 +210,7 @@
   },
   "nextRunnable": {
     "phase": 5,
-    "requirement": "Audit a bounded pancreas/digestive source module, preserving any supplied sex coverage, exact named subregions, source frames and identities. Keep exocrine and endocrine concepts distinct; do not invent vessels/duct connections, islet registration or measured secretion. Preserve all earlier modules and open acceptance gates.",
+    "requirement": "Audit a bounded small-intestine/digestive-tract source module, with exact supplied sex coverage, subregion identities, original frames and topology. Keep nutrient-absorption concepts separate from source surfaces; do not infer donor registration, bowel continuity, joined ducts/vessels, measured motility or microscopic tissue.",
     "earlierOpenGates": [
       "Complete female whole-body coverage and lumbar numbering",
       "Complete bone/joint inventory, source-role interpretation and regional acceptance",

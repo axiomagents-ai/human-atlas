@@ -1,5 +1,5 @@
 {
-  "version": "0.16.0",
+  "version": "0.17.0",
   "reviewStatus": "draft",
   "medicalApproval": false,
   "browserTested": false,
@@ -257,6 +257,43 @@
           "href": "liver.html#stage=micro&part=lv-s-canaliculi&level=detail"
         }
       ]
+    },
+    {
+      "id": "pancreas-depth",
+      "title": "Pancreatic regions \u2192 two secretory routes",
+      "intro": "Distinguish gross source regions, exocrine duct secretion and endocrine blood-borne signals.",
+      "steps": [
+        {
+          "id": "regions",
+          "title": "Explore five source regions",
+          "task": "Select head, neck, body, tail and uncinate process. These are source surfaces, not microscopic tissue.",
+          "href": "pancreas.html#reference=female&view=regions"
+        },
+        {
+          "id": "source",
+          "title": "Read the male head topology limit",
+          "task": "The source has open boundaries and twelve head edges with incidence above two. The payload is retained without repair or volume claims.",
+          "href": "pancreas.html#structure=pc-male-3&level=detail"
+        },
+        {
+          "id": "acinar",
+          "title": "Separate acinar and duct contributions",
+          "task": "Compare acinar enzymes, centroacinar cells and duct-cell bicarbonate. No secretion rate is simulated.",
+          "href": "pancreas.html#stage=micro&part=pc-s-acinar"
+        },
+        {
+          "id": "duct",
+          "title": "Follow the exocrine destination",
+          "task": "Duct lumen leads toward the duodenum, not the endocrine blood route. Papillae and bile-duct junctions are not reconstructed.",
+          "href": "pancreas.html#stage=micro&part=pc-s-exocrine-route"
+        },
+        {
+          "id": "islet",
+          "title": "Follow the endocrine destination",
+          "task": "Compare beta/insulin and alpha/glucagon examples with capillary blood. No fixed human islet pattern or proportions.",
+          "href": "pancreas.html#stage=micro&part=pc-s-endocrine-route"
+        }
+      ]
     }
   ],
   "questions": [
@@ -290,7 +327,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.16.0"
+      "contentVersion": "0.17.0"
     },
     {
       "id": "collecting",
@@ -322,7 +359,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.16.0"
+      "contentVersion": "0.17.0"
     },
     {
       "id": "blood-out",
@@ -354,7 +391,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.16.0"
+      "contentVersion": "0.17.0"
     },
     {
       "id": "reabsorption",
@@ -387,7 +424,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.16.0"
+      "contentVersion": "0.17.0"
     },
     {
       "id": "barrier",
@@ -419,7 +456,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.16.0"
+      "contentVersion": "0.17.0"
     },
     {
       "id": "micrograph",
@@ -451,7 +488,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.16.0"
+      "contentVersion": "0.17.0"
     },
     {
       "id": "core",
@@ -484,7 +521,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.16.0"
+      "contentVersion": "0.17.0"
     },
     {
       "id": "hela",
@@ -516,7 +553,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.16.0"
+      "contentVersion": "0.17.0"
     },
     {
       "id": "knob",
@@ -548,7 +585,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.16.0"
+      "contentVersion": "0.17.0"
     },
     {
       "id": "motif",
@@ -581,7 +618,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.16.0"
+      "contentVersion": "0.17.0"
     },
     {
       "id": "reveal",
@@ -613,7 +650,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.16.0"
+      "contentVersion": "0.17.0"
     },
     {
       "id": "registration",
@@ -646,7 +683,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.16.0"
+      "contentVersion": "0.17.0"
     },
     {
       "id": "heart-tricuspid",
@@ -679,7 +716,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.16.0"
+      "contentVersion": "0.17.0"
     },
     {
       "id": "heart-artery",
@@ -711,7 +748,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.16.0"
+      "contentVersion": "0.17.0"
     },
     {
       "id": "heart-surface",
@@ -743,7 +780,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.16.0"
+      "contentVersion": "0.17.0"
     },
     {
       "id": "heart-papillary",
@@ -776,7 +813,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.16.0"
+      "contentVersion": "0.17.0"
     },
     {
       "id": "lung-type2",
@@ -809,7 +846,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.16.0"
+      "contentVersion": "0.17.0"
     },
     {
       "id": "lung-diffusion",
@@ -842,7 +879,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.16.0"
+      "contentVersion": "0.17.0"
     },
     {
       "id": "lung-macrophage",
@@ -874,7 +911,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.16.0"
+      "contentVersion": "0.17.0"
     },
     {
       "id": "lung-source",
@@ -906,7 +943,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.16.0"
+      "contentVersion": "0.17.0"
     },
     {
       "id": "liver-blood",
@@ -939,7 +976,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.16.0"
+      "contentVersion": "0.17.0"
     },
     {
       "id": "liver-bile",
@@ -971,7 +1008,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.16.0"
+      "contentVersion": "0.17.0"
     },
     {
       "id": "liver-source",
@@ -1003,7 +1040,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.16.0"
+      "contentVersion": "0.17.0"
     },
     {
       "id": "liver-cell",
@@ -1036,7 +1073,136 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.16.0"
+      "contentVersion": "0.17.0"
+    },
+    {
+      "id": "pancreas-exocrine",
+      "prompt": "Where does pancreatic exocrine secretion go?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Into islet capillary blood"
+        },
+        {
+          "id": "1",
+          "text": "Through ducts toward the duodenum"
+        },
+        {
+          "id": "2",
+          "text": "Through a central hepatic vein"
+        },
+        {
+          "id": "3",
+          "text": "Into a source bone canal"
+        }
+      ],
+      "answer": "1",
+      "explanation": "Acinar and duct secretions reach the intestine through the duct system. Islet hormones have the separate blood destination.",
+      "sources": [
+        "niddk-pancreas-functions"
+      ],
+      "href": "pancreas.html#stage=micro&part=pc-s-exocrine-route",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.17.0"
+    },
+    {
+      "id": "pancreas-duct",
+      "prompt": "Which contribution is associated with pancreatic duct cells?",
+      "options": [
+        {
+          "id": "0",
+          "text": "A fixed human islet capsule"
+        },
+        {
+          "id": "1",
+          "text": "Insulin release into blood"
+        },
+        {
+          "id": "2",
+          "text": "Fluid and bicarbonate in digestive juice"
+        },
+        {
+          "id": "3",
+          "text": "A measured pancreatic volume"
+        }
+      ],
+      "answer": "2",
+      "explanation": "Duct epithelial cells contribute fluid and bicarbonate. This differs from the digestive enzyme proteins supplied by acinar cells.",
+      "sources": [
+        "duke-pancreas"
+      ],
+      "href": "pancreas.html#stage=micro&part=pc-s-duct-cell",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.17.0"
+    },
+    {
+      "id": "pancreas-beta",
+      "prompt": "Which pairing describes the beta-cell example?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Glucagon into a digestive duct"
+        },
+        {
+          "id": "1",
+          "text": "Bile into a canaliculus"
+        },
+        {
+          "id": "2",
+          "text": "Digestive enzymes into capillaries"
+        },
+        {
+          "id": "3",
+          "text": "Insulin toward capillary blood"
+        }
+      ],
+      "answer": "3",
+      "explanation": "Beta cells release insulin as an endocrine signal. The drawing does not calculate glucose change or suggest treatment.",
+      "sources": [
+        "niddk-pancreatic-hormones",
+        "columbia-islets"
+      ],
+      "href": "pancreas.html#stage=micro&part=pc-s-beta",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.17.0"
+    },
+    {
+      "id": "pancreas-source",
+      "prompt": "What do the supplied pancreatic GLBs reconstruct?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Five gross region surfaces per reference"
+        },
+        {
+          "id": "1",
+          "text": "A registered human islet cell atlas"
+        },
+        {
+          "id": "2",
+          "text": "A complete connected duct lumen"
+        },
+        {
+          "id": "3",
+          "text": "Measured digestive secretion"
+        }
+      ],
+      "answer": "0",
+      "explanation": "The pinned source has head, neck, body, tail and uncinate surfaces. The microscopic map is a separate original representation.",
+      "sources": [
+        "hra-pancreas-female"
+      ],
+      "href": "pancreas.html#reference=female",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.17.0"
     }
   ],
   "sources": [
@@ -1275,6 +1441,47 @@
       "url": "https://www.ncbi.nlm.nih.gov/mesh/D055166",
       "section": "Authoritative anatomy/histology teaching context",
       "use": "Link and concise original paraphrase of definition; no image reuse.",
+      "accessed": "2026-10-21"
+    },
+    {
+      "id": "niddk-pancreas-functions",
+      "title": "NIDDK \u00b7 Definition & Facts for Exocrine Pancreatic Insufficiency",
+      "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/exocrine-pancreatic-insufficiency/definition-facts",
+      "section": "Normal exocrine/endocrine distinction and digestive juice route, before disease discussion",
+      "use": "Only normal-anatomy facts about enzymes reaching small intestine and hormones; no clinical advice or disease statistics used. No artwork/prose copied.",
+      "accessed": "2026-10-21"
+    },
+    {
+      "id": "duke-pancreas",
+      "title": "Duke University \u00b7 GI Glands histology",
+      "url": "https://histology.oit.duke.edu/DPT/GIglands/GIglands.html",
+      "section": "III. Pancreas \u00b7 acinus lumen, centroacinar/intercalated ducts and bicarbonate; updated 16 January 2012",
+      "use": "Original explanation of acinar versus ductal roles, duct epithelial boundary and lumen. No specimen or third-party textbook images copied.",
+      "accessed": "2026-10-21"
+    },
+    {
+      "id": "niddk-pancreatic-hormones",
+      "title": "NIDDK \u00b7 Story of discovery: pancreatic hormone research",
+      "url": "https://www.niddk.nih.gov/news/archive/2021/story-discovery-medications-diabetes-obesity-emerged-research-pancreatic-hormone",
+      "section": "2021 \u00b7 normal beta/insulin and alpha/glucagon roles",
+      "use": "Concise original explanation of normal hormone signals only, without treatment, dosing, glucose thresholds or a dynamic regulation model. No prose/media copied.",
+      "accessed": "2026-10-21"
+    },
+    {
+      "id": "columbia-islets",
+      "title": "Columbia University \u00b7 Endocrine Pancreas / Islets of Langerhans",
+      "url": "https://histologylab.ctl.columbia.edu/lab13/endocrine-pancreas-islets-of-langerhans/",
+      "section": "Endocrine cell groups, capillary plexus, alpha/glucagon and beta/insulin",
+      "use": "Original cell-role and capillary context; no measured positions, percentages, fixed core/mantle layout or microscopy identification claimed. No media/prose copied.",
+      "accessed": "2026-10-21"
+    },
+    {
+      "id": "hra-pancreas-female",
+      "title": "HRA \u00b7 Female pancreas v1.1",
+      "url": "https://doi.org/10.48539/HBM338.VKSF.574",
+      "section": "6 May 2022 \u00b7 pinned v1.3 release container",
+      "use": "Source geometry and exact metadata, CC BY 4.0. Upstream review is separate from Human Atlas approval.",
+      "license": "CC BY 4.0",
       "accessed": "2026-10-21"
     }
   ]
