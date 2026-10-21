@@ -1,0 +1,3705 @@
+[
+  {
+    "id": "lv-female-1",
+    "name": "Gastric impression of liver",
+    "reference": "female",
+    "group": "patch",
+    "role": "patch-FMA:14487",
+    "summary": "A source surface-region annotation. An impression or porta-hepatis patch is not the neighbouring organ, a vessel or a hollow duct.",
+    "sourceName": "VH_F_gastric_impression_of_liver",
+    "sourceLabel": "gastric impression of liver",
+    "sourceConcept": "FMA:14487",
+    "sourceNode": 1,
+    "sourceMesh": 0,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceFile": "VH_F_Liver.glb",
+    "sourceSHA256": "ad9b0be0ff253e7bfe31bfffc00017dafce226d4f3e7804a81cbb4c2e269d598",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFLiver",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "gastric impression of liver",
+      "ontologyid": "FMA:14487",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_14487",
+      "glb_file_of_single_organs": "VH_F_Liver&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 1,
+      "NORMAL": 2
+    },
+    "labelConflict": false,
+    "identityMissing": false,
+    "identityUncertain": false,
+    "labelNote": "",
+    "overlapPeer": null,
+    "sources": [
+      "hra-liver-female"
+    ],
+    "synonyms": [
+      "gastric impression of liver",
+      "gastric impression of liver",
+      "female",
+      "patch"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.16.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 1550,
+    "triangles": 2970,
+    "positionSHA256": "3fb6f8bcf89a12826f249c4d37bb18762697f420b17a54ae21cbd1368096d023",
+    "normalSHA256": "1edff11a42c69f56b45663297d31d416faba8f96e73058d8048ed86989752ffc",
+    "indexSHA256": "878a1af332c7ccefef19b1a7781093a7b519186e725fb377fd62aae59b0f65a8",
+    "bounds": [
+      [
+        -0.0036454414948821068,
+        0.2682228088378906,
+        -0.07579582184553146
+      ],
+      [
+        0.09402097761631012,
+        0.38483163714408875,
+        -0.0011343936203047633
+      ]
+    ]
+  },
+  {
+    "id": "lv-female-2",
+    "name": "Suprarenal impression of liver",
+    "reference": "female",
+    "group": "patch",
+    "role": "patch-FMA:14489",
+    "summary": "A source surface-region annotation. An impression or porta-hepatis patch is not the neighbouring organ, a vessel or a hollow duct.",
+    "sourceName": "VH_F_suprarenal_impression_of_liver",
+    "sourceLabel": "Suprarenal impression of liver",
+    "sourceConcept": "FMA:14489",
+    "sourceNode": 2,
+    "sourceMesh": 1,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceFile": "VH_F_Liver.glb",
+    "sourceSHA256": "ad9b0be0ff253e7bfe31bfffc00017dafce226d4f3e7804a81cbb4c2e269d598",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFLiver",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "Suprarenal impression of liver",
+      "ontologyid": "FMA:14489",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_14489",
+      "glb_file_of_single_organs": "VH_F_Liver&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 4,
+      "NORMAL": 5
+    },
+    "labelConflict": false,
+    "identityMissing": false,
+    "identityUncertain": false,
+    "labelNote": "",
+    "overlapPeer": null,
+    "sources": [
+      "hra-liver-female"
+    ],
+    "synonyms": [
+      "Suprarenal impression of liver",
+      "suprarenal impression of liver",
+      "female",
+      "patch"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.16.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 68,
+    "triangles": 87,
+    "positionSHA256": "dc66ca3119b56b74d4f643a498596bf7bba45ada80dcdacc796da9b7b373cc04",
+    "normalSHA256": "3e25a56cf81533767e3364a0302cf189a0379fbb3c1c238b1710e2f08307030d",
+    "indexSHA256": "975abf48e68106fcac0ccc1d32d227b5220cd08670b7681ade6be03cb47762ca",
+    "bounds": [
+      [
+        -0.06846342980861664,
+        0.30476754903793335,
+        -0.13224874436855316
+      ],
+      [
+        -0.03795311227440834,
+        0.3213357925415039,
+        -0.09702840447425842
+      ]
+    ]
+  },
+  {
+    "id": "lv-female-3",
+    "name": "Renal impression of liver",
+    "reference": "female",
+    "group": "patch",
+    "role": "patch-FMA:14488",
+    "summary": "A source surface-region annotation. An impression or porta-hepatis patch is not the neighbouring organ, a vessel or a hollow duct.",
+    "sourceName": "VH_F_renal_impression_of_liver",
+    "sourceLabel": "renal impression of liver",
+    "sourceConcept": "FMA:14488",
+    "sourceNode": 3,
+    "sourceMesh": 2,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceFile": "VH_F_Liver.glb",
+    "sourceSHA256": "ad9b0be0ff253e7bfe31bfffc00017dafce226d4f3e7804a81cbb4c2e269d598",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFLiver",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "renal impression of liver",
+      "ontologyid": "FMA:14488",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_14488",
+      "glb_file_of_single_organs": "VH_F_Liver&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 7,
+      "NORMAL": 8
+    },
+    "labelConflict": false,
+    "identityMissing": false,
+    "identityUncertain": false,
+    "labelNote": "",
+    "overlapPeer": null,
+    "sources": [
+      "hra-liver-female"
+    ],
+    "synonyms": [
+      "renal impression of liver",
+      "renal impression of liver",
+      "female",
+      "patch"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.16.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 514,
+    "triangles": 954,
+    "positionSHA256": "a161426e7921ffd9cca17cacee7072ec7b4a260987c6867f9e018831324f6502",
+    "normalSHA256": "f00ac6c1f269e81802d13a6b4e077b388a5a5d82204f5d550d417ce9e684a918",
+    "indexSHA256": "ea1745ba66578b3651ae91a666e2feb7f49cd7cf5a3c9404625d35d74abd249f",
+    "bounds": [
+      [
+        -0.09399621933698654,
+        0.2687889337539673,
+        -0.13096632063388824
+      ],
+      [
+        -0.0380854457616806,
+        0.3120324909687042,
+        -0.08119681477546692
+      ]
+    ]
+  },
+  {
+    "id": "lv-female-4",
+    "name": "Duodenal impression of liver",
+    "reference": "female",
+    "group": "patch",
+    "role": "patch-FMA:14485",
+    "summary": "A source surface-region annotation. An impression or porta-hepatis patch is not the neighbouring organ, a vessel or a hollow duct.",
+    "sourceName": "VH_F_duodenal_impression_of_liver",
+    "sourceLabel": "duodenal impression of liver",
+    "sourceConcept": "FMA:14485",
+    "sourceNode": 4,
+    "sourceMesh": 3,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceFile": "VH_F_Liver.glb",
+    "sourceSHA256": "ad9b0be0ff253e7bfe31bfffc00017dafce226d4f3e7804a81cbb4c2e269d598",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFLiver",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "duodenal impression of liver",
+      "ontologyid": "FMA:14485",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_14485",
+      "glb_file_of_single_organs": "VH_F_Liver&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 10,
+      "NORMAL": 11
+    },
+    "labelConflict": false,
+    "identityMissing": false,
+    "identityUncertain": false,
+    "labelNote": "",
+    "overlapPeer": null,
+    "sources": [
+      "hra-liver-female"
+    ],
+    "synonyms": [
+      "duodenal impression of liver",
+      "duodenal impression of liver",
+      "female",
+      "patch"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.16.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 45,
+    "triangles": 68,
+    "positionSHA256": "33b056ab0561e8f72ba2adc5e217b708bba15033e902e417cd608663208cd76f",
+    "normalSHA256": "ed9689fd0a7b6e9fbcee1b68cc704eebf2c57fac09873744ecda7b50e64d8180",
+    "indexSHA256": "913c11a1c7ad953da3c6900af3fe75b2f56874e01e224f1c01b70c61d57e52bb",
+    "bounds": [
+      [
+        -0.0594903901219368,
+        0.2883029580116272,
+        -0.08336348086595535
+      ],
+      [
+        -0.04547400772571564,
+        0.30099084973335266,
+        -0.07243173569440842
+      ]
+    ]
+  },
+  {
+    "id": "lv-female-5",
+    "name": "Esophageal impression of liver",
+    "reference": "female",
+    "group": "patch",
+    "role": "patch-FMA:14486",
+    "summary": "A source surface-region annotation. An impression or porta-hepatis patch is not the neighbouring organ, a vessel or a hollow duct.",
+    "sourceName": "VH_F_esophageal_impression_of_liver",
+    "sourceLabel": "esophageal impression of liver",
+    "sourceConcept": "FMA:14486",
+    "sourceNode": 5,
+    "sourceMesh": 4,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceFile": "VH_F_Liver.glb",
+    "sourceSHA256": "ad9b0be0ff253e7bfe31bfffc00017dafce226d4f3e7804a81cbb4c2e269d598",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFLiver",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "esophageal impression of liver",
+      "ontologyid": "FMA:14486",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_14486",
+      "glb_file_of_single_organs": "VH_F_Liver&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 13,
+      "NORMAL": 14
+    },
+    "labelConflict": false,
+    "identityMissing": false,
+    "identityUncertain": false,
+    "labelNote": "",
+    "overlapPeer": null,
+    "sources": [
+      "hra-liver-female"
+    ],
+    "synonyms": [
+      "esophageal impression of liver",
+      "esophageal impression of liver",
+      "female",
+      "patch"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.16.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 212,
+    "triangles": 374,
+    "positionSHA256": "d590a4263e24ed542432cdd6269fb58abe187f2183a2fc913940ecc67f132a59",
+    "normalSHA256": "32dff7a98c76fb06bead7fca9eddd16f3f54287a4fd3ff51cc206a298cabdae1",
+    "indexSHA256": "22f1041b0ff59d692b68de820a39f3d3724253839c1002c79cc2b2a33c32b079",
+    "bounds": [
+      [
+        0.010792951099574566,
+        0.33780211210250854,
+        -0.08061622083187103
+      ],
+      [
+        0.03451649472117424,
+        0.38119181990623474,
+        -0.06412878632545471
+      ]
+    ]
+  },
+  {
+    "id": "lv-female-6",
+    "name": "Porta hepatis",
+    "reference": "female",
+    "group": "patch",
+    "role": "patch-FMA:15758",
+    "summary": "A source surface-region annotation. An impression or porta-hepatis patch is not the neighbouring organ, a vessel or a hollow duct.",
+    "sourceName": "VH_F_porta_hepatis",
+    "sourceLabel": "porta hepatis",
+    "sourceConcept": "FMA:15758",
+    "sourceNode": 6,
+    "sourceMesh": 5,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceFile": "VH_F_Liver.glb",
+    "sourceSHA256": "ad9b0be0ff253e7bfe31bfffc00017dafce226d4f3e7804a81cbb4c2e269d598",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFLiver",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "porta hepatis",
+      "ontologyid": "FMA:15758",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_15758",
+      "glb_file_of_single_organs": "VH_F_Liver&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 16,
+      "NORMAL": 17
+    },
+    "labelConflict": false,
+    "identityMissing": false,
+    "identityUncertain": false,
+    "labelNote": "",
+    "overlapPeer": null,
+    "sources": [
+      "hra-liver-female"
+    ],
+    "synonyms": [
+      "porta hepatis",
+      "porta hepatis",
+      "female",
+      "patch"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.16.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 458,
+    "triangles": 850,
+    "positionSHA256": "3c7d5619ac876b08038a48aba2d55b50c6d4f772f78131f05984570d91a073b5",
+    "normalSHA256": "e8dd7e218559414a60a2fbd1c066a7dac2531feab0dd0d10f25bdd7f701fd6bd",
+    "indexSHA256": "61c47943d7cf6d105fb1eef49599c4990e422a01dd725a38bdc832368c2d6d0d",
+    "bounds": [
+      [
+        -0.057310573756694794,
+        0.2968502342700958,
+        -0.07437004894018173
+      ],
+      [
+        -0.008243336342275143,
+        0.3345215618610382,
+        -0.033628690987825394
+      ]
+    ]
+  },
+  {
+    "id": "lv-female-7",
+    "name": "Colic impression of liver",
+    "reference": "female",
+    "group": "patch",
+    "role": "patch-FMA:14484",
+    "summary": "A source surface-region annotation. An impression or porta-hepatis patch is not the neighbouring organ, a vessel or a hollow duct.",
+    "sourceName": "VH_F_colic_impression_of_liver",
+    "sourceLabel": "colic impression of liver",
+    "sourceConcept": "FMA:14484",
+    "sourceNode": 7,
+    "sourceMesh": 6,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceFile": "VH_F_Liver.glb",
+    "sourceSHA256": "ad9b0be0ff253e7bfe31bfffc00017dafce226d4f3e7804a81cbb4c2e269d598",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFLiver",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "colic impression of liver",
+      "ontologyid": "FMA:14484",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_14484",
+      "glb_file_of_single_organs": "VH_F_Liver&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 19,
+      "NORMAL": 20
+    },
+    "labelConflict": false,
+    "identityMissing": false,
+    "identityUncertain": false,
+    "labelNote": "",
+    "overlapPeer": null,
+    "sources": [
+      "hra-liver-female"
+    ],
+    "synonyms": [
+      "colic impression of liver",
+      "colic impression of liver",
+      "female",
+      "patch"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.16.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 331,
+    "triangles": 584,
+    "positionSHA256": "019578f798daaf4ffae09011aafc10007f4a23c04eb06381c9debbd4442eef60",
+    "normalSHA256": "a8d99b44b6f880fa2b1d1e196eee27f5b8678ad8ef695ceaa90e9cebd60958b9",
+    "indexSHA256": "e875ac1b3f1cd645a4b692c8e63a8688e43b63a6697d591a5f3a3a972a62e70e",
+    "bounds": [
+      [
+        -0.10991223156452179,
+        0.2625395655632019,
+        -0.08322736620903015
+      ],
+      [
+        -0.03303024545311928,
+        0.2943666875362396,
+        -0.012934878468513489
+      ]
+    ]
+  },
+  {
+    "id": "lv-female-8",
+    "name": "Capsule of the liver",
+    "reference": "female",
+    "group": "envelope",
+    "role": "envelope-UBERON:0016479",
+    "summary": "The source-labelled liver capsule surface. Its geometry does not establish a measured histological capsule thickness.",
+    "sourceName": "VH_F_capsule_of_the_liver",
+    "sourceLabel": "capsule of the liver",
+    "sourceConcept": "UBERON:0016479",
+    "sourceNode": 8,
+    "sourceMesh": 7,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceFile": "VH_F_Liver.glb",
+    "sourceSHA256": "ad9b0be0ff253e7bfe31bfffc00017dafce226d4f3e7804a81cbb4c2e269d598",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFLiver",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "capsule of the liver",
+      "ontologyid": "UBERON:0016479",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0016479",
+      "glb_file_of_single_organs": "VH_F_Liver&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 22,
+      "NORMAL": 23
+    },
+    "labelConflict": false,
+    "identityMissing": false,
+    "identityUncertain": false,
+    "labelNote": "",
+    "overlapPeer": null,
+    "sources": [
+      "hra-liver-female"
+    ],
+    "synonyms": [
+      "capsule of the liver",
+      "capsule of the liver",
+      "female",
+      "envelope"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.16.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 15133,
+    "triangles": 30034,
+    "positionSHA256": "7fd3ac63a013bf9e19d3712b0f6858d6f9d726bcb7c77f74516b693a731db7a1",
+    "normalSHA256": "f8baf60a0aed7488620adefcb0e801ca6130bb31c1fe6da3e1d120c3b4578090",
+    "indexSHA256": "81deeb9986808f66aa131e2760170a0e256231c5975132d65f118a00249d90ee",
+    "bounds": [
+      [
+        -0.13488732278347015,
+        0.2625870108604431,
+        -0.1400981992483139
+      ],
+      [
+        0.1122201681137085,
+        0.4324977397918701,
+        0.012434097006917
+      ]
+    ]
+  },
+  {
+    "id": "lv-female-9",
+    "name": "Bare area of liver",
+    "reference": "female",
+    "group": "patch",
+    "role": "patch-UBERON:0001149",
+    "summary": "A source surface-region annotation. An impression or porta-hepatis patch is not the neighbouring organ, a vessel or a hollow duct.",
+    "sourceName": "VH_F_bare_area_of_liver",
+    "sourceLabel": "bare area of liver",
+    "sourceConcept": "UBERON:0001149",
+    "sourceNode": 9,
+    "sourceMesh": 8,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceFile": "VH_F_Liver.glb",
+    "sourceSHA256": "ad9b0be0ff253e7bfe31bfffc00017dafce226d4f3e7804a81cbb4c2e269d598",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFLiver",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "bare area of liver",
+      "ontologyid": "UBERON:0001149",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001149",
+      "glb_file_of_single_organs": "VH_F_Liver&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 25,
+      "NORMAL": 26
+    },
+    "labelConflict": false,
+    "identityMissing": false,
+    "identityUncertain": false,
+    "labelNote": "",
+    "overlapPeer": null,
+    "sources": [
+      "hra-liver-female"
+    ],
+    "synonyms": [
+      "bare area of liver",
+      "bare area of liver",
+      "female",
+      "patch"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.16.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 3048,
+    "triangles": 5864,
+    "positionSHA256": "af07df88efa0705babd1cc2b07458ad563a42ddc6a22df4d8f7da5e48d0997c2",
+    "normalSHA256": "9277c0ad276e2edf8ab03f4c4703ffe298881af8b40b661afe34016c82df77af",
+    "indexSHA256": "87b993a163141a1c954f23a2e6634b783a87b7fd024acb3e109d967e2c84b6f1",
+    "bounds": [
+      [
+        -0.11884476244449615,
+        0.3048211336135864,
+        -0.15384282171726227
+      ],
+      [
+        0.04120996966958046,
+        0.4151679277420044,
+        -0.05392007157206535
+      ]
+    ]
+  },
+  {
+    "id": "lv-female-10",
+    "name": "Diaphragmatic surface of liver",
+    "reference": "female",
+    "group": "patch",
+    "role": "patch-FMA:15729",
+    "summary": "A source surface-region annotation. An impression or porta-hepatis patch is not the neighbouring organ, a vessel or a hollow duct.",
+    "sourceName": "VH_F_diaphragmatic_surface_of_liver",
+    "sourceLabel": "diaphragmatic surface of liver",
+    "sourceConcept": "FMA:15729",
+    "sourceNode": 10,
+    "sourceMesh": 9,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceFile": "VH_F_Liver.glb",
+    "sourceSHA256": "ad9b0be0ff253e7bfe31bfffc00017dafce226d4f3e7804a81cbb4c2e269d598",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFLiver",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "diaphragmatic surface of liver",
+      "ontologyid": "FMA:15729",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_15729",
+      "glb_file_of_single_organs": "VH_F_Liver&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 28,
+      "NORMAL": 29
+    },
+    "labelConflict": false,
+    "identityMissing": false,
+    "identityUncertain": false,
+    "labelNote": "",
+    "overlapPeer": null,
+    "sources": [
+      "hra-liver-female"
+    ],
+    "synonyms": [
+      "diaphragmatic surface of liver",
+      "diaphragmatic surface of liver",
+      "female",
+      "patch"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.16.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 6368,
+    "triangles": 12448,
+    "positionSHA256": "47afe65a6d120d94331c879efc158beb651e99e938a235d0f710d268e2e51409",
+    "normalSHA256": "cd31be311370145ce2018a7f3ab1de581e3abb8b99b9d82781d5465d686bdf81",
+    "indexSHA256": "a92a6169d612f6bc89c9ed4779e312bef2289885fa2ce8b2950ed6236ab7964e",
+    "bounds": [
+      [
+        -0.11645153909921646,
+        0.2625250816345215,
+        -0.14256133139133453
+      ],
+      [
+        0.1114019826054573,
+        0.3976861238479614,
+        0.00897550955414772
+      ]
+    ]
+  },
+  {
+    "id": "lv-female-14",
+    "name": "Left anterolateral segment \u00b7 source name only",
+    "reference": "female",
+    "group": "segment",
+    "role": "segment-source-node-14",
+    "summary": "A source-named segment surface with missing ontology identity. This is not a validated Couinaud-number assignment.",
+    "sourceName": "VH_F_left_anterolateral_segment",
+    "sourceLabel": "-",
+    "sourceConcept": "-",
+    "sourceNode": 14,
+    "sourceMesh": 10,
+    "sourceParent": 13,
+    "sourceAncestors": [
+      13,
+      12,
+      11,
+      0
+    ],
+    "sourceFile": "VH_F_Liver.glb",
+    "sourceSHA256": "ad9b0be0ff253e7bfe31bfffc00017dafce226d4f3e7804a81cbb4c2e269d598",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "-",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "-",
+      "ontologyid": "-",
+      "representation_of": "-",
+      "glb_file_of_single_organs": "VH_F_Liver&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 31,
+      "NORMAL": 32
+    },
+    "labelConflict": false,
+    "identityMissing": true,
+    "identityUncertain": true,
+    "labelNote": "Source label, ontologyid, representation_of and anatomical_structure_of are placeholders. The exact node name and hierarchy are retained. No Couinaud numeral, corrected identity or cross-reference counterpart is assigned.",
+    "overlapPeer": null,
+    "sources": [
+      "hra-liver-female"
+    ],
+    "synonyms": [
+      "-",
+      "left anterolateral segment",
+      "female",
+      "segment"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.16.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 2541,
+    "triangles": 4904,
+    "positionSHA256": "07e2f242e2dbedba41e2aaa1d6e55e5204604a5b4639c451fce5dab8f0bc0885",
+    "normalSHA256": "b86faadc6d6b7213e72000c6232a16db41f9549b8f43e28ccc5501903883ba33",
+    "indexSHA256": "de5d10eab51086249683988234e5ea3819f9305cc515c789e9962b1ae33c7903",
+    "bounds": [
+      [
+        -0.03790036961436272,
+        0.26397860050201416,
+        -0.06175176799297333
+      ],
+      [
+        0.09017767012119293,
+        0.3340069055557251,
+        0.01239237654954195
+      ]
+    ]
+  },
+  {
+    "id": "lv-female-15",
+    "name": "Left superomedial segment \u00b7 source name only",
+    "reference": "female",
+    "group": "segment",
+    "role": "segment-source-node-15",
+    "summary": "A source-named segment surface with missing ontology identity. This is not a validated Couinaud-number assignment.",
+    "sourceName": "VH_F_left_superomedial_segment",
+    "sourceLabel": "-",
+    "sourceConcept": "-",
+    "sourceNode": 15,
+    "sourceMesh": 11,
+    "sourceParent": 13,
+    "sourceAncestors": [
+      13,
+      12,
+      11,
+      0
+    ],
+    "sourceFile": "VH_F_Liver.glb",
+    "sourceSHA256": "ad9b0be0ff253e7bfe31bfffc00017dafce226d4f3e7804a81cbb4c2e269d598",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "-",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "-",
+      "ontologyid": "-",
+      "representation_of": "-",
+      "glb_file_of_single_organs": "VH_F_Liver&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 34,
+      "NORMAL": 35
+    },
+    "labelConflict": true,
+    "identityMissing": true,
+    "identityUncertain": true,
+    "labelNote": "Source label, ontologyid, representation_of and anatomical_structure_of are placeholders. The exact node name and hierarchy are retained. No Couinaud numeral, corrected identity or cross-reference counterpart is assigned. This node is named superomedial but parented under the left lateral group; a separate superomedial_segment1 node is under the medial group. The conflict is not repaired.",
+    "overlapPeer": null,
+    "sources": [
+      "hra-liver-female"
+    ],
+    "synonyms": [
+      "-",
+      "left superomedial segment",
+      "female",
+      "segment"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.16.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 3308,
+    "triangles": 6444,
+    "positionSHA256": "896cb39216e7cd9d7f4b0b37d1a9dede8c173edf95b9fa046670c72721365952",
+    "normalSHA256": "1ba3aeb638a78fbf20572a53b576a203e092f98be5a4fac3597938e70e355f0d",
+    "indexSHA256": "4f3295ba40f9464ca65088cb80194624b7c1dce9ab98fe0283da60bbad4e1de2",
+    "bounds": [
+      [
+        -0.012802372686564922,
+        0.3232118785381317,
+        -0.08193647116422653
+      ],
+      [
+        0.11214424669742584,
+        0.39925211668014526,
+        0.005919327028095722
+      ]
+    ]
+  },
+  {
+    "id": "lv-female-17",
+    "name": "Left superomedial segment1 \u00b7 source name only",
+    "reference": "female",
+    "group": "segment",
+    "role": "segment-source-node-17",
+    "summary": "A source-named segment surface with missing ontology identity. This is not a validated Couinaud-number assignment.",
+    "sourceName": "VH_F_left_superomedial_segment1",
+    "sourceLabel": "-",
+    "sourceConcept": "-",
+    "sourceNode": 17,
+    "sourceMesh": 12,
+    "sourceParent": 16,
+    "sourceAncestors": [
+      16,
+      12,
+      11,
+      0
+    ],
+    "sourceFile": "VH_F_Liver.glb",
+    "sourceSHA256": "ad9b0be0ff253e7bfe31bfffc00017dafce226d4f3e7804a81cbb4c2e269d598",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "-",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "-",
+      "ontologyid": "-",
+      "representation_of": "-",
+      "glb_file_of_single_organs": "VH_F_Liver&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 37,
+      "NORMAL": 38
+    },
+    "labelConflict": false,
+    "identityMissing": true,
+    "identityUncertain": true,
+    "labelNote": "Source label, ontologyid, representation_of and anatomical_structure_of are placeholders. The exact node name and hierarchy are retained. No Couinaud numeral, corrected identity or cross-reference counterpart is assigned. The literal node name ends in segment1; the suffix is retained as a source identifier, not interpreted as segment I.",
+    "overlapPeer": null,
+    "sources": [
+      "hra-liver-female"
+    ],
+    "synonyms": [
+      "-",
+      "left superomedial segment1",
+      "female",
+      "segment"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.16.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 1514,
+    "triangles": 2882,
+    "positionSHA256": "b29f16f82b74676c3ba426cc9fac4dbc1425c58ce1469f0970a60caaff5ed09c",
+    "normalSHA256": "c5f7071e79d3f7429860398650b050da3ca7db0f059fe3af852ddba6b2461f27",
+    "indexSHA256": "04d29f0f25a21e4688bc0660e683ee7ca51c07d3e6809d26ae8e63035d747377",
+    "bounds": [
+      [
+        -0.08796725422143936,
+        0.3303369879722595,
+        -0.06388180702924728
+      ],
+      [
+        0.01742900162935257,
+        0.4222026765346527,
+        0.003194032935425639
+      ]
+    ]
+  },
+  {
+    "id": "lv-female-18",
+    "name": "Left inferomedial segment \u00b7 source name only",
+    "reference": "female",
+    "group": "segment",
+    "role": "segment-source-node-18",
+    "summary": "A source-named segment surface with missing ontology identity. This is not a validated Couinaud-number assignment.",
+    "sourceName": "VH_F_left_inferomedial_segment",
+    "sourceLabel": "-",
+    "sourceConcept": "-",
+    "sourceNode": 18,
+    "sourceMesh": 13,
+    "sourceParent": 16,
+    "sourceAncestors": [
+      16,
+      12,
+      11,
+      0
+    ],
+    "sourceFile": "VH_F_Liver.glb",
+    "sourceSHA256": "ad9b0be0ff253e7bfe31bfffc00017dafce226d4f3e7804a81cbb4c2e269d598",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "-",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "-",
+      "ontologyid": "-",
+      "representation_of": "-",
+      "glb_file_of_single_organs": "VH_F_Liver&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 40,
+      "NORMAL": 41
+    },
+    "labelConflict": false,
+    "identityMissing": true,
+    "identityUncertain": true,
+    "labelNote": "Source label, ontologyid, representation_of and anatomical_structure_of are placeholders. The exact node name and hierarchy are retained. No Couinaud numeral, corrected identity or cross-reference counterpart is assigned.",
+    "overlapPeer": null,
+    "sources": [
+      "hra-liver-female"
+    ],
+    "synonyms": [
+      "-",
+      "left inferomedial segment",
+      "female",
+      "segment"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.16.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 792,
+    "triangles": 1476,
+    "positionSHA256": "f4c1b46fabb201cc622f655cb6f64f8428a3b9e1aa88679b01a90c881b177da1",
+    "normalSHA256": "dcae64648142be908b40c1b27c50fb500233baec7c0b46669dbe222170ac0a41",
+    "indexSHA256": "40151a8e6017c5a06464fc416f0d00c2be5030f4847a4731038a8b50c70e0297",
+    "bounds": [
+      [
+        -0.09451890736818314,
+        0.26950496435165405,
+        -0.023465557023882866
+      ],
+      [
+        -0.012802372686564922,
+        0.3317493498325348,
+        0.0051301876083016396
+      ]
+    ]
+  },
+  {
+    "id": "lv-female-19",
+    "name": "Quadrate lobe of liver",
+    "reference": "female",
+    "group": "lobe",
+    "role": "lobe-UBERON:0001116",
+    "summary": "A source-labelled caudate or quadrate surface. Lobe, functional segment and microscopic lobule are different concepts.",
+    "sourceName": "VH_F_quadrate_lobe",
+    "sourceLabel": "quadrate lobe of liver",
+    "sourceConcept": "UBERON:0001116",
+    "sourceNode": 19,
+    "sourceMesh": 14,
+    "sourceParent": 18,
+    "sourceAncestors": [
+      18,
+      16,
+      12,
+      11,
+      0
+    ],
+    "sourceFile": "VH_F_Liver.glb",
+    "sourceSHA256": "ad9b0be0ff253e7bfe31bfffc00017dafce226d4f3e7804a81cbb4c2e269d598",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFLiver",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "quadrate lobe of liver",
+      "ontologyid": "UBERON:0001116",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001116",
+      "glb_file_of_single_organs": "VH_F_Liver&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 43,
+      "NORMAL": 44
+    },
+    "labelConflict": false,
+    "identityMissing": false,
+    "identityUncertain": false,
+    "labelNote": "",
+    "overlapPeer": null,
+    "sources": [
+      "hra-liver-female"
+    ],
+    "synonyms": [
+      "quadrate lobe of liver",
+      "quadrate lobe",
+      "female",
+      "lobe"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.16.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 1066,
+    "triangles": 2008,
+    "positionSHA256": "90c47bc6a70cd07bdb5fc14b8f69ebe39e60262ceec17c423b0ea65050424ebc",
+    "normalSHA256": "1786dac919510e3dec7cf98d64fb6fcd5871c149aee9acd25049bb0fb40786c9",
+    "indexSHA256": "22f627451cfb1c9bf909405fd6368c1a5dea2ae92365e05b7309cee0dfe75806",
+    "bounds": [
+      [
+        -0.08777671307325363,
+        0.2659551501274109,
+        -0.06726440787315369
+      ],
+      [
+        -0.023581432178616524,
+        0.3320216238498688,
+        -0.0015856135869398713
+      ]
+    ]
+  },
+  {
+    "id": "lv-female-21",
+    "name": "Right anterosuperior segment \u00b7 source name only",
+    "reference": "female",
+    "group": "segment",
+    "role": "segment-source-node-21",
+    "summary": "A source-named segment surface with missing ontology identity. This is not a validated Couinaud-number assignment.",
+    "sourceName": "VH_F_right_anterosuperior_segment",
+    "sourceLabel": "-",
+    "sourceConcept": "-",
+    "sourceNode": 21,
+    "sourceMesh": 15,
+    "sourceParent": 20,
+    "sourceAncestors": [
+      20,
+      11,
+      0
+    ],
+    "sourceFile": "VH_F_Liver.glb",
+    "sourceSHA256": "ad9b0be0ff253e7bfe31bfffc00017dafce226d4f3e7804a81cbb4c2e269d598",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "-",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "-",
+      "ontologyid": "-",
+      "representation_of": "-",
+      "glb_file_of_single_organs": "VH_F_Liver&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 46,
+      "NORMAL": 47
+    },
+    "labelConflict": false,
+    "identityMissing": true,
+    "identityUncertain": true,
+    "labelNote": "Source label, ontologyid, representation_of and anatomical_structure_of are placeholders. The exact node name and hierarchy are retained. No Couinaud numeral, corrected identity or cross-reference counterpart is assigned.",
+    "overlapPeer": null,
+    "sources": [
+      "hra-liver-female"
+    ],
+    "synonyms": [
+      "-",
+      "right anterosuperior segment",
+      "female",
+      "segment"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.16.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 1352,
+    "triangles": 2550,
+    "positionSHA256": "13c5ccb0e923013480d79370acf7a8c00d613a2272a9ed166b7fd310a4ca02e2",
+    "normalSHA256": "61ac3a0e041838475e6cf3a2428638caed81b9756e71a2781477e266333b8966",
+    "indexSHA256": "f44fc5799cbf7d376812dd28172a6dc03b4703ebb8d021590ff3abaad5d5ac72",
+    "bounds": [
+      [
+        -0.13435009121894836,
+        0.33077284693717957,
+        -0.09502806514501572
+      ],
+      [
+        -0.023033007979393005,
+        0.4324268102645874,
+        -0.015604275278747082
+      ]
+    ]
+  },
+  {
+    "id": "lv-female-22",
+    "name": "Right posteroinferior segment \u00b7 source name only",
+    "reference": "female",
+    "group": "segment",
+    "role": "segment-source-node-22",
+    "summary": "A source-named segment surface with missing ontology identity. This is not a validated Couinaud-number assignment.",
+    "sourceName": "VH_F_right_posteroinferior_segment",
+    "sourceLabel": "-",
+    "sourceConcept": "-",
+    "sourceNode": 22,
+    "sourceMesh": 16,
+    "sourceParent": 20,
+    "sourceAncestors": [
+      20,
+      11,
+      0
+    ],
+    "sourceFile": "VH_F_Liver.glb",
+    "sourceSHA256": "ad9b0be0ff253e7bfe31bfffc00017dafce226d4f3e7804a81cbb4c2e269d598",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "-",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "-",
+      "ontologyid": "-",
+      "representation_of": "-",
+      "glb_file_of_single_organs": "VH_F_Liver&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 49,
+      "NORMAL": 50
+    },
+    "labelConflict": false,
+    "identityMissing": true,
+    "identityUncertain": true,
+    "labelNote": "Source label, ontologyid, representation_of and anatomical_structure_of are placeholders. The exact node name and hierarchy are retained. No Couinaud numeral, corrected identity or cross-reference counterpart is assigned.",
+    "overlapPeer": null,
+    "sources": [
+      "hra-liver-female"
+    ],
+    "synonyms": [
+      "-",
+      "right posteroinferior segment",
+      "female",
+      "segment"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.16.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 1260,
+    "triangles": 2386,
+    "positionSHA256": "64e5a82f1395dce20534912a54ff0a91cfb9848fe308abda0d125dde9b2b2bd4",
+    "normalSHA256": "5d6f0cbb161ba914a3b996824723ba9192d85230f9d0c1c3b420e7f7c5e3a4ef",
+    "indexSHA256": "c9a67936da6ba85e543e41a867138f0b36873c773aa94182a9d067a2fe5dbbc2",
+    "bounds": [
+      [
+        -0.1346474587917328,
+        0.2641414701938629,
+        -0.1522052139043808
+      ],
+      [
+        -0.037604816257953644,
+        0.3379945755004883,
+        -0.09006930887699127
+      ]
+    ]
+  },
+  {
+    "id": "lv-female-23",
+    "name": "Right posterosuperior segment \u00b7 source name only",
+    "reference": "female",
+    "group": "segment",
+    "role": "segment-source-node-23",
+    "summary": "A source-named segment surface with missing ontology identity. This is not a validated Couinaud-number assignment.",
+    "sourceName": "VH_F_right_posterosuperior_segment",
+    "sourceLabel": "-",
+    "sourceConcept": "-",
+    "sourceNode": 23,
+    "sourceMesh": 17,
+    "sourceParent": 20,
+    "sourceAncestors": [
+      20,
+      11,
+      0
+    ],
+    "sourceFile": "VH_F_Liver.glb",
+    "sourceSHA256": "ad9b0be0ff253e7bfe31bfffc00017dafce226d4f3e7804a81cbb4c2e269d598",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "-",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "-",
+      "ontologyid": "-",
+      "representation_of": "-",
+      "glb_file_of_single_organs": "VH_F_Liver&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 52,
+      "NORMAL": 53
+    },
+    "labelConflict": false,
+    "identityMissing": true,
+    "identityUncertain": true,
+    "labelNote": "Source label, ontologyid, representation_of and anatomical_structure_of are placeholders. The exact node name and hierarchy are retained. No Couinaud numeral, corrected identity or cross-reference counterpart is assigned.",
+    "overlapPeer": null,
+    "sources": [
+      "hra-liver-female"
+    ],
+    "synonyms": [
+      "-",
+      "right posterosuperior segment",
+      "female",
+      "segment"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.16.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 1608,
+    "triangles": 3076,
+    "positionSHA256": "b066b0de669bfa5cd85ec0527b40a686bdbf2b2a7ffd85278fe5cc316036abbe",
+    "normalSHA256": "6de3af4a66f38d1bfe7128bbede9cee204f00feef09db3cadcd35cbf0c3f2a55",
+    "indexSHA256": "e7f72232b54f5977a5a6a4849a0e8f0a6528fb036a6e757675681f12ea834508",
+    "bounds": [
+      [
+        -0.1343110352754593,
+        0.3299861550331116,
+        -0.15377701818943024
+      ],
+      [
+        -0.0322432704269886,
+        0.4253510534763336,
+        -0.09024777263402939
+      ]
+    ]
+  },
+  {
+    "id": "lv-female-24",
+    "name": "Right anteroinferior segment \u00b7 source name only",
+    "reference": "female",
+    "group": "segment",
+    "role": "segment-source-node-24",
+    "summary": "A source-named segment surface with missing ontology identity. This is not a validated Couinaud-number assignment.",
+    "sourceName": "VH_F_right_anteroinferior_segment",
+    "sourceLabel": "-",
+    "sourceConcept": "-",
+    "sourceNode": 24,
+    "sourceMesh": 18,
+    "sourceParent": 20,
+    "sourceAncestors": [
+      20,
+      11,
+      0
+    ],
+    "sourceFile": "VH_F_Liver.glb",
+    "sourceSHA256": "ad9b0be0ff253e7bfe31bfffc00017dafce226d4f3e7804a81cbb4c2e269d598",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "-",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "-",
+      "ontologyid": "-",
+      "representation_of": "-",
+      "glb_file_of_single_organs": "VH_F_Liver&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 55,
+      "NORMAL": 56
+    },
+    "labelConflict": false,
+    "identityMissing": true,
+    "identityUncertain": true,
+    "labelNote": "Source label, ontologyid, representation_of and anatomical_structure_of are placeholders. The exact node name and hierarchy are retained. No Couinaud numeral, corrected identity or cross-reference counterpart is assigned.",
+    "overlapPeer": null,
+    "sources": [
+      "hra-liver-female"
+    ],
+    "synonyms": [
+      "-",
+      "right anteroinferior segment",
+      "female",
+      "segment"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.16.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 1291,
+    "triangles": 2418,
+    "positionSHA256": "ea7dbf3d0c3619e2998dccc2285f65811b211bcf5ee8976e92bdfb4ff84ba59e",
+    "normalSHA256": "74e5d33c8eaa390208d5aa1fb8dd501e287c7d3e0bc2bfd411ae7c54d1def8c3",
+    "indexSHA256": "1276088454403467f5190ad208d39df1abf089ec152e09919a3515c5ae5306c8",
+    "bounds": [
+      [
+        -0.1347273588180542,
+        0.2626878321170807,
+        -0.09282089024782181
+      ],
+      [
+        -0.04517248645424843,
+        0.3379945755004883,
+        -0.011963991448283195
+      ]
+    ]
+  },
+  {
+    "id": "lv-female-25",
+    "name": "Caudate lobe of liver",
+    "reference": "female",
+    "group": "lobe",
+    "role": "lobe-UBERON:0001117",
+    "summary": "A source-labelled caudate or quadrate surface. Lobe, functional segment and microscopic lobule are different concepts.",
+    "sourceName": "VH_F_caudate_lobe",
+    "sourceLabel": "caudate lobe of liver",
+    "sourceConcept": "UBERON:0001117",
+    "sourceNode": 25,
+    "sourceMesh": 19,
+    "sourceParent": 20,
+    "sourceAncestors": [
+      20,
+      11,
+      0
+    ],
+    "sourceFile": "VH_F_Liver.glb",
+    "sourceSHA256": "ad9b0be0ff253e7bfe31bfffc00017dafce226d4f3e7804a81cbb4c2e269d598",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFLiver",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "caudate lobe of liver",
+      "ontologyid": "UBERON:0001117",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001117",
+      "glb_file_of_single_organs": "VH_F_Liver&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 58,
+      "NORMAL": 59
+    },
+    "labelConflict": false,
+    "identityMissing": false,
+    "identityUncertain": false,
+    "labelNote": " Source hierarchy differs: the female caudate is under the right-lobe group, while the male is directly under the segment container. No functional lobe assignment is inferred.",
+    "overlapPeer": null,
+    "sources": [
+      "hra-liver-female"
+    ],
+    "synonyms": [
+      "caudate lobe of liver",
+      "caudate lobe",
+      "female",
+      "lobe"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.16.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 2779,
+    "triangles": 5354,
+    "positionSHA256": "c1b70713bc8f53aa725da9be092e616b6bbcf06bad516594b490ac84be0bfb06",
+    "normalSHA256": "abf54ce2221890d15bb5258d93d075dfe910e52e092423d36433d1d859b7ada9",
+    "indexSHA256": "54890b3693e7670ba3c727aab21c43cf781ba1e7240f0520d09c499a43aab250",
+    "bounds": [
+      [
+        -0.050473518669605255,
+        0.2979976534843445,
+        -0.11662663519382477
+      ],
+      [
+        0.030446423217654228,
+        0.4120492935180664,
+        -0.04998481646180153
+      ]
+    ]
+  },
+  {
+    "id": "lv-female-27",
+    "name": "Coronary ligament of liver",
+    "reference": "female",
+    "group": "ligament",
+    "role": "ligament-UBERON:0013138",
+    "summary": "A supplied liver-associated ligament surface in this reference frame. No force, attachment mechanics or contained vessel geometry is measured.",
+    "sourceName": "VH_F_coronary_ligament_of_liver",
+    "sourceLabel": "coronary ligament of liver",
+    "sourceConcept": "UBERON:0013138",
+    "sourceNode": 27,
+    "sourceMesh": 20,
+    "sourceParent": 26,
+    "sourceAncestors": [
+      26,
+      0
+    ],
+    "sourceFile": "VH_F_Liver.glb",
+    "sourceSHA256": "ad9b0be0ff253e7bfe31bfffc00017dafce226d4f3e7804a81cbb4c2e269d598",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFLiver",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "coronary ligament of liver",
+      "ontologyid": "UBERON:0013138",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0013138",
+      "glb_file_of_single_organs": "VH_F_Liver&lf;"
+    },
+    "sourceMaterial": 1,
+    "sourceAttributes": {
+      "POSITION": 61,
+      "NORMAL": 62
+    },
+    "labelConflict": false,
+    "identityMissing": false,
+    "identityUncertain": false,
+    "labelNote": "",
+    "overlapPeer": null,
+    "sources": [
+      "hra-liver-female"
+    ],
+    "synonyms": [
+      "coronary ligament of liver",
+      "coronary ligament of liver",
+      "female",
+      "ligament"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.16.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 1232,
+    "triangles": 2426,
+    "positionSHA256": "5ad06326070a937b6c11c7d6b1accb361545253860ed00e721393537dfe87794",
+    "normalSHA256": "bbf82f54e63c530d75e9658120dbb7bc3c52d9a7f242e0ef13d01830645a7608",
+    "indexSHA256": "2f1a10a41a21c3f903bbf7794b5de595f0ea1cd2658827f79827640c4f6797ee",
+    "bounds": [
+      [
+        -0.12351681292057037,
+        0.29991981387138367,
+        -0.14340360462665558
+      ],
+      [
+        0.038809455931186676,
+        0.4223542809486389,
+        -0.0503590852022171
+      ]
+    ]
+  },
+  {
+    "id": "lv-female-28",
+    "name": "Falciform ligament",
+    "reference": "female",
+    "group": "ligament",
+    "role": "ligament-UBERON:0001247",
+    "summary": "A supplied liver-associated ligament surface in this reference frame. No force, attachment mechanics or contained vessel geometry is measured.",
+    "sourceName": "VH_F_falciform_ligament",
+    "sourceLabel": "falciform ligament",
+    "sourceConcept": "UBERON:0001247",
+    "sourceNode": 28,
+    "sourceMesh": 21,
+    "sourceParent": 26,
+    "sourceAncestors": [
+      26,
+      0
+    ],
+    "sourceFile": "VH_F_Liver.glb",
+    "sourceSHA256": "ad9b0be0ff253e7bfe31bfffc00017dafce226d4f3e7804a81cbb4c2e269d598",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFLiver",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "falciform ligament",
+      "ontologyid": "UBERON:0001247",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001247",
+      "glb_file_of_single_organs": "VH_F_Liver&lf;"
+    },
+    "sourceMaterial": 1,
+    "sourceAttributes": {
+      "POSITION": 64,
+      "NORMAL": 65
+    },
+    "labelConflict": false,
+    "identityMissing": false,
+    "identityUncertain": false,
+    "labelNote": "",
+    "overlapPeer": null,
+    "sources": [
+      "hra-liver-female"
+    ],
+    "synonyms": [
+      "falciform ligament",
+      "falciform ligament",
+      "female",
+      "ligament"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.16.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 268,
+    "triangles": 516,
+    "positionSHA256": "5e9f28c24258f2097fb511c32fee7888266edd801584dbf8582956627363de96",
+    "normalSHA256": "54882d2fba10fd36b12b6c86346a8f3d58aec007f721488e454372289bc7c8cc",
+    "indexSHA256": "2d0965aa060334b7bead51700e9ab0e15905b64080131913f24c8c531b130087",
+    "bounds": [
+      [
+        -0.03852479159832001,
+        0.29369208216667175,
+        -0.051487039774656296
+      ],
+      [
+        0.016790499910712242,
+        0.401004821062088,
+        0.007835148833692074
+      ]
+    ]
+  },
+  {
+    "id": "lv-female-29",
+    "name": "Triangular ligament of liver",
+    "reference": "female",
+    "group": "ligament",
+    "role": "ligament-UBERON:0035444",
+    "summary": "A supplied liver-associated ligament surface in this reference frame. No force, attachment mechanics or contained vessel geometry is measured.",
+    "sourceName": "VH_F_triangular_ligament_of_liver",
+    "sourceLabel": "triangular ligament of liver",
+    "sourceConcept": "UBERON:0035444",
+    "sourceNode": 29,
+    "sourceMesh": 22,
+    "sourceParent": 26,
+    "sourceAncestors": [
+      26,
+      0
+    ],
+    "sourceFile": "VH_F_Liver.glb",
+    "sourceSHA256": "ad9b0be0ff253e7bfe31bfffc00017dafce226d4f3e7804a81cbb4c2e269d598",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFLiver",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "triangular ligament of liver",
+      "ontologyid": "UBERON:0035444",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0035444",
+      "glb_file_of_single_organs": "VH_F_Liver&lf;"
+    },
+    "sourceMaterial": 1,
+    "sourceAttributes": {
+      "POSITION": 67,
+      "NORMAL": 68
+    },
+    "labelConflict": false,
+    "identityMissing": false,
+    "identityUncertain": false,
+    "labelNote": "",
+    "overlapPeer": null,
+    "sources": [
+      "hra-liver-female"
+    ],
+    "synonyms": [
+      "triangular ligament of liver",
+      "triangular ligament of liver",
+      "female",
+      "ligament"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.16.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 152,
+    "triangles": 276,
+    "positionSHA256": "2c3b80186f63ae5f64098ec9ac9d17619b5090bcaeab6e747d8a60abaa3c8482",
+    "normalSHA256": "6f2d80cee7bc62f299fa89401b7e121c0a10bffc4cd8c18713f1804dbf10953f",
+    "indexSHA256": "7a0decf32c47e12a6757d02511d56ada20ba74c74359fc282c9c1ec688983911",
+    "bounds": [
+      [
+        0.031979747116565704,
+        0.39306342601776123,
+        -0.08140312880277634
+      ],
+      [
+        0.06642086058855057,
+        0.4005005657672882,
+        -0.07174532860517502
+      ]
+    ]
+  },
+  {
+    "id": "lv-female-30",
+    "name": "Ligamentum venosum",
+    "reference": "female",
+    "group": "ligament",
+    "role": "ligament-UBERON:0006587",
+    "summary": "A supplied liver-associated ligament surface in this reference frame. No force, attachment mechanics or contained vessel geometry is measured.",
+    "sourceName": "VH_F_ligamentum_venosum",
+    "sourceLabel": "ligamentum venosum",
+    "sourceConcept": "UBERON:0006587",
+    "sourceNode": 30,
+    "sourceMesh": 23,
+    "sourceParent": 26,
+    "sourceAncestors": [
+      26,
+      0
+    ],
+    "sourceFile": "VH_F_Liver.glb",
+    "sourceSHA256": "ad9b0be0ff253e7bfe31bfffc00017dafce226d4f3e7804a81cbb4c2e269d598",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFLiver",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "ligamentum venosum",
+      "ontologyid": "UBERON:0006587",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006587",
+      "glb_file_of_single_organs": "VH_F_Liver&lf;"
+    },
+    "sourceMaterial": 1,
+    "sourceAttributes": {
+      "POSITION": 70,
+      "NORMAL": 71
+    },
+    "labelConflict": false,
+    "identityMissing": false,
+    "identityUncertain": false,
+    "labelNote": "",
+    "overlapPeer": null,
+    "sources": [
+      "hra-liver-female"
+    ],
+    "synonyms": [
+      "ligamentum venosum",
+      "ligamentum venosum",
+      "female",
+      "ligament"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.16.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 364,
+    "triangles": 702,
+    "positionSHA256": "a9e8db29b755441b32e8b6118bd6941d357bc81f0f2fb6b86f089eb2cdc12b16",
+    "normalSHA256": "aba4a9b1173b7cc6d6168493fdf5b95920c4eeebd658d3b342103093eb7c3494",
+    "indexSHA256": "137f117fac0de2d3ed41f76d2fcdff11606a6f3fa78591d2a21a7d7c610aa694",
+    "bounds": [
+      [
+        -0.002934637013822794,
+        0.3137408196926117,
+        -0.08456677943468094
+      ],
+      [
+        0.0384419709444046,
+        0.3987853527069092,
+        -0.04972543194890022
+      ]
+    ]
+  },
+  {
+    "id": "lv-female-31",
+    "name": "Round ligament of liver",
+    "reference": "female",
+    "group": "ligament",
+    "role": "ligament-UBERON:0006588",
+    "summary": "A supplied liver-associated ligament surface in this reference frame. No force, attachment mechanics or contained vessel geometry is measured.",
+    "sourceName": "VH_F_round_ligament_of_liver",
+    "sourceLabel": "round ligament of liver",
+    "sourceConcept": "UBERON:0006588",
+    "sourceNode": 31,
+    "sourceMesh": 24,
+    "sourceParent": 26,
+    "sourceAncestors": [
+      26,
+      0
+    ],
+    "sourceFile": "VH_F_Liver.glb",
+    "sourceSHA256": "ad9b0be0ff253e7bfe31bfffc00017dafce226d4f3e7804a81cbb4c2e269d598",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFLiver",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "round ligament of liver",
+      "ontologyid": "UBERON:0006588",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006588",
+      "glb_file_of_single_organs": "VH_F_Liver&lf;"
+    },
+    "sourceMaterial": 1,
+    "sourceAttributes": {
+      "POSITION": 73,
+      "NORMAL": 74
+    },
+    "labelConflict": false,
+    "identityMissing": false,
+    "identityUncertain": false,
+    "labelNote": "",
+    "overlapPeer": null,
+    "sources": [
+      "hra-liver-female"
+    ],
+    "synonyms": [
+      "round ligament of liver",
+      "round ligament of liver",
+      "female",
+      "ligament"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.16.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 294,
+    "triangles": 558,
+    "positionSHA256": "a3bd07630ef7b7163510796c2304ece5729f73559c22215898a14adaf3524def",
+    "normalSHA256": "da3362fa13a2a0da798f21eb666643bf3e2a7b72310a48d729a014ba27608ad2",
+    "indexSHA256": "c8275a7f744a0dfca5bbed93f4830e0ad76d075edb8c7a3ba490014dc3f473bf",
+    "bounds": [
+      [
+        -0.04196837916970253,
+        0.28625234961509705,
+        -0.04293685406446457
+      ],
+      [
+        -0.017031706869602203,
+        0.3243442177772522,
+        0.0030297674238681793
+      ]
+    ]
+  },
+  {
+    "id": "lv-female-32",
+    "name": "Hepatoduodenal ligament",
+    "reference": "female",
+    "group": "ligament",
+    "role": "ligament-UBERON:0012472",
+    "summary": "A supplied liver-associated ligament surface in this reference frame. No force, attachment mechanics or contained vessel geometry is measured.",
+    "sourceName": "VH_F_hepataduodenal_ligament",
+    "sourceLabel": "hepatoduodenal ligament",
+    "sourceConcept": "UBERON:0012472",
+    "sourceNode": 32,
+    "sourceMesh": 25,
+    "sourceParent": 26,
+    "sourceAncestors": [
+      26,
+      0
+    ],
+    "sourceFile": "VH_F_Liver.glb",
+    "sourceSHA256": "ad9b0be0ff253e7bfe31bfffc00017dafce226d4f3e7804a81cbb4c2e269d598",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFLiver",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "hepatoduodenal ligament",
+      "ontologyid": "UBERON:0012472",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0012472",
+      "glb_file_of_single_organs": "VH_F_Liver&lf;"
+    },
+    "sourceMaterial": 1,
+    "sourceAttributes": {
+      "POSITION": 76,
+      "NORMAL": 77
+    },
+    "labelConflict": false,
+    "identityMissing": false,
+    "identityUncertain": false,
+    "labelNote": "",
+    "overlapPeer": null,
+    "sources": [
+      "hra-liver-female"
+    ],
+    "synonyms": [
+      "hepatoduodenal ligament",
+      "hepataduodenal ligament",
+      "female",
+      "ligament"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.16.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 568,
+    "triangles": 1094,
+    "positionSHA256": "bb12149730e59220144743dc09a9481d52a0c8cc4a06a9ad2972a92fdda6984e",
+    "normalSHA256": "06c286043ca03f2463db0a6005255138e0f2e07851c7a65a57ba8646f4d37fbc",
+    "indexSHA256": "a2f9e4677ef095c9286eda8bdd1cf9d86836f170d59011069298ccb2497e4139",
+    "bounds": [
+      [
+        -0.06146339327096939,
+        0.2921672463417053,
+        -0.07472928613424301
+      ],
+      [
+        -0.0006794559303671122,
+        0.32219669222831726,
+        -0.0361003503203392
+      ]
+    ]
+  },
+  {
+    "id": "lv-male-1",
+    "name": "Bare area of liver",
+    "reference": "male",
+    "group": "patch",
+    "role": "patch-UBERON:0001149",
+    "summary": "A source surface-region annotation. An impression or porta-hepatis patch is not the neighbouring organ, a vessel or a hollow duct.",
+    "sourceName": "VH_M_bare_area_of_liver",
+    "sourceLabel": "bare area of liver",
+    "sourceConcept": "UBERON:0001149",
+    "sourceNode": 1,
+    "sourceMesh": 0,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceFile": "VH_M_Liver.glb",
+    "sourceSHA256": "e94f18646d1b8f72cc45b92bdd67bbb4eb71d5bf954888bc8b8f8b52b3940b6a",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMLiver",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "bare area of liver",
+      "ontologyid": "UBERON:0001149",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001149",
+      "glb_file_of_single_organs": "VH_M_Liver&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 1,
+      "NORMAL": 2
+    },
+    "labelConflict": false,
+    "identityMissing": false,
+    "identityUncertain": false,
+    "labelNote": " The male porta-hepatis triangles are an exact oriented position/normal subset of the bare-area object. The viewer keeps these two alternatives mutually exclusive; both originals and runtime payloads are retained.",
+    "overlapPeer": "lv-male-10",
+    "sources": [
+      "hra-liver-male"
+    ],
+    "synonyms": [
+      "bare area of liver",
+      "bare area of liver",
+      "male",
+      "patch"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.16.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 1445,
+    "triangles": 2720,
+    "positionSHA256": "53653fc9b168d1caa45e4d9a9599ba9c421c7a617a2368bb64e7d5c4ed802ec1",
+    "normalSHA256": "d5c9e1482feefe018fd0f4d481b258e77d7e21f5a8f3c3709fb608b7c5fa8710",
+    "indexSHA256": "cc717f41d39eaf2112139312ccc68ca4381e070ee9b961a2ed78f8053ecdd1d4",
+    "bounds": [
+      [
+        -0.07697205245494843,
+        0.336538702249527,
+        -0.08484674245119095
+      ],
+      [
+        0.011173930950462818,
+        0.4361480474472046,
+        0.04081015661358833
+      ]
+    ]
+  },
+  {
+    "id": "lv-male-2",
+    "name": "Capsule of the liver",
+    "reference": "male",
+    "group": "envelope",
+    "role": "envelope-UBERON:0016479",
+    "summary": "The source-labelled liver capsule surface. Its geometry does not establish a measured histological capsule thickness.",
+    "sourceName": "VH_M_liver_capsule",
+    "sourceLabel": "capsule of the liver",
+    "sourceConcept": "UBERON:0016479",
+    "sourceNode": 2,
+    "sourceMesh": 1,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceFile": "VH_M_Liver.glb",
+    "sourceSHA256": "e94f18646d1b8f72cc45b92bdd67bbb4eb71d5bf954888bc8b8f8b52b3940b6a",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMLiver",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "capsule of the liver",
+      "ontologyid": "UBERON:0016479",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0016479",
+      "glb_file_of_single_organs": "VH_M_Liver&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 4,
+      "NORMAL": 5
+    },
+    "labelConflict": false,
+    "identityMissing": false,
+    "identityUncertain": false,
+    "labelNote": "",
+    "overlapPeer": null,
+    "sources": [
+      "hra-liver-male"
+    ],
+    "synonyms": [
+      "capsule of the liver",
+      "liver capsule",
+      "male",
+      "envelope"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.16.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 13930,
+    "triangles": 27860,
+    "positionSHA256": "b581d20245c887430090da9f0c59dc41368b1922a1142e0a7713a2aa66438a55",
+    "normalSHA256": "fb44eefdc69134cf1779dadbf00114eb5384022ade7c7e342f802fea88eca6c9",
+    "indexSHA256": "724e79b2a94c9c891276dcf9233e719eecb9bdd3c73df958b1907b5491b987ac",
+    "bounds": [
+      [
+        -0.13326875865459442,
+        0.2799736559391022,
+        -0.08559804409742355
+      ],
+      [
+        0.05809883773326874,
+        0.45452821254730225,
+        0.10830485075712204
+      ]
+    ]
+  },
+  {
+    "id": "lv-male-3",
+    "name": "Diaphragmatic surface of liver",
+    "reference": "male",
+    "group": "patch",
+    "role": "patch-FMA:15729",
+    "summary": "A source surface-region annotation. An impression or porta-hepatis patch is not the neighbouring organ, a vessel or a hollow duct.",
+    "sourceName": "VH_M_diaphragmatic_surface",
+    "sourceLabel": "diaphragmatic surface of liver",
+    "sourceConcept": "FMA:15729",
+    "sourceNode": 3,
+    "sourceMesh": 2,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceFile": "VH_M_Liver.glb",
+    "sourceSHA256": "e94f18646d1b8f72cc45b92bdd67bbb4eb71d5bf954888bc8b8f8b52b3940b6a",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMLiver",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "diaphragmatic surface of liver",
+      "ontologyid": "FMA:15729",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_15729",
+      "glb_file_of_single_organs": "VH_M_Liver&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 7,
+      "NORMAL": 8
+    },
+    "labelConflict": false,
+    "identityMissing": false,
+    "identityUncertain": false,
+    "labelNote": "",
+    "overlapPeer": null,
+    "sources": [
+      "hra-liver-male"
+    ],
+    "synonyms": [
+      "diaphragmatic surface of liver",
+      "diaphragmatic surface",
+      "male",
+      "patch"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.16.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 3968,
+    "triangles": 7746,
+    "positionSHA256": "34490498a859fd832a1b49569904bdac9af2a2569ba34455d6ccd1decd86102e",
+    "normalSHA256": "1cf38e07233bc7401cb16f652fd3fb7a0922498879b5c2f2929a12e9ca09de7e",
+    "indexSHA256": "7aa2a94e4055466a1f6c73cac13eacf2fa4131ee9d495f68b6caa87c75e033aa",
+    "bounds": [
+      [
+        -0.11457083374261856,
+        0.2810938060283661,
+        -0.08101830631494522
+      ],
+      [
+        0.05706906318664551,
+        0.42973974347114563,
+        0.10597842931747437
+      ]
+    ]
+  },
+  {
+    "id": "lv-male-4",
+    "name": "Suprarenal impression of liver",
+    "reference": "male",
+    "group": "patch",
+    "role": "patch-FMA:14489",
+    "summary": "A source surface-region annotation. An impression or porta-hepatis patch is not the neighbouring organ, a vessel or a hollow duct.",
+    "sourceName": "VH_M_suprarenal_impression_of_liver",
+    "sourceLabel": "Suprarenal impression of liver",
+    "sourceConcept": "FMA:14489",
+    "sourceNode": 4,
+    "sourceMesh": 3,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceFile": "VH_M_Liver.glb",
+    "sourceSHA256": "e94f18646d1b8f72cc45b92bdd67bbb4eb71d5bf954888bc8b8f8b52b3940b6a",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMLiver",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "Suprarenal impression of liver",
+      "ontologyid": "FMA:14489",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_14489",
+      "glb_file_of_single_organs": "VH_M_Liver&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 10,
+      "NORMAL": 11
+    },
+    "labelConflict": false,
+    "identityMissing": false,
+    "identityUncertain": false,
+    "labelNote": "",
+    "overlapPeer": null,
+    "sources": [
+      "hra-liver-male"
+    ],
+    "synonyms": [
+      "Suprarenal impression of liver",
+      "suprarenal impression of liver",
+      "male",
+      "patch"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.16.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 58,
+    "triangles": 90,
+    "positionSHA256": "142c8aa2bc9fdab976f78478ec7fa80e6a2c9c66b323444874a6da940b087d8b",
+    "normalSHA256": "ce774a5ccb6bfd84c6822c11189e4a53315c5be71fe84413941345106d5b3306",
+    "indexSHA256": "6e2e41d31eb4fb07cddec687ac7f287c96e14f472e3bc5f4a8d6005c3ca8df11",
+    "bounds": [
+      [
+        -0.056261803954839706,
+        0.333890825510025,
+        -0.05364684388041496
+      ],
+      [
+        -0.03605308756232262,
+        0.3485426604747772,
+        -0.01446562260389328
+      ]
+    ]
+  },
+  {
+    "id": "lv-male-5",
+    "name": "Renal impression of liver",
+    "reference": "male",
+    "group": "patch",
+    "role": "patch-FMA:14488",
+    "summary": "A source surface-region annotation. An impression or porta-hepatis patch is not the neighbouring organ, a vessel or a hollow duct.",
+    "sourceName": "VH_M_renal_impression_of_liver",
+    "sourceLabel": "renal impression of liver",
+    "sourceConcept": "FMA:14488",
+    "sourceNode": 5,
+    "sourceMesh": 4,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceFile": "VH_M_Liver.glb",
+    "sourceSHA256": "e94f18646d1b8f72cc45b92bdd67bbb4eb71d5bf954888bc8b8f8b52b3940b6a",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMLiver",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "renal impression of liver",
+      "ontologyid": "FMA:14488",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_14488",
+      "glb_file_of_single_organs": "VH_M_Liver&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 13,
+      "NORMAL": 14
+    },
+    "labelConflict": false,
+    "identityMissing": false,
+    "identityUncertain": false,
+    "labelNote": "",
+    "overlapPeer": null,
+    "sources": [
+      "hra-liver-male"
+    ],
+    "synonyms": [
+      "renal impression of liver",
+      "renal impression of liver",
+      "male",
+      "patch"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.16.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 242,
+    "triangles": 426,
+    "positionSHA256": "2227cd37e9116138341b153124db7483654dec78ee2ac5604bcec7238b8316ec",
+    "normalSHA256": "dc49b49f10d9577052cbdee4ddf4291db9d2154c26081dd56f40a7d81fc5c56b",
+    "indexSHA256": "af1fbb6eaf40c5684461547eba6940979aa095b94d25163d1f83ad4767953f2e",
+    "bounds": [
+      [
+        -0.10155130177736282,
+        0.29618221521377563,
+        -0.056887153536081314
+      ],
+      [
+        -0.05243277549743652,
+        0.34248557686805725,
+        -0.00936608575284481
+      ]
+    ]
+  },
+  {
+    "id": "lv-male-6",
+    "name": "Gastric impression of liver",
+    "reference": "male",
+    "group": "patch",
+    "role": "patch-FMA:14487",
+    "summary": "A source surface-region annotation. An impression or porta-hepatis patch is not the neighbouring organ, a vessel or a hollow duct.",
+    "sourceName": "VH_M_gastric_impression_of_liver",
+    "sourceLabel": "gastric impression of liver",
+    "sourceConcept": "FMA:14487",
+    "sourceNode": 6,
+    "sourceMesh": 5,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceFile": "VH_M_Liver.glb",
+    "sourceSHA256": "e94f18646d1b8f72cc45b92bdd67bbb4eb71d5bf954888bc8b8f8b52b3940b6a",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMLiver",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "gastric impression of liver",
+      "ontologyid": "FMA:14487",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_14487",
+      "glb_file_of_single_organs": "VH_M_Liver&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 16,
+      "NORMAL": 17
+    },
+    "labelConflict": false,
+    "identityMissing": false,
+    "identityUncertain": false,
+    "labelNote": "",
+    "overlapPeer": null,
+    "sources": [
+      "hra-liver-male"
+    ],
+    "synonyms": [
+      "gastric impression of liver",
+      "gastric impression of liver",
+      "male",
+      "patch"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.16.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 344,
+    "triangles": 630,
+    "positionSHA256": "128d5c28b135c82aa41d52d630e8c82eb91f7930455e54712e64a6ced3dcebae",
+    "normalSHA256": "c9ac7a66a4732fbe8d00bf5b093f0cc3803f75c6a69eddf611bcac15accdd30d",
+    "indexSHA256": "acaf6ce519db7622c0966bbc8bd57bd1b3f3acc0671b1cb75e61a3a1fe782a0f",
+    "bounds": [
+      [
+        -0.005365137942135334,
+        0.35535112023353577,
+        0.032389551401138306
+      ],
+      [
+        0.04839133471250534,
+        0.4137672781944275,
+        0.10135062783956528
+      ]
+    ]
+  },
+  {
+    "id": "lv-male-7",
+    "name": "Colic impression of liver",
+    "reference": "male",
+    "group": "patch",
+    "role": "patch-FMA:14484",
+    "summary": "A source surface-region annotation. An impression or porta-hepatis patch is not the neighbouring organ, a vessel or a hollow duct.",
+    "sourceName": "VH_M_colic_impression_of_liver",
+    "sourceLabel": "colic impression of liver",
+    "sourceConcept": "FMA:14484",
+    "sourceNode": 7,
+    "sourceMesh": 6,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceFile": "VH_M_Liver.glb",
+    "sourceSHA256": "e94f18646d1b8f72cc45b92bdd67bbb4eb71d5bf954888bc8b8f8b52b3940b6a",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMLiver",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "colic impression of liver",
+      "ontologyid": "FMA:14484",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_14484",
+      "glb_file_of_single_organs": "VH_M_Liver&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 19,
+      "NORMAL": 20
+    },
+    "labelConflict": false,
+    "identityMissing": false,
+    "identityUncertain": false,
+    "labelNote": "",
+    "overlapPeer": null,
+    "sources": [
+      "hra-liver-male"
+    ],
+    "synonyms": [
+      "colic impression of liver",
+      "colic impression of liver",
+      "male",
+      "patch"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.16.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 394,
+    "triangles": 728,
+    "positionSHA256": "0005c4b5f92cfd71b8f616ca4e915beeea384d788ca765f2dcefb20232c62bff",
+    "normalSHA256": "f63b707d49f88349fc278050d387ee4e40ef6a7c33780d01f992ee14a08db719",
+    "indexSHA256": "499604651c699f3eaddf330eec8420ecff27f94efa398b2142a5c64ad72cd505",
+    "bounds": [
+      [
+        -0.1112988293170929,
+        0.28517094254493713,
+        -0.0004908394766971469
+      ],
+      [
+        -0.06794004142284393,
+        0.3626404106616974,
+        0.06278575211763382
+      ]
+    ]
+  },
+  {
+    "id": "lv-male-8",
+    "name": "Esophageal impression of liver",
+    "reference": "male",
+    "group": "patch",
+    "role": "patch-FMA:14486",
+    "summary": "A source surface-region annotation. An impression or porta-hepatis patch is not the neighbouring organ, a vessel or a hollow duct.",
+    "sourceName": "VH_M_esophageal_impression_of_liver",
+    "sourceLabel": "esophageal impression of liver",
+    "sourceConcept": "FMA:14486",
+    "sourceNode": 8,
+    "sourceMesh": 7,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceFile": "VH_M_Liver.glb",
+    "sourceSHA256": "e94f18646d1b8f72cc45b92bdd67bbb4eb71d5bf954888bc8b8f8b52b3940b6a",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMLiver",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "esophageal impression of liver",
+      "ontologyid": "FMA:14486",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_14486",
+      "glb_file_of_single_organs": "VH_M_Liver&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 22,
+      "NORMAL": 23
+    },
+    "labelConflict": false,
+    "identityMissing": false,
+    "identityUncertain": false,
+    "labelNote": "",
+    "overlapPeer": null,
+    "sources": [
+      "hra-liver-male"
+    ],
+    "synonyms": [
+      "esophageal impression of liver",
+      "esophageal impression of liver",
+      "male",
+      "patch"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.16.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 130,
+    "triangles": 212,
+    "positionSHA256": "377bd9d517b6c795af55c4310b43ac34469f7f9e5cf89354ae303bf4a590d52a",
+    "normalSHA256": "8d53d4968099c48f4c97076dc6bc09b65f0c7baf4be9a9881f4b3b1de1bb4f46",
+    "indexSHA256": "7fef03e9b289129718411b34c3179d83ae2902c7e746fa31f0b9069f154cf60a",
+    "bounds": [
+      [
+        0.00610326137393713,
+        0.3733692169189453,
+        0.00771641219034791
+      ],
+      [
+        0.04303552955389023,
+        0.424752801656723,
+        0.03720159828662872
+      ]
+    ]
+  },
+  {
+    "id": "lv-male-9",
+    "name": "Duodenal impression of liver",
+    "reference": "male",
+    "group": "patch",
+    "role": "patch-FMA:14485",
+    "summary": "A source surface-region annotation. An impression or porta-hepatis patch is not the neighbouring organ, a vessel or a hollow duct.",
+    "sourceName": "VH_M_duodenal_impression_of_liver",
+    "sourceLabel": "duodenal impression of liver",
+    "sourceConcept": "FMA:14485",
+    "sourceNode": 9,
+    "sourceMesh": 8,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceFile": "VH_M_Liver.glb",
+    "sourceSHA256": "e94f18646d1b8f72cc45b92bdd67bbb4eb71d5bf954888bc8b8f8b52b3940b6a",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMLiver",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "duodenal impression of liver",
+      "ontologyid": "FMA:14485",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_14485",
+      "glb_file_of_single_organs": "VH_M_Liver&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 25,
+      "NORMAL": 26
+    },
+    "labelConflict": false,
+    "identityMissing": false,
+    "identityUncertain": false,
+    "labelNote": "",
+    "overlapPeer": null,
+    "sources": [
+      "hra-liver-male"
+    ],
+    "synonyms": [
+      "duodenal impression of liver",
+      "duodenal impression of liver",
+      "male",
+      "patch"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.16.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 95,
+    "triangles": 154,
+    "positionSHA256": "820b9362c033628d7bdf98b744701793da6dce2436cfceebb8ec9976a9e90af6",
+    "normalSHA256": "25fa491340483a7beccdada3701d144a6e1f6ba76acf7871e3acc378e43da7ac",
+    "indexSHA256": "5581c94b87d5d259254d1320ec8077639329cf53003cb305a367b14ea861526e",
+    "bounds": [
+      [
+        -0.07550007104873657,
+        0.3251473605632782,
+        -0.006266186013817787
+      ],
+      [
+        -0.04236959293484688,
+        0.3468237519264221,
+        0.010008711367845535
+      ]
+    ]
+  },
+  {
+    "id": "lv-male-10",
+    "name": "Porta hepatis",
+    "reference": "male",
+    "group": "patch",
+    "role": "patch-FMA:15758",
+    "summary": "A source surface-region annotation. An impression or porta-hepatis patch is not the neighbouring organ, a vessel or a hollow duct.",
+    "sourceName": "VH_M_porta_hepatis",
+    "sourceLabel": "porta hepatis",
+    "sourceConcept": "FMA:15758",
+    "sourceNode": 10,
+    "sourceMesh": 9,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceFile": "VH_M_Liver.glb",
+    "sourceSHA256": "e94f18646d1b8f72cc45b92bdd67bbb4eb71d5bf954888bc8b8f8b52b3940b6a",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMLiver",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "porta hepatis",
+      "ontologyid": "FMA:15758",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_15758",
+      "glb_file_of_single_organs": "VH_M_Liver&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 28,
+      "NORMAL": 29
+    },
+    "labelConflict": false,
+    "identityMissing": false,
+    "identityUncertain": false,
+    "labelNote": " The male porta-hepatis triangles are an exact oriented position/normal subset of the bare-area object. The viewer keeps these two alternatives mutually exclusive; both originals and runtime payloads are retained.",
+    "overlapPeer": "lv-male-1",
+    "sources": [
+      "hra-liver-male"
+    ],
+    "synonyms": [
+      "porta hepatis",
+      "porta hepatis",
+      "male",
+      "patch"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.16.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 387,
+    "triangles": 718,
+    "positionSHA256": "0be48784c1bfce668dd4e22cbe53c4c56a2f51a48a1b32bb424ba1ede4a78bfe",
+    "normalSHA256": "5a09908cd3c279e0daf350bd905ff787e16b4f8d7d540402b19602d64f1cc5db",
+    "indexSHA256": "f8d7e5c1ca73ce26a7f0434e7724d98477371f81684592412e6c648bd3645342",
+    "bounds": [
+      [
+        -0.06594423949718475,
+        0.3494909703731537,
+        0.0018255352042615414
+      ],
+      [
+        -0.003596556605771184,
+        0.3854832351207733,
+        0.04081015661358833
+      ]
+    ]
+  },
+  {
+    "id": "lv-male-12",
+    "name": "Caudate lobe of liver",
+    "reference": "male",
+    "group": "lobe",
+    "role": "lobe-UBERON:0001117",
+    "summary": "A source-labelled caudate or quadrate surface. Lobe, functional segment and microscopic lobule are different concepts.",
+    "sourceName": "VH_M_caudate_lobe_of_liver",
+    "sourceLabel": "caudate lobe of liver",
+    "sourceConcept": "UBERON:0001117",
+    "sourceNode": 12,
+    "sourceMesh": 10,
+    "sourceParent": 11,
+    "sourceAncestors": [
+      11,
+      0
+    ],
+    "sourceFile": "VH_M_Liver.glb",
+    "sourceSHA256": "e94f18646d1b8f72cc45b92bdd67bbb4eb71d5bf954888bc8b8f8b52b3940b6a",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMLiver",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "caudate lobe of liver",
+      "ontologyid": "UBERON:0001117",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001117",
+      "glb_file_of_single_organs": "VH_M_Liver&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 31,
+      "NORMAL": 32
+    },
+    "labelConflict": false,
+    "identityMissing": false,
+    "identityUncertain": false,
+    "labelNote": " Source hierarchy differs: the female caudate is under the right-lobe group, while the male is directly under the segment container. No functional lobe assignment is inferred.",
+    "overlapPeer": null,
+    "sources": [
+      "hra-liver-male"
+    ],
+    "synonyms": [
+      "caudate lobe of liver",
+      "caudate lobe of liver",
+      "male",
+      "lobe"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.16.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 1444,
+    "triangles": 2731,
+    "positionSHA256": "8ea1bfa3976dcf502c80082cdfec6af0f451dcfb9ece20e1a9f595dec088e625",
+    "normalSHA256": "22414e06bd3706652716e2186df176484148f7ff668df9393bebb790f5f5a81e",
+    "indexSHA256": "58a3e9779656381778d1236449959ad79b3103944714c85ac0fcf40b3ce8253e",
+    "bounds": [
+      [
+        -0.04399412125349045,
+        0.33827993273735046,
+        -0.03659430518746376
+      ],
+      [
+        0.01604624278843403,
+        0.4426083564758301,
+        0.029132166877388954
+      ]
+    ]
+  },
+  {
+    "id": "lv-male-14",
+    "name": "Right posteroinferior segment \u00b7 source name only",
+    "reference": "male",
+    "group": "segment",
+    "role": "segment-source-node-14",
+    "summary": "A source-named segment surface with missing ontology identity. This is not a validated Couinaud-number assignment.",
+    "sourceName": "VH_M_right_posteroinferior_segment",
+    "sourceLabel": "-",
+    "sourceConcept": "-",
+    "sourceNode": 14,
+    "sourceMesh": 11,
+    "sourceParent": 13,
+    "sourceAncestors": [
+      13,
+      11,
+      0
+    ],
+    "sourceFile": "VH_M_Liver.glb",
+    "sourceSHA256": "e94f18646d1b8f72cc45b92bdd67bbb4eb71d5bf954888bc8b8f8b52b3940b6a",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "-",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "-",
+      "ontologyid": "-",
+      "representation_of": "-",
+      "glb_file_of_single_organs": "VH_M_Liver&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 34,
+      "NORMAL": 35
+    },
+    "labelConflict": false,
+    "identityMissing": true,
+    "identityUncertain": true,
+    "labelNote": "Source label, ontologyid, representation_of and anatomical_structure_of are placeholders. The exact node name and hierarchy are retained. No Couinaud numeral, corrected identity or cross-reference counterpart is assigned.",
+    "overlapPeer": null,
+    "sources": [
+      "hra-liver-male"
+    ],
+    "synonyms": [
+      "-",
+      "right posteroinferior segment",
+      "male",
+      "segment"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.16.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 1111,
+    "triangles": 2066,
+    "positionSHA256": "cc165f3b9a14ef8773c0aa46dcf7441addd8d2334cacc10e160dbc20ee54548f",
+    "normalSHA256": "ce43af563f85273fee28bc4972600e110569dcd6921d90e054c1fb97746d0e12",
+    "indexSHA256": "6968961a4f437d6c16ca7ce817659cb0688d188ef47b16ab5bc801f270e991d6",
+    "bounds": [
+      [
+        -0.1316395103931427,
+        0.2838033139705658,
+        -0.08416742831468582
+      ],
+      [
+        -0.028586506843566895,
+        0.38467344641685486,
+        -0.007130329497158527
+      ]
+    ]
+  },
+  {
+    "id": "lv-male-15",
+    "name": "Right posterosuperior segment \u00b7 source name only",
+    "reference": "male",
+    "group": "segment",
+    "role": "segment-source-node-15",
+    "summary": "A source-named segment surface with missing ontology identity. This is not a validated Couinaud-number assignment.",
+    "sourceName": "VH_M_right_posterosuperior_segment",
+    "sourceLabel": "-",
+    "sourceConcept": "-",
+    "sourceNode": 15,
+    "sourceMesh": 12,
+    "sourceParent": 13,
+    "sourceAncestors": [
+      13,
+      11,
+      0
+    ],
+    "sourceFile": "VH_M_Liver.glb",
+    "sourceSHA256": "e94f18646d1b8f72cc45b92bdd67bbb4eb71d5bf954888bc8b8f8b52b3940b6a",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "-",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "-",
+      "ontologyid": "-",
+      "representation_of": "-",
+      "glb_file_of_single_organs": "VH_M_Liver&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 37,
+      "NORMAL": 38
+    },
+    "labelConflict": false,
+    "identityMissing": true,
+    "identityUncertain": true,
+    "labelNote": "Source label, ontologyid, representation_of and anatomical_structure_of are placeholders. The exact node name and hierarchy are retained. No Couinaud numeral, corrected identity or cross-reference counterpart is assigned.",
+    "overlapPeer": null,
+    "sources": [
+      "hra-liver-male"
+    ],
+    "synonyms": [
+      "-",
+      "right posterosuperior segment",
+      "male",
+      "segment"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.16.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 1055,
+    "triangles": 1961,
+    "positionSHA256": "919b3cf1fdaf12ef18ee2f4bc142d450c288dba36a5cdb075425659d88dc36bf",
+    "normalSHA256": "b94d9f10e559bc2c65ee56fa076b6d9d1f7eb591e2f04f6858359ff59fbf9f75",
+    "indexSHA256": "3e3e30b1de4861b1b1b7495cd98587188d3583f4bebe03ee3767ddda267dce13",
+    "bounds": [
+      [
+        -0.12873809039592743,
+        0.353319376707077,
+        -0.08463399112224579
+      ],
+      [
+        -0.02497340925037861,
+        0.44807055592536926,
+        -0.0038563250564038754
+      ]
+    ]
+  },
+  {
+    "id": "lv-male-16",
+    "name": "Right anterosuperior segment \u00b7 source name only",
+    "reference": "male",
+    "group": "segment",
+    "role": "segment-source-node-16",
+    "summary": "A source-named segment surface with missing ontology identity. This is not a validated Couinaud-number assignment.",
+    "sourceName": "VH_M_right_anterosuperior_segment",
+    "sourceLabel": "-",
+    "sourceConcept": "-",
+    "sourceNode": 16,
+    "sourceMesh": 13,
+    "sourceParent": 13,
+    "sourceAncestors": [
+      13,
+      11,
+      0
+    ],
+    "sourceFile": "VH_M_Liver.glb",
+    "sourceSHA256": "e94f18646d1b8f72cc45b92bdd67bbb4eb71d5bf954888bc8b8f8b52b3940b6a",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "-",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "-",
+      "ontologyid": "-",
+      "representation_of": "-",
+      "glb_file_of_single_organs": "VH_M_Liver&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 40,
+      "NORMAL": 41
+    },
+    "labelConflict": false,
+    "identityMissing": true,
+    "identityUncertain": true,
+    "labelNote": "Source label, ontologyid, representation_of and anatomical_structure_of are placeholders. The exact node name and hierarchy are retained. No Couinaud numeral, corrected identity or cross-reference counterpart is assigned.",
+    "overlapPeer": null,
+    "sources": [
+      "hra-liver-male"
+    ],
+    "synonyms": [
+      "-",
+      "right anterosuperior segment",
+      "male",
+      "segment"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.16.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 611,
+    "triangles": 1086,
+    "positionSHA256": "244bfd3723586d6db49e88d692234adb29740d064a2e1a508a21910de1db433c",
+    "normalSHA256": "a5829d954c76f24289814d8aab3399a4adfdc1d256a19a605c4a8095cb0ecad3",
+    "indexSHA256": "79025436f863c6d96d7138fd2012acba7e66efe2c64e30f9aaf077d1b205f107",
+    "bounds": [
+      [
+        -0.12900520861148834,
+        0.38467344641685486,
+        -0.015570755116641521
+      ],
+      [
+        -0.04051835834980011,
+        0.453429639339447,
+        0.07418999820947647
+      ]
+    ]
+  },
+  {
+    "id": "lv-male-17",
+    "name": "Right anteroinferior segment \u00b7 source name only",
+    "reference": "male",
+    "group": "segment",
+    "role": "segment-source-node-17",
+    "summary": "A source-named segment surface with missing ontology identity. This is not a validated Couinaud-number assignment.",
+    "sourceName": "VH_M_right_anteroinferior_segment",
+    "sourceLabel": "-",
+    "sourceConcept": "-",
+    "sourceNode": 17,
+    "sourceMesh": 14,
+    "sourceParent": 13,
+    "sourceAncestors": [
+      13,
+      11,
+      0
+    ],
+    "sourceFile": "VH_M_Liver.glb",
+    "sourceSHA256": "e94f18646d1b8f72cc45b92bdd67bbb4eb71d5bf954888bc8b8f8b52b3940b6a",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "-",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "-",
+      "ontologyid": "-",
+      "representation_of": "-",
+      "glb_file_of_single_organs": "VH_M_Liver&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 43,
+      "NORMAL": 44
+    },
+    "labelConflict": false,
+    "identityMissing": true,
+    "identityUncertain": true,
+    "labelNote": "Source label, ontologyid, representation_of and anatomical_structure_of are placeholders. The exact node name and hierarchy are retained. No Couinaud numeral, corrected identity or cross-reference counterpart is assigned.",
+    "overlapPeer": null,
+    "sources": [
+      "hra-liver-male"
+    ],
+    "synonyms": [
+      "-",
+      "right anteroinferior segment",
+      "male",
+      "segment"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.16.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 1919,
+    "triangles": 3665,
+    "positionSHA256": "bf91d99fd2cd3810672fbe69a81c63e5d619c3c5035d155582a70816a64ebb8c",
+    "normalSHA256": "cf977bd83a1377e24d3bf8fed51f868b4d9adfd36d718e33da0cd59e520275c6",
+    "indexSHA256": "5ed140af138a422a13402509dd34d853a0d83479f4b685bc21b3a4ddc3adc312",
+    "bounds": [
+      [
+        -0.13227854669094086,
+        0.28109419345855713,
+        -0.015573506243526936
+      ],
+      [
+        -0.04002301022410393,
+        0.40010157227516174,
+        0.0794910192489624
+      ]
+    ]
+  },
+  {
+    "id": "lv-male-20",
+    "name": "Left anterolateral segment \u00b7 source name only",
+    "reference": "male",
+    "group": "segment",
+    "role": "segment-source-node-20",
+    "summary": "A source-named segment surface with missing ontology identity. This is not a validated Couinaud-number assignment.",
+    "sourceName": "VH_M_left_anterolateral_segment",
+    "sourceLabel": "-",
+    "sourceConcept": "-",
+    "sourceNode": 20,
+    "sourceMesh": 15,
+    "sourceParent": 19,
+    "sourceAncestors": [
+      19,
+      18,
+      11,
+      0
+    ],
+    "sourceFile": "VH_M_Liver.glb",
+    "sourceSHA256": "e94f18646d1b8f72cc45b92bdd67bbb4eb71d5bf954888bc8b8f8b52b3940b6a",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "-",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "-",
+      "ontologyid": "-",
+      "representation_of": "-",
+      "glb_file_of_single_organs": "VH_M_Liver&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 46,
+      "NORMAL": 47
+    },
+    "labelConflict": false,
+    "identityMissing": true,
+    "identityUncertain": true,
+    "labelNote": "Source label, ontologyid, representation_of and anatomical_structure_of are placeholders. The exact node name and hierarchy are retained. No Couinaud numeral, corrected identity or cross-reference counterpart is assigned.",
+    "overlapPeer": null,
+    "sources": [
+      "hra-liver-male"
+    ],
+    "synonyms": [
+      "-",
+      "left anterolateral segment",
+      "male",
+      "segment"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.16.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 858,
+    "triangles": 1589,
+    "positionSHA256": "16b7557fae42ba8a983176dc578528ce59c4366edb151bb42c692fb57d5fa56e",
+    "normalSHA256": "d762568440b70c65b57ec75758edc1bcb70692d16eceada655b82d875754824f",
+    "indexSHA256": "002bc2927a42301e0632dc076a6ea26b790b70cf7061d74455a02f005cd3c4b4",
+    "bounds": [
+      [
+        -0.026168154552578926,
+        0.34795305132865906,
+        0.024784794077277184
+      ],
+      [
+        0.03903590887784958,
+        0.39733684062957764,
+        0.10733488202095032
+      ]
+    ]
+  },
+  {
+    "id": "lv-male-21",
+    "name": "Left posterolateral segment \u00b7 source name only",
+    "reference": "male",
+    "group": "segment",
+    "role": "segment-source-node-21",
+    "summary": "A source-named segment surface with missing ontology identity. This is not a validated Couinaud-number assignment.",
+    "sourceName": "VH_M_left_posterolateral_segment",
+    "sourceLabel": "-",
+    "sourceConcept": "-",
+    "sourceNode": 21,
+    "sourceMesh": 16,
+    "sourceParent": 19,
+    "sourceAncestors": [
+      19,
+      18,
+      11,
+      0
+    ],
+    "sourceFile": "VH_M_Liver.glb",
+    "sourceSHA256": "e94f18646d1b8f72cc45b92bdd67bbb4eb71d5bf954888bc8b8f8b52b3940b6a",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "-",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "-",
+      "ontologyid": "-",
+      "representation_of": "-",
+      "glb_file_of_single_organs": "VH_M_Liver&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 49,
+      "NORMAL": 50
+    },
+    "labelConflict": false,
+    "identityMissing": true,
+    "identityUncertain": true,
+    "labelNote": "Source label, ontologyid, representation_of and anatomical_structure_of are placeholders. The exact node name and hierarchy are retained. No Couinaud numeral, corrected identity or cross-reference counterpart is assigned.",
+    "overlapPeer": null,
+    "sources": [
+      "hra-liver-male"
+    ],
+    "synonyms": [
+      "-",
+      "left posterolateral segment",
+      "male",
+      "segment"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.16.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 781,
+    "triangles": 1442,
+    "positionSHA256": "5db91977902e143f666c25eb4ebe61ff72bb355da68e790d6e4c447207160f0a",
+    "normalSHA256": "914fa322fd961c23153d42f5c01efaf398a515e613a77c90d1af08d7895dea31",
+    "indexSHA256": "39453f60f92d2b4ad83baf557ce8cf9a4aa7ff677df2923df563d8376ae38565",
+    "bounds": [
+      [
+        -0.021114349365234375,
+        0.37687286734580994,
+        0.00757402740418911
+      ],
+      [
+        0.057068441063165665,
+        0.42935049533843994,
+        0.09586790204048157
+      ]
+    ]
+  },
+  {
+    "id": "lv-male-23",
+    "name": "Left superiomedial segment \u00b7 source name only",
+    "reference": "male",
+    "group": "segment",
+    "role": "segment-source-node-23",
+    "summary": "A source-named segment surface with missing ontology identity. This is not a validated Couinaud-number assignment.",
+    "sourceName": "VH_M_left_superiomedial_segment",
+    "sourceLabel": "-",
+    "sourceConcept": "-",
+    "sourceNode": 23,
+    "sourceMesh": 17,
+    "sourceParent": 22,
+    "sourceAncestors": [
+      22,
+      18,
+      11,
+      0
+    ],
+    "sourceFile": "VH_M_Liver.glb",
+    "sourceSHA256": "e94f18646d1b8f72cc45b92bdd67bbb4eb71d5bf954888bc8b8f8b52b3940b6a",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "-",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "-",
+      "ontologyid": "-",
+      "representation_of": "-",
+      "glb_file_of_single_organs": "VH_M_Liver&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 52,
+      "NORMAL": 53
+    },
+    "labelConflict": false,
+    "identityMissing": true,
+    "identityUncertain": true,
+    "labelNote": "Source label, ontologyid, representation_of and anatomical_structure_of are placeholders. The exact node name and hierarchy are retained. No Couinaud numeral, corrected identity or cross-reference counterpart is assigned.",
+    "overlapPeer": null,
+    "sources": [
+      "hra-liver-male"
+    ],
+    "synonyms": [
+      "-",
+      "left superiomedial segment",
+      "male",
+      "segment"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.16.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 431,
+    "triangles": 755,
+    "positionSHA256": "d2af3fe820d5925874058d8a66632bc3b675194138395369e9162cf329d8f223",
+    "normalSHA256": "51ea68ae357f17fc94b6f83d4ea9948e3fce3841bb376e2e46a1081294b24d12",
+    "indexSHA256": "d87eacdf0dc9488ac29b4169c415891bf5d49a03d539026d57182067cc060e90",
+    "bounds": [
+      [
+        -0.09020864963531494,
+        0.3963339924812317,
+        0.00823412835597992
+      ],
+      [
+        -0.004046706948429346,
+        0.44919443130493164,
+        0.0846022218465805
+      ]
+    ]
+  },
+  {
+    "id": "lv-male-24",
+    "name": "Left inferomedial segment \u00b7 source name only",
+    "reference": "male",
+    "group": "segment",
+    "role": "segment-source-node-24",
+    "summary": "A source-named segment surface with missing ontology identity. This is not a validated Couinaud-number assignment.",
+    "sourceName": "VH_M_left_inferomedial_segment",
+    "sourceLabel": "-",
+    "sourceConcept": "-",
+    "sourceNode": 24,
+    "sourceMesh": 18,
+    "sourceParent": 22,
+    "sourceAncestors": [
+      22,
+      18,
+      11,
+      0
+    ],
+    "sourceFile": "VH_M_Liver.glb",
+    "sourceSHA256": "e94f18646d1b8f72cc45b92bdd67bbb4eb71d5bf954888bc8b8f8b52b3940b6a",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "-",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "-",
+      "ontologyid": "-",
+      "representation_of": "-",
+      "glb_file_of_single_organs": "VH_M_Liver&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 55,
+      "NORMAL": 56
+    },
+    "labelConflict": false,
+    "identityMissing": true,
+    "identityUncertain": true,
+    "labelNote": "Source label, ontologyid, representation_of and anatomical_structure_of are placeholders. The exact node name and hierarchy are retained. No Couinaud numeral, corrected identity or cross-reference counterpart is assigned.",
+    "overlapPeer": null,
+    "sources": [
+      "hra-liver-male"
+    ],
+    "synonyms": [
+      "-",
+      "left inferomedial segment",
+      "male",
+      "segment"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.16.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 304,
+    "triangles": 525,
+    "positionSHA256": "d82ffc1d6794ce334dbe33691f8db52e6c8a5543626ebca29f77137a3b683905",
+    "normalSHA256": "9265f7e4e23f6a9625afd55a43ee45a463a89cdb4cbccdabb85187115a1d8ac5",
+    "indexSHA256": "230e91b36faf75ec940dd35b81b16a88f498fb501adbd506d3520f53b93cc10d",
+    "bounds": [
+      [
+        -0.0935908704996109,
+        0.35211652517318726,
+        0.07418999820947647
+      ],
+      [
+        -0.021947402507066727,
+        0.40039923787117004,
+        0.10204187035560608
+      ]
+    ]
+  },
+  {
+    "id": "lv-male-25",
+    "name": "Quadrate lobe of liver",
+    "reference": "male",
+    "group": "lobe",
+    "role": "lobe-UBERON:0001116",
+    "summary": "A source-labelled caudate or quadrate surface. Lobe, functional segment and microscopic lobule are different concepts.",
+    "sourceName": "VH_M_quadrate_lobe_of_liver",
+    "sourceLabel": "quadrate lobe of liver",
+    "sourceConcept": "UBERON:0001116",
+    "sourceNode": 25,
+    "sourceMesh": 19,
+    "sourceParent": 24,
+    "sourceAncestors": [
+      24,
+      22,
+      18,
+      11,
+      0
+    ],
+    "sourceFile": "VH_M_Liver.glb",
+    "sourceSHA256": "e94f18646d1b8f72cc45b92bdd67bbb4eb71d5bf954888bc8b8f8b52b3940b6a",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMLiver",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "quadrate lobe of liver",
+      "ontologyid": "UBERON:0001116",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001116",
+      "glb_file_of_single_organs": "VH_M_Liver&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 58,
+      "NORMAL": 59
+    },
+    "labelConflict": false,
+    "identityMissing": false,
+    "identityUncertain": false,
+    "labelNote": "",
+    "overlapPeer": null,
+    "sources": [
+      "hra-liver-male"
+    ],
+    "synonyms": [
+      "quadrate lobe of liver",
+      "quadrate lobe of liver",
+      "male",
+      "lobe"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.16.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 551,
+    "triangles": 993,
+    "positionSHA256": "990324bd6f7244d29b40c7e7a8c5842b7970ace60ae4f24028877ddf9d2d8010",
+    "normalSHA256": "17cd065b9340fe7e5567b5d3db1336eeeeb3fb135c256456b9bf9725ad664344",
+    "indexSHA256": "1bcbc2250fa51f229d1e7978732d300fddf8dc209d7bee301ab2e46577d84bc7",
+    "bounds": [
+      [
+        -0.091797836124897,
+        0.35211652517318726,
+        0.013973036780953407
+      ],
+      [
+        -0.010772766545414925,
+        0.3841696083545685,
+        0.10204187035560608
+      ]
+    ]
+  },
+  {
+    "id": "lv-male-27",
+    "name": "Hepatoduodenal ligament",
+    "reference": "male",
+    "group": "ligament",
+    "role": "ligament-UBERON:0012472",
+    "summary": "A supplied liver-associated ligament surface in this reference frame. No force, attachment mechanics or contained vessel geometry is measured.",
+    "sourceName": "VH_M_hepataduodenal_ligament",
+    "sourceLabel": "hepatoduodenal ligament",
+    "sourceConcept": "UBERON:0012472",
+    "sourceNode": 27,
+    "sourceMesh": 20,
+    "sourceParent": 26,
+    "sourceAncestors": [
+      26,
+      0
+    ],
+    "sourceFile": "VH_M_Liver.glb",
+    "sourceSHA256": "e94f18646d1b8f72cc45b92bdd67bbb4eb71d5bf954888bc8b8f8b52b3940b6a",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMLiver",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "hepatoduodenal ligament",
+      "ontologyid": "UBERON:0012472",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0012472",
+      "glb_file_of_single_organs": "VH_M_Liver&lf;"
+    },
+    "sourceMaterial": 1,
+    "sourceAttributes": {
+      "POSITION": 61,
+      "NORMAL": 62
+    },
+    "labelConflict": false,
+    "identityMissing": false,
+    "identityUncertain": false,
+    "labelNote": "",
+    "overlapPeer": null,
+    "sources": [
+      "hra-liver-male"
+    ],
+    "synonyms": [
+      "hepatoduodenal ligament",
+      "hepataduodenal ligament",
+      "male",
+      "ligament"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.16.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 225,
+    "triangles": 424,
+    "positionSHA256": "f075863b04316deb34336ee719d0568b25f87f22f4255b5c1becd4362c0152f9",
+    "normalSHA256": "e139bc1349d82837bf9740ee150a109c039000463370bf06fb513527d528960d",
+    "indexSHA256": "eaa27c5f861cd8df202ae25cce4ff5b48917ba8db1f9de9ee2c451088bc53349",
+    "bounds": [
+      [
+        -0.0669575035572052,
+        0.3461800813674927,
+        0.003847072133794427
+      ],
+      [
+        -0.0008935796795412898,
+        0.3803122937679291,
+        0.0460556223988533
+      ]
+    ]
+  },
+  {
+    "id": "lv-male-28",
+    "name": "Ligamentum venosum",
+    "reference": "male",
+    "group": "ligament",
+    "role": "ligament-UBERON:0006587",
+    "summary": "A supplied liver-associated ligament surface in this reference frame. No force, attachment mechanics or contained vessel geometry is measured.",
+    "sourceName": "VH_M_ligamentum_venosum",
+    "sourceLabel": "ligamentum venosum",
+    "sourceConcept": "UBERON:0006587",
+    "sourceNode": 28,
+    "sourceMesh": 21,
+    "sourceParent": 26,
+    "sourceAncestors": [
+      26,
+      0
+    ],
+    "sourceFile": "VH_M_Liver.glb",
+    "sourceSHA256": "e94f18646d1b8f72cc45b92bdd67bbb4eb71d5bf954888bc8b8f8b52b3940b6a",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMLiver",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "ligamentum venosum",
+      "ontologyid": "UBERON:0006587",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006587",
+      "glb_file_of_single_organs": "VH_M_Liver&lf;"
+    },
+    "sourceMaterial": 1,
+    "sourceAttributes": {
+      "POSITION": 64,
+      "NORMAL": 65
+    },
+    "labelConflict": false,
+    "identityMissing": false,
+    "identityUncertain": false,
+    "labelNote": "",
+    "overlapPeer": null,
+    "sources": [
+      "hra-liver-male"
+    ],
+    "synonyms": [
+      "ligamentum venosum",
+      "ligamentum venosum",
+      "male",
+      "ligament"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.16.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 195,
+    "triangles": 350,
+    "positionSHA256": "d82ec8f61764c1e1d457e073a9a14b0f8892691052dc027a5d4554172e42a844",
+    "normalSHA256": "8c661c46e8d4b42d15f5b7a73536171d063522acaf176d13d8c9248366df99f2",
+    "indexSHA256": "805373573eb6500054d67944f0c8099f166f65c30e40d9b3043e07785f741b77",
+    "bounds": [
+      [
+        -0.006599603220820427,
+        0.36549532413482666,
+        0.0027482795994728804
+      ],
+      [
+        0.020222948864102364,
+        0.42146891355514526,
+        0.027001675218343735
+      ]
+    ]
+  },
+  {
+    "id": "lv-male-29",
+    "name": "Round ligament of liver",
+    "reference": "male",
+    "group": "ligament",
+    "role": "ligament-UBERON:0006588",
+    "summary": "A supplied liver-associated ligament surface in this reference frame. No force, attachment mechanics or contained vessel geometry is measured.",
+    "sourceName": "VH_M_round_ligament_of_liver",
+    "sourceLabel": "round ligament of liver",
+    "sourceConcept": "UBERON:0006588",
+    "sourceNode": 29,
+    "sourceMesh": 22,
+    "sourceParent": 26,
+    "sourceAncestors": [
+      26,
+      0
+    ],
+    "sourceFile": "VH_M_Liver.glb",
+    "sourceSHA256": "e94f18646d1b8f72cc45b92bdd67bbb4eb71d5bf954888bc8b8f8b52b3940b6a",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMLiver",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "round ligament of liver",
+      "ontologyid": "UBERON:0006588",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006588",
+      "glb_file_of_single_organs": "VH_M_Liver&lf;"
+    },
+    "sourceMaterial": 1,
+    "sourceAttributes": {
+      "POSITION": 67,
+      "NORMAL": 68
+    },
+    "labelConflict": false,
+    "identityMissing": false,
+    "identityUncertain": false,
+    "labelNote": "",
+    "overlapPeer": null,
+    "sources": [
+      "hra-liver-male"
+    ],
+    "synonyms": [
+      "round ligament of liver",
+      "round ligament of liver",
+      "male",
+      "ligament"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.16.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 105,
+    "triangles": 190,
+    "positionSHA256": "ff1c9fbab36890f5af7db2c4151f8da58919f3580bd96d286dc3afaf97a148c1",
+    "normalSHA256": "068cbe4b0e0e21f94ef2c17cb3f3c9561ebc8800548b70b4ee091ccedeff34da",
+    "indexSHA256": "0ec1146eea028103278941196be8299d694773dce99a67e530bf4820a18ee711",
+    "bounds": [
+      [
+        -0.03296106308698654,
+        0.3438350260257721,
+        0.04265642911195755
+      ],
+      [
+        -0.012124796397984028,
+        0.37914812564849854,
+        0.11217745393514633
+      ]
+    ]
+  },
+  {
+    "id": "lv-male-30",
+    "name": "Triangular ligament of liver",
+    "reference": "male",
+    "group": "ligament",
+    "role": "ligament-UBERON:0035444",
+    "summary": "A supplied liver-associated ligament surface in this reference frame. No force, attachment mechanics or contained vessel geometry is measured.",
+    "sourceName": "VH_M_triangular_ligament_of_liver",
+    "sourceLabel": "triangular ligament of liver",
+    "sourceConcept": "UBERON:0035444",
+    "sourceNode": 30,
+    "sourceMesh": 23,
+    "sourceParent": 26,
+    "sourceAncestors": [
+      26,
+      0
+    ],
+    "sourceFile": "VH_M_Liver.glb",
+    "sourceSHA256": "e94f18646d1b8f72cc45b92bdd67bbb4eb71d5bf954888bc8b8f8b52b3940b6a",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMLiver",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "triangular ligament of liver",
+      "ontologyid": "UBERON:0035444",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0035444",
+      "glb_file_of_single_organs": "VH_M_Liver&lf;"
+    },
+    "sourceMaterial": 1,
+    "sourceAttributes": {
+      "POSITION": 70,
+      "NORMAL": 71
+    },
+    "labelConflict": false,
+    "identityMissing": false,
+    "identityUncertain": false,
+    "labelNote": "",
+    "overlapPeer": null,
+    "sources": [
+      "hra-liver-male"
+    ],
+    "synonyms": [
+      "triangular ligament of liver",
+      "triangular ligament of liver",
+      "male",
+      "ligament"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.16.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 34,
+    "triangles": 58,
+    "positionSHA256": "ab3d686eae821f864d10db94ee36cb0439fb9c56251d308b95df8265f3b9080c",
+    "normalSHA256": "f310b6ee9a22cf7da1c804db7f06acfd9eb4fb615e891a0dd8070e14a4b79488",
+    "indexSHA256": "d72c702e190f38478212d6def88ccbb06f98b3aa22a761f97cb7aa52b3056b46",
+    "bounds": [
+      [
+        0.010377680882811546,
+        0.41525229811668396,
+        0.0030982280150055885
+      ],
+      [
+        0.045804016292095184,
+        0.42762526869773865,
+        0.015809563919901848
+      ]
+    ]
+  },
+  {
+    "id": "lv-male-31",
+    "name": "Falciform ligament",
+    "reference": "male",
+    "group": "ligament",
+    "role": "ligament-UBERON:0001247",
+    "summary": "A supplied liver-associated ligament surface in this reference frame. No force, attachment mechanics or contained vessel geometry is measured.",
+    "sourceName": "VH_M_falciform_ligament",
+    "sourceLabel": "falciform ligament",
+    "sourceConcept": "UBERON:0001247",
+    "sourceNode": 31,
+    "sourceMesh": 24,
+    "sourceParent": 26,
+    "sourceAncestors": [
+      26,
+      0
+    ],
+    "sourceFile": "VH_M_Liver.glb",
+    "sourceSHA256": "e94f18646d1b8f72cc45b92bdd67bbb4eb71d5bf954888bc8b8f8b52b3940b6a",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMLiver",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "falciform ligament",
+      "ontologyid": "UBERON:0001247",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001247",
+      "glb_file_of_single_organs": "VH_M_Liver&lf;"
+    },
+    "sourceMaterial": 1,
+    "sourceAttributes": {
+      "POSITION": 73,
+      "NORMAL": 74
+    },
+    "labelConflict": false,
+    "identityMissing": false,
+    "identityUncertain": false,
+    "labelNote": "",
+    "overlapPeer": null,
+    "sources": [
+      "hra-liver-male"
+    ],
+    "synonyms": [
+      "falciform ligament",
+      "falciform ligament",
+      "male",
+      "ligament"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.16.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 105,
+    "triangles": 192,
+    "positionSHA256": "5adac6dd985065d42c50938026a22add51f1c9402c7addfe688d06774d49b5ad",
+    "normalSHA256": "574b073c6a102a0906f2d9df8c2a2d848fcbeae4aafdfa6cb8a3a1b6a69508b4",
+    "indexSHA256": "72a67eab5c29bf57e4d097b1ab3d8222d7a443568c189237a81eb3bb87c129a7",
+    "bounds": [
+      [
+        -0.032616112381219864,
+        0.34854868054389954,
+        0.03408915549516678
+      ],
+      [
+        -0.0011915446957573295,
+        0.4303458631038666,
+        0.11217745393514633
+      ]
+    ]
+  },
+  {
+    "id": "lv-male-32",
+    "name": "Coronary ligament of liver",
+    "reference": "male",
+    "group": "ligament",
+    "role": "ligament-UBERON:0013138",
+    "summary": "A supplied liver-associated ligament surface in this reference frame. No force, attachment mechanics or contained vessel geometry is measured.",
+    "sourceName": "VH_M_coronary_ligament_of_liver",
+    "sourceLabel": "coronary ligament of liver",
+    "sourceConcept": "UBERON:0013138",
+    "sourceNode": 32,
+    "sourceMesh": 25,
+    "sourceParent": 26,
+    "sourceAncestors": [
+      26,
+      0
+    ],
+    "sourceFile": "VH_M_Liver.glb",
+    "sourceSHA256": "e94f18646d1b8f72cc45b92bdd67bbb4eb71d5bf954888bc8b8f8b52b3940b6a",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMLiver",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "coronary ligament of liver",
+      "ontologyid": "UBERON:0013138",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0013138",
+      "glb_file_of_single_organs": "VH_M_Liver&lf;"
+    },
+    "sourceMaterial": 1,
+    "sourceAttributes": {
+      "POSITION": 76,
+      "NORMAL": 77
+    },
+    "labelConflict": false,
+    "identityMissing": false,
+    "identityUncertain": false,
+    "labelNote": "",
+    "overlapPeer": null,
+    "sources": [
+      "hra-liver-male"
+    ],
+    "synonyms": [
+      "coronary ligament of liver",
+      "coronary ligament of liver",
+      "male",
+      "ligament"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.16.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 542,
+    "triangles": 1058,
+    "positionSHA256": "3a4d5395cd2098535b4468aa8b2e9d2f196a4c820ea09c7c38dbaf340c3098c4",
+    "normalSHA256": "ed8d8e2ecec22612a994a4cfd1b475f66ac68356672d0681e23f41245559d6f5",
+    "indexSHA256": "6a3582f5a257f4ba1072f5eefec10e5b5bccdfc66f4a08a4fefaf3b425e85a2c",
+    "bounds": [
+      [
+        -0.07906358689069748,
+        0.32847678661346436,
+        -0.08957931399345398
+      ],
+      [
+        0.014119507744908333,
+        0.4400324523448944,
+        0.03685445711016655
+      ]
+    ]
+  }
+]

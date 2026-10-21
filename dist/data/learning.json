@@ -1,5 +1,5 @@
 {
-  "version": "0.15.0",
+  "version": "0.16.0",
   "reviewStatus": "draft",
   "medicalApproval": false,
   "browserTested": false,
@@ -220,6 +220,43 @@
           "href": "lungs.html#stage=exchange&part=lu-s-diffusion&level=detail"
         }
       ]
+    },
+    {
+      "id": "liver-depth",
+      "title": "Liver surfaces \u2192 blood, bile & cells",
+      "intro": "Keep source patches, functional names and microscopic relationship maps distinct.",
+      "steps": [
+        {
+          "id": "capsule",
+          "title": "Begin with the capsule surface",
+          "task": "Compare the capsule and ligament view with the source-named segment patches. Neither supplies a measured segment volume.",
+          "href": "liver.html#reference=female&view=capsule"
+        },
+        {
+          "id": "identity",
+          "title": "Read a missing segment identity",
+          "task": "Inspect the female superomedial-name/lateral-parent conflict. No Couinaud numeral or corrected ontology identity is assigned.",
+          "href": "liver.html#structure=lv-female-15&level=detail"
+        },
+        {
+          "id": "overlap",
+          "title": "Inspect a source surface alternative",
+          "task": "Select male porta hepatis. Its exact overlap with the bare-area mesh is guarded; this patch is not a vessel or duct.",
+          "href": "liver.html#structure=lv-male-10&level=detail"
+        },
+        {
+          "id": "blood",
+          "title": "Follow blood toward central drainage",
+          "task": "Compare portal venous and arterial inflow, a sinusoid and central outflow. This route is a separate original schematic.",
+          "href": "liver.html#stage=micro&part=lv-s-blood-route"
+        },
+        {
+          "id": "bile",
+          "title": "Keep bile and plasma-exchange spaces separate",
+          "task": "Compare canaliculi between hepatocytes with Disse and the sinusoidal lumen. Bile drains toward portal ductules.",
+          "href": "liver.html#stage=micro&part=lv-s-canaliculi&level=detail"
+        }
+      ]
     }
   ],
   "questions": [
@@ -253,7 +290,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.15.0"
+      "contentVersion": "0.16.0"
     },
     {
       "id": "collecting",
@@ -285,7 +322,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.15.0"
+      "contentVersion": "0.16.0"
     },
     {
       "id": "blood-out",
@@ -317,7 +354,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.15.0"
+      "contentVersion": "0.16.0"
     },
     {
       "id": "reabsorption",
@@ -350,7 +387,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.15.0"
+      "contentVersion": "0.16.0"
     },
     {
       "id": "barrier",
@@ -382,7 +419,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.15.0"
+      "contentVersion": "0.16.0"
     },
     {
       "id": "micrograph",
@@ -414,7 +451,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.15.0"
+      "contentVersion": "0.16.0"
     },
     {
       "id": "core",
@@ -447,7 +484,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.15.0"
+      "contentVersion": "0.16.0"
     },
     {
       "id": "hela",
@@ -479,7 +516,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.15.0"
+      "contentVersion": "0.16.0"
     },
     {
       "id": "knob",
@@ -511,7 +548,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.15.0"
+      "contentVersion": "0.16.0"
     },
     {
       "id": "motif",
@@ -544,7 +581,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.15.0"
+      "contentVersion": "0.16.0"
     },
     {
       "id": "reveal",
@@ -576,7 +613,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.15.0"
+      "contentVersion": "0.16.0"
     },
     {
       "id": "registration",
@@ -609,7 +646,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.15.0"
+      "contentVersion": "0.16.0"
     },
     {
       "id": "heart-tricuspid",
@@ -642,7 +679,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.15.0"
+      "contentVersion": "0.16.0"
     },
     {
       "id": "heart-artery",
@@ -674,7 +711,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.15.0"
+      "contentVersion": "0.16.0"
     },
     {
       "id": "heart-surface",
@@ -706,7 +743,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.15.0"
+      "contentVersion": "0.16.0"
     },
     {
       "id": "heart-papillary",
@@ -739,7 +776,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.15.0"
+      "contentVersion": "0.16.0"
     },
     {
       "id": "lung-type2",
@@ -772,7 +809,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.15.0"
+      "contentVersion": "0.16.0"
     },
     {
       "id": "lung-diffusion",
@@ -805,7 +842,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.15.0"
+      "contentVersion": "0.16.0"
     },
     {
       "id": "lung-macrophage",
@@ -837,7 +874,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.15.0"
+      "contentVersion": "0.16.0"
     },
     {
       "id": "lung-source",
@@ -869,7 +906,137 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.15.0"
+      "contentVersion": "0.16.0"
+    },
+    {
+      "id": "liver-blood",
+      "prompt": "Which route describes blood through the liver concept strip?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Central vein \u2192 bile duct \u2192 hepatocytes"
+        },
+        {
+          "id": "1",
+          "text": "Portal/arterial inflow \u2192 sinusoid \u2192 central outflow"
+        },
+        {
+          "id": "2",
+          "text": "Canaliculus \u2192 Disse \u2192 portal artery"
+        },
+        {
+          "id": "3",
+          "text": "Bile duct \u2192 sinusoid \u2192 gallbladder"
+        }
+      ],
+      "answer": "1",
+      "explanation": "Portal venous and hepatic arterial blood feeds the sinusoids and drains toward central veins. The diagram describes direction without a measured flow model.",
+      "sources": [
+        "basel-human-liver",
+        "columbia-liver"
+      ],
+      "href": "liver.html#stage=micro&part=lv-s-blood-route",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.16.0"
+    },
+    {
+      "id": "liver-bile",
+      "prompt": "Where are the bile canaliculi in this concept view?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Within sinusoidal blood"
+        },
+        {
+          "id": "1",
+          "text": "Inside a Kupffer cell"
+        },
+        {
+          "id": "2",
+          "text": "Between neighbouring hepatocytes"
+        },
+        {
+          "id": "3",
+          "text": "In the central vein lumen"
+        }
+      ],
+      "answer": "2",
+      "explanation": "Hepatocytes secrete bile into canaliculi between their apposed surfaces. Canaliculi lead toward portal ductules and remain separate from blood and the space of Disse.",
+      "sources": [
+        "leeds-hepatocyte"
+      ],
+      "href": "liver.html#stage=micro&part=lv-s-canaliculi",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.16.0"
+    },
+    {
+      "id": "liver-source",
+      "prompt": "What can be assigned to a source segment with placeholder ontology fields?",
+      "options": [
+        {
+          "id": "0",
+          "text": "A corrected Couinaud numeral from its position"
+        },
+        {
+          "id": "1",
+          "text": "A closed functional volume"
+        },
+        {
+          "id": "2",
+          "text": "A registered microscopic lobule"
+        },
+        {
+          "id": "3",
+          "text": "Its exact qualified source name and mesh identity"
+        }
+      ],
+      "answer": "3",
+      "explanation": "The original name and hierarchy are retained with missing identity explicit. Directional names and source patches do not validate a corrected ontology term, functional volume or cross-reference match.",
+      "sources": [
+        "hra-liver-female"
+      ],
+      "href": "liver.html#structure=lv-female-15&level=detail",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.16.0"
+    },
+    {
+      "id": "liver-cell",
+      "prompt": "Which pairing matches the two illustrated liver cell contexts?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Kupffer cell at the blood-facing sinusoid; stellate cell in Disse"
+        },
+        {
+          "id": "1",
+          "text": "Kupffer cell inside a bile duct; stellate cell in a central vein"
+        },
+        {
+          "id": "2",
+          "text": "Both form a continuous endothelial wall"
+        },
+        {
+          "id": "3",
+          "text": "Both are segmented cells from the selected HRA liver"
+        }
+      ],
+      "answer": "0",
+      "explanation": "Kupffer cells are sinusoid-associated macrophages. Stellate cells occupy the perisinusoidal space of Disse. The two symbols are original schematic examples, not registered source meshes.",
+      "sources": [
+        "nlm-kupffer",
+        "nlm-stellate"
+      ],
+      "href": "liver.html#stage=micro&part=lv-s-stellate&level=detail",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.16.0"
     }
   ],
   "sources": [
@@ -1059,6 +1226,55 @@
       "section": "6 May 2022 \u00b7 pinned v1.3 release container",
       "use": "Original source geometry/labels. CC BY 4.0. Selected derivatives keep source identity; upstream review is separate from Human Atlas approval.",
       "license": "CC BY 4.0",
+      "accessed": "2026-10-21"
+    },
+    {
+      "id": "basel-human-liver",
+      "title": "University of Basel, Histology \u00b7 20.2 Liver, Human",
+      "url": "https://tales.nmc.unibas.ch/en/histology-12/verdauungsorgane-lebergallepankreas-anatomische-mikroskopie-56/liver-human-368",
+      "section": "Authoritative anatomy/histology teaching context",
+      "use": "Link and concise original paraphrase only. No specimen, micrograph or other image copied.",
+      "accessed": "2026-10-21"
+    },
+    {
+      "id": "columbia-liver",
+      "title": "Columbia University Histology Laboratory \u00b7 Liver",
+      "url": "https://histologylab.ctl.columbia.edu/lab17/liver/",
+      "section": "Authoritative anatomy/histology teaching context",
+      "use": "Link and concise original paraphrase only; no figure, slide or prose copied.",
+      "accessed": "2026-10-21"
+    },
+    {
+      "id": "leeds-hepatocyte",
+      "title": "University of Leeds, The Histology Guide \u00b7 Hepatocyte function",
+      "url": "https://histology.leeds.ac.uk/home/digestive/liver_hepatocyte/",
+      "section": "Authoritative anatomy/histology teaching context",
+      "use": "Link and concise original paraphrase only; no schematic, microscopy or prose copied.",
+      "accessed": "2026-10-21"
+    },
+    {
+      "id": "hra-liver-female",
+      "title": "HRA \u00b7 Female liver v1.1",
+      "url": "https://doi.org/10.48539/HBM798.JZZM.649",
+      "section": "6 May 2022 \u00b7 pinned v1.3 release container",
+      "use": "Source geometry and exact metadata. CC BY 4.0. Upstream review is separate from Human Atlas approval.",
+      "license": "CC BY 4.0",
+      "accessed": "2026-10-21"
+    },
+    {
+      "id": "nlm-kupffer",
+      "title": "U.S. National Library of Medicine \u00b7 Kupffer Cells (MeSH D007728)",
+      "url": "https://www.ncbi.nlm.nih.gov/mesh/68007728",
+      "section": "Authoritative anatomy/histology teaching context",
+      "use": "Link and concise original paraphrase of definition; no image reuse.",
+      "accessed": "2026-10-21"
+    },
+    {
+      "id": "nlm-stellate",
+      "title": "U.S. National Library of Medicine \u00b7 Hepatic Stellate Cells (MeSH D055166)",
+      "url": "https://www.ncbi.nlm.nih.gov/mesh/D055166",
+      "section": "Authoritative anatomy/histology teaching context",
+      "use": "Link and concise original paraphrase of definition; no image reuse.",
       "accessed": "2026-10-21"
     }
   ]

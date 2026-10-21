@@ -822,5 +822,87 @@
     "section": "FMA7508/7380, 7416/7398 and 7399/7418",
     "use": "Confirms bronchus/segment and branch-label differences. Does not independently approve mesh placement or supply corrected IDs.",
     "accessed": "2026-10-21"
+  },
+  {
+    "id": "hra-liver-female",
+    "title": "HRA · Female liver v1.1",
+    "url": "https://doi.org/10.48539/HBM798.JZZM.649",
+    "section": "6 May 2022 · pinned v1.3 release container",
+    "use": "Source geometry and exact metadata. CC BY 4.0. Upstream review is separate from Human Atlas approval.",
+    "license": "CC BY 4.0",
+    "accessed": "2026-10-21"
+  },
+  {
+    "id": "hra-liver-male",
+    "title": "HRA · Male liver v1.1",
+    "url": "https://doi.org/10.48539/HBM677.HVRF.764",
+    "section": "6 May 2022 · pinned v1.3 release container",
+    "use": "Source geometry and exact metadata. CC BY 4.0. Upstream review is separate from Human Atlas approval.",
+    "license": "CC BY 4.0",
+    "accessed": "2026-10-21"
+  },
+  {
+    "id": "niddk-digestion",
+    "title": "National Institute of Diabetes and Digestive and Kidney Diseases, NIH · Your Digestive System & How it Works",
+    "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works",
+    "section": "December 2017",
+    "use": "Link and concise original paraphrase only; no diagram, photo, video or prose reuse.",
+    "accessed": "2026-10-21"
+  },
+  {
+    "id": "basel-human-liver",
+    "title": "University of Basel, Histology · 20.2 Liver, Human",
+    "url": "https://tales.nmc.unibas.ch/en/histology-12/verdauungsorgane-lebergallepankreas-anatomische-mikroskopie-56/liver-human-368",
+    "section": "Authoritative anatomy/histology teaching context",
+    "use": "Link and concise original paraphrase only. No specimen, micrograph or other image copied.",
+    "accessed": "2026-10-21"
+  },
+  {
+    "id": "columbia-liver",
+    "title": "Columbia University Histology Laboratory · Liver",
+    "url": "https://histologylab.ctl.columbia.edu/lab17/liver/",
+    "section": "Authoritative anatomy/histology teaching context",
+    "use": "Link and concise original paraphrase only; no figure, slide or prose copied.",
+    "accessed": "2026-10-21"
+  },
+  {
+    "id": "leeds-hepatocyte",
+    "title": "University of Leeds, The Histology Guide · Hepatocyte function",
+    "url": "https://histology.leeds.ac.uk/home/digestive/liver_hepatocyte/",
+    "section": "Authoritative anatomy/histology teaching context",
+    "use": "Link and concise original paraphrase only; no schematic, microscopy or prose copied.",
+    "accessed": "2026-10-21"
+  },
+  {
+    "id": "aasld-liver",
+    "title": "American Association for the Study of Liver Diseases · Normal Liver Histology 101",
+    "url": "https://www.aasld.org/liver-fellow-network/core-series/pathology-pearls/normal-liver-histology-101",
+    "section": "Authoritative anatomy/histology teaching context",
+    "use": "Link and concise original paraphrase only; no third-party figure or micrograph copied.",
+    "accessed": "2026-10-21"
+  },
+  {
+    "id": "nlm-kupffer",
+    "title": "U.S. National Library of Medicine · Kupffer Cells (MeSH D007728)",
+    "url": "https://www.ncbi.nlm.nih.gov/mesh/68007728",
+    "section": "Authoritative anatomy/histology teaching context",
+    "use": "Link and concise original paraphrase of definition; no image reuse.",
+    "accessed": "2026-10-21"
+  },
+  {
+    "id": "nlm-stellate",
+    "title": "U.S. National Library of Medicine · Hepatic Stellate Cells (MeSH D055166)",
+    "url": "https://www.ncbi.nlm.nih.gov/mesh/D055166",
+    "section": "Authoritative anatomy/histology teaching context",
+    "use": "Link and concise original paraphrase of definition; no image reuse.",
+    "accessed": "2026-10-21"
+  },
+  {
+    "id": "macparland2018",
+    "title": "Nature Communications 9, 4383 · Single cell RNA sequencing of human liver reveals distinct intrahepatic macrophage populations",
+    "url": "https://www.nature.com/articles/s41467-018-06318-7",
+    "section": "2018-10-22",
+    "use": "Optional research context link only. No figure, dataset, inferred cell proportion, microscopy or organ registration used.",
+    "accessed": "2026-10-21"
   }
 ]

@@ -1,5 +1,13 @@
 # Change log
 
+## 0.16.0 — 21 October 2026
+
+- Added separate liver references with all 52 source objects, 79,380 exact positions/normals and 153,672 ordered triangles. Preserved all 19 earlier GLB hashes. Alternate source-surface views and the exact male porta/bare-area overlap guard keep source identity and placement.
+- Qualified 16 segment objects with missing ontology fields, retained female name/hierarchy caveats and different caudate parentage. No invented Couinaud numerals, closed segment volumes, vessels, ducts or organ registration.
+- Added an original 13-target portal-to-central blood/bile and liver-cell diagram, a five-step guided route and four draft questions. Current totals: seven tours/34 steps, 24 questions, 1012 local correction contexts across 19 modules.
+- Source comparison, 7024 liver routes, actual Three.js CPU visibility/picking/framing and scoped Chrome DOM/SVG/fallback inspection pass. Fixed and browser-verified respiratory list End/arrow navigation. Actual WebGL, Mac/iPad, accessibility, learner and independent scientific acceptance remain open.
+- Added G26/A24, retained all open gates/null reviewers, and queued a bounded pancreas source audit.
+
 ## 0.15.0 — 21 October 2026
 
 - Added separate HRA respiratory references: 63 female / 65 male retained source

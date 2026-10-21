@@ -1,0 +1,157 @@
+{
+  "_embedded" : {
+    "terms" : [ {
+      "iri" : "http://purl.obolibrary.org/obo/UBERON_0001247",
+      "lang" : "en",
+      "description" : [ "A ligament that attaches the liver to the anterior body wall. It is a broad and thin antero-posterior peritoneal fold, falciform in shape, its base being directed downward and backward and its apex upward and backward. It is a remnant of the ventral mesentery of the fetus. It is situated in an antero-posterior plane but lies obliquely, so that one surface faces forward and is in contact with the peritoneum behind the right rectus and the diaphragm, while the other is directed backward and is in contact with the left lobe of the liver. It is attached by its left margin to the under surface of the diaphragm and the posterior surface of the sheath of the right Rectus as low down as the umbilicus; by its right margin it extends from the notch on the anterior margin of the liver, as far back as the posterior surface. It is composed of two layers of peritoneum closely united together. Its base or free edge contains between its layers the round ligament and the paraumbilical veins[WP]." ],
+      "synonyms" : [ "falciform ligament of liver", "ligamentum falciforme (hepatis)", "ligamentum falciforme hepatis" ],
+      "annotation" : {
+        "database_cross_reference" : [ "EHDAA2:0000499", "EHDAA:4856", "EMAPA:18288", "FMA:15823", "MA:0001622", "NCIT:C32582", "SCTID:362705001", "VHOG:0000355", "Wikipedia:Falciform_ligament", "UMLS:C0230240" ],
+        "depiction" : [ "https://cdn.humanatlas.io/digital-objects/ref-organ/liver-female/v1.2/assets/3d-vh-f-liver.glb", "https://cdn.humanatlas.io/digital-objects/ref-organ/liver-male/v1.2/assets/3d-vh-m-liver.glb" ],
+        "external_ontology_notes" : [ "in FMA this is a subclass of mesentery. In MA it is a subclass of ligament, we infer and assert this is a nonskeletal ligament" ],
+        "id" : [ "UBERON:0001247" ]
+      },
+      "label" : "falciform ligament",
+      "ontology_name" : "uberon",
+      "ontology_prefix" : "UBERON",
+      "ontology_iri" : "http://purl.obolibrary.org/obo/uberon.owl",
+      "is_obsolete" : false,
+      "term_replaced_by" : null,
+      "is_defining_ontology" : true,
+      "has_children" : true,
+      "is_root" : false,
+      "short_form" : "UBERON_0001247",
+      "obo_id" : "UBERON:0001247",
+      "in_subset" : [ "human_subset", "mouse_subset", "uberon_slim" ],
+      "obo_definition_citation" : [ {
+        "definition" : "A ligament that attaches the liver to the anterior body wall. It is a broad and thin antero-posterior peritoneal fold, falciform in shape, its base being directed downward and backward and its apex upward and backward. It is a remnant of the ventral mesentery of the fetus. It is situated in an antero-posterior plane but lies obliquely, so that one surface faces forward and is in contact with the peritoneum behind the right rectus and the diaphragm, while the other is directed backward and is in contact with the left lobe of the liver. It is attached by its left margin to the under surface of the diaphragm and the posterior surface of the sheath of the right Rectus as low down as the umbilicus; by its right margin it extends from the notch on the anterior margin of the liver, as far back as the posterior surface. It is composed of two layers of peritoneum closely united together. Its base or free edge contains between its layers the round ligament and the paraumbilical veins[WP].",
+        "oboXrefs" : [ {
+          "database" : "Wikipedia",
+          "id" : "Falciform_ligament",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Falciform_ligament"
+        } ]
+      } ],
+      "obo_xref" : [ {
+        "database" : "EHDAA2",
+        "id" : "0000499",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/EHDAA2_0000499"
+      }, {
+        "database" : "EHDAA",
+        "id" : "4856",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/EHDAA_4856"
+      }, {
+        "database" : "EMAPA",
+        "id" : "18288",
+        "description" : null,
+        "url" : "http://www.informatics.jax.org/vocab/gxd/anatomy/EMAPA:18288"
+      }, {
+        "database" : "FMA",
+        "id" : "15823",
+        "description" : null,
+        "url" : "http://purl.org/sig/ont/fma/15823"
+      }, {
+        "database" : "MA",
+        "id" : "0001622",
+        "description" : null,
+        "url" : "http://www.informatics.jax.org/searches/AMA.cgi?id=MA:0001622"
+      }, {
+        "database" : "NCIT",
+        "id" : "C32582",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/NCIT_C32582"
+      }, {
+        "database" : "SCTID",
+        "id" : "362705001",
+        "description" : null,
+        "url" : "http://purl.bioontology.org/ontology/SNOMEDCT/362705001"
+      }, {
+        "database" : "VHOG",
+        "id" : "0000355",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/VHOG_0000355"
+      }, {
+        "database" : "Wikipedia",
+        "id" : "Falciform_ligament",
+        "description" : null,
+        "url" : "http://en.wikipedia.org/wiki/Falciform_ligament"
+      }, {
+        "database" : "UMLS",
+        "id" : "C0230240",
+        "description" : "ncithesaurus:Falciform_Ligament",
+        "url" : "https://uts.nlm.nih.gov/uts/umls/concept/C0230240"
+      } ],
+      "obo_synonym" : [ {
+        "name" : "ligamentum falciforme hepatis",
+        "scope" : "hasExactSynonym",
+        "type" : "latin term",
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "15823",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/15823"
+        }, {
+          "database" : "FMA",
+          "id" : "TA",
+          "description" : null,
+          "url" : null
+        } ]
+      } ],
+      "is_preferred_root" : false,
+      "_links" : {
+        "self" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001247?lang=en"
+        },
+        "parents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001247/parents"
+        },
+        "ancestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001247/ancestors"
+        },
+        "hierarchicalParents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001247/hierarchicalParents"
+        },
+        "hierarchicalAncestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001247/hierarchicalAncestors"
+        },
+        "jstree" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001247/jstree"
+        },
+        "children" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001247/children"
+        },
+        "descendants" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001247/descendants"
+        },
+        "hierarchicalChildren" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001247/hierarchicalChildren"
+        },
+        "hierarchicalDescendants" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001247/hierarchicalDescendants"
+        },
+        "graph" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001247/graph"
+        },
+        "part_of" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001247/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FBFO_0000050"
+        },
+        "attached_to" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001247/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002371"
+        }
+      }
+    } ]
+  },
+  "_links" : {
+    "self" : {
+      "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0001247"
+    }
+  },
+  "page" : {
+    "size" : 1,
+    "totalElements" : 1,
+    "totalPages" : 1,
+    "number" : 0
+  }
+}

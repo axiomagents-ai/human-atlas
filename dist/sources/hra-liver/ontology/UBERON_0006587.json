@@ -1,0 +1,131 @@
+{
+  "_embedded" : {
+    "terms" : [ {
+      "iri" : "http://purl.obolibrary.org/obo/UBERON_0006587",
+      "lang" : "en",
+      "description" : [ "The ligamentum venosum is the fibrous remnant of the ductus venosus of the fetal circulation. Usually, it is attached to the left branch of the portal vein within the porta hepatis (gateway to the liver). It may be continuous with the round ligament of liver (ligamentum teres hepatis). It is invested by the peritoneal folds of the lesser omentum within a fissure on the inferior surface of the liver between the caudate and main parts of the left lobe." ],
+      "synonyms" : [ "ligament of arantius", "ligamentum venosum (ductus venosus)", "ligamentum venosum of liver", "ligamentum venosus" ],
+      "annotation" : {
+        "database_cross_reference" : [ "FMA:14080", "SCTID:80391004", "Wikipedia:Ligamentum_venosum" ],
+        "depiction" : [ "http://upload.wikimedia.org/wikipedia/commons/a/a3/Gray1087-liver.png", "https://cdn.humanatlas.io/digital-objects/ref-organ/liver-female/v1.2/assets/3d-vh-f-liver.glb", "https://cdn.humanatlas.io/digital-objects/ref-organ/liver-male/v1.2/assets/3d-vh-m-liver.glb" ],
+        "id" : [ "UBERON:0006587" ]
+      },
+      "label" : "ligamentum venosum",
+      "ontology_name" : "uberon",
+      "ontology_prefix" : "UBERON",
+      "ontology_iri" : "http://purl.obolibrary.org/obo/uberon.owl",
+      "is_obsolete" : false,
+      "term_replaced_by" : null,
+      "is_defining_ontology" : true,
+      "has_children" : false,
+      "is_root" : false,
+      "short_form" : "UBERON_0006587",
+      "obo_id" : "UBERON:0006587",
+      "in_subset" : [ "human_subset", "mouse_subset" ],
+      "obo_definition_citation" : [ {
+        "definition" : "The ligamentum venosum is the fibrous remnant of the ductus venosus of the fetal circulation. Usually, it is attached to the left branch of the portal vein within the porta hepatis (gateway to the liver). It may be continuous with the round ligament of liver (ligamentum teres hepatis). It is invested by the peritoneal folds of the lesser omentum within a fissure on the inferior surface of the liver between the caudate and main parts of the left lobe.",
+        "oboXrefs" : [ {
+          "database" : "Wikipedia",
+          "id" : "Ligamentum_venosum",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Ligamentum_venosum"
+        } ]
+      } ],
+      "obo_xref" : [ {
+        "database" : "FMA",
+        "id" : "14080",
+        "description" : null,
+        "url" : "http://purl.org/sig/ont/fma/14080"
+      }, {
+        "database" : "SCTID",
+        "id" : "80391004",
+        "description" : null,
+        "url" : "http://purl.bioontology.org/ontology/SNOMEDCT/80391004"
+      }, {
+        "database" : "Wikipedia",
+        "id" : "Ligamentum_venosum",
+        "description" : null,
+        "url" : "http://en.wikipedia.org/wiki/Ligamentum_venosum"
+      } ],
+      "obo_synonym" : [ {
+        "name" : "ligament of arantius",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "14080",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/14080"
+        } ]
+      }, {
+        "name" : "ligamentum venosum (ductus venosus)",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "14080",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/14080"
+        } ]
+      }, {
+        "name" : "ligamentum venosum of liver",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "14080",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/14080"
+        } ]
+      }, {
+        "name" : "ligamentum venosus",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "Wikipedia",
+          "id" : "Ligamentum_venosum",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Ligamentum_venosum"
+        } ]
+      } ],
+      "is_preferred_root" : false,
+      "_links" : {
+        "self" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0006587?lang=en"
+        },
+        "parents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0006587/parents"
+        },
+        "ancestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0006587/ancestors"
+        },
+        "hierarchicalParents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0006587/hierarchicalParents"
+        },
+        "hierarchicalAncestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0006587/hierarchicalAncestors"
+        },
+        "jstree" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0006587/jstree"
+        },
+        "graph" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0006587/graph"
+        },
+        "develops_from" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0006587/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002202"
+        }
+      }
+    } ]
+  },
+  "_links" : {
+    "self" : {
+      "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0006587"
+    }
+  },
+  "page" : {
+    "size" : 1,
+    "totalElements" : 1,
+    "totalPages" : 1,
+    "number" : 0
+  }
+}

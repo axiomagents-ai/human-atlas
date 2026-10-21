@@ -1,0 +1,156 @@
+{
+  "_embedded" : {
+    "terms" : [ {
+      "iri" : "http://purl.obolibrary.org/obo/UBERON_0001116",
+      "lang" : "en",
+      "description" : [ "The quadrate lobe is an area of the liver situated on the under surface of the right lobe, bounded in front by the anterior margin of the liver; behind by the porta hepatis; on the right, by the fossa for the gall-bladder; and on the left, by the fossa for the umbilical vein. It is oblong in shape, its antero-posterior diameter being greater than its transverse. [WP,unvetted]." ],
+      "synonyms" : [ "liver quadrate lobe", "lobus quadratus", "lobus quadratus hepatis", "lobus quadratus" ],
+      "annotation" : {
+        "database_cross_reference" : [ "EHDAA2:0001012", "EHDAA:8082", "EMAPA:18318", "FMA:13364", "MA:0000365", "NCIT:C33001", "SCTID:279929003", "VHOG:0000509", "Wikipedia:Quadrate_lobe_of_liver" ],
+        "depiction" : [ "http://upload.wikimedia.org/wikipedia/commons/a/a3/Gray1087-liver.png", "https://cdn.humanatlas.io/digital-objects/ref-organ/liver-female/v1.2/assets/3d-vh-f-liver.glb", "https://cdn.humanatlas.io/digital-objects/ref-organ/liver-male/v1.2/assets/3d-vh-m-liver.glb" ],
+        "external_definition" : [ "The portion of the right lobe of the liver between the gall bladder, the porta hepatis, the round ligament and the lower margin of the organ. [Dorian_AF, Elsevier's_encyclopaedic_dictionary_of_medicine, Part_B:_Anatomy_(1988)_Amsterdam_etc.:_Elsevier][VHOG]" ],
+        "id" : [ "UBERON:0001116" ]
+      },
+      "label" : "quadrate lobe of liver",
+      "ontology_name" : "uberon",
+      "ontology_prefix" : "UBERON",
+      "ontology_iri" : "http://purl.obolibrary.org/obo/uberon.owl",
+      "is_obsolete" : false,
+      "term_replaced_by" : null,
+      "is_defining_ontology" : true,
+      "has_children" : true,
+      "is_root" : false,
+      "short_form" : "UBERON_0001116",
+      "obo_id" : "UBERON:0001116",
+      "in_subset" : [ "human_subset", "mouse_subset", "uberon_slim" ],
+      "obo_definition_citation" : [ {
+        "definition" : "The quadrate lobe is an area of the liver situated on the under surface of the right lobe, bounded in front by the anterior margin of the liver; behind by the porta hepatis; on the right, by the fossa for the gall-bladder; and on the left, by the fossa for the umbilical vein. It is oblong in shape, its antero-posterior diameter being greater than its transverse. [WP,unvetted].",
+        "oboXrefs" : [ {
+          "database" : "Wikipedia",
+          "id" : "Quadrate_lobe_of_liver",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Quadrate_lobe_of_liver"
+        } ]
+      } ],
+      "obo_xref" : [ {
+        "database" : "EHDAA2",
+        "id" : "0001012",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/EHDAA2_0001012"
+      }, {
+        "database" : "EHDAA",
+        "id" : "8082",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/EHDAA_8082"
+      }, {
+        "database" : "EMAPA",
+        "id" : "18318",
+        "description" : null,
+        "url" : "http://www.informatics.jax.org/vocab/gxd/anatomy/EMAPA:18318"
+      }, {
+        "database" : "FMA",
+        "id" : "13364",
+        "description" : null,
+        "url" : "http://purl.org/sig/ont/fma/13364"
+      }, {
+        "database" : "MA",
+        "id" : "0000365",
+        "description" : null,
+        "url" : "http://www.informatics.jax.org/searches/AMA.cgi?id=MA:0000365"
+      }, {
+        "database" : "NCIT",
+        "id" : "C33001",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/NCIT_C33001"
+      }, {
+        "database" : "SCTID",
+        "id" : "279929003",
+        "description" : null,
+        "url" : "http://purl.bioontology.org/ontology/SNOMEDCT/279929003"
+      }, {
+        "database" : "VHOG",
+        "id" : "0000509",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/VHOG_0000509"
+      }, {
+        "database" : "Wikipedia",
+        "id" : "Quadrate_lobe_of_liver",
+        "description" : null,
+        "url" : "http://en.wikipedia.org/wiki/Quadrate_lobe_of_liver"
+      } ],
+      "obo_synonym" : [ {
+        "name" : "lobus quadratus hepatis",
+        "scope" : "hasExactSynonym",
+        "type" : "latin term",
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "13364",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/13364"
+        }, {
+          "database" : "FMA",
+          "id" : "TA",
+          "description" : null,
+          "url" : null
+        } ]
+      }, {
+        "name" : "lobus quadratus",
+        "scope" : "hasRelatedSynonym",
+        "type" : "latin term",
+        "xrefs" : [ {
+          "database" : "Wikipedia",
+          "id" : "Quadrate_lobe_of_liver",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Quadrate_lobe_of_liver"
+        } ]
+      } ],
+      "is_preferred_root" : false,
+      "_links" : {
+        "self" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001116?lang=en"
+        },
+        "parents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001116/parents"
+        },
+        "ancestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001116/ancestors"
+        },
+        "hierarchicalParents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001116/hierarchicalParents"
+        },
+        "hierarchicalAncestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001116/hierarchicalAncestors"
+        },
+        "jstree" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001116/jstree"
+        },
+        "children" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001116/children"
+        },
+        "descendants" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001116/descendants"
+        },
+        "hierarchicalChildren" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001116/hierarchicalChildren"
+        },
+        "hierarchicalDescendants" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001116/hierarchicalDescendants"
+        },
+        "graph" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001116/graph"
+        }
+      }
+    } ]
+  },
+  "_links" : {
+    "self" : {
+      "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0001116"
+    }
+  },
+  "page" : {
+    "size" : 1,
+    "totalElements" : 1,
+    "totalPages" : 1,
+    "number" : 0
+  }
+}

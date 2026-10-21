@@ -1,0 +1,144 @@
+{
+  "_embedded" : {
+    "terms" : [ {
+      "iri" : "http://purl.obolibrary.org/obo/UBERON_0013138",
+      "lang" : "en",
+      "description" : [ "The coronary ligament of the liver refers to parts of the peritoneal reflections that hold the liver to the inferior surface of the diaphragm." ],
+      "synonyms" : [ "coronary ligament", "ligamentum coronaria", "ligamentum coronarium hepatis", "ligamentum coronarium" ],
+      "annotation" : {
+        "database_cross_reference" : [ "FMA:15822", "NCIT:C32377", "SCTID:279967000", "Wikipedia:Coronary_ligament", "UMLS:C1261099" ],
+        "depiction" : [ "https://cdn.humanatlas.io/digital-objects/ref-organ/liver-female/v1.2/assets/3d-vh-f-liver.glb", "https://cdn.humanatlas.io/digital-objects/ref-organ/liver-male/v1.2/assets/3d-vh-m-liver.glb" ],
+        "id" : [ "UBERON:0013138" ]
+      },
+      "label" : "coronary ligament of liver",
+      "ontology_name" : "uberon",
+      "ontology_prefix" : "UBERON",
+      "ontology_iri" : "http://purl.obolibrary.org/obo/uberon.owl",
+      "is_obsolete" : false,
+      "term_replaced_by" : null,
+      "is_defining_ontology" : true,
+      "has_children" : false,
+      "is_root" : false,
+      "short_form" : "UBERON_0013138",
+      "obo_id" : "UBERON:0013138",
+      "in_subset" : [ "human_subset", "mouse_subset" ],
+      "obo_definition_citation" : [ {
+        "definition" : "The coronary ligament of the liver refers to parts of the peritoneal reflections that hold the liver to the inferior surface of the diaphragm.",
+        "oboXrefs" : [ {
+          "database" : "Wikipedia",
+          "id" : "Coronary_ligament",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Coronary_ligament"
+        } ]
+      } ],
+      "obo_xref" : [ {
+        "database" : "FMA",
+        "id" : "15822",
+        "description" : null,
+        "url" : "http://purl.org/sig/ont/fma/15822"
+      }, {
+        "database" : "NCIT",
+        "id" : "C32377",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/NCIT_C32377"
+      }, {
+        "database" : "SCTID",
+        "id" : "279967000",
+        "description" : null,
+        "url" : "http://purl.bioontology.org/ontology/SNOMEDCT/279967000"
+      }, {
+        "database" : "Wikipedia",
+        "id" : "Coronary_ligament",
+        "description" : null,
+        "url" : "http://en.wikipedia.org/wiki/Coronary_ligament"
+      }, {
+        "database" : "UMLS",
+        "id" : "C1261099",
+        "description" : "ncithesaurus:Coronary_Ligament",
+        "url" : "https://uts.nlm.nih.gov/uts/umls/concept/C1261099"
+      } ],
+      "obo_synonym" : [ {
+        "name" : "coronary ligament",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "15822",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/15822"
+        } ]
+      }, {
+        "name" : "ligamentum coronarium hepatis",
+        "scope" : "hasExactSynonym",
+        "type" : "latin term",
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "TA",
+          "description" : null,
+          "url" : null
+        } ]
+      }, {
+        "name" : "ligamentum coronarium",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "15822",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/15822"
+        } ]
+      }, {
+        "name" : "ligamentum coronaria",
+        "scope" : "hasRelatedSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "Wikipedia",
+          "id" : "Coronary_ligament",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Coronary_ligament"
+        } ]
+      } ],
+      "is_preferred_root" : false,
+      "_links" : {
+        "self" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0013138?lang=en"
+        },
+        "parents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0013138/parents"
+        },
+        "ancestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0013138/ancestors"
+        },
+        "hierarchicalParents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0013138/hierarchicalParents"
+        },
+        "hierarchicalAncestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0013138/hierarchicalAncestors"
+        },
+        "jstree" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0013138/jstree"
+        },
+        "graph" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0013138/graph"
+        },
+        "part_of" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0013138/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FBFO_0000050"
+        },
+        "attached_to" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0013138/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002371"
+        }
+      }
+    } ]
+  },
+  "_links" : {
+    "self" : {
+      "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0013138"
+    }
+  },
+  "page" : {
+    "size" : 1,
+    "totalElements" : 1,
+    "totalPages" : 1,
+    "number" : 0
+  }
+}

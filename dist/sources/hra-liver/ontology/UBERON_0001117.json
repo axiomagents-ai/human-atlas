@@ -1,0 +1,211 @@
+{
+  "_embedded" : {
+    "terms" : [ {
+      "iri" : "http://purl.obolibrary.org/obo/UBERON_0001117",
+      "lang" : "en",
+      "description" : [ "The caudate lobe (posterior hepatic segment I, Spigelian lobe) is situated upon the postero-superior surface of the liver on the right lobe of the liver, opposite the tenth and eleventh thoracic vertebrae. It is bounded on the left side by the physiological division of the liver called the ligamentum venosum. It is bounded, below, by the porta; on the right, by the fossa for the inferior vena cava; and, on the left, by the fossa for the ductus venosus. It looks backward, being nearly vertical in position; it is longer from above downward than from side to side, and is somewhat concave in the transverse direction. The caudate process is a small elevation of the hepatic substance extending obliquely and laterally, from the lower extremity of the caudate lobe to the under surface of the right lobe. It is situated behind the porta, and separates the fossa for the gall-bladder from the commencement of the fossa for the inferior vena cava. Budd-Chiari syndrome, caused by occlusion of hepatic venous outflow, can lead to hypertrophy of the caudate lobe due to its own caval anastomosis that allows for continued function of this lobe of the liver. [WP,unvetted]." ],
+      "synonyms" : [ "Spiegelian lobe", "Spigel lobe", "hepatovenous segment I", "liver caudate lobe", "liver caudate process", "posterior hepatic segment i", "posterior liver", "posterior part of liver", "segment I of liver", "couinaud hepatic segment I", "lobus caudatus hepatis", "lobus caudatus", "pars posterior hepatis", "segment hepatis posterius I", "segmentum hepatis I" ],
+      "annotation" : {
+        "database_cross_reference" : [ "EHDAA2:0001005", "EHDAA:6990", "EMAPA:18313", "FMA:13365", "MA:0000364", "NCIT:C33000", "SCTID:362184009", "VHOG:0000508", "Wikipedia:Caudate_lobe_of_liver", "UMLS:C0227489" ],
+        "depiction" : [ "http://upload.wikimedia.org/wikipedia/commons/a/a3/Gray1087-liver.png", "https://cdn.humanatlas.io/digital-objects/ref-organ/liver-female/v1.2/assets/3d-vh-f-liver.glb", "https://cdn.humanatlas.io/digital-objects/ref-organ/liver-male/v1.2/assets/3d-vh-m-liver.glb" ],
+        "editor note" : [ "Check left vs right in mouse and human" ],
+        "external_definition" : [ "The portion of the right lobe of the liver between the fissure of the ligamentum venosum and the bare area of the liver. It ends into the superior recess of the lesser peritoneal sac. [Dorian_AF, Elsevier's_encyclopaedic_dictionary_of_medicine, Part_B:_Anatomy_(1988)_Amsterdam_etc.:_Elsevier][VHOG]" ],
+        "homology_notes" : [ "The caudate lobe is the only real and constant hepatic lobe of mammals (...) .[well established][VHOG]" ],
+        "id" : [ "UBERON:0001117" ]
+      },
+      "label" : "caudate lobe of liver",
+      "ontology_name" : "uberon",
+      "ontology_prefix" : "UBERON",
+      "ontology_iri" : "http://purl.obolibrary.org/obo/uberon.owl",
+      "is_obsolete" : false,
+      "term_replaced_by" : null,
+      "is_defining_ontology" : true,
+      "has_children" : true,
+      "is_root" : false,
+      "short_form" : "UBERON_0001117",
+      "obo_id" : "UBERON:0001117",
+      "in_subset" : [ "human_subset", "mouse_subset", "uberon_slim" ],
+      "obo_definition_citation" : [ {
+        "definition" : "The caudate lobe (posterior hepatic segment I, Spigelian lobe) is situated upon the postero-superior surface of the liver on the right lobe of the liver, opposite the tenth and eleventh thoracic vertebrae. It is bounded on the left side by the physiological division of the liver called the ligamentum venosum. It is bounded, below, by the porta; on the right, by the fossa for the inferior vena cava; and, on the left, by the fossa for the ductus venosus. It looks backward, being nearly vertical in position; it is longer from above downward than from side to side, and is somewhat concave in the transverse direction. The caudate process is a small elevation of the hepatic substance extending obliquely and laterally, from the lower extremity of the caudate lobe to the under surface of the right lobe. It is situated behind the porta, and separates the fossa for the gall-bladder from the commencement of the fossa for the inferior vena cava. Budd-Chiari syndrome, caused by occlusion of hepatic venous outflow, can lead to hypertrophy of the caudate lobe due to its own caval anastomosis that allows for continued function of this lobe of the liver. [WP,unvetted].",
+        "oboXrefs" : [ {
+          "database" : "Wikipedia",
+          "id" : "Caudate_lobe_of_liver",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Caudate_lobe_of_liver"
+        } ]
+      } ],
+      "obo_xref" : [ {
+        "database" : "EHDAA2",
+        "id" : "0001005",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/EHDAA2_0001005"
+      }, {
+        "database" : "EHDAA",
+        "id" : "6990",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/EHDAA_6990"
+      }, {
+        "database" : "EMAPA",
+        "id" : "18313",
+        "description" : null,
+        "url" : "http://www.informatics.jax.org/vocab/gxd/anatomy/EMAPA:18313"
+      }, {
+        "database" : "FMA",
+        "id" : "13365",
+        "description" : null,
+        "url" : "http://purl.org/sig/ont/fma/13365"
+      }, {
+        "database" : "MA",
+        "id" : "0000364",
+        "description" : null,
+        "url" : "http://www.informatics.jax.org/searches/AMA.cgi?id=MA:0000364"
+      }, {
+        "database" : "NCIT",
+        "id" : "C33000",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/NCIT_C33000"
+      }, {
+        "database" : "SCTID",
+        "id" : "362184009",
+        "description" : null,
+        "url" : "http://purl.bioontology.org/ontology/SNOMEDCT/362184009"
+      }, {
+        "database" : "VHOG",
+        "id" : "0000508",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/VHOG_0000508"
+      }, {
+        "database" : "Wikipedia",
+        "id" : "Caudate_lobe_of_liver",
+        "description" : null,
+        "url" : "http://en.wikipedia.org/wiki/Caudate_lobe_of_liver"
+      }, {
+        "database" : "UMLS",
+        "id" : "C0227489",
+        "description" : "ncithesaurus:Lobus_Caudatus",
+        "url" : "https://uts.nlm.nih.gov/uts/umls/concept/C0227489"
+      } ],
+      "obo_synonym" : [ {
+        "name" : "couinaud hepatic segment I",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "13365",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/13365"
+        } ]
+      }, {
+        "name" : "lobus caudatus hepatis",
+        "scope" : "hasExactSynonym",
+        "type" : "latin term",
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "13365",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/13365"
+        }, {
+          "database" : "FMA",
+          "id" : "TA",
+          "description" : null,
+          "url" : null
+        } ]
+      }, {
+        "name" : "lobus caudatus",
+        "scope" : "hasExactSynonym",
+        "type" : "latin term",
+        "xrefs" : [ ]
+      }, {
+        "name" : "pars posterior hepatis",
+        "scope" : "hasExactSynonym",
+        "type" : "latin term",
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "13365",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/13365"
+        }, {
+          "database" : "FMA",
+          "id" : "TA",
+          "description" : null,
+          "url" : null
+        } ]
+      }, {
+        "name" : "segmentum hepatis I",
+        "scope" : "hasExactSynonym",
+        "type" : "latin term",
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "13365",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/13365"
+        }, {
+          "database" : "FMA",
+          "id" : "TA",
+          "description" : null,
+          "url" : null
+        } ]
+      }, {
+        "name" : "segment hepatis posterius I",
+        "scope" : "hasRelatedSynonym",
+        "type" : "latin term",
+        "xrefs" : [ {
+          "database" : "Wikipedia",
+          "id" : "Caudate_lobe_of_liver",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Caudate_lobe_of_liver"
+        } ]
+      } ],
+      "is_preferred_root" : false,
+      "_links" : {
+        "self" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001117?lang=en"
+        },
+        "parents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001117/parents"
+        },
+        "ancestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001117/ancestors"
+        },
+        "hierarchicalParents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001117/hierarchicalParents"
+        },
+        "hierarchicalAncestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001117/hierarchicalAncestors"
+        },
+        "jstree" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001117/jstree"
+        },
+        "children" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001117/children"
+        },
+        "descendants" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001117/descendants"
+        },
+        "hierarchicalChildren" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001117/hierarchicalChildren"
+        },
+        "hierarchicalDescendants" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001117/hierarchicalDescendants"
+        },
+        "graph" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001117/graph"
+        },
+        "part_of" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001117/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FBFO_0000050"
+        }
+      }
+    } ]
+  },
+  "_links" : {
+    "self" : {
+      "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0001117"
+    }
+  },
+  "page" : {
+    "size" : 1,
+    "totalElements" : 1,
+    "totalPages" : 1,
+    "number" : 0
+  }
+}

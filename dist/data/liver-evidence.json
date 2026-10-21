@@ -1,0 +1,145 @@
+{
+  "version": "0.16.0",
+  "accessed": "2026-10-21",
+  "reviewStatus": "draft",
+  "expertReviewer": null,
+  "expertReviewedAt": null,
+  "medicalApproval": false,
+  "browserTested": false,
+  "upstreamCommit": "b036a91aaf7234f462b1249d4a5f4fb0e982f412",
+  "license": "CC BY 4.0",
+  "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP CCF 3D Reference Object Library (2022); Visible Human data from US NLM. Exact creator/reviewer/citation fields retained in original metadata.",
+  "inputs": [
+    {
+      "file": "VH_F_Liver.glb",
+      "bytes": 1738032,
+      "sha256": "ad9b0be0ff253e7bfe31bfffc00017dafce226d4f3e7804a81cbb4c2e269d598",
+      "metadata": "liver-female.md",
+      "metadataSHA256": "0d5fb9e2ad780fbebe491cb75a5b68b7e33ef988d06af77c5b93089017ce5009",
+      "reference": "female",
+      "sourceId": "hra-liver-female",
+      "sourceVersion": "1.1",
+      "date": "2022-05-06",
+      "doi": "https://doi.org/10.48539/HBM798.JZZM.649",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/models/VH_F_Liver.glb",
+      "metadataURL": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/markdown/ref-organs/liver-female.md"
+    },
+    {
+      "file": "VH_M_Liver.glb",
+      "bytes": 1135892,
+      "sha256": "e94f18646d1b8f72cc45b92bdd67bbb4eb71d5bf954888bc8b8f8b52b3940b6a",
+      "metadata": "liver-male.md",
+      "metadataSHA256": "56ec1b21319d9463b7c9b6310baa832f3ff9929a9f944fc8929e2339a89ab81f",
+      "reference": "male",
+      "sourceId": "hra-liver-male",
+      "sourceVersion": "1.1",
+      "date": "2022-05-06",
+      "doi": "https://doi.org/10.48539/HBM677.HVRF.764",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/models/VH_M_Liver.glb",
+      "metadataURL": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/markdown/ref-organs/liver-male.md"
+    }
+  ],
+  "assets": [
+    {
+      "file": "assets/female-liver.glb",
+      "bytes": 2298160,
+      "sha256": "63336c70dbb0198c376069314b41fd68e488d4892c92e59b4cf70f61b1ba3be7",
+      "objects": 26,
+      "triangles": 93303,
+      "source": "hra-liver-female",
+      "bounds": [
+        [
+          -0.13488732278347015,
+          0.2625250816345215,
+          -0.15384282171726227
+        ],
+        [
+          0.1122201681137085,
+          0.4324977397918701,
+          0.012434097006917
+        ]
+      ]
+    },
+    {
+      "file": "assets/male-liver.glb",
+      "bytes": 1498260,
+      "sha256": "893a527096ccb07a5ea63921dc6093d5e61da54ca2889f999750dcd88efcd99b",
+      "objects": 26,
+      "triangles": 60369,
+      "source": "hra-liver-male",
+      "bounds": [
+        [
+          -0.13326875865459442,
+          0.2799736559391022,
+          -0.08957931399345398
+        ],
+        [
+          0.05809883773326874,
+          0.45452821254730225,
+          0.11217745393514633
+        ]
+      ]
+    }
+  ],
+  "counts": {
+    "female": {
+      "objects": 26,
+      "vertices": 48116,
+      "normals": 48116,
+      "triangles": 93303,
+      "groups": {
+        "patch": 9,
+        "envelope": 1,
+        "segment": 8,
+        "lobe": 2,
+        "ligament": 6
+      }
+    },
+    "male": {
+      "objects": 26,
+      "vertices": 31264,
+      "normals": 31264,
+      "triangles": 60369,
+      "groups": {
+        "patch": 9,
+        "envelope": 1,
+        "lobe": 2,
+        "segment": 8,
+        "ligament": 6
+      }
+    }
+  },
+  "preservation": {
+    "baseline": "sources/hra-liver/baseline-0.15-assets.json",
+    "sha256": "261516742aa90fc9c97f77b98ee2bae03680ab8ada6b6b00a05ebc70014ee4ad",
+    "priorAssets": 19
+  },
+  "overlapAlternatives": [
+    {
+      "reference": "male",
+      "aggregate": "lv-male-1",
+      "subset": "lv-male-10",
+      "triangles": 718,
+      "policy": "Mutually exclusive display; all source payloads retained."
+    }
+  ],
+  "transformations": [
+    "Every selected Float32 position/normal retained byte for byte, respecting accessor byteStride; all ordered triangle indices retained as UInt32. All 52 source meshes remain selectable.",
+    "Original metre coordinates and source axes retained. No node transforms, decimation, smoothing, repair, registration, rescaling, mirroring, welding or source movement; active scene only is recentered for display.",
+    "Source materials/UVs are replaced or omitted for teaching colours. Complete original attributes remain in original GLBs. Original hierarchy is retained separately; source group membership is not repaired anatomy.",
+    "Capsule, segment and surface-region representations use alternate presets. Male bare-area/porta-hepatis exact subset meshes cannot display together. No female exact deduplication is claimed."
+  ],
+  "limitations": [
+    "Separate female and male Visible Human-derived references, not population norms or registered whole-body/organ/sex-comparison evidence.",
+    "Eight named segment objects per reference lack label, ontologyid, anatomical_structure_of and representation_of. No Couinaud numerals are assigned; all 16 uncertain selections clear on reference switching.",
+    "Female node15 has a superomedial name under a lateral group; node17 repeats a superomedial name with a literal segment1 suffix. The source hierarchy also assigns the female caudate under a right-lobe group unlike the male. These differences remain explicit.",
+    "Nine source patches per reference annotate regions/impressions, not neighbouring organs or conduits. Male porta-hepatis718 triangles are an exact oriented position/normal subset of the bare-area2720 triangles; both are retained as display alternatives. Female source patches are not claimed exact duplicates.",
+    "All ten segment/lobe meshes per reference are open source-index surface patches, not closed functional volumes. The female capsule has 230 source-index boundary edges; the male capsule has none. Source-index boundaries do not by themselves establish geometric holes or histological thickness.",
+    "No hepatic/portal vessels, bile ducts, gallbladder, other digestive organs, registered lobules/cells, measured tissue thickness, flow rate, mechanics or dynamic physiology are supplied.",
+    "Original metadata says organ v1.1 in the v1.3 release container and contains creator/citation differences. Original fields remain authoritative; upstream contributors/reviewers are not Human Atlas reviewers.",
+    "The original portal-to-central concept strip is separate from HRA. Cell symbols, spacing, counts, ducts and arrows are illustrative; canaliculi lie between hepatocyte symbols, separate from sinusoidal blood and the space of Disse.",
+    "No third-party histology, artwork, video or passages are copied. University and NIH pages support original concise explanations and are linked for study.",
+    "Independent liver anatomy/histology/illustration and actual WebGL/Mac/iPad acceptance remain open. Scoped DOM/SVG/fallback inspection is separate from 3D or medical acceptance."
+  ],
+  "browserInspectionRecord": "data/liver-browser-check.json"
+}

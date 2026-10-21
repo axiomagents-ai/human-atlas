@@ -1,0 +1,154 @@
+{
+  "_embedded" : {
+    "terms" : [ {
+      "iri" : "http://purl.obolibrary.org/obo/UBERON_0006588",
+      "lang" : "en",
+      "description" : [ "A degenerative string of tissue that exists in the free edge of the falciform ligament of the liver. Anatomically, the round ligament divides the left part of the liver into medial and lateral sections. The round ligament represents the remnant of the fetal left umbilical vein. The round ligament therefore only exists in mammals. Prenatally and for a month or two after birth, the left umbilical vein is patent, subsequently degenerating to fibrous tissue, the round ligament. The umbilical vein/round ligament inserts around the umbilicus and is an important landmark of the inner surface of the anterior abdominal wall[WP]." ],
+      "synonyms" : [ "ligamentum teres hepatis", "ligamentum teres hepatitis", "ligamentum teres of liver", "ligamentum teres" ],
+      "annotation" : {
+        "database_cross_reference" : [ "FMA:14079", "NCIT:C34008", "SCTID:262209009", "Wikipedia:Round_ligament_of_liver", "MESH:D000069592", "UMLS:C0230247" ],
+        "depiction" : [ "https://cdn.humanatlas.io/digital-objects/ref-organ/liver-female/v1.2/assets/3d-vh-f-liver.glb", "https://cdn.humanatlas.io/digital-objects/ref-organ/liver-male/v1.2/assets/3d-vh-m-liver.glb" ],
+        "id" : [ "UBERON:0006588" ]
+      },
+      "label" : "round ligament of liver",
+      "ontology_name" : "uberon",
+      "ontology_prefix" : "UBERON",
+      "ontology_iri" : "http://purl.obolibrary.org/obo/uberon.owl",
+      "is_obsolete" : false,
+      "term_replaced_by" : null,
+      "is_defining_ontology" : true,
+      "has_children" : false,
+      "is_root" : false,
+      "short_form" : "UBERON_0006588",
+      "obo_id" : "UBERON:0006588",
+      "in_subset" : [ "human_subset", "mouse_subset" ],
+      "obo_definition_citation" : [ {
+        "definition" : "A degenerative string of tissue that exists in the free edge of the falciform ligament of the liver. Anatomically, the round ligament divides the left part of the liver into medial and lateral sections. The round ligament represents the remnant of the fetal left umbilical vein. The round ligament therefore only exists in mammals. Prenatally and for a month or two after birth, the left umbilical vein is patent, subsequently degenerating to fibrous tissue, the round ligament. The umbilical vein/round ligament inserts around the umbilicus and is an important landmark of the inner surface of the anterior abdominal wall[WP].",
+        "oboXrefs" : [ {
+          "database" : "Wikipedia",
+          "id" : "Round_ligament_of_liver",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Round_ligament_of_liver"
+        } ]
+      } ],
+      "obo_xref" : [ {
+        "database" : "FMA",
+        "id" : "14079",
+        "description" : null,
+        "url" : "http://purl.org/sig/ont/fma/14079"
+      }, {
+        "database" : "NCIT",
+        "id" : "C34008",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/NCIT_C34008"
+      }, {
+        "database" : "SCTID",
+        "id" : "262209009",
+        "description" : null,
+        "url" : "http://purl.bioontology.org/ontology/SNOMEDCT/262209009"
+      }, {
+        "database" : "Wikipedia",
+        "id" : "Round_ligament_of_liver",
+        "description" : null,
+        "url" : "http://en.wikipedia.org/wiki/Round_ligament_of_liver"
+      }, {
+        "database" : "MESH",
+        "id" : "D000069592",
+        "description" : null,
+        "url" : "http://id.nlm.nih.gov/mesh/D000069592"
+      }, {
+        "database" : "UMLS",
+        "id" : "C0230247",
+        "description" : "ncithesaurus:Round_Ligament_of_the_Liver",
+        "url" : "https://uts.nlm.nih.gov/uts/umls/concept/C0230247"
+      } ],
+      "obo_synonym" : [ {
+        "name" : "ligamentum teres hepatis",
+        "scope" : "hasExactSynonym",
+        "type" : "latin term",
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "14079",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/14079"
+        }, {
+          "database" : "FMA",
+          "id" : "TA",
+          "description" : null,
+          "url" : null
+        } ]
+      }, {
+        "name" : "ligamentum teres hepatitis",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "Wikipedia",
+          "id" : "Round_ligament_of_liver",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Round_ligament_of_liver"
+        } ]
+      }, {
+        "name" : "ligamentum teres of liver",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "14079",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/14079"
+        } ]
+      }, {
+        "name" : "ligamentum teres",
+        "scope" : "hasBroadSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "Wikipedia",
+          "id" : "Round_ligament_of_liver",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Round_ligament_of_liver"
+        } ]
+      } ],
+      "is_preferred_root" : false,
+      "_links" : {
+        "self" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0006588?lang=en"
+        },
+        "parents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0006588/parents"
+        },
+        "ancestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0006588/ancestors"
+        },
+        "hierarchicalParents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0006588/hierarchicalParents"
+        },
+        "hierarchicalAncestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0006588/hierarchicalAncestors"
+        },
+        "jstree" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0006588/jstree"
+        },
+        "graph" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0006588/graph"
+        },
+        "in_taxon" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0006588/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002162"
+        },
+        "develops_from" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0006588/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002202"
+        }
+      }
+    } ]
+  },
+  "_links" : {
+    "self" : {
+      "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0006588"
+    }
+  },
+  "page" : {
+    "size" : 1,
+    "totalElements" : 1,
+    "totalPages" : 1,
+    "number" : 0
+  }
+}

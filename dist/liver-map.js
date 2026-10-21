@@ -1,0 +1,32 @@
+import {hepaticParts} from './liver-content.js';
+// Original relationship map. No copied artwork, measured section or organ registration.
+export function hepaticMap(){
+ const part=(id,body)=>{const p=hepaticParts.find(p=>p.id==='lv-s-'+id);return `<g data-part="${p.id}" role="button" tabindex="0" aria-label="${p.name}" aria-pressed="false">${body}</g>`;};
+ return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 850" role="group" aria-labelledby="lv-map-title lv-map-desc"><title id="lv-map-title">Liver blood, bile and cell relationships</title><desc id="lv-map-desc">A portal-to-central concept route above a separate enlarged cell-interface inset. Portal venous and arterial blood feeds sinusoids and drains centrally. Bile from hepatocytes travels through canaliculi toward portal ducts. In the inset, canaliculi are between hepatocytes, Disse separates hepatocytes from sinusoidal endothelium, Kupffer cells face the blood and stellate cells occupy Disse. No dimensions or registration.</desc><defs><marker id="lv-blue-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#5d8092"/></marker><marker id="lv-green-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#718b57"/></marker></defs><rect width="900" height="850" fill="#f6f5eb"/><g font-family="Arial,sans-serif" fill="#36503f"><text x="40" y="35" font-size="14" letter-spacing="2">BLOOD &amp; BILE · ORIGINAL CONCEPT</text><text x="40" y="60" font-size="11" fill="#71816e">Directions and relationships only · no measured vessel, lobule border, rate or functional zone</text><text x="40" y="98" font-size="12" letter-spacing="1">PORTAL SIDE</text><text x="650" y="98" font-size="12" letter-spacing="1">CENTRAL SIDE</text>
+ <path d="M210 153H245V215H280 M210 247H245V215" fill="none" stroke="#7794a0" stroke-width="3" marker-end="url(#lv-blue-arrow)"/>
+ <path d="M590 215H645" fill="none" stroke="#7794a0" stroke-width="3" marker-end="url(#lv-blue-arrow)"/>
+ ${part('portal','<rect class="focus" x="40" y="120" width="170" height="65" rx="12" fill="#d7e3e5" stroke="#9ab4bc"/><text x="58" y="146" font-size="15">Portal venous</text><text x="58" y="166" font-size="13">branch · blood in</text>')}
+ ${part('artery','<rect class="focus" x="40" y="215" width="170" height="65" rx="12" fill="#ead4ca" stroke="#c9a392"/><text x="58" y="241" font-size="15">Hepatic arterial</text><text x="58" y="261" font-size="13">branch · blood in</text>')}
+ ${part('sinusoid','<rect class="focus" x="285" y="170" width="300" height="90" rx="20" fill="#d9e0d2" stroke="#a0b49b"/><text x="355" y="205" font-size="18">Sinusoid</text><text x="320" y="233" font-size="12">Blood from both supplies</text>')}
+ ${part('central','<rect class="focus" x="650" y="170" width="210" height="90" rx="20" fill="#d6dde7" stroke="#a4b1c4"/><text x="681" y="206" font-size="16">Central venous</text><text x="686" y="232" font-size="13">outlet · blood out</text>')}
+ ${part('blood-route','<rect x="285" y="283" width="300" height="45" fill="transparent"/><path class="focus" d="M305 296H565" fill="none" stroke="#5d8092" stroke-width="4" marker-end="url(#lv-blue-arrow)"/><text x="360" y="323" font-size="13">Blood direction</text>')}
+ ${part('duct','<rect class="focus" x="40" y="340" width="170" height="70" rx="12" fill="#e1e6c8" stroke="#a8b78c"/><text x="65" y="368" font-size="16">Portal bile duct</text><text x="67" y="390" font-size="12">Bile drainage</text>')}
+ <path d="M255 375H215" fill="none" stroke="#718b57" stroke-width="3" marker-end="url(#lv-green-arrow)"/>
+ ${part('bile-route','<rect x="255" y="347" width="345" height="78" fill="transparent"/><path class="focus" d="M590 375H265" fill="none" stroke="#718b57" stroke-width="4" marker-end="url(#lv-green-arrow)"/><text x="357" y="360" font-size="14">Bile direction</text><text x="288" y="406" font-size="12">From hepatocytes via canaliculi / ductules</text>')}
+ <text x="40" y="453" font-size="11" fill="#71816e">The two route arrows describe separate networks. Bile does not come from the central vein.</text>
+ <line x1="40" x2="860" y1="478" y2="478" stroke="#cbd1be"/>
+ <text x="40" y="508" font-size="13" letter-spacing="1.5">ENLARGED CELL RELATIONSHIPS · SEPARATE INSET</text>
+ <rect x="444" y="530" width="331" height="90" rx="8" fill="#d7b38d" stroke="#b79676"/><ellipse cx="625" cy="571" rx="23" ry="16" fill="#a28580"/><text x="535" y="604" font-size="12">Neighbouring hepatocyte</text>
+ ${part('hepatocyte','<rect class="focus" x="100" y="530" width="331" height="90" rx="8" fill="#d7b38d" stroke="#b79676"/><ellipse cx="255" cy="571" rx="23" ry="16" fill="#a28580"/><text x="195" y="604" font-size="15">Hepatocyte</text>')}
+ ${part('canaliculi','<rect class="focus" x="431" y="534" width="13" height="82" rx="3" fill="#93ac65" stroke="#6f8b4a"/>')}
+ <text x="318" y="527" font-size="11" fill="#60784c">Canaliculus between cells ↓</text>
+ ${part('disse','<rect class="focus" x="100" y="635" width="675" height="45" fill="#e4ddbf" stroke="#c5b996"/><text x="120" y="663" font-size="14">Space of Disse · plasma-exchange region</text>')}
+ <rect x="100" y="695" width="675" height="100" fill="#e9d5cb" stroke="#cab1a5"/>
+ ${part('endothelium','<rect x="100" y="680" width="675" height="15" fill="transparent"/><path class="focus" d="M100 687H775" fill="none" stroke="#7aab9f" stroke-width="13" stroke-dasharray="42 8"/>')}
+ <text x="118" y="720" font-size="12" fill="#527d70">↑ Sinusoidal endothelial boundary (gaps exaggerated)</text>
+ <text x="630" y="631" font-size="11">Stellate cell ↓</text>
+ ${part('stellate','<path class="focus" d="M665 639L678 648L701 642L693 654L711 670L688 665L678 676L670 663L648 666L659 655L645 644L663 647Z" fill="#b395ad" stroke="#8b7187"/>')}
+ ${part('kupffer','<path class="focus" d="M655 735Q648 711 674 710Q697 695 712 719Q736 730 720 750Q705 773 683 757Q660 764 655 735Z" fill="#91a17a" stroke="#72845c"/><ellipse cx="687" cy="733" rx="14" ry="12" fill="#6f825c"/>')}
+ <text x="595" y="787" font-size="12">Kupffer cell · blood-facing</text><text x="120" y="753" font-size="15">Sinusoidal blood lumen</text><path d="M120 775H500" fill="none" stroke="#b78470" stroke-width="3" marker-end="url(#lv-blue-arrow)"/>
+ <text x="40" y="828" font-size="11" fill="#71816e">Canaliculi, Disse and blood are separate spaces. Cell symbols and spacing are illustrative, not measured.</text></g></svg>`;
+}

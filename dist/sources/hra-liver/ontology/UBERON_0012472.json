@@ -1,0 +1,104 @@
+{
+  "_embedded" : {
+    "terms" : [ {
+      "iri" : "http://purl.obolibrary.org/obo/UBERON_0012472",
+      "lang" : "en",
+      "description" : [ "The hepatoduodenal ligament is the portion of the lesser omentum extending between the porta hepatis of the liver and the superior part of the duodenum." ],
+      "synonyms" : [ "ligamentum hepatoduodenale" ],
+      "annotation" : {
+        "database_cross_reference" : [ "FMA:16521", "SCTID:362706000", "Wikipedia:Hepatoduodenal_ligament" ],
+        "depiction" : [ "https://cdn.humanatlas.io/digital-objects/ref-organ/liver-female/v1.2/assets/3d-vh-f-liver.glb", "https://cdn.humanatlas.io/digital-objects/ref-organ/liver-male/v1.2/assets/3d-vh-m-liver.glb" ],
+        "id" : [ "UBERON:0012472" ]
+      },
+      "label" : "hepatoduodenal ligament",
+      "ontology_name" : "uberon",
+      "ontology_prefix" : "UBERON",
+      "ontology_iri" : "http://purl.obolibrary.org/obo/uberon.owl",
+      "is_obsolete" : false,
+      "term_replaced_by" : null,
+      "is_defining_ontology" : true,
+      "has_children" : false,
+      "is_root" : false,
+      "short_form" : "UBERON_0012472",
+      "obo_id" : "UBERON:0012472",
+      "in_subset" : [ "human_subset", "mouse_subset" ],
+      "obo_definition_citation" : [ {
+        "definition" : "The hepatoduodenal ligament is the portion of the lesser omentum extending between the porta hepatis of the liver and the superior part of the duodenum.",
+        "oboXrefs" : [ {
+          "database" : "Wikipedia",
+          "id" : "Hepatoduodenal_ligament",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Hepatoduodenal_ligament"
+        } ]
+      } ],
+      "obo_xref" : [ {
+        "database" : "FMA",
+        "id" : "16521",
+        "description" : null,
+        "url" : "http://purl.org/sig/ont/fma/16521"
+      }, {
+        "database" : "SCTID",
+        "id" : "362706000",
+        "description" : null,
+        "url" : "http://purl.bioontology.org/ontology/SNOMEDCT/362706000"
+      }, {
+        "database" : "Wikipedia",
+        "id" : "Hepatoduodenal_ligament",
+        "description" : null,
+        "url" : "http://en.wikipedia.org/wiki/Hepatoduodenal_ligament"
+      } ],
+      "obo_synonym" : [ {
+        "name" : "ligamentum hepatoduodenale",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "Wikipedia",
+          "id" : "Hepatoduodenal_ligament",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Hepatoduodenal_ligament"
+        } ]
+      } ],
+      "is_preferred_root" : false,
+      "_links" : {
+        "self" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0012472?lang=en"
+        },
+        "parents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0012472/parents"
+        },
+        "ancestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0012472/ancestors"
+        },
+        "hierarchicalParents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0012472/hierarchicalParents"
+        },
+        "hierarchicalAncestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0012472/hierarchicalAncestors"
+        },
+        "jstree" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0012472/jstree"
+        },
+        "graph" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0012472/graph"
+        },
+        "part_of" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0012472/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FBFO_0000050"
+        },
+        "connects" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0012472/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002176"
+        }
+      }
+    } ]
+  },
+  "_links" : {
+    "self" : {
+      "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0012472"
+    }
+  },
+  "page" : {
+    "size" : 1,
+    "totalElements" : 1,
+    "totalPages" : 1,
+    "number" : 0
+  }
+}

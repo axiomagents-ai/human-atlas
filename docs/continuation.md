@@ -8,7 +8,7 @@ audience, or claim medical approval. Explain material choices and uncertainty.
 ## Resume from durable source
 
 This repository is the authoritative checkpoint. The Site is
-`appgprj_6ad6f22ed1848191a7fa4d669f5bd1d1`, currently at research edition 0.15.0.
+`appgprj_6ad6f22ed1848191a7fa4d669f5bd1d1`, currently at research edition 0.16.0.
 Use Sites `get_site` and a fresh write credential, then the supported Sites
 source helper before editing. Never rely on scratch paths from a prior run.
 Read README, CHANGELOG, the phase documents, `dist/data/phase-status.json` and
@@ -27,7 +27,54 @@ another session owns uncommitted changes, do not overwrite them: leave that run
 undisturbed and report deferred work. Never force-push to resolve concurrent
 changes. Re-read newer checkpoints and reconcile through the supported helper.
 
-## Current respiratory checkpoint (0.15.0)
+## Current liver checkpoint (0.16.0)
+
+Read docs/phase-5-liver.md. The source was restored from published 0.15 after
+workspace maintenance, with clean head 60573f5 before edits. liver.html keeps
+two separate HRA references with 26 objects each, all 79,380 positions/normals
+and 153,672 ordered triangles intact. Runtime female 2.30 MB / male 1.50 MB;
+all 19 earlier GLBs are unchanged. Do not repair, smooth, close or register them.
+
+Eight segment objects per reference lack label/ontology/representation fields;
+all 16 must clear on reference switch. Assign no Couinaud numeral. Female15
+has a superomedial name under a lateral parent; female17 has a literal segment1
+suffix. Different caudate parentage remains explicit. Source-index boundary
+counts are not measured holes or segment volumes. Capsule, segment and region
+representations are alternate views. The region preset shows patches alone;
+caudate/quadrate form their own group. Male porta10 is an exact 718-triangle
+oriented position/normal subset of bare1 / 2,720 triangles. Canonical state
+prevents simultaneous display without deleting either. Do not equate their
+meanings or claim exact female deduplication.
+
+The original 13-target portal-to-central strip and cell inset distinguish blood,
+hepatocyte-produced bile, canaliculi between hepatocytes, Disse, endothelium,
+Kupffer and stellate cells. No HRA vessel, duct, lobule or cell is supplied.
+No copied art/microscopy or measured rates/zones. Seven tours / 34 steps,
+24 draft questions and 1,012 local contexts across 19 modules remain unapproved,
+unsubmitted and unassigned.
+
+Supported cloud-browser DOM/SVG/fallback tests pass in liver-browser-check.json.
+All 13 pointer targets and details, keyboard, qualified/unique reference switches,
+the overlap guard both ways, bookmarks/reload, clipboard and guided/correction
+contexts were inspected. The related lung-list length typo was fixed and
+End/ArrowUp verified. WebGL cannot start; actual 3D, Safari/Mac/iPad,
+screen-reader, learner and scientific acceptance remain open. Eight offline
+source projections were inspected. No accepted phase or reviewer is invented.
+
+Next runnable: bounded pancreas/digestive source audit, preserving actual sex
+coverage, named subregions and source frames. Keep exocrine/endocrine distinct;
+no invented vessel/duct joins, registered islets or measured secretion. Preserve
+the audience and disabled schedules. Use the current Sites 1.1.0 helper, fresh
+credentials and a fresh /tmp archive directory. Verify every runtime file plus
+helper dist/.openai/hosting.json, gzip/SHA stability and 19 prior GLBs before
+private deployment. The source helper owns commit/push. Do not duplicate this
+Git-backed project in Library.
+
+## Retained respiratory checkpoint (0.15.0)
+
+The digestive/liver task proposed below is implemented in 0.16.0 above. Continue
+with the pancreas nextRunnable record. Historical 0.15 counts below are retained.
+
 
 Read `docs/phase-5-respiratory.md`. `lungs.html` supplies 63 female and 65 male
 selected HRA respiratory objects from the same pinned repository, kept in

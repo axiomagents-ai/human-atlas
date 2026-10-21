@@ -1,0 +1,110 @@
+{
+  "asOf": "2026-10-21",
+  "purpose": "Primary publisher/institution source checking for original Human Atlas liver teaching text and schematic",
+  "reviewStatus": "draft",
+  "expertReviewer": null,
+  "expertReviewedAt": null,
+  "medicalApproval": false,
+  "sources": [
+    {
+      "id": "niddk-digestion",
+      "title": "Your Digestive System & How it Works",
+      "publisher": "National Institute of Diabetes and Digestive and Kidney Diseases, NIH",
+      "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works",
+      "sourceType": "Official institution educational page",
+      "lastReviewed": "December 2017",
+      "claims": ["The liver makes bile; ducts convey it to storage or the small intestine.", "The liver processes and distributes absorbed nutrients."],
+      "assetUse": "Link and concise original paraphrase only; no diagram, photo, video or prose reuse."
+    },
+    {
+      "id": "basel-human-liver",
+      "title": "20.2 Liver, Human",
+      "publisher": "University of Basel, Histology",
+      "url": "https://tales.nmc.unibas.ch/en/histology-12/verdauungsorgane-lebergallepankreas-anatomische-mikroskopie-56/liver-human-368",
+      "sourceType": "Official university human-specimen teaching page",
+      "claims": ["Portal venous and hepatic arterial supplies feed sinusoids and drain centrally.", "Fenestrated endothelium and Disse relate plasma to hepatocytes.", "Human lobular boundaries are not sharply outlined as a rigid polygon."],
+      "licenseObservation": "The visible license section names University of Basel without an explicit reuse grant.",
+      "assetUse": "Link and concise original paraphrase only. No specimen, micrograph or other image copied."
+    },
+    {
+      "id": "columbia-liver",
+      "title": "Liver",
+      "publisher": "Columbia University Histology Laboratory",
+      "url": "https://histologylab.ctl.columbia.edu/lab17/liver/",
+      "sourceType": "Official university anatomy/histology teaching page",
+      "claims": ["Hepatocyte plates lie beside sinusoidal channels.", "Central drainage continues toward hepatic veins.", "Canaliculi occupy apposed hepatocyte surfaces.", "Perisinusoidal stellate cells store vitamin A."],
+      "licenseObservation": "No explicit permissive image license established in this audit.",
+      "assetUse": "Link and concise original paraphrase only; no figure, slide or prose copied."
+    },
+    {
+      "id": "leeds-hepatocyte",
+      "title": "Hepatocyte function",
+      "publisher": "University of Leeds, The Histology Guide",
+      "url": "https://histology.leeds.ac.uk/home/digestive/liver_hepatocyte/",
+      "sourceType": "Official university histology teaching page",
+      "claims": ["Blood and bile have opposite overall drainage directions in the classical lobular view.", "Hepatocytes secrete bile into canaliculi, then canals of Hering and portal ductules.", "Plasma exchange occurs in Disse, while blood cells and platelets are excluded."],
+      "licenseObservation": "University copyright is displayed; no permissive figure license established.",
+      "assetUse": "Link and concise original paraphrase only; no schematic, microscopy or prose copied."
+    },
+    {
+      "id": "aasld-liver",
+      "title": "Normal Liver Histology 101",
+      "publisher": "American Association for the Study of Liver Diseases",
+      "author": "Phoenix Bell",
+      "url": "https://www.aasld.org/liver-fellow-network/core-series/pathology-pearls/normal-liver-histology-101",
+      "sourceType": "Official specialist society educational page",
+      "claims": ["Classical lobule, portal lobule and hepatic acinus are different organizing models.", "Bile ducts and blood vessels have distinct linings and contents.", "Hepatocytes have exchange-facing and canalicular surface domains."],
+      "licenseObservation": "Copyright displayed; figures have multiple attributions. No blanket figure reuse grant established.",
+      "assetUse": "Link and concise original paraphrase only; no third-party figure or micrograph copied."
+    },
+    {
+      "id": "nlm-kupffer",
+      "title": "Kupffer Cells (MeSH D007728)",
+      "publisher": "U.S. National Library of Medicine",
+      "url": "https://www.ncbi.nlm.nih.gov/mesh/68007728",
+      "sourceType": "Official controlled-vocabulary descriptor",
+      "claims": ["Kupffer cells are sinusoid-associated phagocytes on the luminal side, handling blood-borne material."],
+      "assetUse": "Link and concise original paraphrase of definition; no image reuse."
+    },
+    {
+      "id": "nlm-stellate",
+      "title": "Hepatic Stellate Cells (MeSH D055166)",
+      "publisher": "U.S. National Library of Medicine",
+      "url": "https://www.ncbi.nlm.nih.gov/mesh/D055166",
+      "sourceType": "Official controlled-vocabulary descriptor",
+      "claims": ["Stellate cells lie in Disse between hepatocytes and sinusoidal endothelial cells."],
+      "assetUse": "Link and concise original paraphrase of definition; no image reuse."
+    },
+    {
+      "id": "macparland2018",
+      "title": "Single cell RNA sequencing of human liver reveals distinct intrahepatic macrophage populations",
+      "authors": "MacParland and colleagues",
+      "publisher": "Nature Communications 9, 4383",
+      "published": "2018-10-22",
+      "doi": "10.1038/s41467-018-06318-7",
+      "url": "https://www.nature.com/articles/s41467-018-06318-7",
+      "sourceType": "Original human research paper",
+      "claims": ["Human liver cell profiling identified hepatocyte, endothelial, cholangiocyte, stellate and immune populations."],
+      "licenseObservation": "Publisher HTML explicitly provides article license http://creativecommons.org/licenses/by/4.0/ . Individual excluded third-party material would still need checking before reuse.",
+      "assetUse": "Optional research context link only. No figure, dataset, inferred cell proportion, microscopy or organ registration used.",
+      "limits": ["Cell dissociation/transcriptional sampling is not a complete spatial reconstruction or a universal cell census."]
+    }
+  ],
+  "diagramInferences": [
+    "A portal-to-central strip and separate magnified interface inset are original instructional design choices, not a source image or anatomical section.",
+    "The bile arrow is schematic net drainage toward portal ductules; it must start beside hepatocytes rather than emerge from the central vein.",
+    "Canaliculi must be drawn between hepatocytes, separate from sinusoidal lumen and perisinusoidal Disse.",
+    "Kupffer symbol belongs on the luminal side; stellate symbol belongs in Disse. Neither is a continuous layer."
+  ],
+  "exclusions": ["Measured lobule borders, fixed portal-tract counts, exact dimensions, cell density/proportions, perfusion rates, pressure, oxygen gradients, disease treatment, acinar-zone animation, patient/sex registration, full biliary tree, copied figures or prose"],
+  "browserSourceRefsForParent": {
+    "niddk-digestion": "turn91view6",
+    "basel-human-liver": "turn91view3",
+    "columbia-liver": "turn91view2",
+    "leeds-hepatocyte": "turn91view1",
+    "aasld-liver": "turn91view0",
+    "nlm-kupffer": "turn91view5",
+    "nlm-stellate": "turn91view4",
+    "macparland2018": "turn92view0"
+  }
+}

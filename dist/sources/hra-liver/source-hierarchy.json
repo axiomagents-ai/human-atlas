@@ -1,0 +1,820 @@
+{
+  "female": [
+    {
+      "children": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        26
+      ],
+      "name": "VH_F_liver"
+    },
+    {
+      "mesh": 0,
+      "name": "VH_F_gastric_impression_of_liver",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFLiver",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "gastric impression of liver",
+        "ontologyid": "FMA:14487",
+        "representation_of": "http://purl.obolibrary.org/obo/FMA_14487",
+        "glb_file_of_single_organs": "VH_F_Liver&lf;"
+      }
+    },
+    {
+      "mesh": 1,
+      "name": "VH_F_suprarenal_impression_of_liver",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFLiver",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "Suprarenal impression of liver",
+        "ontologyid": "FMA:14489",
+        "representation_of": "http://purl.obolibrary.org/obo/FMA_14489",
+        "glb_file_of_single_organs": "VH_F_Liver&lf;"
+      }
+    },
+    {
+      "mesh": 2,
+      "name": "VH_F_renal_impression_of_liver",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFLiver",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "renal impression of liver",
+        "ontologyid": "FMA:14488",
+        "representation_of": "http://purl.obolibrary.org/obo/FMA_14488",
+        "glb_file_of_single_organs": "VH_F_Liver&lf;"
+      }
+    },
+    {
+      "mesh": 3,
+      "name": "VH_F_duodenal_impression_of_liver",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFLiver",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "duodenal impression of liver",
+        "ontologyid": "FMA:14485",
+        "representation_of": "http://purl.obolibrary.org/obo/FMA_14485",
+        "glb_file_of_single_organs": "VH_F_Liver&lf;"
+      }
+    },
+    {
+      "mesh": 4,
+      "name": "VH_F_esophageal_impression_of_liver",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFLiver",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "esophageal impression of liver",
+        "ontologyid": "FMA:14486",
+        "representation_of": "http://purl.obolibrary.org/obo/FMA_14486",
+        "glb_file_of_single_organs": "VH_F_Liver&lf;"
+      }
+    },
+    {
+      "mesh": 5,
+      "name": "VH_F_porta_hepatis",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFLiver",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "porta hepatis",
+        "ontologyid": "FMA:15758",
+        "representation_of": "http://purl.obolibrary.org/obo/FMA_15758",
+        "glb_file_of_single_organs": "VH_F_Liver&lf;"
+      }
+    },
+    {
+      "mesh": 6,
+      "name": "VH_F_colic_impression_of_liver",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFLiver",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "colic impression of liver",
+        "ontologyid": "FMA:14484",
+        "representation_of": "http://purl.obolibrary.org/obo/FMA_14484",
+        "glb_file_of_single_organs": "VH_F_Liver&lf;"
+      }
+    },
+    {
+      "mesh": 7,
+      "name": "VH_F_capsule_of_the_liver",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFLiver",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "capsule of the liver",
+        "ontologyid": "UBERON:0016479",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0016479",
+        "glb_file_of_single_organs": "VH_F_Liver&lf;"
+      }
+    },
+    {
+      "mesh": 8,
+      "name": "VH_F_bare_area_of_liver",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFLiver",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "bare area of liver",
+        "ontologyid": "UBERON:0001149",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001149",
+        "glb_file_of_single_organs": "VH_F_Liver&lf;"
+      }
+    },
+    {
+      "mesh": 9,
+      "name": "VH_F_diaphragmatic_surface_of_liver",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFLiver",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "diaphragmatic surface of liver",
+        "ontologyid": "FMA:15729",
+        "representation_of": "http://purl.obolibrary.org/obo/FMA_15729",
+        "glb_file_of_single_organs": "VH_F_Liver&lf;"
+      }
+    },
+    {
+      "children": [
+        12,
+        20
+      ],
+      "name": "VH_F_couinaud_liver_segment"
+    },
+    {
+      "children": [
+        13,
+        16
+      ],
+      "name": "VH_F_left_lobe_of_liver"
+    },
+    {
+      "children": [
+        14,
+        15
+      ],
+      "name": "VH_F_liver_left_lateral_lobe"
+    },
+    {
+      "mesh": 10,
+      "name": "VH_F_left_anterolateral_segment",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "-",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "-",
+        "ontologyid": "-",
+        "representation_of": "-",
+        "glb_file_of_single_organs": "VH_F_Liver&lf;"
+      }
+    },
+    {
+      "mesh": 11,
+      "name": "VH_F_left_superomedial_segment",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "-",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "-",
+        "ontologyid": "-",
+        "representation_of": "-",
+        "glb_file_of_single_organs": "VH_F_Liver&lf;"
+      }
+    },
+    {
+      "children": [
+        17,
+        18
+      ],
+      "name": "VH_F_liver_left_medial_lobe"
+    },
+    {
+      "mesh": 12,
+      "name": "VH_F_left_superomedial_segment1",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "-",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "-",
+        "ontologyid": "-",
+        "representation_of": "-",
+        "glb_file_of_single_organs": "VH_F_Liver&lf;"
+      }
+    },
+    {
+      "children": [
+        19
+      ],
+      "mesh": 13,
+      "name": "VH_F_left_inferomedial_segment",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "-",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "-",
+        "ontologyid": "-",
+        "representation_of": "-",
+        "glb_file_of_single_organs": "VH_F_Liver&lf;"
+      }
+    },
+    {
+      "mesh": 14,
+      "name": "VH_F_quadrate_lobe",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFLiver",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "quadrate lobe of liver",
+        "ontologyid": "UBERON:0001116",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001116",
+        "glb_file_of_single_organs": "VH_F_Liver&lf;"
+      }
+    },
+    {
+      "children": [
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "name": "VH_F_right_lobe_of_liver"
+    },
+    {
+      "mesh": 15,
+      "name": "VH_F_right_anterosuperior_segment",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "-",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "-",
+        "ontologyid": "-",
+        "representation_of": "-",
+        "glb_file_of_single_organs": "VH_F_Liver&lf;"
+      }
+    },
+    {
+      "mesh": 16,
+      "name": "VH_F_right_posteroinferior_segment",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "-",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "-",
+        "ontologyid": "-",
+        "representation_of": "-",
+        "glb_file_of_single_organs": "VH_F_Liver&lf;"
+      }
+    },
+    {
+      "mesh": 17,
+      "name": "VH_F_right_posterosuperior_segment",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "-",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "-",
+        "ontologyid": "-",
+        "representation_of": "-",
+        "glb_file_of_single_organs": "VH_F_Liver&lf;"
+      }
+    },
+    {
+      "mesh": 18,
+      "name": "VH_F_right_anteroinferior_segment",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "-",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "-",
+        "ontologyid": "-",
+        "representation_of": "-",
+        "glb_file_of_single_organs": "VH_F_Liver&lf;"
+      }
+    },
+    {
+      "mesh": 19,
+      "name": "VH_F_caudate_lobe",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFLiver",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "caudate lobe of liver",
+        "ontologyid": "UBERON:0001117",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001117",
+        "glb_file_of_single_organs": "VH_F_Liver&lf;"
+      }
+    },
+    {
+      "children": [
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "name": "VH_F_ligament_of_liver"
+    },
+    {
+      "mesh": 20,
+      "name": "VH_F_coronary_ligament_of_liver",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFLiver",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "coronary ligament of liver",
+        "ontologyid": "UBERON:0013138",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0013138",
+        "glb_file_of_single_organs": "VH_F_Liver&lf;"
+      }
+    },
+    {
+      "mesh": 21,
+      "name": "VH_F_falciform_ligament",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFLiver",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "falciform ligament",
+        "ontologyid": "UBERON:0001247",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001247",
+        "glb_file_of_single_organs": "VH_F_Liver&lf;"
+      }
+    },
+    {
+      "mesh": 22,
+      "name": "VH_F_triangular_ligament_of_liver",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFLiver",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "triangular ligament of liver",
+        "ontologyid": "UBERON:0035444",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0035444",
+        "glb_file_of_single_organs": "VH_F_Liver&lf;"
+      }
+    },
+    {
+      "mesh": 23,
+      "name": "VH_F_ligamentum_venosum",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFLiver",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "ligamentum venosum",
+        "ontologyid": "UBERON:0006587",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006587",
+        "glb_file_of_single_organs": "VH_F_Liver&lf;"
+      }
+    },
+    {
+      "mesh": 24,
+      "name": "VH_F_round_ligament_of_liver",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFLiver",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "round ligament of liver",
+        "ontologyid": "UBERON:0006588",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006588",
+        "glb_file_of_single_organs": "VH_F_Liver&lf;"
+      }
+    },
+    {
+      "mesh": 25,
+      "name": "VH_F_hepataduodenal_ligament",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFLiver",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "hepatoduodenal ligament",
+        "ontologyid": "UBERON:0012472",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0012472",
+        "glb_file_of_single_organs": "VH_F_Liver&lf;"
+      }
+    }
+  ],
+  "male": [
+    {
+      "children": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        26
+      ],
+      "name": "VH_M_liver"
+    },
+    {
+      "mesh": 0,
+      "name": "VH_M_bare_area_of_liver",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLiver",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "bare area of liver",
+        "ontologyid": "UBERON:0001149",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001149",
+        "glb_file_of_single_organs": "VH_M_Liver&lf;"
+      }
+    },
+    {
+      "mesh": 1,
+      "name": "VH_M_liver_capsule",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLiver",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "capsule of the liver",
+        "ontologyid": "UBERON:0016479",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0016479",
+        "glb_file_of_single_organs": "VH_M_Liver&lf;"
+      }
+    },
+    {
+      "mesh": 2,
+      "name": "VH_M_diaphragmatic_surface",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLiver",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "diaphragmatic surface of liver",
+        "ontologyid": "FMA:15729",
+        "representation_of": "http://purl.obolibrary.org/obo/FMA_15729",
+        "glb_file_of_single_organs": "VH_M_Liver&lf;"
+      }
+    },
+    {
+      "mesh": 3,
+      "name": "VH_M_suprarenal_impression_of_liver",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLiver",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "Suprarenal impression of liver",
+        "ontologyid": "FMA:14489",
+        "representation_of": "http://purl.obolibrary.org/obo/FMA_14489",
+        "glb_file_of_single_organs": "VH_M_Liver&lf;"
+      }
+    },
+    {
+      "mesh": 4,
+      "name": "VH_M_renal_impression_of_liver",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLiver",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "renal impression of liver",
+        "ontologyid": "FMA:14488",
+        "representation_of": "http://purl.obolibrary.org/obo/FMA_14488",
+        "glb_file_of_single_organs": "VH_M_Liver&lf;"
+      }
+    },
+    {
+      "mesh": 5,
+      "name": "VH_M_gastric_impression_of_liver",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLiver",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "gastric impression of liver",
+        "ontologyid": "FMA:14487",
+        "representation_of": "http://purl.obolibrary.org/obo/FMA_14487",
+        "glb_file_of_single_organs": "VH_M_Liver&lf;"
+      }
+    },
+    {
+      "mesh": 6,
+      "name": "VH_M_colic_impression_of_liver",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLiver",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "colic impression of liver",
+        "ontologyid": "FMA:14484",
+        "representation_of": "http://purl.obolibrary.org/obo/FMA_14484",
+        "glb_file_of_single_organs": "VH_M_Liver&lf;"
+      }
+    },
+    {
+      "mesh": 7,
+      "name": "VH_M_esophageal_impression_of_liver",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLiver",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "esophageal impression of liver",
+        "ontologyid": "FMA:14486",
+        "representation_of": "http://purl.obolibrary.org/obo/FMA_14486",
+        "glb_file_of_single_organs": "VH_M_Liver&lf;"
+      }
+    },
+    {
+      "mesh": 8,
+      "name": "VH_M_duodenal_impression_of_liver",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLiver",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "duodenal impression of liver",
+        "ontologyid": "FMA:14485",
+        "representation_of": "http://purl.obolibrary.org/obo/FMA_14485",
+        "glb_file_of_single_organs": "VH_M_Liver&lf;"
+      }
+    },
+    {
+      "mesh": 9,
+      "name": "VH_M_porta_hepatis",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLiver",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "porta hepatis",
+        "ontologyid": "FMA:15758",
+        "representation_of": "http://purl.obolibrary.org/obo/FMA_15758",
+        "glb_file_of_single_organs": "VH_M_Liver&lf;"
+      }
+    },
+    {
+      "children": [
+        12,
+        13,
+        18
+      ],
+      "name": "VH_M_couinaud_liver_segment"
+    },
+    {
+      "mesh": 10,
+      "name": "VH_M_caudate_lobe_of_liver",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLiver",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "caudate lobe of liver",
+        "ontologyid": "UBERON:0001117",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001117",
+        "glb_file_of_single_organs": "VH_M_Liver&lf;"
+      }
+    },
+    {
+      "children": [
+        14,
+        15,
+        16,
+        17
+      ],
+      "name": "VH_M_right_lobe_of_liver"
+    },
+    {
+      "mesh": 11,
+      "name": "VH_M_right_posteroinferior_segment",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "-",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "-",
+        "ontologyid": "-",
+        "representation_of": "-",
+        "glb_file_of_single_organs": "VH_M_Liver&lf;"
+      }
+    },
+    {
+      "mesh": 12,
+      "name": "VH_M_right_posterosuperior_segment",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "-",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "-",
+        "ontologyid": "-",
+        "representation_of": "-",
+        "glb_file_of_single_organs": "VH_M_Liver&lf;"
+      }
+    },
+    {
+      "mesh": 13,
+      "name": "VH_M_right_anterosuperior_segment",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "-",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "-",
+        "ontologyid": "-",
+        "representation_of": "-",
+        "glb_file_of_single_organs": "VH_M_Liver&lf;"
+      }
+    },
+    {
+      "mesh": 14,
+      "name": "VH_M_right_anteroinferior_segment",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "-",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "-",
+        "ontologyid": "-",
+        "representation_of": "-",
+        "glb_file_of_single_organs": "VH_M_Liver&lf;"
+      }
+    },
+    {
+      "children": [
+        19,
+        22
+      ],
+      "name": "VH_M_left_lobe_of_liver"
+    },
+    {
+      "children": [
+        20,
+        21
+      ],
+      "name": "VH_M_left_lateral_lobe"
+    },
+    {
+      "mesh": 15,
+      "name": "VH_M_left_anterolateral_segment",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "-",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "-",
+        "ontologyid": "-",
+        "representation_of": "-",
+        "glb_file_of_single_organs": "VH_M_Liver&lf;"
+      }
+    },
+    {
+      "mesh": 16,
+      "name": "VH_M_left_posterolateral_segment",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "-",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "-",
+        "ontologyid": "-",
+        "representation_of": "-",
+        "glb_file_of_single_organs": "VH_M_Liver&lf;"
+      }
+    },
+    {
+      "children": [
+        23,
+        24
+      ],
+      "name": "VH_M_left_medial_lobe"
+    },
+    {
+      "mesh": 17,
+      "name": "VH_M_left_superiomedial_segment",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "-",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "-",
+        "ontologyid": "-",
+        "representation_of": "-",
+        "glb_file_of_single_organs": "VH_M_Liver&lf;"
+      }
+    },
+    {
+      "children": [
+        25
+      ],
+      "mesh": 18,
+      "name": "VH_M_left_inferomedial_segment",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "-",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "-",
+        "ontologyid": "-",
+        "representation_of": "-",
+        "glb_file_of_single_organs": "VH_M_Liver&lf;"
+      }
+    },
+    {
+      "mesh": 19,
+      "name": "VH_M_quadrate_lobe_of_liver",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLiver",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "quadrate lobe of liver",
+        "ontologyid": "UBERON:0001116",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001116",
+        "glb_file_of_single_organs": "VH_M_Liver&lf;"
+      }
+    },
+    {
+      "children": [
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "name": "VH_M_ligament_of_liver"
+    },
+    {
+      "mesh": 20,
+      "name": "VH_M_hepataduodenal_ligament",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLiver",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "hepatoduodenal ligament",
+        "ontologyid": "UBERON:0012472",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0012472",
+        "glb_file_of_single_organs": "VH_M_Liver&lf;"
+      }
+    },
+    {
+      "mesh": 21,
+      "name": "VH_M_ligamentum_venosum",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLiver",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "ligamentum venosum",
+        "ontologyid": "UBERON:0006587",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006587",
+        "glb_file_of_single_organs": "VH_M_Liver&lf;"
+      }
+    },
+    {
+      "mesh": 22,
+      "name": "VH_M_round_ligament_of_liver",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLiver",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "round ligament of liver",
+        "ontologyid": "UBERON:0006588",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006588",
+        "glb_file_of_single_organs": "VH_M_Liver&lf;"
+      }
+    },
+    {
+      "mesh": 23,
+      "name": "VH_M_triangular_ligament_of_liver",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLiver",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "triangular ligament of liver",
+        "ontologyid": "UBERON:0035444",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0035444",
+        "glb_file_of_single_organs": "VH_M_Liver&lf;"
+      }
+    },
+    {
+      "mesh": 24,
+      "name": "VH_M_falciform_ligament",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLiver",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "falciform ligament",
+        "ontologyid": "UBERON:0001247",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001247",
+        "glb_file_of_single_organs": "VH_M_Liver&lf;"
+      }
+    },
+    {
+      "mesh": 25,
+      "name": "VH_M_coronary_ligament_of_liver",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLiver",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "coronary ligament of liver",
+        "ontologyid": "UBERON:0013138",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0013138",
+        "glb_file_of_single_organs": "VH_M_Liver&lf;"
+      }
+    }
+  ]
+}

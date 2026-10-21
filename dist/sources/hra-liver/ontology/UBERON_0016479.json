@@ -1,0 +1,183 @@
+{
+  "_embedded" : {
+    "terms" : [ {
+      "iri" : "http://purl.obolibrary.org/obo/UBERON_0016479",
+      "lang" : "en",
+      "description" : [ "A collagenous capsule covering the external surface of the liver." ],
+      "synonyms" : [ "capsula fibrosa perivascularis", "fibrous capsule of Glisson", "fibrous capsule of liver", "glisson's capsule", "hepatic capsule", "liver capsule", "tunica fibrosa (hepar)", "tunica fibrosa hepatis" ],
+      "annotation" : {
+        "database_cross_reference" : [ "FMA:15813", "SCTID:362185005", "Wikipedia:Fibrous_capsule_of_Glisson" ],
+        "depiction" : [ "https://cdn.humanatlas.io/digital-objects/ref-organ/liver-female/v1.2/assets/3d-vh-f-liver.glb", "https://cdn.humanatlas.io/digital-objects/ref-organ/liver-male/v1.2/assets/3d-vh-m-liver.glb" ],
+        "id" : [ "UBERON:0016479" ],
+        "structure_notes" : [ "It consists of type III collagen and extends to the stroma of endothelial sinusoids. It is covered by a single layer of mesothelial cells." ]
+      },
+      "label" : "capsule of liver",
+      "ontology_name" : "uberon",
+      "ontology_prefix" : "UBERON",
+      "ontology_iri" : "http://purl.obolibrary.org/obo/uberon.owl",
+      "is_obsolete" : false,
+      "term_replaced_by" : null,
+      "is_defining_ontology" : true,
+      "has_children" : false,
+      "is_root" : false,
+      "short_form" : "UBERON_0016479",
+      "obo_id" : "UBERON:0016479",
+      "in_subset" : [ "human_subset", "mouse_subset" ],
+      "obo_definition_citation" : [ {
+        "definition" : "A collagenous capsule covering the external surface of the liver.",
+        "oboXrefs" : [ {
+          "database" : "Wikipedia",
+          "id" : "Fibrous_capsule_of_Glisson",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Fibrous_capsule_of_Glisson"
+        } ]
+      } ],
+      "obo_xref" : [ {
+        "database" : "FMA",
+        "id" : "15813",
+        "description" : null,
+        "url" : "http://purl.org/sig/ont/fma/15813"
+      }, {
+        "database" : "SCTID",
+        "id" : "362185005",
+        "description" : null,
+        "url" : "http://purl.bioontology.org/ontology/SNOMEDCT/362185005"
+      }, {
+        "database" : "Wikipedia",
+        "id" : "Fibrous_capsule_of_Glisson",
+        "description" : null,
+        "url" : "http://en.wikipedia.org/wiki/Fibrous_capsule_of_Glisson"
+      } ],
+      "obo_synonym" : [ {
+        "name" : "capsula fibrosa perivascularis",
+        "scope" : "hasExactSynonym",
+        "type" : "latin term",
+        "xrefs" : [ {
+          "database" : "Wikipedia",
+          "id" : "Fibrous_capsule_of_Glisson",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Fibrous_capsule_of_Glisson"
+        } ]
+      }, {
+        "name" : "fibrous capsule of liver",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "15813",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/15813"
+        } ]
+      }, {
+        "name" : "glisson's capsule",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "15813",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/15813"
+        } ]
+      }, {
+        "name" : "hepatic capsule",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "15813",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/15813"
+        } ]
+      }, {
+        "name" : "tunica fibrosa (hepar)",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "TA",
+          "description" : null,
+          "url" : null
+        } ]
+      }, {
+        "name" : "tunica fibrosa hepatis",
+        "scope" : "hasExactSynonym",
+        "type" : "latin term",
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "15813",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/15813"
+        }, {
+          "database" : "FMA",
+          "id" : "TA",
+          "description" : null,
+          "url" : null
+        } ]
+      }, {
+        "name" : "fibrous capsule of Glisson",
+        "scope" : "hasRelatedSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "Wikipedia",
+          "id" : "Fibrous_capsule_of_Glisson",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Fibrous_capsule_of_Glisson"
+        } ]
+      }, {
+        "name" : "liver capsule",
+        "scope" : "hasRelatedSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "Wikipedia",
+          "id" : "Fibrous_capsule_of_Glisson",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Fibrous_capsule_of_Glisson"
+        } ]
+      } ],
+      "is_preferred_root" : false,
+      "_links" : {
+        "self" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0016479?lang=en"
+        },
+        "parents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0016479/parents"
+        },
+        "ancestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0016479/ancestors"
+        },
+        "hierarchicalParents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0016479/hierarchicalParents"
+        },
+        "hierarchicalAncestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0016479/hierarchicalAncestors"
+        },
+        "jstree" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0016479/jstree"
+        },
+        "graph" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0016479/graph"
+        },
+        "part_of" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0016479/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FBFO_0000050"
+        },
+        "bounding_layer_of" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0016479/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002007"
+        },
+        "composed_primarily_of" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0016479/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002473"
+        }
+      }
+    } ]
+  },
+  "_links" : {
+    "self" : {
+      "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0016479"
+    }
+  },
+  "page" : {
+    "size" : 1,
+    "totalElements" : 1,
+    "totalPages" : 1,
+    "number" : 0
+  }
+}

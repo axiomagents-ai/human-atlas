@@ -1,0 +1,131 @@
+{
+  "_embedded" : {
+    "terms" : [ {
+      "iri" : "http://purl.obolibrary.org/obo/UBERON_0001149",
+      "lang" : "en",
+      "description" : [ "A large triangular surface of the liver devoid of peritoneal covering." ],
+      "synonyms" : [ "area nuda (hepar)", "area nuda hepatis", "liver bare area", "area nuda", "bare area", "hepatic bare area" ],
+      "annotation" : {
+        "database_cross_reference" : [ "EMAPA:17945", "FMA:14480", "MA:0000359", "SCTID:279965008", "Wikipedia:Bare_area_of_the_liver" ],
+        "depiction" : [ "https://cdn.humanatlas.io/digital-objects/ref-organ/liver-female/v1.2/assets/3d-vh-f-liver.glb", "https://cdn.humanatlas.io/digital-objects/ref-organ/liver-male/v1.2/assets/3d-vh-m-liver.glb" ],
+        "id" : [ "UBERON:0001149" ]
+      },
+      "label" : "bare area of liver",
+      "ontology_name" : "uberon",
+      "ontology_prefix" : "UBERON",
+      "ontology_iri" : "http://purl.obolibrary.org/obo/uberon.owl",
+      "is_obsolete" : false,
+      "term_replaced_by" : null,
+      "is_defining_ontology" : true,
+      "has_children" : false,
+      "is_root" : false,
+      "short_form" : "UBERON_0001149",
+      "obo_id" : "UBERON:0001149",
+      "in_subset" : [ "human_subset", "mouse_subset" ],
+      "obo_definition_citation" : [ {
+        "definition" : "A large triangular surface of the liver devoid of peritoneal covering.",
+        "oboXrefs" : [ {
+          "database" : "Wikipedia",
+          "id" : "Bare_area_of_the_liver",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Bare_area_of_the_liver"
+        } ]
+      } ],
+      "obo_xref" : [ {
+        "database" : "EMAPA",
+        "id" : "17945",
+        "description" : null,
+        "url" : "http://www.informatics.jax.org/vocab/gxd/anatomy/EMAPA:17945"
+      }, {
+        "database" : "FMA",
+        "id" : "14480",
+        "description" : null,
+        "url" : "http://purl.org/sig/ont/fma/14480"
+      }, {
+        "database" : "MA",
+        "id" : "0000359",
+        "description" : null,
+        "url" : "http://www.informatics.jax.org/searches/AMA.cgi?id=MA:0000359"
+      }, {
+        "database" : "SCTID",
+        "id" : "279965008",
+        "description" : null,
+        "url" : "http://purl.bioontology.org/ontology/SNOMEDCT/279965008"
+      }, {
+        "database" : "Wikipedia",
+        "id" : "Bare_area_of_the_liver",
+        "description" : null,
+        "url" : "http://en.wikipedia.org/wiki/Bare_area_of_the_liver"
+      } ],
+      "obo_synonym" : [ {
+        "name" : "area nuda",
+        "scope" : "hasRelatedSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "Wikipedia",
+          "id" : "Bare_area_of_the_liver",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Bare_area_of_the_liver"
+        } ]
+      }, {
+        "name" : "bare area",
+        "scope" : "hasRelatedSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "Wikipedia",
+          "id" : "Bare_area_of_the_liver",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Bare_area_of_the_liver"
+        } ]
+      }, {
+        "name" : "hepatic bare area",
+        "scope" : "hasRelatedSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "EMAPA",
+          "id" : "17945",
+          "description" : null,
+          "url" : "http://www.informatics.jax.org/vocab/gxd/anatomy/EMAPA:17945"
+        } ]
+      } ],
+      "is_preferred_root" : false,
+      "_links" : {
+        "self" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001149?lang=en"
+        },
+        "parents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001149/parents"
+        },
+        "ancestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001149/ancestors"
+        },
+        "hierarchicalParents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001149/hierarchicalParents"
+        },
+        "hierarchicalAncestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001149/hierarchicalAncestors"
+        },
+        "jstree" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001149/jstree"
+        },
+        "graph" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001149/graph"
+        },
+        "part_of" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001149/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FBFO_0000050"
+        }
+      }
+    } ]
+  },
+  "_links" : {
+    "self" : {
+      "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0001149"
+    }
+  },
+  "page" : {
+    "size" : 1,
+    "totalElements" : 1,
+    "totalPages" : 1,
+    "number" : 0
+  }
+}

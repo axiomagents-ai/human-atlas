@@ -1,11 +1,11 @@
 {
-  "release": "0.15.0",
+  "release": "0.16.0",
   "asOf": "2026-10-21",
   "files": [
     {
       "file": "app.js",
-      "bytes": 55504,
-      "sha256": "5cdf3ba1c3dc7ce69e712411f7a33add63fb2694f88ec455f53eb1fc1971f39b"
+      "bytes": 56492,
+      "sha256": "f7b36ccf73c58a914c65ad875c3cbf9e118f6ab5fbfbb4890ef547cb82da6245"
     },
     {
       "file": "assets/bone-tissue/genthial-2017-figure8.jpg",
@@ -36,6 +36,11 @@
       "file": "assets/female-knee.glb",
       "bytes": 417556,
       "sha256": "c67fd3a5dccf328a3c75989898372c72ebcd909b5321bee44d64dfe20fe025c0"
+    },
+    {
+      "file": "assets/female-liver.glb",
+      "bytes": 2298160,
+      "sha256": "63336c70dbb0198c376069314b41fd68e488d4892c92e59b4cf70f61b1ba3be7"
     },
     {
       "file": "assets/female-lower-body.glb",
@@ -71,6 +76,11 @@
       "file": "assets/male-heart.glb",
       "bytes": 3952232,
       "sha256": "7ec4e6d59dd87eb59033429b502cac2c593cc6cb1d100b9f04ea57f935b1a290"
+    },
+    {
+      "file": "assets/male-liver.glb",
+      "bytes": 1498260,
+      "sha256": "893a527096ccb07a5ea63921dc6093d5e61da54ca2889f999750dcd88efcd99b"
     },
     {
       "file": "assets/male-lungs.glb",
@@ -204,8 +214,8 @@
     },
     {
       "file": "data/assets.json",
-      "bytes": 8710,
-      "sha256": "7b2445e9d26a6c358687e82c43b3942d0650b1b68dc237564396c29b114f29de"
+      "bytes": 9616,
+      "sha256": "85171d96b40bf1d608fd7546f1c91efd71c36c36b5b8bcac314383d60904e5b0"
     },
     {
       "file": "data/bone-tissue-assets.json",
@@ -215,7 +225,7 @@
     {
       "file": "data/bone-tissue-check.json",
       "bytes": 831,
-      "sha256": "d8ed20f384a3fb967a0f0a64206ed524775a13e2cd3d101da060064474bdc01e"
+      "sha256": "d2ce2a6d43a5c310902d34678a3dc5a401c156a62435cb5d13ac07d2560c33f5"
     },
     {
       "file": "data/bone-tissue-evidence.json",
@@ -225,7 +235,7 @@
     {
       "file": "data/coverage-evidence.json",
       "bytes": 7142,
-      "sha256": "1dc6c0c16eba73da7b928d8c040c4d8fee2a8ddbf0d3c6bf17fb6d30d662f50e"
+      "sha256": "5c52bfc07256fa2b8c9ff140df3cd04b6ba528a4872e1e1045650af012833850"
     },
     {
       "file": "data/eye.json",
@@ -299,13 +309,13 @@
     },
     {
       "file": "data/learning-review-check.json",
-      "bytes": 525,
-      "sha256": "5f4f7f61842e94ccedc01d64cbd6b90065281ef69c49868c4a309fa1ef8a8ea7"
+      "bytes": 527,
+      "sha256": "a4aa792d94162a26d92f9aeec7edc463f5015a51e82f2b7a432d4be505a2c68e"
     },
     {
       "file": "data/learning.json",
-      "bytes": 40057,
-      "sha256": "7f736196339c8a35f54cf83dccd98217d045bb2cdc7952df435e082aaebd1c72"
+      "bytes": 48438,
+      "sha256": "98868012d0a4b7acd04c54b9389012d2fc3cbbe3d6a3576f79d3ae1c98523496"
     },
     {
       "file": "data/limb-check.json",
@@ -331,6 +341,36 @@
       "file": "data/limb.json",
       "bytes": 65552,
       "sha256": "64780e4c2894a402513b1a67e79aeb7bad63fc4eaf00b31353dfb079e08d1a05"
+    },
+    {
+      "file": "data/liver-browser-check.json",
+      "bytes": 2753,
+      "sha256": "901492b552fcfc27916ce2860be859204bf5fb365d0feaf11dde9b09d678a12e"
+    },
+    {
+      "file": "data/liver-check.json",
+      "bytes": 784,
+      "sha256": "b4e9cdc930244bbc8e428294d029d721130b75d482022f7f5e1337454fbfc1c2"
+    },
+    {
+      "file": "data/liver-evidence.json",
+      "bytes": 7168,
+      "sha256": "9b733ac8f0dfd89cf77614e4bbe2f6fdfbe91fed68df7c50542e0af34f178b2d"
+    },
+    {
+      "file": "data/liver-source-check.json",
+      "bytes": 1761,
+      "sha256": "78f3ec62110e054d405219cc6b31b59c565c0832ff7db6261f13f9813d9ede28"
+    },
+    {
+      "file": "data/liver-sources.json",
+      "bytes": 4003,
+      "sha256": "93a2e9a172f031d405e3214e74640ee4515006647b5b2c59f5d10cd3167f635e"
+    },
+    {
+      "file": "data/liver.json",
+      "bytes": 117013,
+      "sha256": "6426248c7febb3d2c5c6f1907a15b94a51d654fd38d8037872dc4e515475ac2c"
     },
     {
       "file": "data/lower-body-evidence.json",
@@ -429,8 +469,8 @@
     },
     {
       "file": "data/phase-status.json",
-      "bytes": 18058,
-      "sha256": "dc8f9ca8ff8b4086a96b8a46cac3a19f244d390ef8195a2116501ea51d3aab50"
+      "bytes": 18798,
+      "sha256": "7648a5002b03a0447b95fe17e5ec877f3282fb0643a553efa03220c36a26d219"
     },
     {
       "file": "data/proteasome-evidence.json",
@@ -444,13 +484,13 @@
     },
     {
       "file": "data/review-register.json",
-      "bytes": 46028,
-      "sha256": "d7e005f41ee7cc60940a45f9b9709eee213308dbd74e0b48bcaa76959db03263"
+      "bytes": 49217,
+      "sha256": "d964aaace2806b62938cc2ccd876cd094319c868de1be93a9fe6c4c02cc1bea8"
     },
     {
       "file": "data/review-targets.json",
-      "bytes": 208198,
-      "sha256": "228ab2716ebd9e8648a736d98959940d395c73784334814a0e57b0439e5aa5f7"
+      "bytes": 223030,
+      "sha256": "440cb6fb8d71a1d2c30510a1cae36b6be4b5d2a2a84a893dd629dc7d474b8045"
     },
     {
       "file": "data/shoulder-check.json",
@@ -479,8 +519,8 @@
     },
     {
       "file": "data/sources.json",
-      "bytes": 41445,
-      "sha256": "a4d31c2698777e9ba38fe5e0d23d9e962f7044f300a9043423cc9c95e7f5c558"
+      "bytes": 45397,
+      "sha256": "5d89e5a61f61a77518090f7d9a88d12373670e77606930539002096508629f7c"
     },
     {
       "file": "data/structures.json",
@@ -595,7 +635,7 @@
     {
       "file": "heart.html",
       "bytes": 8789,
-      "sha256": "c56eecbb339ffd611cf0c8f5db209b92c916e0af5899d6a6f812e12c0868cf69"
+      "sha256": "fbd3b76672c76fd9e052bf01c53ce84b3dac35827e8de650ea9b4f3551e66284"
     },
     {
       "file": "heart.js",
@@ -609,8 +649,8 @@
     },
     {
       "file": "index.html",
-      "bytes": 12014,
-      "sha256": "496e9ac297377a549efaeb7874b6af2013875f1f4f5d3c1c743c514f56c5ad98"
+      "bytes": 12149,
+      "sha256": "3f3a1fdd3035f7aff5715b21c0891cd7d3bdf62d9d9780b7b8148a2c584c0747"
     },
     {
       "file": "joints-state.js",
@@ -650,7 +690,7 @@
     {
       "file": "learn.html",
       "bytes": 2624,
-      "sha256": "3eee3f16960cd6980f097ef6b7226b7910ac35645792e45f9f98c785d53893d2"
+      "sha256": "c6979e404783f32a9ad332cfa2f2aeb04210fc05465ec77b57f5b50b62351345"
     },
     {
       "file": "learning-state.js",
@@ -688,6 +728,41 @@
       "sha256": "ef03b10891b6d60aa8afa7ca147d88344b16f86f1c9173cd8693b8aa2b7a0396"
     },
     {
+      "file": "liver-content.js",
+      "bytes": 8475,
+      "sha256": "74237a1ef188f7486200e11aaf91e64280fb0a2a241cf44565f3d7cbeec3f32d"
+    },
+    {
+      "file": "liver-map.js",
+      "bytes": 6492,
+      "sha256": "85b37d89b7d6fde603340bbd21e35e257d294f3a280f5eab06706f1e5754ce62"
+    },
+    {
+      "file": "liver-state.js",
+      "bytes": 4258,
+      "sha256": "11e0c659d0e89c07906c3c916088afef785c61b9f6c7fc3bf00fa97144c89543"
+    },
+    {
+      "file": "liver-viewer.js",
+      "bytes": 1977,
+      "sha256": "6f2b5785b894737576f523a28c34c6f56feb0d87effd172fac2d7ef442cc5ae6"
+    },
+    {
+      "file": "liver.css",
+      "bytes": 1745,
+      "sha256": "8cf0ea6ecaacffe16c883eb17c345de7649da3fcfc0ad3976e5cd688f977a149"
+    },
+    {
+      "file": "liver.html",
+      "bytes": 8717,
+      "sha256": "e1ae298ebde3a47fa3e4c2fa7d008b6e03773433dd81f5b1be47a03e9a1d5ca5"
+    },
+    {
+      "file": "liver.js",
+      "bytes": 17517,
+      "sha256": "c2dd638804689becb552cc67c50910f263e4f0773b8cf5b420bbbbb2aa971fd4"
+    },
+    {
       "file": "lower-body.js",
       "bytes": 6373,
       "sha256": "564716ad8ecffeb1d2939e1c5543eb7ef76dd36eb62e890c818e8e37672f6ba5"
@@ -720,12 +795,12 @@
     {
       "file": "lungs.html",
       "bytes": 8916,
-      "sha256": "035ce64c48d57e7a39badc49435d0b4cbe459fa1e3a4d6d2b72113529f2a56e7"
+      "sha256": "8e2991d1aff7cbb930e8c51958deba60fef9a5ad0f929f314b40fd65ffa82917"
     },
     {
       "file": "lungs.js",
       "bytes": 18640,
-      "sha256": "27d473e774c5a01b337afba63d93c52dffe4c667da887f1bfe2c3a89c74d5a2d"
+      "sha256": "920413a3493ce15c1b70fda98268266d2bb4b132bf5e6894b342e47d72ca3807"
     },
     {
       "file": "male-bones.css",
@@ -815,7 +890,7 @@
     {
       "file": "review.html",
       "bytes": 4640,
-      "sha256": "565a9dcd8c8860a046e139be9cf9259306d8f32ef77441341ef1345ad4c0305b"
+      "sha256": "4102d7284fa300433dd7ba243cdabada4f66d4ae5167d24c51887b2d7b67e6b3"
     },
     {
       "file": "review.js",
@@ -1316,6 +1391,156 @@
       "file": "sources/hra-knee/VH_F_Knee_L.glb",
       "bytes": 347952,
       "sha256": "7cf9a73e1332ba674d92577b50ace274a774c3044d990463dc37338bc119125f"
+    },
+    {
+      "file": "sources/hra-liver/audit-summary.md",
+      "bytes": 10117,
+      "sha256": "6dc57f6ede673724d45957da4813474c3cc730d98c14c9de69a55cbeece71a83"
+    },
+    {
+      "file": "sources/hra-liver/baseline-0.15-assets.json",
+      "bytes": 9511,
+      "sha256": "261516742aa90fc9c97f77b98ee2bae03680ab8ada6b6b00a05ebc70014ee4ad"
+    },
+    {
+      "file": "sources/hra-liver/concept-source-audit.json",
+      "bytes": 7249,
+      "sha256": "6c1b66f127a322e8800de1b48793df658b4a5519910e934c9086fa8a0937e152"
+    },
+    {
+      "file": "sources/hra-liver/concept-sources.json",
+      "bytes": 3251,
+      "sha256": "b60bb43a323f7c1b2a25f8e5aff957daa5e41116ce0a7aa3c44a67634b167464"
+    },
+    {
+      "file": "sources/hra-liver/CREDIT.md",
+      "bytes": 1297,
+      "sha256": "b78f9d9f8e724736bd0962cc359acd67edc5afc58f75d866be372608c19d3d59"
+    },
+    {
+      "file": "sources/hra-liver/liver-female.md",
+      "bytes": 1898,
+      "sha256": "0d5fb9e2ad780fbebe491cb75a5b68b7e33ef988d06af77c5b93089017ce5009"
+    },
+    {
+      "file": "sources/hra-liver/liver-male.md",
+      "bytes": 1907,
+      "sha256": "56ec1b21319d9463b7c9b6310baa832f3ff9929a9f944fc8929e2339a89ab81f"
+    },
+    {
+      "file": "sources/hra-liver/ontology-check.json",
+      "bytes": 12989,
+      "sha256": "c98b11cd1095f44f789442a4275c745604abbd5cec10215512e56729e36d2546"
+    },
+    {
+      "file": "sources/hra-liver/ontology/FMA_14484.json",
+      "bytes": 2558,
+      "sha256": "60e791f9a717cbf82d4b6ec5f8930e6bd529f973d01ca3d5e1e5a05248767944"
+    },
+    {
+      "file": "sources/hra-liver/ontology/FMA_14485.json",
+      "bytes": 2575,
+      "sha256": "ccd5f529b23a1df25df95df6a059f2990c4df64667a8609e16167bfeab43ac36"
+    },
+    {
+      "file": "sources/hra-liver/ontology/FMA_14486.json",
+      "bytes": 2584,
+      "sha256": "ede4e88eea739ca59771544cbd16b8cbc894b78a5c911054963c06123bd6240f"
+    },
+    {
+      "file": "sources/hra-liver/ontology/FMA_14487.json",
+      "bytes": 2568,
+      "sha256": "200d4a52fbb1dcf4400b4d6fc1f054cd630f515428e465852e4c46ccefbba8b4"
+    },
+    {
+      "file": "sources/hra-liver/ontology/FMA_14488.json",
+      "bytes": 2560,
+      "sha256": "6f07d22341d7e90da7b53fe9bb731b7a24281986ea0a2d1b131cc487b098475b"
+    },
+    {
+      "file": "sources/hra-liver/ontology/FMA_14489.json",
+      "bytes": 2616,
+      "sha256": "283691152368a251fa7abb8b5464040c71e575513781e38b6cb3d4e9786d0564"
+    },
+    {
+      "file": "sources/hra-liver/ontology/FMA_15729.json",
+      "bytes": 2557,
+      "sha256": "74115b03e55c3ec9d2b4fb87e7df03b51bd64b1cd39d7514953f366e9b4242a3"
+    },
+    {
+      "file": "sources/hra-liver/ontology/FMA_15758.json",
+      "bytes": 2394,
+      "sha256": "acb7817f1588a1e0d85621929fd3d70c063146cb112246d58a9140716b2104b4"
+    },
+    {
+      "file": "sources/hra-liver/ontology/UBERON_0001116.json",
+      "bytes": 7400,
+      "sha256": "d46295ef578584207e11e176a0f8f0246be5d9b5c07de30d669a8ad01753987f"
+    },
+    {
+      "file": "sources/hra-liver/ontology/UBERON_0001117.json",
+      "bytes": 11215,
+      "sha256": "c87fa1b573928b1908d3a6213414b8a1a0c7ec69696bbb8fef7aba2b5cee4285"
+    },
+    {
+      "file": "sources/hra-liver/ontology/UBERON_0001149.json",
+      "bytes": 5364,
+      "sha256": "e2b14e76543ebbc0a0fff177e1c31547a071c01847826d4b2ad19d92aaee2a47"
+    },
+    {
+      "file": "sources/hra-liver/ontology/UBERON_0001247.json",
+      "bytes": 8775,
+      "sha256": "14daa50eb50225a0f21974493eabc4a36c405c4ac3e4fb7114123f6d645fd44f"
+    },
+    {
+      "file": "sources/hra-liver/ontology/UBERON_0006587.json",
+      "bytes": 6067,
+      "sha256": "2283bdf5f6bad8dcac4761701c8573d66c25663be05fd22608b38cf44efae7e0"
+    },
+    {
+      "file": "sources/hra-liver/ontology/UBERON_0006588.json",
+      "bytes": 7339,
+      "sha256": "724785bb6888c155c8536b353e423ea3a04accfd78a254b4980c2e6f255f33cf"
+    },
+    {
+      "file": "sources/hra-liver/ontology/UBERON_0012472.json",
+      "bytes": 4701,
+      "sha256": "69f106a1433ff4941b0c576678406a9d38fe7e1237122b681f3a0882d0d8faa9"
+    },
+    {
+      "file": "sources/hra-liver/ontology/UBERON_0013138.json",
+      "bytes": 5940,
+      "sha256": "64db8112c5fd5bac6450961b39a48d72071f91ecc6a0126c5772a678d5308d59"
+    },
+    {
+      "file": "sources/hra-liver/ontology/UBERON_0016479.json",
+      "bytes": 7369,
+      "sha256": "4b4b98614f0ebef447da9f888e9622d002a04c091d0435ff52689ee075d1a5e2"
+    },
+    {
+      "file": "sources/hra-liver/ontology/UBERON_0035444.json",
+      "bytes": 3622,
+      "sha256": "494c79018f4e99ceecd0aea1643b682dc1ebd2bcbfaa40af1af128d489e810f2"
+    },
+    {
+      "file": "sources/hra-liver/source-hierarchy.json",
+      "bytes": 23869,
+      "sha256": "3493a8c958d851da0fac3d7f0e7830211b166b334b2259d8f82ffba356081353"
+    },
+    {
+      "file": "sources/hra-liver/source-primitives.json",
+      "bytes": 50749,
+      "sha256": "8c80c305294e5e0b2539cd5222402b0118c0bc75fb8caabf357860ad3fb956df"
+    },
+    {
+      "file": "sources/hra-liver/VH_F_Liver.glb",
+      "bytes": 1738032,
+      "sha256": "ad9b0be0ff253e7bfe31bfffc00017dafce226d4f3e7804a81cbb4c2e269d598"
+    },
+    {
+      "file": "sources/hra-liver/VH_M_Liver.glb",
+      "bytes": 1135892,
+      "sha256": "e94f18646d1b8f72cc45b92bdd67bbb4eb71d5bf954888bc8b8f8b52b3940b6a"
     },
     {
       "file": "sources/hra-lungs/baseline-0.14-assets.json",

@@ -1,5 +1,5 @@
 {
-  "version": "0.15.0",
+  "version": "0.16.0",
   "modules": [
     {
       "id": "body",
@@ -5453,6 +5453,403 @@
       ]
     },
     {
+      "id": "liver",
+      "title": "Liver, blood & bile",
+      "href": "liver.html",
+      "targets": [
+        {
+          "id": "lv-female-1",
+          "name": "Gastric impression of liver",
+          "href": "liver.html#stage=anatomy&reference=female&structure=lv-female-1",
+          "reference": "female"
+        },
+        {
+          "id": "lv-female-2",
+          "name": "Suprarenal impression of liver",
+          "href": "liver.html#stage=anatomy&reference=female&structure=lv-female-2",
+          "reference": "female"
+        },
+        {
+          "id": "lv-female-3",
+          "name": "Renal impression of liver",
+          "href": "liver.html#stage=anatomy&reference=female&structure=lv-female-3",
+          "reference": "female"
+        },
+        {
+          "id": "lv-female-4",
+          "name": "Duodenal impression of liver",
+          "href": "liver.html#stage=anatomy&reference=female&structure=lv-female-4",
+          "reference": "female"
+        },
+        {
+          "id": "lv-female-5",
+          "name": "Esophageal impression of liver",
+          "href": "liver.html#stage=anatomy&reference=female&structure=lv-female-5",
+          "reference": "female"
+        },
+        {
+          "id": "lv-female-6",
+          "name": "Porta hepatis",
+          "href": "liver.html#stage=anatomy&reference=female&structure=lv-female-6",
+          "reference": "female"
+        },
+        {
+          "id": "lv-female-7",
+          "name": "Colic impression of liver",
+          "href": "liver.html#stage=anatomy&reference=female&structure=lv-female-7",
+          "reference": "female"
+        },
+        {
+          "id": "lv-female-8",
+          "name": "Capsule of the liver",
+          "href": "liver.html#stage=anatomy&reference=female&structure=lv-female-8",
+          "reference": "female"
+        },
+        {
+          "id": "lv-female-9",
+          "name": "Bare area of liver",
+          "href": "liver.html#stage=anatomy&reference=female&structure=lv-female-9",
+          "reference": "female"
+        },
+        {
+          "id": "lv-female-10",
+          "name": "Diaphragmatic surface of liver",
+          "href": "liver.html#stage=anatomy&reference=female&structure=lv-female-10",
+          "reference": "female"
+        },
+        {
+          "id": "lv-female-14",
+          "name": "Left anterolateral segment · source name only",
+          "href": "liver.html#stage=anatomy&reference=female&structure=lv-female-14",
+          "reference": "female"
+        },
+        {
+          "id": "lv-female-15",
+          "name": "Left superomedial segment · source name only",
+          "href": "liver.html#stage=anatomy&reference=female&structure=lv-female-15",
+          "reference": "female"
+        },
+        {
+          "id": "lv-female-17",
+          "name": "Left superomedial segment1 · source name only",
+          "href": "liver.html#stage=anatomy&reference=female&structure=lv-female-17",
+          "reference": "female"
+        },
+        {
+          "id": "lv-female-18",
+          "name": "Left inferomedial segment · source name only",
+          "href": "liver.html#stage=anatomy&reference=female&structure=lv-female-18",
+          "reference": "female"
+        },
+        {
+          "id": "lv-female-19",
+          "name": "Quadrate lobe of liver",
+          "href": "liver.html#stage=anatomy&reference=female&structure=lv-female-19",
+          "reference": "female"
+        },
+        {
+          "id": "lv-female-21",
+          "name": "Right anterosuperior segment · source name only",
+          "href": "liver.html#stage=anatomy&reference=female&structure=lv-female-21",
+          "reference": "female"
+        },
+        {
+          "id": "lv-female-22",
+          "name": "Right posteroinferior segment · source name only",
+          "href": "liver.html#stage=anatomy&reference=female&structure=lv-female-22",
+          "reference": "female"
+        },
+        {
+          "id": "lv-female-23",
+          "name": "Right posterosuperior segment · source name only",
+          "href": "liver.html#stage=anatomy&reference=female&structure=lv-female-23",
+          "reference": "female"
+        },
+        {
+          "id": "lv-female-24",
+          "name": "Right anteroinferior segment · source name only",
+          "href": "liver.html#stage=anatomy&reference=female&structure=lv-female-24",
+          "reference": "female"
+        },
+        {
+          "id": "lv-female-25",
+          "name": "Caudate lobe of liver",
+          "href": "liver.html#stage=anatomy&reference=female&structure=lv-female-25",
+          "reference": "female"
+        },
+        {
+          "id": "lv-female-27",
+          "name": "Coronary ligament of liver",
+          "href": "liver.html#stage=anatomy&reference=female&structure=lv-female-27",
+          "reference": "female"
+        },
+        {
+          "id": "lv-female-28",
+          "name": "Falciform ligament",
+          "href": "liver.html#stage=anatomy&reference=female&structure=lv-female-28",
+          "reference": "female"
+        },
+        {
+          "id": "lv-female-29",
+          "name": "Triangular ligament of liver",
+          "href": "liver.html#stage=anatomy&reference=female&structure=lv-female-29",
+          "reference": "female"
+        },
+        {
+          "id": "lv-female-30",
+          "name": "Ligamentum venosum",
+          "href": "liver.html#stage=anatomy&reference=female&structure=lv-female-30",
+          "reference": "female"
+        },
+        {
+          "id": "lv-female-31",
+          "name": "Round ligament of liver",
+          "href": "liver.html#stage=anatomy&reference=female&structure=lv-female-31",
+          "reference": "female"
+        },
+        {
+          "id": "lv-female-32",
+          "name": "Hepatoduodenal ligament",
+          "href": "liver.html#stage=anatomy&reference=female&structure=lv-female-32",
+          "reference": "female"
+        },
+        {
+          "id": "lv-male-1",
+          "name": "Bare area of liver",
+          "href": "liver.html#stage=anatomy&reference=male&structure=lv-male-1",
+          "reference": "male"
+        },
+        {
+          "id": "lv-male-2",
+          "name": "Capsule of the liver",
+          "href": "liver.html#stage=anatomy&reference=male&structure=lv-male-2",
+          "reference": "male"
+        },
+        {
+          "id": "lv-male-3",
+          "name": "Diaphragmatic surface of liver",
+          "href": "liver.html#stage=anatomy&reference=male&structure=lv-male-3",
+          "reference": "male"
+        },
+        {
+          "id": "lv-male-4",
+          "name": "Suprarenal impression of liver",
+          "href": "liver.html#stage=anatomy&reference=male&structure=lv-male-4",
+          "reference": "male"
+        },
+        {
+          "id": "lv-male-5",
+          "name": "Renal impression of liver",
+          "href": "liver.html#stage=anatomy&reference=male&structure=lv-male-5",
+          "reference": "male"
+        },
+        {
+          "id": "lv-male-6",
+          "name": "Gastric impression of liver",
+          "href": "liver.html#stage=anatomy&reference=male&structure=lv-male-6",
+          "reference": "male"
+        },
+        {
+          "id": "lv-male-7",
+          "name": "Colic impression of liver",
+          "href": "liver.html#stage=anatomy&reference=male&structure=lv-male-7",
+          "reference": "male"
+        },
+        {
+          "id": "lv-male-8",
+          "name": "Esophageal impression of liver",
+          "href": "liver.html#stage=anatomy&reference=male&structure=lv-male-8",
+          "reference": "male"
+        },
+        {
+          "id": "lv-male-9",
+          "name": "Duodenal impression of liver",
+          "href": "liver.html#stage=anatomy&reference=male&structure=lv-male-9",
+          "reference": "male"
+        },
+        {
+          "id": "lv-male-10",
+          "name": "Porta hepatis",
+          "href": "liver.html#stage=anatomy&reference=male&structure=lv-male-10",
+          "reference": "male"
+        },
+        {
+          "id": "lv-male-12",
+          "name": "Caudate lobe of liver",
+          "href": "liver.html#stage=anatomy&reference=male&structure=lv-male-12",
+          "reference": "male"
+        },
+        {
+          "id": "lv-male-14",
+          "name": "Right posteroinferior segment · source name only",
+          "href": "liver.html#stage=anatomy&reference=male&structure=lv-male-14",
+          "reference": "male"
+        },
+        {
+          "id": "lv-male-15",
+          "name": "Right posterosuperior segment · source name only",
+          "href": "liver.html#stage=anatomy&reference=male&structure=lv-male-15",
+          "reference": "male"
+        },
+        {
+          "id": "lv-male-16",
+          "name": "Right anterosuperior segment · source name only",
+          "href": "liver.html#stage=anatomy&reference=male&structure=lv-male-16",
+          "reference": "male"
+        },
+        {
+          "id": "lv-male-17",
+          "name": "Right anteroinferior segment · source name only",
+          "href": "liver.html#stage=anatomy&reference=male&structure=lv-male-17",
+          "reference": "male"
+        },
+        {
+          "id": "lv-male-20",
+          "name": "Left anterolateral segment · source name only",
+          "href": "liver.html#stage=anatomy&reference=male&structure=lv-male-20",
+          "reference": "male"
+        },
+        {
+          "id": "lv-male-21",
+          "name": "Left posterolateral segment · source name only",
+          "href": "liver.html#stage=anatomy&reference=male&structure=lv-male-21",
+          "reference": "male"
+        },
+        {
+          "id": "lv-male-23",
+          "name": "Left superiomedial segment · source name only",
+          "href": "liver.html#stage=anatomy&reference=male&structure=lv-male-23",
+          "reference": "male"
+        },
+        {
+          "id": "lv-male-24",
+          "name": "Left inferomedial segment · source name only",
+          "href": "liver.html#stage=anatomy&reference=male&structure=lv-male-24",
+          "reference": "male"
+        },
+        {
+          "id": "lv-male-25",
+          "name": "Quadrate lobe of liver",
+          "href": "liver.html#stage=anatomy&reference=male&structure=lv-male-25",
+          "reference": "male"
+        },
+        {
+          "id": "lv-male-27",
+          "name": "Hepatoduodenal ligament",
+          "href": "liver.html#stage=anatomy&reference=male&structure=lv-male-27",
+          "reference": "male"
+        },
+        {
+          "id": "lv-male-28",
+          "name": "Ligamentum venosum",
+          "href": "liver.html#stage=anatomy&reference=male&structure=lv-male-28",
+          "reference": "male"
+        },
+        {
+          "id": "lv-male-29",
+          "name": "Round ligament of liver",
+          "href": "liver.html#stage=anatomy&reference=male&structure=lv-male-29",
+          "reference": "male"
+        },
+        {
+          "id": "lv-male-30",
+          "name": "Triangular ligament of liver",
+          "href": "liver.html#stage=anatomy&reference=male&structure=lv-male-30",
+          "reference": "male"
+        },
+        {
+          "id": "lv-male-31",
+          "name": "Falciform ligament",
+          "href": "liver.html#stage=anatomy&reference=male&structure=lv-male-31",
+          "reference": "male"
+        },
+        {
+          "id": "lv-male-32",
+          "name": "Coronary ligament of liver",
+          "href": "liver.html#stage=anatomy&reference=male&structure=lv-male-32",
+          "reference": "male"
+        },
+        {
+          "id": "lv-s-portal",
+          "name": "Portal venous branch",
+          "href": "liver.html#stage=micro&part=lv-s-portal",
+          "reference": null
+        },
+        {
+          "id": "lv-s-artery",
+          "name": "Hepatic arterial branch",
+          "href": "liver.html#stage=micro&part=lv-s-artery",
+          "reference": null
+        },
+        {
+          "id": "lv-s-sinusoid",
+          "name": "Hepatic sinusoid",
+          "href": "liver.html#stage=micro&part=lv-s-sinusoid",
+          "reference": null
+        },
+        {
+          "id": "lv-s-central",
+          "name": "Central venous outlet",
+          "href": "liver.html#stage=micro&part=lv-s-central",
+          "reference": null
+        },
+        {
+          "id": "lv-s-hepatocyte",
+          "name": "Hepatocytes",
+          "href": "liver.html#stage=micro&part=lv-s-hepatocyte",
+          "reference": null
+        },
+        {
+          "id": "lv-s-canaliculi",
+          "name": "Bile canaliculi",
+          "href": "liver.html#stage=micro&part=lv-s-canaliculi",
+          "reference": null
+        },
+        {
+          "id": "lv-s-duct",
+          "name": "Portal bile duct",
+          "href": "liver.html#stage=micro&part=lv-s-duct",
+          "reference": null
+        },
+        {
+          "id": "lv-s-endothelium",
+          "name": "Sinusoidal endothelium",
+          "href": "liver.html#stage=micro&part=lv-s-endothelium",
+          "reference": null
+        },
+        {
+          "id": "lv-s-kupffer",
+          "name": "Kupffer cell",
+          "href": "liver.html#stage=micro&part=lv-s-kupffer",
+          "reference": null
+        },
+        {
+          "id": "lv-s-disse",
+          "name": "Space of Disse",
+          "href": "liver.html#stage=micro&part=lv-s-disse",
+          "reference": null
+        },
+        {
+          "id": "lv-s-stellate",
+          "name": "Hepatic stellate cell",
+          "href": "liver.html#stage=micro&part=lv-s-stellate",
+          "reference": null
+        },
+        {
+          "id": "lv-s-blood-route",
+          "name": "Blood direction",
+          "href": "liver.html#stage=micro&part=lv-s-blood-route",
+          "reference": null
+        },
+        {
+          "id": "lv-s-bile-route",
+          "name": "Bile direction",
+          "href": "liver.html#stage=micro&part=lv-s-bile-route",
+          "reference": null
+        }
+      ]
+    },
+    {
       "id": "proteasome",
       "title": "Human 20S proteasome",
       "href": "molecular.html#entry=proteasome",
@@ -5749,6 +6146,30 @@
           "id": "lung-source",
           "name": "What does selecting a source lobe scope do?",
           "href": "learn.html#mode=practice&question=lung-source",
+          "reference": null
+        },
+        {
+          "id": "liver-blood",
+          "name": "Which route describes blood through the liver concept strip?",
+          "href": "learn.html#mode=practice&question=liver-blood",
+          "reference": null
+        },
+        {
+          "id": "liver-bile",
+          "name": "Where are the bile canaliculi in this concept view?",
+          "href": "learn.html#mode=practice&question=liver-bile",
+          "reference": null
+        },
+        {
+          "id": "liver-source",
+          "name": "What can be assigned to a source segment with placeholder ontology fields?",
+          "href": "learn.html#mode=practice&question=liver-source",
+          "reference": null
+        },
+        {
+          "id": "liver-cell",
+          "name": "Which pairing matches the two illustrated liver cell contexts?",
+          "href": "learn.html#mode=practice&question=liver-cell",
           "reference": null
         }
       ]
