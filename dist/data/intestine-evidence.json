@@ -1,0 +1,117 @@
+{
+  "version": "0.18.0",
+  "accessed": "2026-10-21",
+  "reviewStatus": "draft",
+  "expertReviewer": null,
+  "expertReviewedAt": null,
+  "medicalApproval": false,
+  "browserTested": false,
+  "upstreamCommit": "b036a91aaf7234f462b1249d4a5f4fb0e982f412",
+  "license": "CC BY 4.0",
+  "inputs": [
+    {
+      "file": "VH_F_Small_Intestine.glb",
+      "bytes": 856388,
+      "sha256": "34cc2d8aa0c782080cadc2e8474a727dce50f829bec3a4857202eba97e110efb",
+      "metadata": "small-intestine-female.md",
+      "metadataSHA256": "6157248d06d6a344d112cb36839aa0b0519d922033381140c3ec6c0e72c71b12",
+      "reference": "female",
+      "sourceId": "hra-intestine-female",
+      "sourceVersion": "1.1",
+      "date": "2022-05-06",
+      "doi": "https://doi.org/10.48539/HBM887.PSNL.257",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/models/VH_F_Small_Intestine.glb",
+      "metadataURL": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/markdown/ref-organs/small-intestine-female.md"
+    },
+    {
+      "file": "VH_M_Small_Intestine.glb",
+      "bytes": 618560,
+      "sha256": "e9d05a22c0132d375f8c242ad491ea68365681904cb391e648187de5247b4570",
+      "metadata": "small-intestine-male.md",
+      "metadataSHA256": "7062ec82459ebb5d74c3c52e4f38aafe54c94749b3626efc2e94e513e9900bcc",
+      "reference": "male",
+      "sourceId": "hra-intestine-male",
+      "sourceVersion": "1.1",
+      "date": "2022-05-06",
+      "doi": "https://doi.org/10.48539/HBM468.FFTJ.536",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/models/VH_M_Small_Intestine.glb",
+      "metadataURL": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/markdown/ref-organs/small-intestine-male.md"
+    }
+  ],
+  "assets": [
+    {
+      "file": "assets/female-intestine.glb",
+      "bytes": 1066780,
+      "sha256": "0daee2748044eb36839ae5012163cb098fffde0ff1f683c84e6a80d9b8ec0f4c",
+      "objects": 9,
+      "triangles": 43752,
+      "source": "hra-intestine-female",
+      "bounds": [
+        [
+          -0.08713378012180328,
+          0.07888415455818176,
+          -0.07816566526889801
+        ],
+        [
+          0.0744376927614212,
+          0.2961168587207794,
+          0.02182808890938759
+        ]
+      ]
+    },
+    {
+      "file": "assets/male-intestine.glb",
+      "bytes": 819384,
+      "sha256": "cb72e30b332bfeec7f5fe827334de888eb98b4ed4b0005532e83d6dbea5fdffa",
+      "objects": 10,
+      "triangles": 33524,
+      "source": "hra-intestine-male",
+      "bounds": [
+        [
+          -0.06174842640757561,
+          0.09983012825250626,
+          0.001969575881958008
+        ],
+        [
+          0.12623387575149536,
+          0.3652014136314392,
+          0.12413256615400314
+        ]
+      ]
+    }
+  ],
+  "counts": {
+    "female": {
+      "objects": 9,
+      "vertices": 22225,
+      "normals": 22225,
+      "triangles": 43752
+    },
+    "male": {
+      "objects": 10,
+      "vertices": 16998,
+      "normals": 16998,
+      "triangles": 33524
+    }
+  },
+  "preservation": {
+    "baseline": "sources/hra-intestine/baseline-0.17-assets.json",
+    "sha256": "cd0c2bf590a98f3f6a1f5561509b57d743f4af9f4d169261e4fae16294f751ec",
+    "priorAssets": 23
+  },
+  "transformations": [
+    "All nineteen source objects retained: Float32 positions/normals byte for byte, respecting byteStride; every ordered triangle index value retained as UInt32.",
+    "Source metre coordinates and axes retained. No node transforms, decimation, smoothing, repair, weld, mirroring, rescaling, registration or source movement. Active scene recentered only for display.",
+    "Original UVs/materials replaced or omitted for teaching colours. Complete attributes and exact hierarchy remain in retained original GLBs and source catalogue."
+  ],
+  "limitations": [
+    "Separate female and male Visible Human-derived references, not population norms, evidence of sex differences or registration to whole-body, liver or pancreas references.",
+    "This pinned export supplies nine female and ten male meshes: duodenal regions, ampulla/sphincter, jejunum, ileum and distal ileum; one qualified male papilla. Source-index boundaries are present in 17 of 19 meshes; zero boundary edges in two male objects does not establish an anatomical volume or watertight tissue.",
+    "Both superior-duodenum objects have conflicting ontologyid FMA:7206 and representation_of FMA_14926. Male papilla object name is more specific than its generic label/UBERON identity. These three selections do not transfer automatically between references.",
+    "Metadata describes a centerline and 1/5 cm markers, but none are mesh objects in these pinned GLBs. Source donor lengths are not used as general anatomy or runtime measurement. No bowel continuity, joined pancreatic/bile duct, lumen patency, motility or measured wall thickness is inferred.",
+    "No microscopic villus, crypt, brush border, blood capillary, lacteal or cellular mesh is supplied. The original concept map is separate, not a registered or measured tissue section. Villi and microvilli are distinct; blood and lymph destinations differ.",
+    "Original concise text and SVG link primary university/NIDDK sources; no external art, micrograph, video or passage is copied. Cell examples and spacing do not imply a fixed layout, proportion, turnover or absorption rate.",
+    "Upstream creators and reviewers are credited in original metadata; they have not reviewed Human Atlas. Independent anatomy, histology, illustration, browser/WebGL, accessibility, learner and actual Mac/iPad acceptance remain open."
+  ],
+  "browserInspectionRecord": "data/intestine-browser-check.json"
+}

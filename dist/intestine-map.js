@@ -1,0 +1,29 @@
+import {intestinalParts} from './intestine-content.js';
+// Original illustrative structural levels; no source-derived microscopic coordinates.
+export function intestinalMap(){
+ const p=(id,body)=>{const r=intestinalParts.find(p=>p.id==='si-s-'+id);return `<g data-part="${r.id}" role="button" tabindex="0" aria-label="${r.name}" aria-pressed="false">${body}</g>`;};
+ const box=(x,y,w,h,fill,lines)=>`<rect class="focus" x="${x}" y="${y}" width="${w}" height="${h}" rx="10" fill="${fill}" stroke="#acb9a5"/>${lines.map((s,i)=>`<text x="${x+13}" y="${y+25+i*20}" font-size="14">${s}</text>`).join('')}`;
+ return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" role="group" aria-labelledby="si-title si-desc"><title id="si-title">Small-intestine structural levels and nutrient destinations</title><desc id="si-desc">Separate illustrative fold, villus and enterocyte views. A villus projects toward the lumen; crypts extend below. Selected nutrient examples cross epithelial cells toward connective tissue, then distinct blood or lymph routes. No measured scale, complete cell inventory or registration.</desc><defs><marker id="si-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#728e7e"/></marker></defs><rect width="900" height="900" fill="#f6f5eb"/><g fill="#36503f" font-family="Arial,sans-serif"><text x="35" y="32" font-size="14" letter-spacing="1.6">SMALL INTESTINE · DIFFERENT STRUCTURAL LEVELS</text><text x="35" y="55" font-size="11" fill="#72816e">Original concept · separate illustrative insets · not measured tissue or organ registration</text>
+ ${p('lumen',box(290,78,285,58,'#ece5c9',['Intestinal lumen · contents','Space beside the epithelium']))}
+ <text x="35" y="107" font-size="12">LARGER FOLD</text>
+ ${p('fold',`<rect class="focus" x="35" y="124" width="225" height="176" rx="10" fill="#e5dec8" stroke="#acb9a5"/><path d="M55 220Q85 215 92 176Q105 146 121 175Q136 218 155 211Q175 201 185 182Q208 166 238 221V249H55Z" fill="#d8b5a0" stroke="#ac8e78" stroke-width="3"/><path d="M56 237Q83 231 108 191Q126 224 154 231Q184 220 203 209L239 238" fill="none" stroke="#bfcaaf" stroke-width="9"/><text x="50" y="273" font-size="14">Circular fold · larger scale</text><text x="50" y="291" font-size="11">Mucosa + submucosal core</text>`)}
+ <text x="317" y="163" font-size="12">VILLUS / CRYPT CONCEPT</text>
+ ${p('villus',box(290,181,285,50,'#d9b29a',['Villus · multicellular projection']))}
+ <path d="M315 495L315 341Q315 250 369 244Q423 250 423 341V495Z" fill="#d9b29a" stroke="#a98674" stroke-width="4" pointer-events="none"/>
+ ${p('lamina',`<path class="focus" d="M334 475V340Q334 288 369 281Q404 288 404 340V475Z" fill="#d7dfc8" stroke="#a8b897"/><text x="348" y="329" font-size="12">Lamina</text><text x="348" y="346" font-size="12">propria</text><path d="M353 456V376Q365 359 378 377V456" fill="none" stroke="#ba8e7a" stroke-width="5"/><path d="M388 458V383Q388 369 381 366" fill="none" stroke="#86a993" stroke-width="6"/><text x="344" y="479" font-size="10">Illustrative core</text>`)}
+ ${p('crypt',`<path class="focus" d="M442 390V461Q442 518 470 518Q498 518 498 461V390H483V461Q483 499 470 499Q457 499 457 461V390Z" fill="#d9b29a" stroke="#a98674" stroke-width="2"/><rect x="433" y="528" width="100" height="32" rx="6" fill="#e7d6bd"/><text x="447" y="549" font-size="14">Crypt</text>`)}
+ <text x="430" y="371" font-size="11">Lumen continues</text>
+ <text x="610" y="107" font-size="12">SEPARATE CELL DETAIL</text>
+ ${p('brush-border',`<rect class="focus" x="610" y="126" width="245" height="63" rx="9" fill="#d7dfc8" stroke="#a6b693"/><text x="623" y="150" font-size="14">Microvillus brush border</text><path d="M630 180V161M643 180V161M656 180V161M669 180V161M682 180V161M695 180V161M708 180V161M721 180V161M734 180V161M747 180V161M760 180V161M773 180V161M786 180V161M799 180V161M812 180V161M825 180V161" stroke="#8eaa87" stroke-width="4"/>`)}
+ ${p('enterocyte',`<rect class="focus" x="610" y="202" width="245" height="128" rx="10" fill="#d7bca4" stroke="#a98674"/><text x="627" y="231" font-size="14">Enterocyte</text><text x="627" y="252" font-size="12">Apical side faces lumen ↑</text><ellipse cx="650" cy="290" rx="15" ry="20" fill="#b6a4b1"/><path d="M731 260V315" stroke="#728e7e" stroke-width="3" marker-end="url(#si-arrow)"/><text x="675" y="289" font-size="11">Uptake</text>`)}
+ <text x="612" y="354" font-size="11">Across epithelium → underlying tissue</text>
+ ${p('goblet',box(610,380,245,76,'#d5e1d8',['Goblet cell','Mucus-secreting example']))}
+ <text x="35" y="345" font-size="12">CRYPT CELL EXAMPLES</text>
+ ${p('paneth',box(35,365,225,83,'#dfb49c',['Paneth cell','Near crypt base','Antibacterial secretion']))}
+ ${p('stem',box(35,465,225,83,'#c9c7b5',['Stem / progenitor context','Epithelial renewal','No fixed niche layout']))}
+ <text x="35" y="594" font-size="14" letter-spacing="1.3">SELECTED NUTRIENT DESTINATIONS · AFTER EPITHELIAL UPTAKE</text>
+ <path d="M732 363H582V576H469V630 M469 630H256V663 M469 630H686V663" fill="none" stroke="#9baa8d" stroke-width="3" marker-end="url(#si-arrow)"/>
+ ${p('blood',box(55,678,360,105,'#e3c2b3',['Blood capillary route','Simple sugars / amino acids','Blood → toward liver']))}
+ ${p('lacteal',box(480,678,360,105,'#c8ddce',['Lacteal · lymph route','Chylomicron-packaged dietary lipid','Lymphatic drainage']))}
+ <text x="55" y="815" font-size="12">Blood capillaries and lacteals are distinct channels in villus connective tissue.</text><text x="55" y="840" font-size="11" fill="#72816e">Examples are not universal nutrient rules. No direct lumen-to-vessel pipe or lymph-to-portal join.</text><text x="55" y="864" font-size="11" fill="#72816e">Spacing, shapes, cell numbers and arrows are illustrative; no rates, motility, dimensions or fixed human layout.</text></g></svg>`;
+}

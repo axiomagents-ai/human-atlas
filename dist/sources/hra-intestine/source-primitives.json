@@ -1,0 +1,591 @@
+[
+  {
+    "id": "si-female-2",
+    "sourceFile": "VH_F_Small_Intestine.glb",
+    "sourceNode": 2,
+    "sourceMesh": 0,
+    "sourceParent": 1,
+    "sourceAncestors": [
+      1,
+      0
+    ],
+    "sourceName": "VH_F_duodenum_superior",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSmallIntestine",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "superior part of duodenum",
+      "ontologyid": "FMA:7206",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_14926",
+      "glb_file_of_single_organs": "VH_F_Small_Intestine&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 1,
+      "NORMAL": 2
+    },
+    "vertices": 648,
+    "triangles": 1224,
+    "positionSHA256": "443de8a860566f9eed60c451458d4c88540921996d88589ceef8630a1f522798",
+    "normalSHA256": "9e72b6d3dcbe25e2b0e595c8b12273224cbd59a6be2181ac7f3aff3b8dacca12",
+    "indexSHA256": "6d8aa555e63e7499d0cec96508af7a09505819af6d1321e75f6cf79ec0c9a3fa",
+    "retained": true
+  },
+  {
+    "id": "si-female-3",
+    "sourceFile": "VH_F_Small_Intestine.glb",
+    "sourceNode": 3,
+    "sourceMesh": 1,
+    "sourceParent": 2,
+    "sourceAncestors": [
+      2,
+      1,
+      0
+    ],
+    "sourceName": "VH_F_duodenal_ampulla",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSmallIntestine",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "duodenal ampulla",
+      "ontologyid": "UBERON:0013644",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0013644",
+      "glb_file_of_single_organs": "VH_F_Small_Intestine&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 4,
+      "NORMAL": 5
+    },
+    "vertices": 576,
+    "triangles": 1116,
+    "positionSHA256": "ced850712438eb8f297fae6964e0b753efc2f1fbafee68f2db42b601b75c6dcb",
+    "normalSHA256": "39bc19347c5d95488b83b88d335e60265303e39d71ef1d0ec9f1e666408ae222",
+    "indexSHA256": "bdd1e07cea4ec93c9dd2d4d78ece56de134ab5a9030a44d0d69241b3a7c237c0",
+    "retained": true
+  },
+  {
+    "id": "si-female-4",
+    "sourceFile": "VH_F_Small_Intestine.glb",
+    "sourceNode": 4,
+    "sourceMesh": 2,
+    "sourceParent": 1,
+    "sourceAncestors": [
+      1,
+      0
+    ],
+    "sourceName": "VH_F_duodenum_descending",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSmallIntestine",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "descending part of duodenum",
+      "ontologyid": "FMA:14928",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_14928",
+      "glb_file_of_single_organs": "VH_F_Small_Intestine&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 7,
+      "NORMAL": 8
+    },
+    "vertices": 504,
+    "triangles": 936,
+    "positionSHA256": "e3716e922dbe591f09faa94aa7eb05be515c4b667117362a7c66dc2b2a636eb8",
+    "normalSHA256": "aad71d56854dc8e2d35c359e52060df2a61eb247c52c314b015759d87a979b66",
+    "indexSHA256": "7a2b984c277bf18870ce2244fd1dc7df88f5d50b2f1b50bf48b9129f9c9eae77",
+    "retained": true
+  },
+  {
+    "id": "si-female-5",
+    "sourceFile": "VH_F_Small_Intestine.glb",
+    "sourceNode": 5,
+    "sourceMesh": 3,
+    "sourceParent": 1,
+    "sourceAncestors": [
+      1,
+      0
+    ],
+    "sourceName": "VH_F_sphincter_of_heptopancreatic_ampulla",
+    "sourceExtras": {
+      "currentUVSet": "DiffuseUV",
+      "anatomical_structure_of": "#VHFSmallIntestine",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "Sphincter of hepatopancreatic ampulla",
+      "ontologyid": "FMA:15077",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_15077",
+      "glb_file_of_single_organs": "VH_F_Small_Intestine&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 10,
+      "TANGENT": 11,
+      "NORMAL": 12,
+      "TEXCOORD_0": 13
+    },
+    "vertices": 2145,
+    "triangles": 4096,
+    "positionSHA256": "91e28676f69dd12b43f0ef23bd8220ba61ddaaecc20537de5ac8f84ae8e58d82",
+    "normalSHA256": "065005afc9d91e92f6b459d47317245cb735ff3d94d92bc0ff2760af5233189c",
+    "indexSHA256": "ae4f1fa1333596b67b0d07024579f51890f506088a74d2b2d51643881f2ca8cc",
+    "retained": true
+  },
+  {
+    "id": "si-female-6",
+    "sourceFile": "VH_F_Small_Intestine.glb",
+    "sourceNode": 6,
+    "sourceMesh": 4,
+    "sourceParent": 1,
+    "sourceAncestors": [
+      1,
+      0
+    ],
+    "sourceName": "VH_F_duodenum_ascending",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSmallIntestine",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "ascending part of duodenum",
+      "ontologyid": "FMA:14930",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_14930",
+      "glb_file_of_single_organs": "VH_F_Small_Intestine&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 15,
+      "NORMAL": 16
+    },
+    "vertices": 288,
+    "triangles": 504,
+    "positionSHA256": "62abcdc43661e46b63f83a6bd67279e5bc8b0190c37ec3dc8b18cfca18c64f4f",
+    "normalSHA256": "093e53d60919e9c42f91e2ac88740483c2c03b8e64251e4355a644e88ae96716",
+    "indexSHA256": "71895c62849fdc1a613ccd5febcc99b2b17a827cd895b0db2256fe45f5ecb24f",
+    "retained": true
+  },
+  {
+    "id": "si-female-7",
+    "sourceFile": "VH_F_Small_Intestine.glb",
+    "sourceNode": 7,
+    "sourceMesh": 5,
+    "sourceParent": 1,
+    "sourceAncestors": [
+      1,
+      0
+    ],
+    "sourceName": "VH_F_duodenum_horizontal",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSmallIntestine",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "horizontal part of duodenum",
+      "ontologyid": "FMA:14929",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_14929",
+      "glb_file_of_single_organs": "VH_F_Small_Intestine&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 18,
+      "NORMAL": 19
+    },
+    "vertices": 576,
+    "triangles": 1080,
+    "positionSHA256": "ce1ec6eb3efd91fba0fc971e4613aca2bb6fae829506eb1fd8b5243b38bcf462",
+    "normalSHA256": "5dd0d84ab5af7cb5a05a0b45b9fb134ee7657901dcbd83e2904ffd03a7c34d66",
+    "indexSHA256": "545b9b0928f8aed748584fe792674fe5017e2ff4817ee98066b5ad01d3d41e21",
+    "retained": true
+  },
+  {
+    "id": "si-female-8",
+    "sourceFile": "VH_F_Small_Intestine.glb",
+    "sourceNode": 8,
+    "sourceMesh": 6,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "VH_F_jejenum",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSmallIntestine",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "jejunum",
+      "ontologyid": "UBERON:0002115",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002115",
+      "glb_file_of_single_organs": "VH_F_Small_Intestine&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 21,
+      "NORMAL": 22
+    },
+    "vertices": 5726,
+    "triangles": 11380,
+    "positionSHA256": "7990adc5ea6b33b0a242af528f576d4d1c6d7bcafae76d99356dadc149113e1a",
+    "normalSHA256": "ab716b0dff34a8b62b1f7a7c7967015d1c3ec690d3a21dc2f11a42e84103bd31",
+    "indexSHA256": "c872f9bcfe68f71d19486ee94debbea3240eef6cf0046ed19987058df82f00a9",
+    "retained": true
+  },
+  {
+    "id": "si-female-9",
+    "sourceFile": "VH_F_Small_Intestine.glb",
+    "sourceNode": 9,
+    "sourceMesh": 7,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "VH_F_ileum",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSmallIntestine",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "ileum",
+      "ontologyid": "UBERON:0002116",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002116",
+      "glb_file_of_single_organs": "VH_F_Small_Intestine&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 24,
+      "NORMAL": 25
+    },
+    "vertices": 10578,
+    "triangles": 21084,
+    "positionSHA256": "114d9c5310d864ceefa430f52bc34ac77b148fc518f052489f772a2bc797856d",
+    "normalSHA256": "9e9257126da1b1b714fe4b9014f16d0129e2de547dcffa33d5cc66ccea2a0057",
+    "indexSHA256": "7e7a114735c68b1be4dc117e741d61108f5662ee90bff7adfd4f24d1fa2f8823",
+    "retained": true
+  },
+  {
+    "id": "si-female-10",
+    "sourceFile": "VH_F_Small_Intestine.glb",
+    "sourceNode": 10,
+    "sourceMesh": 8,
+    "sourceParent": 9,
+    "sourceAncestors": [
+      9,
+      0
+    ],
+    "sourceName": "VH_F_ileum_terminal",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSmallIntestine",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "distal part of ileum",
+      "ontologyid": "FMA:14966",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_14966",
+      "glb_file_of_single_organs": "VH_F_Small_Intestine&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 27,
+      "NORMAL": 28
+    },
+    "vertices": 1184,
+    "triangles": 2332,
+    "positionSHA256": "a16a7f29d4f01c8ae33d774cbb3005f152444a9f6933d55cdb853a2ef506ec2b",
+    "normalSHA256": "a87693373091b3c8d92632476d0e663b02c2d43e4b9d5791395c1e1c80136826",
+    "indexSHA256": "aa6fc2a86ce2e6d7abdf766ba1a7f25354e4100bffc8654910be3c2e907f3031",
+    "retained": true
+  },
+  {
+    "id": "si-male-1",
+    "sourceFile": "VH_M_Small_Intestine.glb",
+    "sourceNode": 1,
+    "sourceMesh": 0,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "VH_M_ileum",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSmallIntestine",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "ileum",
+      "ontologyid": "UBERON:0002116",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002116",
+      "glb_file_of_single_organs": "VH_M_Small_Intestine&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 1,
+      "NORMAL": 2
+    },
+    "vertices": 3651,
+    "triangles": 7272,
+    "positionSHA256": "98a9f7d765477ac46e462a906c09fb23f49be74f18ba9ccdb363e2ced36df098",
+    "normalSHA256": "3b629fc4d5353b05c82e7ded1be639c65460cd36831f25c60227cb921acadab8",
+    "indexSHA256": "5dc49456ab6b218dc397d29974a8d542c88ceb78a625a03af8de048d799eae01",
+    "retained": true
+  },
+  {
+    "id": "si-male-2",
+    "sourceFile": "VH_M_Small_Intestine.glb",
+    "sourceNode": 2,
+    "sourceMesh": 1,
+    "sourceParent": 1,
+    "sourceAncestors": [
+      1,
+      0
+    ],
+    "sourceName": "VH_M_ileum_terminal",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSmallIntestine",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "distal part of ileum",
+      "ontologyid": "FMA:14966",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_14966",
+      "glb_file_of_single_organs": "VH_M_Small_Intestine&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 4,
+      "NORMAL": 5
+    },
+    "vertices": 947,
+    "triangles": 1861,
+    "positionSHA256": "8de12d07a32dc6e9726872291652a6854c379d62728b84e12af1874262c63370",
+    "normalSHA256": "436b86bf40c6a358d398072ea235fa8699ac2a897e2d46ccfab3c3075072cef6",
+    "indexSHA256": "453d4dbf446f94d168129d58c343423379ebe021cdfd15c6d4e0abe00ecc6adb",
+    "retained": true
+  },
+  {
+    "id": "si-male-3",
+    "sourceFile": "VH_M_Small_Intestine.glb",
+    "sourceNode": 3,
+    "sourceMesh": 2,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "VH_M_jejunum",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSmallIntestine",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "jejunum",
+      "ontologyid": "UBERON:0002115",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002115",
+      "glb_file_of_single_organs": "VH_M_Small_Intestine&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 7,
+      "NORMAL": 8
+    },
+    "vertices": 9907,
+    "triangles": 19739,
+    "positionSHA256": "dc9c330d16edcef788b8e68d7d49f26f57ed6d9b8490f8dd680b4a5f2474ffb0",
+    "normalSHA256": "500e3024ecbde713b8bfa99f4ba3ff6f17cbe4f6b18f445d813a3e5550198ad5",
+    "indexSHA256": "cbb9ad42dfc86b5e6bfc1524066a706c1ca27b0fb433cba1a0fedc8a4ab8cd13",
+    "retained": true
+  },
+  {
+    "id": "si-male-5",
+    "sourceFile": "VH_M_Small_Intestine.glb",
+    "sourceNode": 5,
+    "sourceMesh": 3,
+    "sourceParent": 4,
+    "sourceAncestors": [
+      4,
+      0
+    ],
+    "sourceName": "VH_M_duodenum_ascending",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSmallIntestine",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "ascending part of duodenum",
+      "ontologyid": "FMA:14930",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_14930",
+      "glb_file_of_single_organs": "VH_M_Small_Intestine&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 10,
+      "NORMAL": 11
+    },
+    "vertices": 528,
+    "triangles": 982,
+    "positionSHA256": "e08d0dde3e2919e3479eed8bb6e88a421c9b1a2500d736d3d529f777c3407144",
+    "normalSHA256": "8786b9bf38e13cd92b893b0fbe1cce4ccc1bec169759a66fa97f7bed68ef23ad",
+    "indexSHA256": "d225eb6ac5c4e3cddb082d358ee97dbf74e5add0d1dc74a92b5807c221c81894",
+    "retained": true
+  },
+  {
+    "id": "si-male-6",
+    "sourceFile": "VH_M_Small_Intestine.glb",
+    "sourceNode": 6,
+    "sourceMesh": 4,
+    "sourceParent": 4,
+    "sourceAncestors": [
+      4,
+      0
+    ],
+    "sourceName": "VH_M_duodenum_descending",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSmallIntestine",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "descending part of duodenum",
+      "ontologyid": "FMA:14928",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_14928",
+      "glb_file_of_single_organs": "VH_M_Small_Intestine&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 13,
+      "NORMAL": 14
+    },
+    "vertices": 365,
+    "triangles": 654,
+    "positionSHA256": "57d94453ccfa58ff287277fb1039fe5d87b24f3047447c60c8425e51e6c9083c",
+    "normalSHA256": "720a016452318a32818cec7b9ae1e168e61353c97c6cc185f19c4c1e4617024c",
+    "indexSHA256": "93f7e14459b8721ac8932bafc34fbc4346ed0e64689f5422c0d72a2c58568dcd",
+    "retained": true
+  },
+  {
+    "id": "si-male-7",
+    "sourceFile": "VH_M_Small_Intestine.glb",
+    "sourceNode": 7,
+    "sourceMesh": 5,
+    "sourceParent": 4,
+    "sourceAncestors": [
+      4,
+      0
+    ],
+    "sourceName": "VH_M_duodenum_horizonal",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSmallIntestine",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "horizontal part of duodenum",
+      "ontologyid": "FMA:14929",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_14929",
+      "glb_file_of_single_organs": "VH_M_Small_Intestine&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 16,
+      "NORMAL": 17
+    },
+    "vertices": 441,
+    "triangles": 808,
+    "positionSHA256": "f940749f5749f1c6f9d9bf22b0ff472fc6b99856ebb9a1b376cc49437d1f7870",
+    "normalSHA256": "d5ac5406cb9edd37dd727f8b5e0e1dac06f05373f4c136f108689bedb77ffe8e",
+    "indexSHA256": "fa66e69bc66d85d0914c609fe6ca57c2eab01c830d9037672cd51e2b18b457da",
+    "retained": true
+  },
+  {
+    "id": "si-male-8",
+    "sourceFile": "VH_M_Small_Intestine.glb",
+    "sourceNode": 8,
+    "sourceMesh": 6,
+    "sourceParent": 4,
+    "sourceAncestors": [
+      4,
+      0
+    ],
+    "sourceName": "VH_M_duodenum_superior",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSmallIntestine",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "superior part of duodenum",
+      "ontologyid": "FMA:7206",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_14926",
+      "glb_file_of_single_organs": "VH_M_Small_Intestine&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 19,
+      "NORMAL": 20
+    },
+    "vertices": 278,
+    "triangles": 482,
+    "positionSHA256": "0f575cd643c8f4b2803defeb45ade3d77cf5bd3c96b3a090c93258ffc64d4e36",
+    "normalSHA256": "5ebb45e000c9bea8f1cb79f15e69b455fba65e97a39f438fa40a56d7ce24cf81",
+    "indexSHA256": "5438212d19db16718d2ea33178a156dbbc87a1d1c65143abb5803b27ec825058",
+    "retained": true
+  },
+  {
+    "id": "si-male-9",
+    "sourceFile": "VH_M_Small_Intestine.glb",
+    "sourceNode": 9,
+    "sourceMesh": 7,
+    "sourceParent": 8,
+    "sourceAncestors": [
+      8,
+      4,
+      0
+    ],
+    "sourceName": "VH_M_duodenal_ampulla",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSmallIntestine",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "duodenal ampulla",
+      "ontologyid": "UBERON:0013644",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0013644",
+      "glb_file_of_single_organs": "VH_M_Small_Intestine&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 22,
+      "NORMAL": 23
+    },
+    "vertices": 180,
+    "triangles": 324,
+    "positionSHA256": "4df2bc34e5869ecdb73572506fefbc3086d92891461478882e3e8826aad87fbe",
+    "normalSHA256": "593cb96fd1f7ac235ceb360fe62dbe0c5bd1a3cc9ec5859df26e9432767d292e",
+    "indexSHA256": "706f6542c818309013fb161f3837fb2e3201213f36c5d6273d72460fa366ada2",
+    "retained": true
+  },
+  {
+    "id": "si-male-10",
+    "sourceFile": "VH_M_Small_Intestine.glb",
+    "sourceNode": 10,
+    "sourceMesh": 8,
+    "sourceParent": 4,
+    "sourceAncestors": [
+      4,
+      0
+    ],
+    "sourceName": "VH_M_sphincter_of_hepatopancreatic_ampulla",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSmallIntestine",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "Sphincter of hepatopancreatic ampulla",
+      "ontologyid": "FMA:15077",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_15077",
+      "glb_file_of_single_organs": "VH_M_Small_Intestine&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 25,
+      "NORMAL": 26
+    },
+    "vertices": 323,
+    "triangles": 646,
+    "positionSHA256": "dd00d90121a04f3f318224312674e61bddfd5763cea5c7ccebded57c32f39582",
+    "normalSHA256": "443a3fa0ae6931c877ed45d5d98898fd15e5e59c5d07446db4917952fdc10a50",
+    "indexSHA256": "97821e5cdf8f942c58b11cef3efd118c9e89c815fd8b5a4bf14e0496566eb96c",
+    "retained": true
+  },
+  {
+    "id": "si-male-11",
+    "sourceFile": "VH_M_Small_Intestine.glb",
+    "sourceNode": 11,
+    "sourceMesh": 9,
+    "sourceParent": 4,
+    "sourceAncestors": [
+      4,
+      0
+    ],
+    "sourceName": "VH_M_papilla_of_santorini",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSmallIntestine",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "duodenal papilla",
+      "ontologyid": "UBERON:0004914",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0004914",
+      "glb_file_of_single_organs": "VH_M_Small_Intestine&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 28,
+      "NORMAL": 29
+    },
+    "vertices": 378,
+    "triangles": 756,
+    "positionSHA256": "97896eb049ee7cc858c0ea54d7f5f236ed1e583c6102cd0f6881ebf55d96b0e5",
+    "normalSHA256": "56325eb75cef76dfe3b4846c28697f81235cf87d55a673dfdda84c28b565bbc6",
+    "indexSHA256": "9ffb19b1151d945c80ba7a2f23b4228404fb7d878627a5b84f3c2b14ed3a6eb8",
+    "retained": true
+  }
+]

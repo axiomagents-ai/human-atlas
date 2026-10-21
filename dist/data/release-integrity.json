@@ -1,11 +1,11 @@
 {
-  "release": "0.17.0",
+  "release": "0.18.0",
   "asOf": "2026-10-21",
   "files": [
     {
       "file": "app.js",
-      "bytes": 57319,
-      "sha256": "e4e850c0277dbc54928b75fb1f7554089f23538d85f1523d3b97a1e080c7e2a7"
+      "bytes": 57811,
+      "sha256": "65bfcc7b26de48e7d1bd93a36a43750b73db3f611e0984aa5a819f47625249a6"
     },
     {
       "file": "assets/bone-tissue/genthial-2017-figure8.jpg",
@@ -31,6 +31,11 @@
       "file": "assets/female-heart.glb",
       "bytes": 2089736,
       "sha256": "ddd668085759645fc4484a87529d9b34a91f7621520a71f7eacf82483388b392"
+    },
+    {
+      "file": "assets/female-intestine.glb",
+      "bytes": 1066780,
+      "sha256": "0daee2748044eb36839ae5012163cb098fffde0ff1f683c84e6a80d9b8ec0f4c"
     },
     {
       "file": "assets/female-knee.glb",
@@ -81,6 +86,11 @@
       "file": "assets/male-heart.glb",
       "bytes": 3952232,
       "sha256": "7ec4e6d59dd87eb59033429b502cac2c593cc6cb1d100b9f04ea57f935b1a290"
+    },
+    {
+      "file": "assets/male-intestine.glb",
+      "bytes": 819384,
+      "sha256": "cb72e30b332bfeec7f5fe827334de888eb98b4ed4b0005532e83d6dbea5fdffa"
     },
     {
       "file": "assets/male-liver.glb",
@@ -224,8 +234,8 @@
     },
     {
       "file": "data/assets.json",
-      "bytes": 10534,
-      "sha256": "1d5a2fb76dc8a0c0dbdc66b9244a0c6d148de0108a50396d813302cd94dc21c4"
+      "bytes": 11457,
+      "sha256": "7a8cfbe623b315f1f0b4cd4bfbe2103eb3b64497704da28279e7130af9843051"
     },
     {
       "file": "data/bone-tissue-assets.json",
@@ -235,7 +245,7 @@
     {
       "file": "data/bone-tissue-check.json",
       "bytes": 831,
-      "sha256": "b23ef2b5fc43eafbdca7bf6b15653a36ff16ab9d85b0d7b2f3df6f72a44785a4"
+      "sha256": "34bf706c43d7f42cd2f1f5ce9cbaa85d859dd08d0550ae8857ea7f0a3f70a880"
     },
     {
       "file": "data/bone-tissue-evidence.json",
@@ -245,7 +255,7 @@
     {
       "file": "data/coverage-evidence.json",
       "bytes": 7142,
-      "sha256": "d69520a1135d7b230ab2cb8cd818bfde23b9f7e87ce309c989c7364e1ec9931c"
+      "sha256": "8fdb85e48d4e3cff046163af442a9e3609eb42d39ddfa7e2ec4e243b327104b5"
     },
     {
       "file": "data/eye.json",
@@ -276,6 +286,36 @@
       "file": "data/heart.json",
       "bytes": 64909,
       "sha256": "3b0d17ccb64e4dd27175f9e7f9095cb1433a7c2c96ca7cf4ce57ba3102411b5e"
+    },
+    {
+      "file": "data/intestine-browser-check.json",
+      "bytes": 1367,
+      "sha256": "67b557fd7a68cb7f581e4d4bb1a84c0a27c87eb003b3104f4e390254ed84778e"
+    },
+    {
+      "file": "data/intestine-check.json",
+      "bytes": 769,
+      "sha256": "a251b060c9a8a06058972337ea8e1ec42b38e40777d916cfa29934eb1ce68527"
+    },
+    {
+      "file": "data/intestine-evidence.json",
+      "bytes": 5847,
+      "sha256": "264cb1ef485a65f7b120a7287a470acd21f3da017674316da1b9d3246e1d0809"
+    },
+    {
+      "file": "data/intestine-source-check.json",
+      "bytes": 1386,
+      "sha256": "f6f91ccea35db3a62142e7a45119b88e0599b7e12d788766e6dfc076f432bcc4"
+    },
+    {
+      "file": "data/intestine-sources.json",
+      "bytes": 3763,
+      "sha256": "b1b3f0c160e7c57b8ac2b209255538fa74fdefd8dfc9be4e2fbafe9f9bc2a08f"
+    },
+    {
+      "file": "data/intestine.json",
+      "bytes": 42483,
+      "sha256": "fbbb2a6f5afb0fb50137a7e1d6291f4119a16772a81f7341e2175f04e8126b6c"
     },
     {
       "file": "data/joints-check.json",
@@ -320,12 +360,12 @@
     {
       "file": "data/learning-review-check.json",
       "bytes": 528,
-      "sha256": "7cb6093a1abcff146253f1284563591a786cbacf726c90a5cdbd260bd3ae5080"
+      "sha256": "2be7b1ab3a1959a50f23a3ae44c76ad06d9c6bce917e1cac90dd475a80a5cd36"
     },
     {
       "file": "data/learning.json",
-      "bytes": 56522,
-      "sha256": "78bbea1287e2909adc4e2340896e3a2131bde5baff9a63e8860ea0be391c233a"
+      "bytes": 63717,
+      "sha256": "544bf642e39c448673c0edf4f6668c78c36d1c91783565d84b8ef6c7bdf0487b"
     },
     {
       "file": "data/limb-check.json",
@@ -509,8 +549,8 @@
     },
     {
       "file": "data/phase-status.json",
-      "bytes": 19312,
-      "sha256": "c140d344090602d0a49d9a01daee95d131ec1d582ba84dc97f9e05b87075cafb"
+      "bytes": 20010,
+      "sha256": "c5713dd03db4c93f50cfca432e4f92505429440c00cb76339c8cdbd6a2eaddde"
     },
     {
       "file": "data/proteasome-evidence.json",
@@ -524,13 +564,13 @@
     },
     {
       "file": "data/review-register.json",
-      "bytes": 51280,
-      "sha256": "81fa3bf0a50cc58fa9697afaaf76961ef80c0ae320961703a2c29cda45371af7"
+      "bytes": 53793,
+      "sha256": "7faeedfbd82a6469e33589fbb96ec537660c3819a221f379c9d1329df7e09aaf"
     },
     {
       "file": "data/review-targets.json",
-      "bytes": 228446,
-      "sha256": "8f670084a18d29af3b629d81efed84cb4ebd2a808e850fc4ddb35590d61d6ac6"
+      "bytes": 235822,
+      "sha256": "6fdd25955f4fa600e1ab5fb90d6e9d9ff44559bd680de1896f8a41a134302a8f"
     },
     {
       "file": "data/shoulder-check.json",
@@ -559,8 +599,8 @@
     },
     {
       "file": "data/sources.json",
-      "bytes": 49142,
-      "sha256": "b588ede58379c30bd4ca7eb151003c7f9d2de65afc2ede3820a9e55e0652072f"
+      "bytes": 52431,
+      "sha256": "809cecca368f3cb7aa2432a3d62e7de6e81e9d8b63623e004620c3b66fc0620f"
     },
     {
       "file": "data/structures.json",
@@ -675,7 +715,7 @@
     {
       "file": "heart.html",
       "bytes": 8789,
-      "sha256": "ae21456f05858c2679966d987c38fa2f51c650ad29fabe6d78210a57714d0d48"
+      "sha256": "40a3b6bb24648b641c028fbd3897d3ec6bbb002d24aa18209cc496400c3ab038"
     },
     {
       "file": "heart.js",
@@ -689,8 +729,43 @@
     },
     {
       "file": "index.html",
-      "bytes": 12300,
-      "sha256": "6a677ad87ece06960970edcb73c65ee33ad341d88bebf0d8771cce70f76445bf"
+      "bytes": 12442,
+      "sha256": "a0b5aef984cf6ed266c15013dff8495f6ea72d706e4d84d9ac2e60eac653a3a0"
+    },
+    {
+      "file": "intestine-content.js",
+      "bytes": 7480,
+      "sha256": "30df908c3430d28783e0fb4856385bf4b125bcd1908b54286263a087e6da6fe6"
+    },
+    {
+      "file": "intestine-map.js",
+      "bytes": 5858,
+      "sha256": "aff0f21ad47ef45fc46d3bf0398d9ae5daba1a05c2af8b5a631a70b73a473517"
+    },
+    {
+      "file": "intestine-state.js",
+      "bytes": 3473,
+      "sha256": "d77bb77f747f96489e5e78bf0ee8a335414cac5edb5e1a5c0fe38dbfbfa55ccf"
+    },
+    {
+      "file": "intestine-viewer.js",
+      "bytes": 1979,
+      "sha256": "72d39cc39f87d933d8ab82d2f28a26cb85defac0dfb09fd3939d879f00fa80b8"
+    },
+    {
+      "file": "intestine.css",
+      "bytes": 1777,
+      "sha256": "6c67a3cb87db842d9df488f12da9483d71a5e844ad6b31323f5a44df2da1fd89"
+    },
+    {
+      "file": "intestine.html",
+      "bytes": 8252,
+      "sha256": "d59631ac46d3b9cc2296fca629a129720bc433359096f2b9461ae7a65a4b0d47"
+    },
+    {
+      "file": "intestine.js",
+      "bytes": 17157,
+      "sha256": "8ad82bca5c76886ad4ffa51f199b1260c328627488eae434b3a919c7c3540c30"
     },
     {
       "file": "joints-state.js",
@@ -730,7 +805,7 @@
     {
       "file": "learn.html",
       "bytes": 2624,
-      "sha256": "92d3811e6180157c2dd75eaf6a531c97875761eb55ca97a8765aeffb7fa6cd39"
+      "sha256": "4082328d48c65d1d411ffe2ed555abb45441a15f5d50a613ae902e4a8affe629"
     },
     {
       "file": "learning-state.js",
@@ -795,7 +870,7 @@
     {
       "file": "liver.html",
       "bytes": 8717,
-      "sha256": "81f9d27708e2269c4c99cc3a7407edae4677e0c3f1c616cd0a0e6ee75d7cd3f5"
+      "sha256": "336683a50b1fe873e8f15145fcd993abbe48424e68657e37fccea999c462f787"
     },
     {
       "file": "liver.js",
@@ -835,7 +910,7 @@
     {
       "file": "lungs.html",
       "bytes": 8916,
-      "sha256": "731d309b52d2117e80c26094d77cd23976545e07c3098c6e68faf9b4bd170eaa"
+      "sha256": "76215a8efec604612d12d7b72790bea4d86a643391d63a0db6ce3d02e2e6fd5f"
     },
     {
       "file": "lungs.js",
@@ -915,7 +990,7 @@
     {
       "file": "pancreas.html",
       "bytes": 8100,
-      "sha256": "cfe0b1ee5b6922c74e12a8f60f66271a2af89530c671614066e1e537051a59c4"
+      "sha256": "2aa0c68af2bac7284d33ba03bedea83b2bb7802099f7fa2d729dbec172a22215"
     },
     {
       "file": "pancreas.js",
@@ -965,7 +1040,7 @@
     {
       "file": "review.html",
       "bytes": 4640,
-      "sha256": "2476d02c7579f872ffa9218a19e2a7c154fd064d0533448497e5a97c207336c8"
+      "sha256": "59de2c6834edd1d6a0b4084ca0bb15263aa09ce84a5fbe8dcb814117864399d0"
     },
     {
       "file": "review.js",
@@ -1451,6 +1526,126 @@
       "file": "sources/hra-heart/VH_M_Heart.glb",
       "bytes": 4071500,
       "sha256": "b1237e7e765178e9357fd2ea7ccf19d55d0bf9ca55e187886635febe28244c70"
+    },
+    {
+      "file": "sources/hra-intestine/audit-summary.md",
+      "bytes": 5710,
+      "sha256": "9aadab093c022b37a5ab82b897bd29f4a82e250215592a64b3e049d49720acd9"
+    },
+    {
+      "file": "sources/hra-intestine/audit.json",
+      "bytes": 60586,
+      "sha256": "79f93348f191c742aacc02eb00d5234e068710fa5801c842acba9b8010f57edd"
+    },
+    {
+      "file": "sources/hra-intestine/baseline-0.17-assets.json",
+      "bytes": 11495,
+      "sha256": "cd0c2bf590a98f3f6a1f5561509b57d743f4af9f4d169261e4fae16294f751ec"
+    },
+    {
+      "file": "sources/hra-intestine/concept-source-audit.md",
+      "bytes": 3340,
+      "sha256": "4112ec2b7f6ad799d462b19633cc8a32cac361539e12ef567a1f5e7a8af6d61c"
+    },
+    {
+      "file": "sources/hra-intestine/concept-sources.json",
+      "bytes": 2995,
+      "sha256": "4d846ee3c3fd6e7b1c04b9697173fa345da0c7637b3b9885e31a74f27cdbd998"
+    },
+    {
+      "file": "sources/hra-intestine/CREDIT.md",
+      "bytes": 785,
+      "sha256": "9339b2b5bb0ddaab15b4fa84891e4cb712b48681e674c7ed1dbec72bc107bc78"
+    },
+    {
+      "file": "sources/hra-intestine/ontology-check.json",
+      "bytes": 5232,
+      "sha256": "3c58f324d47e4246ad9966a6d639a84bec93bdf10bae49c84283f64da36cce13"
+    },
+    {
+      "file": "sources/hra-intestine/ontology/FMA-14926.json",
+      "bytes": 3604,
+      "sha256": "2a81ad2b8794c01a54b7ac82350f6598d2fa4c7f52d34cf504a8480307a6aae4"
+    },
+    {
+      "file": "sources/hra-intestine/ontology/FMA-14928.json",
+      "bytes": 3113,
+      "sha256": "0b7b814205f3829781e13a5b0eb2494c56dab9f40bdfe6d4151cb407c0ff4242"
+    },
+    {
+      "file": "sources/hra-intestine/ontology/FMA-14929.json",
+      "bytes": 3209,
+      "sha256": "5c07fcef8af3f00f28d906969c0bdaf8e87a3fb25a510661d0bf0121a6e497df"
+    },
+    {
+      "file": "sources/hra-intestine/ontology/FMA-14930.json",
+      "bytes": 3354,
+      "sha256": "80ba61d79391fae8862d9b92dc4d8ff3bcf739eba9dd4a06ef247e73d152d056"
+    },
+    {
+      "file": "sources/hra-intestine/ontology/FMA-14966.json",
+      "bytes": 3320,
+      "sha256": "c61872f9e41562b5b803cc22fe4120932e2edfd9f142a66334b1c91f6e9518e6"
+    },
+    {
+      "file": "sources/hra-intestine/ontology/FMA-15077.json",
+      "bytes": 2679,
+      "sha256": "e2d42b675f0d51fdf856a26637474f3cc66bfa3d959b1323f41136c48ae50ca6"
+    },
+    {
+      "file": "sources/hra-intestine/ontology/FMA-7206.json",
+      "bytes": 3681,
+      "sha256": "29d586f10d61323fe88a43118c2aa83b35e3de97267411f4b9940d167d8dd788"
+    },
+    {
+      "file": "sources/hra-intestine/ontology/UBERON-0002115.json",
+      "bytes": 9511,
+      "sha256": "2d557c90b0a1a476e579af5c7a6c7e871e5a954d5b7fc28245d7d80f878dc64b"
+    },
+    {
+      "file": "sources/hra-intestine/ontology/UBERON-0002116.json",
+      "bytes": 10178,
+      "sha256": "3617b4019f066a132b0ca3dbd7989a5eedd5bd01313261132f854ca44670d247"
+    },
+    {
+      "file": "sources/hra-intestine/ontology/UBERON-0004914.json",
+      "bytes": 5744,
+      "sha256": "49aa227b74fa5b3e90c36595f45ac7c7c626dfcd666ccc01b01166aab4783753"
+    },
+    {
+      "file": "sources/hra-intestine/ontology/UBERON-0013644.json",
+      "bytes": 6254,
+      "sha256": "3316301fa230df18f25500fe523aa3694fc01cd6ae6434d67f71f2c71a885305"
+    },
+    {
+      "file": "sources/hra-intestine/small-intestine-female.md",
+      "bytes": 2134,
+      "sha256": "6157248d06d6a344d112cb36839aa0b0519d922033381140c3ec6c0e72c71b12"
+    },
+    {
+      "file": "sources/hra-intestine/small-intestine-male.md",
+      "bytes": 2125,
+      "sha256": "7062ec82459ebb5d74c3c52e4f38aafe54c94749b3626efc2e94e513e9900bcc"
+    },
+    {
+      "file": "sources/hra-intestine/source-hierarchy.json",
+      "bytes": 9299,
+      "sha256": "4b883e1b706779e091366112346b6c5bc9df745e683e1e0f8dde93211ca9ceda"
+    },
+    {
+      "file": "sources/hra-intestine/source-primitives.json",
+      "bytes": 19282,
+      "sha256": "361c9159ab90a6f6471a9c5dd4e90697df178cf4208e6210539456979646b082"
+    },
+    {
+      "file": "sources/hra-intestine/VH_F_Small_Intestine.glb",
+      "bytes": 856388,
+      "sha256": "34cc2d8aa0c782080cadc2e8474a727dce50f829bec3a4857202eba97e110efb"
+    },
+    {
+      "file": "sources/hra-intestine/VH_M_Small_Intestine.glb",
+      "bytes": 618560,
+      "sha256": "e9d05a22c0132d375f8c242ad491ea68365681904cb391e648187de5247b4570"
     },
     {
       "file": "sources/hra-knee/ASCT-B_VH_Knee.csv",

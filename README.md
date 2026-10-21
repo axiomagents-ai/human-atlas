@@ -1,8 +1,10 @@
-# Human Atlas — private research prototype 0.17.0
+# Human Atlas — private research prototype 0.18.0
 
 The first implementation of the 20 October 2026 production roadmap. The user's goal is a university-quality visual atlas, from whole body to molecular structures. This version starts the source audit and engineering foundation. It is **not a medically approved atlas or a completed Phase 1**.
 
 ## Included
+
+- Separate small-intestine references with 9 female / 10 male preserved source surfaces, qualified superior-duodenum and papilla identities, an original 12-target mucosal concept map and five-step study. See `docs/phase-5-intestine.md`.
 
 - Separate pancreas references with five preserved source regions each, plus an original 12-target exocrine/endocrine relationship map and five-step guided lesson. Open source patches and the male-head topology issue remain explicit. See `docs/phase-5-pancreas.md`.
 
@@ -15,7 +17,7 @@ The first implementation of the 20 October 2026 production roadmap. The user's g
 - A separate female/male urinary organ study with 87/79 source selections, kidney-layer/collecting views and full source extents. Bladder-label conflicts and papilla file-organisation differences remain explicit.
 - A kidney → nephron → filtration-interface pathway with 16 selectable schematic targets and two unchanged original human microscopy figures. MCD/control specimens, staining, scale and representation changes remain explicit.
 - Original human 20S proteasome (5LE5) and adenovirus D37 knob/glycan (3N0I) experiments, with 32 exact chain targets, source constructs, missing residues and assembly limits. The infection topic stays separate from healthy anatomy.
-- Eight guided study routes (39 steps), 28 source-linked draft self-checks and local progress. A review/correction page exports local, explicitly unsubmitted packets for 1038 known contexts; no ticket service or AI backend is invented.
+- Nine guided study routes (44 steps), 32 source-linked draft self-checks and local progress. A review/correction page exports local, explicitly unsubmitted packets for 1073 known contexts; no ticket service or AI backend is invented.
 
 - A shoulder/pectoral-girdle joint study with 25 source selections across glenohumeral, acromioclavicular and sternoclavicular joints. Compare cartilage, labrum, discs, continuous capsules and selected ligaments; reveal the socket or discs without moving anatomy. Nine named annotation overlays are withheld.
 
@@ -37,6 +39,8 @@ The first implementation of the 20 October 2026 production roadmap. The user's g
 - A lazy-loaded Mol* Viewer for original PDB 6CMO coordinates. The engineered, mixed-species construct, Gi versus transducin distinction, missing retinal ligand and unmodelled residues are stated.
 
 ## Architecture
+
+`intestine.html` loads one separate 1.07 MB female or 0.82 MB male reference. All 39,223 positions/normals and 77,276 triangles are preserved, with 23 earlier GLBs unchanged. No supplied centerline/marker meshes, microscopic geometry or measured motility are claimed. Actual WebGL, devices and expert acceptance remain open.
 
 `liver.html` loads a separate 2.30 MB female or 1.50 MB male source. All 79,380 positions/normals and 153,672 triangles are preserved, with 19 earlier GLBs unchanged. Sixteen segment identities stay qualified; no Couinaud numbers, closed volumes, ducts or vessel geometry are invented. See `docs/phase-5-liver.md`. Chrome DOM/SVG/fallback inspection is scoped; actual WebGL and device acceptance remain open.
 

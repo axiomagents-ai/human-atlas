@@ -1,5 +1,5 @@
 {
-  "version": "0.17.0",
+  "version": "0.18.0",
   "modules": [
     {
       "id": "body",
@@ -5989,6 +5989,199 @@
       ]
     },
     {
+      "id": "intestine",
+      "title": "Small intestine, lining & absorption",
+      "href": "intestine.html",
+      "targets": [
+        {
+          "id": "si-female-2",
+          "name": "Superior part of duodenum · qualified source",
+          "href": "intestine.html#stage=anatomy&reference=female&structure=si-female-2",
+          "reference": "female"
+        },
+        {
+          "id": "si-female-3",
+          "name": "Duodenal ampulla",
+          "href": "intestine.html#stage=anatomy&reference=female&structure=si-female-3",
+          "reference": "female"
+        },
+        {
+          "id": "si-female-4",
+          "name": "Descending part of duodenum",
+          "href": "intestine.html#stage=anatomy&reference=female&structure=si-female-4",
+          "reference": "female"
+        },
+        {
+          "id": "si-female-5",
+          "name": "Sphincter of hepatopancreatic ampulla",
+          "href": "intestine.html#stage=anatomy&reference=female&structure=si-female-5",
+          "reference": "female"
+        },
+        {
+          "id": "si-female-6",
+          "name": "Ascending part of duodenum",
+          "href": "intestine.html#stage=anatomy&reference=female&structure=si-female-6",
+          "reference": "female"
+        },
+        {
+          "id": "si-female-7",
+          "name": "Horizontal part of duodenum",
+          "href": "intestine.html#stage=anatomy&reference=female&structure=si-female-7",
+          "reference": "female"
+        },
+        {
+          "id": "si-female-8",
+          "name": "Jejunum",
+          "href": "intestine.html#stage=anatomy&reference=female&structure=si-female-8",
+          "reference": "female"
+        },
+        {
+          "id": "si-female-9",
+          "name": "Ileum",
+          "href": "intestine.html#stage=anatomy&reference=female&structure=si-female-9",
+          "reference": "female"
+        },
+        {
+          "id": "si-female-10",
+          "name": "Distal part of ileum",
+          "href": "intestine.html#stage=anatomy&reference=female&structure=si-female-10",
+          "reference": "female"
+        },
+        {
+          "id": "si-male-1",
+          "name": "Ileum",
+          "href": "intestine.html#stage=anatomy&reference=male&structure=si-male-1",
+          "reference": "male"
+        },
+        {
+          "id": "si-male-2",
+          "name": "Distal part of ileum",
+          "href": "intestine.html#stage=anatomy&reference=male&structure=si-male-2",
+          "reference": "male"
+        },
+        {
+          "id": "si-male-3",
+          "name": "Jejunum",
+          "href": "intestine.html#stage=anatomy&reference=male&structure=si-male-3",
+          "reference": "male"
+        },
+        {
+          "id": "si-male-5",
+          "name": "Ascending part of duodenum",
+          "href": "intestine.html#stage=anatomy&reference=male&structure=si-male-5",
+          "reference": "male"
+        },
+        {
+          "id": "si-male-6",
+          "name": "Descending part of duodenum",
+          "href": "intestine.html#stage=anatomy&reference=male&structure=si-male-6",
+          "reference": "male"
+        },
+        {
+          "id": "si-male-7",
+          "name": "Horizontal part of duodenum",
+          "href": "intestine.html#stage=anatomy&reference=male&structure=si-male-7",
+          "reference": "male"
+        },
+        {
+          "id": "si-male-8",
+          "name": "Superior part of duodenum · qualified source",
+          "href": "intestine.html#stage=anatomy&reference=male&structure=si-male-8",
+          "reference": "male"
+        },
+        {
+          "id": "si-male-9",
+          "name": "Duodenal ampulla",
+          "href": "intestine.html#stage=anatomy&reference=male&structure=si-male-9",
+          "reference": "male"
+        },
+        {
+          "id": "si-male-10",
+          "name": "Sphincter of hepatopancreatic ampulla",
+          "href": "intestine.html#stage=anatomy&reference=male&structure=si-male-10",
+          "reference": "male"
+        },
+        {
+          "id": "si-male-11",
+          "name": "Duodenal papilla · qualified source",
+          "href": "intestine.html#stage=anatomy&reference=male&structure=si-male-11",
+          "reference": "male"
+        },
+        {
+          "id": "si-s-lumen",
+          "name": "Intestinal lumen",
+          "href": "intestine.html#stage=micro&part=si-s-lumen",
+          "reference": null
+        },
+        {
+          "id": "si-s-fold",
+          "name": "Circular fold",
+          "href": "intestine.html#stage=micro&part=si-s-fold",
+          "reference": null
+        },
+        {
+          "id": "si-s-villus",
+          "name": "Intestinal villus",
+          "href": "intestine.html#stage=micro&part=si-s-villus",
+          "reference": null
+        },
+        {
+          "id": "si-s-crypt",
+          "name": "Intestinal crypt",
+          "href": "intestine.html#stage=micro&part=si-s-crypt",
+          "reference": null
+        },
+        {
+          "id": "si-s-enterocyte",
+          "name": "Enterocyte",
+          "href": "intestine.html#stage=micro&part=si-s-enterocyte",
+          "reference": null
+        },
+        {
+          "id": "si-s-brush-border",
+          "name": "Microvillus brush border",
+          "href": "intestine.html#stage=micro&part=si-s-brush-border",
+          "reference": null
+        },
+        {
+          "id": "si-s-goblet",
+          "name": "Goblet cell",
+          "href": "intestine.html#stage=micro&part=si-s-goblet",
+          "reference": null
+        },
+        {
+          "id": "si-s-paneth",
+          "name": "Paneth cell",
+          "href": "intestine.html#stage=micro&part=si-s-paneth",
+          "reference": null
+        },
+        {
+          "id": "si-s-stem",
+          "name": "Crypt stem and progenitor context",
+          "href": "intestine.html#stage=micro&part=si-s-stem",
+          "reference": null
+        },
+        {
+          "id": "si-s-lamina",
+          "name": "Lamina propria",
+          "href": "intestine.html#stage=micro&part=si-s-lamina",
+          "reference": null
+        },
+        {
+          "id": "si-s-blood",
+          "name": "Blood capillary route",
+          "href": "intestine.html#stage=micro&part=si-s-blood",
+          "reference": null
+        },
+        {
+          "id": "si-s-lacteal",
+          "name": "Lacteal and lymph route",
+          "href": "intestine.html#stage=micro&part=si-s-lacteal",
+          "reference": null
+        }
+      ]
+    },
+    {
       "id": "proteasome",
       "title": "Human 20S proteasome",
       "href": "molecular.html#entry=proteasome",
@@ -6333,6 +6526,30 @@
           "id": "pancreas-source",
           "name": "What do the supplied pancreatic GLBs reconstruct?",
           "href": "learn.html#mode=practice&question=pancreas-source",
+          "reference": null
+        },
+        {
+          "id": "intestine-scale",
+          "name": "Which structure belongs to the surface of an enterocyte?",
+          "href": "learn.html#mode=practice&question=intestine-scale",
+          "reference": null
+        },
+        {
+          "id": "intestine-lymph",
+          "name": "Which example is paired with the lacteal route?",
+          "href": "learn.html#mode=practice&question=intestine-lymph",
+          "reference": null
+        },
+        {
+          "id": "intestine-crypt",
+          "name": "Where does the crypt extend in this concept view?",
+          "href": "learn.html#mode=practice&question=intestine-crypt",
+          "reference": null
+        },
+        {
+          "id": "intestine-source",
+          "name": "How is the superior-duodenum identity conflict handled?",
+          "href": "learn.html#mode=practice&question=intestine-source",
           "reference": null
         }
       ]

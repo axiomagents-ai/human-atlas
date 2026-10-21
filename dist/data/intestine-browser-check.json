@@ -1,0 +1,40 @@
+{
+  "release": "0.18.0",
+  "date": "2026-10-21",
+  "environment": "Supported Chrome managed local preview",
+  "browserTested": true,
+  "scope": "DOM, SVG, controls and WebGL fallback only",
+  "webglAvailable": false,
+  "browser3DTested": false,
+  "browserAcceptance": false,
+  "medicalApproval": false,
+  "deviceAccepted": false,
+  "checks": {
+    "regionalNavigationEntries": 16,
+    "sourceSelections": {
+      "female": 9,
+      "male": 10
+    },
+    "qualifiedSuperiorDuodenumSwitchClears": true,
+    "malePapillaSwitchClears": true,
+    "unambiguousJejunumTransfer": "si-female-8 to si-male-3",
+    "search": true,
+    "hideRestore": true,
+    "svgPointerTargets": 12,
+    "keyboardListEndArrowUp": true,
+    "svgEnterSelection": true,
+    "detailText": true,
+    "savedViewAfterReload": true,
+    "clipboardCanonicalURL": true,
+    "guidedIntestineSteps": 5,
+    "correctionContext": "intestine / si-s-brush-border",
+    "correctionSubmitted": false,
+    "villusCoreHitAreaOverlapFixed": true
+  },
+  "screenshot": "docs/qa/intestine-concept-browser.jpg",
+  "screenshotSHA256": "a591fc8ebc8752656cd35b7d76c586a830f870aea65e201440b099bca7295269",
+  "limitations": [
+    "THREE.WebGLRenderer could not create a context. No actual 3D browser rendering acceptance.",
+    "Safari, actual Mac/iPad, accessibility, learner and scientific acceptance remain open."
+  ]
+}

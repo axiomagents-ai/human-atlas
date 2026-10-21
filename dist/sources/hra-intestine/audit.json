@@ -1,0 +1,1992 @@
+{
+  "female": {
+    "file": "VH_F_Small_Intestine.glb",
+    "bytes": 856388,
+    "sha256": "34cc2d8aa0c782080cadc2e8474a727dce50f829bec3a4857202eba97e110efb",
+    "nodes": [
+      {
+        "children": [
+          1,
+          8,
+          9
+        ],
+        "name": "VH_F_small_intestine"
+      },
+      {
+        "children": [
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "name": "VH_F_duodenum"
+      },
+      {
+        "children": [
+          3
+        ],
+        "mesh": 0,
+        "name": "VH_F_duodenum_superior",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHFSmallIntestine",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "superior part of duodenum",
+          "ontologyid": "FMA:7206",
+          "representation_of": "http://purl.obolibrary.org/obo/FMA_14926",
+          "glb_file_of_single_organs": "VH_F_Small_Intestine&lf;"
+        }
+      },
+      {
+        "mesh": 1,
+        "name": "VH_F_duodenal_ampulla",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHFSmallIntestine",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "duodenal ampulla",
+          "ontologyid": "UBERON:0013644",
+          "representation_of": "http://purl.obolibrary.org/obo/UBERON_0013644",
+          "glb_file_of_single_organs": "VH_F_Small_Intestine&lf;"
+        }
+      },
+      {
+        "mesh": 2,
+        "name": "VH_F_duodenum_descending",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHFSmallIntestine",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "descending part of duodenum",
+          "ontologyid": "FMA:14928",
+          "representation_of": "http://purl.obolibrary.org/obo/FMA_14928",
+          "glb_file_of_single_organs": "VH_F_Small_Intestine&lf;"
+        }
+      },
+      {
+        "mesh": 3,
+        "name": "VH_F_sphincter_of_heptopancreatic_ampulla",
+        "extras": {
+          "currentUVSet": "DiffuseUV",
+          "anatomical_structure_of": "#VHFSmallIntestine",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "Sphincter of hepatopancreatic ampulla",
+          "ontologyid": "FMA:15077",
+          "representation_of": "http://purl.obolibrary.org/obo/FMA_15077",
+          "glb_file_of_single_organs": "VH_F_Small_Intestine&lf;"
+        }
+      },
+      {
+        "mesh": 4,
+        "name": "VH_F_duodenum_ascending",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHFSmallIntestine",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "ascending part of duodenum",
+          "ontologyid": "FMA:14930",
+          "representation_of": "http://purl.obolibrary.org/obo/FMA_14930",
+          "glb_file_of_single_organs": "VH_F_Small_Intestine&lf;"
+        }
+      },
+      {
+        "mesh": 5,
+        "name": "VH_F_duodenum_horizontal",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHFSmallIntestine",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "horizontal part of duodenum",
+          "ontologyid": "FMA:14929",
+          "representation_of": "http://purl.obolibrary.org/obo/FMA_14929",
+          "glb_file_of_single_organs": "VH_F_Small_Intestine&lf;"
+        }
+      },
+      {
+        "mesh": 6,
+        "name": "VH_F_jejenum",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHFSmallIntestine",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "jejunum",
+          "ontologyid": "UBERON:0002115",
+          "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002115",
+          "glb_file_of_single_organs": "VH_F_Small_Intestine&lf;"
+        }
+      },
+      {
+        "children": [
+          10
+        ],
+        "mesh": 7,
+        "name": "VH_F_ileum",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHFSmallIntestine",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "ileum",
+          "ontologyid": "UBERON:0002116",
+          "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002116",
+          "glb_file_of_single_organs": "VH_F_Small_Intestine&lf;"
+        }
+      },
+      {
+        "mesh": 8,
+        "name": "VH_F_ileum_terminal",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHFSmallIntestine",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "distal part of ileum",
+          "ontologyid": "FMA:14966",
+          "representation_of": "http://purl.obolibrary.org/obo/FMA_14966",
+          "glb_file_of_single_organs": "VH_F_Small_Intestine&lf;"
+        }
+      }
+    ],
+    "objects": 9,
+    "vertices": 22225,
+    "triangles": 43752,
+    "exactTriangleOverlaps": [],
+    "sourceDocument": {
+      "asset": {
+        "version": "2.0",
+        "generator": "babylon.js glTF exporter for Autodesk MAYA 2022.2 v20211115.1"
+      },
+      "scenes": [
+        {
+          "nodes": [
+            0
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              1.0,
+              0.57,
+              0.57,
+              1.0
+            ],
+            "metallicFactor": 0.0,
+            "roughnessFactor": 0.2581639
+          },
+          "name": "sm_intestine_mat"
+        }
+      ],
+      "bufferViews": [
+        {
+          "buffer": 0,
+          "byteLength": 262512,
+          "name": "bufferViewScalar"
+        },
+        {
+          "buffer": 0,
+          "byteOffset": 262512,
+          "byteLength": 533400,
+          "byteStride": 12,
+          "name": "bufferViewFloatVec3"
+        },
+        {
+          "buffer": 0,
+          "byteOffset": 795912,
+          "byteLength": 34320,
+          "byteStride": 16,
+          "name": "bufferViewFloatVec4"
+        },
+        {
+          "buffer": 0,
+          "byteOffset": 830232,
+          "byteLength": 17160,
+          "byteStride": 8,
+          "name": "bufferViewFloatVec2"
+        }
+      ]
+    },
+    "entries": [
+      {
+        "node": 2,
+        "mesh": 0,
+        "parent": 1,
+        "name": "VH_F_duodenum_superior",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHFSmallIntestine",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "superior part of duodenum",
+          "ontologyid": "FMA:7206",
+          "representation_of": "http://purl.obolibrary.org/obo/FMA_14926",
+          "glb_file_of_single_organs": "VH_F_Small_Intestine&lf;"
+        },
+        "primitive": {
+          "attributes": {
+            "POSITION": 1,
+            "NORMAL": 2
+          },
+          "indices": 0,
+          "material": 0
+        },
+        "vertices": 648,
+        "triangles": 1224,
+        "positionSHA256": "443de8a860566f9eed60c451458d4c88540921996d88589ceef8630a1f522798",
+        "normalSHA256": "9e72b6d3dcbe25e2b0e595c8b12273224cbd59a6be2181ac7f3aff3b8dacca12",
+        "u32IndexSHA256": "6d8aa555e63e7499d0cec96508af7a09505819af6d1321e75f6cf79ec0c9a3fa",
+        "sourceIndexBoundaryEdges": 72,
+        "sourceIndexMaximumEdgeIncidence": 2,
+        "repeatedIndexTriangles": 0,
+        "exactZeroAreaTriangles": 0,
+        "exactOrientedDuplicatePositionNormalTriangles": 0,
+        "sourceIndexNonManifoldEdges": 0,
+        "bounds": [
+          [
+            -0.04969744011759758,
+            0.2450709044933319,
+            -0.0691952183842659
+          ],
+          [
+            -0.011244631372392178,
+            0.2961168587207794,
+            -0.00022676089429296553
+          ]
+        ],
+        "accessors": {
+          "POSITION": {
+            "bufferView": 1,
+            "componentType": 5126,
+            "count": 648,
+            "max": [
+              -0.0112446314,
+              0.296116859,
+              -0.0002267609
+            ],
+            "min": [
+              -0.04969744,
+              0.2450709,
+              -0.06919522
+            ],
+            "type": "VEC3",
+            "name": "accessorPositions"
+          },
+          "NORMAL": {
+            "bufferView": 1,
+            "byteOffset": 7776,
+            "componentType": 5126,
+            "count": 648,
+            "type": "VEC3",
+            "name": "accessorNormals"
+          }
+        },
+        "indexAccessor": {
+          "bufferView": 0,
+          "componentType": 5123,
+          "count": 3672,
+          "type": "SCALAR",
+          "name": "accessorIndices"
+        }
+      },
+      {
+        "node": 3,
+        "mesh": 1,
+        "parent": 2,
+        "name": "VH_F_duodenal_ampulla",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHFSmallIntestine",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "duodenal ampulla",
+          "ontologyid": "UBERON:0013644",
+          "representation_of": "http://purl.obolibrary.org/obo/UBERON_0013644",
+          "glb_file_of_single_organs": "VH_F_Small_Intestine&lf;"
+        },
+        "primitive": {
+          "attributes": {
+            "POSITION": 4,
+            "NORMAL": 5
+          },
+          "indices": 3,
+          "material": 0
+        },
+        "vertices": 576,
+        "triangles": 1116,
+        "positionSHA256": "ced850712438eb8f297fae6964e0b753efc2f1fbafee68f2db42b601b75c6dcb",
+        "normalSHA256": "39bc19347c5d95488b83b88d335e60265303e39d71ef1d0ec9f1e666408ae222",
+        "u32IndexSHA256": "bdd1e07cea4ec93c9dd2d4d78ece56de134ab5a9030a44d0d69241b3a7c237c0",
+        "sourceIndexBoundaryEdges": 36,
+        "sourceIndexMaximumEdgeIncidence": 2,
+        "repeatedIndexTriangles": 0,
+        "exactZeroAreaTriangles": 0,
+        "exactOrientedDuplicatePositionNormalTriangles": 0,
+        "sourceIndexNonManifoldEdges": 0,
+        "bounds": [
+          [
+            -0.03970484808087349,
+            0.23337292671203613,
+            -0.023482434451580048
+          ],
+          [
+            -0.01093993242830038,
+            0.26252466440200806,
+            0.006455487571656704
+          ]
+        ],
+        "accessors": {
+          "POSITION": {
+            "bufferView": 1,
+            "byteOffset": 15552,
+            "componentType": 5126,
+            "count": 576,
+            "max": [
+              -0.0109399324,
+              0.262524664,
+              0.00645548757
+            ],
+            "min": [
+              -0.0397048481,
+              0.233372927,
+              -0.0234824345
+            ],
+            "type": "VEC3",
+            "name": "accessorPositions"
+          },
+          "NORMAL": {
+            "bufferView": 1,
+            "byteOffset": 22464,
+            "componentType": 5126,
+            "count": 576,
+            "type": "VEC3",
+            "name": "accessorNormals"
+          }
+        },
+        "indexAccessor": {
+          "bufferView": 0,
+          "byteOffset": 7344,
+          "componentType": 5123,
+          "count": 3348,
+          "type": "SCALAR",
+          "name": "accessorIndices"
+        }
+      },
+      {
+        "node": 4,
+        "mesh": 2,
+        "parent": 1,
+        "name": "VH_F_duodenum_descending",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHFSmallIntestine",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "descending part of duodenum",
+          "ontologyid": "FMA:14928",
+          "representation_of": "http://purl.obolibrary.org/obo/FMA_14928",
+          "glb_file_of_single_organs": "VH_F_Small_Intestine&lf;"
+        },
+        "primitive": {
+          "attributes": {
+            "POSITION": 7,
+            "NORMAL": 8
+          },
+          "indices": 6,
+          "material": 0
+        },
+        "vertices": 504,
+        "triangles": 936,
+        "positionSHA256": "e3716e922dbe591f09faa94aa7eb05be515c4b667117362a7c66dc2b2a636eb8",
+        "normalSHA256": "aad71d56854dc8e2d35c359e52060df2a61eb247c52c314b015759d87a979b66",
+        "u32IndexSHA256": "7a2b984c277bf18870ce2244fd1dc7df88f5d50b2f1b50bf48b9129f9c9eae77",
+        "sourceIndexBoundaryEdges": 72,
+        "sourceIndexMaximumEdgeIncidence": 2,
+        "repeatedIndexTriangles": 0,
+        "exactZeroAreaTriangles": 0,
+        "exactOrientedDuplicatePositionNormalTriangles": 0,
+        "sourceIndexNonManifoldEdges": 0,
+        "bounds": [
+          [
+            -0.06652910262346268,
+            0.2327936291694641,
+            -0.07816566526889801
+          ],
+          [
+            -0.0313403382897377,
+            0.29284408688545227,
+            -0.05146569758653641
+          ]
+        ],
+        "accessors": {
+          "POSITION": {
+            "bufferView": 1,
+            "byteOffset": 29376,
+            "componentType": 5126,
+            "count": 504,
+            "max": [
+              -0.03134034,
+              0.2928441,
+              -0.0514656976
+            ],
+            "min": [
+              -0.0665291,
+              0.232793629,
+              -0.0781656653
+            ],
+            "type": "VEC3",
+            "name": "accessorPositions"
+          },
+          "NORMAL": {
+            "bufferView": 1,
+            "byteOffset": 35424,
+            "componentType": 5126,
+            "count": 504,
+            "type": "VEC3",
+            "name": "accessorNormals"
+          }
+        },
+        "indexAccessor": {
+          "bufferView": 0,
+          "byteOffset": 14040,
+          "componentType": 5123,
+          "count": 2808,
+          "type": "SCALAR",
+          "name": "accessorIndices"
+        }
+      },
+      {
+        "node": 5,
+        "mesh": 3,
+        "parent": 1,
+        "name": "VH_F_sphincter_of_heptopancreatic_ampulla",
+        "extras": {
+          "currentUVSet": "DiffuseUV",
+          "anatomical_structure_of": "#VHFSmallIntestine",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "Sphincter of hepatopancreatic ampulla",
+          "ontologyid": "FMA:15077",
+          "representation_of": "http://purl.obolibrary.org/obo/FMA_15077",
+          "glb_file_of_single_organs": "VH_F_Small_Intestine&lf;"
+        },
+        "primitive": {
+          "attributes": {
+            "POSITION": 10,
+            "TANGENT": 11,
+            "NORMAL": 12,
+            "TEXCOORD_0": 13
+          },
+          "indices": 9,
+          "material": 0
+        },
+        "vertices": 2145,
+        "triangles": 4096,
+        "positionSHA256": "91e28676f69dd12b43f0ef23bd8220ba61ddaaecc20537de5ac8f84ae8e58d82",
+        "normalSHA256": "065005afc9d91e92f6b459d47317245cb735ff3d94d92bc0ff2760af5233189c",
+        "u32IndexSHA256": "ae4f1fa1333596b67b0d07024579f51890f506088a74d2b2d51643881f2ca8cc",
+        "sourceIndexBoundaryEdges": 192,
+        "sourceIndexMaximumEdgeIncidence": 2,
+        "repeatedIndexTriangles": 0,
+        "exactZeroAreaTriangles": 0,
+        "exactOrientedDuplicatePositionNormalTriangles": 0,
+        "sourceIndexNonManifoldEdges": 0,
+        "bounds": [
+          [
+            -0.04710467532277107,
+            0.2449089139699936,
+            -0.06469082087278366
+          ],
+          [
+            -0.04212590679526329,
+            0.2500806748867035,
+            -0.059655673801898956
+          ]
+        ],
+        "accessors": {
+          "POSITION": {
+            "bufferView": 1,
+            "byteOffset": 41472,
+            "componentType": 5126,
+            "count": 2145,
+            "max": [
+              -0.0421259068,
+              0.250080675,
+              -0.0596556738
+            ],
+            "min": [
+              -0.0471046753,
+              0.244908914,
+              -0.06469082
+            ],
+            "type": "VEC3",
+            "name": "accessorPositions"
+          },
+          "TANGENT": {
+            "bufferView": 2,
+            "componentType": 5126,
+            "count": 2145,
+            "type": "VEC4",
+            "name": "accessorTangents"
+          },
+          "NORMAL": {
+            "bufferView": 1,
+            "byteOffset": 67212,
+            "componentType": 5126,
+            "count": 2145,
+            "type": "VEC3",
+            "name": "accessorNormals"
+          },
+          "TEXCOORD_0": {
+            "bufferView": 3,
+            "componentType": 5126,
+            "count": 2145,
+            "type": "VEC2",
+            "name": "accessorUVs"
+          }
+        },
+        "indexAccessor": {
+          "bufferView": 0,
+          "byteOffset": 19656,
+          "componentType": 5123,
+          "count": 12288,
+          "type": "SCALAR",
+          "name": "accessorIndices"
+        }
+      },
+      {
+        "node": 6,
+        "mesh": 4,
+        "parent": 1,
+        "name": "VH_F_duodenum_ascending",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHFSmallIntestine",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "ascending part of duodenum",
+          "ontologyid": "FMA:14930",
+          "representation_of": "http://purl.obolibrary.org/obo/FMA_14930",
+          "glb_file_of_single_organs": "VH_F_Small_Intestine&lf;"
+        },
+        "primitive": {
+          "attributes": {
+            "POSITION": 15,
+            "NORMAL": 16
+          },
+          "indices": 14,
+          "material": 0
+        },
+        "vertices": 288,
+        "triangles": 504,
+        "positionSHA256": "62abcdc43661e46b63f83a6bd67279e5bc8b0190c37ec3dc8b18cfca18c64f4f",
+        "normalSHA256": "093e53d60919e9c42f91e2ac88740483c2c03b8e64251e4355a644e88ae96716",
+        "u32IndexSHA256": "71895c62849fdc1a613ccd5febcc99b2b17a827cd895b0db2256fe45f5ecb24f",
+        "sourceIndexBoundaryEdges": 72,
+        "sourceIndexMaximumEdgeIncidence": 2,
+        "repeatedIndexTriangles": 0,
+        "exactZeroAreaTriangles": 0,
+        "exactOrientedDuplicatePositionNormalTriangles": 0,
+        "sourceIndexNonManifoldEdges": 0,
+        "bounds": [
+          [
+            -0.005242888815701008,
+            0.23057903349399567,
+            -0.06619530916213989
+          ],
+          [
+            0.02155720628798008,
+            0.25613832473754883,
+            -0.024763358756899834
+          ]
+        ],
+        "accessors": {
+          "POSITION": {
+            "bufferView": 1,
+            "byteOffset": 92952,
+            "componentType": 5126,
+            "count": 288,
+            "max": [
+              0.0215572063,
+              0.256138325,
+              -0.0247633588
+            ],
+            "min": [
+              -0.005242889,
+              0.230579033,
+              -0.06619531
+            ],
+            "type": "VEC3",
+            "name": "accessorPositions"
+          },
+          "NORMAL": {
+            "bufferView": 1,
+            "byteOffset": 96408,
+            "componentType": 5126,
+            "count": 288,
+            "type": "VEC3",
+            "name": "accessorNormals"
+          }
+        },
+        "indexAccessor": {
+          "bufferView": 0,
+          "byteOffset": 44232,
+          "componentType": 5123,
+          "count": 1512,
+          "type": "SCALAR",
+          "name": "accessorIndices"
+        }
+      },
+      {
+        "node": 7,
+        "mesh": 5,
+        "parent": 1,
+        "name": "VH_F_duodenum_horizontal",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHFSmallIntestine",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "horizontal part of duodenum",
+          "ontologyid": "FMA:14929",
+          "representation_of": "http://purl.obolibrary.org/obo/FMA_14929",
+          "glb_file_of_single_organs": "VH_F_Small_Intestine&lf;"
+        },
+        "primitive": {
+          "attributes": {
+            "POSITION": 18,
+            "NORMAL": 19
+          },
+          "indices": 17,
+          "material": 0
+        },
+        "vertices": 576,
+        "triangles": 1080,
+        "positionSHA256": "ce1ec6eb3efd91fba0fc971e4613aca2bb6fae829506eb1fd8b5243b38bcf462",
+        "normalSHA256": "5dd0d84ab5af7cb5a05a0b45b9fb134ee7657901dcbd83e2904ffd03a7c34d66",
+        "u32IndexSHA256": "545b9b0928f8aed748584fe792674fe5017e2ff4817ee98066b5ad01d3d41e21",
+        "sourceIndexBoundaryEdges": 72,
+        "sourceIndexMaximumEdgeIncidence": 2,
+        "repeatedIndexTriangles": 0,
+        "exactZeroAreaTriangles": 0,
+        "exactOrientedDuplicatePositionNormalTriangles": 0,
+        "sourceIndexNonManifoldEdges": 0,
+        "bounds": [
+          [
+            -0.05628524348139763,
+            0.21866874396800995,
+            -0.07272207736968994
+          ],
+          [
+            0.008575943298637867,
+            0.24616003036499023,
+            -0.045003850013017654
+          ]
+        ],
+        "accessors": {
+          "POSITION": {
+            "bufferView": 1,
+            "byteOffset": 99864,
+            "componentType": 5126,
+            "count": 576,
+            "max": [
+              0.008575943,
+              0.24616003,
+              -0.04500385
+            ],
+            "min": [
+              -0.0562852435,
+              0.218668744,
+              -0.07272208
+            ],
+            "type": "VEC3",
+            "name": "accessorPositions"
+          },
+          "NORMAL": {
+            "bufferView": 1,
+            "byteOffset": 106776,
+            "componentType": 5126,
+            "count": 576,
+            "type": "VEC3",
+            "name": "accessorNormals"
+          }
+        },
+        "indexAccessor": {
+          "bufferView": 0,
+          "byteOffset": 47256,
+          "componentType": 5123,
+          "count": 3240,
+          "type": "SCALAR",
+          "name": "accessorIndices"
+        }
+      },
+      {
+        "node": 8,
+        "mesh": 6,
+        "parent": 0,
+        "name": "VH_F_jejenum",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHFSmallIntestine",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "jejunum",
+          "ontologyid": "UBERON:0002115",
+          "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002115",
+          "glb_file_of_single_organs": "VH_F_Small_Intestine&lf;"
+        },
+        "primitive": {
+          "attributes": {
+            "POSITION": 21,
+            "NORMAL": 22
+          },
+          "indices": 20,
+          "material": 0
+        },
+        "vertices": 5726,
+        "triangles": 11380,
+        "positionSHA256": "7990adc5ea6b33b0a242af528f576d4d1c6d7bcafae76d99356dadc149113e1a",
+        "normalSHA256": "ab716b0dff34a8b62b1f7a7c7967015d1c3ec690d3a21dc2f11a42e84103bd31",
+        "u32IndexSHA256": "c872f9bcfe68f71d19486ee94debbea3240eef6cf0046ed19987058df82f00a9",
+        "sourceIndexBoundaryEdges": 72,
+        "sourceIndexMaximumEdgeIncidence": 2,
+        "repeatedIndexTriangles": 0,
+        "exactZeroAreaTriangles": 0,
+        "exactOrientedDuplicatePositionNormalTriangles": 0,
+        "sourceIndexNonManifoldEdges": 0,
+        "bounds": [
+          [
+            -0.06212623044848442,
+            0.11441478133201599,
+            -0.07333412766456604
+          ],
+          [
+            0.0744376927614212,
+            0.25182873010635376,
+            -0.008929028175771236
+          ]
+        ],
+        "accessors": {
+          "POSITION": {
+            "bufferView": 1,
+            "byteOffset": 113688,
+            "componentType": 5126,
+            "count": 5726,
+            "max": [
+              0.07443769,
+              0.25182873,
+              -0.008929028
+            ],
+            "min": [
+              -0.06212623,
+              0.114414781,
+              -0.07333413
+            ],
+            "type": "VEC3",
+            "name": "accessorPositions"
+          },
+          "NORMAL": {
+            "bufferView": 1,
+            "byteOffset": 182400,
+            "componentType": 5126,
+            "count": 5726,
+            "type": "VEC3",
+            "name": "accessorNormals"
+          }
+        },
+        "indexAccessor": {
+          "bufferView": 0,
+          "byteOffset": 53736,
+          "componentType": 5123,
+          "count": 34140,
+          "type": "SCALAR",
+          "name": "accessorIndices"
+        }
+      },
+      {
+        "node": 9,
+        "mesh": 7,
+        "parent": 0,
+        "name": "VH_F_ileum",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHFSmallIntestine",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "ileum",
+          "ontologyid": "UBERON:0002116",
+          "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002116",
+          "glb_file_of_single_organs": "VH_F_Small_Intestine&lf;"
+        },
+        "primitive": {
+          "attributes": {
+            "POSITION": 24,
+            "NORMAL": 25
+          },
+          "indices": 23,
+          "material": 0
+        },
+        "vertices": 10578,
+        "triangles": 21084,
+        "positionSHA256": "114d9c5310d864ceefa430f52bc34ac77b148fc518f052489f772a2bc797856d",
+        "normalSHA256": "9e9257126da1b1b714fe4b9014f16d0129e2de547dcffa33d5cc66ccea2a0057",
+        "u32IndexSHA256": "7e7a114735c68b1be4dc117e741d61108f5662ee90bff7adfd4f24d1fa2f8823",
+        "sourceIndexBoundaryEdges": 72,
+        "sourceIndexMaximumEdgeIncidence": 2,
+        "repeatedIndexTriangles": 0,
+        "exactZeroAreaTriangles": 0,
+        "exactOrientedDuplicatePositionNormalTriangles": 0,
+        "sourceIndexNonManifoldEdges": 0,
+        "bounds": [
+          [
+            -0.08713378012180328,
+            0.07888415455818176,
+            -0.07697034627199173
+          ],
+          [
+            0.07300128042697906,
+            0.21305841207504272,
+            0.02182808890938759
+          ]
+        ],
+        "accessors": {
+          "POSITION": {
+            "bufferView": 1,
+            "byteOffset": 251112,
+            "componentType": 5126,
+            "count": 10578,
+            "max": [
+              0.07300128,
+              0.213058412,
+              0.0218280889
+            ],
+            "min": [
+              -0.08713378,
+              0.0788841546,
+              -0.0769703463
+            ],
+            "type": "VEC3",
+            "name": "accessorPositions"
+          },
+          "NORMAL": {
+            "bufferView": 1,
+            "byteOffset": 378048,
+            "componentType": 5126,
+            "count": 10578,
+            "type": "VEC3",
+            "name": "accessorNormals"
+          }
+        },
+        "indexAccessor": {
+          "bufferView": 0,
+          "byteOffset": 122016,
+          "componentType": 5123,
+          "count": 63252,
+          "type": "SCALAR",
+          "name": "accessorIndices"
+        }
+      },
+      {
+        "node": 10,
+        "mesh": 8,
+        "parent": 9,
+        "name": "VH_F_ileum_terminal",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHFSmallIntestine",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "distal part of ileum",
+          "ontologyid": "FMA:14966",
+          "representation_of": "http://purl.obolibrary.org/obo/FMA_14966",
+          "glb_file_of_single_organs": "VH_F_Small_Intestine&lf;"
+        },
+        "primitive": {
+          "attributes": {
+            "POSITION": 27,
+            "NORMAL": 28
+          },
+          "indices": 26,
+          "material": 0
+        },
+        "vertices": 1184,
+        "triangles": 2332,
+        "positionSHA256": "a16a7f29d4f01c8ae33d774cbb3005f152444a9f6933d55cdb853a2ef506ec2b",
+        "normalSHA256": "a87693373091b3c8d92632476d0e663b02c2d43e4b9d5791395c1e1c80136826",
+        "u32IndexSHA256": "aa6fc2a86ce2e6d7abdf766ba1a7f25354e4100bffc8654910be3c2e907f3031",
+        "sourceIndexBoundaryEdges": 36,
+        "sourceIndexMaximumEdgeIncidence": 2,
+        "repeatedIndexTriangles": 0,
+        "exactZeroAreaTriangles": 0,
+        "exactOrientedDuplicatePositionNormalTriangles": 0,
+        "sourceIndexNonManifoldEdges": 0,
+        "bounds": [
+          [
+            -0.07948146760463715,
+            0.09167812764644623,
+            -0.04221899434924126
+          ],
+          [
+            -0.007495788857340813,
+            0.15927056968212128,
+            -0.026971207931637764
+          ]
+        ],
+        "accessors": {
+          "POSITION": {
+            "bufferView": 1,
+            "byteOffset": 504984,
+            "componentType": 5126,
+            "count": 1184,
+            "max": [
+              -0.007495789,
+              0.15927057,
+              -0.0269712079
+            ],
+            "min": [
+              -0.07948147,
+              0.09167813,
+              -0.0422189943
+            ],
+            "type": "VEC3",
+            "name": "accessorPositions"
+          },
+          "NORMAL": {
+            "bufferView": 1,
+            "byteOffset": 519192,
+            "componentType": 5126,
+            "count": 1184,
+            "type": "VEC3",
+            "name": "accessorNormals"
+          }
+        },
+        "indexAccessor": {
+          "bufferView": 0,
+          "byteOffset": 248520,
+          "componentType": 5123,
+          "count": 6996,
+          "type": "SCALAR",
+          "name": "accessorIndices"
+        }
+      }
+    ]
+  },
+  "male": {
+    "file": "VH_M_Small_Intestine.glb",
+    "bytes": 618560,
+    "sha256": "e9d05a22c0132d375f8c242ad491ea68365681904cb391e648187de5247b4570",
+    "nodes": [
+      {
+        "children": [
+          1,
+          3,
+          4
+        ],
+        "name": "VH_M_small_intestine"
+      },
+      {
+        "children": [
+          2
+        ],
+        "mesh": 0,
+        "name": "VH_M_ileum",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHMSmallIntestine",
+          "source_spatial_entity": "#VHMaleOrgans",
+          "label": "ileum",
+          "ontologyid": "UBERON:0002116",
+          "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002116",
+          "glb_file_of_single_organs": "VH_M_Small_Intestine&lf;"
+        }
+      },
+      {
+        "mesh": 1,
+        "name": "VH_M_ileum_terminal",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHMSmallIntestine",
+          "source_spatial_entity": "#VHMaleOrgans",
+          "label": "distal part of ileum",
+          "ontologyid": "FMA:14966",
+          "representation_of": "http://purl.obolibrary.org/obo/FMA_14966",
+          "glb_file_of_single_organs": "VH_M_Small_Intestine&lf;"
+        }
+      },
+      {
+        "mesh": 2,
+        "name": "VH_M_jejunum",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHMSmallIntestine",
+          "source_spatial_entity": "#VHMaleOrgans",
+          "label": "jejunum",
+          "ontologyid": "UBERON:0002115",
+          "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002115",
+          "glb_file_of_single_organs": "VH_M_Small_Intestine&lf;"
+        }
+      },
+      {
+        "children": [
+          5,
+          6,
+          7,
+          8,
+          10,
+          11
+        ],
+        "name": "VH_M_duodenum"
+      },
+      {
+        "mesh": 3,
+        "name": "VH_M_duodenum_ascending",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHMSmallIntestine",
+          "source_spatial_entity": "#VHMaleOrgans",
+          "label": "ascending part of duodenum",
+          "ontologyid": "FMA:14930",
+          "representation_of": "http://purl.obolibrary.org/obo/FMA_14930",
+          "glb_file_of_single_organs": "VH_M_Small_Intestine&lf;"
+        }
+      },
+      {
+        "mesh": 4,
+        "name": "VH_M_duodenum_descending",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHMSmallIntestine",
+          "source_spatial_entity": "#VHMaleOrgans",
+          "label": "descending part of duodenum",
+          "ontologyid": "FMA:14928",
+          "representation_of": "http://purl.obolibrary.org/obo/FMA_14928",
+          "glb_file_of_single_organs": "VH_M_Small_Intestine&lf;"
+        }
+      },
+      {
+        "mesh": 5,
+        "name": "VH_M_duodenum_horizonal",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHMSmallIntestine",
+          "source_spatial_entity": "#VHMaleOrgans",
+          "label": "horizontal part of duodenum",
+          "ontologyid": "FMA:14929",
+          "representation_of": "http://purl.obolibrary.org/obo/FMA_14929",
+          "glb_file_of_single_organs": "VH_M_Small_Intestine&lf;"
+        }
+      },
+      {
+        "children": [
+          9
+        ],
+        "mesh": 6,
+        "name": "VH_M_duodenum_superior",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHMSmallIntestine",
+          "source_spatial_entity": "#VHMaleOrgans",
+          "label": "superior part of duodenum",
+          "ontologyid": "FMA:7206",
+          "representation_of": "http://purl.obolibrary.org/obo/FMA_14926",
+          "glb_file_of_single_organs": "VH_M_Small_Intestine&lf;"
+        }
+      },
+      {
+        "mesh": 7,
+        "name": "VH_M_duodenal_ampulla",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHMSmallIntestine",
+          "source_spatial_entity": "#VHMaleOrgans",
+          "label": "duodenal ampulla",
+          "ontologyid": "UBERON:0013644",
+          "representation_of": "http://purl.obolibrary.org/obo/UBERON_0013644",
+          "glb_file_of_single_organs": "VH_M_Small_Intestine&lf;"
+        }
+      },
+      {
+        "mesh": 8,
+        "name": "VH_M_sphincter_of_hepatopancreatic_ampulla",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHMSmallIntestine",
+          "source_spatial_entity": "#VHMaleOrgans",
+          "label": "Sphincter of hepatopancreatic ampulla",
+          "ontologyid": "FMA:15077",
+          "representation_of": "http://purl.obolibrary.org/obo/FMA_15077",
+          "glb_file_of_single_organs": "VH_M_Small_Intestine&lf;"
+        }
+      },
+      {
+        "mesh": 9,
+        "name": "VH_M_papilla_of_santorini",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHMSmallIntestine",
+          "source_spatial_entity": "#VHMaleOrgans",
+          "label": "duodenal papilla",
+          "ontologyid": "UBERON:0004914",
+          "representation_of": "http://purl.obolibrary.org/obo/UBERON_0004914",
+          "glb_file_of_single_organs": "VH_M_Small_Intestine&lf;"
+        }
+      }
+    ],
+    "objects": 10,
+    "vertices": 16998,
+    "triangles": 33524,
+    "exactTriangleOverlaps": [],
+    "sourceDocument": {
+      "asset": {
+        "version": "2.0",
+        "generator": "babylon.js glTF exporter for Autodesk MAYA 2022.2 v20211115.1"
+      },
+      "scenes": [
+        {
+          "nodes": [
+            0
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              1.0,
+              0.5696,
+              0.5696,
+              1.0
+            ],
+            "metallicFactor": 0.0,
+            "roughnessFactor": 0.2581639
+          },
+          "name": "sm_intestine"
+        }
+      ],
+      "bufferViews": [
+        {
+          "buffer": 0,
+          "byteLength": 201148,
+          "name": "bufferViewScalar"
+        },
+        {
+          "buffer": 0,
+          "byteOffset": 201148,
+          "byteLength": 407952,
+          "byteStride": 12,
+          "name": "bufferViewFloatVec3"
+        }
+      ]
+    },
+    "entries": [
+      {
+        "node": 1,
+        "mesh": 0,
+        "parent": 0,
+        "name": "VH_M_ileum",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHMSmallIntestine",
+          "source_spatial_entity": "#VHMaleOrgans",
+          "label": "ileum",
+          "ontologyid": "UBERON:0002116",
+          "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002116",
+          "glb_file_of_single_organs": "VH_M_Small_Intestine&lf;"
+        },
+        "primitive": {
+          "attributes": {
+            "POSITION": 1,
+            "NORMAL": 2
+          },
+          "indices": 0,
+          "material": 0
+        },
+        "vertices": 3651,
+        "triangles": 7272,
+        "positionSHA256": "98a9f7d765477ac46e462a906c09fb23f49be74f18ba9ccdb363e2ced36df098",
+        "normalSHA256": "3b629fc4d5353b05c82e7ded1be639c65460cd36831f25c60227cb921acadab8",
+        "u32IndexSHA256": "5dc49456ab6b218dc397d29974a8d542c88ceb78a625a03af8de048d799eae01",
+        "sourceIndexBoundaryEdges": 34,
+        "sourceIndexMaximumEdgeIncidence": 2,
+        "repeatedIndexTriangles": 0,
+        "exactZeroAreaTriangles": 0,
+        "exactOrientedDuplicatePositionNormalTriangles": 0,
+        "sourceIndexNonManifoldEdges": 0,
+        "bounds": [
+          [
+            -0.06174842640757561,
+            0.09983012825250626,
+            0.017616987228393555
+          ],
+          [
+            0.08484277874231339,
+            0.23576140403747559,
+            0.12413256615400314
+          ]
+        ],
+        "accessors": {
+          "POSITION": {
+            "bufferView": 1,
+            "componentType": 5126,
+            "count": 3651,
+            "max": [
+              0.08484278,
+              0.2357614,
+              0.124132566
+            ],
+            "min": [
+              -0.0617484264,
+              0.09983013,
+              0.0176169872
+            ],
+            "type": "VEC3",
+            "name": "accessorPositions"
+          },
+          "NORMAL": {
+            "bufferView": 1,
+            "byteOffset": 43812,
+            "componentType": 5126,
+            "count": 3651,
+            "type": "VEC3",
+            "name": "accessorNormals"
+          }
+        },
+        "indexAccessor": {
+          "bufferView": 0,
+          "componentType": 5123,
+          "count": 21816,
+          "type": "SCALAR",
+          "name": "accessorIndices"
+        }
+      },
+      {
+        "node": 2,
+        "mesh": 1,
+        "parent": 1,
+        "name": "VH_M_ileum_terminal",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHMSmallIntestine",
+          "source_spatial_entity": "#VHMaleOrgans",
+          "label": "distal part of ileum",
+          "ontologyid": "FMA:14966",
+          "representation_of": "http://purl.obolibrary.org/obo/FMA_14966",
+          "glb_file_of_single_organs": "VH_M_Small_Intestine&lf;"
+        },
+        "primitive": {
+          "attributes": {
+            "POSITION": 4,
+            "NORMAL": 5
+          },
+          "indices": 3,
+          "material": 0
+        },
+        "vertices": 947,
+        "triangles": 1861,
+        "positionSHA256": "8de12d07a32dc6e9726872291652a6854c379d62728b84e12af1874262c63370",
+        "normalSHA256": "436b86bf40c6a358d398072ea235fa8699ac2a897e2d46ccfab3c3075072cef6",
+        "u32IndexSHA256": "453d4dbf446f94d168129d58c343423379ebe021cdfd15c6d4e0abe00ecc6adb",
+        "sourceIndexBoundaryEdges": 33,
+        "sourceIndexMaximumEdgeIncidence": 2,
+        "repeatedIndexTriangles": 0,
+        "exactZeroAreaTriangles": 0,
+        "exactOrientedDuplicatePositionNormalTriangles": 0,
+        "sourceIndexNonManifoldEdges": 0,
+        "bounds": [
+          [
+            -0.04856409132480621,
+            0.10693641752004623,
+            0.020713167265057564
+          ],
+          [
+            0.016950568184256554,
+            0.19530841708183289,
+            0.06591035425662994
+          ]
+        ],
+        "accessors": {
+          "POSITION": {
+            "bufferView": 1,
+            "byteOffset": 87624,
+            "componentType": 5126,
+            "count": 947,
+            "max": [
+              0.0169505682,
+              0.195308417,
+              0.0659103543
+            ],
+            "min": [
+              -0.04856409,
+              0.106936418,
+              0.0207131673
+            ],
+            "type": "VEC3",
+            "name": "accessorPositions"
+          },
+          "NORMAL": {
+            "bufferView": 1,
+            "byteOffset": 98988,
+            "componentType": 5126,
+            "count": 947,
+            "type": "VEC3",
+            "name": "accessorNormals"
+          }
+        },
+        "indexAccessor": {
+          "bufferView": 0,
+          "byteOffset": 43632,
+          "componentType": 5123,
+          "count": 5583,
+          "type": "SCALAR",
+          "name": "accessorIndices"
+        }
+      },
+      {
+        "node": 3,
+        "mesh": 2,
+        "parent": 0,
+        "name": "VH_M_jejunum",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHMSmallIntestine",
+          "source_spatial_entity": "#VHMaleOrgans",
+          "label": "jejunum",
+          "ontologyid": "UBERON:0002115",
+          "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002115",
+          "glb_file_of_single_organs": "VH_M_Small_Intestine&lf;"
+        },
+        "primitive": {
+          "attributes": {
+            "POSITION": 7,
+            "NORMAL": 8
+          },
+          "indices": 6,
+          "material": 0
+        },
+        "vertices": 9907,
+        "triangles": 19739,
+        "positionSHA256": "dc9c330d16edcef788b8e68d7d49f26f57ed6d9b8490f8dd680b4a5f2474ffb0",
+        "normalSHA256": "500e3024ecbde713b8bfa99f4ba3ff6f17cbe4f6b18f445d813a3e5550198ad5",
+        "u32IndexSHA256": "cbb9ad42dfc86b5e6bfc1524066a706c1ca27b0fb433cba1a0fedc8a4ab8cd13",
+        "sourceIndexBoundaryEdges": 75,
+        "sourceIndexMaximumEdgeIncidence": 2,
+        "repeatedIndexTriangles": 0,
+        "exactZeroAreaTriangles": 0,
+        "exactOrientedDuplicatePositionNormalTriangles": 0,
+        "sourceIndexNonManifoldEdges": 0,
+        "bounds": [
+          [
+            -0.02443891391158104,
+            0.1942894011735916,
+            0.001969575881958008
+          ],
+          [
+            0.12623387575149536,
+            0.36412444710731506,
+            0.11812976747751236
+          ]
+        ],
+        "accessors": {
+          "POSITION": {
+            "bufferView": 1,
+            "byteOffset": 110352,
+            "componentType": 5126,
+            "count": 9907,
+            "max": [
+              0.126233876,
+              0.364124447,
+              0.118129767
+            ],
+            "min": [
+              -0.0244389139,
+              0.1942894,
+              0.00196957588
+            ],
+            "type": "VEC3",
+            "name": "accessorPositions"
+          },
+          "NORMAL": {
+            "bufferView": 1,
+            "byteOffset": 229236,
+            "componentType": 5126,
+            "count": 9907,
+            "type": "VEC3",
+            "name": "accessorNormals"
+          }
+        },
+        "indexAccessor": {
+          "bufferView": 0,
+          "byteOffset": 54800,
+          "componentType": 5123,
+          "count": 59217,
+          "type": "SCALAR",
+          "name": "accessorIndices"
+        }
+      },
+      {
+        "node": 5,
+        "mesh": 3,
+        "parent": 4,
+        "name": "VH_M_duodenum_ascending",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHMSmallIntestine",
+          "source_spatial_entity": "#VHMaleOrgans",
+          "label": "ascending part of duodenum",
+          "ontologyid": "FMA:14930",
+          "representation_of": "http://purl.obolibrary.org/obo/FMA_14930",
+          "glb_file_of_single_organs": "VH_M_Small_Intestine&lf;"
+        },
+        "primitive": {
+          "attributes": {
+            "POSITION": 10,
+            "NORMAL": 11
+          },
+          "indices": 9,
+          "material": 0
+        },
+        "vertices": 528,
+        "triangles": 982,
+        "positionSHA256": "e08d0dde3e2919e3479eed8bb6e88a421c9b1a2500d736d3d529f777c3407144",
+        "normalSHA256": "8786b9bf38e13cd92b893b0fbe1cce4ccc1bec169759a66fa97f7bed68ef23ad",
+        "u32IndexSHA256": "d225eb6ac5c4e3cddb082d358ee97dbf74e5add0d1dc74a92b5807c221c81894",
+        "sourceIndexBoundaryEdges": 74,
+        "sourceIndexMaximumEdgeIncidence": 2,
+        "repeatedIndexTriangles": 0,
+        "exactZeroAreaTriangles": 0,
+        "exactOrientedDuplicatePositionNormalTriangles": 0,
+        "sourceIndexNonManifoldEdges": 0,
+        "bounds": [
+          [
+            0.008911781013011932,
+            0.29076841473579407,
+            0.024473389610648155
+          ],
+          [
+            0.05835217237472534,
+            0.35069242119789124,
+            0.049439363181591034
+          ]
+        ],
+        "accessors": {
+          "POSITION": {
+            "bufferView": 1,
+            "byteOffset": 348120,
+            "componentType": 5126,
+            "count": 528,
+            "max": [
+              0.0583521724,
+              0.350692421,
+              0.0494393632
+            ],
+            "min": [
+              0.008911781,
+              0.2907684,
+              0.02447339
+            ],
+            "type": "VEC3",
+            "name": "accessorPositions"
+          },
+          "NORMAL": {
+            "bufferView": 1,
+            "byteOffset": 354456,
+            "componentType": 5126,
+            "count": 528,
+            "type": "VEC3",
+            "name": "accessorNormals"
+          }
+        },
+        "indexAccessor": {
+          "bufferView": 0,
+          "byteOffset": 173236,
+          "componentType": 5123,
+          "count": 2946,
+          "type": "SCALAR",
+          "name": "accessorIndices"
+        }
+      },
+      {
+        "node": 6,
+        "mesh": 4,
+        "parent": 4,
+        "name": "VH_M_duodenum_descending",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHMSmallIntestine",
+          "source_spatial_entity": "#VHMaleOrgans",
+          "label": "descending part of duodenum",
+          "ontologyid": "FMA:14928",
+          "representation_of": "http://purl.obolibrary.org/obo/FMA_14928",
+          "glb_file_of_single_organs": "VH_M_Small_Intestine&lf;"
+        },
+        "primitive": {
+          "attributes": {
+            "POSITION": 13,
+            "NORMAL": 14
+          },
+          "indices": 12,
+          "material": 0
+        },
+        "vertices": 365,
+        "triangles": 654,
+        "positionSHA256": "57d94453ccfa58ff287277fb1039fe5d87b24f3047447c60c8425e51e6c9083c",
+        "normalSHA256": "720a016452318a32818cec7b9ae1e168e61353c97c6cc185f19c4c1e4617024c",
+        "u32IndexSHA256": "93f7e14459b8721ac8932bafc34fbc4346ed0e64689f5422c0d72a2c58568dcd",
+        "sourceIndexBoundaryEdges": 76,
+        "sourceIndexMaximumEdgeIncidence": 2,
+        "repeatedIndexTriangles": 0,
+        "exactZeroAreaTriangles": 0,
+        "exactOrientedDuplicatePositionNormalTriangles": 0,
+        "sourceIndexNonManifoldEdges": 0,
+        "bounds": [
+          [
+            -0.04934873431921005,
+            0.28957343101501465,
+            0.010133132338523865
+          ],
+          [
+            -0.022350024431943893,
+            0.3564353883266449,
+            0.03443266823887825
+          ]
+        ],
+        "accessors": {
+          "POSITION": {
+            "bufferView": 1,
+            "byteOffset": 360792,
+            "componentType": 5126,
+            "count": 365,
+            "max": [
+              -0.0223500244,
+              0.3564354,
+              0.03443267
+            ],
+            "min": [
+              -0.0493487343,
+              0.289573431,
+              0.0101331323
+            ],
+            "type": "VEC3",
+            "name": "accessorPositions"
+          },
+          "NORMAL": {
+            "bufferView": 1,
+            "byteOffset": 365172,
+            "componentType": 5126,
+            "count": 365,
+            "type": "VEC3",
+            "name": "accessorNormals"
+          }
+        },
+        "indexAccessor": {
+          "bufferView": 0,
+          "byteOffset": 179128,
+          "componentType": 5123,
+          "count": 1962,
+          "type": "SCALAR",
+          "name": "accessorIndices"
+        }
+      },
+      {
+        "node": 7,
+        "mesh": 5,
+        "parent": 4,
+        "name": "VH_M_duodenum_horizonal",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHMSmallIntestine",
+          "source_spatial_entity": "#VHMaleOrgans",
+          "label": "horizontal part of duodenum",
+          "ontologyid": "FMA:14929",
+          "representation_of": "http://purl.obolibrary.org/obo/FMA_14929",
+          "glb_file_of_single_organs": "VH_M_Small_Intestine&lf;"
+        },
+        "primitive": {
+          "attributes": {
+            "POSITION": 16,
+            "NORMAL": 17
+          },
+          "indices": 15,
+          "material": 0
+        },
+        "vertices": 441,
+        "triangles": 808,
+        "positionSHA256": "f940749f5749f1c6f9d9bf22b0ff472fc6b99856ebb9a1b376cc49437d1f7870",
+        "normalSHA256": "d5ac5406cb9edd37dd727f8b5e0e1dac06f05373f4c136f108689bedb77ffe8e",
+        "u32IndexSHA256": "fa66e69bc66d85d0914c609fe6ca57c2eab01c830d9037672cd51e2b18b457da",
+        "sourceIndexBoundaryEdges": 74,
+        "sourceIndexMaximumEdgeIncidence": 2,
+        "repeatedIndexTriangles": 0,
+        "exactZeroAreaTriangles": 0,
+        "exactOrientedDuplicatePositionNormalTriangles": 0,
+        "sourceIndexNonManifoldEdges": 0,
+        "bounds": [
+          [
+            -0.04086591675877571,
+            0.273224413394928,
+            0.012680234387516975
+          ],
+          [
+            0.023262977600097656,
+            0.3041774034500122,
+            0.04344857111573219
+          ]
+        ],
+        "accessors": {
+          "POSITION": {
+            "bufferView": 1,
+            "byteOffset": 369552,
+            "componentType": 5126,
+            "count": 441,
+            "max": [
+              0.0232629776,
+              0.3041774,
+              0.04344857
+            ],
+            "min": [
+              -0.0408659168,
+              0.2732244,
+              0.0126802344
+            ],
+            "type": "VEC3",
+            "name": "accessorPositions"
+          },
+          "NORMAL": {
+            "bufferView": 1,
+            "byteOffset": 374844,
+            "componentType": 5126,
+            "count": 441,
+            "type": "VEC3",
+            "name": "accessorNormals"
+          }
+        },
+        "indexAccessor": {
+          "bufferView": 0,
+          "byteOffset": 183052,
+          "componentType": 5123,
+          "count": 2424,
+          "type": "SCALAR",
+          "name": "accessorIndices"
+        }
+      },
+      {
+        "node": 8,
+        "mesh": 6,
+        "parent": 4,
+        "name": "VH_M_duodenum_superior",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHMSmallIntestine",
+          "source_spatial_entity": "#VHMaleOrgans",
+          "label": "superior part of duodenum",
+          "ontologyid": "FMA:7206",
+          "representation_of": "http://purl.obolibrary.org/obo/FMA_14926",
+          "glb_file_of_single_organs": "VH_M_Small_Intestine&lf;"
+        },
+        "primitive": {
+          "attributes": {
+            "POSITION": 19,
+            "NORMAL": 20
+          },
+          "indices": 18,
+          "material": 0
+        },
+        "vertices": 278,
+        "triangles": 482,
+        "positionSHA256": "0f575cd643c8f4b2803defeb45ade3d77cf5bd3c96b3a090c93258ffc64d4e36",
+        "normalSHA256": "5ebb45e000c9bea8f1cb79f15e69b455fba65e97a39f438fa40a56d7ce24cf81",
+        "u32IndexSHA256": "5438212d19db16718d2ea33178a156dbbc87a1d1c65143abb5803b27ec825058",
+        "sourceIndexBoundaryEdges": 74,
+        "sourceIndexMaximumEdgeIncidence": 2,
+        "repeatedIndexTriangles": 0,
+        "exactZeroAreaTriangles": 0,
+        "exactOrientedDuplicatePositionNormalTriangles": 0,
+        "sourceIndexNonManifoldEdges": 0,
+        "bounds": [
+          [
+            -0.042092110961675644,
+            0.34228745102882385,
+            0.02000858262181282
+          ],
+          [
+            0.002836799481883645,
+            0.3652014136314392,
+            0.06754076480865479
+          ]
+        ],
+        "accessors": {
+          "POSITION": {
+            "bufferView": 1,
+            "byteOffset": 380136,
+            "componentType": 5126,
+            "count": 278,
+            "max": [
+              0.00283679948,
+              0.3652014,
+              0.0675407648
+            ],
+            "min": [
+              -0.04209211,
+              0.342287451,
+              0.0200085826
+            ],
+            "type": "VEC3",
+            "name": "accessorPositions"
+          },
+          "NORMAL": {
+            "bufferView": 1,
+            "byteOffset": 383472,
+            "componentType": 5126,
+            "count": 278,
+            "type": "VEC3",
+            "name": "accessorNormals"
+          }
+        },
+        "indexAccessor": {
+          "bufferView": 0,
+          "byteOffset": 187900,
+          "componentType": 5123,
+          "count": 1446,
+          "type": "SCALAR",
+          "name": "accessorIndices"
+        }
+      },
+      {
+        "node": 9,
+        "mesh": 7,
+        "parent": 8,
+        "name": "VH_M_duodenal_ampulla",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHMSmallIntestine",
+          "source_spatial_entity": "#VHMaleOrgans",
+          "label": "duodenal ampulla",
+          "ontologyid": "UBERON:0013644",
+          "representation_of": "http://purl.obolibrary.org/obo/UBERON_0013644",
+          "glb_file_of_single_organs": "VH_M_Small_Intestine&lf;"
+        },
+        "primitive": {
+          "attributes": {
+            "POSITION": 22,
+            "NORMAL": 23
+          },
+          "indices": 21,
+          "material": 0
+        },
+        "vertices": 180,
+        "triangles": 324,
+        "positionSHA256": "4df2bc34e5869ecdb73572506fefbc3086d92891461478882e3e8826aad87fbe",
+        "normalSHA256": "593cb96fd1f7ac235ceb360fe62dbe0c5bd1a3cc9ec5859df26e9432767d292e",
+        "u32IndexSHA256": "706f6542c818309013fb161f3837fb2e3201213f36c5d6273d72460fa366ada2",
+        "sourceIndexBoundaryEdges": 36,
+        "sourceIndexMaximumEdgeIncidence": 2,
+        "repeatedIndexTriangles": 0,
+        "exactZeroAreaTriangles": 0,
+        "exactOrientedDuplicatePositionNormalTriangles": 0,
+        "sourceIndexNonManifoldEdges": 0,
+        "bounds": [
+          [
+            -0.012253627181053162,
+            0.3408154249191284,
+            0.05488516762852669
+          ],
+          [
+            0.010350875556468964,
+            0.3627224564552307,
+            0.0780576691031456
+          ]
+        ],
+        "accessors": {
+          "POSITION": {
+            "bufferView": 1,
+            "byteOffset": 386808,
+            "componentType": 5126,
+            "count": 180,
+            "max": [
+              0.0103508756,
+              0.362722456,
+              0.07805767
+            ],
+            "min": [
+              -0.0122536272,
+              0.340815425,
+              0.0548851676
+            ],
+            "type": "VEC3",
+            "name": "accessorPositions"
+          },
+          "NORMAL": {
+            "bufferView": 1,
+            "byteOffset": 388968,
+            "componentType": 5126,
+            "count": 180,
+            "type": "VEC3",
+            "name": "accessorNormals"
+          }
+        },
+        "indexAccessor": {
+          "bufferView": 0,
+          "byteOffset": 190792,
+          "componentType": 5123,
+          "count": 972,
+          "type": "SCALAR",
+          "name": "accessorIndices"
+        }
+      },
+      {
+        "node": 10,
+        "mesh": 8,
+        "parent": 4,
+        "name": "VH_M_sphincter_of_hepatopancreatic_ampulla",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHMSmallIntestine",
+          "source_spatial_entity": "#VHMaleOrgans",
+          "label": "Sphincter of hepatopancreatic ampulla",
+          "ontologyid": "FMA:15077",
+          "representation_of": "http://purl.obolibrary.org/obo/FMA_15077",
+          "glb_file_of_single_organs": "VH_M_Small_Intestine&lf;"
+        },
+        "primitive": {
+          "attributes": {
+            "POSITION": 25,
+            "NORMAL": 26
+          },
+          "indices": 24,
+          "material": 0
+        },
+        "vertices": 323,
+        "triangles": 646,
+        "positionSHA256": "dd00d90121a04f3f318224312674e61bddfd5763cea5c7ccebded57c32f39582",
+        "normalSHA256": "443a3fa0ae6931c877ed45d5d98898fd15e5e59c5d07446db4917952fdc10a50",
+        "u32IndexSHA256": "97821e5cdf8f942c58b11cef3efd118c9e89c815fd8b5a4bf14e0496566eb96c",
+        "sourceIndexBoundaryEdges": 0,
+        "sourceIndexMaximumEdgeIncidence": 2,
+        "repeatedIndexTriangles": 0,
+        "exactZeroAreaTriangles": 0,
+        "exactOrientedDuplicatePositionNormalTriangles": 0,
+        "sourceIndexNonManifoldEdges": 0,
+        "bounds": [
+          [
+            -0.038969725370407104,
+            0.3058716654777527,
+            0.017492102459073067
+          ],
+          [
+            -0.032021310180425644,
+            0.31566566228866577,
+            0.02726251631975174
+          ]
+        ],
+        "accessors": {
+          "POSITION": {
+            "bufferView": 1,
+            "byteOffset": 391128,
+            "componentType": 5126,
+            "count": 323,
+            "max": [
+              -0.03202131,
+              0.315665662,
+              0.0272625163
+            ],
+            "min": [
+              -0.0389697254,
+              0.305871665,
+              0.0174921025
+            ],
+            "type": "VEC3",
+            "name": "accessorPositions"
+          },
+          "NORMAL": {
+            "bufferView": 1,
+            "byteOffset": 395004,
+            "componentType": 5126,
+            "count": 323,
+            "type": "VEC3",
+            "name": "accessorNormals"
+          }
+        },
+        "indexAccessor": {
+          "bufferView": 0,
+          "byteOffset": 192736,
+          "componentType": 5123,
+          "count": 1938,
+          "type": "SCALAR",
+          "name": "accessorIndices"
+        }
+      },
+      {
+        "node": 11,
+        "mesh": 9,
+        "parent": 4,
+        "name": "VH_M_papilla_of_santorini",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHMSmallIntestine",
+          "source_spatial_entity": "#VHMaleOrgans",
+          "label": "duodenal papilla",
+          "ontologyid": "UBERON:0004914",
+          "representation_of": "http://purl.obolibrary.org/obo/UBERON_0004914",
+          "glb_file_of_single_organs": "VH_M_Small_Intestine&lf;"
+        },
+        "primitive": {
+          "attributes": {
+            "POSITION": 28,
+            "NORMAL": 29
+          },
+          "indices": 27,
+          "material": 0
+        },
+        "vertices": 378,
+        "triangles": 756,
+        "positionSHA256": "97896eb049ee7cc858c0ea54d7f5f236ed1e583c6102cd0f6881ebf55d96b0e5",
+        "normalSHA256": "56325eb75cef76dfe3b4846c28697f81235cf87d55a673dfdda84c28b565bbc6",
+        "u32IndexSHA256": "9ffb19b1151d945c80ba7a2f23b4228404fb7d878627a5b84f3c2b14ed3a6eb8",
+        "sourceIndexBoundaryEdges": 0,
+        "sourceIndexMaximumEdgeIncidence": 2,
+        "repeatedIndexTriangles": 0,
+        "exactZeroAreaTriangles": 0,
+        "exactOrientedDuplicatePositionNormalTriangles": 0,
+        "sourceIndexNonManifoldEdges": 0,
+        "bounds": [
+          [
+            -0.033271025866270065,
+            0.33083364367485046,
+            0.022506769746541977
+          ],
+          [
+            -0.0317896269261837,
+            0.33304962515830994,
+            0.02447514422237873
+          ]
+        ],
+        "accessors": {
+          "POSITION": {
+            "bufferView": 1,
+            "byteOffset": 398880,
+            "componentType": 5126,
+            "count": 378,
+            "max": [
+              -0.0317896269,
+              0.333049625,
+              0.0244751442
+            ],
+            "min": [
+              -0.0332710259,
+              0.330833644,
+              0.02250677
+            ],
+            "type": "VEC3",
+            "name": "accessorPositions"
+          },
+          "NORMAL": {
+            "bufferView": 1,
+            "byteOffset": 403416,
+            "componentType": 5126,
+            "count": 378,
+            "type": "VEC3",
+            "name": "accessorNormals"
+          }
+        },
+        "indexAccessor": {
+          "bufferView": 0,
+          "byteOffset": 196612,
+          "componentType": 5123,
+          "count": 2268,
+          "type": "SCALAR",
+          "name": "accessorIndices"
+        }
+      }
+    ]
+  }
+}

@@ -1,5 +1,12 @@
 # Change log
 
+## 0.18.0 — 21 October 2026
+
+- Added 19 small-intestine source surfaces: nine female / ten male, retaining 39,223 positions/normals and 77,276 ordered triangles. All 23 earlier GLBs remain unchanged. Two superior-duodenum field conflicts and a male-only papilla remain qualified; metadata-described markers are absent from the supplied meshes.
+- Added an original 12-target map of folds, villi, crypt/cell examples and separate blood/lymph nutrient routes. No microscopic registration, universal nutrient rule or measured transport. Added five study steps and four draft questions: nine tours/44 steps, 32 questions and 1073 local correction contexts across 21 modules.
+- Source comparison, actual Three.js CPU checks and scoped Chrome DOM/SVG/fallback inspection pass. Corrected a villus/core click-target overlap. Actual WebGL/device/accessibility/learner and independent scientific acceptance remain open; G28/A26 added with every gate open and reviewer null.
+- Next runnable milestone: bounded large-intestine/colon source audit.
+
 ## 0.17.0 — 21 October 2026
 
 - Added ten preserved pancreatic region surfaces across separate female/male references: 13,246 positions/normals and 25,650 ordered triangles. All 21 earlier GLBs remain unchanged. Open patches and 12 nonmanifold source-index edges in the male head are retained and documented.

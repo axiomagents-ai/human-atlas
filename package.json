@@ -1,6 +1,6 @@
 {
   "name": "human-atlas",
-  "version": "0.17.0",
+  "version": "0.18.0",
   "private": true,
   "type": "module",
   "description": "Private, source-linked anatomy research prototype",
@@ -19,6 +19,7 @@
     "check:heart": "python scripts/check-heart-source.py && node scripts/check-heart.mjs",
     "check:lungs": "python scripts/check-lungs-source.py && node scripts/check-lungs.mjs",
     "check:liver": "python scripts/check-liver-source.py && node scripts/check-liver.mjs",
-    "check:pancreas": "python scripts/check-pancreas-source.py && node scripts/check-pancreas.mjs"
+    "check:pancreas": "python scripts/check-pancreas-source.py && node scripts/check-pancreas.mjs",
+    "check:intestine": "python scripts/check-intestine-source.py && node scripts/check-intestine.mjs"
   }
 }

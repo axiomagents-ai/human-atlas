@@ -842,14 +842,6 @@
     "accessed": "2026-10-21"
   },
   {
-    "id": "niddk-digestion",
-    "title": "National Institute of Diabetes and Digestive and Kidney Diseases, NIH · Your Digestive System & How it Works",
-    "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works",
-    "section": "December 2017",
-    "use": "Link and concise original paraphrase only; no diagram, photo, video or prose reuse.",
-    "accessed": "2026-10-21"
-  },
-  {
     "id": "basel-human-liver",
     "title": "University of Basel, Histology · 20.2 Liver, Human",
     "url": "https://tales.nmc.unibas.ch/en/histology-12/verdauungsorgane-lebergallepankreas-anatomische-mikroskopie-56/liver-human-368",
@@ -969,6 +961,80 @@
     "url": "https://histology.leeds.ac.uk/home/digestive/pancreas/",
     "section": "Exocrine juice to duodenum; endocrine hormone release to capillaries",
     "use": "Limited corroboration of the two secretory destinations. Do not use its CCK-as-enzyme wording, capsule claim, cell numbers or vessel counts. No figures/slides/prose copied.",
+    "accessed": "2026-10-21"
+  },
+  {
+    "id": "hra-intestine-female",
+    "title": "HRA · Female intestine v1.1",
+    "url": "https://doi.org/10.48539/HBM887.PSNL.257",
+    "section": "6 May 2022 · pinned v1.3 release container",
+    "use": "Source geometry and exact metadata, CC BY 4.0. Upstream review is separate from Human Atlas approval.",
+    "license": "CC BY 4.0",
+    "accessed": "2026-10-21"
+  },
+  {
+    "id": "hra-intestine-male",
+    "title": "HRA · Male intestine v1.1",
+    "url": "https://doi.org/10.48539/HBM468.FFTJ.536",
+    "section": "6 May 2022 · pinned v1.3 release container",
+    "use": "Source geometry and exact metadata, CC BY 4.0. Upstream review is separate from Human Atlas approval.",
+    "license": "CC BY 4.0",
+    "accessed": "2026-10-21"
+  },
+  {
+    "id": "columbia-small-intestine",
+    "title": "Columbia University Histology Lab Manual — Small Intestine",
+    "url": "https://histologylab.ctl.columbia.edu/lab16/small-intestine/",
+    "section": "Slides 35, 36, 117 and 101",
+    "use": "Circular folds, villi, goblet cells, mucosa and Paneth-cell antibacterial role.",
+    "accessed": "2026-10-21"
+  },
+  {
+    "id": "duke-gi-tract",
+    "title": "Duke University School of Medicine — Gastrointestinal Tract",
+    "url": "https://histology.oit.duke.edu/NormalBody/GItract/GItract.html",
+    "section": "Overview points 4–5; Small Intestine, Jejunum and ileum",
+    "use": "Villus connective-tissue core versus crypt lumen; enterocytes; crypt and stem/progenitor context; lamina propria.",
+    "accessed": "2026-10-21"
+  },
+  {
+    "id": "leeds-small-intestine",
+    "title": "University of Leeds Histology Guide — Small Intestine",
+    "url": "https://histology.leeds.ac.uk/home/digestive/small_intestine/",
+    "section": "Structure; Mucosa; Epithelium and Villi",
+    "use": "Hierarchy of circular folds, villi and microvilli. Do not reproduce erroneous TEM caption that calls apical microvilli villi.",
+    "accessed": "2026-10-21"
+  },
+  {
+    "id": "leeds-microvilli",
+    "title": "University of Leeds Histology Guide — Epithelia: Microvilli",
+    "url": "https://histology.leeds.ac.uk/home/tissue_types/epithelia/epi_microvilli/",
+    "section": "Microvilli; EM description",
+    "use": "Apical microvilli increase absorptive membrane surface. Omit numerical sizes because webpage unit rendering is ambiguous.",
+    "accessed": "2026-10-21"
+  },
+  {
+    "id": "niddk-digestion",
+    "title": "NIDDK — Your Digestive System & How it Works",
+    "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works",
+    "section": "What happens to the digested food?",
+    "use": "Absorbed simple sugars and amino acids are carried by blood toward liver; distinct lymph transport of dietary lipid. Avoid blanket nutrient rules.",
+    "accessed": "2026-10-21"
+  },
+  {
+    "id": "siu-lacteals",
+    "title": "Southern Illinois University School of Medicine — Histology of the Gastrointestinal System",
+    "url": "https://histology.siu.edu/erg/giguide.htm",
+    "section": "Villi; Lacteals",
+    "use": "Villus lamina propria has capillaries and lacteals; chylomicrons enter intestinal lymphatic drainage.",
+    "accessed": "2026-10-21"
+  },
+  {
+    "id": "niddk-intestinal-stem-cells",
+    "title": "NIDDK — Story of Discovery: Intestinal Stem Cells",
+    "url": "https://www.niddk.nih.gov/news/archive/2017/story-discovery-intestinal-stem-cells",
+    "section": "The Cellular Structure of the Intestine; Intestinal Stem Cells",
+    "use": "Epithelial renewal; crypt stem/progenitor context. Specific CBC/+4 and mechanistic observations include mouse models, so no fixed human niche map or turnover clock is drawn.",
     "accessed": "2026-10-21"
   }
 ]

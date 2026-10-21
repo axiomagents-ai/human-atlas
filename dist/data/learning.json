@@ -1,5 +1,5 @@
 {
-  "version": "0.17.0",
+  "version": "0.18.0",
   "reviewStatus": "draft",
   "medicalApproval": false,
   "browserTested": false,
@@ -292,6 +292,43 @@
           "title": "Follow the endocrine destination",
           "task": "Compare beta/insulin and alpha/glucagon examples with capillary blood. No fixed human islet pattern or proportions.",
           "href": "pancreas.html#stage=micro&part=pc-s-endocrine-route"
+        }
+      ]
+    },
+    {
+      "id": "intestine-depth",
+      "title": "Small intestine \u2192 lining \u2192 nutrient destinations",
+      "intro": "Keep source identity, structural scales and blood/lymph routes distinct.",
+      "steps": [
+        {
+          "id": "regions",
+          "title": "Explore the supplied intestinal surfaces",
+          "task": "Compare separate reference anatomy without inferring general sex differences or measured bowel continuity.",
+          "href": "intestine.html#reference=female"
+        },
+        {
+          "id": "identity",
+          "title": "Read the conflicting superior-duodenum fields",
+          "task": "Compare ontologyid and representation_of. These two qualified source selections do not transfer automatically.",
+          "href": "intestine.html#structure=si-female-2&level=detail"
+        },
+        {
+          "id": "scales",
+          "title": "Distinguish a villus from microvilli",
+          "task": "Compare the multicellular projection with the enterocyte surface detail. The insets are original illustrative concepts.",
+          "href": "intestine.html#stage=micro&part=si-s-brush-border"
+        },
+        {
+          "id": "crypt",
+          "title": "Find the crypt context",
+          "task": "Compare the crypt, Paneth and renewal examples. No fixed cell layout or turnover clock is shown.",
+          "href": "intestine.html#stage=micro&part=si-s-crypt"
+        },
+        {
+          "id": "routes",
+          "title": "Compare blood and lymph destinations",
+          "task": "Follow selected nutrient examples after epithelial uptake. The routes are distinct and are not universal nutrient rules.",
+          "href": "intestine.html#stage=micro&part=si-s-lacteal&level=detail"
         }
       ]
     }
@@ -1203,6 +1240,134 @@
       "expertReviewer": null,
       "expertReviewedAt": null,
       "contentVersion": "0.17.0"
+    },
+    {
+      "id": "intestine-scale",
+      "prompt": "Which structure belongs to the surface of an enterocyte?",
+      "options": [
+        {
+          "id": "0",
+          "text": "A whole circular fold"
+        },
+        {
+          "id": "1",
+          "text": "A multicellular villus"
+        },
+        {
+          "id": "2",
+          "text": "Microvilli forming its brush border"
+        },
+        {
+          "id": "3",
+          "text": "A gross ileal source mesh"
+        }
+      ],
+      "answer": "2",
+      "explanation": "The cell detail and mucosal projection are separate structural levels in the original concept map.",
+      "sources": [
+        "leeds-microvilli"
+      ],
+      "href": "intestine.html#stage=micro&part=si-s-brush-border",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.17.0"
+    },
+    {
+      "id": "intestine-lymph",
+      "prompt": "Which example is paired with the lacteal route?",
+      "options": [
+        {
+          "id": "0",
+          "text": "All absorbed nutrients without exception"
+        },
+        {
+          "id": "1",
+          "text": "Chylomicron-packaged dietary lipid into lymph"
+        },
+        {
+          "id": "2",
+          "text": "Simple sugars directly into the gut lumen"
+        },
+        {
+          "id": "3",
+          "text": "Pancreatic enzymes into a central vein"
+        }
+      ],
+      "answer": "1",
+      "explanation": "The concept illustrates one nutrient route through lymphatic drainage; it does not assign every fat-derived molecule to that route.",
+      "sources": [
+        "siu-lacteals"
+      ],
+      "href": "intestine.html#stage=micro&part=si-s-lacteal",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.17.0"
+    },
+    {
+      "id": "intestine-crypt",
+      "prompt": "Where does the crypt extend in this concept view?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Down between villi"
+        },
+        {
+          "id": "1",
+          "text": "Inside a microvillus"
+        },
+        {
+          "id": "2",
+          "text": "Along the external organ surface only"
+        },
+        {
+          "id": "3",
+          "text": "Inside capillary blood"
+        }
+      ],
+      "answer": "0",
+      "explanation": "A crypt is a gland with an epithelial lining and internal lumen, distinct from its individual cell examples.",
+      "sources": [
+        "duke-gi-tract"
+      ],
+      "href": "intestine.html#stage=micro&part=si-s-crypt",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.17.0"
+    },
+    {
+      "id": "intestine-source",
+      "prompt": "How is the superior-duodenum identity conflict handled?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Silently replace the source ontology field"
+        },
+        {
+          "id": "1",
+          "text": "Treat it as a confirmed registered vessel"
+        },
+        {
+          "id": "2",
+          "text": "Infer a female/male anatomical difference"
+        },
+        {
+          "id": "3",
+          "text": "Retain both fields, qualify the selection and clear automatic transfer"
+        }
+      ],
+      "answer": "3",
+      "explanation": "The exact fields stay available for review. Source labels and ontology conflicts do not justify a repaired identity.",
+      "sources": [
+        "hra-intestine-female"
+      ],
+      "href": "intestine.html#structure=si-female-2&level=detail",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.17.0"
     }
   ],
   "sources": [
@@ -1479,6 +1644,39 @@
       "id": "hra-pancreas-female",
       "title": "HRA \u00b7 Female pancreas v1.1",
       "url": "https://doi.org/10.48539/HBM338.VKSF.574",
+      "section": "6 May 2022 \u00b7 pinned v1.3 release container",
+      "use": "Source geometry and exact metadata, CC BY 4.0. Upstream review is separate from Human Atlas approval.",
+      "license": "CC BY 4.0",
+      "accessed": "2026-10-21"
+    },
+    {
+      "id": "leeds-microvilli",
+      "title": "University of Leeds Histology Guide \u2014 Epithelia: Microvilli",
+      "url": "https://histology.leeds.ac.uk/home/tissue_types/epithelia/epi_microvilli/",
+      "section": "Microvilli; EM description",
+      "use": "Apical microvilli increase absorptive membrane surface. Omit numerical sizes because webpage unit rendering is ambiguous.",
+      "accessed": "2026-10-21"
+    },
+    {
+      "id": "siu-lacteals",
+      "title": "Southern Illinois University School of Medicine \u2014 Histology of the Gastrointestinal System",
+      "url": "https://histology.siu.edu/erg/giguide.htm",
+      "section": "Villi; Lacteals",
+      "use": "Villus lamina propria has capillaries and lacteals; chylomicrons enter intestinal lymphatic drainage.",
+      "accessed": "2026-10-21"
+    },
+    {
+      "id": "duke-gi-tract",
+      "title": "Duke University School of Medicine \u2014 Gastrointestinal Tract",
+      "url": "https://histology.oit.duke.edu/NormalBody/GItract/GItract.html",
+      "section": "Overview points 4\u20135; Small Intestine, Jejunum and ileum",
+      "use": "Villus connective-tissue core versus crypt lumen; enterocytes; crypt and stem/progenitor context; lamina propria.",
+      "accessed": "2026-10-21"
+    },
+    {
+      "id": "hra-intestine-female",
+      "title": "HRA \u00b7 Female intestine v1.1",
+      "url": "https://doi.org/10.48539/HBM887.PSNL.257",
       "section": "6 May 2022 \u00b7 pinned v1.3 release container",
       "use": "Source geometry and exact metadata, CC BY 4.0. Upstream review is separate from Human Atlas approval.",
       "license": "CC BY 4.0",

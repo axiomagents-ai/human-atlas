@@ -1,0 +1,164 @@
+{
+  "_embedded" : {
+    "terms" : [ {
+      "iri" : "http://purl.obolibrary.org/obo/UBERON_0013644",
+      "lang" : "en",
+      "description" : [ "The very first part of the duodenum which is slightly dilated." ],
+      "synonyms" : [ "ampulla (duodenum)", "ampulla duodeni", "ampulla of duodenum", "bulbus (duodenum)", "bulbus duodeni", "duodenal cap viewed radiologically", "duodenal cap" ],
+      "annotation" : {
+        "database_cross_reference" : [ "FMA:14927", "SCTID:362149005", "Wikipedia:Duodenal_cap" ],
+        "depiction" : [ "https://cdn.humanatlas.io/digital-objects/ref-organ/small-intestine-female/v1.2/assets/3d-vh-f-small-intestine.glb", "https://cdn.humanatlas.io/digital-objects/ref-organ/small-intestine-male/v1.2/assets/3d-vh-m-small-intestine.glb" ],
+        "id" : [ "UBERON:0013644" ]
+      },
+      "label" : "duodenal ampulla",
+      "ontology_name" : "uberon",
+      "ontology_prefix" : "UBERON",
+      "ontology_iri" : "http://purl.obolibrary.org/obo/uberon.owl",
+      "is_obsolete" : false,
+      "term_replaced_by" : null,
+      "is_defining_ontology" : true,
+      "has_children" : false,
+      "is_root" : false,
+      "short_form" : "UBERON_0013644",
+      "obo_id" : "UBERON:0013644",
+      "in_subset" : [ "human_reference_atlas", "human_subset", "mouse_subset" ],
+      "obo_definition_citation" : [ {
+        "definition" : "The very first part of the duodenum which is slightly dilated.",
+        "oboXrefs" : [ {
+          "database" : "Wikipedia",
+          "id" : "Duodenal_cap",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Duodenal_cap"
+        } ]
+      } ],
+      "obo_xref" : [ {
+        "database" : "FMA",
+        "id" : "14927",
+        "description" : null,
+        "url" : "http://purl.org/sig/ont/fma/14927"
+      }, {
+        "database" : "SCTID",
+        "id" : "362149005",
+        "description" : null,
+        "url" : "http://purl.bioontology.org/ontology/SNOMEDCT/362149005"
+      }, {
+        "database" : "Wikipedia",
+        "id" : "Duodenal_cap",
+        "description" : null,
+        "url" : "http://en.wikipedia.org/wiki/Duodenal_cap"
+      } ],
+      "obo_synonym" : [ {
+        "name" : "ampulla (duodenum)",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "14927",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/14927"
+        } ]
+      }, {
+        "name" : "ampulla duodeni",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "TA",
+          "description" : null,
+          "url" : null
+        } ]
+      }, {
+        "name" : "ampulla of duodenum",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "14927",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/14927"
+        } ]
+      }, {
+        "name" : "bulbus (duodenum)",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "14927",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/14927"
+        } ]
+      }, {
+        "name" : "bulbus duodeni",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "TA",
+          "description" : null,
+          "url" : null
+        } ]
+      }, {
+        "name" : "duodenal cap viewed radiologically",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "14927",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/14927"
+        } ]
+      }, {
+        "name" : "duodenal cap",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "14927",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/14927"
+        } ]
+      } ],
+      "is_preferred_root" : false,
+      "_links" : {
+        "self" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0013644?lang=en"
+        },
+        "parents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0013644/parents"
+        },
+        "ancestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0013644/ancestors"
+        },
+        "hierarchicalParents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0013644/hierarchicalParents"
+        },
+        "hierarchicalAncestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0013644/hierarchicalAncestors"
+        },
+        "jstree" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0013644/jstree"
+        },
+        "graph" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0013644/graph"
+        },
+        "part_of" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0013644/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FBFO_0000050"
+        },
+        "adjacent_to" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0013644/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002220"
+        }
+      }
+    } ]
+  },
+  "_links" : {
+    "self" : {
+      "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0013644"
+    }
+  },
+  "page" : {
+    "size" : 1,
+    "totalElements" : 1,
+    "totalPages" : 1,
+    "number" : 0
+  }
+}

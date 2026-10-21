@@ -1,17 +1,17 @@
-# Guided study, corrections and release maintenance — 0.17.0
+# Guided study, corrections and release maintenance — 0.18.0
 
 Partial Phase 8–10 engineering. No learning, scientific, accessibility/device,
 staffed correction service or production acceptance is claimed.
 
 ## Learning tools
 
-`learn.html` has eight curated routes with 39 explicit steps: bone-to-cell,
+`learn.html` has nine curated routes with 44 explicit steps: bone-to-cell,
 kidney-to-filtration interface, shoulder layers and experimental molecular
-context, plus heart surfaces/circulation, lung/alveolar concepts and liver blood/bile relationships and pancreatic secretory destinations. Study links open separately so the checklist remains available.
+context, plus heart surfaces/circulation, lung/alveolar concepts and liver blood/bile relationships and pancreatic secretory destinations and intestinal lining/absorption concepts. Study links open separately so the checklist remains available.
 Marking a step records the learner's explicit review, not automatic observation
 of another tab or evidence of competence.
 
-Twenty-eight source-linked draft questions provide one-answer self-check practice,
+Thirty-two source-linked draft questions provide one-answer self-check practice,
 short explanations and direct study/source links. All records remain draft with
 null reviewer/date. Correctness evaluation follows the curated answer packet;
 automated tests validate keys/options/links, not medical knowledge. Formal
@@ -25,8 +25,8 @@ service, network progress sync or qualification record exists.
 ## Local corrections
 
 `review.html` displays current phase status, remaining requirements and open
-gates. A correction form offers 1038 whitelisted structure/question contexts
-across 20 modules. The chosen context resolves to a known source-specific URL;
+gates. A correction form offers 1073 whitelisted structure/question contexts
+across 21 modules. The chosen context resolves to a known source-specific URL;
 unknown or cross-module IDs are not exported as scene targets.
 
 The form can save a local draft and prepare/copy/download a JSON packet with:

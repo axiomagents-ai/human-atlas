@@ -1,0 +1,302 @@
+{
+  "female": [
+    {
+      "children": [
+        1,
+        8,
+        9
+      ],
+      "name": "VH_F_small_intestine"
+    },
+    {
+      "children": [
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "name": "VH_F_duodenum"
+    },
+    {
+      "children": [
+        3
+      ],
+      "mesh": 0,
+      "name": "VH_F_duodenum_superior",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFSmallIntestine",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "superior part of duodenum",
+        "ontologyid": "FMA:7206",
+        "representation_of": "http://purl.obolibrary.org/obo/FMA_14926",
+        "glb_file_of_single_organs": "VH_F_Small_Intestine&lf;"
+      }
+    },
+    {
+      "mesh": 1,
+      "name": "VH_F_duodenal_ampulla",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFSmallIntestine",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "duodenal ampulla",
+        "ontologyid": "UBERON:0013644",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0013644",
+        "glb_file_of_single_organs": "VH_F_Small_Intestine&lf;"
+      }
+    },
+    {
+      "mesh": 2,
+      "name": "VH_F_duodenum_descending",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFSmallIntestine",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "descending part of duodenum",
+        "ontologyid": "FMA:14928",
+        "representation_of": "http://purl.obolibrary.org/obo/FMA_14928",
+        "glb_file_of_single_organs": "VH_F_Small_Intestine&lf;"
+      }
+    },
+    {
+      "mesh": 3,
+      "name": "VH_F_sphincter_of_heptopancreatic_ampulla",
+      "extras": {
+        "currentUVSet": "DiffuseUV",
+        "anatomical_structure_of": "#VHFSmallIntestine",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "Sphincter of hepatopancreatic ampulla",
+        "ontologyid": "FMA:15077",
+        "representation_of": "http://purl.obolibrary.org/obo/FMA_15077",
+        "glb_file_of_single_organs": "VH_F_Small_Intestine&lf;"
+      }
+    },
+    {
+      "mesh": 4,
+      "name": "VH_F_duodenum_ascending",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFSmallIntestine",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "ascending part of duodenum",
+        "ontologyid": "FMA:14930",
+        "representation_of": "http://purl.obolibrary.org/obo/FMA_14930",
+        "glb_file_of_single_organs": "VH_F_Small_Intestine&lf;"
+      }
+    },
+    {
+      "mesh": 5,
+      "name": "VH_F_duodenum_horizontal",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFSmallIntestine",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "horizontal part of duodenum",
+        "ontologyid": "FMA:14929",
+        "representation_of": "http://purl.obolibrary.org/obo/FMA_14929",
+        "glb_file_of_single_organs": "VH_F_Small_Intestine&lf;"
+      }
+    },
+    {
+      "mesh": 6,
+      "name": "VH_F_jejenum",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFSmallIntestine",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "jejunum",
+        "ontologyid": "UBERON:0002115",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002115",
+        "glb_file_of_single_organs": "VH_F_Small_Intestine&lf;"
+      }
+    },
+    {
+      "children": [
+        10
+      ],
+      "mesh": 7,
+      "name": "VH_F_ileum",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFSmallIntestine",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "ileum",
+        "ontologyid": "UBERON:0002116",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002116",
+        "glb_file_of_single_organs": "VH_F_Small_Intestine&lf;"
+      }
+    },
+    {
+      "mesh": 8,
+      "name": "VH_F_ileum_terminal",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFSmallIntestine",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "distal part of ileum",
+        "ontologyid": "FMA:14966",
+        "representation_of": "http://purl.obolibrary.org/obo/FMA_14966",
+        "glb_file_of_single_organs": "VH_F_Small_Intestine&lf;"
+      }
+    }
+  ],
+  "male": [
+    {
+      "children": [
+        1,
+        3,
+        4
+      ],
+      "name": "VH_M_small_intestine"
+    },
+    {
+      "children": [
+        2
+      ],
+      "mesh": 0,
+      "name": "VH_M_ileum",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMSmallIntestine",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "ileum",
+        "ontologyid": "UBERON:0002116",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002116",
+        "glb_file_of_single_organs": "VH_M_Small_Intestine&lf;"
+      }
+    },
+    {
+      "mesh": 1,
+      "name": "VH_M_ileum_terminal",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMSmallIntestine",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "distal part of ileum",
+        "ontologyid": "FMA:14966",
+        "representation_of": "http://purl.obolibrary.org/obo/FMA_14966",
+        "glb_file_of_single_organs": "VH_M_Small_Intestine&lf;"
+      }
+    },
+    {
+      "mesh": 2,
+      "name": "VH_M_jejunum",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMSmallIntestine",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "jejunum",
+        "ontologyid": "UBERON:0002115",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002115",
+        "glb_file_of_single_organs": "VH_M_Small_Intestine&lf;"
+      }
+    },
+    {
+      "children": [
+        5,
+        6,
+        7,
+        8,
+        10,
+        11
+      ],
+      "name": "VH_M_duodenum"
+    },
+    {
+      "mesh": 3,
+      "name": "VH_M_duodenum_ascending",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMSmallIntestine",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "ascending part of duodenum",
+        "ontologyid": "FMA:14930",
+        "representation_of": "http://purl.obolibrary.org/obo/FMA_14930",
+        "glb_file_of_single_organs": "VH_M_Small_Intestine&lf;"
+      }
+    },
+    {
+      "mesh": 4,
+      "name": "VH_M_duodenum_descending",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMSmallIntestine",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "descending part of duodenum",
+        "ontologyid": "FMA:14928",
+        "representation_of": "http://purl.obolibrary.org/obo/FMA_14928",
+        "glb_file_of_single_organs": "VH_M_Small_Intestine&lf;"
+      }
+    },
+    {
+      "mesh": 5,
+      "name": "VH_M_duodenum_horizonal",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMSmallIntestine",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "horizontal part of duodenum",
+        "ontologyid": "FMA:14929",
+        "representation_of": "http://purl.obolibrary.org/obo/FMA_14929",
+        "glb_file_of_single_organs": "VH_M_Small_Intestine&lf;"
+      }
+    },
+    {
+      "children": [
+        9
+      ],
+      "mesh": 6,
+      "name": "VH_M_duodenum_superior",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMSmallIntestine",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "superior part of duodenum",
+        "ontologyid": "FMA:7206",
+        "representation_of": "http://purl.obolibrary.org/obo/FMA_14926",
+        "glb_file_of_single_organs": "VH_M_Small_Intestine&lf;"
+      }
+    },
+    {
+      "mesh": 7,
+      "name": "VH_M_duodenal_ampulla",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMSmallIntestine",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "duodenal ampulla",
+        "ontologyid": "UBERON:0013644",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0013644",
+        "glb_file_of_single_organs": "VH_M_Small_Intestine&lf;"
+      }
+    },
+    {
+      "mesh": 8,
+      "name": "VH_M_sphincter_of_hepatopancreatic_ampulla",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMSmallIntestine",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "Sphincter of hepatopancreatic ampulla",
+        "ontologyid": "FMA:15077",
+        "representation_of": "http://purl.obolibrary.org/obo/FMA_15077",
+        "glb_file_of_single_organs": "VH_M_Small_Intestine&lf;"
+      }
+    },
+    {
+      "mesh": 9,
+      "name": "VH_M_papilla_of_santorini",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMSmallIntestine",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "duodenal papilla",
+        "ontologyid": "UBERON:0004914",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0004914",
+        "glb_file_of_single_organs": "VH_M_Small_Intestine&lf;"
+      }
+    }
+  ]
+}

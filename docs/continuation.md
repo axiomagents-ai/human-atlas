@@ -8,7 +8,7 @@ audience, or claim medical approval. Explain material choices and uncertainty.
 ## Resume from durable source
 
 This repository is the authoritative checkpoint. The Site is
-`appgprj_6ad6f22ed1848191a7fa4d669f5bd1d1`, currently at research edition 0.17.0.
+`appgprj_6ad6f22ed1848191a7fa4d669f5bd1d1`, currently at research edition 0.18.0.
 Use Sites `get_site` and a fresh write credential, then the supported Sites
 source helper before editing. Never rely on scratch paths from a prior run.
 Read README, CHANGELOG, the phase documents, `dist/data/phase-status.json` and
@@ -27,7 +27,31 @@ another session owns uncommitted changes, do not overwrite them: leave that run
 undisturbed and report deferred work. Never force-push to resolve concurrent
 changes. Re-read newer checkpoints and reconcile through the supported helper.
 
-## Current pancreas checkpoint (0.17.0)
+## Current small-intestine checkpoint (0.18.0)
+
+Read docs/phase-5-intestine.md. Nineteen HRA source surfaces preserve 39223
+positions/normals and 77276 ordered triangles. All 23 prior GLBs are unchanged.
+Both superior-duodenum selections conflict (ontologyid FMA:7206 versus
+representation_of FMA_14926). Male papilla11 has a Santorini name but generic
+label/ontology; no minor-papilla inference or female counterpart. These three
+qualified selections must clear on reference transfer. Metadata-described
+centerline/markers are absent from the actual supplied mesh objects.
+
+Seventeen meshes have source-index boundary edges. Two male surfaces have zero
+boundary edges; this validates no anatomical volume, tissue closure or lumen.
+Never repair, close, weld, register or infer functional continuity. The separate
+12-target original map distinguishes folds, villi, microvilli, crypt/cell examples
+and selected nutrient uptake toward blood or lymph. No fixed niche layout,
+complete wall/cell inventory, universal nutrient classification or measured rate.
+Nine tours/44 steps, 32 questions, 1073 local contexts remain draft/unsubmitted.
+All 28 gates remain open; reviewers null. Scoped Chrome DOM/SVG/fallback checks
+pass, but WebGL cannot start. Actual 3D, devices and expert acceptance stay open.
+
+Next runnable: bounded large-intestine/colon source audit. Preserve actual sex
+coverage, source fields, coordinates and topology; keep crypt/epithelial/water
+concepts separate without microbiome composition, registration or motility claims.
+
+## Previous pancreas checkpoint (0.17.0)
 
 Read docs/phase-5-pancreas.md. Ten source regions preserve all original positions,
 normals and ordered triangles. All 21 previous GLBs remain unchanged. All source

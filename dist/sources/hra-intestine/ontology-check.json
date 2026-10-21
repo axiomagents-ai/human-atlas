@@ -1,0 +1,145 @@
+[
+  {
+    "curie": "FMA:14926",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma14926",
+    "sha256": "2a81ad2b8794c01a54b7ac82350f6598d2fa4c7f52d34cf504a8480307a6aae4",
+    "canonicalLookupIRI": "http://purl.org/sig/ont/fma/fma14926",
+    "terms": [
+      {
+        "label": "Superior part of duodenum",
+        "iri": "http://purl.org/sig/ont/fma/fma14926",
+        "isObsolete": false
+      }
+    ]
+  },
+  {
+    "curie": "FMA:14928",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma14928",
+    "sha256": "0b7b814205f3829781e13a5b0eb2494c56dab9f40bdfe6d4151cb407c0ff4242",
+    "canonicalLookupIRI": "http://purl.org/sig/ont/fma/fma14928",
+    "terms": [
+      {
+        "label": "Descending part of duodenum",
+        "iri": "http://purl.org/sig/ont/fma/fma14928",
+        "isObsolete": false
+      }
+    ]
+  },
+  {
+    "curie": "FMA:14929",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma14929",
+    "sha256": "5c07fcef8af3f00f28d906969c0bdaf8e87a3fb25a510661d0bf0121a6e497df",
+    "canonicalLookupIRI": "http://purl.org/sig/ont/fma/fma14929",
+    "terms": [
+      {
+        "label": "Horizontal part of duodenum",
+        "iri": "http://purl.org/sig/ont/fma/fma14929",
+        "isObsolete": false
+      }
+    ]
+  },
+  {
+    "curie": "FMA:14930",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma14930",
+    "sha256": "80ba61d79391fae8862d9b92dc4d8ff3bcf739eba9dd4a06ef247e73d152d056",
+    "canonicalLookupIRI": "http://purl.org/sig/ont/fma/fma14930",
+    "terms": [
+      {
+        "label": "Ascending part of duodenum",
+        "iri": "http://purl.org/sig/ont/fma/fma14930",
+        "isObsolete": false
+      }
+    ]
+  },
+  {
+    "curie": "FMA:14966",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma14966",
+    "sha256": "c61872f9e41562b5b803cc22fe4120932e2edfd9f142a66334b1c91f6e9518e6",
+    "canonicalLookupIRI": "http://purl.org/sig/ont/fma/fma14966",
+    "terms": [
+      {
+        "label": "Distal part of ileum",
+        "iri": "http://purl.org/sig/ont/fma/fma14966",
+        "isObsolete": false
+      }
+    ]
+  },
+  {
+    "curie": "FMA:15077",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma15077",
+    "sha256": "e2d42b675f0d51fdf856a26637474f3cc66bfa3d959b1323f41136c48ae50ca6",
+    "canonicalLookupIRI": "http://purl.org/sig/ont/fma/fma15077",
+    "terms": [
+      {
+        "label": "Sphincter of hepatopancreatic ampulla",
+        "iri": "http://purl.org/sig/ont/fma/fma15077",
+        "isObsolete": false
+      }
+    ]
+  },
+  {
+    "curie": "FMA:7206",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma7206",
+    "sha256": "29d586f10d61323fe88a43118c2aa83b35e3de97267411f4b9940d167d8dd788",
+    "canonicalLookupIRI": "http://purl.org/sig/ont/fma/fma7206",
+    "terms": [
+      {
+        "label": "Duodenum",
+        "iri": "http://purl.org/sig/ont/fma/fma7206",
+        "isObsolete": false
+      }
+    ]
+  },
+  {
+    "curie": "UBERON:0002115",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0002115",
+    "sha256": "2d557c90b0a1a476e579af5c7a6c7e871e5a954d5b7fc28245d7d80f878dc64b",
+    "canonicalLookupIRI": "http://purl.obolibrary.org/obo/UBERON_0002115",
+    "terms": [
+      {
+        "label": "jejunum",
+        "iri": "http://purl.obolibrary.org/obo/UBERON_0002115",
+        "isObsolete": false
+      }
+    ]
+  },
+  {
+    "curie": "UBERON:0002116",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0002116",
+    "sha256": "3617b4019f066a132b0ca3dbd7989a5eedd5bd01313261132f854ca44670d247",
+    "canonicalLookupIRI": "http://purl.obolibrary.org/obo/UBERON_0002116",
+    "terms": [
+      {
+        "label": "ileum",
+        "iri": "http://purl.obolibrary.org/obo/UBERON_0002116",
+        "isObsolete": false
+      }
+    ]
+  },
+  {
+    "curie": "UBERON:0004914",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0004914",
+    "sha256": "49aa227b74fa5b3e90c36595f45ac7c7c626dfcd666ccc01b01166aab4783753",
+    "canonicalLookupIRI": "http://purl.obolibrary.org/obo/UBERON_0004914",
+    "terms": [
+      {
+        "label": "duodenal papilla",
+        "iri": "http://purl.obolibrary.org/obo/UBERON_0004914",
+        "isObsolete": false
+      }
+    ]
+  },
+  {
+    "curie": "UBERON:0013644",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0013644",
+    "sha256": "3316301fa230df18f25500fe523aa3694fc01cd6ae6434d67f71f2c71a885305",
+    "canonicalLookupIRI": "http://purl.obolibrary.org/obo/UBERON_0013644",
+    "terms": [
+      {
+        "label": "duodenal ampulla",
+        "iri": "http://purl.obolibrary.org/obo/UBERON_0013644",
+        "isObsolete": false
+      }
+    ]
+  }
+]

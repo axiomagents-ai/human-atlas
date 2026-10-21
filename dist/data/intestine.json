@@ -1,0 +1,1275 @@
+[
+  {
+    "id": "si-female-2",
+    "name": "Superior part of duodenum \u00b7 qualified source",
+    "reference": "female",
+    "group": "region",
+    "role": "FMA:7206",
+    "summary": "A source-labelled intestinal surface, retained in its original reference frame. This does not reconstruct microscopic villi, crypts, cells or nutrient transport.",
+    "sourceName": "VH_F_duodenum_superior",
+    "sourceLabel": "superior part of duodenum",
+    "sourceConcept": "FMA:7206",
+    "sourceNode": 2,
+    "sourceMesh": 0,
+    "sourceParent": 1,
+    "sourceAncestors": [
+      1,
+      0
+    ],
+    "sourceFile": "VH_F_Small_Intestine.glb",
+    "sourceSHA256": "34cc2d8aa0c782080cadc2e8474a727dce50f829bec3a4857202eba97e110efb",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSmallIntestine",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "superior part of duodenum",
+      "ontologyid": "FMA:7206",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_14926",
+      "glb_file_of_single_organs": "VH_F_Small_Intestine&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 1,
+      "NORMAL": 2
+    },
+    "identityUncertain": true,
+    "labelNote": "Source identity conflict: ontologyid FMA:7206 differs from representation_of FMA_14926. Label and both raw fields retained; no automatic counterpart.",
+    "sources": [
+      "hra-intestine-female"
+    ],
+    "synonyms": [
+      "superior part of duodenum",
+      "duodenum superior",
+      "female"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.18.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 648,
+    "triangles": 1224,
+    "positionSHA256": "443de8a860566f9eed60c451458d4c88540921996d88589ceef8630a1f522798",
+    "normalSHA256": "9e72b6d3dcbe25e2b0e595c8b12273224cbd59a6be2181ac7f3aff3b8dacca12",
+    "indexSHA256": "6d8aa555e63e7499d0cec96508af7a09505819af6d1321e75f6cf79ec0c9a3fa",
+    "bounds": [
+      [
+        -0.04969744011759758,
+        0.2450709044933319,
+        -0.0691952183842659
+      ],
+      [
+        -0.011244631372392178,
+        0.2961168587207794,
+        -0.00022676089429296553
+      ]
+    ]
+  },
+  {
+    "id": "si-female-3",
+    "name": "Duodenal ampulla",
+    "reference": "female",
+    "group": "region",
+    "role": "UBERON:0013644",
+    "summary": "A source-labelled intestinal surface, retained in its original reference frame. This does not reconstruct microscopic villi, crypts, cells or nutrient transport.",
+    "sourceName": "VH_F_duodenal_ampulla",
+    "sourceLabel": "duodenal ampulla",
+    "sourceConcept": "UBERON:0013644",
+    "sourceNode": 3,
+    "sourceMesh": 1,
+    "sourceParent": 2,
+    "sourceAncestors": [
+      2,
+      1,
+      0
+    ],
+    "sourceFile": "VH_F_Small_Intestine.glb",
+    "sourceSHA256": "34cc2d8aa0c782080cadc2e8474a727dce50f829bec3a4857202eba97e110efb",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSmallIntestine",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "duodenal ampulla",
+      "ontologyid": "UBERON:0013644",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0013644",
+      "glb_file_of_single_organs": "VH_F_Small_Intestine&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 4,
+      "NORMAL": 5
+    },
+    "identityUncertain": false,
+    "labelNote": "Gross source surface only. No villus, crypt, cellular or nutrient-route geometry is registered here.",
+    "sources": [
+      "hra-intestine-female"
+    ],
+    "synonyms": [
+      "duodenal ampulla",
+      "duodenal ampulla",
+      "female"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.18.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 576,
+    "triangles": 1116,
+    "positionSHA256": "ced850712438eb8f297fae6964e0b753efc2f1fbafee68f2db42b601b75c6dcb",
+    "normalSHA256": "39bc19347c5d95488b83b88d335e60265303e39d71ef1d0ec9f1e666408ae222",
+    "indexSHA256": "bdd1e07cea4ec93c9dd2d4d78ece56de134ab5a9030a44d0d69241b3a7c237c0",
+    "bounds": [
+      [
+        -0.03970484808087349,
+        0.23337292671203613,
+        -0.023482434451580048
+      ],
+      [
+        -0.01093993242830038,
+        0.26252466440200806,
+        0.006455487571656704
+      ]
+    ]
+  },
+  {
+    "id": "si-female-4",
+    "name": "Descending part of duodenum",
+    "reference": "female",
+    "group": "region",
+    "role": "FMA:14928",
+    "summary": "A source-labelled intestinal surface, retained in its original reference frame. This does not reconstruct microscopic villi, crypts, cells or nutrient transport.",
+    "sourceName": "VH_F_duodenum_descending",
+    "sourceLabel": "descending part of duodenum",
+    "sourceConcept": "FMA:14928",
+    "sourceNode": 4,
+    "sourceMesh": 2,
+    "sourceParent": 1,
+    "sourceAncestors": [
+      1,
+      0
+    ],
+    "sourceFile": "VH_F_Small_Intestine.glb",
+    "sourceSHA256": "34cc2d8aa0c782080cadc2e8474a727dce50f829bec3a4857202eba97e110efb",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSmallIntestine",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "descending part of duodenum",
+      "ontologyid": "FMA:14928",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_14928",
+      "glb_file_of_single_organs": "VH_F_Small_Intestine&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 7,
+      "NORMAL": 8
+    },
+    "identityUncertain": false,
+    "labelNote": "Gross source surface only. No villus, crypt, cellular or nutrient-route geometry is registered here.",
+    "sources": [
+      "hra-intestine-female"
+    ],
+    "synonyms": [
+      "descending part of duodenum",
+      "duodenum descending",
+      "female"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.18.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 504,
+    "triangles": 936,
+    "positionSHA256": "e3716e922dbe591f09faa94aa7eb05be515c4b667117362a7c66dc2b2a636eb8",
+    "normalSHA256": "aad71d56854dc8e2d35c359e52060df2a61eb247c52c314b015759d87a979b66",
+    "indexSHA256": "7a2b984c277bf18870ce2244fd1dc7df88f5d50b2f1b50bf48b9129f9c9eae77",
+    "bounds": [
+      [
+        -0.06652910262346268,
+        0.2327936291694641,
+        -0.07816566526889801
+      ],
+      [
+        -0.0313403382897377,
+        0.29284408688545227,
+        -0.05146569758653641
+      ]
+    ]
+  },
+  {
+    "id": "si-female-5",
+    "name": "Sphincter of hepatopancreatic ampulla",
+    "reference": "female",
+    "group": "region",
+    "role": "FMA:15077",
+    "summary": "A source-labelled intestinal surface, retained in its original reference frame. This does not reconstruct microscopic villi, crypts, cells or nutrient transport.",
+    "sourceName": "VH_F_sphincter_of_heptopancreatic_ampulla",
+    "sourceLabel": "Sphincter of hepatopancreatic ampulla",
+    "sourceConcept": "FMA:15077",
+    "sourceNode": 5,
+    "sourceMesh": 3,
+    "sourceParent": 1,
+    "sourceAncestors": [
+      1,
+      0
+    ],
+    "sourceFile": "VH_F_Small_Intestine.glb",
+    "sourceSHA256": "34cc2d8aa0c782080cadc2e8474a727dce50f829bec3a4857202eba97e110efb",
+    "sourceExtras": {
+      "currentUVSet": "DiffuseUV",
+      "anatomical_structure_of": "#VHFSmallIntestine",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "Sphincter of hepatopancreatic ampulla",
+      "ontologyid": "FMA:15077",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_15077",
+      "glb_file_of_single_organs": "VH_F_Small_Intestine&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 10,
+      "TANGENT": 11,
+      "NORMAL": 12,
+      "TEXCOORD_0": 13
+    },
+    "identityUncertain": false,
+    "labelNote": "Gross source surface only. No villus, crypt, cellular or nutrient-route geometry is registered here.",
+    "sources": [
+      "hra-intestine-female"
+    ],
+    "synonyms": [
+      "Sphincter of hepatopancreatic ampulla",
+      "sphincter of heptopancreatic ampulla",
+      "female"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.18.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 2145,
+    "triangles": 4096,
+    "positionSHA256": "91e28676f69dd12b43f0ef23bd8220ba61ddaaecc20537de5ac8f84ae8e58d82",
+    "normalSHA256": "065005afc9d91e92f6b459d47317245cb735ff3d94d92bc0ff2760af5233189c",
+    "indexSHA256": "ae4f1fa1333596b67b0d07024579f51890f506088a74d2b2d51643881f2ca8cc",
+    "bounds": [
+      [
+        -0.04710467532277107,
+        0.2449089139699936,
+        -0.06469082087278366
+      ],
+      [
+        -0.04212590679526329,
+        0.2500806748867035,
+        -0.059655673801898956
+      ]
+    ]
+  },
+  {
+    "id": "si-female-6",
+    "name": "Ascending part of duodenum",
+    "reference": "female",
+    "group": "region",
+    "role": "FMA:14930",
+    "summary": "A source-labelled intestinal surface, retained in its original reference frame. This does not reconstruct microscopic villi, crypts, cells or nutrient transport.",
+    "sourceName": "VH_F_duodenum_ascending",
+    "sourceLabel": "ascending part of duodenum",
+    "sourceConcept": "FMA:14930",
+    "sourceNode": 6,
+    "sourceMesh": 4,
+    "sourceParent": 1,
+    "sourceAncestors": [
+      1,
+      0
+    ],
+    "sourceFile": "VH_F_Small_Intestine.glb",
+    "sourceSHA256": "34cc2d8aa0c782080cadc2e8474a727dce50f829bec3a4857202eba97e110efb",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSmallIntestine",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "ascending part of duodenum",
+      "ontologyid": "FMA:14930",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_14930",
+      "glb_file_of_single_organs": "VH_F_Small_Intestine&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 15,
+      "NORMAL": 16
+    },
+    "identityUncertain": false,
+    "labelNote": "Gross source surface only. No villus, crypt, cellular or nutrient-route geometry is registered here.",
+    "sources": [
+      "hra-intestine-female"
+    ],
+    "synonyms": [
+      "ascending part of duodenum",
+      "duodenum ascending",
+      "female"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.18.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 288,
+    "triangles": 504,
+    "positionSHA256": "62abcdc43661e46b63f83a6bd67279e5bc8b0190c37ec3dc8b18cfca18c64f4f",
+    "normalSHA256": "093e53d60919e9c42f91e2ac88740483c2c03b8e64251e4355a644e88ae96716",
+    "indexSHA256": "71895c62849fdc1a613ccd5febcc99b2b17a827cd895b0db2256fe45f5ecb24f",
+    "bounds": [
+      [
+        -0.005242888815701008,
+        0.23057903349399567,
+        -0.06619530916213989
+      ],
+      [
+        0.02155720628798008,
+        0.25613832473754883,
+        -0.024763358756899834
+      ]
+    ]
+  },
+  {
+    "id": "si-female-7",
+    "name": "Horizontal part of duodenum",
+    "reference": "female",
+    "group": "region",
+    "role": "FMA:14929",
+    "summary": "A source-labelled intestinal surface, retained in its original reference frame. This does not reconstruct microscopic villi, crypts, cells or nutrient transport.",
+    "sourceName": "VH_F_duodenum_horizontal",
+    "sourceLabel": "horizontal part of duodenum",
+    "sourceConcept": "FMA:14929",
+    "sourceNode": 7,
+    "sourceMesh": 5,
+    "sourceParent": 1,
+    "sourceAncestors": [
+      1,
+      0
+    ],
+    "sourceFile": "VH_F_Small_Intestine.glb",
+    "sourceSHA256": "34cc2d8aa0c782080cadc2e8474a727dce50f829bec3a4857202eba97e110efb",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSmallIntestine",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "horizontal part of duodenum",
+      "ontologyid": "FMA:14929",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_14929",
+      "glb_file_of_single_organs": "VH_F_Small_Intestine&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 18,
+      "NORMAL": 19
+    },
+    "identityUncertain": false,
+    "labelNote": "Gross source surface only. No villus, crypt, cellular or nutrient-route geometry is registered here.",
+    "sources": [
+      "hra-intestine-female"
+    ],
+    "synonyms": [
+      "horizontal part of duodenum",
+      "duodenum horizontal",
+      "female"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.18.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 576,
+    "triangles": 1080,
+    "positionSHA256": "ce1ec6eb3efd91fba0fc971e4613aca2bb6fae829506eb1fd8b5243b38bcf462",
+    "normalSHA256": "5dd0d84ab5af7cb5a05a0b45b9fb134ee7657901dcbd83e2904ffd03a7c34d66",
+    "indexSHA256": "545b9b0928f8aed748584fe792674fe5017e2ff4817ee98066b5ad01d3d41e21",
+    "bounds": [
+      [
+        -0.05628524348139763,
+        0.21866874396800995,
+        -0.07272207736968994
+      ],
+      [
+        0.008575943298637867,
+        0.24616003036499023,
+        -0.045003850013017654
+      ]
+    ]
+  },
+  {
+    "id": "si-female-8",
+    "name": "Jejunum",
+    "reference": "female",
+    "group": "region",
+    "role": "UBERON:0002115",
+    "summary": "A source-labelled intestinal surface, retained in its original reference frame. This does not reconstruct microscopic villi, crypts, cells or nutrient transport.",
+    "sourceName": "VH_F_jejenum",
+    "sourceLabel": "jejunum",
+    "sourceConcept": "UBERON:0002115",
+    "sourceNode": 8,
+    "sourceMesh": 6,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceFile": "VH_F_Small_Intestine.glb",
+    "sourceSHA256": "34cc2d8aa0c782080cadc2e8474a727dce50f829bec3a4857202eba97e110efb",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSmallIntestine",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "jejunum",
+      "ontologyid": "UBERON:0002115",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002115",
+      "glb_file_of_single_organs": "VH_F_Small_Intestine&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 21,
+      "NORMAL": 22
+    },
+    "identityUncertain": false,
+    "labelNote": "Gross source surface only. No villus, crypt, cellular or nutrient-route geometry is registered here.",
+    "sources": [
+      "hra-intestine-female"
+    ],
+    "synonyms": [
+      "jejunum",
+      "jejenum",
+      "female"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.18.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 5726,
+    "triangles": 11380,
+    "positionSHA256": "7990adc5ea6b33b0a242af528f576d4d1c6d7bcafae76d99356dadc149113e1a",
+    "normalSHA256": "ab716b0dff34a8b62b1f7a7c7967015d1c3ec690d3a21dc2f11a42e84103bd31",
+    "indexSHA256": "c872f9bcfe68f71d19486ee94debbea3240eef6cf0046ed19987058df82f00a9",
+    "bounds": [
+      [
+        -0.06212623044848442,
+        0.11441478133201599,
+        -0.07333412766456604
+      ],
+      [
+        0.0744376927614212,
+        0.25182873010635376,
+        -0.008929028175771236
+      ]
+    ]
+  },
+  {
+    "id": "si-female-9",
+    "name": "Ileum",
+    "reference": "female",
+    "group": "region",
+    "role": "UBERON:0002116",
+    "summary": "A source-labelled intestinal surface, retained in its original reference frame. This does not reconstruct microscopic villi, crypts, cells or nutrient transport.",
+    "sourceName": "VH_F_ileum",
+    "sourceLabel": "ileum",
+    "sourceConcept": "UBERON:0002116",
+    "sourceNode": 9,
+    "sourceMesh": 7,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceFile": "VH_F_Small_Intestine.glb",
+    "sourceSHA256": "34cc2d8aa0c782080cadc2e8474a727dce50f829bec3a4857202eba97e110efb",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSmallIntestine",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "ileum",
+      "ontologyid": "UBERON:0002116",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002116",
+      "glb_file_of_single_organs": "VH_F_Small_Intestine&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 24,
+      "NORMAL": 25
+    },
+    "identityUncertain": false,
+    "labelNote": "Gross source surface only. No villus, crypt, cellular or nutrient-route geometry is registered here.",
+    "sources": [
+      "hra-intestine-female"
+    ],
+    "synonyms": [
+      "ileum",
+      "ileum",
+      "female"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.18.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 10578,
+    "triangles": 21084,
+    "positionSHA256": "114d9c5310d864ceefa430f52bc34ac77b148fc518f052489f772a2bc797856d",
+    "normalSHA256": "9e9257126da1b1b714fe4b9014f16d0129e2de547dcffa33d5cc66ccea2a0057",
+    "indexSHA256": "7e7a114735c68b1be4dc117e741d61108f5662ee90bff7adfd4f24d1fa2f8823",
+    "bounds": [
+      [
+        -0.08713378012180328,
+        0.07888415455818176,
+        -0.07697034627199173
+      ],
+      [
+        0.07300128042697906,
+        0.21305841207504272,
+        0.02182808890938759
+      ]
+    ]
+  },
+  {
+    "id": "si-female-10",
+    "name": "Distal part of ileum",
+    "reference": "female",
+    "group": "region",
+    "role": "FMA:14966",
+    "summary": "A source-labelled intestinal surface, retained in its original reference frame. This does not reconstruct microscopic villi, crypts, cells or nutrient transport.",
+    "sourceName": "VH_F_ileum_terminal",
+    "sourceLabel": "distal part of ileum",
+    "sourceConcept": "FMA:14966",
+    "sourceNode": 10,
+    "sourceMesh": 8,
+    "sourceParent": 9,
+    "sourceAncestors": [
+      9,
+      0
+    ],
+    "sourceFile": "VH_F_Small_Intestine.glb",
+    "sourceSHA256": "34cc2d8aa0c782080cadc2e8474a727dce50f829bec3a4857202eba97e110efb",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSmallIntestine",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "distal part of ileum",
+      "ontologyid": "FMA:14966",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_14966",
+      "glb_file_of_single_organs": "VH_F_Small_Intestine&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 27,
+      "NORMAL": 28
+    },
+    "identityUncertain": false,
+    "labelNote": "Gross source surface only. No villus, crypt, cellular or nutrient-route geometry is registered here.",
+    "sources": [
+      "hra-intestine-female"
+    ],
+    "synonyms": [
+      "distal part of ileum",
+      "ileum terminal",
+      "female"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.18.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 1184,
+    "triangles": 2332,
+    "positionSHA256": "a16a7f29d4f01c8ae33d774cbb3005f152444a9f6933d55cdb853a2ef506ec2b",
+    "normalSHA256": "a87693373091b3c8d92632476d0e663b02c2d43e4b9d5791395c1e1c80136826",
+    "indexSHA256": "aa6fc2a86ce2e6d7abdf766ba1a7f25354e4100bffc8654910be3c2e907f3031",
+    "bounds": [
+      [
+        -0.07948146760463715,
+        0.09167812764644623,
+        -0.04221899434924126
+      ],
+      [
+        -0.007495788857340813,
+        0.15927056968212128,
+        -0.026971207931637764
+      ]
+    ]
+  },
+  {
+    "id": "si-male-1",
+    "name": "Ileum",
+    "reference": "male",
+    "group": "region",
+    "role": "UBERON:0002116",
+    "summary": "A source-labelled intestinal surface, retained in its original reference frame. This does not reconstruct microscopic villi, crypts, cells or nutrient transport.",
+    "sourceName": "VH_M_ileum",
+    "sourceLabel": "ileum",
+    "sourceConcept": "UBERON:0002116",
+    "sourceNode": 1,
+    "sourceMesh": 0,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceFile": "VH_M_Small_Intestine.glb",
+    "sourceSHA256": "e9d05a22c0132d375f8c242ad491ea68365681904cb391e648187de5247b4570",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSmallIntestine",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "ileum",
+      "ontologyid": "UBERON:0002116",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002116",
+      "glb_file_of_single_organs": "VH_M_Small_Intestine&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 1,
+      "NORMAL": 2
+    },
+    "identityUncertain": false,
+    "labelNote": "Gross source surface only. No villus, crypt, cellular or nutrient-route geometry is registered here.",
+    "sources": [
+      "hra-intestine-male"
+    ],
+    "synonyms": [
+      "ileum",
+      "ileum",
+      "male"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.18.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 3651,
+    "triangles": 7272,
+    "positionSHA256": "98a9f7d765477ac46e462a906c09fb23f49be74f18ba9ccdb363e2ced36df098",
+    "normalSHA256": "3b629fc4d5353b05c82e7ded1be639c65460cd36831f25c60227cb921acadab8",
+    "indexSHA256": "5dc49456ab6b218dc397d29974a8d542c88ceb78a625a03af8de048d799eae01",
+    "bounds": [
+      [
+        -0.06174842640757561,
+        0.09983012825250626,
+        0.017616987228393555
+      ],
+      [
+        0.08484277874231339,
+        0.23576140403747559,
+        0.12413256615400314
+      ]
+    ]
+  },
+  {
+    "id": "si-male-2",
+    "name": "Distal part of ileum",
+    "reference": "male",
+    "group": "region",
+    "role": "FMA:14966",
+    "summary": "A source-labelled intestinal surface, retained in its original reference frame. This does not reconstruct microscopic villi, crypts, cells or nutrient transport.",
+    "sourceName": "VH_M_ileum_terminal",
+    "sourceLabel": "distal part of ileum",
+    "sourceConcept": "FMA:14966",
+    "sourceNode": 2,
+    "sourceMesh": 1,
+    "sourceParent": 1,
+    "sourceAncestors": [
+      1,
+      0
+    ],
+    "sourceFile": "VH_M_Small_Intestine.glb",
+    "sourceSHA256": "e9d05a22c0132d375f8c242ad491ea68365681904cb391e648187de5247b4570",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSmallIntestine",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "distal part of ileum",
+      "ontologyid": "FMA:14966",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_14966",
+      "glb_file_of_single_organs": "VH_M_Small_Intestine&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 4,
+      "NORMAL": 5
+    },
+    "identityUncertain": false,
+    "labelNote": "Gross source surface only. No villus, crypt, cellular or nutrient-route geometry is registered here.",
+    "sources": [
+      "hra-intestine-male"
+    ],
+    "synonyms": [
+      "distal part of ileum",
+      "ileum terminal",
+      "male"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.18.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 947,
+    "triangles": 1861,
+    "positionSHA256": "8de12d07a32dc6e9726872291652a6854c379d62728b84e12af1874262c63370",
+    "normalSHA256": "436b86bf40c6a358d398072ea235fa8699ac2a897e2d46ccfab3c3075072cef6",
+    "indexSHA256": "453d4dbf446f94d168129d58c343423379ebe021cdfd15c6d4e0abe00ecc6adb",
+    "bounds": [
+      [
+        -0.04856409132480621,
+        0.10693641752004623,
+        0.020713167265057564
+      ],
+      [
+        0.016950568184256554,
+        0.19530841708183289,
+        0.06591035425662994
+      ]
+    ]
+  },
+  {
+    "id": "si-male-3",
+    "name": "Jejunum",
+    "reference": "male",
+    "group": "region",
+    "role": "UBERON:0002115",
+    "summary": "A source-labelled intestinal surface, retained in its original reference frame. This does not reconstruct microscopic villi, crypts, cells or nutrient transport.",
+    "sourceName": "VH_M_jejunum",
+    "sourceLabel": "jejunum",
+    "sourceConcept": "UBERON:0002115",
+    "sourceNode": 3,
+    "sourceMesh": 2,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceFile": "VH_M_Small_Intestine.glb",
+    "sourceSHA256": "e9d05a22c0132d375f8c242ad491ea68365681904cb391e648187de5247b4570",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSmallIntestine",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "jejunum",
+      "ontologyid": "UBERON:0002115",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002115",
+      "glb_file_of_single_organs": "VH_M_Small_Intestine&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 7,
+      "NORMAL": 8
+    },
+    "identityUncertain": false,
+    "labelNote": "Gross source surface only. No villus, crypt, cellular or nutrient-route geometry is registered here.",
+    "sources": [
+      "hra-intestine-male"
+    ],
+    "synonyms": [
+      "jejunum",
+      "jejunum",
+      "male"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.18.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 9907,
+    "triangles": 19739,
+    "positionSHA256": "dc9c330d16edcef788b8e68d7d49f26f57ed6d9b8490f8dd680b4a5f2474ffb0",
+    "normalSHA256": "500e3024ecbde713b8bfa99f4ba3ff6f17cbe4f6b18f445d813a3e5550198ad5",
+    "indexSHA256": "cbb9ad42dfc86b5e6bfc1524066a706c1ca27b0fb433cba1a0fedc8a4ab8cd13",
+    "bounds": [
+      [
+        -0.02443891391158104,
+        0.1942894011735916,
+        0.001969575881958008
+      ],
+      [
+        0.12623387575149536,
+        0.36412444710731506,
+        0.11812976747751236
+      ]
+    ]
+  },
+  {
+    "id": "si-male-5",
+    "name": "Ascending part of duodenum",
+    "reference": "male",
+    "group": "region",
+    "role": "FMA:14930",
+    "summary": "A source-labelled intestinal surface, retained in its original reference frame. This does not reconstruct microscopic villi, crypts, cells or nutrient transport.",
+    "sourceName": "VH_M_duodenum_ascending",
+    "sourceLabel": "ascending part of duodenum",
+    "sourceConcept": "FMA:14930",
+    "sourceNode": 5,
+    "sourceMesh": 3,
+    "sourceParent": 4,
+    "sourceAncestors": [
+      4,
+      0
+    ],
+    "sourceFile": "VH_M_Small_Intestine.glb",
+    "sourceSHA256": "e9d05a22c0132d375f8c242ad491ea68365681904cb391e648187de5247b4570",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSmallIntestine",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "ascending part of duodenum",
+      "ontologyid": "FMA:14930",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_14930",
+      "glb_file_of_single_organs": "VH_M_Small_Intestine&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 10,
+      "NORMAL": 11
+    },
+    "identityUncertain": false,
+    "labelNote": "Gross source surface only. No villus, crypt, cellular or nutrient-route geometry is registered here.",
+    "sources": [
+      "hra-intestine-male"
+    ],
+    "synonyms": [
+      "ascending part of duodenum",
+      "duodenum ascending",
+      "male"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.18.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 528,
+    "triangles": 982,
+    "positionSHA256": "e08d0dde3e2919e3479eed8bb6e88a421c9b1a2500d736d3d529f777c3407144",
+    "normalSHA256": "8786b9bf38e13cd92b893b0fbe1cce4ccc1bec169759a66fa97f7bed68ef23ad",
+    "indexSHA256": "d225eb6ac5c4e3cddb082d358ee97dbf74e5add0d1dc74a92b5807c221c81894",
+    "bounds": [
+      [
+        0.008911781013011932,
+        0.29076841473579407,
+        0.024473389610648155
+      ],
+      [
+        0.05835217237472534,
+        0.35069242119789124,
+        0.049439363181591034
+      ]
+    ]
+  },
+  {
+    "id": "si-male-6",
+    "name": "Descending part of duodenum",
+    "reference": "male",
+    "group": "region",
+    "role": "FMA:14928",
+    "summary": "A source-labelled intestinal surface, retained in its original reference frame. This does not reconstruct microscopic villi, crypts, cells or nutrient transport.",
+    "sourceName": "VH_M_duodenum_descending",
+    "sourceLabel": "descending part of duodenum",
+    "sourceConcept": "FMA:14928",
+    "sourceNode": 6,
+    "sourceMesh": 4,
+    "sourceParent": 4,
+    "sourceAncestors": [
+      4,
+      0
+    ],
+    "sourceFile": "VH_M_Small_Intestine.glb",
+    "sourceSHA256": "e9d05a22c0132d375f8c242ad491ea68365681904cb391e648187de5247b4570",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSmallIntestine",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "descending part of duodenum",
+      "ontologyid": "FMA:14928",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_14928",
+      "glb_file_of_single_organs": "VH_M_Small_Intestine&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 13,
+      "NORMAL": 14
+    },
+    "identityUncertain": false,
+    "labelNote": "Gross source surface only. No villus, crypt, cellular or nutrient-route geometry is registered here.",
+    "sources": [
+      "hra-intestine-male"
+    ],
+    "synonyms": [
+      "descending part of duodenum",
+      "duodenum descending",
+      "male"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.18.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 365,
+    "triangles": 654,
+    "positionSHA256": "57d94453ccfa58ff287277fb1039fe5d87b24f3047447c60c8425e51e6c9083c",
+    "normalSHA256": "720a016452318a32818cec7b9ae1e168e61353c97c6cc185f19c4c1e4617024c",
+    "indexSHA256": "93f7e14459b8721ac8932bafc34fbc4346ed0e64689f5422c0d72a2c58568dcd",
+    "bounds": [
+      [
+        -0.04934873431921005,
+        0.28957343101501465,
+        0.010133132338523865
+      ],
+      [
+        -0.022350024431943893,
+        0.3564353883266449,
+        0.03443266823887825
+      ]
+    ]
+  },
+  {
+    "id": "si-male-7",
+    "name": "Horizontal part of duodenum",
+    "reference": "male",
+    "group": "region",
+    "role": "FMA:14929",
+    "summary": "A source-labelled intestinal surface, retained in its original reference frame. This does not reconstruct microscopic villi, crypts, cells or nutrient transport.",
+    "sourceName": "VH_M_duodenum_horizonal",
+    "sourceLabel": "horizontal part of duodenum",
+    "sourceConcept": "FMA:14929",
+    "sourceNode": 7,
+    "sourceMesh": 5,
+    "sourceParent": 4,
+    "sourceAncestors": [
+      4,
+      0
+    ],
+    "sourceFile": "VH_M_Small_Intestine.glb",
+    "sourceSHA256": "e9d05a22c0132d375f8c242ad491ea68365681904cb391e648187de5247b4570",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSmallIntestine",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "horizontal part of duodenum",
+      "ontologyid": "FMA:14929",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_14929",
+      "glb_file_of_single_organs": "VH_M_Small_Intestine&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 16,
+      "NORMAL": 17
+    },
+    "identityUncertain": false,
+    "labelNote": "Gross source surface only. No villus, crypt, cellular or nutrient-route geometry is registered here.",
+    "sources": [
+      "hra-intestine-male"
+    ],
+    "synonyms": [
+      "horizontal part of duodenum",
+      "duodenum horizonal",
+      "male"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.18.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 441,
+    "triangles": 808,
+    "positionSHA256": "f940749f5749f1c6f9d9bf22b0ff472fc6b99856ebb9a1b376cc49437d1f7870",
+    "normalSHA256": "d5ac5406cb9edd37dd727f8b5e0e1dac06f05373f4c136f108689bedb77ffe8e",
+    "indexSHA256": "fa66e69bc66d85d0914c609fe6ca57c2eab01c830d9037672cd51e2b18b457da",
+    "bounds": [
+      [
+        -0.04086591675877571,
+        0.273224413394928,
+        0.012680234387516975
+      ],
+      [
+        0.023262977600097656,
+        0.3041774034500122,
+        0.04344857111573219
+      ]
+    ]
+  },
+  {
+    "id": "si-male-8",
+    "name": "Superior part of duodenum \u00b7 qualified source",
+    "reference": "male",
+    "group": "region",
+    "role": "FMA:7206",
+    "summary": "A source-labelled intestinal surface, retained in its original reference frame. This does not reconstruct microscopic villi, crypts, cells or nutrient transport.",
+    "sourceName": "VH_M_duodenum_superior",
+    "sourceLabel": "superior part of duodenum",
+    "sourceConcept": "FMA:7206",
+    "sourceNode": 8,
+    "sourceMesh": 6,
+    "sourceParent": 4,
+    "sourceAncestors": [
+      4,
+      0
+    ],
+    "sourceFile": "VH_M_Small_Intestine.glb",
+    "sourceSHA256": "e9d05a22c0132d375f8c242ad491ea68365681904cb391e648187de5247b4570",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSmallIntestine",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "superior part of duodenum",
+      "ontologyid": "FMA:7206",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_14926",
+      "glb_file_of_single_organs": "VH_M_Small_Intestine&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 19,
+      "NORMAL": 20
+    },
+    "identityUncertain": true,
+    "labelNote": "Source identity conflict: ontologyid FMA:7206 differs from representation_of FMA_14926. Label and both raw fields retained; no automatic counterpart.",
+    "sources": [
+      "hra-intestine-male"
+    ],
+    "synonyms": [
+      "superior part of duodenum",
+      "duodenum superior",
+      "male"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.18.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 278,
+    "triangles": 482,
+    "positionSHA256": "0f575cd643c8f4b2803defeb45ade3d77cf5bd3c96b3a090c93258ffc64d4e36",
+    "normalSHA256": "5ebb45e000c9bea8f1cb79f15e69b455fba65e97a39f438fa40a56d7ce24cf81",
+    "indexSHA256": "5438212d19db16718d2ea33178a156dbbc87a1d1c65143abb5803b27ec825058",
+    "bounds": [
+      [
+        -0.042092110961675644,
+        0.34228745102882385,
+        0.02000858262181282
+      ],
+      [
+        0.002836799481883645,
+        0.3652014136314392,
+        0.06754076480865479
+      ]
+    ]
+  },
+  {
+    "id": "si-male-9",
+    "name": "Duodenal ampulla",
+    "reference": "male",
+    "group": "region",
+    "role": "UBERON:0013644",
+    "summary": "A source-labelled intestinal surface, retained in its original reference frame. This does not reconstruct microscopic villi, crypts, cells or nutrient transport.",
+    "sourceName": "VH_M_duodenal_ampulla",
+    "sourceLabel": "duodenal ampulla",
+    "sourceConcept": "UBERON:0013644",
+    "sourceNode": 9,
+    "sourceMesh": 7,
+    "sourceParent": 8,
+    "sourceAncestors": [
+      8,
+      4,
+      0
+    ],
+    "sourceFile": "VH_M_Small_Intestine.glb",
+    "sourceSHA256": "e9d05a22c0132d375f8c242ad491ea68365681904cb391e648187de5247b4570",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSmallIntestine",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "duodenal ampulla",
+      "ontologyid": "UBERON:0013644",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0013644",
+      "glb_file_of_single_organs": "VH_M_Small_Intestine&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 22,
+      "NORMAL": 23
+    },
+    "identityUncertain": false,
+    "labelNote": "Gross source surface only. No villus, crypt, cellular or nutrient-route geometry is registered here.",
+    "sources": [
+      "hra-intestine-male"
+    ],
+    "synonyms": [
+      "duodenal ampulla",
+      "duodenal ampulla",
+      "male"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.18.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 180,
+    "triangles": 324,
+    "positionSHA256": "4df2bc34e5869ecdb73572506fefbc3086d92891461478882e3e8826aad87fbe",
+    "normalSHA256": "593cb96fd1f7ac235ceb360fe62dbe0c5bd1a3cc9ec5859df26e9432767d292e",
+    "indexSHA256": "706f6542c818309013fb161f3837fb2e3201213f36c5d6273d72460fa366ada2",
+    "bounds": [
+      [
+        -0.012253627181053162,
+        0.3408154249191284,
+        0.05488516762852669
+      ],
+      [
+        0.010350875556468964,
+        0.3627224564552307,
+        0.0780576691031456
+      ]
+    ]
+  },
+  {
+    "id": "si-male-10",
+    "name": "Sphincter of hepatopancreatic ampulla",
+    "reference": "male",
+    "group": "region",
+    "role": "FMA:15077",
+    "summary": "A source-labelled intestinal surface, retained in its original reference frame. This does not reconstruct microscopic villi, crypts, cells or nutrient transport.",
+    "sourceName": "VH_M_sphincter_of_hepatopancreatic_ampulla",
+    "sourceLabel": "Sphincter of hepatopancreatic ampulla",
+    "sourceConcept": "FMA:15077",
+    "sourceNode": 10,
+    "sourceMesh": 8,
+    "sourceParent": 4,
+    "sourceAncestors": [
+      4,
+      0
+    ],
+    "sourceFile": "VH_M_Small_Intestine.glb",
+    "sourceSHA256": "e9d05a22c0132d375f8c242ad491ea68365681904cb391e648187de5247b4570",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSmallIntestine",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "Sphincter of hepatopancreatic ampulla",
+      "ontologyid": "FMA:15077",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_15077",
+      "glb_file_of_single_organs": "VH_M_Small_Intestine&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 25,
+      "NORMAL": 26
+    },
+    "identityUncertain": false,
+    "labelNote": "Gross source surface only. No villus, crypt, cellular or nutrient-route geometry is registered here.",
+    "sources": [
+      "hra-intestine-male"
+    ],
+    "synonyms": [
+      "Sphincter of hepatopancreatic ampulla",
+      "sphincter of hepatopancreatic ampulla",
+      "male"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.18.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 323,
+    "triangles": 646,
+    "positionSHA256": "dd00d90121a04f3f318224312674e61bddfd5763cea5c7ccebded57c32f39582",
+    "normalSHA256": "443a3fa0ae6931c877ed45d5d98898fd15e5e59c5d07446db4917952fdc10a50",
+    "indexSHA256": "97821e5cdf8f942c58b11cef3efd118c9e89c815fd8b5a4bf14e0496566eb96c",
+    "bounds": [
+      [
+        -0.038969725370407104,
+        0.3058716654777527,
+        0.017492102459073067
+      ],
+      [
+        -0.032021310180425644,
+        0.31566566228866577,
+        0.02726251631975174
+      ]
+    ]
+  },
+  {
+    "id": "si-male-11",
+    "name": "Duodenal papilla \u00b7 qualified source",
+    "reference": "male",
+    "group": "region",
+    "role": "UBERON:0004914",
+    "summary": "A source-labelled intestinal surface, retained in its original reference frame. This does not reconstruct microscopic villi, crypts, cells or nutrient transport.",
+    "sourceName": "VH_M_papilla_of_santorini",
+    "sourceLabel": "duodenal papilla",
+    "sourceConcept": "UBERON:0004914",
+    "sourceNode": 11,
+    "sourceMesh": 9,
+    "sourceParent": 4,
+    "sourceAncestors": [
+      4,
+      0
+    ],
+    "sourceFile": "VH_M_Small_Intestine.glb",
+    "sourceSHA256": "e9d05a22c0132d375f8c242ad491ea68365681904cb391e648187de5247b4570",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSmallIntestine",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "duodenal papilla",
+      "ontologyid": "UBERON:0004914",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0004914",
+      "glb_file_of_single_organs": "VH_M_Small_Intestine&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 28,
+      "NORMAL": 29
+    },
+    "identityUncertain": true,
+    "labelNote": "Male-only source papilla: object name says papilla_of_santorini, but label/UBERON identify generic duodenal papilla. No minor-papilla assignment or female counterpart.",
+    "sources": [
+      "hra-intestine-male"
+    ],
+    "synonyms": [
+      "duodenal papilla",
+      "papilla of santorini",
+      "male"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.18.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 378,
+    "triangles": 756,
+    "positionSHA256": "97896eb049ee7cc858c0ea54d7f5f236ed1e583c6102cd0f6881ebf55d96b0e5",
+    "normalSHA256": "56325eb75cef76dfe3b4846c28697f81235cf87d55a673dfdda84c28b565bbc6",
+    "indexSHA256": "9ffb19b1151d945c80ba7a2f23b4228404fb7d878627a5b84f3c2b14ed3a6eb8",
+    "bounds": [
+      [
+        -0.033271025866270065,
+        0.33083364367485046,
+        0.022506769746541977
+      ],
+      [
+        -0.0317896269261837,
+        0.33304962515830994,
+        0.02447514422237873
+      ]
+    ]
+  }
+]
