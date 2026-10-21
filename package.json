@@ -1,6 +1,6 @@
 {
   "name": "human-atlas",
-  "version": "0.13.0",
+  "version": "0.14.0",
   "private": true,
   "type": "module",
   "description": "Private, source-linked anatomy research prototype",
@@ -15,6 +15,7 @@
     "check:urinary": "node scripts/check-urinary.mjs",
     "check:molecular": "node scripts/check-molecular.mjs",
     "check:learning": "node scripts/check-learning-review.mjs",
-    "release:inventory": "node scripts/prepare-release.mjs"
+    "release:inventory": "node scripts/prepare-release.mjs",
+    "check:heart": "python scripts/check-heart-source.py && node scripts/check-heart.mjs"
   }
 }

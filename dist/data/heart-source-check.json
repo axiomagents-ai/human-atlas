@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "version": "0.14.0",
+  "entries": 28,
+  "originalFiles": 2,
+  "verticesCompared": 125626,
+  "normalsCompared": 125626,
+  "orderedTrianglesCompared": 250033,
+  "allInterleavedSourceAccessorsPreserved": true,
+  "earlier3DAssetsPreserved": 15,
+  "assets": {
+    "assets/female-heart.glb": "ddd668085759645fc4484a87529d9b34a91f7621520a71f7eacf82483388b392",
+    "assets/male-heart.glb": "7ec4e6d59dd87eb59033429b502cac2c593cc6cb1d100b9f04ea57f935b1a290"
+  },
+  "medicalApproval": false,
+  "browserTested": false
+}

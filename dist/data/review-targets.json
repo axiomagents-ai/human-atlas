@@ -1,5 +1,5 @@
 {
-  "version": "0.13.0",
+  "version": "0.14.0",
   "modules": [
     {
       "id": "body",
@@ -4353,6 +4353,265 @@
       ]
     },
     {
+      "id": "heart",
+      "title": "Heart & circulation",
+      "href": "heart.html",
+      "targets": [
+        {
+          "id": "ht-female-septum",
+          "name": "Interventricular septum",
+          "href": "heart.html#stage=anatomy&reference=female&structure=ht-female-septum",
+          "reference": "female"
+        },
+        {
+          "id": "ht-female-left-atrium",
+          "name": "Left atrium",
+          "href": "heart.html#stage=anatomy&reference=female&structure=ht-female-left-atrium",
+          "reference": "female"
+        },
+        {
+          "id": "ht-female-left-ventricle",
+          "name": "Left ventricle",
+          "href": "heart.html#stage=anatomy&reference=female&structure=ht-female-left-ventricle",
+          "reference": "female"
+        },
+        {
+          "id": "ht-female-right-atrium",
+          "name": "Right atrium",
+          "href": "heart.html#stage=anatomy&reference=female&structure=ht-female-right-atrium",
+          "reference": "female"
+        },
+        {
+          "id": "ht-female-right-ventricle",
+          "name": "Right ventricle",
+          "href": "heart.html#stage=anatomy&reference=female&structure=ht-female-right-ventricle",
+          "reference": "female"
+        },
+        {
+          "id": "ht-female-papillary-anterior",
+          "name": "Papillary surface · source anterior",
+          "href": "heart.html#stage=anatomy&reference=female&structure=ht-female-papillary-anterior",
+          "reference": "female"
+        },
+        {
+          "id": "ht-female-papillary-anterolateral",
+          "name": "Papillary surface · source anterolateral",
+          "href": "heart.html#stage=anatomy&reference=female&structure=ht-female-papillary-anterolateral",
+          "reference": "female"
+        },
+        {
+          "id": "ht-female-papillary-septal",
+          "name": "Papillary surface · source septal",
+          "href": "heart.html#stage=anatomy&reference=female&structure=ht-female-papillary-septal",
+          "reference": "female"
+        },
+        {
+          "id": "ht-female-papillary-posterior",
+          "name": "Papillary surface · source posterior",
+          "href": "heart.html#stage=anatomy&reference=female&structure=ht-female-papillary-posterior",
+          "reference": "female"
+        },
+        {
+          "id": "ht-female-papillary-posteromedial",
+          "name": "Papillary surface · source posteromedial",
+          "href": "heart.html#stage=anatomy&reference=female&structure=ht-female-papillary-posteromedial",
+          "reference": "female"
+        },
+        {
+          "id": "ht-female-aortic",
+          "name": "Aortic valve",
+          "href": "heart.html#stage=anatomy&reference=female&structure=ht-female-aortic",
+          "reference": "female"
+        },
+        {
+          "id": "ht-female-pulmonary",
+          "name": "Pulmonary valve",
+          "href": "heart.html#stage=anatomy&reference=female&structure=ht-female-pulmonary",
+          "reference": "female"
+        },
+        {
+          "id": "ht-female-mitral",
+          "name": "Mitral valve",
+          "href": "heart.html#stage=anatomy&reference=female&structure=ht-female-mitral",
+          "reference": "female"
+        },
+        {
+          "id": "ht-female-tricuspid",
+          "name": "Tricuspid valve",
+          "href": "heart.html#stage=anatomy&reference=female&structure=ht-female-tricuspid",
+          "reference": "female"
+        },
+        {
+          "id": "ht-male-mitral",
+          "name": "Mitral valve",
+          "href": "heart.html#stage=anatomy&reference=male&structure=ht-male-mitral",
+          "reference": "male"
+        },
+        {
+          "id": "ht-male-tricuspid",
+          "name": "Tricuspid valve",
+          "href": "heart.html#stage=anatomy&reference=male&structure=ht-male-tricuspid",
+          "reference": "male"
+        },
+        {
+          "id": "ht-male-aortic",
+          "name": "Aortic valve",
+          "href": "heart.html#stage=anatomy&reference=male&structure=ht-male-aortic",
+          "reference": "male"
+        },
+        {
+          "id": "ht-male-pulmonary",
+          "name": "Pulmonary valve",
+          "href": "heart.html#stage=anatomy&reference=male&structure=ht-male-pulmonary",
+          "reference": "male"
+        },
+        {
+          "id": "ht-male-papillary-anterior",
+          "name": "Papillary surface · source anterior",
+          "href": "heart.html#stage=anatomy&reference=male&structure=ht-male-papillary-anterior",
+          "reference": "male"
+        },
+        {
+          "id": "ht-male-papillary-anterolateral",
+          "name": "Papillary surface · source anterolateral",
+          "href": "heart.html#stage=anatomy&reference=male&structure=ht-male-papillary-anterolateral",
+          "reference": "male"
+        },
+        {
+          "id": "ht-male-papillary-septal",
+          "name": "Papillary surface · source septal",
+          "href": "heart.html#stage=anatomy&reference=male&structure=ht-male-papillary-septal",
+          "reference": "male"
+        },
+        {
+          "id": "ht-male-papillary-posterior",
+          "name": "Papillary surface · source posterior",
+          "href": "heart.html#stage=anatomy&reference=male&structure=ht-male-papillary-posterior",
+          "reference": "male"
+        },
+        {
+          "id": "ht-male-papillary-posteromedial",
+          "name": "Papillary surface · source posteromedial",
+          "href": "heart.html#stage=anatomy&reference=male&structure=ht-male-papillary-posteromedial",
+          "reference": "male"
+        },
+        {
+          "id": "ht-male-left-atrium",
+          "name": "Left atrium",
+          "href": "heart.html#stage=anatomy&reference=male&structure=ht-male-left-atrium",
+          "reference": "male"
+        },
+        {
+          "id": "ht-male-right-atrium",
+          "name": "Right atrium",
+          "href": "heart.html#stage=anatomy&reference=male&structure=ht-male-right-atrium",
+          "reference": "male"
+        },
+        {
+          "id": "ht-male-right-ventricle",
+          "name": "Right ventricle",
+          "href": "heart.html#stage=anatomy&reference=male&structure=ht-male-right-ventricle",
+          "reference": "male"
+        },
+        {
+          "id": "ht-male-septum",
+          "name": "Interventricular septum",
+          "href": "heart.html#stage=anatomy&reference=male&structure=ht-male-septum",
+          "reference": "male"
+        },
+        {
+          "id": "ht-male-left-ventricle",
+          "name": "Left ventricle",
+          "href": "heart.html#stage=anatomy&reference=male&structure=ht-male-left-ventricle",
+          "reference": "male"
+        },
+        {
+          "id": "ht-route-body",
+          "name": "Systemic tissues",
+          "href": "heart.html#stage=circulation&part=ht-route-body",
+          "reference": null
+        },
+        {
+          "id": "ht-route-caval",
+          "name": "Caval return",
+          "href": "heart.html#stage=circulation&part=ht-route-caval",
+          "reference": null
+        },
+        {
+          "id": "ht-route-ra",
+          "name": "Right atrium",
+          "href": "heart.html#stage=circulation&part=ht-route-ra",
+          "reference": null
+        },
+        {
+          "id": "ht-route-tricuspid",
+          "name": "Tricuspid valve",
+          "href": "heart.html#stage=circulation&part=ht-route-tricuspid",
+          "reference": null
+        },
+        {
+          "id": "ht-route-rv",
+          "name": "Right ventricle",
+          "href": "heart.html#stage=circulation&part=ht-route-rv",
+          "reference": null
+        },
+        {
+          "id": "ht-route-pulmonary",
+          "name": "Pulmonary valve",
+          "href": "heart.html#stage=circulation&part=ht-route-pulmonary",
+          "reference": null
+        },
+        {
+          "id": "ht-route-pa",
+          "name": "Pulmonary arterial route",
+          "href": "heart.html#stage=circulation&part=ht-route-pa",
+          "reference": null
+        },
+        {
+          "id": "ht-route-lungs",
+          "name": "Pulmonary gas exchange",
+          "href": "heart.html#stage=circulation&part=ht-route-lungs",
+          "reference": null
+        },
+        {
+          "id": "ht-route-pv",
+          "name": "Pulmonary venous return",
+          "href": "heart.html#stage=circulation&part=ht-route-pv",
+          "reference": null
+        },
+        {
+          "id": "ht-route-la",
+          "name": "Left atrium",
+          "href": "heart.html#stage=circulation&part=ht-route-la",
+          "reference": null
+        },
+        {
+          "id": "ht-route-mitral",
+          "name": "Mitral valve",
+          "href": "heart.html#stage=circulation&part=ht-route-mitral",
+          "reference": null
+        },
+        {
+          "id": "ht-route-lv",
+          "name": "Left ventricle",
+          "href": "heart.html#stage=circulation&part=ht-route-lv",
+          "reference": null
+        },
+        {
+          "id": "ht-route-aortic",
+          "name": "Aortic valve",
+          "href": "heart.html#stage=circulation&part=ht-route-aortic",
+          "reference": null
+        },
+        {
+          "id": "ht-route-aorta",
+          "name": "Aortic route",
+          "href": "heart.html#stage=circulation&part=ht-route-aorta",
+          "reference": null
+        }
+      ]
+    },
+    {
       "id": "proteasome",
       "title": "Human 20S proteasome",
       "href": "molecular.html#entry=proteasome",
@@ -4601,6 +4860,30 @@
           "id": "registration",
           "name": "How should the kidney organ, schematic and microscopy views be connected?",
           "href": "learn.html#mode=practice&question=registration",
+          "reference": null
+        },
+        {
+          "id": "heart-tricuspid",
+          "name": "Which valve lies on the right atrium-to-right ventricle route?",
+          "href": "learn.html#mode=practice&question=heart-tricuspid",
+          "reference": null
+        },
+        {
+          "id": "heart-artery",
+          "name": "Why is the pulmonary artery an artery?",
+          "href": "learn.html#mode=practice&question=heart-artery",
+          "reference": null
+        },
+        {
+          "id": "heart-surface",
+          "name": "What does a labelled HRA chamber object establish in this atlas?",
+          "href": "learn.html#mode=practice&question=heart-surface",
+          "reference": null
+        },
+        {
+          "id": "heart-papillary",
+          "name": "How should the five papillary selections in one heart reference be counted?",
+          "href": "learn.html#mode=practice&question=heart-papillary",
           "reference": null
         }
       ]

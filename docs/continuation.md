@@ -8,7 +8,7 @@ audience, or claim medical approval. Explain material choices and uncertainty.
 ## Resume from durable source
 
 This repository is the authoritative checkpoint. The Site is
-`appgprj_6ad6f22ed1848191a7fa4d669f5bd1d1`, currently at research edition 0.13.0.
+`appgprj_6ad6f22ed1848191a7fa4d669f5bd1d1`, currently at research edition 0.14.0.
 Use Sites `get_site` and a fresh write credential, then the supported Sites
 source helper before editing. Never rely on scratch paths from a prior run.
 Read README, CHANGELOG, the phase documents, `dist/data/phase-status.json` and
@@ -27,7 +27,47 @@ another session owns uncommitted changes, do not overwrite them: leave that run
 undisturbed and report deferred work. Never force-push to resolve concurrent
 changes. Re-read newer checkpoints and reconcile through the supported helper.
 
-## Current urinary, molecular and learning checkpoint (0.13.0)
+## Current heart checkpoint (0.14.0)
+
+Read `docs/phase-5-heart.md`. `heart.html` now supplies 14 female and 14 male
+HRA source selections: four chamber surfaces, one septum, four static valves
+and five source papillary muscle/head surfaces per reference. All 125626
+positions/normals and 250033 ordered triangles match the retained originals.
+The 2.09 MB female and 3.95 MB male GLBs are separate source frames. Preserve
+all 15 earlier GLBs and their baseline hashes; no registration or source movement.
+
+Papillary names remain source-qualified; their chamber grouping is unassigned.
+FMA:7264 is a parent-level left papillary term, with head-level parts including
+FMA:7265. Five source selections are not five independent whole muscles. Male
+FMA7265/7261 URI fields end 72655/72611; keep both exact source fields and conflict.
+Female embedded V1.1 differs from metadata v1.2; the male embedded reference is
+unversioned. Source metadata's creator/citation discrepancy remains explicit.
+
+The 14-target adult circulation map links eight actual chamber/valve objects per
+reference and marks six concept-only steps. Reading order is not cardiac-cycle
+timing. No separate great/coronary vessel, conduction, pericardium, individual
+leaflet/chordal or cellular geometry, wall measurement, flow or motion is supplied.
+Reference switching clears papillary selections; source-labelled unambiguous
+roles can transfer without implying geometric correspondence. Selecting internal
+objects hides chambers; explicit empty visibility fields survive canonical URLs.
+
+Learning now has five tours/24 steps and 16 draft questions. Corrections offer
+800 local contexts across 17 modules (including 28 heart objects + 14 concepts).
+All reports remain unsubmitted; progress invalidates on content-version change.
+G24 and all earlier gates remain open. Source/CPU checks and eight offline heart
+projections/map inspection are not expert, browser/WebGL, learner, accessibility
+or Mac/iPad acceptance. Keep acceptedPhases empty and medicalApproval false.
+
+The next runnable bounded Phase 5 milestone is a respiratory asset/source audit:
+lungs and any actually supplied airway/region objects. Verify source frames,
+sex/reference coverage, actual labels/geometry and lawful versions before
+implementation. Do not invent alveoli, ventilation, vascular connections or
+registered histological depth. Do not repeat completed heart/urinary/molecular
+research as new progress. Broad organ coverage and all independent acceptance
+remain open. Continue private publication within the same owner-only audience;
+do not extend disabled schedules or contact/appoint reviewers.
+
+## Retained urinary, molecular and learning checkpoint (0.13.0)
 
 Read `docs/phase-5-urinary.md`, `docs/phase-6-7-molecular.md` and
 `docs/learning-and-operations.md`. The owner's latest request is to get the
@@ -62,11 +102,10 @@ rehearsal is claimed. Preserve all 13 earlier 3D assets and keep G19–G23/earli
 gates open. CPU/source/schema checks and offline projections are not browser,
 learner, device or scientific acceptance. All acceptedPhases remain empty.
 
-The next runnable bounded Phase 5 audit is an exact source-labelled heart and
-supplied compartments/vessels, with licence/version, source-frame and sex-specific
-coverage checks. No invented valves, motion, flow or registered cellular depth.
-The broader organ/cell curriculum and all external acceptance gates remain open.
-Do not repeat completed urinary/proteasome/D37 source research as new progress.
+The bounded heart audit/study proposed at this checkpoint is implemented in
+0.14.0 above. Follow the respiratory nextRunnable record. The broader organ/cell
+curriculum and all external acceptance gates remain open. Do not repeat completed
+heart/urinary/proteasome/D37 source research as new progress.
 
 ## Retained shoulder/girdle joint checkpoint (0.12.0)
 

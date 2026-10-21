@@ -54,6 +54,8 @@ const evidence={
     {url:'https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb',accessed:'2026-10-20',result:'Retrieved authoritative distinctions between femur, patella, tibia and fibula.'},
     {url:'https://humanatlas.io/3d-reference-library',accessed:'2026-10-20',result:'Primary provider identifies separately versioned reference objects. The current portal release is not imported or equated with the pinned v1.3 scene.'}
   ],
+  inputSnapshotRelease:JSON.parse(fs.readFileSync(path.join(root,'package.json'),'utf8')).version,
+  inputSnapshotsAsOf:read('data/phase-status.json').asOf,
   inputSnapshots:snapshotFiles.map(file=>({file,sha256:crypto.createHash('sha256').update(fs.readFileSync(path.join(dist,file))).digest('hex')})),
   limitations:[
     'No additional anatomy is supplied by this milestone; the female whole-body coverage gap remains open.',

@@ -1,5 +1,5 @@
 {
-  "release": "0.13.0",
+  "release": "0.14.0",
   "asOf": "2026-10-21",
   "acceptedPhases": [],
   "medicalApproval": false,
@@ -94,14 +94,16 @@
       "status": "partial_prototype",
       "remaining": [
         "The urinary packet has no urethra or renal vessels; it is not complete urinary-system coverage. Bladder source-label conflict and surface/tissue interpretation need review.",
-        "Cardiovascular, respiratory, digestive, reproductive/pelvic, nervous/sensory, endocrine and lymphatic/immune organ modules remain unfinished; the eye remains an unapproved pilot.",
+        "Cardiovascular coverage remains partial: no separate great-vessel/coronary/conduction geometry or histological depth, and papillary/valve identities and representation need review. Respiratory, digestive, reproductive/pelvic, nervous/sensory, endocrine and lymphatic/immune modules remain unfinished; the eye remains an unapproved pilot.",
         "Independent organ/histology/illustration and actual browser/Mac/iPad acceptance remain open."
       ],
       "acceptance": "Complete selected organ systems, anatomically situated and independently reviewed.",
       "implemented": [
         "Separate HRA female/male urinary references: 87/79 source selections from ten pinned organ GLBs. All 253121 positions/normals and 495377 ordered triangles preserved with source-qualified bladder conflicts, papilla file-organisation discrepancy, original units and source frames.",
         "Kidney layer and collecting-route controls, full extents, exact source selection, unique-role reference switching, local saved views and canonical links.",
-        "Kidney \u2192 nephron \u2192 filtration-interface pathway: two original schematics, 16 selectable targets and two unchanged original human microscopy figures with explicit MCD/control context."
+        "Kidney \u2192 nephron \u2192 filtration-interface pathway: two original schematics, 16 selectable targets and two unchanged original human microscopy figures with explicit MCD/control context.",
+        "Separate HRA female/male heart references with 14 source selections each: four chamber surfaces, one septum, four static valves and five source papillary muscle/head selections. All 125626 positions/normals and 250033 ordered triangles retain exact source payloads; earlier 15 GLBs are unchanged.",
+        "Source-preserving hide/reveal, reference switching for unambiguous roles, source-qualified papillary identities and two male URI-field mismatches. A 14-target adult concept map links eight source counterparts per reference and marks six concept-only targets; no flow or valve motion."
       ]
     },
     {
@@ -143,8 +145,8 @@
       ],
       "acceptance": "Progressive lessons and meaningful assessments; optional tutor only with approved retrieval/citations and an authorized service.",
       "implemented": [
-        "Four guided study routes with 19 explicit steps, valid source-specific study links and browser-local marks.",
-        "Twelve source-linked draft self-check questions with deterministic answer evaluation, explanations, related-study links and local progress invalidated on content-version change. Core learning uses no AI backend."
+        "Five guided study routes with 24 explicit steps, valid source-specific study links and browser-local marks.",
+        "Sixteen source-linked draft self-check questions with deterministic answer evaluation, explanations, related-study links and local progress invalidated on content-version change. Core learning uses no AI backend."
       ]
     },
     {
@@ -158,7 +160,7 @@
       ],
       "acceptance": "All relevant review gates pass with evidence, accessibility/performance acceptance, corrections process and verified rollback.",
       "implemented": [
-        "Review/remaining-work page and local correction form with 754 whitelisted contexts across 16 modules. Download/copy exports are explicitly not submitted or assigned.",
+        "Review/remaining-work page and local correction form with 800 whitelisted contexts across 17 modules. Download/copy exports are explicitly not submitted or assigned.",
         "Dated release file inventory and local byte-integrity/per-object-size checks. Supported-helper package bytes and extraction are verified before native private deployment."
       ]
     },
@@ -178,20 +180,17 @@
   "lastImplementationMilestone": {
     "phase": 5,
     "additionalDraftPhases": [
-      6,
-      7,
       8,
       9,
       10
     ],
-    "title": "Urinary organ-to-cell study, two molecular experiments and guided learning/correction tools",
+    "title": "Separate source-labelled heart references and adult circulation concept route",
     "status": "partial_requirements_implemented_integrity_checked",
-    "release": "0.13.0",
-    "evidence": "data/urinary-evidence.json",
+    "release": "0.14.0",
+    "evidence": "data/heart-evidence.json",
     "additionalEvidence": [
-      "data/urinary-pathway-evidence.json",
-      "data/proteasome-evidence.json",
-      "data/adenovirus-evidence.json",
+      "data/heart-source-check.json",
+      "data/heart-check.json",
       "data/learning-review-check.json",
       "data/release-integrity.json"
     ],
@@ -200,7 +199,7 @@
   },
   "nextRunnable": {
     "phase": 5,
-    "requirement": "Audit one bounded cardiovascular organ module from lawful primary reference assets, starting with an exact source-labelled heart and supplied compartments/vessels. Verify source frames, sex-specific coverage, ontology/label conflicts, version/licence and actual geometry before implementation. Preserve every earlier module; do not invent valve motion, blood flow, cellular registration or complete-system coverage.",
+    "requirement": "Audit one bounded respiratory organ module from licensed primary reference assets: start with lungs and any actually supplied airway/region objects. Verify actual source names, frames, sex-specific coverage, labels, licence/version and original geometry before implementation. Keep heart and all prior modules intact; do not invent alveoli, vascular connections, ventilation, registered histology or complete-system coverage.",
     "earlierOpenGates": [
       "Complete female whole-body coverage and lumbar numbering",
       "Complete bone/joint inventory, source-role interpretation and regional acceptance",

@@ -682,5 +682,71 @@
     "section": "Archive-data use and acknowledgement policy",
     "accessed": "2026-10-21",
     "use": "PDB coordinates are CC0; source acknowledgement retained. Portal artwork and article prose have separate rights."
+  },
+  {
+    "id": "hra-heart-female",
+    "title": "HRA · Female heart v1.2",
+    "url": "https://doi.org/10.48539/HBM384.VWVH.465",
+    "section": "6 May 2022 · pinned v1.3 release container",
+    "use": "Original 14-object reference, exact source labels and coordinates. CC BY 4.0. Upstream review is separate from Human Atlas approval.",
+    "accessed": "2026-10-21",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "hra-heart-male",
+    "title": "HRA · Male heart v1.2",
+    "url": "https://doi.org/10.48539/HBM373.VSTV.568",
+    "section": "6 May 2022 · pinned v1.3 release container",
+    "use": "Original 14-object reference, exact source labels and coordinates. CC BY 4.0. Upstream review is separate from Human Atlas approval.",
+    "accessed": "2026-10-21",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "nhlbi-heart-anatomy",
+    "title": "NHLBI · What the Heart Looks Like",
+    "url": "https://www.nhlbi.nih.gov/health/heart/anatomy",
+    "section": "Heart chambers and tissue · updated 24 March 2022",
+    "use": "Factual chamber/septum and muscle context. Original short explanations; no artwork, video or passages copied.",
+    "accessed": "2026-10-21"
+  },
+  {
+    "id": "nhlbi-heart-flow",
+    "title": "NHLBI · How Blood Flows through the Heart",
+    "url": "https://www.nhlbi.nih.gov/health/heart/blood-flow",
+    "section": "Heart valves; adding oxygen; coronary supply · updated 25 June 2025",
+    "use": "Valve endpoints and separate pulmonary/systemic routes. Concept arrows carry no velocity, pressure or timing. No artwork/video copied.",
+    "accessed": "2026-10-21"
+  },
+  {
+    "id": "aha-heart-valves",
+    "title": "American Heart Association · Heart Valves and Circulation",
+    "url": "https://www.heart.org/en/health-topics/heart-valve-problems-and-disease/about-heart-valves",
+    "section": "Four valves in circulation order · reviewed 2 June 2026",
+    "use": "Independent cross-check of route and valve relationships. No illustration, video or prose reproduced.",
+    "accessed": "2026-10-21"
+  },
+  {
+    "id": "nhlbi-heart-beats",
+    "title": "NHLBI · How the Heart Beats",
+    "url": "https://www.nhlbi.nih.gov/health/heart/heart-beats",
+    "section": "Electrical activity · updated 25 June 2025",
+    "use": "SA node, atrial activation, AV delay and ventricular activation as link-only context; no conduction mesh or measured timing is supplied.",
+    "accessed": "2026-10-21"
+  },
+  {
+    "id": "fma-papillary-left",
+    "title": "FMA via EMBL-EBI OLS · Anterior papillary muscle of left ventricle",
+    "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/classes?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma7264",
+    "section": "FMA:7264 parent-level term and head-level parts",
+    "use": "Source terminology scope: a muscle and one of its heads are not two independent whole muscles. Does not validate geometry placement.",
+    "accessed": "2026-10-21"
+  },
+  {
+    "id": "ifaa-papillary-left",
+    "title": "IFAA / FIPAT · Left superior papillary muscle",
+    "url": "https://ifaa.unifr.ch/Public/TNAEntryPage/auto/unit/LAEN/TAH3692%20Unit%20EN.htm",
+    "section": "TAH:U3692 / FMA:7264 crosswalk · dated 21 June 2025; work in progress",
+    "use": "FMA:7264 is a left-ventricular papillary term. This verifies terminology correspondence, not geometry placement. Link-only; no terminology artwork copied.",
+    "accessed": "2026-10-21"
   }
 ]

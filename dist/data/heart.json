@@ -1,0 +1,1826 @@
+[
+  {
+    "id": "ht-female-septum",
+    "name": "Interventricular septum",
+    "reference": "female",
+    "side": "midline",
+    "role": "septum",
+    "group": "septum",
+    "summary": "A supplied tissue surface between the ventricles.",
+    "detail": "The supplied septum surface does not resolve conduction bundles or histological layers.",
+    "sourceName": "VH_F_interventricular_septum",
+    "sourceLabel": "interventricular septum",
+    "sourceConcept": "UBERON:0002094",
+    "sourceNode": 2,
+    "sourceMesh": 0,
+    "sourceMaterial": 0,
+    "sourceFile": "VH_F_Heart.glb",
+    "sourceSHA256": "9afdfb2ccf926869813582cfe150dce8cb28377417a968a4f29a5b8dc060428b",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFHeartV1.1",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "interventricular septum",
+      "ontologyid": "UBERON:0002094",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002094",
+      "glb_file_of_single_organs": "VH_F_Heart&lf;"
+    },
+    "sourceHasVertexColours": false,
+    "labelConflict": false,
+    "identityUncertain": false,
+    "labelNote": "",
+    "sources": [
+      "hra-heart-female",
+      "nhlbi-heart-anatomy",
+      "nhlbi-heart-flow"
+    ],
+    "synonyms": [
+      "interventricular septum",
+      "septum",
+      "female",
+      "midline"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.14.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 7783,
+    "triangles": 15566,
+    "positionSHA256": "e648cb045ac90b50a9a1dc9fd945188fa46e482a33b910444a606dcecdc3ac5a",
+    "normalSHA256": "b82255776dac264a6de152db6a8827498f2c632a4c0499f90f2e0cceb1858c1c",
+    "indexSHA256": "d38d8c3b7c8d9e0231f66a3bc550857140185bc63a85a4277645bdeabd849de0",
+    "bounds": [
+      [
+        0.014379502274096012,
+        0.3963439464569092,
+        -0.07709791511297226
+      ],
+      [
+        0.08257827907800674,
+        0.46242186427116394,
+        -0.017243627458810806
+      ]
+    ]
+  },
+  {
+    "id": "ht-female-left-atrium",
+    "name": "Left atrium",
+    "reference": "female",
+    "side": "left",
+    "role": "left-atrium",
+    "group": "chamber",
+    "summary": "Receives blood returning from the lungs.",
+    "detail": "A source-labelled chamber surface is not an independently segmented blood-pool volume or a layer-resolved wall. No measured wall thickness or pressure is supplied.",
+    "sourceName": "VH_F_left_cardiac_atrium",
+    "sourceLabel": "left cardiac atrium",
+    "sourceConcept": "UBERON:0002079",
+    "sourceNode": 3,
+    "sourceMesh": 1,
+    "sourceMaterial": 0,
+    "sourceFile": "VH_F_Heart.glb",
+    "sourceSHA256": "9afdfb2ccf926869813582cfe150dce8cb28377417a968a4f29a5b8dc060428b",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFHeartV1.1",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "left cardiac atrium",
+      "ontologyid": "UBERON:0002079",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002079",
+      "glb_file_of_single_organs": "VH_F_Heart&lf;"
+    },
+    "sourceHasVertexColours": true,
+    "labelConflict": false,
+    "identityUncertain": false,
+    "labelNote": "",
+    "sources": [
+      "hra-heart-female",
+      "nhlbi-heart-anatomy",
+      "nhlbi-heart-flow"
+    ],
+    "synonyms": [
+      "left cardiac atrium",
+      "left atrium",
+      "female",
+      "left"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.14.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 4729,
+    "triangles": 9175,
+    "positionSHA256": "4b3576358f1f9315e78e30447882f2ed7accbb504337e09e6d7c3832f052e3e4",
+    "normalSHA256": "e601e798396b584ec2a42071ee885f9625a360de42c27f16ca129b47a4173fc0",
+    "indexSHA256": "254439fb318d626b88ff5fc44b8b65fc14d203e17e01a58fd19fd42940340f9a",
+    "bounds": [
+      [
+        -0.03232482075691223,
+        0.42978382110595703,
+        -0.10404525697231293
+      ],
+      [
+        0.041768211871385574,
+        0.49513348937034607,
+        -0.04874409735202789
+      ]
+    ]
+  },
+  {
+    "id": "ht-female-left-ventricle",
+    "name": "Left ventricle",
+    "reference": "female",
+    "side": "left",
+    "role": "left-ventricle",
+    "group": "chamber",
+    "summary": "Pumps blood toward the systemic circulation.",
+    "detail": "A source-labelled chamber surface is not an independently segmented blood-pool volume or a layer-resolved wall. No measured wall thickness or pressure is supplied.",
+    "sourceName": "VH_F_left_ventricle",
+    "sourceLabel": "heart left ventricle",
+    "sourceConcept": "UBERON:0002084",
+    "sourceNode": 4,
+    "sourceMesh": 2,
+    "sourceMaterial": 0,
+    "sourceFile": "VH_F_Heart.glb",
+    "sourceSHA256": "9afdfb2ccf926869813582cfe150dce8cb28377417a968a4f29a5b8dc060428b",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFHeartV1.1",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "heart left ventricle",
+      "ontologyid": "UBERON:0002084",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002084",
+      "glb_file_of_single_organs": "VH_F_Heart&lf;"
+    },
+    "sourceHasVertexColours": true,
+    "labelConflict": false,
+    "identityUncertain": false,
+    "labelNote": "",
+    "sources": [
+      "hra-heart-female",
+      "nhlbi-heart-anatomy",
+      "nhlbi-heart-flow"
+    ],
+    "synonyms": [
+      "heart left ventricle",
+      "left ventricle",
+      "female",
+      "left"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.14.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 4913,
+    "triangles": 9822,
+    "positionSHA256": "6f3c9fec52d166e388a9af1a4a57cac3a7a9f1c9543d4a4a43205b1f8121c1ca",
+    "normalSHA256": "63883410bd9a3158446601e0efda4ab3c067cc92063367baf85afc9da4ec639d",
+    "indexSHA256": "4be466cfcb2008b517ca1efa44e71199f33fe304024985a917191f618b8da91f",
+    "bounds": [
+      [
+        0.010332913137972355,
+        0.3951922655105591,
+        -0.10660556703805923
+      ],
+      [
+        0.10758949816226959,
+        0.4781233072280884,
+        -0.018612198531627655
+      ]
+    ]
+  },
+  {
+    "id": "ht-female-right-atrium",
+    "name": "Right atrium",
+    "reference": "female",
+    "side": "right",
+    "role": "right-atrium",
+    "group": "chamber",
+    "summary": "Receives systemic venous return.",
+    "detail": "A source-labelled chamber surface is not an independently segmented blood-pool volume or a layer-resolved wall. No measured wall thickness or pressure is supplied.",
+    "sourceName": "VH_F_right_cardiac_atrium",
+    "sourceLabel": "right cardiac atrium",
+    "sourceConcept": "UBERON:0002078",
+    "sourceNode": 5,
+    "sourceMesh": 3,
+    "sourceMaterial": 0,
+    "sourceFile": "VH_F_Heart.glb",
+    "sourceSHA256": "9afdfb2ccf926869813582cfe150dce8cb28377417a968a4f29a5b8dc060428b",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFHeartV1.1",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "right cardiac atrium",
+      "ontologyid": "UBERON:0002078",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002078",
+      "glb_file_of_single_organs": "VH_F_Heart&lf;"
+    },
+    "sourceHasVertexColours": false,
+    "labelConflict": false,
+    "identityUncertain": false,
+    "labelNote": "",
+    "sources": [
+      "hra-heart-female",
+      "nhlbi-heart-anatomy",
+      "nhlbi-heart-flow"
+    ],
+    "synonyms": [
+      "right cardiac atrium",
+      "right atrium",
+      "female",
+      "right"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.14.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 4680,
+    "triangles": 9368,
+    "positionSHA256": "cddfcabdf9e0edb003201096f0147308d6bd2578fe2d113e29c3f3e1a4686fd8",
+    "normalSHA256": "3c642d4b0f40ebc2c8e577232e5f873474af58007a22ef6b9479a318a3dbeaaa",
+    "indexSHA256": "0a02faca00b94105ffc2cae983e5afdc11db1f6e55ed63b9a4b41676482282e7",
+    "bounds": [
+      [
+        -0.03495272621512413,
+        0.3978634476661682,
+        -0.09531635046005249
+      ],
+      [
+        0.015613789670169353,
+        0.48132219910621643,
+        -0.016641635447740555
+      ]
+    ]
+  },
+  {
+    "id": "ht-female-right-ventricle",
+    "name": "Right ventricle",
+    "reference": "female",
+    "side": "right",
+    "role": "right-ventricle",
+    "group": "chamber",
+    "summary": "Pumps blood toward the lungs.",
+    "detail": "A source-labelled chamber surface is not an independently segmented blood-pool volume or a layer-resolved wall. No measured wall thickness or pressure is supplied.",
+    "sourceName": "VH_F_right_ventricle",
+    "sourceLabel": "heart right ventricle",
+    "sourceConcept": "UBERON:0002080",
+    "sourceNode": 6,
+    "sourceMesh": 4,
+    "sourceMaterial": 0,
+    "sourceFile": "VH_F_Heart.glb",
+    "sourceSHA256": "9afdfb2ccf926869813582cfe150dce8cb28377417a968a4f29a5b8dc060428b",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFHeartV1.1",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "heart right ventricle",
+      "ontologyid": "UBERON:0002080",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002080",
+      "glb_file_of_single_organs": "VH_F_Heart&lf;"
+    },
+    "sourceHasVertexColours": false,
+    "labelConflict": false,
+    "identityUncertain": false,
+    "labelNote": "",
+    "sources": [
+      "hra-heart-female",
+      "nhlbi-heart-anatomy",
+      "nhlbi-heart-flow"
+    ],
+    "synonyms": [
+      "heart right ventricle",
+      "right ventricle",
+      "female",
+      "right"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.14.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 8653,
+    "triangles": 17222,
+    "positionSHA256": "6b32c857b910a92e356a2a17430bf0fee14622e1136c983cdbcf215cdcb58659",
+    "normalSHA256": "32132000957ebe228267f910a70f6e732effc34c846405141c5f1581a045613b",
+    "indexSHA256": "2b41352d3487a9c6a92371d10115333f3bf59fdda7c6e402b52118c3f7f1a1ac",
+    "bounds": [
+      [
+        -0.006416316609829664,
+        0.3890618681907654,
+        -0.06412573903799057
+      ],
+      [
+        0.0864141508936882,
+        0.49904686212539673,
+        -0.005108141805976629
+      ]
+    ]
+  },
+  {
+    "id": "ht-female-papillary-anterior",
+    "name": "Papillary surface \u00b7 source anterior",
+    "reference": "female",
+    "side": "unassigned",
+    "role": "papillary-anterior",
+    "group": "papillary",
+    "summary": "Source label: anterior papillary muscle of left ventricle. Its geometry-to-chamber interpretation remains open.",
+    "detail": "The static reconstruction does not establish leaflet motion, chordal mechanics, tissue thickness or the cardiac cycle.",
+    "sourceName": "VH_F_papillary_muscle_of_heart_ant",
+    "sourceLabel": "Anterior papillary muscle of left ventricle",
+    "sourceConcept": "FMA:7264",
+    "sourceNode": 8,
+    "sourceMesh": 5,
+    "sourceMaterial": 0,
+    "sourceFile": "VH_F_Heart.glb",
+    "sourceSHA256": "9afdfb2ccf926869813582cfe150dce8cb28377417a968a4f29a5b8dc060428b",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFHeartV1.1",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "Anterior papillary muscle of left ventricle",
+      "ontologyid": "FMA:7264",
+      "representation_of": "http://purl.org/sig/ont/fma/fma7264",
+      "glb_file_of_single_organs": "VH_F_Heart&lf;"
+    },
+    "sourceHasVertexColours": false,
+    "labelConflict": false,
+    "identityUncertain": true,
+    "labelNote": "This is one supplied source-labelled papillary surface, not a complete functional valve apparatus. Its exact tissue extent and chamber relationship require independent interpretation; no chamber reassignment or complete chordal attachment is inferred. The source label and FMA:7264 both refer to the left ventricle (IFAA/FIPAT crosswalk); that does not independently verify this mesh placement.",
+    "sources": [
+      "hra-heart-female",
+      "nhlbi-heart-anatomy",
+      "nhlbi-heart-flow",
+      "ifaa-papillary-left",
+      "fma-papillary-left"
+    ],
+    "synonyms": [
+      "Anterior papillary muscle of left ventricle",
+      "papillary anterior",
+      "female",
+      "unassigned"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.14.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 376,
+    "triangles": 709,
+    "positionSHA256": "8082d147768d231c2c7279b8343528df8ff782540930cf30451ad28432a918db",
+    "normalSHA256": "6f88b5c7511aada208b619c3aa3b58d9e262eaf32a84a565bca5acde0727b80e",
+    "indexSHA256": "033151da1f5a8df000d46002193c381a8ecc3c5817da8b5c126d435fac52ded1",
+    "bounds": [
+      [
+        0.028685906901955605,
+        0.41134628653526306,
+        -0.021944541484117508
+      ],
+      [
+        0.059065960347652435,
+        0.4289778470993042,
+        -0.012879895977675915
+      ]
+    ]
+  },
+  {
+    "id": "ht-female-papillary-anterolateral",
+    "name": "Papillary surface \u00b7 source anterolateral",
+    "reference": "female",
+    "side": "unassigned",
+    "role": "papillary-anterolateral",
+    "group": "papillary",
+    "summary": "Source label: anterolateral head of lateral papillary muscle of left ventricle.",
+    "detail": "The static reconstruction does not establish leaflet motion, chordal mechanics, tissue thickness or the cardiac cycle.",
+    "sourceName": "VH_F_papillary_muscle_of_heart_antlat",
+    "sourceLabel": "Anterolateral head of lateral papillary muscle of left ventricle",
+    "sourceConcept": "FMA:7265",
+    "sourceNode": 9,
+    "sourceMesh": 6,
+    "sourceMaterial": 0,
+    "sourceFile": "VH_F_Heart.glb",
+    "sourceSHA256": "9afdfb2ccf926869813582cfe150dce8cb28377417a968a4f29a5b8dc060428b",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFHeartV1.1",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "Anterolateral head of lateral papillary muscle of left ventricle",
+      "ontologyid": "FMA:7265",
+      "representation_of": "http://purl.org/sig/ont/fma/fma7265",
+      "glb_file_of_single_organs": "VH_F_Heart&lf;"
+    },
+    "sourceHasVertexColours": false,
+    "labelConflict": false,
+    "identityUncertain": true,
+    "labelNote": "This is one supplied source-labelled papillary surface, not a complete functional valve apparatus. Its exact tissue extent and chamber relationship require independent interpretation; no chamber reassignment or complete chordal attachment is inferred.",
+    "sources": [
+      "hra-heart-female",
+      "nhlbi-heart-anatomy",
+      "nhlbi-heart-flow"
+    ],
+    "synonyms": [
+      "Anterolateral head of lateral papillary muscle of left ventricle",
+      "papillary anterolateral",
+      "female",
+      "unassigned"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.14.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 1504,
+    "triangles": 3004,
+    "positionSHA256": "d1fdf71b050199b787f7601d35ff894a32f9c2f3dcbb65babcb6a5fc43552672",
+    "normalSHA256": "5e89108666e9f22b723b71c2064a93db41ab4f84eccdff7f1bf958eea437a210",
+    "indexSHA256": "d180303be7175aef8c4d0936442104131b0f1d24cd113f0456c4df5af8d9c1b6",
+    "bounds": [
+      [
+        0.04736406356096268,
+        0.4266923666000366,
+        -0.0775894969701767
+      ],
+      [
+        0.08328864723443985,
+        0.4560791254043579,
+        -0.04903716593980789
+      ]
+    ]
+  },
+  {
+    "id": "ht-female-papillary-septal",
+    "name": "Papillary surface \u00b7 source septal",
+    "reference": "female",
+    "side": "unassigned",
+    "role": "papillary-septal",
+    "group": "papillary",
+    "summary": "Source label: septal papillary muscle of right ventricle.",
+    "detail": "The static reconstruction does not establish leaflet motion, chordal mechanics, tissue thickness or the cardiac cycle.",
+    "sourceName": "VH_F_papillary_muscle_of_heart_med",
+    "sourceLabel": "Septal papillary muscle of right ventricle",
+    "sourceConcept": "FMA:7262",
+    "sourceNode": 10,
+    "sourceMesh": 7,
+    "sourceMaterial": 0,
+    "sourceFile": "VH_F_Heart.glb",
+    "sourceSHA256": "9afdfb2ccf926869813582cfe150dce8cb28377417a968a4f29a5b8dc060428b",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFHeartV1.1",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "Septal papillary muscle of right ventricle",
+      "ontologyid": "FMA:7262",
+      "representation_of": "http://purl.org/sig/ont/fma/fma7262",
+      "glb_file_of_single_organs": "VH_F_Heart&lf;"
+    },
+    "sourceHasVertexColours": false,
+    "labelConflict": false,
+    "identityUncertain": true,
+    "labelNote": "This is one supplied source-labelled papillary surface, not a complete functional valve apparatus. Its exact tissue extent and chamber relationship require independent interpretation; no chamber reassignment or complete chordal attachment is inferred.",
+    "sources": [
+      "hra-heart-female",
+      "nhlbi-heart-anatomy",
+      "nhlbi-heart-flow"
+    ],
+    "synonyms": [
+      "Septal papillary muscle of right ventricle",
+      "papillary septal",
+      "female",
+      "unassigned"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.14.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 50,
+    "triangles": 82,
+    "positionSHA256": "6b6ae4cd372b1922370842a57fe8d0f6bea0c3aef0506b400bc32d08bd36ddea",
+    "normalSHA256": "07664db208b11bab91148a9e59df05293634414b26cc4596606e0615394e5654",
+    "indexSHA256": "6159af85d54594c5ff217352ca06961514568babf29335df0f13fe9f6474f98c",
+    "bounds": [
+      [
+        0.030074292793869972,
+        0.418461412191391,
+        -0.04166736826300621
+      ],
+      [
+        0.03764845430850983,
+        0.42484763264656067,
+        -0.03406526520848274
+      ]
+    ]
+  },
+  {
+    "id": "ht-female-papillary-posterior",
+    "name": "Papillary surface \u00b7 source posterior",
+    "reference": "female",
+    "side": "unassigned",
+    "role": "papillary-posterior",
+    "group": "papillary",
+    "summary": "Source label: posterior papillary muscle of right ventricle.",
+    "detail": "The static reconstruction does not establish leaflet motion, chordal mechanics, tissue thickness or the cardiac cycle.",
+    "sourceName": "VH_F_papillary_muscle_of_heart_pos",
+    "sourceLabel": "Posterior papillary muscle of right ventricle",
+    "sourceConcept": "FMA:7261",
+    "sourceNode": 11,
+    "sourceMesh": 8,
+    "sourceMaterial": 0,
+    "sourceFile": "VH_F_Heart.glb",
+    "sourceSHA256": "9afdfb2ccf926869813582cfe150dce8cb28377417a968a4f29a5b8dc060428b",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFHeartV1.1",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "Posterior papillary muscle of right ventricle",
+      "ontologyid": "FMA:7261",
+      "representation_of": "http://purl.org/sig/ont/fma/fma7261",
+      "glb_file_of_single_organs": "VH_F_Heart&lf;"
+    },
+    "sourceHasVertexColours": false,
+    "labelConflict": false,
+    "identityUncertain": true,
+    "labelNote": "This is one supplied source-labelled papillary surface, not a complete functional valve apparatus. Its exact tissue extent and chamber relationship require independent interpretation; no chamber reassignment or complete chordal attachment is inferred.",
+    "sources": [
+      "hra-heart-female",
+      "nhlbi-heart-anatomy",
+      "nhlbi-heart-flow"
+    ],
+    "synonyms": [
+      "Posterior papillary muscle of right ventricle",
+      "papillary posterior",
+      "female",
+      "unassigned"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.14.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 46,
+    "triangles": 76,
+    "positionSHA256": "dcccbf910bdc334517fdf1ff74717f4573d72705f63ed51b2e2ec4d17903523c",
+    "normalSHA256": "2d00a56c982f06cc7acbd48be6ea3da76ed24db1e252f079e06770a1ea59d0ff",
+    "indexSHA256": "0ad79abb07388bc8ce719d24c6daf40cfd415549b98ad86438e1db4324794b44",
+    "bounds": [
+      [
+        0.021773561835289,
+        0.40439552068710327,
+        -0.03585335612297058
+      ],
+      [
+        0.02782626636326313,
+        0.40982040762901306,
+        -0.029616951942443848
+      ]
+    ]
+  },
+  {
+    "id": "ht-female-papillary-posteromedial",
+    "name": "Papillary surface \u00b7 source posteromedial",
+    "reference": "female",
+    "side": "unassigned",
+    "role": "papillary-posteromedial",
+    "group": "papillary",
+    "summary": "Source label: posteromedial head of posterior papillary muscle of left ventricle.",
+    "detail": "The static reconstruction does not establish leaflet motion, chordal mechanics, tissue thickness or the cardiac cycle.",
+    "sourceName": "VH_F_papillary_muscle_of_heart_posmed",
+    "sourceLabel": "Posteromedial head of posterior papillary muscle of left ventricle",
+    "sourceConcept": "FMA:7267",
+    "sourceNode": 12,
+    "sourceMesh": 9,
+    "sourceMaterial": 0,
+    "sourceFile": "VH_F_Heart.glb",
+    "sourceSHA256": "9afdfb2ccf926869813582cfe150dce8cb28377417a968a4f29a5b8dc060428b",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFHeartV1.1",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "Posteromedial head of posterior papillary muscle of left ventricle",
+      "ontologyid": "FMA:7267",
+      "representation_of": "http://purl.org/sig/ont/fma/fma7267",
+      "glb_file_of_single_organs": "VH_F_Heart&lf;"
+    },
+    "sourceHasVertexColours": false,
+    "labelConflict": false,
+    "identityUncertain": true,
+    "labelNote": "This is one supplied source-labelled papillary surface, not a complete functional valve apparatus. Its exact tissue extent and chamber relationship require independent interpretation; no chamber reassignment or complete chordal attachment is inferred.",
+    "sources": [
+      "hra-heart-female",
+      "nhlbi-heart-anatomy",
+      "nhlbi-heart-flow"
+    ],
+    "synonyms": [
+      "Posteromedial head of posterior papillary muscle of left ventricle",
+      "papillary posteromedial",
+      "female",
+      "unassigned"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.14.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 783,
+    "triangles": 1562,
+    "positionSHA256": "14c7cb05b7b3f8a78b805ecba0c7cf37aca10c44b8ef2cbe39ef3bc83a06d0e6",
+    "normalSHA256": "a670b5346f30ae953d5575d64cfcc8dea6ff2782ebd40924ae47e651aee7a93d",
+    "indexSHA256": "64542b4292451b9fa8351ec3bbb5e84475ddf2b995d31840a536aa93fb1fddc8",
+    "bounds": [
+      [
+        0.04811597615480423,
+        0.41372737288475037,
+        -0.06972603499889374
+      ],
+      [
+        0.07871497422456741,
+        0.43759265542030334,
+        -0.04208806902170181
+      ]
+    ]
+  },
+  {
+    "id": "ht-female-aortic",
+    "name": "Aortic valve",
+    "reference": "female",
+    "side": "left",
+    "role": "aortic",
+    "group": "valve",
+    "summary": "Guards the left ventricle\u2013aorta route. No separate aortic mesh is supplied.",
+    "detail": "The static reconstruction does not establish leaflet motion, chordal mechanics, tissue thickness or the cardiac cycle.",
+    "sourceName": "VH_F_aortic_valve",
+    "sourceLabel": "aortic valve",
+    "sourceConcept": "UBERON:0002137",
+    "sourceNode": 14,
+    "sourceMesh": 10,
+    "sourceMaterial": 0,
+    "sourceFile": "VH_F_Heart.glb",
+    "sourceSHA256": "9afdfb2ccf926869813582cfe150dce8cb28377417a968a4f29a5b8dc060428b",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFHeartV1.1",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "aortic valve",
+      "ontologyid": "UBERON:0002137",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002137",
+      "glb_file_of_single_organs": "VH_F_Heart&lf;"
+    },
+    "sourceHasVertexColours": false,
+    "labelConflict": false,
+    "identityUncertain": false,
+    "labelNote": "",
+    "sources": [
+      "hra-heart-female",
+      "nhlbi-heart-anatomy",
+      "nhlbi-heart-flow"
+    ],
+    "synonyms": [
+      "aortic valve",
+      "aortic",
+      "female",
+      "left"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.14.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 2110,
+    "triangles": 4136,
+    "positionSHA256": "86c3651b9c77f6b21465bbcbe24ac15bad69aeb546bd28d3ddff9ea3ee7b8215",
+    "normalSHA256": "3197b6d6410988a3cb3e3d0a958e2b07c3871f09fe1c57690a80c1af540330e9",
+    "indexSHA256": "749ff3e2f7f2453ece8e86c295a44c8f3062b507de241d9790af4e8d3516686e",
+    "bounds": [
+      [
+        0.0007399612222798169,
+        0.44789159297943115,
+        -0.0638616755604744
+      ],
+      [
+        0.02564651146531105,
+        0.4781860113143921,
+        -0.03888879716396332
+      ]
+    ]
+  },
+  {
+    "id": "ht-female-pulmonary",
+    "name": "Pulmonary valve",
+    "reference": "female",
+    "side": "right",
+    "role": "pulmonary",
+    "group": "valve",
+    "summary": "Guards the right ventricle\u2013pulmonary trunk route. No separate trunk mesh is supplied.",
+    "detail": "The static reconstruction does not establish leaflet motion, chordal mechanics, tissue thickness or the cardiac cycle.",
+    "sourceName": "VH_F_pulmonary_valve",
+    "sourceLabel": "pulmonary valve",
+    "sourceConcept": "UBERON:0002146",
+    "sourceNode": 15,
+    "sourceMesh": 11,
+    "sourceMaterial": 0,
+    "sourceFile": "VH_F_Heart.glb",
+    "sourceSHA256": "9afdfb2ccf926869813582cfe150dce8cb28377417a968a4f29a5b8dc060428b",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFHeartV1.1",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "pulmonary valve",
+      "ontologyid": "UBERON:0002146",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002146",
+      "glb_file_of_single_organs": "VH_F_Heart&lf;"
+    },
+    "sourceHasVertexColours": false,
+    "labelConflict": false,
+    "identityUncertain": false,
+    "labelNote": "",
+    "sources": [
+      "hra-heart-female",
+      "nhlbi-heart-anatomy",
+      "nhlbi-heart-flow"
+    ],
+    "synonyms": [
+      "pulmonary valve",
+      "pulmonary",
+      "female",
+      "right"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.14.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 913,
+    "triangles": 1764,
+    "positionSHA256": "9089d08eb761a176f26dd1b48677f9735b20564dc4360463e3735e5427d689a9",
+    "normalSHA256": "8fffde2d8adb8a40c19360b67258f96f62a63d14aaa8b57d28cd6fe6b377c952",
+    "indexSHA256": "7b596fced6128590e2b3a45d6342541145cf62f8e8a9499499bd632ce64d634f",
+    "bounds": [
+      [
+        0.007306731306016445,
+        0.46968507766723633,
+        -0.040530432015657425
+      ],
+      [
+        0.032176800072193146,
+        0.49308279156684875,
+        -0.022232957184314728
+      ]
+    ]
+  },
+  {
+    "id": "ht-female-mitral",
+    "name": "Mitral valve",
+    "reference": "female",
+    "side": "left",
+    "role": "mitral",
+    "group": "valve",
+    "summary": "Guards the left atrium\u2013left ventricle route.",
+    "detail": "The static reconstruction does not establish leaflet motion, chordal mechanics, tissue thickness or the cardiac cycle.",
+    "sourceName": "VH_F_mitral_valve",
+    "sourceLabel": "mitral valve",
+    "sourceConcept": "UBERON:0002135",
+    "sourceNode": 16,
+    "sourceMesh": 12,
+    "sourceMaterial": 0,
+    "sourceFile": "VH_F_Heart.glb",
+    "sourceSHA256": "9afdfb2ccf926869813582cfe150dce8cb28377417a968a4f29a5b8dc060428b",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFHeartV1.1",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "mitral valve",
+      "ontologyid": "UBERON:0002135",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002135",
+      "glb_file_of_single_organs": "VH_F_Heart&lf;"
+    },
+    "sourceHasVertexColours": true,
+    "labelConflict": false,
+    "identityUncertain": false,
+    "labelNote": "",
+    "sources": [
+      "hra-heart-female",
+      "nhlbi-heart-anatomy",
+      "nhlbi-heart-flow"
+    ],
+    "synonyms": [
+      "mitral valve",
+      "mitral",
+      "female",
+      "left"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.14.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 1030,
+    "triangles": 1966,
+    "positionSHA256": "16ccd815ac690ae4fa519b5a81f99145136fd6031d3218abb3d5c862c93f9d9d",
+    "normalSHA256": "8a09b679e2f0835a4ebd8bc875eacb6935b06a89c32da5d9de3eb9c4a60a0bdb",
+    "indexSHA256": "097c19f67a3c15b105f51e8aa0e2b8b8fbf140c18bcf3866f8ace912787fa75b",
+    "bounds": [
+      [
+        0.013063452206552029,
+        0.4289151728153229,
+        -0.08321119844913483
+      ],
+      [
+        0.04037242755293846,
+        0.46073833107948303,
+        -0.05331027880311012
+      ]
+    ]
+  },
+  {
+    "id": "ht-female-tricuspid",
+    "name": "Tricuspid valve",
+    "reference": "female",
+    "side": "right",
+    "role": "tricuspid",
+    "group": "valve",
+    "summary": "Guards the right atrium\u2013right ventricle route.",
+    "detail": "The static reconstruction does not establish leaflet motion, chordal mechanics, tissue thickness or the cardiac cycle.",
+    "sourceName": "VH_F_tricuspid_valve",
+    "sourceLabel": "tricuspid valve",
+    "sourceConcept": "UBERON:0002134",
+    "sourceNode": 17,
+    "sourceMesh": 13,
+    "sourceMaterial": 0,
+    "sourceFile": "VH_F_Heart.glb",
+    "sourceSHA256": "9afdfb2ccf926869813582cfe150dce8cb28377417a968a4f29a5b8dc060428b",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFHeartV1.1",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "tricuspid valve",
+      "ontologyid": "UBERON:0002134",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002134",
+      "glb_file_of_single_organs": "VH_F_Heart&lf;"
+    },
+    "sourceHasVertexColours": false,
+    "labelConflict": false,
+    "identityUncertain": false,
+    "labelNote": "",
+    "sources": [
+      "hra-heart-female",
+      "nhlbi-heart-anatomy",
+      "nhlbi-heart-flow"
+    ],
+    "synonyms": [
+      "tricuspid valve",
+      "tricuspid",
+      "female",
+      "right"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.14.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 5990,
+    "triangles": 11462,
+    "positionSHA256": "5450e3d7632dd1a01f827386a10f859a4d0bbbc6dfb4614c54449e8e4c3fd2f9",
+    "normalSHA256": "fda1043dfbc6e0cd3012cc8c82df8f2e2cfb5e1e7d2cc70ecac00b50d570b122",
+    "indexSHA256": "0c1cb53df381d133715f8a5957fb1aaa4bc9d4f5712d9fb48fdec854c377e396",
+    "bounds": [
+      [
+        -0.0042874375358223915,
+        0.40272414684295654,
+        -0.06190584972500801
+      ],
+      [
+        0.026570476591587067,
+        0.449629545211792,
+        -0.024631274864077568
+      ]
+    ]
+  },
+  {
+    "id": "ht-male-mitral",
+    "name": "Mitral valve",
+    "reference": "male",
+    "side": "left",
+    "role": "mitral",
+    "group": "valve",
+    "summary": "Guards the left atrium\u2013left ventricle route.",
+    "detail": "The static reconstruction does not establish leaflet motion, chordal mechanics, tissue thickness or the cardiac cycle.",
+    "sourceName": "VH_M_mitral_valve",
+    "sourceLabel": "mitral valve",
+    "sourceConcept": "UBERON:0002135",
+    "sourceNode": 2,
+    "sourceMesh": 0,
+    "sourceMaterial": 0,
+    "sourceFile": "VH_M_Heart.glb",
+    "sourceSHA256": "b1237e7e765178e9357fd2ea7ccf19d55d0bf9ca55e187886635febe28244c70",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMHeart",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "mitral valve",
+      "ontologyid": "UBERON:0002135",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002135",
+      "glb_file_of_single_organs": "VH_M_Heart&lf;"
+    },
+    "sourceHasVertexColours": true,
+    "labelConflict": false,
+    "identityUncertain": false,
+    "labelNote": "",
+    "sources": [
+      "hra-heart-male",
+      "nhlbi-heart-anatomy",
+      "nhlbi-heart-flow"
+    ],
+    "synonyms": [
+      "mitral valve",
+      "mitral",
+      "male",
+      "left"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.14.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 3234,
+    "triangles": 6468,
+    "positionSHA256": "a487518fc4b480ae7cc8d83908219cddf680bcfe03608f305c3c8945f044b802",
+    "normalSHA256": "e690372f5f742f5b13be034d748334f07d5ce52fb8196d41b12bde1d59236a8e",
+    "indexSHA256": "24ec2533526fe9c12468c3c8dd9dfc986e5ed0405e85e0a47db8ead75ce8c979",
+    "bounds": [
+      [
+        0.004374286625534296,
+        0.45652899146080017,
+        -0.0035392092540860176
+      ],
+      [
+        0.040971267968416214,
+        0.497614324092865,
+        0.026917241513729095
+      ]
+    ]
+  },
+  {
+    "id": "ht-male-tricuspid",
+    "name": "Tricuspid valve",
+    "reference": "male",
+    "side": "right",
+    "role": "tricuspid",
+    "group": "valve",
+    "summary": "Guards the right atrium\u2013right ventricle route.",
+    "detail": "The static reconstruction does not establish leaflet motion, chordal mechanics, tissue thickness or the cardiac cycle.",
+    "sourceName": "VH_M_tricuspid_valve",
+    "sourceLabel": "tricuspid valve",
+    "sourceConcept": "UBERON:0002134",
+    "sourceNode": 3,
+    "sourceMesh": 1,
+    "sourceMaterial": 0,
+    "sourceFile": "VH_M_Heart.glb",
+    "sourceSHA256": "b1237e7e765178e9357fd2ea7ccf19d55d0bf9ca55e187886635febe28244c70",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMHeart",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "tricuspid valve",
+      "ontologyid": "UBERON:0002134",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002134",
+      "glb_file_of_single_organs": "VH_M_Heart&lf;"
+    },
+    "sourceHasVertexColours": true,
+    "labelConflict": false,
+    "identityUncertain": false,
+    "labelNote": "",
+    "sources": [
+      "hra-heart-male",
+      "nhlbi-heart-anatomy",
+      "nhlbi-heart-flow"
+    ],
+    "synonyms": [
+      "tricuspid valve",
+      "tricuspid",
+      "male",
+      "right"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.14.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 6245,
+    "triangles": 12490,
+    "positionSHA256": "885573f1ace79a2d44b1c6aad16bc59e7695180a090f146055b8a374cc816aac",
+    "normalSHA256": "c063cf6f905759bbf9487e6cd6175fd97e11d0f23e4c0b6b83feef7f3b4bb189",
+    "indexSHA256": "e3d6a066e26cd1a7fa95453eb46fdbf6c34d5f97f69fb2f0d13abd472dc46072",
+    "bounds": [
+      [
+        -0.024357585236430168,
+        0.4368461072444916,
+        0.026887046173214912
+      ],
+      [
+        0.01337031926959753,
+        0.4830385744571686,
+        0.06448794901371002
+      ]
+    ]
+  },
+  {
+    "id": "ht-male-aortic",
+    "name": "Aortic valve",
+    "reference": "male",
+    "side": "left",
+    "role": "aortic",
+    "group": "valve",
+    "summary": "Guards the left ventricle\u2013aorta route. No separate aortic mesh is supplied.",
+    "detail": "The static reconstruction does not establish leaflet motion, chordal mechanics, tissue thickness or the cardiac cycle.",
+    "sourceName": "VH_M_aortic_valve",
+    "sourceLabel": "aortic valve",
+    "sourceConcept": "UBERON:0002137",
+    "sourceNode": 4,
+    "sourceMesh": 2,
+    "sourceMaterial": 0,
+    "sourceFile": "VH_M_Heart.glb",
+    "sourceSHA256": "b1237e7e765178e9357fd2ea7ccf19d55d0bf9ca55e187886635febe28244c70",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMHeart",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "aortic valve",
+      "ontologyid": "UBERON:0002137",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002137",
+      "glb_file_of_single_organs": "VH_M_Heart&lf;"
+    },
+    "sourceHasVertexColours": false,
+    "labelConflict": false,
+    "identityUncertain": false,
+    "labelNote": "",
+    "sources": [
+      "hra-heart-male",
+      "nhlbi-heart-anatomy",
+      "nhlbi-heart-flow"
+    ],
+    "synonyms": [
+      "aortic valve",
+      "aortic",
+      "male",
+      "left"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.14.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 1372,
+    "triangles": 2680,
+    "positionSHA256": "2d58e194151d76ece02a96ad7634340f9bad55b3d89a9aa53e0a7e2ac7f1c555",
+    "normalSHA256": "73c18e3f0b730a4505c85d4f61096ad526f22ae95eac75d908e3ad4633247749",
+    "indexSHA256": "ef92ab945ffd487054e50aa6e4416b9fefbf6737a8ce436c18e0a6dddb108de4",
+    "bounds": [
+      [
+        -0.005520916078239679,
+        0.48651617765426636,
+        0.017909815534949303
+      ],
+      [
+        0.019153064116835594,
+        0.5119266510009766,
+        0.03936687856912613
+      ]
+    ]
+  },
+  {
+    "id": "ht-male-pulmonary",
+    "name": "Pulmonary valve",
+    "reference": "male",
+    "side": "right",
+    "role": "pulmonary",
+    "group": "valve",
+    "summary": "Guards the right ventricle\u2013pulmonary trunk route. No separate trunk mesh is supplied.",
+    "detail": "The static reconstruction does not establish leaflet motion, chordal mechanics, tissue thickness or the cardiac cycle.",
+    "sourceName": "VH_M_pulmonary_valve",
+    "sourceLabel": "pulmonary valve",
+    "sourceConcept": "UBERON:0002146",
+    "sourceNode": 5,
+    "sourceMesh": 3,
+    "sourceMaterial": 0,
+    "sourceFile": "VH_M_Heart.glb",
+    "sourceSHA256": "b1237e7e765178e9357fd2ea7ccf19d55d0bf9ca55e187886635febe28244c70",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMHeart",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "pulmonary valve",
+      "ontologyid": "UBERON:0002146",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002146",
+      "glb_file_of_single_organs": "VH_M_Heart&lf;"
+    },
+    "sourceHasVertexColours": false,
+    "labelConflict": false,
+    "identityUncertain": false,
+    "labelNote": "",
+    "sources": [
+      "hra-heart-male",
+      "nhlbi-heart-anatomy",
+      "nhlbi-heart-flow"
+    ],
+    "synonyms": [
+      "pulmonary valve",
+      "pulmonary",
+      "male",
+      "right"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.14.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 6644,
+    "triangles": 13288,
+    "positionSHA256": "5392959c81321fab4162ac6e8264f35255c029cf23e2ceaf26ad622652ebaf73",
+    "normalSHA256": "bad2d7056f7f8fa7d93fa77927c36aa3ca80dfc6f08534429a858e16708d37e0",
+    "indexSHA256": "1f3d5c1d473ba2333a2d4b1a91e59e7cb216df29b76533302337e5b92b8f04f4",
+    "bounds": [
+      [
+        0.004365161526948214,
+        0.49638524651527405,
+        0.030769359320402145
+      ],
+      [
+        0.03008229471743107,
+        0.5206061601638794,
+        0.05379163473844528
+      ]
+    ]
+  },
+  {
+    "id": "ht-male-papillary-anterior",
+    "name": "Papillary surface \u00b7 source anterior",
+    "reference": "male",
+    "side": "unassigned",
+    "role": "papillary-anterior",
+    "group": "papillary",
+    "summary": "Source label: anterior papillary muscle of left ventricle. Its geometry-to-chamber interpretation remains open.",
+    "detail": "The static reconstruction does not establish leaflet motion, chordal mechanics, tissue thickness or the cardiac cycle.",
+    "sourceName": "VH_M_papillary_muscle_of_heart_anterior",
+    "sourceLabel": "Anterior papillary muscle of left ventricle",
+    "sourceConcept": "FMA:7264",
+    "sourceNode": 7,
+    "sourceMesh": 4,
+    "sourceMaterial": 0,
+    "sourceFile": "VH_M_Heart.glb",
+    "sourceSHA256": "b1237e7e765178e9357fd2ea7ccf19d55d0bf9ca55e187886635febe28244c70",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMHeart",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "Anterior papillary muscle of left ventricle",
+      "ontologyid": "FMA:7264",
+      "representation_of": "http://purl.org/sig/ont/fma/fma7264",
+      "glb_file_of_single_organs": "VH_M_Heart&lf;"
+    },
+    "sourceHasVertexColours": false,
+    "labelConflict": false,
+    "identityUncertain": true,
+    "labelNote": "This is one supplied source-labelled papillary surface, not a complete functional valve apparatus. Its exact tissue extent and chamber relationship require independent interpretation; no chamber reassignment or complete chordal attachment is inferred. The source label and FMA:7264 both refer to the left ventricle (IFAA/FIPAT crosswalk); that does not independently verify this mesh placement.",
+    "sources": [
+      "hra-heart-male",
+      "nhlbi-heart-anatomy",
+      "nhlbi-heart-flow",
+      "ifaa-papillary-left",
+      "fma-papillary-left"
+    ],
+    "synonyms": [
+      "Anterior papillary muscle of left ventricle",
+      "papillary anterior",
+      "male",
+      "unassigned"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.14.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 341,
+    "triangles": 638,
+    "positionSHA256": "93d799966368a29dc05a1fae4b7ac560a1f3fce5fb2e782303f0acd320f3ae01",
+    "normalSHA256": "bcee0d6482b6b003d28fd0d7429cdb07ba79271828515aab838e89e4541e7c8b",
+    "indexSHA256": "09ddbe7c78911709d252e383920d6bd0eb8bc9e63a3843a0c63eff4e67e6631b",
+    "bounds": [
+      [
+        0.007330066524446011,
+        0.4457935094833374,
+        0.06894857436418533
+      ],
+      [
+        0.030581805855035782,
+        0.46023029088974,
+        0.08533120155334473
+      ]
+    ]
+  },
+  {
+    "id": "ht-male-papillary-anterolateral",
+    "name": "Papillary surface \u00b7 source anterolateral",
+    "reference": "male",
+    "side": "unassigned",
+    "role": "papillary-anterolateral",
+    "group": "papillary",
+    "summary": "Source label: anterolateral head of lateral papillary muscle of left ventricle.",
+    "detail": "The static reconstruction does not establish leaflet motion, chordal mechanics, tissue thickness or the cardiac cycle.",
+    "sourceName": "VH_M_papillary_muscle_of_heart_anterolateral",
+    "sourceLabel": "Anterolateral head of lateral papillary muscle of left ventricle",
+    "sourceConcept": "FMA:7265",
+    "sourceNode": 8,
+    "sourceMesh": 5,
+    "sourceMaterial": 0,
+    "sourceFile": "VH_M_Heart.glb",
+    "sourceSHA256": "b1237e7e765178e9357fd2ea7ccf19d55d0bf9ca55e187886635febe28244c70",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMHeart",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "Anterolateral head of lateral papillary muscle of left ventricle",
+      "ontologyid": "FMA:7265",
+      "representation_of": "http://purl.org/sig/ont/fma/fma72655",
+      "glb_file_of_single_organs": "VH_M_Heart&lf;"
+    },
+    "sourceHasVertexColours": false,
+    "labelConflict": true,
+    "identityUncertain": true,
+    "labelNote": "This is one supplied source-labelled papillary surface, not a complete functional valve apparatus. Its exact tissue extent and chamber relationship require independent interpretation; no chamber reassignment or complete chordal attachment is inferred. The source ontologyid and representation_of URI disagree: FMA:7265 versus http://purl.org/sig/ont/fma/fma72655. Both original fields are retained; the URI is not used as a verified identity.",
+    "sources": [
+      "hra-heart-male",
+      "nhlbi-heart-anatomy",
+      "nhlbi-heart-flow"
+    ],
+    "synonyms": [
+      "Anterolateral head of lateral papillary muscle of left ventricle",
+      "papillary anterolateral",
+      "male",
+      "unassigned"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.14.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 261,
+    "triangles": 518,
+    "positionSHA256": "eea7da19d2abdb3e736d6e0affe56ded07fa0d81686abe6cb5441b25edf5990a",
+    "normalSHA256": "6ec4d02e8bcf127a834335c4fea233e7bc407378f2ea6b1fabc7ccdd729077db",
+    "indexSHA256": "1f9ed439d58d0640ad1f59dd15b0db22033494ee1e8a61bd76a9e371c04b9da3",
+    "bounds": [
+      [
+        0.03084978088736534,
+        0.45503678917884827,
+        0.02344626933336258
+      ],
+      [
+        0.060096606612205505,
+        0.4836224913597107,
+        0.06040380522608757
+      ]
+    ]
+  },
+  {
+    "id": "ht-male-papillary-septal",
+    "name": "Papillary surface \u00b7 source septal",
+    "reference": "male",
+    "side": "unassigned",
+    "role": "papillary-septal",
+    "group": "papillary",
+    "summary": "Source label: septal papillary muscle of right ventricle.",
+    "detail": "The static reconstruction does not establish leaflet motion, chordal mechanics, tissue thickness or the cardiac cycle.",
+    "sourceName": "VH_M_papillary_muscle_of_heart_medial",
+    "sourceLabel": "Septal papillary muscle of right ventricle",
+    "sourceConcept": "FMA:7262",
+    "sourceNode": 9,
+    "sourceMesh": 6,
+    "sourceMaterial": 0,
+    "sourceFile": "VH_M_Heart.glb",
+    "sourceSHA256": "b1237e7e765178e9357fd2ea7ccf19d55d0bf9ca55e187886635febe28244c70",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMHeart",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "Septal papillary muscle of right ventricle",
+      "ontologyid": "FMA:7262",
+      "representation_of": "http://purl.org/sig/ont/fma/fma7262",
+      "glb_file_of_single_organs": "VH_M_Heart&lf;"
+    },
+    "sourceHasVertexColours": false,
+    "labelConflict": false,
+    "identityUncertain": true,
+    "labelNote": "This is one supplied source-labelled papillary surface, not a complete functional valve apparatus. Its exact tissue extent and chamber relationship require independent interpretation; no chamber reassignment or complete chordal attachment is inferred.",
+    "sources": [
+      "hra-heart-male",
+      "nhlbi-heart-anatomy",
+      "nhlbi-heart-flow"
+    ],
+    "synonyms": [
+      "Septal papillary muscle of right ventricle",
+      "papillary septal",
+      "male",
+      "unassigned"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.14.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 90,
+    "triangles": 152,
+    "positionSHA256": "4efaf22417f63a7140448e8f90a1c3e09e217cad1b14aa172c5daeca68d8582f",
+    "normalSHA256": "f18fde23af2f19472e36f8034b99b66b9b03f2744c56ef04a2a4675ad308e44a",
+    "indexSHA256": "4504e133daba7b3f5e3d4cf788aabe9229827441a52072da5e28abf77a0d38b2",
+    "bounds": [
+      [
+        0.0212490726262331,
+        0.4409133791923523,
+        0.05031197518110275
+      ],
+      [
+        0.02756080962717533,
+        0.4470406770706177,
+        0.05880735442042351
+      ]
+    ]
+  },
+  {
+    "id": "ht-male-papillary-posterior",
+    "name": "Papillary surface \u00b7 source posterior",
+    "reference": "male",
+    "side": "unassigned",
+    "role": "papillary-posterior",
+    "group": "papillary",
+    "summary": "Source label: posterior papillary muscle of right ventricle.",
+    "detail": "The static reconstruction does not establish leaflet motion, chordal mechanics, tissue thickness or the cardiac cycle.",
+    "sourceName": "VH_M_papillary_muscle_of_heart_posterior",
+    "sourceLabel": "Posterior papillary muscle of right ventricle",
+    "sourceConcept": "FMA:7261",
+    "sourceNode": 10,
+    "sourceMesh": 7,
+    "sourceMaterial": 0,
+    "sourceFile": "VH_M_Heart.glb",
+    "sourceSHA256": "b1237e7e765178e9357fd2ea7ccf19d55d0bf9ca55e187886635febe28244c70",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMHeart",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "Posterior papillary muscle of right ventricle",
+      "ontologyid": "FMA:7261",
+      "representation_of": "http://purl.org/sig/ont/fma/fma72611",
+      "glb_file_of_single_organs": "VH_M_Heart&lf;"
+    },
+    "sourceHasVertexColours": false,
+    "labelConflict": true,
+    "identityUncertain": true,
+    "labelNote": "This is one supplied source-labelled papillary surface, not a complete functional valve apparatus. Its exact tissue extent and chamber relationship require independent interpretation; no chamber reassignment or complete chordal attachment is inferred. The source ontologyid and representation_of URI disagree: FMA:7261 versus http://purl.org/sig/ont/fma/fma72611. Both original fields are retained; the URI is not used as a verified identity.",
+    "sources": [
+      "hra-heart-male",
+      "nhlbi-heart-anatomy",
+      "nhlbi-heart-flow"
+    ],
+    "synonyms": [
+      "Posterior papillary muscle of right ventricle",
+      "papillary posterior",
+      "male",
+      "unassigned"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.14.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 77,
+    "triangles": 131,
+    "positionSHA256": "ba456ed7a6a9610d6ea00dd9933801473a71b5044c3dd309d87c4ecc379712ed",
+    "normalSHA256": "315a284820e31679190672f662cc913c94d2591477366135ec194c0ddcab69c7",
+    "indexSHA256": "d40991d8c34729e822bc1b385f668e2c9cd03a5c24796b7b7ceeee0452bd9d70",
+    "bounds": [
+      [
+        0.008377033285796642,
+        0.43141618371009827,
+        0.05532105267047882
+      ],
+      [
+        0.01677544042468071,
+        0.4368671178817749,
+        0.06216359883546829
+      ]
+    ]
+  },
+  {
+    "id": "ht-male-papillary-posteromedial",
+    "name": "Papillary surface \u00b7 source posteromedial",
+    "reference": "male",
+    "side": "unassigned",
+    "role": "papillary-posteromedial",
+    "group": "papillary",
+    "summary": "Source label: posteromedial head of posterior papillary muscle of left ventricle.",
+    "detail": "The static reconstruction does not establish leaflet motion, chordal mechanics, tissue thickness or the cardiac cycle.",
+    "sourceName": "VH_M_papillary_muscle_of_heart_posteromedial",
+    "sourceLabel": "Posteromedial head of posterior papillary muscle of left ventricle",
+    "sourceConcept": "FMA:7267",
+    "sourceNode": 11,
+    "sourceMesh": 8,
+    "sourceMaterial": 0,
+    "sourceFile": "VH_M_Heart.glb",
+    "sourceSHA256": "b1237e7e765178e9357fd2ea7ccf19d55d0bf9ca55e187886635febe28244c70",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMHeart",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "Posteromedial head of posterior papillary muscle of left ventricle",
+      "ontologyid": "FMA:7267",
+      "representation_of": "http://purl.org/sig/ont/fma/fma7267",
+      "glb_file_of_single_organs": "VH_M_Heart&lf;"
+    },
+    "sourceHasVertexColours": false,
+    "labelConflict": false,
+    "identityUncertain": true,
+    "labelNote": "This is one supplied source-labelled papillary surface, not a complete functional valve apparatus. Its exact tissue extent and chamber relationship require independent interpretation; no chamber reassignment or complete chordal attachment is inferred.",
+    "sources": [
+      "hra-heart-male",
+      "nhlbi-heart-anatomy",
+      "nhlbi-heart-flow"
+    ],
+    "synonyms": [
+      "Posteromedial head of posterior papillary muscle of left ventricle",
+      "papillary posteromedial",
+      "male",
+      "unassigned"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.14.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 290,
+    "triangles": 576,
+    "positionSHA256": "e73f4b583473a2435de0c59230cf7c70d98c4d37eefc9270d00cd1d422228ba3",
+    "normalSHA256": "5a3e870fa28ad59a33db379180596b808265419962abef46f75dd5fd2e5bb390",
+    "indexSHA256": "fee514952fc699482c509a957bda8b70c910664cf7066b88f1ab0f1ac76f7245",
+    "bounds": [
+      [
+        0.03183784708380699,
+        0.45197272300720215,
+        0.025084499269723892
+      ],
+      [
+        0.059067096561193466,
+        0.46454954147338867,
+        0.05874939635396004
+      ]
+    ]
+  },
+  {
+    "id": "ht-male-left-atrium",
+    "name": "Left atrium",
+    "reference": "male",
+    "side": "left",
+    "role": "left-atrium",
+    "group": "chamber",
+    "summary": "Receives blood returning from the lungs.",
+    "detail": "A source-labelled chamber surface is not an independently segmented blood-pool volume or a layer-resolved wall. No measured wall thickness or pressure is supplied.",
+    "sourceName": "VH_M_left_cardiac_atrium",
+    "sourceLabel": "left cardiac atrium",
+    "sourceConcept": "UBERON:0002079",
+    "sourceNode": 13,
+    "sourceMesh": 9,
+    "sourceMaterial": 0,
+    "sourceFile": "VH_M_Heart.glb",
+    "sourceSHA256": "b1237e7e765178e9357fd2ea7ccf19d55d0bf9ca55e187886635febe28244c70",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMHeart",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "left cardiac atrium",
+      "ontologyid": "UBERON:0002079",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002079",
+      "glb_file_of_single_organs": "VH_M_Heart&lf;"
+    },
+    "sourceHasVertexColours": true,
+    "labelConflict": false,
+    "identityUncertain": false,
+    "labelNote": "",
+    "sources": [
+      "hra-heart-male",
+      "nhlbi-heart-anatomy",
+      "nhlbi-heart-flow"
+    ],
+    "synonyms": [
+      "left cardiac atrium",
+      "left atrium",
+      "male",
+      "left"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.14.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 16967,
+    "triangles": 33946,
+    "positionSHA256": "b67e7d61aa17194f4a6a8ac04c9b96a389a4644d546201607d202243bddfce11",
+    "normalSHA256": "80c02b9051579516e03a6773f598c05df4969822130195ce3865c5e22deba364",
+    "indexSHA256": "8478f09e0a6ab71512f73221b1ec54de58f81d8b7632e77a961138bcfdde40f2",
+    "bounds": [
+      [
+        -0.03211240842938423,
+        0.456556499004364,
+        -0.015026719309389591
+      ],
+      [
+        0.0408494658768177,
+        0.5287120938301086,
+        0.03194492682814598
+      ]
+    ]
+  },
+  {
+    "id": "ht-male-right-atrium",
+    "name": "Right atrium",
+    "reference": "male",
+    "side": "right",
+    "role": "right-atrium",
+    "group": "chamber",
+    "summary": "Receives systemic venous return.",
+    "detail": "A source-labelled chamber surface is not an independently segmented blood-pool volume or a layer-resolved wall. No measured wall thickness or pressure is supplied.",
+    "sourceName": "VH_M_right_cardiac_atrium",
+    "sourceLabel": "right cardiac atrium",
+    "sourceConcept": "UBERON:0002078",
+    "sourceNode": 14,
+    "sourceMesh": 10,
+    "sourceMaterial": 0,
+    "sourceFile": "VH_M_Heart.glb",
+    "sourceSHA256": "b1237e7e765178e9357fd2ea7ccf19d55d0bf9ca55e187886635febe28244c70",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMHeart",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "right cardiac atrium",
+      "ontologyid": "UBERON:0002078",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002078",
+      "glb_file_of_single_organs": "VH_M_Heart&lf;"
+    },
+    "sourceHasVertexColours": true,
+    "labelConflict": false,
+    "identityUncertain": false,
+    "labelNote": "",
+    "sources": [
+      "hra-heart-male",
+      "nhlbi-heart-anatomy",
+      "nhlbi-heart-flow"
+    ],
+    "synonyms": [
+      "right cardiac atrium",
+      "right atrium",
+      "male",
+      "right"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.14.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 24068,
+    "triangles": 48186,
+    "positionSHA256": "441523d1c20e1466dec891a9938f806c7138cd8f98372ec4143eda0516c2589d",
+    "normalSHA256": "0356914691a5d43bd05cf2533c5dce65aa90651829a2e727678efd4efb99fad1",
+    "indexSHA256": "6eefe192312ff09070af5231e6ba5c43f2b2ac068f07a93feb3c80b4c04c1d75",
+    "bounds": [
+      [
+        -0.043448250740766525,
+        0.4330075681209564,
+        0.002973078517243266
+      ],
+      [
+        0.008695033378899097,
+        0.5288063883781433,
+        0.06578316539525986
+      ]
+    ]
+  },
+  {
+    "id": "ht-male-right-ventricle",
+    "name": "Right ventricle",
+    "reference": "male",
+    "side": "right",
+    "role": "right-ventricle",
+    "group": "chamber",
+    "summary": "Pumps blood toward the lungs.",
+    "detail": "A source-labelled chamber surface is not an independently segmented blood-pool volume or a layer-resolved wall. No measured wall thickness or pressure is supplied.",
+    "sourceName": "VH_M_heart_right_ventricle",
+    "sourceLabel": "heart right ventricle",
+    "sourceConcept": "UBERON:0002080",
+    "sourceNode": 15,
+    "sourceMesh": 11,
+    "sourceMaterial": 0,
+    "sourceFile": "VH_M_Heart.glb",
+    "sourceSHA256": "b1237e7e765178e9357fd2ea7ccf19d55d0bf9ca55e187886635febe28244c70",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMHeart",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "heart right ventricle",
+      "ontologyid": "UBERON:0002080",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002080",
+      "glb_file_of_single_organs": "VH_M_Heart&lf;"
+    },
+    "sourceHasVertexColours": true,
+    "labelConflict": false,
+    "identityUncertain": false,
+    "labelNote": "",
+    "sources": [
+      "hra-heart-male",
+      "nhlbi-heart-anatomy",
+      "nhlbi-heart-flow"
+    ],
+    "synonyms": [
+      "heart right ventricle",
+      "right ventricle",
+      "male",
+      "right"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.14.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 13761,
+    "triangles": 27622,
+    "positionSHA256": "f63a4e6cf3005707675a7217dcb0b53b628d14c1cb9ced817282f92702ef527d",
+    "normalSHA256": "4d9775386cf58ef7a3b3951a7678baeb3e415c1b5f49bb2f4650795cba27fe35",
+    "indexSHA256": "0dbf889cbf5aa609e7a1730cccd86dcf6ee87dc9c2a1e31416b7ce21ac163734",
+    "bounds": [
+      [
+        -0.023898741230368614,
+        0.42337116599082947,
+        0.024844808503985405
+      ],
+      [
+        0.05922020599246025,
+        0.5210455060005188,
+        0.09018851816654205
+      ]
+    ]
+  },
+  {
+    "id": "ht-male-septum",
+    "name": "Interventricular septum",
+    "reference": "male",
+    "side": "midline",
+    "role": "septum",
+    "group": "septum",
+    "summary": "A supplied tissue surface between the ventricles.",
+    "detail": "The supplied septum surface does not resolve conduction bundles or histological layers.",
+    "sourceName": "VH_M_interventricular_septum",
+    "sourceLabel": "interventricular septum",
+    "sourceConcept": "UBERON:0002094",
+    "sourceNode": 16,
+    "sourceMesh": 12,
+    "sourceMaterial": 0,
+    "sourceFile": "VH_M_Heart.glb",
+    "sourceSHA256": "b1237e7e765178e9357fd2ea7ccf19d55d0bf9ca55e187886635febe28244c70",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMHeart",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "interventricular septum",
+      "ontologyid": "UBERON:0002094",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002094",
+      "glb_file_of_single_organs": "VH_M_Heart&lf;"
+    },
+    "sourceHasVertexColours": false,
+    "labelConflict": false,
+    "identityUncertain": false,
+    "labelNote": "",
+    "sources": [
+      "hra-heart-male",
+      "nhlbi-heart-anatomy",
+      "nhlbi-heart-flow"
+    ],
+    "synonyms": [
+      "interventricular septum",
+      "septum",
+      "male",
+      "midline"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.14.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 4039,
+    "triangles": 8074,
+    "positionSHA256": "99d17c1d960bd4a2de89a7aec0a5200442ec71c6f39b531ed28a51f8722959e7",
+    "normalSHA256": "2cd1c708407a0aae60dd49fb6a5c7cedf71a3658b0ef0a441505f4b33d878949",
+    "indexSHA256": "660cb97d9868c4aade21633e34735983f0b8084452ff3bdd9b720a74efdfd46d",
+    "bounds": [
+      [
+        0.006640857085585594,
+        0.4270136058330536,
+        0.01675344444811344
+      ],
+      [
+        0.05851378291845322,
+        0.4994962513446808,
+        0.08351638913154602
+      ]
+    ]
+  },
+  {
+    "id": "ht-male-left-ventricle",
+    "name": "Left ventricle",
+    "reference": "male",
+    "side": "left",
+    "role": "left-ventricle",
+    "group": "chamber",
+    "summary": "Pumps blood toward the systemic circulation.",
+    "detail": "A source-labelled chamber surface is not an independently segmented blood-pool volume or a layer-resolved wall. No measured wall thickness or pressure is supplied.",
+    "sourceName": "VH_M_heart_left_ventricle",
+    "sourceLabel": "heart left ventricle",
+    "sourceConcept": "UBERON:0002084",
+    "sourceNode": 17,
+    "sourceMesh": 13,
+    "sourceMaterial": 0,
+    "sourceFile": "VH_M_Heart.glb",
+    "sourceSHA256": "b1237e7e765178e9357fd2ea7ccf19d55d0bf9ca55e187886635febe28244c70",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMHeart",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "heart left ventricle",
+      "ontologyid": "UBERON:0002084",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002084",
+      "glb_file_of_single_organs": "VH_M_Heart&lf;"
+    },
+    "sourceHasVertexColours": true,
+    "labelConflict": false,
+    "identityUncertain": false,
+    "labelNote": "",
+    "sources": [
+      "hra-heart-male",
+      "nhlbi-heart-anatomy",
+      "nhlbi-heart-flow"
+    ],
+    "synonyms": [
+      "heart left ventricle",
+      "left ventricle",
+      "male",
+      "left"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.14.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 4677,
+    "triangles": 9350,
+    "positionSHA256": "ef04d037a65fc54f73291414c57051faa1168ae17260d9a4c423d35fea337fab",
+    "normalSHA256": "79ca3ab0f19cb20f139df58ff328630d187e130d69aeb0526371c4b0961ca6a5",
+    "indexSHA256": "a4579bd8fbff04fe39035582b9a5aa7d3c1a4ee42aad4183244921ab7aa5467e",
+    "bounds": [
+      [
+        0.004538715351372957,
+        0.4258945882320404,
+        -0.004836521111428738
+      ],
+      [
+        0.08090293407440186,
+        0.5027065873146057,
+        0.08776848763227463
+      ]
+    ]
+  }
+]

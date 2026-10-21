@@ -1,0 +1,139 @@
+{
+  "version": "0.14.0",
+  "accessed": "2026-10-21",
+  "reviewStatus": "draft",
+  "expertReviewer": null,
+  "expertReviewedAt": null,
+  "medicalApproval": false,
+  "browserTested": false,
+  "upstreamCommit": "b036a91aaf7234f462b1249d4a5f4fb0e982f412",
+  "license": "CC BY 4.0",
+  "credit": "Kristen Browne (male creator field); Kristen Browne and Heidi Schlehlein (female creator field), HuBMAP 2022. Overall library: Browne, Schlehlein, Herr, Quardokus, Bueckle and B\u00f6rner. Visible Human data from the US National Library of Medicine.",
+  "inputs": [
+    {
+      "file": "VH_F_Heart.glb",
+      "bytes": 1745284,
+      "sha256": "9afdfb2ccf926869813582cfe150dce8cb28377417a968a4f29a5b8dc060428b",
+      "metadata": "heart-female.md",
+      "metadataSHA256": "e417eb42e992dfc0610daadc8c8bb71504d58376ea41608c80aa449005fc76d1",
+      "reference": "female",
+      "sourceId": "hra-heart-female",
+      "sourceVersion": "1.2",
+      "date": "2022-05-06",
+      "doi": "https://doi.org/10.48539/HBM384.VWVH.465",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/models/VH_F_Heart.glb",
+      "metadataURL": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/markdown/ref-organs/heart-female.md"
+    },
+    {
+      "file": "VH_M_Heart.glb",
+      "bytes": 4071500,
+      "sha256": "b1237e7e765178e9357fd2ea7ccf19d55d0bf9ca55e187886635febe28244c70",
+      "metadata": "heart-male.md",
+      "metadataSHA256": "4557d6d904bf7bdd1ec3d3350d9948f2be602440c99e2bf3cd633e61e1da2f52",
+      "reference": "male",
+      "sourceId": "hra-heart-male",
+      "sourceVersion": "1.2",
+      "date": "2022-05-06",
+      "doi": "https://doi.org/10.48539/HBM373.VSTV.568",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/models/VH_M_Heart.glb",
+      "metadataURL": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/markdown/ref-organs/heart-male.md"
+    }
+  ],
+  "assets": [
+    {
+      "file": "assets/female-heart.glb",
+      "bytes": 2089736,
+      "sha256": "ddd668085759645fc4484a87529d9b34a91f7621520a71f7eacf82483388b392",
+      "objects": 14,
+      "triangles": 85914,
+      "source": "hra-heart-female",
+      "bounds": [
+        [
+          -0.03495272621512413,
+          0.3890618681907654,
+          -0.10660556703805923
+        ],
+        [
+          0.10758949816226959,
+          0.49904686212539673,
+          -0.005108141805976629
+        ]
+      ]
+    },
+    {
+      "file": "assets/male-heart.glb",
+      "bytes": 3952232,
+      "sha256": "7ec4e6d59dd87eb59033429b502cac2c593cc6cb1d100b9f04ea57f935b1a290",
+      "objects": 14,
+      "triangles": 164119,
+      "source": "hra-heart-male",
+      "bounds": [
+        [
+          -0.043448250740766525,
+          0.42337116599082947,
+          -0.015026719309389591
+        ],
+        [
+          0.08090293407440186,
+          0.5288063883781433,
+          0.09018851816654205
+        ]
+      ]
+    }
+  ],
+  "counts": {
+    "female": {
+      "objects": 14,
+      "vertices": 43560,
+      "normals": 43560,
+      "triangles": 85914,
+      "groups": {
+        "septum": 1,
+        "chamber": 4,
+        "papillary": 5,
+        "valve": 4
+      }
+    },
+    "male": {
+      "objects": 14,
+      "vertices": 82066,
+      "normals": 82066,
+      "triangles": 164119,
+      "groups": {
+        "valve": 4,
+        "papillary": 5,
+        "chamber": 4,
+        "septum": 1
+      }
+    }
+  },
+  "preservation": {
+    "baseline": "sources/hra-heart/baseline-0.13-assets.json",
+    "sha256": "a62311d09e7c8ec417dbfdd9f038747518bd6e53c9f43f99df1cbb257ff8fc3a",
+    "priorAssets": 15
+  },
+  "transformations": [
+    "Original Float32 positions and normals retained byte for byte, respecting accessor byteStride. All ordered triangle values retained, with UInt32 runtime index encoding.",
+    "Source glTF metre coordinates and axes retained; original and parent nodes have no transforms. Display-only recentering is applied to one active scene. No reference registration, scaling, repair, smoothing, welding or mirroring.",
+    "Source colours/materials and vertex colours replaced by teaching colours; original source files retain all original attributes and materials. No geometry is moved or invented."
+  ],
+  "limitations": [
+    "Two separate Visible Human-derived references, not population norms, a sex-comparison study or registration to the whole-body atlas. Same labels do not establish pointwise correspondence.",
+    "Each reference supplies four source-labelled chamber surfaces, one septum, four static valve objects and five source-labelled papillary surfaces. Chamber meshes are not validated blood-pool volumes or layer-resolved wall models.",
+    "No separate aorta, caval/pulmonary/coronary vessel meshes, pericardial sac, conduction system, independently identified chordae/individual valve leaflets or cellular/histological geometry are supplied. Embedded unlabelled surface features are not separately assigned.",
+    "The five papillary muscle/head selections retain source-qualified names; they are not five independent whole muscles. FMA:7264 is a parent-level term with head-level parts, including FMA:7265. Source label/FMA:7264 refers to the left ventricle, but the mesh-to-chamber interpretation remains open. No source error or reassignment is inferred solely from its appearance.",
+    "Two male papillary objects contain mismatched ontologyid and representation_of URI fields (7265 versus 72655; 7261 versus 72611). Exact originals remain available; no corrected semantic assignment is invented.",
+    "Metadata names organ v1.2 while the female embedded anatomical_structure_of says V1.1 and the male embedded reference is unversioned. The male creator field lists Browne alone, while its citation lists Browne and Schlehlein. Preserve both original records rather than silently reconciling authorship/version.",
+    "Hide/reveal retains complete object positions. No clipping, exploded pose, valve motion, blood-flow simulation, pressure, rate, measured wall thickness, patient diagnosis or cardiac-cycle timing.",
+    "The circulation map is an original adult concept diagram, not source mesh geometry. It omits fetal shunts, coronary and other tributaries and microcirculation details. Arrows show order, without representing simultaneous valve states or motion.",
+    "Independent anatomical/papillary/illustration and supported browser/Mac/iPad acceptance remain open. Upstream reviewer Shin Lin is credited only in original metadata and is not an appointed Human Atlas reviewer."
+  ],
+  "circulation": {
+    "content": "heart-content.js",
+    "diagram": "heart-map.js",
+    "targets": 14,
+    "sourceCounterpartsPerReference": 8,
+    "conceptOnlyTargets": 6,
+    "representation": "original adult concept map; not to scale, not registered and not simulated motion or flow"
+  }
+}

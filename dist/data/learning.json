@@ -1,5 +1,5 @@
 {
-  "version": "0.13.0",
+  "version": "0.14.0",
   "reviewStatus": "draft",
   "medicalApproval": false,
   "browserTested": false,
@@ -146,6 +146,43 @@
           "href": "molecular.html#entry=adenovirus&section=structure&focus=mp-3n0i-glycan"
         }
       ]
+    },
+    {
+      "id": "heart-route",
+      "title": "Heart surfaces \u2192 circulation concepts",
+      "intro": "Keep reconstructed surfaces, source labels and the adult blood route distinct.",
+      "steps": [
+        {
+          "id": "chambers",
+          "title": "Begin with the four chamber surfaces",
+          "task": "Choose a source reference and select each chamber. A surface is not a measured volume of blood.",
+          "href": "heart.html#reference=female&view=chambers"
+        },
+        {
+          "id": "valve",
+          "title": "Reveal an outflow valve",
+          "task": "Inspect the supplied male pulmonary valve. Chamber objects hide without moving; separate pulmonary vessels are absent.",
+          "href": "heart.html#structure=ht-male-pulmonary&level=detail"
+        },
+        {
+          "id": "artery",
+          "title": "Follow the route toward the lungs",
+          "task": "Read why a pulmonary artery carries blood away from the heart even though that blood is oxygen-poor.",
+          "href": "heart.html#stage=circulation&part=ht-route-pa&level=detail"
+        },
+        {
+          "id": "left",
+          "title": "Return through the left heart",
+          "task": "Follow pulmonary veins, left atrium, mitral valve and left ventricle. Use Show source object to open the actual counterpart.",
+          "href": "heart.html#stage=circulation&reference=female&part=ht-route-mitral"
+        },
+        {
+          "id": "identity",
+          "title": "Inspect a source identifier caveat",
+          "task": "Read the male anterolateral papillary surface fields. Five muscle/head selections do not establish five independent whole muscles.",
+          "href": "heart.html#structure=ht-male-papillary-anterolateral&level=detail"
+        }
+      ]
     }
   ],
   "questions": [
@@ -179,7 +216,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.13.0"
+      "contentVersion": "0.14.0"
     },
     {
       "id": "collecting",
@@ -211,7 +248,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.13.0"
+      "contentVersion": "0.14.0"
     },
     {
       "id": "blood-out",
@@ -243,7 +280,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.13.0"
+      "contentVersion": "0.14.0"
     },
     {
       "id": "reabsorption",
@@ -276,7 +313,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.13.0"
+      "contentVersion": "0.14.0"
     },
     {
       "id": "barrier",
@@ -308,7 +345,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.13.0"
+      "contentVersion": "0.14.0"
     },
     {
       "id": "micrograph",
@@ -340,7 +377,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.13.0"
+      "contentVersion": "0.14.0"
     },
     {
       "id": "core",
@@ -373,7 +410,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.13.0"
+      "contentVersion": "0.14.0"
     },
     {
       "id": "hela",
@@ -405,7 +442,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.13.0"
+      "contentVersion": "0.14.0"
     },
     {
       "id": "knob",
@@ -437,7 +474,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.13.0"
+      "contentVersion": "0.14.0"
     },
     {
       "id": "motif",
@@ -470,7 +507,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.13.0"
+      "contentVersion": "0.14.0"
     },
     {
       "id": "reveal",
@@ -502,7 +539,7 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.13.0"
+      "contentVersion": "0.14.0"
     },
     {
       "id": "registration",
@@ -535,7 +572,137 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null,
-      "contentVersion": "0.13.0"
+      "contentVersion": "0.14.0"
+    },
+    {
+      "id": "heart-tricuspid",
+      "prompt": "Which valve lies on the right atrium-to-right ventricle route?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Aortic"
+        },
+        {
+          "id": "1",
+          "text": "Mitral"
+        },
+        {
+          "id": "2",
+          "text": "Tricuspid"
+        },
+        {
+          "id": "3",
+          "text": "Pulmonary"
+        }
+      ],
+      "answer": "2",
+      "explanation": "The tricuspid valve is the right atrioventricular valve. The pulmonary valve lies downstream at the right ventricular outflow.",
+      "sources": [
+        "nhlbi-heart-flow",
+        "aha-heart-valves"
+      ],
+      "href": "heart.html#stage=circulation&part=ht-route-tricuspid",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.14.0"
+    },
+    {
+      "id": "heart-artery",
+      "prompt": "Why is the pulmonary artery an artery?",
+      "options": [
+        {
+          "id": "0",
+          "text": "It always carries oxygen-rich blood"
+        },
+        {
+          "id": "1",
+          "text": "It carries blood away from the heart"
+        },
+        {
+          "id": "2",
+          "text": "It always has the highest pressure"
+        },
+        {
+          "id": "3",
+          "text": "It carries blood toward the left atrium"
+        }
+      ],
+      "answer": "1",
+      "explanation": "Artery and vein describe direction relative to the heart. The pulmonary arterial route carries oxygen-poor blood toward the lungs.",
+      "sources": [
+        "nhlbi-heart-flow"
+      ],
+      "href": "heart.html#stage=circulation&part=ht-route-pa&level=detail",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.14.0"
+    },
+    {
+      "id": "heart-surface",
+      "prompt": "What does a labelled HRA chamber object establish in this atlas?",
+      "options": [
+        {
+          "id": "0",
+          "text": "A measured cardiac output"
+        },
+        {
+          "id": "1",
+          "text": "A validated blood-pool volume"
+        },
+        {
+          "id": "2",
+          "text": "An animated beating chamber"
+        },
+        {
+          "id": "3",
+          "text": "A supplied reconstructed surface with source identity"
+        }
+      ],
+      "answer": "3",
+      "explanation": "The source object retains its surface geometry and labels. It does not supply validated blood volumes, measured wall thickness, pressure or contraction.",
+      "sources": [
+        "hra-heart-female"
+      ],
+      "href": "heart.html#structure=ht-female-left-ventricle&level=detail",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.14.0"
+    },
+    {
+      "id": "heart-papillary",
+      "prompt": "How should the five papillary selections in one heart reference be counted?",
+      "options": [
+        {
+          "id": "0",
+          "text": "As five independent whole muscles"
+        },
+        {
+          "id": "1",
+          "text": "As five complete valve apparatuses"
+        },
+        {
+          "id": "2",
+          "text": "As five source muscle/head selections with interpretation limits"
+        },
+        {
+          "id": "3",
+          "text": "As five measured conduction bundles"
+        }
+      ],
+      "answer": "2",
+      "explanation": "The source mixes muscle-level and head-level terms. For example, FMA:7264 has head-level parts; labels do not establish five independent whole muscles or complete functional attachments.",
+      "sources": [
+        "hra-heart-male",
+        "fma-papillary-left"
+      ],
+      "href": "heart.html#structure=ht-male-papillary-anterior&level=detail",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.14.0"
     }
   ],
   "sources": [
@@ -635,6 +802,48 @@
       "use": "Original object names, source coordinates and CC BY 4.0. Upstream review does not approve this application.",
       "accessed": "2026-10-21",
       "license": "CC BY 4.0"
+    },
+    {
+      "id": "nhlbi-heart-flow",
+      "title": "NHLBI \u00b7 How Blood Flows through the Heart",
+      "url": "https://www.nhlbi.nih.gov/health/heart/blood-flow",
+      "section": "Heart valves; adding oxygen; coronary supply \u00b7 updated 25 June 2025",
+      "use": "Valve endpoints and separate pulmonary/systemic routes. Concept arrows carry no velocity, pressure or timing. No artwork/video copied.",
+      "accessed": "2026-10-21"
+    },
+    {
+      "id": "aha-heart-valves",
+      "title": "American Heart Association \u00b7 Heart Valves and Circulation",
+      "url": "https://www.heart.org/en/health-topics/heart-valve-problems-and-disease/about-heart-valves",
+      "section": "Four valves in circulation order \u00b7 reviewed 2 June 2026",
+      "use": "Independent cross-check of route and valve relationships. No illustration, video or prose reproduced.",
+      "accessed": "2026-10-21"
+    },
+    {
+      "id": "hra-heart-female",
+      "title": "HRA \u00b7 Female heart v1.2",
+      "url": "https://doi.org/10.48539/HBM384.VWVH.465",
+      "section": "6 May 2022 \u00b7 pinned v1.3 release container",
+      "use": "Original 14-object reference, exact source labels and coordinates. CC BY 4.0. Upstream review is separate from Human Atlas approval.",
+      "accessed": "2026-10-21",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "hra-heart-male",
+      "title": "HRA \u00b7 Male heart v1.2",
+      "url": "https://doi.org/10.48539/HBM373.VSTV.568",
+      "section": "6 May 2022 \u00b7 pinned v1.3 release container",
+      "use": "Original 14-object reference, exact source labels and coordinates. CC BY 4.0. Upstream review is separate from Human Atlas approval.",
+      "accessed": "2026-10-21",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "fma-papillary-left",
+      "title": "FMA via EMBL-EBI OLS \u00b7 Anterior papillary muscle of left ventricle",
+      "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/classes?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma7264",
+      "section": "FMA:7264 parent-level term and head-level parts",
+      "use": "Source terminology scope: a muscle and one of its heads are not two independent whole muscles. Does not validate geometry placement.",
+      "accessed": "2026-10-21"
     }
   ]
 }

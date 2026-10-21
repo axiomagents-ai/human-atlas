@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "release": "0.14.0",
+  "sourceSelections": 28,
+  "schematicTargets": 14,
+  "sourceCounterpartsPerReference": 8,
+  "conceptOnlyTargets": 6,
+  "routeCases": 2040,
+  "restoredVisibilityCases": 8,
+  "referenceSwitchCases": 28,
+  "sourceSelectionCases": 28,
+  "automaticInternalRevealCases": 20,
+  "actualMeshVisibilityCases": 448,
+  "actualTrianglePickingCases": 56,
+  "frameCases": 92,
+  "verticesCompared": 125626,
+  "normalsCompared": 125626,
+  "orderedTrianglesCompared": 250033,
+  "prior3DAssetsPreserved": 15,
+  "medicalApproval": false,
+  "browserTested": false,
+  "limitations": [
+    "Original-source/data and actual Three.js CPU checks only. No DOM/canvas/WebGL/browser, independent scientific, accessibility or Mac/iPad acceptance."
+  ]
+}

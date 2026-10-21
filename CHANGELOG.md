@@ -1,5 +1,27 @@
 # Change log
 
+## 0.14.0 — 21 October 2026
+
+- Added separate female/male HRA heart references, 14 source selections each.
+  All 125,626 positions/normals and 250,033 ordered triangles retain their exact
+  source values; all 15 earlier GLBs are unchanged. Source frames, original
+  metadata, papillary muscle/head scope and two male URI-field conflicts remain
+  explicit. No vessel, conduction, cellular or motion geometry is invented.
+- Added chamber/valve-support/septum/all views, internal-object reveal, source
+  selection, focus/isolation, visible/full framing, reference-safe switching,
+  canonical visibility links and local bookmarks. The active model loads lazily
+  and is disposed on leaving anatomy.
+- Added an original 14-target adult circulation map: eight chamber/valve source
+  counterparts per reference, six concept-only targets, no measured flow or
+  cardiac-cycle animation. Linked source facts use NHLBI/AHA/FMA/IFAA references.
+- Expanded learning to five tours/24 steps and 16 draft self-checks; local
+  correction contexts to 800 across 17 modules. No reports are submitted and no
+  reviewers/approvals are invented. G24 and all earlier gates remain open.
+- Original-source, 2,040 route, 448 actual mesh-visibility, 56 triangle/hidden-pick,
+  92 framing and prior-asset checks pass. Eight source projections and the map
+  were inspected offline; browser/WebGL, expert, accessibility and device
+  acceptance remain open. All acceptedPhases remain empty.
+
 ## 0.13.0 — 21 October 2026
 
 - Added separate female/male urinary studies: 87/79 exact HRA source selections,

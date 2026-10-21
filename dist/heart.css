@@ -1,0 +1,21 @@
+@import url('urinary.css');
+.heart-study .u-stages{grid-template-columns:repeat(2,1fr)}
+.heart-study .u-stages a:nth-child(-n+2){border-bottom:0}
+.heart-study .u-canvas-wrap{height:520px}
+#h-list{max-height:520px;overflow:auto;scrollbar-width:thin}
+#h-list .structure-item{font-size:11px;line-height:1.5}
+#h-list .structure-item small{display:block;font-size:9px;color:var(--muted);font-weight:400;margin-top:3px}
+.h-route-counter{font-size:11px;color:var(--muted);padding:10px 0}
+.h-route-tools{display:flex;justify-content:space-between;gap:12px;margin-bottom:14px}
+.h-route-tools button{font-size:11px}
+#h-map svg{width:100%;height:auto;display:block;max-height:800px}
+#h-map [data-part]{cursor:pointer;outline:none}
+#h-map [data-part] rect{stroke-width:1.5}
+#h-map [data-part]:hover rect,#h-map [data-part]:focus rect{stroke:#416f56;stroke-width:3}
+#h-map [data-part].selected rect{stroke:#2b6047;stroke-width:4;fill:#e0ead8}
+.h-circuit-note{border-left:2px solid #b7997a;padding:10px 12px;background:#f5f0e6;font-size:11px;line-height:1.8}
+.h-ref-line{font-size:10px;color:var(--muted);margin-top:12px}
+.h-report{font-size:10px;display:block;margin-top:18px}
+.heart-study .u-diagram{min-height:0}
+@media(min-width:1500px){.heart-study .u-canvas-wrap{height:590px}#h-list{max-height:590px}}
+@media(max-width:650px){.heart-study .u-canvas-wrap{height:430px}#h-list{max-height:350px}#h-list .structure-item{font-size:12px;min-height:44px}.heart-study .u-stages a{padding:12px 9px;font-size:10px}}
