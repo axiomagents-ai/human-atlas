@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "release": "0.11.0",
+  "checkedOn": "2026-10-21",
+  "assetSHA256": "316cc8ce9d0ebd8c29994432a5b3d28cfb9b0836ec7f2f224e098b0e9f617982",
+  "sourceArchiveSHA256": "6e42dce574f044fc7f2c4a608be213f6349d538d31d190db343f314ec7ca5368",
+  "sourceGLBSHA256": "9a8b824935a399aef750c7b78bacdccfb54ae7104c3065147de0f37f69d82dfe",
+  "editableSubsetSHA256": "27d90f3f7c45033910b9347919a1ae43db117a90c15957e0f334a2da5954c88a",
+  "entries": 47,
+  "verticesCompared": 90844,
+  "normalsCompared": 90844,
+  "trianglesCompared": 161312,
+  "comparison": "Every decoded source position, normal and ordered triangle is byte-identical. Exact source node/mesh and compressed packet identities checked; no node transformations. Editable untextured subset round-trips exactly.",
+  "medicalApproval": false,
+  "browserTested": false,
+  "limitations": [
+    "Publisher web export inherits source Draco quantization; it is not the higher-resolution OBJ export.",
+    "Not independent scientific approval or browser/device testing."
+  ]
+}

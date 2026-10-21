@@ -1,6 +1,6 @@
 {
-  "release": "0.10.0",
-  "asOf": "2026-10-20",
+  "release": "0.11.0",
+  "asOf": "2026-10-21",
   "acceptedPhases": [],
   "medicalApproval": false,
   "policy": "A prototype is not an accepted phase. Work in phase order on runnable tasks; record external blockers instead of inventing sign-off. Later draft engineering can proceed after documenting an earlier external blocker, but cannot imply that earlier phase is complete.",
@@ -72,7 +72,7 @@
       "remaining": [
         "This bounded regional lesson is not complete muscular, connective, neural, vascular or skin coverage.",
         "Qualified scientific and supported browser/Mac/iPad acceptance remain open.",
-        "Shoulder/upper-arm packet remains partial: a complete vessel tree, nerve geometry, wider pectoral/forearm muscles and complete joint tissues are not supplied. Independent source interpretation and final browser/device acceptance remain open."
+        "BodyParts3D has no limb nerve geometry; the separate Open3DModel study now supplies selected upper-limb neural coverage. Complete neural/vascular/skin/fascia, wider muscular and joint coverage remain unfinished; scientific and device approval remain open."
       ],
       "acceptance": "Source-derived selected systems with grounded labels, relationships and appropriate layer controls.",
       "implemented": [
@@ -82,7 +82,8 @@
         "Arteries/veins/vessels presets retain bone context. All 31 regional objects preserve source coordinates and ordered triangles; muscle-based framing and full-source fitting remain distinct.",
         "Separate original-right Open3DModel study with 12 nerve/segment/branch entries, eight muscle/head entries, five bones and four vessel objects. Source coordinates, decoded normals and triangles retained; no registration to earlier references.",
         "Right shoulder/upper-arm muscle study: 16 muscle/part/head entries (11 named muscles), five exact same-source bones, rotator-cuff and deep-arm visibility presets, sibling part/head links and source-specific bone navigation.",
-        "Shoulder/upper-arm vessels: 11 arterial and eight venous selections in the same source frame, for 40 total selections. Two posterior-circumflex packets retain one source concept; full source extents, source segment/trunk classes and the prior 21 payloads are preserved. Vessel presets and source-grounded usual-route links are implemented."
+        "Shoulder/upper-arm vessels: 11 arterial and eight venous selections in the same source frame, for 40 total selections. Two posterior-circumflex packets retain one source concept; full source extents, source segment/trunk classes and the prior 21 payloads are preserved. Vessel presets and source-grounded usual-route links are implemented.",
+        "Separate original-right upper-limb study: 13 plexus and 18 nerve/root/branch/continuation selections, five bones, seven muscle/head objects and four vessels. Exact grouping, decoded position/normal/triangle payloads, full extents, selected usual-anatomy links and earlier 3D asset hashes are preserved."
       ]
     },
     {
@@ -143,16 +144,16 @@
   ],
   "lastImplementationMilestone": {
     "phase": 4,
-    "title": "Source-preserving shoulder/upper-arm artery and vein extension",
+    "title": "Separate source-preserving upper-limb nerve and plexus study",
     "status": "implemented_integrity_checked",
-    "release": "0.10.0",
-    "evidence": "data/shoulder-evidence.json",
+    "release": "0.11.0",
+    "evidence": "data/upper-evidence.json",
     "browserTested": false,
     "expertApproved": false
   },
   "nextRunnable": {
-    "phase": 4,
-    "requirement": "Audit a lawful source-backed upper-limb nerve study. BodyParts3D has no limb nerve geometry; a different reference must remain separately identified, without invented nerves, branches or registration. Preserve all existing modules and open acceptance gates.",
+    "phase": 3,
+    "requirement": "Audit selected shoulder-joint cartilage, capsule and ligament bodies in the pinned Open3DModel upper-limb source. Distinguish complete tissue bodies from named surface overlays; withhold ambiguous overlays and retain this separate reference. Preserve every earlier module and open acceptance gate.",
     "earlierOpenGates": [
       "Complete female whole-body coverage and lumbar numbering",
       "Complete joint coverage and source-overlay interpretation",

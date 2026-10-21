@@ -1,5 +1,29 @@
 # Change log
 
+## 0.11.0 — 21 October 2026
+
+- Added a separate original-right Open3DModel upper-limb study with 47
+  selections: 13 plexus root/trunk/division-group/cord objects, 18 selected
+  nerve/root/branch/continuation objects and 16 bone/muscle/head/vessel context
+  objects. These are 31 neural selections, not 31 complete nerves.
+- Added plexus close-up (clavicle hidden and restorable), five-major-nerve,
+  full-extent, neurovascular, muscle and deep-arm views. Search, source links,
+  focus/isolation, hide/reveal, local bookmarks and URL state are implemented.
+  Existing shoulder, lower-limb and main navigation link to the new reference.
+- Retained every one of 90,844 decoded source positions/normals and 161,312
+  ordered triangles in a 4,155,796-byte GLB. No registration, mirroring, object
+  movement, synthetic joins or added decimation. Original compressed geometry
+  packets and editable OBJ are retained with CC BY-SA 4.0 attribution.
+- Kept grouped divisions, combined axillary geometry, distinct median roots
+  and musculocutaneous continuation explicit. Added 58 sourced usual-anatomy
+  relationship buttons and primary 2025 variation evidence, without asserting
+  connected meshes, universal anatomy, skin territories or conduction.
+- Original-source comparison and editable OBJ round-trip pass, as do 24,576
+  routes, 3,008 actual mesh visibility cases, 94 triangle/hidden-picking cases,
+  16 framing cases and all existing-module checks. All 11 earlier published 3D
+  asset hashes are unchanged. Offline source projections were inspected.
+  Medical, illustration and actual browser/Mac/iPad acceptance remain open.
+
 ## 0.10.0 — 20 October 2026
 
 - Extended the shoulder/upper-arm explorer to 40 selections with 11 selected

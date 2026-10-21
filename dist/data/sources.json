@@ -365,5 +365,46 @@
     "section": "Cureus (2025) · Axillary Artery Variant: A Cadaveric Case Report and Clinical Significance · case description and discussion",
     "use": "Recent primary evidence for branching variation. One separate cadaveric case does not establish prevalence or validate the BodyParts3D reconstruction. No article art or prose reproduced.",
     "accessed": "2026-10-20"
+  },
+  {
+    "id": "open3d-upper-item",
+    "title": "Open3DModel · Upper limb, English labels",
+    "url": "https://anatomytool.org/content/open3dmodel-upper-limb-english-labels",
+    "section": "Version July 2025 · exact source, contributors and item review status",
+    "use": "Source identity and attribution. The item is marked to be reviewed; upstream contributors have not approved Human Atlas.",
+    "accessed": "2026-10-21",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "uams-upper-nerves",
+    "title": "UAMS · Nerves of the Upper Limb",
+    "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/nerve-tables/nerves-of-the-upper-limb/",
+    "section": "Human Structure Module · brachial plexus, C5–T1 anterior rami and selected branch rows",
+    "use": "Factual cross-check for short original usual-origin and contribution links. No reference table, art or passages reproduced.",
+    "accessed": "2026-10-21"
+  },
+  {
+    "id": "brachial-variation-2025",
+    "title": "Bozhikova et al. · Brachial-plexus terminal branch variation",
+    "url": "https://doi.org/10.1155/bmri/5547451",
+    "section": "BioMed Research International · 18 January 2025 · Introduction, Methods and Results",
+    "use": "Primary cadaveric evidence of variable branching and communications. No prevalence, source registration, clinical guidance or validation of this teaching model is inferred.",
+    "accessed": "2026-10-21"
+  },
+  {
+    "id": "open3d-about",
+    "title": "Open3DModel · Construction and representation",
+    "url": "https://anatomytool.org/open3dmodel-about",
+    "section": "Retopology, anatomical remodelling and newly modelled limb nerves/vessels",
+    "use": "Source reconstruction context. This is a teaching model rather than a raw donor segmentation or universal reference.",
+    "accessed": "2026-10-21"
+  },
+  {
+    "id": "open3d-download",
+    "title": "Open3DModel · Source files and reuse",
+    "url": "https://anatomytool.org/open3dmodel-create",
+    "section": "Upper/lower-limb source downloads, unilateral objects and CC BY-SA 4.0",
+    "use": "Original right-sided source geometry is retained; texture maps and GPL viewer code are omitted. Model derivatives carry CC BY-SA 4.0.",
+    "accessed": "2026-10-21"
   }
 ]

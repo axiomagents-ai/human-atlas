@@ -1,0 +1,117 @@
+{
+  "version": "0.11.0",
+  "accessed": "2026-10-21",
+  "reviewStatus": "draft",
+  "expertReviewer": null,
+  "expertReviewedAt": null,
+  "medicalApproval": false,
+  "browserTested": false,
+  "asset": {
+    "file": "assets/open3d-upper.glb",
+    "sha256": "316cc8ce9d0ebd8c29994432a5b3d28cfb9b0836ec7f2f224e098b0e9f617982",
+    "bytes": 4155796,
+    "objects": 47,
+    "triangles": 161312,
+    "bounds": [
+      [
+        -0.2881202697753906,
+        0.838499903678894,
+        -0.11713336408138275
+      ],
+      [
+        -0.010211214423179626,
+        1.4915472269058228,
+        0.1230459064245224
+      ]
+    ],
+    "source": "open3d-upper-limb"
+  },
+  "reference": "Separate original-right Open3DModel upper-limb teaching reconstruction; no registration or mirroring.",
+  "source": "Publisher page version July 2025; byte-pinned web export downloaded 21 October 2026",
+  "license": "CC BY-SA 4.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "credit": "Open3D project; Jan Kooloos (RadboudUMC), Eungyeol Lee and Marco C. DeRuiter (LUMC), Denise M.J. Arnold (University of Toronto), and colleagues.",
+  "inputs": [
+    {
+      "file": "upper-limb-glb.zip",
+      "url": "https://caskanatomy.info/open3dmodelfiles/upper-limb/upper-limb-glb.zip",
+      "bytes": 6157485,
+      "sha256": "6e42dce574f044fc7f2c4a608be213f6349d538d31d190db343f314ec7ca5368"
+    },
+    {
+      "file": "upper-limb.glb",
+      "bytes": 6799076,
+      "sha256": "9a8b824935a399aef750c7b78bacdccfb54ae7104c3065147de0f37f69d82dfe"
+    }
+  ],
+  "editableSubset": {
+    "file": "sources/open3d-upper/selected-source.obj",
+    "bytes": 6801344,
+    "sha256": "27d90f3f7c45033910b9347919a1ae43db117a90c15957e0f334a2da5954c88a",
+    "license": "CC BY-SA 4.0"
+  },
+  "sourceObjectCount": 532,
+  "decoder": "DracoPy 2.2.0 offline only",
+  "counts": {
+    "plexus": 13,
+    "nerve": 18,
+    "bone": 5,
+    "muscle": 7,
+    "artery": 3,
+    "vein": 1
+  },
+  "neuralSelections": 31,
+  "plexusKinds": {
+    "plexus root": 5,
+    "plexus trunk": 3,
+    "division group": 2,
+    "plexus cord": 3
+  },
+  "preservation": {
+    "baseline": "sources/open3d-upper/baseline-0.10-assets.json",
+    "sha256": "f7e556874a76197329cfff2ec8acfe38d9d5884a4b4f926d31cbf427a840251d",
+    "scope": "Earlier published 3D assets retain their byte hashes; earlier pages/records are preserved except navigation, release and review-status additions."
+  },
+  "transformations": [
+    "Every decoded source Float32 position, normal and ordered triangle is retained in the original glTF metre units and axes. All source parent and mesh nodes have no transforms.",
+    "Offline DracoPy decoding removes runtime compression dependency. The publisher web export inherits Draco quantization; no equivalence to the higher-resolution OBJ is claimed and no further decimation is applied.",
+    "Original right-sided objects only. No reflection, scale, per-object movement, registration, welding, new connecting surfaces or invented branches. Whole-scene display recentering retains all relative positions.",
+    "Source images, UVs, materials and GPL viewer code are omitted. Plain teaching colours, editorial IDs and corrected display spelling are added. Exact source names and compressed packets are retained."
+  ],
+  "claimSources": [
+    {
+      "source": "open3d-upper-item",
+      "scope": "Exact source identity, contributor attribution, July 2025 page version and to-be-reviewed item status."
+    },
+    {
+      "source": "open3d-download",
+      "scope": "Public geometry download, CC BY-SA 4.0 and unilateral source/bilateral viewer-mirroring distinction."
+    },
+    {
+      "source": "uams-upper-nerves",
+      "location": "Nerves of the Upper Limb: brachial plexus, C5–T1 anterior rami, named trunk/cord and selected branch rows",
+      "scope": "Short original usual-origin/contribution notes and educational navigation. Axillary and radial nerves are separate posterior-cord branches; median-nerve roots are not spinal roots. No table/art/prose reproduced."
+    },
+    {
+      "source": "brachial-variation-2025",
+      "location": "Bozhikova et al., BioMed Research International, 18 January 2025, Introduction/Methods/Results",
+      "scope": "Primary dissection evidence that terminal branching and communicating branches vary. No population frequency, source registration, clinical instruction or validation of this model inferred."
+    }
+  ],
+  "limitations": [
+    "47 source selections include 13 plexus objects and 18 nerve/root/branch/continuation objects, not 31 whole nerves. Two plural division objects are grouped surfaces, not two individual divisions.",
+    "Brachial-plexus roots conventionally mean anterior rami, not isolated motor roots. Lateral/medial roots of the median nerve are distal contributions, with separate source identities.",
+    "Axillary nerve and superior lateral cutaneous continuation share one source object. Musculocutaneous and its lateral antebrachial cutaneous continuation remain separate source objects, without a synthetic join.",
+    "This is partial upper-limb neural coverage. Distal radial branches, hand/digital networks, skin territories, microscopic fascicles/axons and conduction are not included. No separately named thoracodorsal nerve occurs in this pinned source catalogue; it is not fabricated.",
+    "Five complete bones, seven muscle/head entries (including two biceps heads) and four selected vessels are context from this same source frame. No hand skeleton or complete muscular, vascular or joint coverage is claimed.",
+    "Source paths, branch patterns and communications vary. Relationship buttons describe usual named anatomy and do not measure joins, resolve axons, simulate physiology or establish universal anatomy.",
+    "This separate teaching reconstruction is not registered onto BodyParts3D, HRA, BMFToolkit or the other Open3DModel region. No sex correspondence or raw donor segmentation is claimed.",
+    "Upstream contributors are source credits, not appointed Human Atlas reviewers. Independent medical/illustration and actual browser/Mac/iPad acceptance remain open."
+  ],
+  "views": {
+    "plexus": "Close-up uses plexus bounds and hides the clavicle for visibility; selecting or restoring it reveals its complete source mesh.",
+    "branches": "Five major source nerve selections plus median roots and cords; other selected neural objects are hidden.",
+    "deep-arm": "Hides deltoid, pectoralis major/minor and both biceps heads; coracobrachialis and brachialis remain in place.",
+    "fullExtent": "Focus and Fit all preserve access to complete source geometry, including forearm continuations."
+  }
+}

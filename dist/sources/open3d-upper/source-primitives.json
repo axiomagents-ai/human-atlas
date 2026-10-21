@@ -1,0 +1,1318 @@
+[
+  {
+    "id": "upper-root-c5",
+    "sourceName": "C5 root.r",
+    "sourceNode": 415,
+    "sourceMesh": 386,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1416,
+        "NORMAL": 1417,
+        "TEXCOORD_0": 1418
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 452,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1419,
+      "material": 12,
+      "mode": 4
+    },
+    "compressedFile": "root-c5.drc",
+    "sha256": "1c262e572bc0a6b4ff729331ccbc59d0bd31cf730f2b611cf7d10770e65d54f5"
+  },
+  {
+    "id": "upper-root-c6",
+    "sourceName": "C6 root.r",
+    "sourceNode": 416,
+    "sourceMesh": 387,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1420,
+        "NORMAL": 1421,
+        "TEXCOORD_0": 1422
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 453,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1423,
+      "material": 12,
+      "mode": 4
+    },
+    "compressedFile": "root-c6.drc",
+    "sha256": "79311c121642cff21cbbbaae3f3cbc5966124e310a58e053e9afb19754b86779"
+  },
+  {
+    "id": "upper-root-c7",
+    "sourceName": "C7 root.r",
+    "sourceNode": 417,
+    "sourceMesh": 388,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1424,
+        "NORMAL": 1425,
+        "TEXCOORD_0": 1426
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 454,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1427,
+      "material": 12,
+      "mode": 4
+    },
+    "compressedFile": "root-c7.drc",
+    "sha256": "f87022e4bc64d7d18069637ee4968e6ec69d75cdeb0e778248213d1d14a5b127"
+  },
+  {
+    "id": "upper-root-c8",
+    "sourceName": "C8 root.r",
+    "sourceNode": 418,
+    "sourceMesh": 389,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1428,
+        "NORMAL": 1429,
+        "TEXCOORD_0": 1430
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 455,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1431,
+      "material": 12,
+      "mode": 4
+    },
+    "compressedFile": "root-c8.drc",
+    "sha256": "53a9e5b2ef8c4ef07c16755281cec55dc6f91f60663b511efdf44f8676eb67af"
+  },
+  {
+    "id": "upper-root-t1",
+    "sourceName": "T1 root.r",
+    "sourceNode": 570,
+    "sourceMesh": 529,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1933,
+        "NORMAL": 1934,
+        "TEXCOORD_0": 1935
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 613,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1936,
+      "material": 12,
+      "mode": 4
+    },
+    "compressedFile": "root-t1.drc",
+    "sha256": "938c37f0ecdd8ebbb581f1b0573d8c2977f7713674cd0f2d00314a436a970854"
+  },
+  {
+    "id": "upper-superior-trunk",
+    "sourceName": "Superior trunk of brachial plexus.r",
+    "sourceNode": 569,
+    "sourceMesh": 528,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1929,
+        "NORMAL": 1930,
+        "TEXCOORD_0": 1931
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 612,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1932,
+      "material": 12,
+      "mode": 4
+    },
+    "compressedFile": "superior-trunk.drc",
+    "sha256": "36f120afc9d10c51aee6b8c8fddaf8e367541b064ef43eaa138051b10e30739d"
+  },
+  {
+    "id": "upper-middle-trunk",
+    "sourceName": "Middle trunk of brachial plexus.r",
+    "sourceNode": 565,
+    "sourceMesh": 524,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1913,
+        "NORMAL": 1914,
+        "TEXCOORD_0": 1915
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 608,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1916,
+      "material": 12,
+      "mode": 4
+    },
+    "compressedFile": "middle-trunk.drc",
+    "sha256": "eb68c053137415710e48f66ef1a5b312fc1a67c8fc8b93f943c50ae3259df401"
+  },
+  {
+    "id": "upper-inferior-trunk",
+    "sourceName": "Inferior trunk of brachial plexus.r",
+    "sourceNode": 559,
+    "sourceMesh": 518,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1889,
+        "NORMAL": 1890,
+        "TEXCOORD_0": 1891
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 602,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1892,
+      "material": 12,
+      "mode": 4
+    },
+    "compressedFile": "inferior-trunk.drc",
+    "sha256": "01a5f96718c76b3e9bef4ef406c47f603d89af0bb482f1972ae35db3613c3673"
+  },
+  {
+    "id": "upper-anterior-divisions",
+    "sourceName": "Anterior divisions of brachial plexus.r",
+    "sourceNode": 558,
+    "sourceMesh": 517,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1885,
+        "NORMAL": 1886,
+        "TEXCOORD_0": 1887
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 601,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1888,
+      "material": 12,
+      "mode": 4
+    },
+    "compressedFile": "anterior-divisions.drc",
+    "sha256": "19f849f6d5b1e3922c5144e3951a70e4e44f6162e328ce2dd120344548c6282d"
+  },
+  {
+    "id": "upper-posterior-divisions",
+    "sourceName": "Posterior divisions of brachial plexus.r",
+    "sourceNode": 567,
+    "sourceMesh": 526,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1921,
+        "NORMAL": 1922,
+        "TEXCOORD_0": 1923
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 610,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1924,
+      "material": 12,
+      "mode": 4
+    },
+    "compressedFile": "posterior-divisions.drc",
+    "sha256": "2b85f4d52014392bfafd294e74c198e60f855a76ea495ad10e8828005eb1a069"
+  },
+  {
+    "id": "upper-lateral-cord",
+    "sourceName": "Lateral cord of brachial plexus.r",
+    "sourceNode": 560,
+    "sourceMesh": 519,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1893,
+        "NORMAL": 1894,
+        "TEXCOORD_0": 1895
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 603,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1896,
+      "material": 12,
+      "mode": 4
+    },
+    "compressedFile": "lateral-cord.drc",
+    "sha256": "a536fec31580726dc88f94f16073dea9eab35af8f8a546828af4c9700520e09a"
+  },
+  {
+    "id": "upper-medial-cord",
+    "sourceName": "Medial cord of brachial plexus.r",
+    "sourceNode": 563,
+    "sourceMesh": 522,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1905,
+        "NORMAL": 1906,
+        "TEXCOORD_0": 1907
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 606,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1908,
+      "material": 12,
+      "mode": 4
+    },
+    "compressedFile": "medial-cord.drc",
+    "sha256": "f0553a383846ae5117876b207d0290b28e6e5d0960d2e45a09acbba30849af6b"
+  },
+  {
+    "id": "upper-posterior-cord",
+    "sourceName": "Posterior cord of brachial plexus.r",
+    "sourceNode": 566,
+    "sourceMesh": 525,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1917,
+        "NORMAL": 1918,
+        "TEXCOORD_0": 1919
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 609,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1920,
+      "material": 12,
+      "mode": 4
+    },
+    "compressedFile": "posterior-cord.drc",
+    "sha256": "1c4c70884a2192ba4521ea1f323b7bc352666680f7a5d4aeb863fd723dba5602"
+  },
+  {
+    "id": "upper-axillary",
+    "sourceName": "Axillary nerve - superior lateral br cutaneous nerve.r",
+    "sourceNode": 41,
+    "sourceMesh": 36,
+    "primitive": {
+      "attributes": {
+        "POSITION": 138,
+        "NORMAL": 139,
+        "TEXCOORD_0": 140
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 42,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 141,
+      "material": 12,
+      "mode": 4
+    },
+    "compressedFile": "axillary.drc",
+    "sha256": "953d39692d2da37572440e3d1456617acd4e1ffc44e5528000814a0f038d1764"
+  },
+  {
+    "id": "upper-musculocutaneous",
+    "sourceName": "Musculocutaneus nerve.r",
+    "sourceNode": 46,
+    "sourceMesh": 41,
+    "primitive": {
+      "attributes": {
+        "POSITION": 158,
+        "NORMAL": 159,
+        "TEXCOORD_0": 160
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 47,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 161,
+      "material": 12,
+      "mode": 4
+    },
+    "compressedFile": "musculocutaneous.drc",
+    "sha256": "33c95689476188c0dbd98af6156c4905c18fff1263c706aa25e5d3b7f3d53700"
+  },
+  {
+    "id": "upper-median",
+    "sourceName": "Median nerve.r",
+    "sourceNode": 45,
+    "sourceMesh": 40,
+    "primitive": {
+      "attributes": {
+        "POSITION": 154,
+        "NORMAL": 155,
+        "TEXCOORD_0": 156
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 46,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 157,
+      "material": 12,
+      "mode": 4
+    },
+    "compressedFile": "median.drc",
+    "sha256": "f6e94b3da21e543c6ae810e99760d7115c68a993dfde593f5350b35d0f64ab7e"
+  },
+  {
+    "id": "upper-radial",
+    "sourceName": "Radial nerve.r",
+    "sourceNode": 53,
+    "sourceMesh": 48,
+    "primitive": {
+      "attributes": {
+        "POSITION": 186,
+        "NORMAL": 187,
+        "TEXCOORD_0": 188
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 54,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 189,
+      "material": 12,
+      "mode": 4
+    },
+    "compressedFile": "radial.drc",
+    "sha256": "6ba97730ad63c4b611eeba0a967417cac2b957edea9e77ed08a70d2636552a03"
+  },
+  {
+    "id": "upper-ulnar",
+    "sourceName": "Ulnar nerve.r",
+    "sourceNode": 54,
+    "sourceMesh": 49,
+    "primitive": {
+      "attributes": {
+        "POSITION": 190,
+        "NORMAL": 191,
+        "TEXCOORD_0": 192
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 55,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 193,
+      "material": 12,
+      "mode": 4
+    },
+    "compressedFile": "ulnar.drc",
+    "sha256": "7c488b6a83326ca175d90add9a915baecac5fbbfdf2764b8d0e77d3a97bb46e9"
+  },
+  {
+    "id": "upper-median-lateral-root",
+    "sourceName": "Lateral root of median nerve.r",
+    "sourceNode": 42,
+    "sourceMesh": 37,
+    "primitive": {
+      "attributes": {
+        "POSITION": 142,
+        "NORMAL": 143,
+        "TEXCOORD_0": 144
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 43,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 145,
+      "material": 12,
+      "mode": 4
+    },
+    "compressedFile": "median-lateral-root.drc",
+    "sha256": "cec56c397526ae364e3dd3b4940ab11288d5fc27e593b0d19e0a7e46eae5b2b1"
+  },
+  {
+    "id": "upper-median-medial-root",
+    "sourceName": "Medial root of median nerve.r",
+    "sourceNode": 44,
+    "sourceMesh": 39,
+    "primitive": {
+      "attributes": {
+        "POSITION": 150,
+        "NORMAL": 151,
+        "TEXCOORD_0": 152
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 45,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 153,
+      "material": 12,
+      "mode": 4
+    },
+    "compressedFile": "median-medial-root.drc",
+    "sha256": "bdd1dacb886c39a4d1075b9be458c07300cc73b48754995b0c509777af6ee415"
+  },
+  {
+    "id": "upper-suprascapular",
+    "sourceName": "Suprascapular nerve.r",
+    "sourceNode": 484,
+    "sourceMesh": 449,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1659,
+        "NORMAL": 1660,
+        "TEXCOORD_0": 1661
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 518,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1662,
+      "material": 12,
+      "mode": 4
+    },
+    "compressedFile": "suprascapular.drc",
+    "sha256": "d65ae85911e7592b73468af5385ee152c7b80415fb87ca1aa9ababb0ffc6054a"
+  },
+  {
+    "id": "upper-dorsal-scapular",
+    "sourceName": "Dorsal scapular nerve.r",
+    "sourceNode": 482,
+    "sourceMesh": 447,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1651,
+        "NORMAL": 1652,
+        "TEXCOORD_0": 1653
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 516,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1654,
+      "material": 12,
+      "mode": 4
+    },
+    "compressedFile": "dorsal-scapular.drc",
+    "sha256": "9cf0f0e621aefc4c608d0e7b0ffae61f30d0db3d5aa55e0fe44650c4b113c637"
+  },
+  {
+    "id": "upper-long-thoracic",
+    "sourceName": "Long thoracic nerve.r",
+    "sourceNode": 562,
+    "sourceMesh": 521,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1901,
+        "NORMAL": 1902,
+        "TEXCOORD_0": 1903
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 605,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1904,
+      "material": 12,
+      "mode": 4
+    },
+    "compressedFile": "long-thoracic.drc",
+    "sha256": "6110a4339a12632b8d08ba98933a2d721c9f609949bcc5cb0d563905f2e07d42"
+  },
+  {
+    "id": "upper-upper-subscapular",
+    "sourceName": "Upper subscapular nerve.r",
+    "sourceNode": 485,
+    "sourceMesh": 450,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1663,
+        "NORMAL": 1664,
+        "TEXCOORD_0": 1665
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 519,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1666,
+      "material": 12,
+      "mode": 4
+    },
+    "compressedFile": "upper-subscapular.drc",
+    "sha256": "6348857c03e8313d5eea5adfecc23f4c25d51310eb4e88244f59cb1cc9fdbe4c"
+  },
+  {
+    "id": "upper-lower-subscapular",
+    "sourceName": "Lower subscapular nerve.r",
+    "sourceNode": 483,
+    "sourceMesh": 448,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1655,
+        "NORMAL": 1656,
+        "TEXCOORD_0": 1657
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 517,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1658,
+      "material": 12,
+      "mode": 4
+    },
+    "compressedFile": "lower-subscapular.drc",
+    "sha256": "0e02cf9712f8f6b4352418733d4cb6a709ce78de2448d866223d09c33a4ca5dd"
+  },
+  {
+    "id": "upper-subclavian",
+    "sourceName": "Subclavian nerve.r",
+    "sourceNode": 568,
+    "sourceMesh": 527,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1925,
+        "NORMAL": 1926,
+        "TEXCOORD_0": 1927
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 611,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1928,
+      "material": 12,
+      "mode": 4
+    },
+    "compressedFile": "subclavian.drc",
+    "sha256": "da01a7e5a0c3de180f226247c23ad8783677dc6eb1e93339a359d61ea87017c5"
+  },
+  {
+    "id": "upper-lateral-pectoral",
+    "sourceName": "Lateral pectoral nerve.r",
+    "sourceNode": 561,
+    "sourceMesh": 520,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1897,
+        "NORMAL": 1898,
+        "TEXCOORD_0": 1899
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 604,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1900,
+      "material": 12,
+      "mode": 4
+    },
+    "compressedFile": "lateral-pectoral.drc",
+    "sha256": "e9714a4642075169f57965c45fb48e88aa5fbb3a786e9c9da79a5403321780d3"
+  },
+  {
+    "id": "upper-medial-pectoral",
+    "sourceName": "Medial pectoral nerve.r",
+    "sourceNode": 564,
+    "sourceMesh": 523,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1909,
+        "NORMAL": 1910,
+        "TEXCOORD_0": 1911
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 607,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1912,
+      "material": 12,
+      "mode": 4
+    },
+    "compressedFile": "medial-pectoral.drc",
+    "sha256": "1b35c11f66115da5cd23d70826257aff2813fb102faf7c04d197dd25c2c5a026"
+  },
+  {
+    "id": "upper-medial-brachial-cutaneous",
+    "sourceName": "Medial brachial cutaneous nerve.r",
+    "sourceNode": 43,
+    "sourceMesh": 38,
+    "primitive": {
+      "attributes": {
+        "POSITION": 146,
+        "NORMAL": 147,
+        "TEXCOORD_0": 148
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 44,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 149,
+      "material": 12,
+      "mode": 4
+    },
+    "compressedFile": "medial-brachial-cutaneous.drc",
+    "sha256": "4d621f9b111a51900344497bffbf09f19955d3f3f6eb0f7139f01ee72a968538"
+  },
+  {
+    "id": "upper-medial-antebrachial-cutaneous",
+    "sourceName": "Medial antebrachial cutaneous nerve.r",
+    "sourceNode": 184,
+    "sourceMesh": 169,
+    "primitive": {
+      "attributes": {
+        "POSITION": 613,
+        "NORMAL": 614,
+        "TEXCOORD_0": 615
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 197,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 616,
+      "material": 12,
+      "mode": 4
+    },
+    "compressedFile": "medial-antebrachial-cutaneous.drc",
+    "sha256": "fc1632b854db554d05eae1b5694b48466b7a63499d976dad76028674dd44c525"
+  },
+  {
+    "id": "upper-lateral-antebrachial-cutaneous",
+    "sourceName": "Musculocutaneus nerve  - lateral antebrachial cutaneous nerve.r",
+    "sourceNode": 185,
+    "sourceMesh": 170,
+    "primitive": {
+      "attributes": {
+        "POSITION": 617,
+        "NORMAL": 618,
+        "TEXCOORD_0": 619
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 198,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 620,
+      "material": 12,
+      "mode": 4
+    },
+    "compressedFile": "lateral-antebrachial-cutaneous.drc",
+    "sha256": "244eab64ad0492703613f443780c0977c9078c80532bd2dd1fadbe61af3ee393"
+  },
+  {
+    "id": "upper-clavicle",
+    "sourceName": "Clavicle.r",
+    "sourceNode": 433,
+    "sourceMesh": 402,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1475,
+        "NORMAL": 1476,
+        "TEXCOORD_0": 1477
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 468,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1478,
+      "material": 78,
+      "mode": 4
+    },
+    "compressedFile": "clavicle.drc",
+    "sha256": "f0d28055bb623f68bc6d1495eeb8f79914bbf98dea3c75e2cb594575309ba6a4"
+  },
+  {
+    "id": "upper-scapula",
+    "sourceName": "Scapula.r",
+    "sourceNode": 434,
+    "sourceMesh": 403,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1479,
+        "NORMAL": 1480,
+        "TEXCOORD_0": 1481
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 470,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1482,
+      "material": 79,
+      "mode": 4
+    },
+    "compressedFile": "scapula.drc",
+    "sha256": "f34161e24322d2425ed634d81ed00999ea9bcf19e8dd829b39ebadb6bf1f3da5"
+  },
+  {
+    "id": "upper-humerus",
+    "sourceName": "Humerus.r",
+    "sourceNode": 13,
+    "sourceMesh": 12,
+    "primitive": {
+      "attributes": {
+        "POSITION": 47,
+        "NORMAL": 48,
+        "TEXCOORD_0": 49
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 12,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 50,
+      "material": 1,
+      "mode": 4
+    },
+    "compressedFile": "humerus.drc",
+    "sha256": "b7242c107bb84e44acb094aeb3701ada9213dfaed9ca069cf149869ef060a7f1"
+  },
+  {
+    "id": "upper-radius",
+    "sourceName": "Radius.r",
+    "sourceNode": 139,
+    "sourceMesh": 128,
+    "primitive": {
+      "attributes": {
+        "POSITION": 455,
+        "NORMAL": 456,
+        "TEXCOORD_0": 457
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 152,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 458,
+      "material": 33,
+      "mode": 4
+    },
+    "compressedFile": "radius.drc",
+    "sha256": "d2935c9846a1c9926ca927a431e421c570e2430532695585c0159e4929844df8"
+  },
+  {
+    "id": "upper-ulna",
+    "sourceName": "Ulna.r",
+    "sourceNode": 140,
+    "sourceMesh": 129,
+    "primitive": {
+      "attributes": {
+        "POSITION": 459,
+        "NORMAL": 460,
+        "TEXCOORD_0": 461
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 154,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 462,
+      "material": 34,
+      "mode": 4
+    },
+    "compressedFile": "ulna.drc",
+    "sha256": "66dc05c41e8edca80a96ad6b5e2921b8f55a5d2497b5f437b5c1d117daf80f66"
+  },
+  {
+    "id": "upper-deltoid",
+    "sourceName": "Deltoid muscle.r",
+    "sourceNode": 462,
+    "sourceMesh": 428,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1575,
+        "NORMAL": 1576,
+        "TEXCOORD_0": 1577
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 496,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1578,
+      "material": 10,
+      "mode": 4
+    },
+    "compressedFile": "deltoid.drc",
+    "sha256": "d0b144526c46bb1a703fd023d3f93d3c7dce021054927c2fdd9b919d2facf747"
+  },
+  {
+    "id": "upper-pectoralis-major",
+    "sourceName": "Pectoralis major.r",
+    "sourceNode": 467,
+    "sourceMesh": 433,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1595,
+        "NORMAL": 1596,
+        "TEXCOORD_0": 1597
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 501,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1598,
+      "material": 10,
+      "mode": 4
+    },
+    "compressedFile": "pectoralis-major.drc",
+    "sha256": "3c65170546833db9475f767508e59686a31d3b2270f26c91ed047438a6d58e29"
+  },
+  {
+    "id": "upper-pectoralis-minor",
+    "sourceName": "Pectoralis minor muscle.r",
+    "sourceNode": 468,
+    "sourceMesh": 434,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1599,
+        "NORMAL": 1600,
+        "TEXCOORD_0": 1601
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 502,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 1602,
+      "material": 10,
+      "mode": 4
+    },
+    "compressedFile": "pectoralis-minor.drc",
+    "sha256": "daf25d9a0e6b8d8da50afeed56629e66ce1c68a779f5742e4ef41de8afafd502"
+  },
+  {
+    "id": "upper-coracobrachialis",
+    "sourceName": "Coracobrachialis muscle.r",
+    "sourceNode": 33,
+    "sourceMesh": 29,
+    "primitive": {
+      "attributes": {
+        "POSITION": 111,
+        "NORMAL": 112,
+        "TEXCOORD_0": 113
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 34,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 114,
+      "material": 10,
+      "mode": 4
+    },
+    "compressedFile": "coracobrachialis.drc",
+    "sha256": "f956334819150ea64cc9c4b1ad8ab6ab591f2717fc34c2031dd8bae2e91a2b0c"
+  },
+  {
+    "id": "upper-biceps-long",
+    "sourceName": "Long head of biceps brachii.r",
+    "sourceNode": 36,
+    "sourceMesh": 32,
+    "primitive": {
+      "attributes": {
+        "POSITION": 122,
+        "NORMAL": 123,
+        "TEXCOORD_0": 124
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 38,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 125,
+      "material": 9,
+      "mode": 4
+    },
+    "compressedFile": "biceps-long.drc",
+    "sha256": "ec1d7220ae303f6aa24375487a5b4f16ced182ff420102e1a9e96f1dd6f2b201"
+  },
+  {
+    "id": "upper-biceps-short",
+    "sourceName": "Short head of biceps brachii.r",
+    "sourceNode": 39,
+    "sourceMesh": 35,
+    "primitive": {
+      "attributes": {
+        "POSITION": 134,
+        "NORMAL": 135,
+        "TEXCOORD_0": 136
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 41,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 137,
+      "material": 9,
+      "mode": 4
+    },
+    "compressedFile": "biceps-short.drc",
+    "sha256": "161a96c821fa13e2c33fcc1ccbd9094eecfca726dbe3b2f6d6e77e87c1c1e2e8"
+  },
+  {
+    "id": "upper-brachialis",
+    "sourceName": "Brachialis muscle.r",
+    "sourceNode": 30,
+    "sourceMesh": 26,
+    "primitive": {
+      "attributes": {
+        "POSITION": 99,
+        "NORMAL": 100,
+        "TEXCOORD_0": 101
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 30,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 102,
+      "material": 9,
+      "mode": 4
+    },
+    "compressedFile": "brachialis.drc",
+    "sha256": "bf9934d5b1be20802b3fa70cbb1e8d60593b010de19e3737e356225dc6d368be"
+  },
+  {
+    "id": "upper-subclavian-artery",
+    "sourceName": "Subclavian artery.r",
+    "sourceNode": 422,
+    "sourceMesh": 392,
+    "primitive": {
+      "attributes": {
+        "POSITION": 1440,
+        "NORMAL": 1441,
+        "TEXCOORD_0": 1442
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 458,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 38,
+      "material": 0,
+      "mode": 4
+    },
+    "compressedFile": "subclavian-artery.drc",
+    "sha256": "1156a4e6488fda75bb0d0865beda84ecb78355076318ffec4a6d6cad7c37b655"
+  },
+  {
+    "id": "upper-axillary-artery",
+    "sourceName": "Axillary artery.r",
+    "sourceNode": 1,
+    "sourceMesh": 1,
+    "primitive": {
+      "attributes": {
+        "POSITION": 4,
+        "NORMAL": 5,
+        "TEXCOORD_0": 6
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 1,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 7,
+      "material": 0,
+      "mode": 4
+    },
+    "compressedFile": "axillary-artery.drc",
+    "sha256": "31caa68d803457a279fe87b18d805cce44300209bd579518f162cad34d4a0ea0"
+  },
+  {
+    "id": "upper-brachial-artery",
+    "sourceName": "Brachial artery.r",
+    "sourceNode": 2,
+    "sourceMesh": 2,
+    "primitive": {
+      "attributes": {
+        "POSITION": 8,
+        "NORMAL": 9,
+        "TEXCOORD_0": 10
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 2,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 11,
+      "material": 0,
+      "mode": 4
+    },
+    "compressedFile": "brachial-artery.drc",
+    "sha256": "ec5398241c4ed0be32c0d93792ab60f12323c7dff06fa3a2a18e19a5a919716b"
+  },
+  {
+    "id": "upper-axillary-vein",
+    "sourceName": "Axillary vein.r",
+    "sourceNode": 68,
+    "sourceMesh": 61,
+    "primitive": {
+      "attributes": {
+        "POSITION": 227,
+        "NORMAL": 228,
+        "TEXCOORD_0": 229
+      },
+      "extensions": {
+        "KHR_draco_mesh_compression": {
+          "bufferView": 67,
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          }
+        }
+      },
+      "indices": 230,
+      "material": 14,
+      "mode": 4
+    },
+    "compressedFile": "axillary-vein.drc",
+    "sha256": "cfbe4aeac5ad19b3de26b168da9e0039607e0111a1ce439c13764c27eb343be0"
+  }
+]

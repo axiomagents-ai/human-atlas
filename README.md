@@ -1,9 +1,10 @@
-# Human Atlas — private research prototype 0.10.0
+# Human Atlas — private research prototype 0.11.0
 
 The first implementation of the 20 October 2026 production roadmap. The user's goal is a university-quality visual atlas, from whole body to molecular structures. This version starts the source audit and engineering foundation. It is **not a medically approved atlas or a completed Phase 1**.
 
 ## Included
 
+- A separate original-right upper-limb nerve explorer: 13 plexus objects and 18 nerve/root/branch/continuation objects, with 16 same-source context objects. Plexus visibility, five-major-nerve, full-extent and deep-arm views preserve source grouping and complete geometry.
 - A right shoulder/upper-arm explorer with 16 muscle, part and head entries (11 named muscles), five same-source bones, 11 selected arteries and eight selected veins. Includes vessel/artery/vein, rotator-cuff and deep-arm views, sibling-part links, hide/reveal, focus/isolation, search, bookmarks and persistent visibility links.
 - A bone → tissue → osteocyte learning path: three original schematics with 15 selectable, source-linked targets, two explanation levels, browser-local saved views and reversible links to six existing femur reference entries.
 - Two unchanged human research figures: femoral cortical THG/SHG microscopy (Genthial et al., 2017) and segmented lacuno-canalicular X-ray nano-CT renderings (Yu et al., 2020). Specimen/preparation changes, source colour, scale-caption ambiguity and voxel-size limits are explicit.
@@ -21,6 +22,8 @@ The first implementation of the 20 October 2026 production roadmap. The user's g
 - A lazy-loaded Mol* Viewer for original PDB 6CMO coordinates. The engineered, mixed-species construct, Gi versus transducin distinction, missing retinal ligand and unmodelled residues are stated.
 
 ## Architecture
+
+The new `upper.html` opens an explicitly separate Open3DModel upper-limb reference. Its 4.16 MB GLB preserves all 90,844 decoded positions/normals and 161,312 ordered triangles from 47 selected objects. It does not overlay nerves onto BodyParts3D. Exact source group/continuation identities, 58 usual-anatomy links, attribution and full extents remain explicit. All earlier 3D assets retain their byte hashes. See `docs/phase-4-upper-nerves.md`.
 
 The separate `shoulder.html` regional page reuses the existing anatomy camera/loader through a small viewer subclass. Its 3.26 MB source-derived GLB preserves all 72,112 source vertices and 124,890 ordered triangles. The earlier 21 selections remain unchanged; five bone payloads match the existing skeleton exactly. Two original packets retain one posterior circumflex humeral artery identity. Full superficial-vein extents, source classes and route limits remain explicit. See `docs/phase-4-shoulder-vessels.md`.
 

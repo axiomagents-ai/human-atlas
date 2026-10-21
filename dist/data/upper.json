@@ -1,0 +1,2696 @@
+[
+  {
+    "id": "upper-root-c5",
+    "name": "C5 plexus root · source segment",
+    "sourceName": "C5 root.r",
+    "sourceObject": "C5 root.r",
+    "sourceNode": 415,
+    "sourceMesh": 386,
+    "group": "plexus",
+    "kind": "plexus root",
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Source-labelled C5 root segment in the brachial plexus.",
+    "sources": [
+      "open3d-upper-item",
+      "open3d-about",
+      "open3d-download",
+      "uams-upper-nerves",
+      "brachial-variation-2025"
+    ],
+    "synonyms": [],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.11.0",
+    "vertices": 193,
+    "triangles": 308,
+    "bounds": [
+      [
+        -0.038388170301914215,
+        1.4554009437561035,
+        -0.014702139422297478
+      ],
+      [
+        -0.014758391305804253,
+        1.4915472269058228,
+        -0.007772061042487621
+      ]
+    ],
+    "positionSHA256": "c768674ee53a7ac9c4da3008c1e3797eb0b3e068b4fba61f44c6ec36104638bd",
+    "normalSHA256": "a7e908a68c3ba2979b135b73543f5d9ab22f8fc970589a7047d11dcbc79ac5e2",
+    "indexSHA256": "8ffbadb724b5cecc06e682c44794ecd9c08aa5a34fad71ba50007446b55f40a1",
+    "routeLinks": [
+      {
+        "target": "upper-dorsal-scapular",
+        "label": "Selected usual branch",
+        "relationship": "selected_branch",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      },
+      {
+        "target": "upper-long-thoracic",
+        "label": "Selected usual branch",
+        "relationship": "selected_branch",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      },
+      {
+        "target": "upper-superior-trunk",
+        "label": "Usually contributes to",
+        "relationship": "usual_contribution",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      }
+    ],
+    "extentNote": "Complete supplied source object retained. Focus and Fit all show full extents; camera framing does not clip the mesh. This Open3DModel reference is separate from the BodyParts3D shoulder and whole-body models.",
+    "routeNote": "Links describe usual named anatomy. Branches can leave at several plexus levels; these links do not track individual axons, prove connected meshes or simulate conduction. Branching and communications vary.",
+    "labelNote": "A brachial-plexus root conventionally means an anterior ramus. The exact source label is retained; this selection is not an isolated ventral motor root of the spinal cord."
+  },
+  {
+    "id": "upper-root-c6",
+    "name": "C6 plexus root · source segment",
+    "sourceName": "C6 root.r",
+    "sourceObject": "C6 root.r",
+    "sourceNode": 416,
+    "sourceMesh": 387,
+    "group": "plexus",
+    "kind": "plexus root",
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Source-labelled C6 root segment in the brachial plexus.",
+    "sources": [
+      "open3d-upper-item",
+      "open3d-about",
+      "open3d-download",
+      "uams-upper-nerves",
+      "brachial-variation-2025"
+    ],
+    "synonyms": [],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.11.0",
+    "vertices": 505,
+    "triangles": 884,
+    "bounds": [
+      [
+        -0.055544618517160416,
+        1.4338159561157227,
+        -0.018820244818925858
+      ],
+      [
+        -0.01554105430841446,
+        1.4746596813201904,
+        -0.004674648866057396
+      ]
+    ],
+    "positionSHA256": "ea75562b624925b19624c2b3e0399418db411758ab505edfac6d8ab2e82f0f18",
+    "normalSHA256": "0f53733d62e50fb46076216a1144a8d2327231022b729b00ac5ec4d7df66578e",
+    "indexSHA256": "a063b5ce5ea462bfda29d511c4aacd5bc32a162863f6f87f9ff6bfe0c808282f",
+    "routeLinks": [
+      {
+        "target": "upper-long-thoracic",
+        "label": "Selected usual branch",
+        "relationship": "selected_branch",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      },
+      {
+        "target": "upper-superior-trunk",
+        "label": "Usually contributes to",
+        "relationship": "usual_contribution",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      }
+    ],
+    "extentNote": "Complete supplied source object retained. Focus and Fit all show full extents; camera framing does not clip the mesh. This Open3DModel reference is separate from the BodyParts3D shoulder and whole-body models.",
+    "routeNote": "Links describe usual named anatomy. Branches can leave at several plexus levels; these links do not track individual axons, prove connected meshes or simulate conduction. Branching and communications vary.",
+    "labelNote": "A brachial-plexus root conventionally means an anterior ramus. The exact source label is retained; this selection is not an isolated ventral motor root of the spinal cord."
+  },
+  {
+    "id": "upper-root-c7",
+    "name": "C7 plexus root · source segment",
+    "sourceName": "C7 root.r",
+    "sourceObject": "C7 root.r",
+    "sourceNode": 417,
+    "sourceMesh": 388,
+    "group": "plexus",
+    "kind": "plexus root",
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Source-labelled C7 root segment in the brachial plexus.",
+    "sources": [
+      "open3d-upper-item",
+      "open3d-about",
+      "open3d-download",
+      "uams-upper-nerves",
+      "brachial-variation-2025"
+    ],
+    "synonyms": [],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.11.0",
+    "vertices": 349,
+    "triangles": 596,
+    "bounds": [
+      [
+        -0.05339545011520386,
+        1.4299228191375732,
+        -0.024549974128603935
+      ],
+      [
+        -0.01715397834777832,
+        1.4616758823394775,
+        -0.004605328664183617
+      ]
+    ],
+    "positionSHA256": "9fddb6ac7ce413e87208a27c1747fd9f441ba2bbfc7c3589dd63628acf5a521a",
+    "normalSHA256": "70c491fff5e97c0fa459b288d37f26358baf243226be1f04e692f0706d263a5b",
+    "indexSHA256": "a4bc0511ecae137c5aeacddc5e709d8d03cd1e78e607174bb0e95734bda4d5e2",
+    "routeLinks": [
+      {
+        "target": "upper-long-thoracic",
+        "label": "Selected usual branch",
+        "relationship": "selected_branch",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      },
+      {
+        "target": "upper-middle-trunk",
+        "label": "Usually contributes to",
+        "relationship": "usual_contribution",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      }
+    ],
+    "extentNote": "Complete supplied source object retained. Focus and Fit all show full extents; camera framing does not clip the mesh. This Open3DModel reference is separate from the BodyParts3D shoulder and whole-body models.",
+    "routeNote": "Links describe usual named anatomy. Branches can leave at several plexus levels; these links do not track individual axons, prove connected meshes or simulate conduction. Branching and communications vary.",
+    "labelNote": "A brachial-plexus root conventionally means an anterior ramus. The exact source label is retained; this selection is not an isolated ventral motor root of the spinal cord."
+  },
+  {
+    "id": "upper-root-c8",
+    "name": "C8 plexus root · source segment",
+    "sourceName": "C8 root.r",
+    "sourceObject": "C8 root.r",
+    "sourceNode": 418,
+    "sourceMesh": 389,
+    "group": "plexus",
+    "kind": "plexus root",
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Source-labelled C8 root segment in the brachial plexus.",
+    "sources": [
+      "open3d-upper-item",
+      "open3d-about",
+      "open3d-download",
+      "uams-upper-nerves",
+      "brachial-variation-2025"
+    ],
+    "synonyms": [],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.11.0",
+    "vertices": 349,
+    "triangles": 596,
+    "bounds": [
+      [
+        -0.05171734094619751,
+        1.4276697635650635,
+        -0.028014589101076126
+      ],
+      [
+        -0.017167959362268448,
+        1.449781060218811,
+        -0.0015568863600492477
+      ]
+    ],
+    "positionSHA256": "372a235403fd51d53af1154195471822a111d48c08f69ff0cd9eb9b7798707b2",
+    "normalSHA256": "9f8c9f86ed55c5ec023d0795a1ea2d13f12b7ba8b546bb9119b947072e69267c",
+    "indexSHA256": "a4bc0511ecae137c5aeacddc5e709d8d03cd1e78e607174bb0e95734bda4d5e2",
+    "routeLinks": [
+      {
+        "target": "upper-inferior-trunk",
+        "label": "Usually contributes to",
+        "relationship": "usual_contribution",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      }
+    ],
+    "extentNote": "Complete supplied source object retained. Focus and Fit all show full extents; camera framing does not clip the mesh. This Open3DModel reference is separate from the BodyParts3D shoulder and whole-body models.",
+    "routeNote": "Links describe usual named anatomy. Branches can leave at several plexus levels; these links do not track individual axons, prove connected meshes or simulate conduction. Branching and communications vary.",
+    "labelNote": "A brachial-plexus root conventionally means an anterior ramus. The exact source label is retained; this selection is not an isolated ventral motor root of the spinal cord."
+  },
+  {
+    "id": "upper-root-t1",
+    "name": "T1 plexus root · source segment",
+    "sourceName": "T1 root.r",
+    "sourceObject": "T1 root.r",
+    "sourceNode": 570,
+    "sourceMesh": 529,
+    "group": "plexus",
+    "kind": "plexus root",
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Source-labelled T1 root segment in the brachial plexus.",
+    "sources": [
+      "open3d-upper-item",
+      "open3d-about",
+      "open3d-download",
+      "uams-upper-nerves",
+      "brachial-variation-2025"
+    ],
+    "synonyms": [],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.11.0",
+    "vertices": 193,
+    "triangles": 308,
+    "bounds": [
+      [
+        -0.05098354071378708,
+        1.4280595779418945,
+        -0.028303511440753937
+      ],
+      [
+        -0.01873042806982994,
+        1.4330817461013794,
+        -0.0023147836327552795
+      ]
+    ],
+    "positionSHA256": "692dbd81ad139d8d0928fe90cd6a03ab3b1d5477fcc75d4f922816d37cee6007",
+    "normalSHA256": "69ca51dfab38ee4c427d85f233e757d3d795c414488c78faea29ea2861391218",
+    "indexSHA256": "590a4fffb1dee56049d682ed7adca64efb30f709794226a476087f0c3e8b9e89",
+    "routeLinks": [
+      {
+        "target": "upper-inferior-trunk",
+        "label": "Usually contributes to",
+        "relationship": "usual_contribution",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      }
+    ],
+    "extentNote": "Complete supplied source object retained. Focus and Fit all show full extents; camera framing does not clip the mesh. This Open3DModel reference is separate from the BodyParts3D shoulder and whole-body models.",
+    "routeNote": "Links describe usual named anatomy. Branches can leave at several plexus levels; these links do not track individual axons, prove connected meshes or simulate conduction. Branching and communications vary.",
+    "labelNote": "A brachial-plexus root conventionally means an anterior ramus. The exact source label is retained; this selection is not an isolated ventral motor root of the spinal cord."
+  },
+  {
+    "id": "upper-superior-trunk",
+    "name": "Superior trunk",
+    "sourceName": "Superior trunk of brachial plexus.r",
+    "sourceObject": "Superior trunk of brachial plexus.r",
+    "sourceNode": 569,
+    "sourceMesh": 528,
+    "group": "plexus",
+    "kind": "plexus trunk",
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "One of the three named brachial-plexus trunks.",
+    "sources": [
+      "open3d-upper-item",
+      "open3d-about",
+      "open3d-download",
+      "uams-upper-nerves",
+      "brachial-variation-2025"
+    ],
+    "synonyms": [],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.11.0",
+    "vertices": 349,
+    "triangles": 596,
+    "bounds": [
+      [
+        -0.07902050018310547,
+        1.4170206785202026,
+        -0.011950153857469559
+      ],
+      [
+        -0.05400296673178673,
+        1.4354658126831055,
+        -0.005073882639408112
+      ]
+    ],
+    "positionSHA256": "f11f627b4b1ba6e6f461118be449258bc284fb78d5dbba276ab22afe0ce2e623",
+    "normalSHA256": "c942b8ce7e05885623a1ae8c2c40e4b986334da7ede36981bfba55d22415f7a5",
+    "indexSHA256": "9902dd2c689ac8152bb0a01ec6c940ffbd548c63f703a0e0fd40cebfeb3def49",
+    "routeLinks": [
+      {
+        "target": "upper-suprascapular",
+        "label": "Selected usual branch",
+        "relationship": "selected_branch",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      },
+      {
+        "target": "upper-subclavian",
+        "label": "Selected usual branch",
+        "relationship": "selected_branch",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      },
+      {
+        "target": "upper-root-c5",
+        "label": "Usual contribution from",
+        "relationship": "usual_contributor",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      },
+      {
+        "target": "upper-root-c6",
+        "label": "Usual contribution from",
+        "relationship": "usual_contributor",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      }
+    ],
+    "extentNote": "Complete supplied source object retained. Focus and Fit all show full extents; camera framing does not clip the mesh. This Open3DModel reference is separate from the BodyParts3D shoulder and whole-body models.",
+    "routeNote": "Links describe usual named anatomy. Branches can leave at several plexus levels; these links do not track individual axons, prove connected meshes or simulate conduction. Branching and communications vary."
+  },
+  {
+    "id": "upper-middle-trunk",
+    "name": "Middle trunk",
+    "sourceName": "Middle trunk of brachial plexus.r",
+    "sourceObject": "Middle trunk of brachial plexus.r",
+    "sourceNode": 565,
+    "sourceMesh": 524,
+    "group": "plexus",
+    "kind": "plexus trunk",
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "One of the three named brachial-plexus trunks.",
+    "sources": [
+      "open3d-upper-item",
+      "open3d-about",
+      "open3d-download",
+      "uams-upper-nerves",
+      "brachial-variation-2025"
+    ],
+    "synonyms": [],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.11.0",
+    "vertices": 349,
+    "triangles": 596,
+    "bounds": [
+      [
+        -0.07749326527118683,
+        1.4146533012390137,
+        -0.007348894141614437
+      ],
+      [
+        -0.05214634910225868,
+        1.4315744638442993,
+        -0.003202538937330246
+      ]
+    ],
+    "positionSHA256": "233ae977801b178a225a01943758d96a96db71f676d8c8243beb3c176c4a8a46",
+    "normalSHA256": "6aaa8a68e88c36d9308a35a75857b6832c38ad7ea617786b848be349c478d82e",
+    "indexSHA256": "a7d0b762625ca1d0b071f92d3fea695f15165acd36edafc9e65a97a2013c9c89",
+    "routeLinks": [
+      {
+        "target": "upper-root-c7",
+        "label": "Usual contribution from",
+        "relationship": "usual_contributor",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      }
+    ],
+    "extentNote": "Complete supplied source object retained. Focus and Fit all show full extents; camera framing does not clip the mesh. This Open3DModel reference is separate from the BodyParts3D shoulder and whole-body models.",
+    "routeNote": "Links describe usual named anatomy. Branches can leave at several plexus levels; these links do not track individual axons, prove connected meshes or simulate conduction. Branching and communications vary."
+  },
+  {
+    "id": "upper-inferior-trunk",
+    "name": "Inferior trunk",
+    "sourceName": "Inferior trunk of brachial plexus.r",
+    "sourceObject": "Inferior trunk of brachial plexus.r",
+    "sourceNode": 559,
+    "sourceMesh": 518,
+    "group": "plexus",
+    "kind": "plexus trunk",
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "One of the three named brachial-plexus trunks.",
+    "sources": [
+      "open3d-upper-item",
+      "open3d-about",
+      "open3d-download",
+      "uams-upper-nerves",
+      "brachial-variation-2025"
+    ],
+    "synonyms": [],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.11.0",
+    "vertices": 349,
+    "triangles": 596,
+    "bounds": [
+      [
+        -0.07655185461044312,
+        1.4110877513885498,
+        -0.003959217108786106
+      ],
+      [
+        -0.05046035721898079,
+        1.4294567108154297,
+        -0.0006689140573143959
+      ]
+    ],
+    "positionSHA256": "9e42bedbe2eb6023044bc4adc0d46f0e76e954ca5a229f9d0742f98065c6508a",
+    "normalSHA256": "4cd030c1df7e6631d9408a3cc85744ac068b4b151c74b93f5aad500958ce5c2f",
+    "indexSHA256": "84a335589415c36a7e9b5f68fe8feff4817d29e4b76fa381c65a86017a737fc6",
+    "routeLinks": [
+      {
+        "target": "upper-root-c8",
+        "label": "Usual contribution from",
+        "relationship": "usual_contributor",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      },
+      {
+        "target": "upper-root-t1",
+        "label": "Usual contribution from",
+        "relationship": "usual_contributor",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      }
+    ],
+    "extentNote": "Complete supplied source object retained. Focus and Fit all show full extents; camera framing does not clip the mesh. This Open3DModel reference is separate from the BodyParts3D shoulder and whole-body models.",
+    "routeNote": "Links describe usual named anatomy. Branches can leave at several plexus levels; these links do not track individual axons, prove connected meshes or simulate conduction. Branching and communications vary."
+  },
+  {
+    "id": "upper-anterior-divisions",
+    "name": "Anterior divisions · source group",
+    "sourceName": "Anterior divisions of brachial plexus.r",
+    "sourceObject": "Anterior divisions of brachial plexus.r",
+    "sourceNode": 558,
+    "sourceMesh": 517,
+    "group": "plexus",
+    "kind": "division group",
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "One source object groups several anterior divisions; it is not one individual division.",
+    "sources": [
+      "open3d-upper-item",
+      "open3d-about",
+      "open3d-download",
+      "uams-upper-nerves",
+      "brachial-variation-2025"
+    ],
+    "synonyms": [],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.11.0",
+    "vertices": 1047,
+    "triangles": 1788,
+    "bounds": [
+      [
+        -0.11367136240005493,
+        1.3902817964553833,
+        -0.014961671084165573
+      ],
+      [
+        -0.07558761537075043,
+        1.4182674884796143,
+        -0.0015999311581254005
+      ]
+    ],
+    "positionSHA256": "058683dfd103803532074a8daa85b0da0357e9d7badaff7e738a7cbdcb858de9",
+    "normalSHA256": "ce9b5d9fc22be33a503937c86b388eb8d25c0de66334e975a2d885515c406031",
+    "indexSHA256": "4ef1f85478609c6cf20f5ab8f75c7a682cbde63be32bf86855b3981353e806d9",
+    "routeLinks": [
+      {
+        "target": "upper-lateral-cord",
+        "label": "Usually contributes to",
+        "relationship": "usual_contribution",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      },
+      {
+        "target": "upper-medial-cord",
+        "label": "Usually contributes to",
+        "relationship": "usual_contribution",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      }
+    ],
+    "extentNote": "Complete supplied source object retained. Focus and Fit all show full extents; camera framing does not clip the mesh. This Open3DModel reference is separate from the BodyParts3D shoulder and whole-body models.",
+    "routeNote": "Links describe usual named anatomy. Branches can leave at several plexus levels; these links do not track individual axons, prove connected meshes or simulate conduction. Branching and communications vary.",
+    "labelNote": "Several divisions are grouped in this one source object. No individual division is segmented or counted from this surface."
+  },
+  {
+    "id": "upper-posterior-divisions",
+    "name": "Posterior divisions · source group",
+    "sourceName": "Posterior divisions of brachial plexus.r",
+    "sourceObject": "Posterior divisions of brachial plexus.r",
+    "sourceNode": 567,
+    "sourceMesh": 526,
+    "group": "plexus",
+    "kind": "division group",
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "One source object groups several posterior divisions; it is not one individual division.",
+    "sources": [
+      "open3d-upper-item",
+      "open3d-about",
+      "open3d-download",
+      "uams-upper-nerves",
+      "brachial-variation-2025"
+    ],
+    "synonyms": [],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.11.0",
+    "vertices": 891,
+    "triangles": 1500,
+    "bounds": [
+      [
+        -0.10999216139316559,
+        1.3911521434783936,
+        -0.01540251076221466
+      ],
+      [
+        -0.07613562047481537,
+        1.4165626764297485,
+        -0.0022777533158659935
+      ]
+    ],
+    "positionSHA256": "d0f185f308dda499946ff55f06fae5debd1812fa13fc1666a45501981e9fd615",
+    "normalSHA256": "78e89bb4502c1041fcc6592bfa37915bfd5f1fea9c1ece026604609fecde5b01",
+    "indexSHA256": "813ca1b363b7a37f01b3549d64d641e0825e9db810efc1539ca6ed08516191fa",
+    "routeLinks": [
+      {
+        "target": "upper-posterior-cord",
+        "label": "Usually contributes to",
+        "relationship": "usual_contribution",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      }
+    ],
+    "extentNote": "Complete supplied source object retained. Focus and Fit all show full extents; camera framing does not clip the mesh. This Open3DModel reference is separate from the BodyParts3D shoulder and whole-body models.",
+    "routeNote": "Links describe usual named anatomy. Branches can leave at several plexus levels; these links do not track individual axons, prove connected meshes or simulate conduction. Branching and communications vary.",
+    "labelNote": "Several divisions are grouped in this one source object. No individual division is segmented or counted from this surface."
+  },
+  {
+    "id": "upper-lateral-cord",
+    "name": "Lateral cord",
+    "sourceName": "Lateral cord of brachial plexus.r",
+    "sourceObject": "Lateral cord of brachial plexus.r",
+    "sourceNode": 560,
+    "sourceMesh": 519,
+    "group": "plexus",
+    "kind": "plexus cord",
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Named plexus cord; compare its position with the axillary artery.",
+    "sources": [
+      "open3d-upper-item",
+      "open3d-about",
+      "open3d-download",
+      "uams-upper-nerves",
+      "brachial-variation-2025"
+    ],
+    "synonyms": [],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.11.0",
+    "vertices": 193,
+    "triangles": 308,
+    "bounds": [
+      [
+        -0.1413077712059021,
+        1.3680973052978516,
+        -0.015069498680531979
+      ],
+      [
+        -0.11279449611902237,
+        1.398231029510498,
+        -0.01132646482437849
+      ]
+    ],
+    "positionSHA256": "7994f19e219d0d8df6b950ca5ab387d20fe55ade8d2166b18d613f9e4179fa75",
+    "normalSHA256": "a7bd6ac03b41cb5bec255da0c9b5d64267f8d23937dd43e5b370bc1b13b43bef",
+    "indexSHA256": "590a4fffb1dee56049d682ed7adca64efb30f709794226a476087f0c3e8b9e89",
+    "routeLinks": [
+      {
+        "target": "upper-musculocutaneous",
+        "label": "Selected usual branch",
+        "relationship": "selected_branch",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      },
+      {
+        "target": "upper-median-lateral-root",
+        "label": "Selected usual branch",
+        "relationship": "selected_branch",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      },
+      {
+        "target": "upper-lateral-pectoral",
+        "label": "Selected usual branch",
+        "relationship": "selected_branch",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      },
+      {
+        "target": "upper-anterior-divisions",
+        "label": "Usual contribution from",
+        "relationship": "usual_contributor",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      }
+    ],
+    "extentNote": "Complete supplied source object retained. Focus and Fit all show full extents; camera framing does not clip the mesh. This Open3DModel reference is separate from the BodyParts3D shoulder and whole-body models.",
+    "routeNote": "Links describe usual named anatomy. Branches can leave at several plexus levels; these links do not track individual axons, prove connected meshes or simulate conduction. Branching and communications vary."
+  },
+  {
+    "id": "upper-medial-cord",
+    "name": "Medial cord",
+    "sourceName": "Medial cord of brachial plexus.r",
+    "sourceObject": "Medial cord of brachial plexus.r",
+    "sourceNode": 563,
+    "sourceMesh": 522,
+    "group": "plexus",
+    "kind": "plexus cord",
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Named plexus cord; compare its position with the axillary artery.",
+    "sources": [
+      "open3d-upper-item",
+      "open3d-about",
+      "open3d-download",
+      "uams-upper-nerves",
+      "brachial-variation-2025"
+    ],
+    "synonyms": [],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.11.0",
+    "vertices": 505,
+    "triangles": 884,
+    "bounds": [
+      [
+        -0.13590770959854126,
+        1.3611637353897095,
+        -0.011218775063753128
+      ],
+      [
+        -0.10825087130069733,
+        1.392020583152771,
+        -0.005427112802863121
+      ]
+    ],
+    "positionSHA256": "df29550d6171f4a3087ae516c386f29e0f06454e8874bf12e063bd3c583dc6b2",
+    "normalSHA256": "bbea9a1a921c6c20434de5b0a9ad04bef59bc57dc13c7c8bb6bc9718a7c99aa6",
+    "indexSHA256": "de4eb03b48815e57f5caac820212817492979f1d9a6353d02b513c6417375118",
+    "routeLinks": [
+      {
+        "target": "upper-ulnar",
+        "label": "Selected usual branch",
+        "relationship": "selected_branch",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      },
+      {
+        "target": "upper-median-medial-root",
+        "label": "Selected usual branch",
+        "relationship": "selected_branch",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      },
+      {
+        "target": "upper-medial-pectoral",
+        "label": "Selected usual branch",
+        "relationship": "selected_branch",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      },
+      {
+        "target": "upper-medial-brachial-cutaneous",
+        "label": "Selected usual branch",
+        "relationship": "selected_branch",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      },
+      {
+        "target": "upper-medial-antebrachial-cutaneous",
+        "label": "Selected usual branch",
+        "relationship": "selected_branch",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      },
+      {
+        "target": "upper-anterior-divisions",
+        "label": "Usual contribution from",
+        "relationship": "usual_contributor",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      }
+    ],
+    "extentNote": "Complete supplied source object retained. Focus and Fit all show full extents; camera framing does not clip the mesh. This Open3DModel reference is separate from the BodyParts3D shoulder and whole-body models.",
+    "routeNote": "Links describe usual named anatomy. Branches can leave at several plexus levels; these links do not track individual axons, prove connected meshes or simulate conduction. Branching and communications vary."
+  },
+  {
+    "id": "upper-posterior-cord",
+    "name": "Posterior cord",
+    "sourceName": "Posterior cord of brachial plexus.r",
+    "sourceObject": "Posterior cord of brachial plexus.r",
+    "sourceNode": 566,
+    "sourceMesh": 525,
+    "group": "plexus",
+    "kind": "plexus cord",
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Named plexus cord; compare its position with the axillary artery.",
+    "sources": [
+      "open3d-upper-item",
+      "open3d-about",
+      "open3d-download",
+      "uams-upper-nerves",
+      "brachial-variation-2025"
+    ],
+    "synonyms": [],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.11.0",
+    "vertices": 349,
+    "triangles": 596,
+    "bounds": [
+      [
+        -0.13499534130096436,
+        1.3571431636810303,
+        -0.015656404197216034
+      ],
+      [
+        -0.10888008773326874,
+        1.3927288055419922,
+        -0.012118040584027767
+      ]
+    ],
+    "positionSHA256": "ac07c08a780b8090bd05a6ca02cb28aa7d7513fc13870aecbceb78f933b6dfc1",
+    "normalSHA256": "1e65fe71d9736dac085a5768f1bdf24f1fde8e0f963d1b43be0038166dd1c908",
+    "indexSHA256": "a7d0b762625ca1d0b071f92d3fea695f15165acd36edafc9e65a97a2013c9c89",
+    "routeLinks": [
+      {
+        "target": "upper-axillary",
+        "label": "Selected usual branch",
+        "relationship": "selected_branch",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      },
+      {
+        "target": "upper-radial",
+        "label": "Selected usual branch",
+        "relationship": "selected_branch",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      },
+      {
+        "target": "upper-upper-subscapular",
+        "label": "Selected usual branch",
+        "relationship": "selected_branch",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      },
+      {
+        "target": "upper-lower-subscapular",
+        "label": "Selected usual branch",
+        "relationship": "selected_branch",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      },
+      {
+        "target": "upper-posterior-divisions",
+        "label": "Usual contribution from",
+        "relationship": "usual_contributor",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      }
+    ],
+    "extentNote": "Complete supplied source object retained. Focus and Fit all show full extents; camera framing does not clip the mesh. This Open3DModel reference is separate from the BodyParts3D shoulder and whole-body models.",
+    "routeNote": "Links describe usual named anatomy. Branches can leave at several plexus levels; these links do not track individual axons, prove connected meshes or simulate conduction. Branching and communications vary."
+  },
+  {
+    "id": "upper-axillary",
+    "name": "Axillary nerve · combined source object",
+    "sourceName": "Axillary nerve - superior lateral br cutaneous nerve.r",
+    "sourceObject": "Axillary nerve - superior lateral br cutaneous nerve.r",
+    "sourceNode": 41,
+    "sourceMesh": 36,
+    "group": "nerve",
+    "kind": "nerve and branch",
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Axillary nerve and its superior lateral cutaneous continuation share one source object.",
+    "sources": [
+      "open3d-upper-item",
+      "open3d-about",
+      "open3d-download",
+      "uams-upper-nerves",
+      "brachial-variation-2025"
+    ],
+    "synonyms": [
+      "axillary nerve",
+      "AN"
+    ],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.11.0",
+    "vertices": 4727,
+    "triangles": 8244,
+    "bounds": [
+      [
+        -0.23426488041877747,
+        1.303425669670105,
+        -0.08926329761743546
+      ],
+      [
+        -0.13268712162971497,
+        1.4028085470199585,
+        -0.00431445986032486
+      ]
+    ],
+    "positionSHA256": "adbaac0991d52e49e11614a096c0c05fa06513d1b8bc8ab48ffd99e3e62ce9ea",
+    "normalSHA256": "fd60f263243f08f462699736d1d7936dcb60b722d5c3d814a9024db41c3a4536",
+    "indexSHA256": "89a21f578e885a7f504b83282c7ff14298e82afafece0e5a09b871baaa2127f8",
+    "routeLinks": [
+      {
+        "target": "upper-posterior-cord",
+        "label": "Usual origin",
+        "relationship": "usual_origin",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      }
+    ],
+    "extentNote": "Complete supplied source object retained. Focus and Fit all show full extents; camera framing does not clip the mesh. This Open3DModel reference is separate from the BodyParts3D shoulder and whole-body models.",
+    "routeNote": "Links describe usual named anatomy. Branches can leave at several plexus levels; these links do not track individual axons, prove connected meshes or simulate conduction. Branching and communications vary.",
+    "labelNote": "The source combines axillary nerve and a superior lateral brachial cutaneous branch in one mesh. They are not split or counted as separate complete nerves."
+  },
+  {
+    "id": "upper-musculocutaneous",
+    "name": "Musculocutaneous nerve",
+    "sourceName": "Musculocutaneus nerve.r",
+    "sourceObject": "Musculocutaneus nerve.r",
+    "sourceNode": 46,
+    "sourceMesh": 41,
+    "group": "nerve",
+    "kind": "nerve",
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Usually supplies the anterior-arm muscles; its cutaneous continuation is selected separately.",
+    "sources": [
+      "open3d-upper-item",
+      "open3d-about",
+      "open3d-download",
+      "uams-upper-nerves",
+      "brachial-variation-2025"
+    ],
+    "synonyms": [
+      "musculocutaneus",
+      "MCN"
+    ],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.11.0",
+    "vertices": 2020,
+    "triangles": 3536,
+    "bounds": [
+      [
+        -0.23922055959701538,
+        1.113605260848999,
+        -0.02623126469552517
+      ],
+      [
+        -0.1395634114742279,
+        1.369431495666504,
+        -0.009069997817277908
+      ]
+    ],
+    "positionSHA256": "a922f996db77f272bbd237bfd5ccbdf67abe73ac9b354de1758dff922acdada5",
+    "normalSHA256": "8928bfd90dd8d1c52860f2fbb5aa1cbb468e265208a72013699bcd5f77b223ec",
+    "indexSHA256": "e792c23d693bb237c0b7c6e813a207c2fe5e212cdc88be91b14328d59afff677",
+    "routeLinks": [
+      {
+        "target": "upper-lateral-cord",
+        "label": "Usual origin",
+        "relationship": "usual_origin",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      },
+      {
+        "target": "upper-lateral-antebrachial-cutaneous",
+        "label": "Selected continuation",
+        "relationship": "selected_continuation",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      }
+    ],
+    "extentNote": "Complete supplied source object retained. Focus and Fit all show full extents; camera framing does not clip the mesh. This Open3DModel reference is separate from the BodyParts3D shoulder and whole-body models.",
+    "routeNote": "Links describe usual named anatomy. Branches can leave at several plexus levels; these links do not track individual axons, prove connected meshes or simulate conduction. Branching and communications vary.",
+    "labelNote": "Display spelling corrects source “Musculocutaneus”. Exact source names and both separately supplied objects remain available."
+  },
+  {
+    "id": "upper-median",
+    "name": "Median nerve",
+    "sourceName": "Median nerve.r",
+    "sourceObject": "Median nerve.r",
+    "sourceNode": 45,
+    "sourceMesh": 40,
+    "group": "nerve",
+    "kind": "nerve",
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Usually formed from contributions associated with the lateral and medial cords.",
+    "sources": [
+      "open3d-upper-item",
+      "open3d-about",
+      "open3d-download",
+      "uams-upper-nerves",
+      "brachial-variation-2025"
+    ],
+    "synonyms": [
+      "MN"
+    ],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.11.0",
+    "vertices": 2644,
+    "triangles": 4688,
+    "bounds": [
+      [
+        -0.27582260966300964,
+        0.8394092321395874,
+        -0.026505257934331894
+      ],
+      [
+        -0.14686179161071777,
+        1.3488775491714478,
+        0.032206591218709946
+      ]
+    ],
+    "positionSHA256": "c5a38e51cf2ffe5183d27bc8fe7062c7b86aa9d8ff86c13bd0efef81de1d8057",
+    "normalSHA256": "a6266bf0307923f8da20accd8df473373e49df961a8c6d18003fcb7ddaa5b902",
+    "indexSHA256": "0fae69c32b415717b6f1b794e1f06ecdd939402ffe7b1a27ac776c8bf9820aec",
+    "routeLinks": [
+      {
+        "target": "upper-median-lateral-root",
+        "label": "Usual contribution from",
+        "relationship": "usual_contributor",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      },
+      {
+        "target": "upper-median-medial-root",
+        "label": "Usual contribution from",
+        "relationship": "usual_contributor",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      }
+    ],
+    "extentNote": "This complete source object extends into the forearm or farther distally. Use Focus or Fit all for its full supplied extent. No hand skeleton, skin territory or synthetic distal branch is added.",
+    "routeNote": "Links describe usual named anatomy. Branches can leave at several plexus levels; these links do not track individual axons, prove connected meshes or simulate conduction. Branching and communications vary."
+  },
+  {
+    "id": "upper-radial",
+    "name": "Radial nerve",
+    "sourceName": "Radial nerve.r",
+    "sourceObject": "Radial nerve.r",
+    "sourceNode": 53,
+    "sourceMesh": 48,
+    "group": "nerve",
+    "kind": "nerve",
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "A major posterior-cord branch; its distal branches are outside this selection.",
+    "sources": [
+      "open3d-upper-item",
+      "open3d-about",
+      "open3d-download",
+      "uams-upper-nerves",
+      "brachial-variation-2025"
+    ],
+    "synonyms": [
+      "RN"
+    ],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.11.0",
+    "vertices": 2332,
+    "triangles": 4112,
+    "bounds": [
+      [
+        -0.23863434791564941,
+        1.0985909700393677,
+        -0.06112222373485565
+      ],
+      [
+        -0.1329895257949829,
+        1.3581948280334473,
+        -0.013172440230846405
+      ]
+    ],
+    "positionSHA256": "6d5f1aaf6103c72a1ca38e2a72d6399cec988b6c57bd94c02d9d3d403153d102",
+    "normalSHA256": "593cf27b66dba1c43cf102210e139a856baa763cc10775dc5255cd1401ff6326",
+    "indexSHA256": "6aa4bb2d21af7c74fc976eb741d9d135b887fb9b7ec3386b2c4f862f8b192471",
+    "routeLinks": [
+      {
+        "target": "upper-posterior-cord",
+        "label": "Usual origin",
+        "relationship": "usual_origin",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      }
+    ],
+    "extentNote": "This complete source object extends into the forearm or farther distally. Use Focus or Fit all for its full supplied extent. No hand skeleton, skin territory or synthetic distal branch is added.",
+    "routeNote": "Links describe usual named anatomy. Branches can leave at several plexus levels; these links do not track individual axons, prove connected meshes or simulate conduction. Branching and communications vary."
+  },
+  {
+    "id": "upper-ulnar",
+    "name": "Ulnar nerve",
+    "sourceName": "Ulnar nerve.r",
+    "sourceObject": "Ulnar nerve.r",
+    "sourceNode": 54,
+    "sourceMesh": 49,
+    "group": "nerve",
+    "kind": "nerve",
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "A major medial-cord branch continuing toward the forearm and hand.",
+    "sources": [
+      "open3d-upper-item",
+      "open3d-about",
+      "open3d-download",
+      "uams-upper-nerves",
+      "brachial-variation-2025"
+    ],
+    "synonyms": [
+      "UN"
+    ],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.11.0",
+    "vertices": 1909,
+    "triangles": 3476,
+    "bounds": [
+      [
+        -0.24976474046707153,
+        0.838499903678894,
+        -0.05360974371433258
+      ],
+      [
+        -0.13444730639457703,
+        1.3621267080307007,
+        0.0320153683423996
+      ]
+    ],
+    "positionSHA256": "1a975f9b91abcf886820921fb5d37a272c249dec3f2126210308646bc0723c7f",
+    "normalSHA256": "60670295c7a636b46520f6208f7d1c6f10a79659684c34c795fafe4ea94f3bb8",
+    "indexSHA256": "7b74923032628e6252169bfe80d6e942fecdca8a412128605b8326d0435feecd",
+    "routeLinks": [
+      {
+        "target": "upper-medial-cord",
+        "label": "Usual origin",
+        "relationship": "usual_origin",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      }
+    ],
+    "extentNote": "This complete source object extends into the forearm or farther distally. Use Focus or Fit all for its full supplied extent. No hand skeleton, skin territory or synthetic distal branch is added.",
+    "routeNote": "Links describe usual named anatomy. Branches can leave at several plexus levels; these links do not track individual axons, prove connected meshes or simulate conduction. Branching and communications vary."
+  },
+  {
+    "id": "upper-median-lateral-root",
+    "name": "Lateral root of median nerve",
+    "sourceName": "Lateral root of median nerve.r",
+    "sourceObject": "Lateral root of median nerve.r",
+    "sourceNode": 42,
+    "sourceMesh": 37,
+    "group": "nerve",
+    "kind": "median-nerve root",
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Source-defined lateral contribution to the median nerve, not a spinal root.",
+    "sources": [
+      "open3d-upper-item",
+      "open3d-about",
+      "open3d-download",
+      "uams-upper-nerves",
+      "brachial-variation-2025"
+    ],
+    "synonyms": [],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.11.0",
+    "vertices": 193,
+    "triangles": 308,
+    "bounds": [
+      [
+        -0.14875724911689758,
+        1.3480395078659058,
+        -0.013655221089720726
+      ],
+      [
+        -0.1389833390712738,
+        1.3706785440444946,
+        -0.010919135063886642
+      ]
+    ],
+    "positionSHA256": "2e492efb0f008e4a9b0ecad184ac6ce4da75515e79e25526e8ddb32e6eb1644e",
+    "normalSHA256": "aeeb4f77f36a9cda94499d11708a8c6cb2c2d9f3577c7b39ac0b0c79364751ba",
+    "indexSHA256": "cb692e3fb01e28e00b08df53dd2f560afc478b90c1b6f9bbc4413e5f2cc590ef",
+    "routeLinks": [
+      {
+        "target": "upper-lateral-cord",
+        "label": "Usual origin",
+        "relationship": "usual_origin",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      },
+      {
+        "target": "upper-median",
+        "label": "Usually contributes to",
+        "relationship": "usual_contribution",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      }
+    ],
+    "extentNote": "Complete supplied source object retained. Focus and Fit all show full extents; camera framing does not clip the mesh. This Open3DModel reference is separate from the BodyParts3D shoulder and whole-body models.",
+    "routeNote": "Links describe usual named anatomy. Branches can leave at several plexus levels; these links do not track individual axons, prove connected meshes or simulate conduction. Branching and communications vary."
+  },
+  {
+    "id": "upper-median-medial-root",
+    "name": "Medial root of median nerve",
+    "sourceName": "Medial root of median nerve.r",
+    "sourceObject": "Medial root of median nerve.r",
+    "sourceNode": 44,
+    "sourceMesh": 39,
+    "group": "nerve",
+    "kind": "median-nerve root",
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Source-defined medial contribution to the median nerve, not a spinal root.",
+    "sources": [
+      "open3d-upper-item",
+      "open3d-about",
+      "open3d-download",
+      "uams-upper-nerves",
+      "brachial-variation-2025"
+    ],
+    "synonyms": [],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.11.0",
+    "vertices": 193,
+    "triangles": 308,
+    "bounds": [
+      [
+        -0.14890851080417633,
+        1.3476184606552124,
+        -0.013954280875623226
+      ],
+      [
+        -0.13488982617855072,
+        1.3622581958770752,
+        -0.009767796844244003
+      ]
+    ],
+    "positionSHA256": "347a5216e1ee8156c3ba2f0144f47a606eafc691e03448a4d23068b3e0177eed",
+    "normalSHA256": "cc3d4e18e515ecfe4d42d86631e933f7aa981d3c29b0d7c309c00af579508492",
+    "indexSHA256": "29760f46484df9c1ee66a0c2be0c102c498def09b96f8dd28c4b23d9c8baaa1b",
+    "routeLinks": [
+      {
+        "target": "upper-medial-cord",
+        "label": "Usual origin",
+        "relationship": "usual_origin",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      },
+      {
+        "target": "upper-median",
+        "label": "Usually contributes to",
+        "relationship": "usual_contribution",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      }
+    ],
+    "extentNote": "Complete supplied source object retained. Focus and Fit all show full extents; camera framing does not clip the mesh. This Open3DModel reference is separate from the BodyParts3D shoulder and whole-body models.",
+    "routeNote": "Links describe usual named anatomy. Branches can leave at several plexus levels; these links do not track individual axons, prove connected meshes or simulate conduction. Branching and communications vary."
+  },
+  {
+    "id": "upper-suprascapular",
+    "name": "Suprascapular nerve",
+    "sourceName": "Suprascapular nerve.r",
+    "sourceObject": "Suprascapular nerve.r",
+    "sourceNode": 484,
+    "sourceMesh": 449,
+    "group": "nerve",
+    "kind": "nerve",
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Selected shoulder-region branch associated with the superior trunk.",
+    "sources": [
+      "open3d-upper-item",
+      "open3d-about",
+      "open3d-download",
+      "uams-upper-nerves",
+      "brachial-variation-2025"
+    ],
+    "synonyms": [],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.11.0",
+    "vertices": 5518,
+    "triangles": 9704,
+    "bounds": [
+      [
+        -0.17592203617095947,
+        1.2811698913574219,
+        -0.11712238192558289
+      ],
+      [
+        -0.05809503048658371,
+        1.4324164390563965,
+        -0.005766957998275757
+      ]
+    ],
+    "positionSHA256": "e12b37ac743ee576300d9342530cf260372367cd27240815e40c9b4825fc42e0",
+    "normalSHA256": "6344a53512ee90609405d97a47c41148ecb9a323aa62b0f6d6f0216ba577b593",
+    "indexSHA256": "34c31578800b7ce2c9465e9c4796dfa4646ad06008a7029b204e430030cc73a2",
+    "routeLinks": [
+      {
+        "target": "upper-superior-trunk",
+        "label": "Usual origin",
+        "relationship": "usual_origin",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      }
+    ],
+    "extentNote": "Complete supplied source object retained. Focus and Fit all show full extents; camera framing does not clip the mesh. This Open3DModel reference is separate from the BodyParts3D shoulder and whole-body models.",
+    "routeNote": "Links describe usual named anatomy. Branches can leave at several plexus levels; these links do not track individual axons, prove connected meshes or simulate conduction. Branching and communications vary."
+  },
+  {
+    "id": "upper-dorsal-scapular",
+    "name": "Dorsal scapular nerve",
+    "sourceName": "Dorsal scapular nerve.r",
+    "sourceObject": "Dorsal scapular nerve.r",
+    "sourceNode": 482,
+    "sourceMesh": 447,
+    "group": "nerve",
+    "kind": "nerve",
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Selected scapular branch, usually associated with the C5 anterior ramus.",
+    "sources": [
+      "open3d-upper-item",
+      "open3d-about",
+      "open3d-download",
+      "uams-upper-nerves",
+      "brachial-variation-2025"
+    ],
+    "synonyms": [],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.11.0",
+    "vertices": 3921,
+    "triangles": 6804,
+    "bounds": [
+      [
+        -0.06410044431686401,
+        1.2993446588516235,
+        -0.11065654456615448
+      ],
+      [
+        -0.019258461892604828,
+        1.4749712944030762,
+        -0.009116202592849731
+      ]
+    ],
+    "positionSHA256": "a3d715f69d000c237d3fb653af7896bb8cf3814f8972b4cafa36ac6c314cc326",
+    "normalSHA256": "e21c6e2fc61df1bbccccf813b21a3f6953462f243f943ad270217e851c95ef5f",
+    "indexSHA256": "d48f5a62e31fcbd5d0502ba938f51558686359494404c4776adfd6d08d33fa8b",
+    "routeLinks": [
+      {
+        "target": "upper-root-c5",
+        "label": "Usual origin",
+        "relationship": "usual_origin",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      }
+    ],
+    "extentNote": "Complete supplied source object retained. Focus and Fit all show full extents; camera framing does not clip the mesh. This Open3DModel reference is separate from the BodyParts3D shoulder and whole-body models.",
+    "routeNote": "Links describe usual named anatomy. Branches can leave at several plexus levels; these links do not track individual axons, prove connected meshes or simulate conduction. Branching and communications vary."
+  },
+  {
+    "id": "upper-long-thoracic",
+    "name": "Long thoracic nerve",
+    "sourceName": "Long thoracic nerve.r",
+    "sourceObject": "Long thoracic nerve.r",
+    "sourceNode": 562,
+    "sourceMesh": 521,
+    "group": "nerve",
+    "kind": "nerve",
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Selected thoracic-wall route; the full supplied source object is retained.",
+    "sources": [
+      "open3d-upper-item",
+      "open3d-about",
+      "open3d-download",
+      "uams-upper-nerves",
+      "brachial-variation-2025"
+    ],
+    "synonyms": [],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.11.0",
+    "vertices": 3609,
+    "triangles": 6228,
+    "bounds": [
+      [
+        -0.14588060975074768,
+        1.1825165748596191,
+        -0.06720496714115143
+      ],
+      [
+        -0.03012021631002426,
+        1.470345139503479,
+        0.018249355256557465
+      ]
+    ],
+    "positionSHA256": "b1583034fe1e60df661d86f8fd30cb9214edd0e1e38a7578e9afee0279d3d766",
+    "normalSHA256": "8141d8c8a5e29a11e582ff3f7679622e24df28315c65482267d3d15bb83c1f8a",
+    "indexSHA256": "4064a35f93be40b4ae2654c0c7a49e6fa98b8a8b5b77cbb0a66d6c142bc19e26",
+    "routeLinks": [
+      {
+        "target": "upper-root-c5",
+        "label": "Usual origin",
+        "relationship": "usual_origin",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      },
+      {
+        "target": "upper-root-c6",
+        "label": "Usual origin",
+        "relationship": "usual_origin",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      },
+      {
+        "target": "upper-root-c7",
+        "label": "Usual origin",
+        "relationship": "usual_origin",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      }
+    ],
+    "extentNote": "Complete supplied source object retained. Focus and Fit all show full extents; camera framing does not clip the mesh. This Open3DModel reference is separate from the BodyParts3D shoulder and whole-body models.",
+    "routeNote": "Links describe usual named anatomy. Branches can leave at several plexus levels; these links do not track individual axons, prove connected meshes or simulate conduction. Branching and communications vary."
+  },
+  {
+    "id": "upper-upper-subscapular",
+    "name": "Upper subscapular nerve",
+    "sourceName": "Upper subscapular nerve.r",
+    "sourceObject": "Upper subscapular nerve.r",
+    "sourceNode": 485,
+    "sourceMesh": 450,
+    "group": "nerve",
+    "kind": "nerve",
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Selected posterior-cord branch in the subscapular region.",
+    "sources": [
+      "open3d-upper-item",
+      "open3d-about",
+      "open3d-download",
+      "uams-upper-nerves",
+      "brachial-variation-2025"
+    ],
+    "synonyms": [],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.11.0",
+    "vertices": 1515,
+    "triangles": 2652,
+    "bounds": [
+      [
+        -0.12397538125514984,
+        1.3531073331832886,
+        -0.08339601010084152
+      ],
+      [
+        -0.08192100375890732,
+        1.3903273344039917,
+        -0.012869156897068024
+      ]
+    ],
+    "positionSHA256": "010ab7a02939934b32e3e54d4e8383604dc7a7c7cf10ca674661ba3009ac2760",
+    "normalSHA256": "aa7d4df308e6814e51903dfe51e12fbf330824a55efc104069016eee8853dde5",
+    "indexSHA256": "1461bc5d857e750c839f415964c66e2af99d85e18fc0495c820e7ca24b00cdb5",
+    "routeLinks": [
+      {
+        "target": "upper-posterior-cord",
+        "label": "Usual origin",
+        "relationship": "usual_origin",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      }
+    ],
+    "extentNote": "Complete supplied source object retained. Focus and Fit all show full extents; camera framing does not clip the mesh. This Open3DModel reference is separate from the BodyParts3D shoulder and whole-body models.",
+    "routeNote": "Links describe usual named anatomy. Branches can leave at several plexus levels; these links do not track individual axons, prove connected meshes or simulate conduction. Branching and communications vary."
+  },
+  {
+    "id": "upper-lower-subscapular",
+    "name": "Lower subscapular nerve",
+    "sourceName": "Lower subscapular nerve.r",
+    "sourceObject": "Lower subscapular nerve.r",
+    "sourceNode": 483,
+    "sourceMesh": 448,
+    "group": "nerve",
+    "kind": "nerve",
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "A separate named posterior-cord branch in the subscapular region.",
+    "sources": [
+      "open3d-upper-item",
+      "open3d-about",
+      "open3d-download",
+      "uams-upper-nerves",
+      "brachial-variation-2025"
+    ],
+    "synonyms": [],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.11.0",
+    "vertices": 4352,
+    "triangles": 7648,
+    "bounds": [
+      [
+        -0.15513277053833008,
+        1.2738896608352661,
+        -0.09389132261276245
+      ],
+      [
+        -0.07880385965108871,
+        1.379479169845581,
+        -0.012883290648460388
+      ]
+    ],
+    "positionSHA256": "5e4f7a4506d720e85b25d9bf9c103da4318d5315bb5ad1de87646edb0906fc61",
+    "normalSHA256": "e89a461eb65db223d1a30b1695fc287d2481bb02622ba39d0cb8729bbf3471db",
+    "indexSHA256": "7c9450d4bcbfb57a6621c7f307f35d4b71b6737c616c44a1f8cea9f2869213c8",
+    "routeLinks": [
+      {
+        "target": "upper-posterior-cord",
+        "label": "Usual origin",
+        "relationship": "usual_origin",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      }
+    ],
+    "extentNote": "Complete supplied source object retained. Focus and Fit all show full extents; camera framing does not clip the mesh. This Open3DModel reference is separate from the BodyParts3D shoulder and whole-body models.",
+    "routeNote": "Links describe usual named anatomy. Branches can leave at several plexus levels; these links do not track individual axons, prove connected meshes or simulate conduction. Branching and communications vary."
+  },
+  {
+    "id": "upper-subclavian",
+    "name": "Nerve to subclavius",
+    "sourceName": "Subclavian nerve.r",
+    "sourceObject": "Subclavian nerve.r",
+    "sourceNode": 568,
+    "sourceMesh": 527,
+    "group": "nerve",
+    "kind": "nerve",
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "The source calls this the subclavian nerve; it is not a blood vessel.",
+    "sources": [
+      "open3d-upper-item",
+      "open3d-about",
+      "open3d-download",
+      "uams-upper-nerves",
+      "brachial-variation-2025"
+    ],
+    "synonyms": [
+      "subclavian nerve",
+      "nerve to subclavius"
+    ],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.11.0",
+    "vertices": 735,
+    "triangles": 1212,
+    "bounds": [
+      [
+        -0.0727514773607254,
+        1.3974480628967285,
+        -0.006593265570700169
+      ],
+      [
+        -0.05581255257129669,
+        1.4332916736602783,
+        0.030255809426307678
+      ]
+    ],
+    "positionSHA256": "ad9e67691bb5b6cd96e7d2693067ac96ea1d607a32129ce11ecb00dd87c64654",
+    "normalSHA256": "6239a60a6780f32bf62149212dc90ded6d978a764277abed688d4a1f9ca18003",
+    "indexSHA256": "ce84dae66f33f781770ad3cfbe2d5f15012e440abec932457c0e0b9657d082b6",
+    "routeLinks": [
+      {
+        "target": "upper-superior-trunk",
+        "label": "Usual origin",
+        "relationship": "usual_origin",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      }
+    ],
+    "extentNote": "Complete supplied source object retained. Focus and Fit all show full extents; camera framing does not clip the mesh. This Open3DModel reference is separate from the BodyParts3D shoulder and whole-body models.",
+    "routeNote": "Links describe usual named anatomy. Branches can leave at several plexus levels; these links do not track individual axons, prove connected meshes or simulate conduction. Branching and communications vary.",
+    "labelNote": "Display name “nerve to subclavius” corresponds to the exact source label “Subclavian nerve.r”."
+  },
+  {
+    "id": "upper-lateral-pectoral",
+    "name": "Lateral pectoral nerve",
+    "sourceName": "Lateral pectoral nerve.r",
+    "sourceObject": "Lateral pectoral nerve.r",
+    "sourceNode": 561,
+    "sourceMesh": 520,
+    "group": "nerve",
+    "kind": "nerve",
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Selected pectoral branch associated with the lateral cord.",
+    "sources": [
+      "open3d-upper-item",
+      "open3d-about",
+      "open3d-download",
+      "uams-upper-nerves",
+      "brachial-variation-2025"
+    ],
+    "synonyms": [],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.11.0",
+    "vertices": 2874,
+    "triangles": 5016,
+    "bounds": [
+      [
+        -0.12328927218914032,
+        1.239660620689392,
+        -0.014349736273288727
+      ],
+      [
+        -0.03711983561515808,
+        1.3969546556472778,
+        0.10098769515752792
+      ]
+    ],
+    "positionSHA256": "6086712c5a32f12c9ebff1cf4a7509575652887e8aebba76490e61723644f9bc",
+    "normalSHA256": "9a3574d1ef0b9b9aceb9e3fc7d812711b6729fdf7084338df5dfd15dc21a62d9",
+    "indexSHA256": "ed62261adcfe07f0e682a10303dbd6c4dc8cf8c38a4f654f749dc45b9630a9a1",
+    "routeLinks": [
+      {
+        "target": "upper-lateral-cord",
+        "label": "Usual origin",
+        "relationship": "usual_origin",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      }
+    ],
+    "extentNote": "Complete supplied source object retained. Focus and Fit all show full extents; camera framing does not clip the mesh. This Open3DModel reference is separate from the BodyParts3D shoulder and whole-body models.",
+    "routeNote": "Links describe usual named anatomy. Branches can leave at several plexus levels; these links do not track individual axons, prove connected meshes or simulate conduction. Branching and communications vary."
+  },
+  {
+    "id": "upper-medial-pectoral",
+    "name": "Medial pectoral nerve",
+    "sourceName": "Medial pectoral nerve.r",
+    "sourceObject": "Medial pectoral nerve.r",
+    "sourceNode": 564,
+    "sourceMesh": 523,
+    "group": "nerve",
+    "kind": "nerve",
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Selected pectoral branch associated with the medial cord.",
+    "sources": [
+      "open3d-upper-item",
+      "open3d-about",
+      "open3d-download",
+      "uams-upper-nerves",
+      "brachial-variation-2025"
+    ],
+    "synonyms": [],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.11.0",
+    "vertices": 2488,
+    "triangles": 4400,
+    "bounds": [
+      [
+        -0.14857861399650574,
+        1.246044397354126,
+        -0.007735900580883026
+      ],
+      [
+        -0.11197276413440704,
+        1.3813893795013428,
+        0.09039188921451569
+      ]
+    ],
+    "positionSHA256": "719b37ca50b0899cd342975d1560b332dd099673a853564bfc4a2bc2cc599235",
+    "normalSHA256": "76b9499a429c322b8c2d5f37838338615a90e14fd540899c700561a16c967f3d",
+    "indexSHA256": "2ca15d95d73c29fd9383a7a28e497a84d9c5ae45d6c1c50c806ca62b3c3351d7",
+    "routeLinks": [
+      {
+        "target": "upper-medial-cord",
+        "label": "Usual origin",
+        "relationship": "usual_origin",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      }
+    ],
+    "extentNote": "Complete supplied source object retained. Focus and Fit all show full extents; camera framing does not clip the mesh. This Open3DModel reference is separate from the BodyParts3D shoulder and whole-body models.",
+    "routeNote": "Links describe usual named anatomy. Branches can leave at several plexus levels; these links do not track individual axons, prove connected meshes or simulate conduction. Branching and communications vary."
+  },
+  {
+    "id": "upper-medial-brachial-cutaneous",
+    "name": "Medial brachial cutaneous nerve",
+    "sourceName": "Medial brachial cutaneous nerve.r",
+    "sourceObject": "Medial brachial cutaneous nerve.r",
+    "sourceNode": 43,
+    "sourceMesh": 38,
+    "group": "nerve",
+    "kind": "cutaneous nerve",
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Source-named cutaneous route of the arm; no skin territory is drawn.",
+    "sources": [
+      "open3d-upper-item",
+      "open3d-about",
+      "open3d-download",
+      "uams-upper-nerves",
+      "brachial-variation-2025"
+    ],
+    "synonyms": [],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.11.0",
+    "vertices": 4686,
+    "triangles": 8422,
+    "bounds": [
+      [
+        -0.21236015856266022,
+        1.1792552471160889,
+        -0.008664935827255249
+      ],
+      [
+        -0.13014790415763855,
+        1.3689838647842407,
+        0.009609602391719818
+      ]
+    ],
+    "positionSHA256": "348f3b1a7dd9cc8eb933f14f5f09038e4629f4719c5f96c2e3e16d92de28e2ed",
+    "normalSHA256": "665a807d080c536da666a955afef3bdcde045024f67926c368a08f3eed13b5a2",
+    "indexSHA256": "e933d4e278f9498a3e25f38f7078a4c1611006dd51aae04350ad971e17ac93a5",
+    "routeLinks": [
+      {
+        "target": "upper-medial-cord",
+        "label": "Usual origin",
+        "relationship": "usual_origin",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      }
+    ],
+    "extentNote": "Complete supplied source object retained. Focus and Fit all show full extents; camera framing does not clip the mesh. This Open3DModel reference is separate from the BodyParts3D shoulder and whole-body models.",
+    "routeNote": "Links describe usual named anatomy. Branches can leave at several plexus levels; these links do not track individual axons, prove connected meshes or simulate conduction. Branching and communications vary."
+  },
+  {
+    "id": "upper-medial-antebrachial-cutaneous",
+    "name": "Medial antebrachial cutaneous nerve",
+    "sourceName": "Medial antebrachial cutaneous nerve.r",
+    "sourceObject": "Medial antebrachial cutaneous nerve.r",
+    "sourceNode": 184,
+    "sourceMesh": 169,
+    "group": "nerve",
+    "kind": "cutaneous nerve",
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Source-named cutaneous route extending into the forearm.",
+    "sources": [
+      "open3d-upper-item",
+      "open3d-about",
+      "open3d-download",
+      "uams-upper-nerves",
+      "brachial-variation-2025"
+    ],
+    "synonyms": [
+      "medial cutaneous nerve of forearm"
+    ],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.11.0",
+    "vertices": 10354,
+    "triangles": 18632,
+    "bounds": [
+      [
+        -0.2439487725496292,
+        0.8786325454711914,
+        -0.05229862779378891
+      ],
+      [
+        -0.1325216293334961,
+        1.3656952381134033,
+        0.021460913121700287
+      ]
+    ],
+    "positionSHA256": "f070a014c8bfa4e4e04492c08ef6e2cdc5454d1b27b2f682701de25332fddd22",
+    "normalSHA256": "f0c01ad3d4b2030e74c2fcf782e5977879142089d9fa454332e32da18c7004d7",
+    "indexSHA256": "e580ccbd38972c06adf81b648eceeed62baf6807442ad470d3ba9e44bbeae6c9",
+    "routeLinks": [
+      {
+        "target": "upper-medial-cord",
+        "label": "Usual origin",
+        "relationship": "usual_origin",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      }
+    ],
+    "extentNote": "This complete source object extends into the forearm or farther distally. Use Focus or Fit all for its full supplied extent. No hand skeleton, skin territory or synthetic distal branch is added.",
+    "routeNote": "Links describe usual named anatomy. Branches can leave at several plexus levels; these links do not track individual axons, prove connected meshes or simulate conduction. Branching and communications vary."
+  },
+  {
+    "id": "upper-lateral-antebrachial-cutaneous",
+    "name": "Lateral antebrachial cutaneous nerve · source continuation",
+    "sourceName": "Musculocutaneus nerve  - lateral antebrachial cutaneous nerve.r",
+    "sourceObject": "Musculocutaneus nerve  - lateral antebrachial cutaneous nerve.r",
+    "sourceNode": 185,
+    "sourceMesh": 170,
+    "group": "nerve",
+    "kind": "nerve continuation",
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Source-labelled continuation of musculocutaneous nerve; not another whole musculocutaneous nerve.",
+    "sources": [
+      "open3d-upper-item",
+      "open3d-about",
+      "open3d-download",
+      "uams-upper-nerves",
+      "brachial-variation-2025"
+    ],
+    "synonyms": [
+      "lateral cutaneous nerve of forearm"
+    ],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.11.0",
+    "vertices": 3498,
+    "triangles": 6168,
+    "bounds": [
+      [
+        -0.2857055366039276,
+        0.8791785836219788,
+        -0.03982654958963394
+      ],
+      [
+        -0.2376604825258255,
+        1.1143510341644287,
+        0.015970025211572647
+      ]
+    ],
+    "positionSHA256": "25b4a98d6af1b2efe8106917e8e3bdf14e0fddd1fb2365eb9d5af0a895c0471b",
+    "normalSHA256": "1ffba744bbe7c9cb8db4fd2dac01488745dc342dd72146d8e84a57a70298cfda",
+    "indexSHA256": "fc68b59127a1fd749d8f376c7f1c0d5dc5f1686d262bc68cd544ba2e05ee91f9",
+    "routeLinks": [
+      {
+        "target": "upper-musculocutaneous",
+        "label": "Usual continuation of",
+        "relationship": "usual_continuation",
+        "sources": [
+          "uams-upper-nerves"
+        ]
+      }
+    ],
+    "extentNote": "This complete source object extends into the forearm or farther distally. Use Focus or Fit all for its full supplied extent. No hand skeleton, skin territory or synthetic distal branch is added.",
+    "routeNote": "Links describe usual named anatomy. Branches can leave at several plexus levels; these links do not track individual axons, prove connected meshes or simulate conduction. Branching and communications vary.",
+    "labelNote": "Display spelling corrects source “Musculocutaneus”. Exact source names and both separately supplied objects remain available."
+  },
+  {
+    "id": "upper-clavicle",
+    "name": "Clavicle",
+    "sourceName": "Clavicle.r",
+    "sourceObject": "Clavicle.r",
+    "sourceNode": 433,
+    "sourceMesh": 402,
+    "group": "bone",
+    "kind": "bone",
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Complete supplied bone from this same separate teaching reference.",
+    "sources": [
+      "open3d-upper-item",
+      "open3d-about",
+      "open3d-download"
+    ],
+    "synonyms": [],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.11.0",
+    "vertices": 2670,
+    "triangles": 4942,
+    "bounds": [
+      [
+        -0.14995618164539337,
+        1.3902572393417358,
+        -0.053988195955753326
+      ],
+      [
+        -0.010211214423179626,
+        1.423054575920105,
+        0.04750026762485504
+      ]
+    ],
+    "positionSHA256": "68f77d8b40afea5cdeb550931bac620729bac9be45202574f9c65a0019d8dc91",
+    "normalSHA256": "abbb6fa9a7827089386436cb9a283171a099634491b353005964110083d5a492",
+    "indexSHA256": "4ad2dd8eb7b64295db1bb094ec9dadfbe002b507e7280a34eeb59e576b5443ee",
+    "routeLinks": [],
+    "extentNote": "Complete supplied source object retained. Focus and Fit all show full extents; camera framing does not clip the mesh. This Open3DModel reference is separate from the BodyParts3D shoulder and whole-body models."
+  },
+  {
+    "id": "upper-scapula",
+    "name": "Scapula",
+    "sourceName": "Scapula.r",
+    "sourceObject": "Scapula.r",
+    "sourceNode": 434,
+    "sourceMesh": 403,
+    "group": "bone",
+    "kind": "bone",
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Complete supplied bone from this same separate teaching reference.",
+    "sources": [
+      "open3d-upper-item",
+      "open3d-about",
+      "open3d-download"
+    ],
+    "synonyms": [],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.11.0",
+    "vertices": 4929,
+    "triangles": 9180,
+    "bounds": [
+      [
+        -0.1733742654323578,
+        1.254859209060669,
+        -0.11713336408138275
+      ],
+      [
+        -0.0602184534072876,
+        1.418264389038086,
+        -0.002870425581932068
+      ]
+    ],
+    "positionSHA256": "0d8161dbed8a221f03a8646809f12ed2cd96fe473017a0285201242f059591ba",
+    "normalSHA256": "f2ebcf539aaae8b6ec319788f00b0bf62eacc695ba824988c0dfdb9689a34465",
+    "indexSHA256": "e0b372f7ff8cd83158d6538670b34615d56e71808a0157b78d5aa6c5fde87fae",
+    "routeLinks": [],
+    "extentNote": "Complete supplied source object retained. Focus and Fit all show full extents; camera framing does not clip the mesh. This Open3DModel reference is separate from the BodyParts3D shoulder and whole-body models."
+  },
+  {
+    "id": "upper-humerus",
+    "name": "Humerus",
+    "sourceName": "Humerus.r",
+    "sourceObject": "Humerus.r",
+    "sourceNode": 13,
+    "sourceMesh": 12,
+    "group": "bone",
+    "kind": "bone",
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Complete supplied bone from this same separate teaching reference.",
+    "sources": [
+      "open3d-upper-item",
+      "open3d-about",
+      "open3d-download"
+    ],
+    "synonyms": [],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.11.0",
+    "vertices": 4561,
+    "triangles": 8448,
+    "bounds": [
+      [
+        -0.24787671864032745,
+        1.0877516269683838,
+        -0.057386767119169235
+      ],
+      [
+        -0.14526855945587158,
+        1.4049270153045654,
+        -0.005734201520681381
+      ]
+    ],
+    "positionSHA256": "65bc1c125ff6374d76f58161ec94b09e68146db9a58fb94ba9e1ca177934cdeb",
+    "normalSHA256": "028c7f29032e647b8695b4e99411243cdc67bd3591a31bbbe4d01bab20bcd22c",
+    "indexSHA256": "1230e749cf6b031545d6d3ec8756959a89540dfab007afdd9a0cec1f7eba861f",
+    "routeLinks": [],
+    "extentNote": "Complete supplied source object retained. Focus and Fit all show full extents; camera framing does not clip the mesh. This Open3DModel reference is separate from the BodyParts3D shoulder and whole-body models."
+  },
+  {
+    "id": "upper-radius",
+    "name": "Radius",
+    "sourceName": "Radius.r",
+    "sourceObject": "Radius.r",
+    "sourceNode": 139,
+    "sourceMesh": 128,
+    "group": "bone",
+    "kind": "bone",
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Complete supplied bone from this same separate teaching reference.",
+    "sources": [
+      "open3d-upper-item",
+      "open3d-about",
+      "open3d-download"
+    ],
+    "synonyms": [],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.11.0",
+    "vertices": 3047,
+    "triangles": 5764,
+    "bounds": [
+      [
+        -0.2881202697753906,
+        0.8573819398880005,
+        -0.04743689298629761
+      ],
+      [
+        -0.2275221347808838,
+        1.097299575805664,
+        0.02265074849128723
+      ]
+    ],
+    "positionSHA256": "551b85b972810c2471a0b42031b53b3d573b724cdc578ebde0d8bfa6d68faa31",
+    "normalSHA256": "19e5d90639da33dbabc1626aac1101a93fd3c0ebb27da9017f65f7a5cc70efea",
+    "indexSHA256": "1b3e932d890129df61092a0018fd01a77a1ca396de7d29a71d228b151b38abcf",
+    "routeLinks": [],
+    "extentNote": "Complete supplied source object retained. Focus and Fit all show full extents; camera framing does not clip the mesh. This Open3DModel reference is separate from the BodyParts3D shoulder and whole-body models."
+  },
+  {
+    "id": "upper-ulna",
+    "name": "Ulna",
+    "sourceName": "Ulna.r",
+    "sourceObject": "Ulna.r",
+    "sourceNode": 140,
+    "sourceMesh": 129,
+    "group": "bone",
+    "kind": "bone",
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Complete supplied bone from this same separate teaching reference.",
+    "sources": [
+      "open3d-upper-item",
+      "open3d-about",
+      "open3d-download"
+    ],
+    "synonyms": [],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.11.0",
+    "vertices": 3883,
+    "triangles": 7300,
+    "bounds": [
+      [
+        -0.255044162273407,
+        0.8566955924034119,
+        -0.06482954323291779
+      ],
+      [
+        -0.20312631130218506,
+        1.1192172765731812,
+        0.018479391932487488
+      ]
+    ],
+    "positionSHA256": "4167453d3de664498d9cc9c579e1f65cd796670d71f5626351e6a05c9b93e973",
+    "normalSHA256": "b176ef2226de3d2061ea1fb0204800c293cabef5b05e6608b29a88e54e23abbc",
+    "indexSHA256": "714ff8944d01343aabd581144df63f63ad2d6cfdff8a51c3d1c95402fa70e5b2",
+    "routeLinks": [],
+    "extentNote": "Complete supplied source object retained. Focus and Fit all show full extents; camera framing does not clip the mesh. This Open3DModel reference is separate from the BodyParts3D shoulder and whole-body models."
+  },
+  {
+    "id": "upper-deltoid",
+    "name": "Deltoid",
+    "sourceName": "Deltoid muscle.r",
+    "sourceObject": "Deltoid muscle.r",
+    "sourceNode": 462,
+    "sourceMesh": 428,
+    "group": "muscle",
+    "kind": "muscle",
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Selected source muscle context; no force or contraction is simulated.",
+    "sources": [
+      "open3d-upper-item",
+      "open3d-about",
+      "open3d-download"
+    ],
+    "synonyms": [],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.11.0",
+    "vertices": 745,
+    "triangles": 1108,
+    "bounds": [
+      [
+        -0.23017999529838562,
+        1.2520829439163208,
+        -0.10253308713436127
+      ],
+      [
+        -0.08864271640777588,
+        1.4224330186843872,
+        0.017833910882472992
+      ]
+    ],
+    "positionSHA256": "e10b8c1e50f62dcbd020a64b1990bfdba96e30a0baa31b9f8d37db957e9dd5c2",
+    "normalSHA256": "634b2aadd4c34c6098f97198a2539bb5abc7f59adb1fcfa1c7094b9e26ac07c4",
+    "indexSHA256": "ec1a13c109e3a2c096597671f1332eb85a41ec50a25c85bd2588c6e8b9e761f5",
+    "routeLinks": [],
+    "extentNote": "Complete supplied source object retained. Focus and Fit all show full extents; camera framing does not clip the mesh. This Open3DModel reference is separate from the BodyParts3D shoulder and whole-body models."
+  },
+  {
+    "id": "upper-pectoralis-major",
+    "name": "Pectoralis major",
+    "sourceName": "Pectoralis major.r",
+    "sourceObject": "Pectoralis major.r",
+    "sourceNode": 467,
+    "sourceMesh": 433,
+    "group": "muscle",
+    "kind": "muscle",
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Selected source muscle context; no force or contraction is simulated.",
+    "sources": [
+      "open3d-upper-item",
+      "open3d-about",
+      "open3d-download"
+    ],
+    "synonyms": [],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.11.0",
+    "vertices": 1460,
+    "triangles": 2502,
+    "bounds": [
+      [
+        -0.19886299967765808,
+        1.1766149997711182,
+        -0.022206097841262817
+      ],
+      [
+        -0.010498687624931335,
+        1.4108799695968628,
+        0.1230459064245224
+      ]
+    ],
+    "positionSHA256": "057b803dd90313b6c81ff7cb7b729d80885b158014f30cfe693efae42f4a2aa4",
+    "normalSHA256": "260067567bdda7d4225cba431fc6edb092efbd11362778147893c471ca14f457",
+    "indexSHA256": "633173cb42b2d4fc9440d81cc1bf4192fbece49bd954e60af21a591879746055",
+    "routeLinks": [],
+    "extentNote": "Complete supplied source object retained. Focus and Fit all show full extents; camera framing does not clip the mesh. This Open3DModel reference is separate from the BodyParts3D shoulder and whole-body models."
+  },
+  {
+    "id": "upper-pectoralis-minor",
+    "name": "Pectoralis minor",
+    "sourceName": "Pectoralis minor muscle.r",
+    "sourceObject": "Pectoralis minor muscle.r",
+    "sourceNode": 468,
+    "sourceMesh": 434,
+    "group": "muscle",
+    "kind": "muscle",
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Selected source muscle context; no force or contraction is simulated.",
+    "sources": [
+      "open3d-upper-item",
+      "open3d-about",
+      "open3d-download"
+    ],
+    "synonyms": [],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.11.0",
+    "vertices": 488,
+    "triangles": 736,
+    "bounds": [
+      [
+        -0.13281376659870148,
+        1.2642788887023926,
+        -0.01577148586511612
+      ],
+      [
+        -0.08041433244943619,
+        1.3988126516342163,
+        0.07404086738824844
+      ]
+    ],
+    "positionSHA256": "57e594dce5a1ff0b11ffa0bee00f9f872ecbcff7f59bb53202eb9e06bcf77118",
+    "normalSHA256": "f3c252835d00c0c8b5a8dec878a2740475035cfabbe8adaf66e09ea694b83941",
+    "indexSHA256": "92cfa3e5cb00bed9abe4a91994aa70b1dd6e7890a81a4f7cf104b07c52f7c54d",
+    "routeLinks": [],
+    "extentNote": "Complete supplied source object retained. Focus and Fit all show full extents; camera framing does not clip the mesh. This Open3DModel reference is separate from the BodyParts3D shoulder and whole-body models."
+  },
+  {
+    "id": "upper-coracobrachialis",
+    "name": "Coracobrachialis",
+    "sourceName": "Coracobrachialis muscle.r",
+    "sourceObject": "Coracobrachialis muscle.r",
+    "sourceNode": 33,
+    "sourceMesh": 29,
+    "group": "muscle",
+    "kind": "muscle",
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Selected source muscle context; no force or contraction is simulated.",
+    "sources": [
+      "open3d-upper-item",
+      "open3d-about",
+      "open3d-download"
+    ],
+    "synonyms": [],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.11.0",
+    "vertices": 470,
+    "triangles": 798,
+    "bounds": [
+      [
+        -0.19807100296020508,
+        1.2369120121002197,
+        -0.034756094217300415
+      ],
+      [
+        -0.13396704196929932,
+        1.3929849863052368,
+        -0.005385834723711014
+      ]
+    ],
+    "positionSHA256": "47821b04a5b924b34d67f70d130bce78ff9190bf1c8845081543982b89b1dce5",
+    "normalSHA256": "eb4a53b6ee44928ecebb494202883b06cb7ca958307109110df8607f33474d6a",
+    "indexSHA256": "31e9e32fc8d5ebb2f16efcb1f79d696555ece9a7662aac5cba43292929db1ec9",
+    "routeLinks": [],
+    "extentNote": "Complete supplied source object retained. Focus and Fit all show full extents; camera framing does not clip the mesh. This Open3DModel reference is separate from the BodyParts3D shoulder and whole-body models."
+  },
+  {
+    "id": "upper-biceps-long",
+    "name": "Biceps brachii · long head",
+    "sourceName": "Long head of biceps brachii.r",
+    "sourceObject": "Long head of biceps brachii.r",
+    "sourceNode": 36,
+    "sourceMesh": 32,
+    "group": "muscle",
+    "kind": "muscle head",
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Selected source muscle context; no force or contraction is simulated.",
+    "sources": [
+      "open3d-upper-item",
+      "open3d-about",
+      "open3d-download"
+    ],
+    "synonyms": [],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.11.0",
+    "vertices": 563,
+    "triangles": 954,
+    "bounds": [
+      [
+        -0.23276400566101074,
+        1.1178020238876343,
+        -0.0381431058049202
+      ],
+      [
+        -0.14184348285198212,
+        1.4040889739990234,
+        0.007413268089294434
+      ]
+    ],
+    "positionSHA256": "61af01e7820f7581759ade845634689b12e7cba8dea260dbbeeab76cbd5a74a8",
+    "normalSHA256": "90fbd04cd8a3577b32efcfa74d452bc65f50874c7d2a44eb7080b712ba7553ea",
+    "indexSHA256": "98a6528adbae696981effbc19e03ef07b479eb079d06dde7e703854ef8a5d150",
+    "routeLinks": [],
+    "extentNote": "Complete supplied source object retained. Focus and Fit all show full extents; camera framing does not clip the mesh. This Open3DModel reference is separate from the BodyParts3D shoulder and whole-body models.",
+    "parentMuscle": "Biceps brachii",
+    "relatedParts": [
+      "upper-biceps-short"
+    ]
+  },
+  {
+    "id": "upper-biceps-short",
+    "name": "Biceps brachii · short head",
+    "sourceName": "Short head of biceps brachii.r",
+    "sourceObject": "Short head of biceps brachii.r",
+    "sourceNode": 39,
+    "sourceMesh": 35,
+    "group": "muscle",
+    "kind": "muscle head",
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Selected source muscle context; no force or contraction is simulated.",
+    "sources": [
+      "open3d-upper-item",
+      "open3d-about",
+      "open3d-download"
+    ],
+    "synonyms": [],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.11.0",
+    "vertices": 536,
+    "triangles": 858,
+    "bounds": [
+      [
+        -0.22258900105953217,
+        1.1165330410003662,
+        -0.026080094277858734
+      ],
+      [
+        -0.13541728258132935,
+        1.3956290483474731,
+        0.005401894450187683
+      ]
+    ],
+    "positionSHA256": "04393541270357e6aefe7ce2ca957b0f2cd98e5fbaa15cb29d70f30e93822a4f",
+    "normalSHA256": "ef4b815433231fd89b64a7eac4c64f80e91ede7bd578895ef8d6db1fab76ec8e",
+    "indexSHA256": "a0ecf833c49037c2da33424dde371f7070c911c656149a795809b85fc0ef02aa",
+    "routeLinks": [],
+    "extentNote": "Complete supplied source object retained. Focus and Fit all show full extents; camera framing does not clip the mesh. This Open3DModel reference is separate from the BodyParts3D shoulder and whole-body models.",
+    "parentMuscle": "Biceps brachii",
+    "relatedParts": [
+      "upper-biceps-long"
+    ]
+  },
+  {
+    "id": "upper-brachialis",
+    "name": "Brachialis",
+    "sourceName": "Brachialis muscle.r",
+    "sourceObject": "Brachialis muscle.r",
+    "sourceNode": 30,
+    "sourceMesh": 26,
+    "group": "muscle",
+    "kind": "muscle",
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Selected source muscle context; no force or contraction is simulated.",
+    "sources": [
+      "open3d-upper-item",
+      "open3d-about",
+      "open3d-download"
+    ],
+    "synonyms": [],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.11.0",
+    "vertices": 914,
+    "triangles": 1520,
+    "bounds": [
+      [
+        -0.24119499325752258,
+        1.060479998588562,
+        -0.044775087386369705
+      ],
+      [
+        -0.183664008975029,
+        1.278406023979187,
+        -0.0161625687032938
+      ]
+    ],
+    "positionSHA256": "6513ef858731c0fdeb2565b964c4accccaf7d546f17b5731b9f7ea7004fb228b",
+    "normalSHA256": "f604131e8bd6dff43a971e91385d08b869eb159583e4bc3613b9668c098d06ce",
+    "indexSHA256": "dc9f8aa110bdeeab90743c3db1f9f9ff3d9c63838e72517505006e78e0721196",
+    "routeLinks": [],
+    "extentNote": "Complete supplied source object retained. Focus and Fit all show full extents; camera framing does not clip the mesh. This Open3DModel reference is separate from the BodyParts3D shoulder and whole-body models."
+  },
+  {
+    "id": "upper-subclavian-artery",
+    "name": "Subclavian artery",
+    "sourceName": "Subclavian artery.r",
+    "sourceObject": "Subclavian artery.r",
+    "sourceNode": 422,
+    "sourceMesh": 392,
+    "group": "artery",
+    "kind": "artery",
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Selected same-reference vessel context; no blood flow is simulated.",
+    "sources": [
+      "open3d-upper-item",
+      "open3d-about",
+      "open3d-download"
+    ],
+    "synonyms": [],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.11.0",
+    "vertices": 481,
+    "triangles": 864,
+    "bounds": [
+      [
+        -0.07237723469734192,
+        1.4102694988250732,
+        -0.004089453257620335
+      ],
+      [
+        -0.013447355479001999,
+        1.423661231994629,
+        0.010507229715585709
+      ]
+    ],
+    "positionSHA256": "e50990031eb5272d8deba0138664ae416d46c9d9ed1c184502e492a59169c5f8",
+    "normalSHA256": "792dd2c5aaebd97a0574c0ef75794e277a10a71ca04ddcd4a265acd78f50e5c1",
+    "indexSHA256": "85eef87f9affb7f945b9b5f6a23ec7ee05af7d614ec789139cb7f6c530dd3bc0",
+    "routeLinks": [],
+    "extentNote": "Complete supplied source object retained. Focus and Fit all show full extents; camera framing does not clip the mesh. This Open3DModel reference is separate from the BodyParts3D shoulder and whole-body models."
+  },
+  {
+    "id": "upper-axillary-artery",
+    "name": "Axillary artery",
+    "sourceName": "Axillary artery.r",
+    "sourceObject": "Axillary artery.r",
+    "sourceNode": 1,
+    "sourceMesh": 1,
+    "group": "artery",
+    "kind": "artery",
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Selected same-reference vessel context; no blood flow is simulated.",
+    "sources": [
+      "open3d-upper-item",
+      "open3d-about",
+      "open3d-download"
+    ],
+    "synonyms": [],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.11.0",
+    "vertices": 817,
+    "triangles": 1460,
+    "bounds": [
+      [
+        -0.15835781395435333,
+        1.322079062461853,
+        -0.02195611223578453
+      ],
+      [
+        -0.06990882009267807,
+        1.4193248748779297,
+        0.0020244214683771133
+      ]
+    ],
+    "positionSHA256": "2f346255d4a88b00041531c11cdccadbecb5d8b513609f9302266511a386e20a",
+    "normalSHA256": "b545f86955dfcb541b0c309f163f195781a6687ed829cb7eb304009236042770",
+    "indexSHA256": "42f8d561c5e1e37186243e958590ebf5262cad37f079cf81a69959651d22134c",
+    "routeLinks": [],
+    "extentNote": "Complete supplied source object retained. Focus and Fit all show full extents; camera framing does not clip the mesh. This Open3DModel reference is separate from the BodyParts3D shoulder and whole-body models."
+  },
+  {
+    "id": "upper-brachial-artery",
+    "name": "Brachial artery",
+    "sourceName": "Brachial artery.r",
+    "sourceObject": "Brachial artery.r",
+    "sourceNode": 2,
+    "sourceMesh": 2,
+    "group": "artery",
+    "kind": "artery",
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Selected same-reference vessel context; no blood flow is simulated.",
+    "sources": [
+      "open3d-upper-item",
+      "open3d-about",
+      "open3d-download"
+    ],
+    "synonyms": [],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.11.0",
+    "vertices": 973,
+    "triangles": 1748,
+    "bounds": [
+      [
+        -0.22461171448230743,
+        1.0875663757324219,
+        -0.028808891773223877
+      ],
+      [
+        -0.15452887117862701,
+        1.3237175941467285,
+        -0.013789081014692783
+      ]
+    ],
+    "positionSHA256": "b1c552d1f6df589abb96e755344fa177bfd82dcd570b6522d111b1f1abdc7c75",
+    "normalSHA256": "67e6cde8126b83a96cd2acfb882d3102c83ef76434ea363b088391a60d90c335",
+    "indexSHA256": "23cf7661fab2aaaabfce6565c9ed8f08107b320eb797b82c66de04e909c6eb15",
+    "routeLinks": [],
+    "extentNote": "Complete supplied source object retained. Focus and Fit all show full extents; camera framing does not clip the mesh. This Open3DModel reference is separate from the BodyParts3D shoulder and whole-body models."
+  },
+  {
+    "id": "upper-axillary-vein",
+    "name": "Axillary vein",
+    "sourceName": "Axillary vein.r",
+    "sourceObject": "Axillary vein.r",
+    "sourceNode": 68,
+    "sourceMesh": 61,
+    "group": "vein",
+    "kind": "vein",
+    "side": "right",
+    "reference": "open3d-upper-limb",
+    "summary": "Selected same-reference vessel context; no blood flow is simulated.",
+    "sources": [
+      "open3d-upper-item",
+      "open3d-about",
+      "open3d-download"
+    ],
+    "synonyms": [],
+    "representation": "remodelled anatomical teaching reconstruction",
+    "license": "CC BY-SA 4.0",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.11.0",
+    "vertices": 1118,
+    "triangles": 2016,
+    "bounds": [
+      [
+        -0.173463836312294,
+        1.2764397859573364,
+        -0.02423318848013878
+      ],
+      [
+        -0.07018878310918808,
+        1.4101911783218384,
+        0.012121260166168213
+      ]
+    ],
+    "positionSHA256": "ec3b750ab08ef53db3d570a32a594ca9651f0c2ecb441fa26459fba9778035f2",
+    "normalSHA256": "63b55323a8803565d2df9a2ebdb5312996783ba01cbfeaf22a968937d7439698",
+    "indexSHA256": "af3c8324921eab803aa0a0cf954e96d11608136f7a9b588d8431b03733cd5ede",
+    "routeLinks": [],
+    "extentNote": "Complete supplied source object retained. Focus and Fit all show full extents; camera framing does not clip the mesh. This Open3DModel reference is separate from the BodyParts3D shoulder and whole-body models."
+  }
+]

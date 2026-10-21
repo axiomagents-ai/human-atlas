@@ -8,7 +8,7 @@ audience, or claim medical approval. Explain material choices and uncertainty.
 ## Resume from durable source
 
 This repository is the authoritative checkpoint. The Site is
-`appgprj_6ad6f22ed1848191a7fa4d669f5bd1d1`, currently at research edition 0.10.0.
+`appgprj_6ad6f22ed1848191a7fa4d669f5bd1d1`, currently at research edition 0.11.0.
 Use Sites `get_site` and a fresh write credential, then the supported Sites
 source helper before editing. Never rely on scratch paths from a prior run.
 Read README, CHANGELOG, the phase documents, `dist/data/phase-status.json` and
@@ -26,6 +26,38 @@ Before editing, confirm the current source head and clean working tree. If
 another session owns uncommitted changes, do not overwrite them: leave that run
 undisturbed and report deferred work. Never force-push to resolve concurrent
 changes. Re-read newer checkpoints and reconcile through the supported helper.
+
+## Current upper-limb nerve checkpoint (0.11.0)
+
+Read `docs/phase-4-upper-nerves.md`. The new `upper.html` is a separate
+original-right Open3DModel reference with 47 selections: 13 plexus objects,
+18 nerve/root/branch/continuation objects, five bones, seven muscle/head
+objects and four vessels. It is not registered onto BodyParts3D or any other
+reference. All 90844 decoded positions/normals and 161312 triangles are
+preserved. Runtime GLB is 4155796 bytes with no Draco dependency.
+
+Original source ZIP/GLB hashes and exact 47 compressed packet/node/mesh
+identities are retained. Editable OBJ round-trips exactly; geometry derivatives
+are CC BY-SA 4.0. No source images, texture maps or GPL viewer code are shipped.
+The source item still says to be reviewed. Source contributors are not Human
+Atlas reviewers. No independent medical/device acceptance has occurred.
+
+Grouped divisions, combined axillary/branch geometry and median roots remain
+explicit. Source Musculocutaneus display spelling is corrected. Plexus close-up
+hides the clavicle, restorable through selection or Restore. Five-major-nerve,
+neurovascular and deep-arm views, 58 usual-anatomy links, full extents, focus/
+isolation, search, local bookmarks and canonical URLs are implemented.
+
+All 11 earlier published 3D asset byte hashes remain unchanged. Source/OBJ
+comparison, 24576 routes, 3008 actual mesh visibility cases, 94 triangle/hidden
+picking cases and 16 framing cases pass. Offline source projections are not
+browser/device or scientific acceptance. Keep G17 and all earlier gates open.
+
+The next runnable source audit is selected shoulder-joint cartilage, capsule
+and ligament bodies from this same pinned upper-limb source. Separate whole
+tissue bodies from named overlays, withhold ambiguous selections and preserve
+the reference identity. Earlier knee interpretation and all expert/device gates
+remain open; no phase is accepted. Do not repeat completed nerve-source research.
 
 ## Current shoulder/arm checkpoint (0.10.0)
 
@@ -50,10 +82,9 @@ Original-archive comparisons, 115456 routes, 10240 actual mesh visibility cases,
 Offline source projections do not provide browser/device or expert acceptance.
 Keep G15/G16 and all earlier gates open; all acceptedPhases remain empty.
 
-The next runnable Phase 4 task is an audit for a lawful source-backed upper-limb
-nerve study. BodyParts3D has no limb nerve geometry; do not repeat that audit
-without new evidence. A different reference must remain separately identified,
-without fabricated nerves, branches or registration. Preserve all earlier modules.
+The selected upper-limb nerve milestone is implemented in 0.11.0 above, using
+a separate Open3DModel reference. BodyParts3D remains without limb nerve geometry;
+do not repeat that audit or register the separate nerves onto it.
 
 ## Retained bone-to-tissue checkpoint (0.8.0)
 

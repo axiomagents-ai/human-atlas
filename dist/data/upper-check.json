@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "release": "0.11.0",
+  "entries": 47,
+  "neuralEntries": 31,
+  "plexusObjects": 13,
+  "nerveRootBranchContinuationObjects": 18,
+  "priorAssetsPreserved": 11,
+  "relationshipLinks": 58,
+  "routeCases": 24576,
+  "actualMeshVisibilityCases": 3008,
+  "actualTrianglePickingCases": 94,
+  "frameCases": 16,
+  "verticesCompared": 90844,
+  "normalsCompared": 90844,
+  "trianglesCompared": 161312,
+  "assetBytes": 4155796,
+  "assetSHA256": "316cc8ce9d0ebd8c29994432a5b3d28cfb9b0836ec7f2f224e098b0e9f617982",
+  "medicalApproval": false,
+  "browserTested": false,
+  "limitations": [
+    "Source/data and real Three.js CPU checks only. No DOM, browser, canvas, WebGL or Mac/iPad acceptance."
+  ]
+}
