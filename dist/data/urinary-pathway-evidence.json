@@ -1,0 +1,82 @@
+{
+  "version": "0.13.0",
+  "reviewStatus": "draft",
+  "expertReviewer": null,
+  "expertReviewedAt": null,
+  "medicalApproval": false,
+  "browserTested": false,
+  "figures": [
+    {
+      "id": "tissue",
+      "source": "siegerist-2017",
+      "file": "assets/urinary/siegerist-2017-figure1.jpg",
+      "width": 1182,
+      "height": 2300,
+      "credit": "Siegerist et al., Scientific Reports 7:11473 (2017), \u00a9 the authors, CC BY 4.0. Complete original figure unchanged.",
+      "specimen": "Anonymized fixed, paraffin-embedded human kidney biopsies; control tissue is excess partial-nephrectomy tissue. Separate from organ model and schematic.",
+      "limitation": "MCD panels are separate disease specimens. Controls are excess partial-nephrectomy tissue, not a universal healthy template or a registered continuation of HRA. No diagnostic interpretation or added calibration.",
+      "representation": "fixed human research tissue; published image, not a live cell recording",
+      "short": "Tissue & nephrin",
+      "title": "Tissue context and nephrin staining",
+      "alt": "Complete original Figure 1. MCD panels on the left and controls on the right, PAS and nephrin-confocal images, with all labels, insets and scale bars retained.",
+      "caption": "Figure 1. PAS: a,b MCD and c,d control; nephrin-confocal: e,f MCD and g,h control. White nephrin and blue DAPI are stains, not natural tissue colour.",
+      "scaleNote": "Original bars: panel c 100 \u00b5m, d/g 40 \u00b5m and h 10 \u00b5m. No further image calibration is applied."
+    },
+    {
+      "id": "sim",
+      "source": "siegerist-2017",
+      "file": "assets/urinary/siegerist-2017-figure2.jpg",
+      "width": 1650,
+      "height": 2321,
+      "credit": "Siegerist et al., Scientific Reports 7:11473 (2017), \u00a9 the authors, CC BY 4.0. Complete original figure unchanged.",
+      "specimen": "Anonymized fixed, paraffin-embedded human kidney biopsies; control tissue is excess partial-nephrectomy tissue. Separate from organ model and schematic.",
+      "limitation": "MCD panels are separate disease specimens. Controls are excess partial-nephrectomy tissue, not a universal healthy template or a registered continuation of HRA. No diagnostic interpretation or added calibration.",
+      "representation": "fixed human research tissue; published image, not a live cell recording",
+      "short": "Widefield & SIM",
+      "title": "A closer look at the nephrin pattern",
+      "alt": "Complete original Figure 2. Widefield, SIM and depth-coloured 3D-SIM reconstructions compare MCD on the left with controls on the right, preserving all panels and bars.",
+      "caption": "Figure 2. Widefield a,c; SIM b,d; 3D-SIM e,f. Depth colour encodes 0\u20134.5 \u00b5m z-position, not protein type or natural cell colour.",
+      "scaleNote": "Original caption states all scale bars are 10 \u00b5m. Enlarging adds no source detail."
+    }
+  ],
+  "assets": [
+    {
+      "file": "assets/urinary/siegerist-2017-figure1.jpg",
+      "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41598-017-11553-x/MediaObjects/41598_2017_11553_Fig1_HTML.jpg",
+      "sha256": "e15d306cca9ab621aba323a50176ee8cca924df80721ab561fda04225eb34c5d",
+      "bytes": 755360,
+      "width": 1182,
+      "height": 2300,
+      "license": "CC BY 4.0",
+      "source": "siegerist-2017"
+    },
+    {
+      "file": "assets/urinary/siegerist-2017-figure2.jpg",
+      "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41598-017-11553-x/MediaObjects/41598_2017_11553_Fig2_HTML.jpg",
+      "sha256": "acdea4e97ebad4f74a05eeba425401b740c127b38e67f98e30215370f2ee6db4",
+      "bytes": 780297,
+      "width": 1650,
+      "height": 2321,
+      "license": "CC BY 4.0",
+      "source": "siegerist-2017"
+    },
+    {
+      "file": "assets/urinary/nephron.svg",
+      "sha256": "b41a3e6c3a9039bb67e8326d510dae5f236cca47cd06a2d78ed84a54cb2f7785",
+      "bytes": 5962,
+      "license": "CC BY 4.0",
+      "representation": "original teaching schematic; not measured geometry"
+    },
+    {
+      "file": "assets/urinary/filtration.svg",
+      "sha256": "e96223c1c814250057627721a33460b9f4fb60e7072466096477405b5cc4cb77",
+      "bytes": 5461,
+      "license": "CC BY 4.0",
+      "representation": "original teaching schematic; not measured geometry"
+    }
+  ],
+  "transitionRule": "HRA organ reconstructions, original teaching schematics and published human microscopy are separate representations/specimens. There is no registered continuous zoom or measured tissue section through an HRA organ.",
+  "schematicLimits": "One simplified long-loop nephron and one local filtration-interface section. Collecting ducts receive multiple nephrons. Widths, branching, cell shapes, colours and arrows are explanatory; no measured geometry, pore size, molecular completeness, flow, GFR or time scale is supplied.",
+  "researchNote": "Conti et al. (2026) provides separate human/mouse subpodocyte-space imaging context. The restricted-licence figure is not embedded; the small specimen set does not establish universal anatomy or validate this atlas.",
+  "licenseNote": "The two full original 2017 figures are CC BY 4.0, with no separate third-party credit. Current OpenStax references are factual links only; no textbook art, tables or prose are copied."
+}

@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "release": "0.13.0",
+  "guidedTours": 4,
+  "guidedSteps": 19,
+  "draftQuestions": 12,
+  "knownStudyLinks": 785,
+  "routeCases": 456,
+  "answerCases": 48,
+  "correctionContexts": 754,
+  "versionChangeClearsOldProgress": true,
+  "submittedReports": 0,
+  "medicalApproval": false,
+  "browserTested": false,
+  "limitations": [
+    "Route/data/grading/export-schema checks only. No DOM, browser download/clipboard/storage, accessibility, learner or independent educational/scientific acceptance."
+  ]
+}

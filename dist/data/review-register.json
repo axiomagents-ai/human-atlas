@@ -1,5 +1,5 @@
 {
-  "release": "0.12.0",
+  "release": "0.13.0",
   "state": "private-research-prototype",
   "medical_approval": false,
   "reviewer_appointments": [],
@@ -152,6 +152,46 @@
       "reviewer": null,
       "state": "open",
       "evidence_needed": "Inspect all 25 selected source objects and the nine withheld transparent named-part annotations. Verify continuous capsules/coracoclavicular parent, glenoid labrum versus articular cartilage, costal-cartilage context, AC/SC discs, midline manubrium and the supplied interclavicular portion. Inspect original surface seams and contact detail in final WebGL views without inferring tissue thickness or capsule watertightness. Test joint switching, restored/copyable visibility, same-source bone links, full extents, keyboard/touch and Mac/iPad performance. Source comparisons and offline projections are not independent scientific or browser/device acceptance."
+    },
+    {
+      "id": "G19",
+      "name": "Urinary source roles, bladder-label conflict and separate reference assemblies",
+      "owner_role": "Urinary anatomist and medical illustrator, with engineering/device QA",
+      "reviewer": null,
+      "state": "open",
+      "evidence_needed": "Review all 166 retained objects and the two reference assemblies: source dome/base both labelled fundus, hilum/orifice region roles, cortex/column/pyramid/papilla interpretation, source file-organisation discrepancy, side/instance counts and full extents. Inspect actual source contact surfaces, reveal presets, unique-role switching, keyboard/touch, GPU memory disposal and Mac/iPad performance. Source comparison and offline projections do not provide approval."
+    },
+    {
+      "id": "G20",
+      "name": "Nephron/filtration schematics and human kidney-image interpretation",
+      "owner_role": "Renal histologist / cell biologist and medical illustrator",
+      "reviewer": null,
+      "state": "open",
+      "evidence_needed": "Review all 16 schematic targets and the two original human figures. Verify collecting duct as shared downstream system; blood/filtrate and reabsorption/secretion directions; endothelium/GBM/podocyte interface; exaggerated shapes/thickness; MCD/control panels, staining/depth colours, preparation and scale bars. Confirm separate specimens and link-only 2026 research context. Inspect final browser/image/keyboard/touch layout."
+    },
+    {
+      "id": "G21",
+      "name": "Human 20S proteasome construct, chain identity and molecular presentation",
+      "owner_role": "Structural biologist, with Mol*/device QA",
+      "reviewer": null,
+      "state": "open",
+      "evidence_needed": "Review 5LE5 HeLa source, 20S versus 26S/regulatory/substrate distinction, exact 28 chain/entity labels including author a/b, modified cysteines/additives, 233 unmodelled residues and overall resolution limits. Verify actual Mol* chain focus, default representations/alternate locations, loading/disposal, accessibility and target-device performance."
+    },
+    {
+      "id": "G22",
+      "name": "D37-specific attachment lesson and experimental glycan interpretation",
+      "owner_role": "Virologist / ocular microbiologist and structural biologist",
+      "reviewer": null,
+      "state": "open",
+      "evidence_needed": "Review PDB 3N0I recombinant knob/head construct, E. coli expression tag, trimer plus glycan, 30 unmodelled residues and absent capsid/DNA/receptor/membrane. Confirm GD1a glycoprotein-carried motif interpretation, type/cell-specific tropism/entry limits and dated ICTV family context. Verify final Mol* glycan/protein focusing and separate infection-topic presentation; no full entry/replication claim."
+    },
+    {
+      "id": "G23",
+      "name": "Learning, local corrections and release-operations acceptance",
+      "owner_role": "Scientific/educational reviewers and engineering/accessibility QA",
+      "reviewer": null,
+      "state": "open",
+      "evidence_needed": "Review four tours/19 steps and all 12 draft question answers/explanations against approved packets before formal learning release. Test real browser storage/version resets, keyboard/screen readers, new-tab returns, local report context, JSON download/clipboard and explicit not-submitted states. Exercise actual source backup/hosted rollback and operational correction ownership separately. Integrity/route/schema tests alone do not meet these gates."
     }
   ],
   "asset_gaps": [
@@ -262,18 +302,53 @@
       "description": "The shoulder/girdle packet contains 25 source selections, not complete joint coverage. Nine transparent named-part overlays are withheld; continuous capsules and coracoclavicular parent remain intact. Articular cartilage, labrum, discs and costal cartilage are separately labelled but microscopic layers, measured thickness, cuff tendons/bursae and mechanics are not resolved. Source web-export precision, surface contacts/seams and the partial interclavicular representation require independent review.",
       "owner_role": "Joint anatomist and source curator",
       "state": "open"
+    },
+    {
+      "id": "A17",
+      "severity": "major",
+      "description": "Urinary coverage is partial: no urethra, renal vessels, microscopic organ geometry or measured wall thickness. Both bladder dome/base surfaces share a fundus label/ontology; male papilla packaging contradicts the metadata change note. Source-qualified roles and separate reference frames are retained, with independent interpretation open.",
+      "owner_role": "Urinary anatomist and source curator",
+      "state": "open"
+    },
+    {
+      "id": "A18",
+      "severity": "major",
+      "description": "Nephron and filtration-interface drawings are original schematics, not measured cell reconstructions. Two unchanged human figures compare separate MCD/control specimens; no registration, diagnostic interpretation or added image calibration. Independent histology and final-device review remain open.",
+      "owner_role": "Renal histologist and medical illustrator",
+      "state": "open"
+    },
+    {
+      "id": "A19",
+      "severity": "major",
+      "description": "Human 20S core 5LE5 is a HeLa experimental preparation with missing residues, modifications and additives; no 19S regulator, substrate trajectory or registered kidney/cell context. Broader cellular/organelle/DNA coverage and structural-biology/browser acceptance remain open.",
+      "owner_role": "Structural biologist",
+      "state": "open"
+    },
+    {
+      "id": "A20",
+      "severity": "major",
+      "description": "D37 example covers one recombinant knob/glycan attachment complex, not a full virion, host receptor/membrane, entry or replication mechanism. Type/cell-specific interpretation and final virology/browser acceptance remain open.",
+      "owner_role": "Virologist and structural biologist",
+      "state": "open"
+    },
+    {
+      "id": "A21",
+      "severity": "major",
+      "description": "Study questions remain unapproved drafts. Local progress and correction exports have no account backup, ticket submission, appointed reviewer or staffed correction process. Actual browser/accessibility/learner and hosted rollback/backup acceptance remain open.",
+      "owner_role": "Educational reviewer and engineering",
+      "state": "open"
     }
   ],
   "next_actions": [
     "Work through docs/continuation.md and data/phase-status.json in order; distinguish runnable engineering from externally blocked acceptance.",
-    "Next runnable bounded Phase 5 source audit: one human kidney/urinary-organ overview. Verify exact lawful source geometry, labels, laterality and context; do not invent nephrons, microscopy registration or complete system coverage. Preserve all earlier modules and open review gates.",
+    "Next runnable bounded Phase 5 source audit: an exact source-labelled heart and supplied compartments/vessels. Verify licensed primary geometry, reference frames, version, side/sex coverage and labels before implementation. Preserve all earlier modules and open gates.",
     "Complete independent geometry and content review, including the three reference datasets and the eye pathway.",
     "Secure complete lawful female skeleton assets and resolve HRA lumbar numbering.",
     "Use supported browser QA when available, then test the actual Mac and iPad."
   ],
   "verification": {
-    "automated": "Data, assets, GLB and mmCIF integrity; claims/source references; route normalization and selection mappings. Coverage snapshots, 100 whole-body entry/reference route combinations, actual GLB availability, no model selection for absent geometry, cross-scene ID rejection and ten same-side reference correspondences. The 0.4.0 independent source checker compared all 283091 retained vertices and 511968 ordered triangles to original OBJ payloads. Main checks also cover 201 exact metadata/membership records, actual GLB payloads/bounds, ownership, missing/duplicate audit, individual/scoped routes and stable overview links. In 0.4.1, all 8662 knee positions/normals and 16900 triangles match the retained original GLB; 128 selection/subset URL combinations, group hide/reveal, all-hidden and cross-scene rejection pass. Actual vendored Three.js CPU tests pass 128 mesh visibility cases and 16 source-triangle/hidden picking cases, including reset/isolation. No browser, canvas or WebGL was used. The 0.5.0 right-thigh packet preserves 38621 vertices and 61986 triangles. All five bone payloads match the existing male skeleton. Regional CPU checks cover 320 route cases, 304 actual mesh visibility cases and 38 actual triangle/hidden-picking cases; source taxonomy and unique IDs are checked. In 0.6.0, all 80468 regional vertices and 144750 triangles match the pinned original IS-A archive. All 19 earlier muscle/head/bone payloads remain identical; 2048 routes, 1984 actual mesh visibility checks and 62 actual triangle/hidden picking checks pass. Framing is checked against muscle-only bounds and full-source bounds; no browser/WebGL acceptance is inferred. In 0.7.0, all 112130 source web positions/normals and 199278 ordered triangles match the pinned original Open3DModel compressed packets. Editable untextured OBJ round-trips exactly. Checks pass 9984 routes, 9728 actual mesh visibility cases, 76 actual triangle/hidden picking cases and regional/full framing. These CPU checks do not provide browser or medical acceptance. In 0.8.0, 1536 canonical bone-pathway stage/part/level/origin routes, six existing femur return targets, 15 source-linked draft targets and SVG XML documents, and both original-image hashes/dimensions pass. New JavaScript syntax and local routes pass. No browser execution is inferred. In 0.9.0, every one of 36809 source vertices and 55174 ordered triangles is compared to the pinned original archive. Five bone payloads match the detailed skeleton. Checks cover 11264 routes, 1344 actual mesh visibility cases, 42 actual triangle/hidden-picking cases, 16 framing cases, 11 named muscle families and exact source classes. No browser execution or medical approval is inferred. In 0.10.0, all 72112 positions and 124890 triangles across 41 original source packets match the pinned archive. Both posterior-circumflex packets are independently compared, and all 21 earlier payloads/identities remain unchanged. Checks pass 115456 state routes, 10240 actual mesh visibility cases, 82 original-packet visible/hidden ray-picking cases, 22 framing cases, exact arterial segment/trunk classes and five bone-payload matches. No browser or expert approval is inferred. In 0.11.0, all 90844 upper-limb positions/normals and 161312 triangles match the decoded pinned source; 47 compressed packet/node/mesh identities and editable OBJ round-trip pass. All 11 earlier published 3D asset hashes are unchanged. New checks cover 24576 canonical routes, 3008 actual mesh visibility cases, 94 triangle/hidden-picking cases, 16 framing cases and 58 usual-anatomy link targets. No browser/WebGL, device or expert acceptance is inferred. In 0.12.0, all 27358 selected joint positions/normals and 50718 ordered triangles match the pinned source; 25 packet/node/mesh identities and the editable OBJ round-trip pass. Nine exact material-6/BLEND annotation overlays are withheld. Checks cover 33320 canonical routes, 20 restored-visibility states, 25 automatic joint-selection cases, 6400 actual mesh-visibility cases, 50 triangle/hidden-picking cases, 40 framing cases and same-source bone routes. All 12 earlier 3D asset hashes are unchanged; three bone payloads match the upper-limb reference exactly. No browser/WebGL, device or expert acceptance is inferred.",
-    "visual": "CPU render inspection of the two SVG schematics; original research figures visually inspected. This is not a browser render test. CPU mesh projections of the lower body, right femur and foot inspected; marker positions checked against source vertices. In 0.4.0, CPU projections of the male skeleton, 24 vertebrae, left hand and right foot were inspected. No browser or expert approval is inferred. In 0.4.1, CPU projections of full supplied knee geometry, knee close-up and bones-hidden tissues/patches were inspected. Sparse source detail and missing ligament bodies remain explicit; no medical/rendered-browser acceptance is inferred. In 0.5.0, four CPU projections of the selected right thigh, deep anterior, medial/proximal and posterior source groups were inspected. These do not replace browser rendering or scientific review. In 0.6.0, CPU projections of arterial/venous source objects, muscle context and the full great-saphenous source extent were inspected as internal geometry evidence; browser and expert acceptance remain open. In 0.7.0, CPU projections of nerves, same-source skeletal/vessel context, selected knee ligament bodies and cartilage/meniscal objects were inspected as source-geometry projections. Browser and expert review remain open. In 0.8.0, all three original bone schematic SVG rasters and both complete human research figures were inspected offline. This does not provide final browser-layout, device or independent scientific acceptance. In 0.9.0, four offline source projections were inspected: muscle overview, posterior cuff, deep anterior arm and deep posterior arm. These are not browser/WebGL or expert acceptance. In 0.10.0, offline muscle/deep and arterial/venous/full-extent source projections were inspected. These do not provide final browser/WebGL, Mac/iPad or independent scientific acceptance. In 0.11.0, four offline source projections were inspected for plexus/clavicle visibility, five major routes, deep-arm context and all selected neural objects from behind. This is source-geometry inspection, not browser/WebGL or expert acceptance. In 0.12.0, six offline source projections were inspected: glenohumeral overview/socket, acromioclavicular overview/disc and sternoclavicular overview/disc. Sparse web-export contact detail remains a source limit. These do not provide browser/WebGL, Mac/iPad or independent scientific acceptance.",
+    "automated": "Data, assets, GLB and mmCIF integrity; claims/source references; route normalization and selection mappings. Coverage snapshots, 100 whole-body entry/reference route combinations, actual GLB availability, no model selection for absent geometry, cross-scene ID rejection and ten same-side reference correspondences. The 0.4.0 independent source checker compared all 283091 retained vertices and 511968 ordered triangles to original OBJ payloads. Main checks also cover 201 exact metadata/membership records, actual GLB payloads/bounds, ownership, missing/duplicate audit, individual/scoped routes and stable overview links. In 0.4.1, all 8662 knee positions/normals and 16900 triangles match the retained original GLB; 128 selection/subset URL combinations, group hide/reveal, all-hidden and cross-scene rejection pass. Actual vendored Three.js CPU tests pass 128 mesh visibility cases and 16 source-triangle/hidden picking cases, including reset/isolation. No browser, canvas or WebGL was used. The 0.5.0 right-thigh packet preserves 38621 vertices and 61986 triangles. All five bone payloads match the existing male skeleton. Regional CPU checks cover 320 route cases, 304 actual mesh visibility cases and 38 actual triangle/hidden-picking cases; source taxonomy and unique IDs are checked. In 0.6.0, all 80468 regional vertices and 144750 triangles match the pinned original IS-A archive. All 19 earlier muscle/head/bone payloads remain identical; 2048 routes, 1984 actual mesh visibility checks and 62 actual triangle/hidden picking checks pass. Framing is checked against muscle-only bounds and full-source bounds; no browser/WebGL acceptance is inferred. In 0.7.0, all 112130 source web positions/normals and 199278 ordered triangles match the pinned original Open3DModel compressed packets. Editable untextured OBJ round-trips exactly. Checks pass 9984 routes, 9728 actual mesh visibility cases, 76 actual triangle/hidden picking cases and regional/full framing. These CPU checks do not provide browser or medical acceptance. In 0.8.0, 1536 canonical bone-pathway stage/part/level/origin routes, six existing femur return targets, 15 source-linked draft targets and SVG XML documents, and both original-image hashes/dimensions pass. New JavaScript syntax and local routes pass. No browser execution is inferred. In 0.9.0, every one of 36809 source vertices and 55174 ordered triangles is compared to the pinned original archive. Five bone payloads match the detailed skeleton. Checks cover 11264 routes, 1344 actual mesh visibility cases, 42 actual triangle/hidden-picking cases, 16 framing cases, 11 named muscle families and exact source classes. No browser execution or medical approval is inferred. In 0.10.0, all 72112 positions and 124890 triangles across 41 original source packets match the pinned archive. Both posterior-circumflex packets are independently compared, and all 21 earlier payloads/identities remain unchanged. Checks pass 115456 state routes, 10240 actual mesh visibility cases, 82 original-packet visible/hidden ray-picking cases, 22 framing cases, exact arterial segment/trunk classes and five bone-payload matches. No browser or expert approval is inferred. In 0.11.0, all 90844 upper-limb positions/normals and 161312 triangles match the decoded pinned source; 47 compressed packet/node/mesh identities and editable OBJ round-trip pass. All 11 earlier published 3D asset hashes are unchanged. New checks cover 24576 canonical routes, 3008 actual mesh visibility cases, 94 triangle/hidden-picking cases, 16 framing cases and 58 usual-anatomy link targets. No browser/WebGL, device or expert acceptance is inferred. In 0.12.0, all 27358 selected joint positions/normals and 50718 ordered triangles match the pinned source; 25 packet/node/mesh identities and the editable OBJ round-trip pass. Nine exact material-6/BLEND annotation overlays are withheld. Checks cover 33320 canonical routes, 20 restored-visibility states, 25 automatic joint-selection cases, 6400 actual mesh-visibility cases, 50 triangle/hidden-picking cases, 40 framing cases and same-source bone routes. All 12 earlier 3D asset hashes are unchanged; three bone payloads match the upper-limb reference exactly. No browser/WebGL, device or expert acceptance is inferred. In 0.13.0, all 253121 HRA urinary positions/normals and 495377 ordered triangles match ten retained originals, including interleaved accessors. Checks pass 172096 routes, 32 restored-visibility states, 166 reference switches, 864 pathway routes, 42496 actual mesh-visibility cases, 332 triangle/hidden picks and 64 framing cases. All 13 earlier 3D asset hashes remain unchanged. Two unchanged microscopy figures and two original SVG documents are checked. Original 5LE5/3N0I mmCIF parsing verifies 57152 coordinate rows, identity assemblies, 32 exact chain/glycan targets, 233/30 unmodelled protein residues and source constructs. Molecular checks pass 420 routes, 32 known focus commands and 42 invalid/cross-entry command rejections. Learning/review checks pass 785 known study links, 456 routes, 48 answer-option evaluations and 754 unsubmitted correction contexts; old-version progress is cleared. A whole-release byte inventory is checked. These do not provide medical, educational, Mol*/WebGL, browser, learner, accessibility or device acceptance.",
+    "visual": "CPU render inspection of the two SVG schematics; original research figures visually inspected. This is not a browser render test. CPU mesh projections of the lower body, right femur and foot inspected; marker positions checked against source vertices. In 0.4.0, CPU projections of the male skeleton, 24 vertebrae, left hand and right foot were inspected. No browser or expert approval is inferred. In 0.4.1, CPU projections of full supplied knee geometry, knee close-up and bones-hidden tissues/patches were inspected. Sparse source detail and missing ligament bodies remain explicit; no medical/rendered-browser acceptance is inferred. In 0.5.0, four CPU projections of the selected right thigh, deep anterior, medial/proximal and posterior source groups were inspected. These do not replace browser rendering or scientific review. In 0.6.0, CPU projections of arterial/venous source objects, muscle context and the full great-saphenous source extent were inspected as internal geometry evidence; browser and expert acceptance remain open. In 0.7.0, CPU projections of nerves, same-source skeletal/vessel context, selected knee ligament bodies and cartilage/meniscal objects were inspected as source-geometry projections. Browser and expert review remain open. In 0.8.0, all three original bone schematic SVG rasters and both complete human research figures were inspected offline. This does not provide final browser-layout, device or independent scientific acceptance. In 0.9.0, four offline source projections were inspected: muscle overview, posterior cuff, deep anterior arm and deep posterior arm. These are not browser/WebGL or expert acceptance. In 0.10.0, offline muscle/deep and arterial/venous/full-extent source projections were inspected. These do not provide final browser/WebGL, Mac/iPad or independent scientific acceptance. In 0.11.0, four offline source projections were inspected for plexus/clavicle visibility, five major routes, deep-arm context and all selected neural objects from behind. This is source-geometry inspection, not browser/WebGL or expert acceptance. In 0.12.0, six offline source projections were inspected: glenohumeral overview/socket, acromioclavicular overview/disc and sternoclavicular overview/disc. Sparse web-export contact detail remains a source limit. These do not provide browser/WebGL, Mac/iPad or independent scientific acceptance. In 0.13.0, six offline urinary source projections (female/male surfaces, left kidney layers and collecting surfaces), both original schematic rasters and both complete human research figures were inspected. Diagram arrow size/placement and adjacent filtration-interface layers were corrected from the rasters. This is offline geometry/vector/image inspection, not browser/Mol*/WebGL or expert acceptance.",
     "browser": "Not performed: supported browser QA capability unavailable in this environment. No alternative browser-control path was used.",
     "scientific": "No independent expert sign-off."
   },
@@ -431,6 +506,70 @@
       "medical_approval": false,
       "browser_tested": false,
       "full_joint_requirement_complete": false
+    },
+    {
+      "release": "0.13.0",
+      "phase": 5,
+      "status": "partial_requirement_implemented_integrity_checked",
+      "record": "data/urinary-evidence.json",
+      "source_comparison": "data/urinary-source-check.json",
+      "checks": "data/urinary-check.json",
+      "entries": 166,
+      "female_entries": 87,
+      "male_entries": 79,
+      "prior_3d_assets_preserved": 13,
+      "vertices_compared": 253121,
+      "normals_compared": 253121,
+      "triangles_compared": 495377,
+      "medical_approval": false,
+      "browser_tested": false,
+      "full_system_requirement_complete": false
+    },
+    {
+      "release": "0.13.0",
+      "phase": 6,
+      "status": "partial_requirement_implemented_integrity_checked",
+      "records": [
+        "data/urinary-pathway-evidence.json",
+        "data/proteasome-evidence.json"
+      ],
+      "schematic_targets": 16,
+      "human_figures": 2,
+      "experimental_protein_chains": 28,
+      "medical_approval": false,
+      "browser_tested": false
+    },
+    {
+      "release": "0.13.0",
+      "phase": 7,
+      "status": "partial_requirement_implemented_integrity_checked",
+      "record": "data/adenovirus-evidence.json",
+      "scope": "D37-specific knob/glycan attachment only",
+      "experimental_targets": 4,
+      "medical_approval": false,
+      "browser_tested": false
+    },
+    {
+      "release": "0.13.0",
+      "phase": 8,
+      "status": "draft_learning_tools_implemented_integrity_checked",
+      "record": "data/learning-review-check.json",
+      "guided_tours": 4,
+      "guided_steps": 19,
+      "draft_questions": 12,
+      "medical_approval": false,
+      "browser_tested": false
+    },
+    {
+      "release": "0.13.0",
+      "phase": 9,
+      "status": "partial_operations_tools_implemented_integrity_checked",
+      "record": "data/release-integrity.json",
+      "local_correction_contexts": 754,
+      "submitted_reports": 0,
+      "hosted_rollback_rehearsed": false,
+      "medical_approval": false,
+      "browser_tested": false
     }
   ]
 }

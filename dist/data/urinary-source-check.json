@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "version": "0.13.0",
+  "entries": 166,
+  "originalFiles": 10,
+  "verticesCompared": 253121,
+  "normalsCompared": 253121,
+  "orderedTrianglesCompared": 495377,
+  "allInterleavedSourceAccessorsPreserved": true,
+  "earlier3DAssetsPreserved": 13,
+  "assets": {
+    "assets/female-urinary.glb": "d39e30995d5914effcafc3abfab3051518a49434c9b4f1213907b1dc59a9c694",
+    "assets/male-urinary.glb": "0a506d87127665bf06fe5229fa68424f91beaade4bb16acdbe9f7ef002832bf8"
+  },
+  "medicalApproval": false,
+  "browserTested": false
+}

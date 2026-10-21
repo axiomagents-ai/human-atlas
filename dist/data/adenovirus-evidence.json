@@ -1,0 +1,633 @@
+{
+  "entryId": "3N0I",
+  "download": "https://files.rcsb.org/download/3N0I.cif",
+  "bytes": 943473,
+  "sha256": "7c8298c57b85e993b5d008972f0d7168c07dbd69c5363d218b39050be34105c8",
+  "coordinateRows": 4991,
+  "polymerCoordinateRows": 4373,
+  "nonPolymerComponents": [
+    {
+      "id": "ZN",
+      "name": "ZINC ION"
+    },
+    {
+      "id": "HOH",
+      "name": "water"
+    }
+  ],
+  "atomRowsByComponent": {
+    "BGC": 12,
+    "GAL": 22,
+    "NGA": 14,
+    "SIA": 40,
+    "ZN": 3,
+    "HOH": 527
+  },
+  "altLocationCounts": {
+    ".": 4915,
+    "A": 38,
+    "B": 38
+  },
+  "proteinChains": [
+    {
+      "labelAsymId": "A",
+      "authAsymId": "A",
+      "entityId": "1",
+      "name": "Fiber",
+      "coordinateRows": 1457,
+      "modeledResidues": 184,
+      "depositedResidues": 194,
+      "unmodeledResidues": 10,
+      "unmodeledLabelSequenceRanges": [
+        [
+          1,
+          10
+        ]
+      ],
+      "unmodeledAuthorSequenceRanges": [
+        [
+          172,
+          181
+        ]
+      ]
+    },
+    {
+      "labelAsymId": "B",
+      "authAsymId": "B",
+      "entityId": "1",
+      "name": "Fiber",
+      "coordinateRows": 1452,
+      "modeledResidues": 185,
+      "depositedResidues": 194,
+      "unmodeledResidues": 9,
+      "unmodeledLabelSequenceRanges": [
+        [
+          1,
+          9
+        ]
+      ],
+      "unmodeledAuthorSequenceRanges": [
+        [
+          172,
+          180
+        ]
+      ]
+    },
+    {
+      "labelAsymId": "C",
+      "authAsymId": "C",
+      "entityId": "1",
+      "name": "Fiber",
+      "coordinateRows": 1464,
+      "modeledResidues": 183,
+      "depositedResidues": 194,
+      "unmodeledResidues": 11,
+      "unmodeledLabelSequenceRanges": [
+        [
+          1,
+          11
+        ]
+      ],
+      "unmodeledAuthorSequenceRanges": [
+        [
+          172,
+          182
+        ]
+      ]
+    }
+  ],
+  "depositedPolymerResidues": 582,
+  "modeledPolymerResidues": 552,
+  "unmodeledPolymerResidues": 30,
+  "branchList": [
+    {
+      "entity_id": "2",
+      "comp_id": "BGC",
+      "num": "1",
+      "hetero": "n"
+    },
+    {
+      "entity_id": "2",
+      "comp_id": "GAL",
+      "num": "2",
+      "hetero": "n"
+    },
+    {
+      "entity_id": "2",
+      "comp_id": "NGA",
+      "num": "3",
+      "hetero": "n"
+    },
+    {
+      "entity_id": "2",
+      "comp_id": "GAL",
+      "num": "4",
+      "hetero": "n"
+    },
+    {
+      "entity_id": "2",
+      "comp_id": "SIA",
+      "num": "5",
+      "hetero": "n"
+    },
+    {
+      "entity_id": "2",
+      "comp_id": "SIA",
+      "num": "6",
+      "hetero": "n"
+    }
+  ],
+  "branchLinks": [
+    {
+      "link_id": "1",
+      "entity_id": "2",
+      "entity_branch_list_num_1": "2",
+      "comp_id_1": "GAL",
+      "atom_id_1": "C1",
+      "leaving_atom_id_1": "O1",
+      "entity_branch_list_num_2": "1",
+      "comp_id_2": "BGC",
+      "atom_id_2": "O4",
+      "leaving_atom_id_2": "HO4",
+      "value_order": "sing",
+      "details": "?"
+    },
+    {
+      "link_id": "2",
+      "entity_id": "2",
+      "entity_branch_list_num_1": "3",
+      "comp_id_1": "NGA",
+      "atom_id_1": "C1",
+      "leaving_atom_id_1": "O1",
+      "entity_branch_list_num_2": "2",
+      "comp_id_2": "GAL",
+      "atom_id_2": "O4",
+      "leaving_atom_id_2": "HO4",
+      "value_order": "sing",
+      "details": "?"
+    },
+    {
+      "link_id": "3",
+      "entity_id": "2",
+      "entity_branch_list_num_1": "4",
+      "comp_id_1": "GAL",
+      "atom_id_1": "C1",
+      "leaving_atom_id_1": "O1",
+      "entity_branch_list_num_2": "3",
+      "comp_id_2": "NGA",
+      "atom_id_2": "O3",
+      "leaving_atom_id_2": "HO3",
+      "value_order": "sing",
+      "details": "?"
+    },
+    {
+      "link_id": "4",
+      "entity_id": "2",
+      "entity_branch_list_num_1": "5",
+      "comp_id_1": "SIA",
+      "atom_id_1": "C2",
+      "leaving_atom_id_1": "O2",
+      "entity_branch_list_num_2": "4",
+      "comp_id_2": "GAL",
+      "atom_id_2": "O3",
+      "leaving_atom_id_2": "HO3",
+      "value_order": "sing",
+      "details": "?"
+    },
+    {
+      "link_id": "5",
+      "entity_id": "2",
+      "entity_branch_list_num_1": "6",
+      "comp_id_1": "SIA",
+      "atom_id_1": "C2",
+      "leaving_atom_id_1": "O2",
+      "entity_branch_list_num_2": "2",
+      "comp_id_2": "GAL",
+      "atom_id_2": "O3",
+      "leaving_atom_id_2": "HO3",
+      "value_order": "sing",
+      "details": "?"
+    }
+  ],
+  "branchCoordinateResidues": [
+    {
+      "labelAsymId": "D",
+      "authSeqId": "1",
+      "compId": "BGC",
+      "coordinateRows": 12
+    },
+    {
+      "labelAsymId": "D",
+      "authSeqId": "2",
+      "compId": "GAL",
+      "coordinateRows": 11
+    },
+    {
+      "labelAsymId": "D",
+      "authSeqId": "3",
+      "compId": "NGA",
+      "coordinateRows": 14
+    },
+    {
+      "labelAsymId": "D",
+      "authSeqId": "4",
+      "compId": "GAL",
+      "coordinateRows": 11
+    },
+    {
+      "labelAsymId": "D",
+      "authSeqId": "5",
+      "compId": "SIA",
+      "coordinateRows": 20
+    },
+    {
+      "labelAsymId": "D",
+      "authSeqId": "6",
+      "compId": "SIA",
+      "coordinateRows": 20
+    }
+  ],
+  "referenceAlignment": [
+    {
+      "align_id": "1",
+      "ref_id": "1",
+      "pdbx_PDB_id_code": "3N0I",
+      "pdbx_strand_id": "A",
+      "seq_align_beg": "6",
+      "pdbx_seq_align_beg_ins_code": "?",
+      "seq_align_end": "194",
+      "pdbx_seq_align_end_ins_code": "?",
+      "pdbx_db_accession": "Q64823",
+      "db_align_beg": "177",
+      "pdbx_db_align_beg_ins_code": "?",
+      "db_align_end": "365",
+      "pdbx_db_align_end_ins_code": "?",
+      "pdbx_auth_seq_align_beg": "177",
+      "pdbx_auth_seq_align_end": "365"
+    },
+    {
+      "align_id": "2",
+      "ref_id": "1",
+      "pdbx_PDB_id_code": "3N0I",
+      "pdbx_strand_id": "B",
+      "seq_align_beg": "6",
+      "pdbx_seq_align_beg_ins_code": "?",
+      "seq_align_end": "194",
+      "pdbx_seq_align_end_ins_code": "?",
+      "pdbx_db_accession": "Q64823",
+      "db_align_beg": "177",
+      "pdbx_db_align_beg_ins_code": "?",
+      "db_align_end": "365",
+      "pdbx_db_align_end_ins_code": "?",
+      "pdbx_auth_seq_align_beg": "177",
+      "pdbx_auth_seq_align_end": "365"
+    },
+    {
+      "align_id": "3",
+      "ref_id": "1",
+      "pdbx_PDB_id_code": "3N0I",
+      "pdbx_strand_id": "C",
+      "seq_align_beg": "6",
+      "pdbx_seq_align_beg_ins_code": "?",
+      "seq_align_end": "194",
+      "pdbx_seq_align_end_ins_code": "?",
+      "pdbx_db_accession": "Q64823",
+      "db_align_beg": "177",
+      "pdbx_db_align_beg_ins_code": "?",
+      "db_align_end": "365",
+      "pdbx_db_align_end_ins_code": "?",
+      "pdbx_auth_seq_align_beg": "177",
+      "pdbx_auth_seq_align_end": "365"
+    }
+  ],
+  "sequenceDifferences": [
+    {
+      "align_id": "1",
+      "pdbx_pdb_id_code": "3N0I",
+      "mon_id": "GLY",
+      "pdbx_pdb_strand_id": "A",
+      "seq_num": "1",
+      "pdbx_pdb_ins_code": "?",
+      "pdbx_seq_db_name": "UNP",
+      "pdbx_seq_db_accession_code": "Q64823",
+      "db_mon_id": "?",
+      "pdbx_seq_db_seq_num": "?",
+      "details": "expression tag",
+      "pdbx_auth_seq_num": "172",
+      "pdbx_ordinal": "1"
+    },
+    {
+      "align_id": "1",
+      "pdbx_pdb_id_code": "3N0I",
+      "mon_id": "ALA",
+      "pdbx_pdb_strand_id": "A",
+      "seq_num": "2",
+      "pdbx_pdb_ins_code": "?",
+      "pdbx_seq_db_name": "UNP",
+      "pdbx_seq_db_accession_code": "Q64823",
+      "db_mon_id": "?",
+      "pdbx_seq_db_seq_num": "?",
+      "details": "expression tag",
+      "pdbx_auth_seq_num": "173",
+      "pdbx_ordinal": "2"
+    },
+    {
+      "align_id": "1",
+      "pdbx_pdb_id_code": "3N0I",
+      "mon_id": "MET",
+      "pdbx_pdb_strand_id": "A",
+      "seq_num": "3",
+      "pdbx_pdb_ins_code": "?",
+      "pdbx_seq_db_name": "UNP",
+      "pdbx_seq_db_accession_code": "Q64823",
+      "db_mon_id": "?",
+      "pdbx_seq_db_seq_num": "?",
+      "details": "expression tag",
+      "pdbx_auth_seq_num": "174",
+      "pdbx_ordinal": "3"
+    },
+    {
+      "align_id": "1",
+      "pdbx_pdb_id_code": "3N0I",
+      "mon_id": "GLY",
+      "pdbx_pdb_strand_id": "A",
+      "seq_num": "4",
+      "pdbx_pdb_ins_code": "?",
+      "pdbx_seq_db_name": "UNP",
+      "pdbx_seq_db_accession_code": "Q64823",
+      "db_mon_id": "?",
+      "pdbx_seq_db_seq_num": "?",
+      "details": "expression tag",
+      "pdbx_auth_seq_num": "175",
+      "pdbx_ordinal": "4"
+    },
+    {
+      "align_id": "1",
+      "pdbx_pdb_id_code": "3N0I",
+      "mon_id": "SER",
+      "pdbx_pdb_strand_id": "A",
+      "seq_num": "5",
+      "pdbx_pdb_ins_code": "?",
+      "pdbx_seq_db_name": "UNP",
+      "pdbx_seq_db_accession_code": "Q64823",
+      "db_mon_id": "?",
+      "pdbx_seq_db_seq_num": "?",
+      "details": "expression tag",
+      "pdbx_auth_seq_num": "176",
+      "pdbx_ordinal": "5"
+    },
+    {
+      "align_id": "2",
+      "pdbx_pdb_id_code": "3N0I",
+      "mon_id": "GLY",
+      "pdbx_pdb_strand_id": "B",
+      "seq_num": "1",
+      "pdbx_pdb_ins_code": "?",
+      "pdbx_seq_db_name": "UNP",
+      "pdbx_seq_db_accession_code": "Q64823",
+      "db_mon_id": "?",
+      "pdbx_seq_db_seq_num": "?",
+      "details": "expression tag",
+      "pdbx_auth_seq_num": "172",
+      "pdbx_ordinal": "6"
+    },
+    {
+      "align_id": "2",
+      "pdbx_pdb_id_code": "3N0I",
+      "mon_id": "ALA",
+      "pdbx_pdb_strand_id": "B",
+      "seq_num": "2",
+      "pdbx_pdb_ins_code": "?",
+      "pdbx_seq_db_name": "UNP",
+      "pdbx_seq_db_accession_code": "Q64823",
+      "db_mon_id": "?",
+      "pdbx_seq_db_seq_num": "?",
+      "details": "expression tag",
+      "pdbx_auth_seq_num": "173",
+      "pdbx_ordinal": "7"
+    },
+    {
+      "align_id": "2",
+      "pdbx_pdb_id_code": "3N0I",
+      "mon_id": "MET",
+      "pdbx_pdb_strand_id": "B",
+      "seq_num": "3",
+      "pdbx_pdb_ins_code": "?",
+      "pdbx_seq_db_name": "UNP",
+      "pdbx_seq_db_accession_code": "Q64823",
+      "db_mon_id": "?",
+      "pdbx_seq_db_seq_num": "?",
+      "details": "expression tag",
+      "pdbx_auth_seq_num": "174",
+      "pdbx_ordinal": "8"
+    },
+    {
+      "align_id": "2",
+      "pdbx_pdb_id_code": "3N0I",
+      "mon_id": "GLY",
+      "pdbx_pdb_strand_id": "B",
+      "seq_num": "4",
+      "pdbx_pdb_ins_code": "?",
+      "pdbx_seq_db_name": "UNP",
+      "pdbx_seq_db_accession_code": "Q64823",
+      "db_mon_id": "?",
+      "pdbx_seq_db_seq_num": "?",
+      "details": "expression tag",
+      "pdbx_auth_seq_num": "175",
+      "pdbx_ordinal": "9"
+    },
+    {
+      "align_id": "2",
+      "pdbx_pdb_id_code": "3N0I",
+      "mon_id": "SER",
+      "pdbx_pdb_strand_id": "B",
+      "seq_num": "5",
+      "pdbx_pdb_ins_code": "?",
+      "pdbx_seq_db_name": "UNP",
+      "pdbx_seq_db_accession_code": "Q64823",
+      "db_mon_id": "?",
+      "pdbx_seq_db_seq_num": "?",
+      "details": "expression tag",
+      "pdbx_auth_seq_num": "176",
+      "pdbx_ordinal": "10"
+    },
+    {
+      "align_id": "3",
+      "pdbx_pdb_id_code": "3N0I",
+      "mon_id": "GLY",
+      "pdbx_pdb_strand_id": "C",
+      "seq_num": "1",
+      "pdbx_pdb_ins_code": "?",
+      "pdbx_seq_db_name": "UNP",
+      "pdbx_seq_db_accession_code": "Q64823",
+      "db_mon_id": "?",
+      "pdbx_seq_db_seq_num": "?",
+      "details": "expression tag",
+      "pdbx_auth_seq_num": "172",
+      "pdbx_ordinal": "11"
+    },
+    {
+      "align_id": "3",
+      "pdbx_pdb_id_code": "3N0I",
+      "mon_id": "ALA",
+      "pdbx_pdb_strand_id": "C",
+      "seq_num": "2",
+      "pdbx_pdb_ins_code": "?",
+      "pdbx_seq_db_name": "UNP",
+      "pdbx_seq_db_accession_code": "Q64823",
+      "db_mon_id": "?",
+      "pdbx_seq_db_seq_num": "?",
+      "details": "expression tag",
+      "pdbx_auth_seq_num": "173",
+      "pdbx_ordinal": "12"
+    },
+    {
+      "align_id": "3",
+      "pdbx_pdb_id_code": "3N0I",
+      "mon_id": "MET",
+      "pdbx_pdb_strand_id": "C",
+      "seq_num": "3",
+      "pdbx_pdb_ins_code": "?",
+      "pdbx_seq_db_name": "UNP",
+      "pdbx_seq_db_accession_code": "Q64823",
+      "db_mon_id": "?",
+      "pdbx_seq_db_seq_num": "?",
+      "details": "expression tag",
+      "pdbx_auth_seq_num": "174",
+      "pdbx_ordinal": "13"
+    },
+    {
+      "align_id": "3",
+      "pdbx_pdb_id_code": "3N0I",
+      "mon_id": "GLY",
+      "pdbx_pdb_strand_id": "C",
+      "seq_num": "4",
+      "pdbx_pdb_ins_code": "?",
+      "pdbx_seq_db_name": "UNP",
+      "pdbx_seq_db_accession_code": "Q64823",
+      "db_mon_id": "?",
+      "pdbx_seq_db_seq_num": "?",
+      "details": "expression tag",
+      "pdbx_auth_seq_num": "175",
+      "pdbx_ordinal": "14"
+    },
+    {
+      "align_id": "3",
+      "pdbx_pdb_id_code": "3N0I",
+      "mon_id": "SER",
+      "pdbx_pdb_strand_id": "C",
+      "seq_num": "5",
+      "pdbx_pdb_ins_code": "?",
+      "pdbx_seq_db_name": "UNP",
+      "pdbx_seq_db_accession_code": "Q64823",
+      "db_mon_id": "?",
+      "pdbx_seq_db_seq_num": "?",
+      "details": "expression tag",
+      "pdbx_auth_seq_num": "176",
+      "pdbx_ordinal": "15"
+    }
+  ],
+  "sourceVersion": "2.1, 2023-09-06",
+  "accessed": "2026-10-21",
+  "method": "X-RAY DIFFRACTION",
+  "resolutionAngstrom": 1.65,
+  "archiveLicense": "CC0 1.0",
+  "sourceOrganism": "Human adenovirus D37; gene-source exact CIF name Human adenovirus 37, taxonomy52275",
+  "expressionHost": "Escherichia coli BL21(DE3)pLysS",
+  "construct": "UniProtQ64823 residues177\u2013365 plus GAMGS expression tag (deposited194 residues per chain); isolated fiber-knob/head construct, not full fiber or virion",
+  "assembly": {
+    "id": "1",
+    "definedBy": "authors and PISA",
+    "proteinChains": [
+      "A",
+      "B",
+      "C"
+    ],
+    "glycanChain": "D",
+    "operator": "1, identity",
+    "sameAsDepositedCoordinates": true
+  },
+  "familyContext": {
+    "authority": "ICTV Adenoviridae report",
+    "chapterUpdates": "November2021, August2024, July2025, May2026",
+    "accessed": "2026-10-21",
+    "facts": [
+      "Adenoviridae virions are non-enveloped and icosahedral.",
+      "Family genome type is linear double-stranded DNA.",
+      "D37 is a specific human adenovirus type; do not generalize its attachment or cell-entry pathway to the family."
+    ]
+  },
+  "sources": [
+    {
+      "id": "pdb-3n0i",
+      "url": "https://www.rcsb.org/structure/3N0I",
+      "location": "Entry/method; BiologicalAssembly1; Macromolecule/Oligosaccharides; revision2.1"
+    },
+    {
+      "id": "d37-gd1a",
+      "url": "https://doi.org/10.1038/nm.2267",
+      "title": "The GD1a glycan is a cellular receptor for adenoviruses causing epidemic keratoconjunctivitis",
+      "authors": "Nilsson et al.",
+      "publishedOnline": "2010-12-12",
+      "citation": "NatureMedicine17:105\u2013109(2011)",
+      "scope": "D37 knob-GD1a glycan recognition; corneal-cell binding/infection experiments; glycoprotein-carried motif rather than ganglioside itself."
+    },
+    {
+      "id": "d37-tropism",
+      "url": "https://doi.org/10.1128/JVI.01010-16",
+      "title": "Selection Pressure in the Human Adenovirus Fiber Knob Drives Cell Specificity in Epidemic Keratoconjunctivitis",
+      "authors": "Ismail et al.",
+      "date": "2016-10-14",
+      "scope": "GD1a binding alone does not explain corneal tropism; type-specific molecular/cell evidence."
+    },
+    {
+      "id": "d37-entry",
+      "url": "https://doi.org/10.1167/iovs.61.10.50",
+      "title": "Entry of Epidemic Keratoconjunctivitis-Associated Human Adenovirus Type37 in Human Corneal Epithelial Cells",
+      "authors": "Lee et al.",
+      "publication": "2020;61(10):50; publisher/PMC says27Aug2020, PubMed indexing3Aug2020",
+      "scope": "Primary and tert-immortalized human corneal epithelial cells; entry differs from keratocytes. Separate entry evidence, not established from static fiber-knob coordinates."
+    },
+    {
+      "id": "ictv-adenoviridae",
+      "url": "https://ictv.global/report/chapter/adenoviridae/adenoviridae",
+      "location": "Summary; Table1; Morphology; Biology; posted throughMay2026",
+      "scope": "Dated family morphology/genome context and HAdV37 EKC association, not type-specific entry kinetics."
+    },
+    {
+      "id": "cdc-ekc",
+      "url": "https://www.cdc.gov/adenovirus/hcp/outbreaks/index.html",
+      "date": "2025-12-17",
+      "location": "Epidemic keratoconjunctivitis",
+      "scope": "Type37 among types associated with EKC; corneal and conjunctival inflammation. No treatment or diagnostic instruction imported."
+    },
+    {
+      "id": "wwpdb-policy",
+      "url": "https://www.wwpdb.org/about/usage-policies",
+      "scope": "PDB archive coordinate dataCC0; separate artwork/prose rights."
+    }
+  ],
+  "limitations": [
+    "Recombinant D37 fiber-knob/head fragment expressed in E.coli, not full fiber shaft, full virion, capsid/genome, corneal-cell imaging or an intact host receptor.",
+    "One bound branched GD1a hexasaccharide is represented; no ganglioside lipid tail, receptor polypeptide or host membrane is present. In the primary paper the cell receptor is one/more glycoproteins carrying the GD1a glycan motif, not the ganglioside itself.",
+    "The crystallographic attachment complex does not demonstrate complete entry, replication, cell tropism, clinical severity or a measured trajectory.",
+    "Other human adenovirus types and different corneal cell types can use different interactions/pathways; do not generalize D37 data.",
+    "Thirty deposited protein residues lack coordinates, including expression tag and variable N-terminal native residues. No missing residues or atoms are filled in.",
+    "Zn/water and alternate coordinate locations are retained. Plain teaching colours are display conventions, not literal tissue appearance.",
+    "The family linear-dsDNA statement is context; this coordinate entry has no DNA polymer. Any capsid/genome/cell diagram must be independently labelled schematic, not extrapolated coordinates.",
+    "Medical/virology review and final Mol*/browser/device acceptance remain open.",
+    "Coordinate dataCC0; articles/portal artwork have separate terms. No article artwork is included."
+  ],
+  "file": "assets/molecules/3n0i.cif",
+  "contentVersion": "0.13.0",
+  "reviewStatus": "draft",
+  "expertReviewer": null,
+  "expertReviewedAt": null,
+  "medicalApproval": false,
+  "browserTested": false,
+  "transformations": [
+    "Original downloaded mmCIF preserved byte-for-byte. No missing residues, atoms, membrane, DNA or other components invented.",
+    "Biological assembly 1 uses identity coordinates already present in this deposit. No additional biological assembly is generated.",
+    "Mol* display uses explanatory colours and may choose default alternate positions or representations; the original file retains all source rows."
+  ]
+}

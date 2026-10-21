@@ -1,0 +1,7 @@
+import fs from 'node:fs';import path from 'node:path';import crypto from 'node:crypto';import assert from 'node:assert/strict';
+const dist=path.resolve('dist'),report=JSON.parse(fs.readFileSync(path.join(dist,'data/release-integrity.json'),'utf8')),hash=b=>crypto.createHash('sha256').update(b).digest('hex');let checked=0;
+const walk=folder=>fs.readdirSync(folder,{withFileTypes:true}).flatMap(item=>{const file=path.join(folder,item.name);return item.isDirectory()?walk(file):[path.relative(dist,file).split(path.sep).join('/')];});
+const actual=walk(dist).filter(f=>!['data/release-integrity.json','data/release-check.json'].includes(f)&&!f.startsWith('.openai/'));
+assert.deepEqual(new Set(actual),new Set(report.files.map(f=>f.file)),'Inventory covers every runtime file');
+for(const f of report.files){assert(!path.isAbsolute(f.file)&&!f.file.split('/').includes('..'));const bytes=fs.readFileSync(path.join(dist,f.file));assert.equal(bytes.length,f.bytes,f.file);assert.equal(hash(bytes),f.sha256,f.file);assert(bytes.length<25*1024*1024,'Hosting per-object limit: '+f.file);checked++;}
+const result={status:'passed',release:report.release,filesCompared:checked,medicalApproval:false,browserTested:false,hostedRollbackRehearsed:false,limitations:['Local release inventory only. Package extraction is verified separately before deployment; no hosted rollback, device, accessibility or independent scientific acceptance.']};fs.writeFileSync(path.join(dist,'data/release-check.json'),JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify(result,null,2));

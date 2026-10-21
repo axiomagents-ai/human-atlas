@@ -1,5 +1,5 @@
 {
-  "release": "0.12.0",
+  "release": "0.13.0",
   "asOf": "2026-10-21",
   "acceptedPhases": [],
   "medicalApproval": false,
@@ -91,76 +91,122 @@
     {
       "phase": 5,
       "title": "Organ systems and expanded eye",
-      "status": "not_started",
+      "status": "partial_prototype",
       "remaining": [
-        "Scope and review capacity required."
+        "The urinary packet has no urethra or renal vessels; it is not complete urinary-system coverage. Bladder source-label conflict and surface/tissue interpretation need review.",
+        "Cardiovascular, respiratory, digestive, reproductive/pelvic, nervous/sensory, endocrine and lymphatic/immune organ modules remain unfinished; the eye remains an unapproved pilot.",
+        "Independent organ/histology/illustration and actual browser/Mac/iPad acceptance remain open."
       ],
-      "acceptance": "Complete selected organ systems, anatomically situated and independently reviewed."
+      "acceptance": "Complete selected organ systems, anatomically situated and independently reviewed.",
+      "implemented": [
+        "Separate HRA female/male urinary references: 87/79 source selections from ten pinned organ GLBs. All 253121 positions/normals and 495377 ordered triangles preserved with source-qualified bladder conflicts, papilla file-organisation discrepancy, original units and source frames.",
+        "Kidney layer and collecting-route controls, full extents, exact source selection, unique-role reference switching, local saved views and canonical links.",
+        "Kidney \u2192 nephron \u2192 filtration-interface pathway: two original schematics, 16 selectable targets and two unchanged original human microscopy figures with explicit MCD/control context."
+      ]
     },
     {
       "phase": 6,
       "title": "Cell types, organelles, DNA and protein complexes",
-      "status": "not_started",
+      "status": "partial_prototype",
       "remaining": [
-        "Only one rod teaching schematic and one engineered molecular complex exist."
+        "Representative epithelial, muscle, nerve, connective and immune cell collection, broader organelles and DNA/chromatin remain unfinished.",
+        "The proteasome example is a separate static 20S experimental core, not a complete 26S process or a registered kidney/cell component.",
+        "Independent histology/cell/structural-biology and final Mol*/browser/device acceptance remain open."
       ],
-      "acceptance": "Defined cell-type pathways with species/scale/uncertainty and experimental or clearly schematic models."
+      "acceptance": "Defined cell-type pathways with species/scale/uncertainty and experimental or clearly schematic models.",
+      "implemented": [
+        "Cell-interface podocyte/filtration schematic and original human nephrin microscopy context, kept separate from organ reconstruction.",
+        "Original human 20S proteasome PDB 5LE5 coordinates, source HeLa context, 28 exact chain targets, 233 unmodelled residues and 20S/26S distinction. Existing rod/6CMO module preserved."
+      ]
     },
     {
       "phase": 7,
       "title": "Physiology, disease and pathogens",
-      "status": "not_started",
+      "status": "partial_prototype",
       "remaining": [
-        "No physiological simulation or pathogen lesson exists."
+        "D37 attachment is one bounded example, not a complete infection, replication or physiology simulation. No capsid/genome or host membrane is supplied.",
+        "Other mechanisms and disease modules remain unfinished. Independent virology/pathology and final browser/device acceptance remain open."
       ],
-      "acceptance": "Reviewed educational lessons that separate normal anatomy, disease models and pathogen biology; include adenovirus."
+      "acceptance": "Reviewed educational lessons that separate normal anatomy, disease models and pathogen biology; include adenovirus.",
+      "implemented": [
+        "Separate human adenovirus D37 eye-surface attachment lesson with original PDB 3N0I knob-trimer/glycan coordinates, four exact chain/glycan targets, construct/expression-host/assembly context and absent capsid/DNA/membrane labels.",
+        "Dated ICTV family morphology/genome context, primary glycan-motif and corneal-tropism/entry references; no generalized full-entry mechanism or clinical guidance."
+      ]
     },
     {
       "phase": 8,
       "title": "Learning paths, quizzes and optional grounded tutor",
       "status": "partial_prototype",
       "remaining": [
-        "One exploratory eye path exists; no learning assessment or tutor."
+        "All question and content packets remain drafts; approved-content assessment and actual learner/accessibility/device acceptance are open.",
+        "No grounded AI tutor or authorized inference backend is installed; broader learning curriculum remains unfinished."
       ],
-      "acceptance": "Progressive lessons and meaningful assessments; optional tutor only with approved retrieval/citations and an authorized service."
+      "acceptance": "Progressive lessons and meaningful assessments; optional tutor only with approved retrieval/citations and an authorized service.",
+      "implemented": [
+        "Four guided study routes with 19 explicit steps, valid source-specific study links and browser-local marks.",
+        "Twelve source-linked draft self-check questions with deterministic answer evaluation, explanations, related-study links and local progress invalidated on content-version change. Core learning uses no AI backend."
+      ]
     },
     {
       "phase": 9,
       "title": "Independent review and production release",
       "status": "blocked",
       "remaining": [
-        "No independent medical approval.",
-        "No supported browser/device acceptance or operations rehearsal."
+        "No independent medical/illustration/domain approval or learner beta.",
+        "No supported browser, accessibility, actual Mac/iPad acceptance or hosted rollback/backup-restore rehearsal.",
+        "Local correction packets do not create a staffed service, ticket backend, assigned reviewer or monitoring system."
       ],
-      "acceptance": "All relevant review gates pass with evidence, accessibility/performance acceptance, corrections process and verified rollback."
+      "acceptance": "All relevant review gates pass with evidence, accessibility/performance acceptance, corrections process and verified rollback.",
+      "implemented": [
+        "Review/remaining-work page and local correction form with 754 whitelisted contexts across 16 modules. Download/copy exports are explicitly not submitted or assigned.",
+        "Dated release file inventory and local byte-integrity/per-object-size checks. Supported-helper package bytes and extraction are verified before native private deployment."
+      ]
     },
     {
       "phase": 10,
       "title": "Corrections, maintenance and expansion",
-      "status": "not_started",
+      "status": "partial_prototype",
       "remaining": [
-        "Production has not been accepted."
+        "Production acceptance and sustainable ownership, response targets, monitoring and independently approved correction/withdrawal operations remain unfinished."
       ],
-      "acceptance": "Versioned corrections, source freshness review and a sustainable maintenance process."
+      "acceptance": "Versioned corrections, source freshness review and a sustainable maintenance process.",
+      "implemented": [
+        "Versioned source/content inventory, correction-export schema and documented manual change/withdrawal/release procedure; no source monitoring automation is claimed."
+      ]
     }
   ],
   "lastImplementationMilestone": {
-    "phase": 3,
-    "title": "Source-preserving shoulder and pectoral-girdle joint layers",
-    "status": "partial_requirement_implemented_integrity_checked",
-    "release": "0.12.0",
-    "evidence": "data/joints-evidence.json",
+    "phase": 5,
+    "additionalDraftPhases": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "title": "Urinary organ-to-cell study, two molecular experiments and guided learning/correction tools",
+    "status": "partial_requirements_implemented_integrity_checked",
+    "release": "0.13.0",
+    "evidence": "data/urinary-evidence.json",
+    "additionalEvidence": [
+      "data/urinary-pathway-evidence.json",
+      "data/proteasome-evidence.json",
+      "data/adenovirus-evidence.json",
+      "data/learning-review-check.json",
+      "data/release-integrity.json"
+    ],
     "browserTested": false,
     "expertApproved": false
   },
   "nextRunnable": {
     "phase": 5,
-    "requirement": "Audit one bounded human kidney/urinary-organ overview from lawful primary reference assets. Verify exact labels, laterality, source version, licence and available whole-organ/context geometry before implementation. Keep distinct source references separate; do not invent nephron geometry, microscopy registration or complete urinary-system coverage. Preserve every earlier module and open acceptance gate.",
+    "requirement": "Audit one bounded cardiovascular organ module from lawful primary reference assets, starting with an exact source-labelled heart and supplied compartments/vessels. Verify source frames, sex-specific coverage, ontology/label conflicts, version/licence and actual geometry before implementation. Preserve every earlier module; do not invent valve motion, blood flow, cellular registration or complete-system coverage.",
     "earlierOpenGates": [
       "Complete female whole-body coverage and lumbar numbering",
-      "Complete joint coverage and source-overlay interpretation",
-      "Independent anatomy, histology and medical-illustration approval",
-      "Supported browser and Mac/iPad acceptance"
+      "Complete bone/joint inventory, source-role interpretation and regional acceptance",
+      "Independent anatomy, histology, structural-biology, virology and illustration approval",
+      "Supported browser, accessibility, learner and actual Mac/iPad acceptance",
+      "Host backup/rollback rehearsal and operational ownership"
     ]
   },
   "nextUnfinishedRequirement": {

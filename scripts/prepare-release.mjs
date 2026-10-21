@@ -1,0 +1,6 @@
+// Dated inventory for manual source changes and package verification. No scheduler.
+import fs from 'node:fs';import path from 'node:path';import crypto from 'node:crypto';
+const dist=path.resolve('dist'),release=JSON.parse(fs.readFileSync('package.json','utf8')).version,skip=new Set(['data/release-integrity.json','data/release-check.json']);
+function walk(folder){return fs.readdirSync(folder,{withFileTypes:true}).flatMap(item=>{const file=path.join(folder,item.name);return item.isDirectory()?walk(file):[file];});}
+const files=walk(dist).map(file=>({file:path.relative(dist,file).split(path.sep).join('/'),bytes:fs.statSync(file).size,sha256:crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex')})).filter(f=>!skip.has(f.file)&&!f.file.startsWith('.openai/')).sort((a,b)=>a.file.localeCompare(b.file));
+const report={release,asOf:'2026-10-21',files,policy:'Every shipped source/content change needs a new inventory and relevant regression/source checks. This manual inventory is not monitoring, medical approval, a backup service or a hosted rollback rehearsal.',expertApproval:false,browserTested:false};fs.writeFileSync(path.join(dist,'data/release-integrity.json'),JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify({release,files:files.length,bytes:files.reduce((n,f)=>n+f.bytes,0)}));

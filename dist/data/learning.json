@@ -1,0 +1,640 @@
+{
+  "version": "0.13.0",
+  "reviewStatus": "draft",
+  "medicalApproval": false,
+  "browserTested": false,
+  "progressPolicy": "Explicit study-step checks and practice results are stored in this browser. They are not a qualification, evidence of medical competence or a backed-up account record.",
+  "tours": [
+    {
+      "id": "bone-depth",
+      "title": "From a femur to a bone cell",
+      "intro": "Follow one named bone, then change representation explicitly as the view becomes microscopic.",
+      "steps": [
+        {
+          "id": "overview",
+          "title": "Locate the right femur",
+          "task": "Find the right femur in the male BodyParts3D overview. The overview is simplified.",
+          "href": "index.html#body=male&layer=skeleton&scene=body&structure=right-femur"
+        },
+        {
+          "id": "individual",
+          "title": "Inspect the individual source bone",
+          "task": "Compare the full retained individual mesh and its source identity.",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24474"
+        },
+        {
+          "id": "shaft",
+          "title": "Enter a teaching section",
+          "task": "Select compact cortex. The drawing is a separate schematic, not a measured section through the mesh.",
+          "href": "bone.html#stage=shaft&origin=bone-right&part=bt-cortex"
+        },
+        {
+          "id": "osteon",
+          "title": "Read the lamellar pattern",
+          "task": "Identify a central canal and the surrounding lamellae. The number of rings is illustrative.",
+          "href": "bone.html#stage=osteon&origin=bone-right&part=bt-lamellae"
+        },
+        {
+          "id": "cell",
+          "title": "Distinguish the cell from its space",
+          "task": "Compare an osteocyte process with the canaliculus that accommodates it.",
+          "href": "bone.html#stage=cell&origin=bone-right&part=bt-process"
+        }
+      ]
+    },
+    {
+      "id": "kidney-depth",
+      "title": "Kidney \u2192 nephron \u2192 filtration interface",
+      "intro": "Use the new urinary reference, a long-loop nephron schematic and separate human microscopy.",
+      "steps": [
+        {
+          "id": "route",
+          "title": "See the organ route",
+          "task": "Locate both kidneys, the two ureters and supplied bladder regions. The urethra is absent.",
+          "href": "urinary.html#reference=female&stage=organs&region=system&view=surface"
+        },
+        {
+          "id": "layers",
+          "title": "Reveal a medullary pyramid",
+          "task": "Hide outer coverings and inspect a retained source pyramid. Source letters are instances, not universal positions.",
+          "href": "urinary.html#reference=female&stage=organs&region=left&view=layers&structure=ur-female-kidney-left-5"
+        },
+        {
+          "id": "nephron",
+          "title": "Keep blood and tubular fluid distinct",
+          "task": "Select proximal tubule, reabsorption and secretion. The collecting duct is shared downstream.",
+          "href": "urinary.html#stage=nephron&part=ur-s-proximal"
+        },
+        {
+          "id": "barrier",
+          "title": "Read the cell interface",
+          "task": "Select endothelium, basement membrane, foot processes and slit diaphragm. No thickness is calibrated.",
+          "href": "urinary.html#stage=barrier&part=ur-s-podocyte"
+        },
+        {
+          "id": "image",
+          "title": "Compare with fixed human tissue",
+          "task": "Read the full MCD/control labels and original scale bars. These are separate research specimens.",
+          "href": "urinary.html#stage=evidence&figure=sim&level=detail"
+        }
+      ]
+    },
+    {
+      "id": "shoulder-layers",
+      "title": "Explore the shoulder in source layers",
+      "intro": "Compare muscle, nerve and joint studies while preserving their distinct references.",
+      "steps": [
+        {
+          "id": "muscles",
+          "title": "Begin with the shoulder study",
+          "task": "Explore the bounded BodyParts3D muscle and vessel packet. Read its coverage note.",
+          "href": "shoulder.html"
+        },
+        {
+          "id": "plexus",
+          "title": "Open the separate nerve reference",
+          "task": "The Open3DModel nerve reference is not overlaid onto BodyParts3D. Restore the clavicle to compare the plexus view.",
+          "href": "upper.html#view=plexus"
+        },
+        {
+          "id": "capsule",
+          "title": "Find the continuous joint capsule",
+          "task": "This joint study shares the pinned Open3DModel frame with the nerve study. Named overlay regions remain withheld.",
+          "href": "joints.html#region=gh&view=overview&structure=joint-gh-capsule"
+        },
+        {
+          "id": "socket",
+          "title": "Reveal the socket and labrum",
+          "task": "Hide the humerus using Reveal socket. Source objects stay in place; no joint motion is simulated.",
+          "href": "joints.html#region=gh&view=reveal&structure=joint-glenoid-labrum"
+        }
+      ]
+    },
+    {
+      "id": "experimental-context",
+      "title": "Read a molecular experiment",
+      "intro": "Learn to inspect a protein assembly without adding components or interpreting a static structure as a whole mechanism.",
+      "steps": [
+        {
+          "id": "rod",
+          "title": "Begin with the rod pathway",
+          "task": "Read the cellular context, then the engineered, mixed-species rhodopsin\u2013Gi research complex.",
+          "href": "index.html#path=vision&stage=molecule"
+        },
+        {
+          "id": "core",
+          "title": "Distinguish a 20S core from 26S",
+          "task": "Read the HeLa preparation and missing-regulator context for PDB 5LE5.",
+          "href": "molecular.html#entry=proteasome&section=context"
+        },
+        {
+          "id": "chain",
+          "title": "Focus an exact experimental chain",
+          "task": "Inspect chain A and its deposited/modelled residue counts. Unmodelled residues are not filled in.",
+          "href": "molecular.html#entry=proteasome&section=structure&focus=mp-5le5-a"
+        },
+        {
+          "id": "d37",
+          "title": "Change to a separate infection topic",
+          "task": "Read why D37 attachment belongs at the eye surface and is separate from normal retinal anatomy.",
+          "href": "molecular.html#entry=adenovirus&section=context"
+        },
+        {
+          "id": "glycan",
+          "title": "Inspect the bound glycan",
+          "task": "The sugar chain is present; a whole host receptor, membrane, capsid and DNA are absent.",
+          "href": "molecular.html#entry=adenovirus&section=structure&focus=mp-3n0i-glycan"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "ureter",
+      "prompt": "Which supplied structure carries urine from kidney toward bladder?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Ureter"
+        },
+        {
+          "id": "1",
+          "text": "Renal vein"
+        },
+        {
+          "id": "2",
+          "text": "Efferent arteriole"
+        },
+        {
+          "id": "3",
+          "text": "Glomerular capsule"
+        }
+      ],
+      "answer": "0",
+      "explanation": "The ureter is the urine route between kidney and bladder. Blood vessels carry blood; they are distinct from this collecting route.",
+      "sources": [
+        "niddk-urinary"
+      ],
+      "href": "urinary.html#view=drainage",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.13.0"
+    },
+    {
+      "id": "collecting",
+      "prompt": "Which structure receives fluid downstream of multiple nephrons?",
+      "options": [
+        {
+          "id": "0",
+          "text": "A single glomerular tuft"
+        },
+        {
+          "id": "1",
+          "text": "A collecting duct"
+        },
+        {
+          "id": "2",
+          "text": "One afferent arteriole"
+        },
+        {
+          "id": "3",
+          "text": "The renal capsule"
+        }
+      ],
+      "answer": "1",
+      "explanation": "The collecting duct is labelled as a shared downstream system rather than a segment unique to one nephron.",
+      "sources": [
+        "openstax-renal-micro"
+      ],
+      "href": "urinary.html#stage=nephron&part=ur-s-collecting",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.13.0"
+    },
+    {
+      "id": "blood-out",
+      "prompt": "Which route carries blood away from the glomerular capillary tuft?",
+      "options": [
+        {
+          "id": "0",
+          "text": "The proximal tubule"
+        },
+        {
+          "id": "1",
+          "text": "The ureter"
+        },
+        {
+          "id": "2",
+          "text": "The efferent arteriole"
+        },
+        {
+          "id": "3",
+          "text": "The collecting duct"
+        }
+      ],
+      "answer": "2",
+      "explanation": "The efferent arteriole is the outgoing blood route. Filtrate enters the tubular route instead.",
+      "sources": [
+        "openstax-renal-micro"
+      ],
+      "href": "urinary.html#stage=nephron&part=ur-s-efferent",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.13.0"
+    },
+    {
+      "id": "reabsorption",
+      "prompt": "In tubular reabsorption, material moves in which direction?",
+      "options": [
+        {
+          "id": "0",
+          "text": "From blood toward tubular fluid"
+        },
+        {
+          "id": "1",
+          "text": "From tubular fluid toward interstitium and blood"
+        },
+        {
+          "id": "2",
+          "text": "From bladder back to the kidney"
+        },
+        {
+          "id": "3",
+          "text": "Only within the glomerular tuft"
+        }
+      ],
+      "answer": "1",
+      "explanation": "Reabsorption recovers material from tubular fluid. Secretion describes transfer toward the tubular lumen. The arrows are conceptual, not a transport-rate simulation.",
+      "sources": [
+        "niddk-kidneys",
+        "openstax-tubules"
+      ],
+      "href": "urinary.html#stage=nephron&part=ur-s-reabsorption",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.13.0"
+    },
+    {
+      "id": "barrier",
+      "prompt": "Which item is extracellular rather than a podocyte cell extension?",
+      "options": [
+        {
+          "id": "0",
+          "text": "A foot process"
+        },
+        {
+          "id": "1",
+          "text": "A major podocyte process"
+        },
+        {
+          "id": "2",
+          "text": "A podocyte cell body"
+        },
+        {
+          "id": "3",
+          "text": "Glomerular basement membrane"
+        }
+      ],
+      "answer": "3",
+      "explanation": "The basement membrane is extracellular material between the capillary lining and the podocyte interface. Foot processes are parts of cells.",
+      "sources": [
+        "openstax-renal-micro"
+      ],
+      "href": "urinary.html#stage=barrier&part=ur-s-gbm",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.13.0"
+    },
+    {
+      "id": "micrograph",
+      "prompt": "What do the left and right columns of the unchanged kidney figures compare?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Two measured sections of the selected HRA kidney"
+        },
+        {
+          "id": "1",
+          "text": "MCD specimens on the left and controls on the right"
+        },
+        {
+          "id": "2",
+          "text": "One living nephron before and after filtration"
+        },
+        {
+          "id": "3",
+          "text": "Male and female HRA references"
+        }
+      ],
+      "answer": "1",
+      "explanation": "These research figures compare fixed human disease and control specimens. They are separate from the organ reconstructions and retain their original panel labels.",
+      "sources": [
+        "siegerist-2017"
+      ],
+      "href": "urinary.html#stage=evidence&figure=sim",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.13.0"
+    },
+    {
+      "id": "core",
+      "prompt": "What does PDB 5LE5 supply?",
+      "options": [
+        {
+          "id": "0",
+          "text": "A complete 26S proteasome with 19S regulators"
+        },
+        {
+          "id": "1",
+          "text": "A living kidney cell"
+        },
+        {
+          "id": "2",
+          "text": "A human 20S core structure"
+        },
+        {
+          "id": "3",
+          "text": "A ubiquitin-tagged substrate moving through a regulator"
+        }
+      ],
+      "answer": "2",
+      "explanation": "The deposit supplies the 20S core. No 19S regulatory particle or substrate-degradation trajectory is present.",
+      "sources": [
+        "pdb-5le5",
+        "proteasome-26s"
+      ],
+      "href": "molecular.html#entry=proteasome&section=context",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.13.0"
+    },
+    {
+      "id": "hela",
+      "prompt": "Which preparation context belongs to the 5LE5 source entities?",
+      "options": [
+        {
+          "id": "0",
+          "text": "HeLa cell line"
+        },
+        {
+          "id": "1",
+          "text": "The selected HRA kidney"
+        },
+        {
+          "id": "2",
+          "text": "A healthy retinal rod"
+        },
+        {
+          "id": "3",
+          "text": "The human control kidney microscopy specimen"
+        }
+      ],
+      "answer": "0",
+      "explanation": "The source records identify HeLa cells. The protein structure is a separate experiment, not a registered component of the organ model or microscopy.",
+      "sources": [
+        "pdb-5le5"
+      ],
+      "href": "molecular.html#entry=proteasome&section=sources",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.13.0"
+    },
+    {
+      "id": "knob",
+      "prompt": "What is present in PDB 3N0I?",
+      "options": [
+        {
+          "id": "0",
+          "text": "A full adenovirus with packaged DNA"
+        },
+        {
+          "id": "1",
+          "text": "A D37 fiber-knob trimer with a bound glycan"
+        },
+        {
+          "id": "2",
+          "text": "A corneal cell membrane and intact host receptor"
+        },
+        {
+          "id": "3",
+          "text": "A time-resolved complete entry pathway"
+        }
+      ],
+      "answer": "1",
+      "explanation": "The coordinate model contains a recombinant D37 knob/head fragment and a glycan. It does not supply a complete fiber, capsid, genome or host membrane.",
+      "sources": [
+        "pdb-3n0i"
+      ],
+      "href": "molecular.html#entry=adenovirus&section=structure",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.13.0"
+    },
+    {
+      "id": "motif",
+      "prompt": "What is the careful interpretation of the GD1a-derived glycan contact?",
+      "options": [
+        {
+          "id": "0",
+          "text": "It proves every adenovirus uses the same entry route"
+        },
+        {
+          "id": "1",
+          "text": "It supplies the whole cellular receptor protein"
+        },
+        {
+          "id": "2",
+          "text": "It proves the lipid ganglioside itself is the cellular receptor"
+        },
+        {
+          "id": "3",
+          "text": "It shows a glycan motif interaction; the primary work identifies a glycoprotein-carried motif"
+        }
+      ],
+      "answer": "3",
+      "explanation": "The motif can be carried by glycoproteins. No receptor polypeptide or membrane is deposited; the static contact does not establish every later entry step.",
+      "sources": [
+        "d37-gd1a",
+        "d37-tropism"
+      ],
+      "href": "molecular.html#entry=adenovirus&section=context",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.13.0"
+    },
+    {
+      "id": "reveal",
+      "prompt": "In the shoulder-joint Reveal socket view, what exposes the socket?",
+      "options": [
+        {
+          "id": "0",
+          "text": "The humerus is translated out of the joint"
+        },
+        {
+          "id": "1",
+          "text": "A measured surgical cut is simulated"
+        },
+        {
+          "id": "2",
+          "text": "Covering source objects are hidden without moving anatomy"
+        },
+        {
+          "id": "3",
+          "text": "A new cartilage surface is generated"
+        }
+      ],
+      "answer": "2",
+      "explanation": "The humerus and its source articular surface are hidden. The retained source objects keep their positions; motion and new surfaces are not invented.",
+      "sources": [
+        "atlas-joint-method"
+      ],
+      "href": "joints.html#region=gh&view=reveal",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.13.0"
+    },
+    {
+      "id": "registration",
+      "prompt": "How should the kidney organ, schematic and microscopy views be connected?",
+      "options": [
+        {
+          "id": "0",
+          "text": "As separate source representations with explicit transitions"
+        },
+        {
+          "id": "1",
+          "text": "As an unbroken measured scan at every scale"
+        },
+        {
+          "id": "2",
+          "text": "By stretching one image to match the organ"
+        },
+        {
+          "id": "3",
+          "text": "By treating all labelled cells as segmented HRA geometry"
+        }
+      ],
+      "answer": "0",
+      "explanation": "The pathway links concepts across sources. It does not claim spatial registration of the nephron drawing or microscopy into the HRA surface.",
+      "sources": [
+        "hra-female-kidney-left",
+        "siegerist-2017"
+      ],
+      "href": "urinary.html#stage=evidence",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.13.0"
+    }
+  ],
+  "sources": [
+    {
+      "id": "niddk-urinary",
+      "title": "NIDDK \u00b7 The Urinary Tract & How It Works",
+      "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-tract-how-it-works",
+      "section": "Urinary tract; how urination occurs",
+      "use": "Kidney\u2192ureter\u2192bladder\u2192urethra context. Urethra geometry remains explicitly absent.",
+      "accessed": "2026-10-21"
+    },
+    {
+      "id": "openstax-renal-micro",
+      "title": "OpenStax \u00b7 Microscopic Anatomy of the Kidney",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-4-microscopic-anatomy-of-the-kidney",
+      "section": "\u00a725.4 \u00b7 renal corpuscle and nephron segments",
+      "use": "Conceptual nephron and filtration-barrier topology. Original diagrams remain schematic, with no copied artwork.",
+      "accessed": "2026-10-21"
+    },
+    {
+      "id": "niddk-kidneys",
+      "title": "NIDDK \u00b7 Your Kidneys & How They Work",
+      "url": "https://www.niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work",
+      "section": "How do my kidneys work? \u00b7 nephron and filtration",
+      "use": "Short original kidney-function context; no artwork or passages reproduced.",
+      "accessed": "2026-10-21"
+    },
+    {
+      "id": "openstax-tubules",
+      "title": "OpenStax \u00b7 Physiology of Urine Formation: Tubular Reabsorption and Secretion",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+      "section": "\u00a725.6 \u00b7 tubular transport",
+      "use": "Reabsorption versus secretion directions; no molecule counts, clinical guidance or simulated physiology.",
+      "accessed": "2026-10-21"
+    },
+    {
+      "id": "siegerist-2017",
+      "title": "Siegerist et al. \u00b7 Human podocyte imaging with SIM",
+      "url": "https://doi.org/10.1038/s41598-017-11553-x",
+      "section": "Scientific Reports 7:11473 \u00b7 13 September 2017 \u00b7 Figures 1\u20132 and Methods",
+      "use": "Unchanged original CC BY 4.0 figures. Fixed human MCD and control specimens; no diagnosis, donor registration or image segmentation is added.",
+      "license": "CC BY 4.0",
+      "accessed": "2026-10-21"
+    },
+    {
+      "id": "pdb-5le5",
+      "title": "RCSB PDB \u00b7 5LE5",
+      "url": "https://www.rcsb.org/structure/5LE5",
+      "section": "Entry 1.2 \u00b7 X-ray 1.80 \u00c5 \u00b7 biological assembly 1 and macromolecules",
+      "accessed": "2026-10-21",
+      "use": "Source-specific factual context, with original explanatory text. No portal/article artwork or passages copied. Coordinate data are preserved separately under archive terms."
+    },
+    {
+      "id": "proteasome-26s",
+      "title": "Schweitzer et al. \u00b7 Human 26S structure",
+      "url": "https://doi.org/10.1073/pnas.1608050113",
+      "section": "PNAS 113:7816\u20137821 (2016) \u00b7 primary core/regulatory-particle distinction",
+      "accessed": "2026-10-21",
+      "use": "Source-specific factual context, with original explanatory text. No portal/article artwork or passages copied. Coordinate data are preserved separately under archive terms."
+    },
+    {
+      "id": "pdb-3n0i",
+      "title": "RCSB PDB \u00b7 3N0I",
+      "url": "https://www.rcsb.org/structure/3N0I",
+      "section": "Entry/method; BiologicalAssembly1; Macromolecule/Oligosaccharides; revision2.1",
+      "accessed": "2026-10-21",
+      "use": "Source-specific factual context, with original explanatory text. No portal/article artwork or passages copied. Coordinate data are preserved separately under archive terms."
+    },
+    {
+      "id": "d37-gd1a",
+      "title": "The GD1a glycan is a cellular receptor for adenoviruses causing epidemic keratoconjunctivitis",
+      "url": "https://doi.org/10.1038/nm.2267",
+      "section": "D37 knob-GD1a glycan recognition; corneal-cell binding/infection experiments; glycoprotein-carried motif rather than ganglioside itself.",
+      "accessed": "2026-10-21",
+      "use": "Source-specific factual context, with original explanatory text. No portal/article artwork or passages copied. Coordinate data are preserved separately under archive terms."
+    },
+    {
+      "id": "d37-tropism",
+      "title": "Selection Pressure in the Human Adenovirus Fiber Knob Drives Cell Specificity in Epidemic Keratoconjunctivitis",
+      "url": "https://doi.org/10.1128/JVI.01010-16",
+      "section": "GD1a binding alone does not explain corneal tropism; type-specific molecular/cell evidence.",
+      "accessed": "2026-10-21",
+      "use": "Source-specific factual context, with original explanatory text. No portal/article artwork or passages copied. Coordinate data are preserved separately under archive terms."
+    },
+    {
+      "id": "atlas-joint-method",
+      "title": "Human Atlas \u00b7 joint transformation and representation record",
+      "url": "data/joints-evidence.json",
+      "section": "Transformations and limitations \u00b7 release 0.12.0",
+      "use": "App-specific reveal behaviour, not a medical reference."
+    },
+    {
+      "id": "hra-female-kidney-left",
+      "title": "HRA \u00b7 Female Kidney L",
+      "url": "https://doi.org/10.48539/HBM898.QGVV.734",
+      "section": "Pinned HRA v1.3 container; organ v1.2 \u00b7 6 May 2022",
+      "use": "Original object names, source coordinates and CC BY 4.0. Upstream review does not approve this application.",
+      "accessed": "2026-10-21",
+      "license": "CC BY 4.0"
+    }
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "version": "0.13.0",
+  "accessed": "2026-10-21",
+  "reviewStatus": "draft",
+  "expertReviewer": null,
+  "expertReviewedAt": null,
+  "medicalApproval": false,
+  "browserTested": false,
+  "upstreamCommit": "b036a91aaf7234f462b1249d4a5f4fb0e982f412",
+  "creators": [
+    "Kristen Browne",
+    "Heidi Schlehlein"
+  ],
+  "credit": "HuBMAP CCF 3D Reference Object Library, 2022; Browne, Schlehlein, Herr, Quardokus, Bueckle, B\u00f6rner. Created using Visible Human data from the US National Library of Medicine.",
+  "license": "CC BY 4.0",
+  "inputs": [
+    {
+      "file": "VH_F_Kidney_L.glb",
+      "sha256": "8ac1228e4db8c07cbf9f6c6dc7ca522c5b8d61f641927233a29ae6609b577403",
+      "bytes": 1330900,
+      "metadata": "kidney-female-left.md",
+      "metadataSHA256": "1691cb50142b7071e42d71cf266a9d06e66eeaba76845324ac17792129a87f85",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/models/VH_F_Kidney_L.glb",
+      "metadataURL": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/markdown/ref-organs/kidney-female-left.md",
+      "doi": "https://doi.org/10.48539/HBM898.QGVV.734",
+      "sourceId": "hra-female-kidney-left",
+      "reference": "female",
+      "sourceVersion": "1.2"
+    },
+    {
+      "file": "VH_F_Kidney_R.glb",
+      "sha256": "a67508e6948723d34a29fea2bc8c96931a8fe2f8a08293fd1c3161cfcf13968e",
+      "bytes": 1356976,
+      "metadata": "kidney-female-right.md",
+      "metadataSHA256": "9c7a6fbfe9eb295f3ce953f5f1aa7bc60f05f50e09c86009a05d0e69a525a970",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/models/VH_F_Kidney_R.glb",
+      "metadataURL": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/markdown/ref-organs/kidney-female-right.md",
+      "doi": "https://doi.org/10.48539/HBM487.ZGCW.688",
+      "sourceId": "hra-female-kidney-right",
+      "reference": "female",
+      "sourceVersion": "1.2"
+    },
+    {
+      "file": "VH_F_Ureter_L.glb",
+      "sha256": "90bdf4d8076691290dc89c3f212419bfdfc15018f210d54f359b162156206f46",
+      "bytes": 707996,
+      "metadata": "ureter-female-left.md",
+      "metadataSHA256": "ed10c39fe90f6a0cbc399e2054bf50aef15000ca88b718a623ac946b06864394",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/models/VH_F_Ureter_L.glb",
+      "metadataURL": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/markdown/ref-organs/ureter-female-left.md",
+      "doi": "https://doi.org/10.48539/HBM923.WCQQ.623",
+      "sourceId": "hra-female-ureter-left",
+      "reference": "female",
+      "sourceVersion": "1.1"
+    },
+    {
+      "file": "VH_F_Ureter_R.glb",
+      "sha256": "35259f8afd8850ed90cb3051d1d4d94575634bd28f6fa1513c906bdd4710bbb1",
+      "bytes": 637764,
+      "metadata": "ureter-female-right.md",
+      "metadataSHA256": "04de61f326a39000da3b4173c2ada6da91319cd551fd1aa1db2cb5f916f94919",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/models/VH_F_Ureter_R.glb",
+      "metadataURL": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/markdown/ref-organs/ureter-female-right.md",
+      "doi": "https://doi.org/10.48539/HBM669.RFNC.442",
+      "sourceId": "hra-female-ureter-right",
+      "reference": "female",
+      "sourceVersion": "1.1"
+    },
+    {
+      "file": "VH_F_Urinary_Bladder.glb",
+      "sha256": "9c5732fc9628cd192bb8c8f2b4bbf22b9822a0dff5378a0d366d2f3cb2205b6a",
+      "bytes": 765100,
+      "metadata": "urinary-bladder-female.md",
+      "metadataSHA256": "142c26db284047e833b166f7c502498a8dca0dd5fed55f11c2b453a5ed35ec2a",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/models/VH_F_Urinary_Bladder.glb",
+      "metadataURL": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/markdown/ref-organs/urinary-bladder-female.md",
+      "doi": "https://doi.org/10.48539/HBM235.KQNP.897",
+      "sourceId": "hra-female-bladder",
+      "reference": "female",
+      "sourceVersion": "1.1"
+    },
+    {
+      "file": "VH_M_Kidney_L.glb",
+      "sha256": "733eef9ec169796196470e538dc248c4397bce0ff7ed679f7b7eb0bb9f185612",
+      "bytes": 1536532,
+      "metadata": "kidney-male-left.md",
+      "metadataSHA256": "17e1b32a173f6981fa3151bc9a7f234984f78ecf2c9e5c23c421c4339da0a58c",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/models/VH_M_Kidney_L.glb",
+      "metadataURL": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/markdown/ref-organs/kidney-male-left.md",
+      "doi": "https://doi.org/10.48539/HBM562.JGPS.244",
+      "sourceId": "hra-male-kidney-left",
+      "reference": "male",
+      "sourceVersion": "1.2"
+    },
+    {
+      "file": "VH_M_Kidney_R.glb",
+      "sha256": "ff9821e0b8fb7fa6174a07b9cafb9f98bb25feca34ddc0e802beeefb24cd3779",
+      "bytes": 1546868,
+      "metadata": "kidney-male-right.md",
+      "metadataSHA256": "859ecaa8db31f40f3c73e4baedfffe77605d3d23de6aee1180925ae9591421a7",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/models/VH_M_Kidney_R.glb",
+      "metadataURL": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/markdown/ref-organs/kidney-male-right.md",
+      "doi": "https://doi.org/10.48539/HBM272.ZVPQ.979",
+      "sourceId": "hra-male-kidney-right",
+      "reference": "male",
+      "sourceVersion": "1.2"
+    },
+    {
+      "file": "VH_M_Ureter_L.glb",
+      "sha256": "b6e27766b5e5663fe31d96052caa49cd4fab782eed39367c26fec517b3ba0ebb",
+      "bytes": 682796,
+      "metadata": "ureter-male-left.md",
+      "metadataSHA256": "23e73de7c28b1329e5ecec6d43dc6b2ea06cd604001e67bdadfa2f66c6aba6cc",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/models/VH_M_Ureter_L.glb",
+      "metadataURL": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/markdown/ref-organs/ureter-male-left.md",
+      "doi": "https://doi.org/10.48539/HBM473.XWNL.438",
+      "sourceId": "hra-male-ureter-left",
+      "reference": "male",
+      "sourceVersion": "1.1"
+    },
+    {
+      "file": "VH_M_Ureter_R.glb",
+      "sha256": "be2d0331aed637f2f291a342ee760dda41d3418a9e2e9a4070e1e845e3b3e581",
+      "bytes": 540712,
+      "metadata": "ureter-male-right.md",
+      "metadataSHA256": "8691f3c640e9e879b1d822b049ca61889801852d66ac1841a38a6089d6131dc5",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/models/VH_M_Ureter_R.glb",
+      "metadataURL": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/markdown/ref-organs/ureter-male-right.md",
+      "doi": "https://doi.org/10.48539/HBM878.DBSR.759",
+      "sourceId": "hra-male-ureter-right",
+      "reference": "male",
+      "sourceVersion": "1.1"
+    },
+    {
+      "file": "VH_M_Urinary_Bladder.glb",
+      "sha256": "43b7f17e3f498d5e494a7757ce86c183ae458f83724ceaf922f6bdd6a35ff339",
+      "bytes": 198936,
+      "metadata": "urinary-bladder-male.md",
+      "metadataSHA256": "6df8ce9d3cf55734a183e8ef81d84c376931becd3879f2db06b8e1d63d78a49c",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/models/VH_M_Urinary_Bladder.glb",
+      "metadataURL": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/markdown/ref-organs/urinary-bladder-male.md",
+      "doi": "https://doi.org/10.48539/HBM934.DMHJ.898",
+      "sourceId": "hra-male-bladder",
+      "reference": "male",
+      "sourceVersion": "1.1"
+    }
+  ],
+  "assets": [
+    {
+      "file": "assets/female-urinary.glb",
+      "bytes": 6351420,
+      "sha256": "d39e30995d5914effcafc3abfab3051518a49434c9b4f1213907b1dc59a9c694",
+      "objects": 87,
+      "triangles": 258496,
+      "bounds": [
+        [
+          -0.1087215319275856,
+          -0.01799396425485611,
+          -0.139386385679245
+        ],
+        [
+          0.11316228657960892,
+          0.300632506608963,
+          0.0024150912649929523
+        ]
+      ],
+      "source": "hra-urinary-female"
+    },
+    {
+      "file": "assets/male-urinary.glb",
+      "bytes": 5824520,
+      "sha256": "0a506d87127665bf06fe5229fa68424f91beaade4bb16acdbe9f7ef002832bf8",
+      "objects": 79,
+      "triangles": 236881,
+      "bounds": [
+        [
+          -0.09693148732185364,
+          0.010439242236316204,
+          -0.06865017116069794
+        ],
+        [
+          0.10943610966205597,
+          0.35637569427490234,
+          0.054864414036273956
+        ]
+      ],
+      "source": "hra-urinary-male"
+    }
+  ],
+  "counts": {
+    "female": {
+      "objects": 87,
+      "vertices": 131966,
+      "normals": 131966,
+      "triangles": 258496,
+      "groups": {
+        "cover": 4,
+        "region": 4,
+        "medulla": 42,
+        "cortex": 2,
+        "drainage": 31,
+        "bladder": 4
+      }
+    },
+    "male": {
+      "objects": 79,
+      "vertices": 121155,
+      "normals": 121155,
+      "triangles": 236881,
+      "groups": {
+        "cover": 4,
+        "region": 4,
+        "cortex": 2,
+        "medulla": 38,
+        "drainage": 27,
+        "bladder": 4
+      }
+    }
+  },
+  "preservation": {
+    "baseline": "sources/hra-urinary/baseline-0.12-assets.json",
+    "sha256": "a94ed23b1b9e68fcb04bb44c1d33a7a1464ae6aabfceb01ced7e9c660600252f",
+    "priorAssets": 13
+  },
+  "transformations": [
+    "Interleaved source accessors unpacked without changing any Float32 position or normal. Ordered triangle values retained; runtime index encoding is UInt32.",
+    "Original glTF metre coordinates and axes retained. All source and parent nodes have no transforms. One display-only whole-scene recentering; no registration across reference bodies.",
+    "All ten source files retained. No decimation, smoothing, normal recomputation, welding, mirroring, rescaling, source geometry repair or invented connection. Source materials are replaced with teaching colours."
+  ],
+  "limitations": [
+    "Two separate reconstructed references, not a population norm or registered scan of the current whole-body references. Supplied left/right geometry is retained; independent bilateral segmentation is not asserted.",
+    "166 source selections: 87 female and 79 male. Repeated pyramids/calyces are source instances, not a complete count for every person. No one-to-one pyramid mapping across references.",
+    "No urethra, renal blood vessels, nephrons, microscopic tissue layers, measured capsule/cortex thickness, urine flow or dynamic wall motion is supplied.",
+    "Both bladder dome and base source surfaces are labelled fundus with UBERON:0006082. Runtime labels stay source-qualified and the conflict remains open; no corrected ontology identity is invented.",
+    "Male papillae remain in kidney GLBs despite metadata saying they were moved to ureter files. Female papillae are in ureter files. This is file organisation, not demonstrated sexual dimorphism.",
+    "Hilum and ureteral-orifice regions are distinguished from solid tissue bodies. Source surfaces do not establish a watertight lumen, urine junction or full vessel network.",
+    "Nephron and filtration-barrier diagrams are original concept schematics, not measured geometry or histology registered to either HRA reference.",
+    "Original source contributors/reviewers are not Human Atlas reviewers. Independent anatomy/histology/illustration and actual browser/Mac/iPad acceptance remain open."
+  ]
+}

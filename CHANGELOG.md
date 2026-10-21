@@ -1,5 +1,32 @@
 # Change log
 
+## 0.13.0 — 21 October 2026
+
+- Added separate female/male urinary studies: 87/79 exact HRA source selections,
+  preserving all 253,121 positions/normals and 495,377 ordered triangles from
+  ten pinned originals. Interleaved accessors, source coordinates and all 13
+  earlier 3D assets are preserved. Source-qualified bladder label conflicts,
+  papilla packaging discrepancy, missing urethra/vessels and region roles stay
+  explicit. Added layers, collecting views, reference switching and saved links.
+- Added two original nephron/filtration-interface diagrams with 16 selectable
+  targets and two unchanged CC BY human microscopy figures. MCD/control panels,
+  separate specimens, original scale/staining/depth colour and the shared
+  collecting system are explicit. No measured microscopic registration or flow.
+- Added original human 20S proteasome 5LE5 and D37 fiber-knob/glycan 3N0I
+  experiments, 32 exact source targets and source/assembly/missing-residue
+  dossiers. Preserved 57,152 coordinate rows without filling gaps. Separate
+  infection context stops at supported attachment, without a whole-virus or
+  complete-entry claim. Existing 6CMO data/viewer remain unchanged.
+- Added four guided routes/19 steps, 12 source-linked draft questions and local
+  versioned progress. Added local correction packets for 754 contexts across
+  16 modules, with explicit not-submitted states. Consolidated regional menu
+  links to keep the body structure list available. Added release byte inventory.
+- Passed urinary source, 172,096 route, 42,496 mesh visibility, 332 ray-picking,
+  64 framing and 864 pathway-route checks; molecular source/420-route/command
+  checks; 785 learning/review links and 754 correction-context checks. Inspected
+  offline geometry, SVG and original images. Medical/educational/virology,
+  actual browser/Mol*/Mac/iPad/accessibility and hosted-rollback gates stay open.
+
 ## 0.12.0 — 21 October 2026
 
 - Added `joints.html`: 25 source selections across glenohumeral,

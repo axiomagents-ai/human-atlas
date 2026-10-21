@@ -258,5 +258,45 @@
       ]
     ],
     "source": "open3d-upper-limb"
+  },
+  {
+    "file": "assets/female-urinary.glb",
+    "bytes": 6351420,
+    "sha256": "d39e30995d5914effcafc3abfab3051518a49434c9b4f1213907b1dc59a9c694",
+    "objects": 87,
+    "triangles": 258496,
+    "bounds": [
+      [
+        -0.1087215319275856,
+        -0.01799396425485611,
+        -0.139386385679245
+      ],
+      [
+        0.11316228657960892,
+        0.300632506608963,
+        0.0024150912649929523
+      ]
+    ],
+    "source": "hra-urinary-female"
+  },
+  {
+    "file": "assets/male-urinary.glb",
+    "bytes": 5824520,
+    "sha256": "0a506d87127665bf06fe5229fa68424f91beaade4bb16acdbe9f7ef002832bf8",
+    "objects": 79,
+    "triangles": 236881,
+    "bounds": [
+      [
+        -0.09693148732185364,
+        0.010439242236316204,
+        -0.06865017116069794
+      ],
+      [
+        0.10943610966205597,
+        0.35637569427490234,
+        0.054864414036273956
+      ]
+    ],
+    "source": "hra-urinary-male"
   }
 ]

@@ -1,0 +1,2034 @@
+{
+  "release": "0.13.0",
+  "asOf": "2026-10-21",
+  "files": [
+    {
+      "file": "app.js",
+      "bytes": 53428,
+      "sha256": "a0ce01aade677eb55a6d20b7fc3451ae82d72f56b17267924f7d8075de3928b5"
+    },
+    {
+      "file": "assets/bone-tissue/genthial-2017-figure8.jpg",
+      "bytes": 159479,
+      "sha256": "e98ff25b4942cceba909c95dcf2aa09979cb41abb9c5f9af54c181c8f3d04659"
+    },
+    {
+      "file": "assets/bone-tissue/yu-2020-figure4.png",
+      "bytes": 1811143,
+      "sha256": "938554c34fb84cb0e28086202ab95e7aecc4c0999960885e95f65e330d2c44e5"
+    },
+    {
+      "file": "assets/eye-preview.png",
+      "bytes": 92572,
+      "sha256": "2a62e22bfa5354447bf0fa10329a480f118ebd80c04316d537211cc6847e7854"
+    },
+    {
+      "file": "assets/eye-sample.glb",
+      "bytes": 2139048,
+      "sha256": "3c90c4e057586dbf6244af17d639d5b2b9bf0c6bae2294ab2770b8b874a818e0"
+    },
+    {
+      "file": "assets/female-knee.glb",
+      "bytes": 417556,
+      "sha256": "c67fd3a5dccf328a3c75989898372c72ebcd909b5321bee44d64dfe20fe025c0"
+    },
+    {
+      "file": "assets/female-lower-body.glb",
+      "bytes": 3724744,
+      "sha256": "9b75a20b4f71edb32ba06d69312f96b86b9f82bec92c0ddf7ed332092dc041a2"
+    },
+    {
+      "file": "assets/female-skeleton.glb",
+      "bytes": 3923688,
+      "sha256": "e3fbf536b3869ec464b4a8f47c839b2c62b109ea3149779d8629e46ebfabcd9a"
+    },
+    {
+      "file": "assets/female-skin.glb",
+      "bytes": 1561160,
+      "sha256": "03197d0f8366da9a24164d8c1476da8eadea9eaa2bba39cf1e0200712188cf6b"
+    },
+    {
+      "file": "assets/female-urinary.glb",
+      "bytes": 6351420,
+      "sha256": "d39e30995d5914effcafc3abfab3051518a49434c9b4f1213907b1dc59a9c694"
+    },
+    {
+      "file": "assets/male-bones.glb",
+      "bytes": 13095604,
+      "sha256": "78e386fed232234dcc9c07e71768fd9a450df11d0cfde8d05f960b062ca03e3f"
+    },
+    {
+      "file": "assets/male-shoulder.glb",
+      "bytes": 3261300,
+      "sha256": "79e8b0e014183156ce5b32e38cfb3f0bdda5cbd67464d10d3863a56771af8f80"
+    },
+    {
+      "file": "assets/male-skeleton.glb",
+      "bytes": 4501764,
+      "sha256": "37fa959df66af8b00d3184c61f7ce8e74ac7fe78309da099bca5e501447a8f04"
+    },
+    {
+      "file": "assets/male-skin.glb",
+      "bytes": 1446332,
+      "sha256": "1387df893d1128da07387ab0a2efc20a64ce02353660bb6c314524f8c52a5731"
+    },
+    {
+      "file": "assets/male-thigh.glb",
+      "bytes": 3692828,
+      "sha256": "60ff39049cc01db6e75cd347570b4298f424e8ab5739c3b40b3affd1ec345773"
+    },
+    {
+      "file": "assets/male-urinary.glb",
+      "bytes": 5824520,
+      "sha256": "0a506d87127665bf06fe5229fa68424f91beaade4bb16acdbe9f7ef002832bf8"
+    },
+    {
+      "file": "assets/molecules/3n0i.cif",
+      "bytes": 943473,
+      "sha256": "7c8298c57b85e993b5d008972f0d7168c07dbd69c5363d218b39050be34105c8"
+    },
+    {
+      "file": "assets/molecules/5le5.cif",
+      "bytes": 9818704,
+      "sha256": "e3f4fbd1ac6d9182a394bf857454d84dccc4cf3ae18852bb9fb3e5c832ca848a"
+    },
+    {
+      "file": "assets/open3d-joints.glb",
+      "bytes": 1287920,
+      "sha256": "778e2cf8e72cd7161bfbcf5f4733de46dcebaa34a500c2fbdcf6176475a03bd2"
+    },
+    {
+      "file": "assets/open3d-limb.glb",
+      "bytes": 5114880,
+      "sha256": "32d1e5a0314a30f9a2eda73d8b750f50c000b026595403b6c31d96edfe2ace4e"
+    },
+    {
+      "file": "assets/open3d-upper.glb",
+      "bytes": 4155796,
+      "sha256": "316cc8ce9d0ebd8c29994432a5b3d28cfb9b0836ec7f2f224e098b0e9f617982"
+    },
+    {
+      "file": "assets/pathway/6cmo.cif",
+      "bytes": 1258562,
+      "sha256": "0bc7458f77c9f74725b69cf51cc5d83f700d1701e307dd52ea034079987f6af0"
+    },
+    {
+      "file": "assets/pathway/cowan-2020-figure1.jpg",
+      "bytes": 602100,
+      "sha256": "a02c99040cab2f403f96a17992189225118b77c95642f78a9c2023d909777a20"
+    },
+    {
+      "file": "assets/pathway/lewis-2025-figure1.png",
+      "bytes": 2278263,
+      "sha256": "9595ab3612a2a7847211c2c3339a237275308b02dafa296439882b1c5561d7c6"
+    },
+    {
+      "file": "assets/pathway/lewis-2025-figure2.png",
+      "bytes": 3579827,
+      "sha256": "fa6c29090dfaae074f7a3d7cc0767b45b39d18eeeb62b270a1e779805f56e045"
+    },
+    {
+      "file": "assets/urinary/filtration.svg",
+      "bytes": 5461,
+      "sha256": "e96223c1c814250057627721a33460b9f4fb60e7072466096477405b5cc4cb77"
+    },
+    {
+      "file": "assets/urinary/nephron.svg",
+      "bytes": 5962,
+      "sha256": "b41a3e6c3a9039bb67e8326d510dae5f236cca47cd06a2d78ed84a54cb2f7785"
+    },
+    {
+      "file": "assets/urinary/siegerist-2017-figure1.jpg",
+      "bytes": 755360,
+      "sha256": "e15d306cca9ab621aba323a50176ee8cca924df80721ab561fda04225eb34c5d"
+    },
+    {
+      "file": "assets/urinary/siegerist-2017-figure2.jpg",
+      "bytes": 780297,
+      "sha256": "acdea4e97ebad4f74a05eeba425401b740c127b38e67f98e30215370f2ee6db4"
+    },
+    {
+      "file": "bone-tissue-data.js",
+      "bytes": 7165,
+      "sha256": "dad74c24db9ce66de49345a3f519d23bf44d52162bbfde1210b9b5f651dfc3c0"
+    },
+    {
+      "file": "bone-tissue-visuals.js",
+      "bytes": 6566,
+      "sha256": "98a89749aa3ac2b9dfcc0a17327a7faa1176024d1f81737c6d2fd4173f256617"
+    },
+    {
+      "file": "bone-tissue.css",
+      "bytes": 9416,
+      "sha256": "7063654ecc3064c894a877d347c30d3227f5145c869e784c4a12a5aa53794a77"
+    },
+    {
+      "file": "bone-tissue.js",
+      "bytes": 12162,
+      "sha256": "e06328728be9a8eb2bc74f2052ec727cf25c7b8294b69134f04fc6b38f1bed8e"
+    },
+    {
+      "file": "bone.html",
+      "bytes": 4657,
+      "sha256": "3934bbf4717d70a8614292af2784be91fdfa097b2269751b9cf7ab46df07a384"
+    },
+    {
+      "file": "coverage.js",
+      "bytes": 4629,
+      "sha256": "06dd3386fa7f0833b2d584edd81af9364458c63d8b31fc7e12b9037295942a69"
+    },
+    {
+      "file": "data/adenovirus-evidence.json",
+      "bytes": 18611,
+      "sha256": "f857445aff0e7feb344370d9a7dc0d56570871a88b7e4d651578cdf904eeb1bd"
+    },
+    {
+      "file": "data/assets.json",
+      "bytes": 6881,
+      "sha256": "7700260aa8172e0d2f3b4b80724b7a7b46d0c006c45fca9a1b26947d0efb8290"
+    },
+    {
+      "file": "data/bone-tissue-assets.json",
+      "bytes": 1549,
+      "sha256": "af43cbcbe5261c037b7a9e4c5895d6bc2d892da40e189b6198de9891a4b6564f"
+    },
+    {
+      "file": "data/bone-tissue-check.json",
+      "bytes": 831,
+      "sha256": "886164430a698ce464cb5d890c378fb60626669a7f011f762f05046c87ccbf19"
+    },
+    {
+      "file": "data/bone-tissue-evidence.json",
+      "bytes": 7328,
+      "sha256": "3f0ee100c2b9cb96f2165b9429ea7012b02331d4860470a3c37cc7d6c8538ca9"
+    },
+    {
+      "file": "data/coverage-evidence.json",
+      "bytes": 7068,
+      "sha256": "79fd23e27b92015b6bd660940d183057b13ac97a1ff453318d8a53e675f91352"
+    },
+    {
+      "file": "data/eye.json",
+      "bytes": 1452,
+      "sha256": "3edebc04d533935b37b62eda5aefdcad0fec6ff946881ca3dde1f8b02b1a4a34"
+    },
+    {
+      "file": "data/joints-check.json",
+      "bytes": 735,
+      "sha256": "2f8f573e4b1f61d28038949c24877366367e75bc25f37d223d1f4a6ff3050f86"
+    },
+    {
+      "file": "data/joints-evidence.json",
+      "bytes": 6707,
+      "sha256": "f72bae2b98ec2f0f891b09c94dc257068ba2b7167c9c2fd368ca96c46747d5e9"
+    },
+    {
+      "file": "data/joints-source-check.json",
+      "bytes": 1063,
+      "sha256": "1b84592027e0e72ef9caa52c6cb1fa4ea1e676e8f3ad0ced597eb4c0d95b522d"
+    },
+    {
+      "file": "data/joints-sources.json",
+      "bytes": 2899,
+      "sha256": "d13b49c33b3491c20b50e2c21f8192a30476df7cfddb489bdd8ca14fc6933750"
+    },
+    {
+      "file": "data/joints.json",
+      "bytes": 47784,
+      "sha256": "6b267da159f327165e04da6a76b53f11d31284c4b234d72011704f1114e916a2"
+    },
+    {
+      "file": "data/knee-evidence.json",
+      "bytes": 12443,
+      "sha256": "1c07ae5a570fc684d2bfb02abf8a0cc3292936246cb04560f5f47ceede31869c"
+    },
+    {
+      "file": "data/knee-source-check.json",
+      "bytes": 733,
+      "sha256": "1509660a7c36399094979a84ece2d13aa6c6043a212da57ce85e80f75051fa4f"
+    },
+    {
+      "file": "data/knee.json",
+      "bytes": 13889,
+      "sha256": "500192f9d171670fd647218c6a76efbd582636176f7e1a74c0a6e560d7af268d"
+    },
+    {
+      "file": "data/learning-review-check.json",
+      "bytes": 524,
+      "sha256": "aff20f963721818f91e6d1e1acc599b9a853ba22f1d62ec384307c15136e2dcf"
+    },
+    {
+      "file": "data/learning.json",
+      "bytes": 23812,
+      "sha256": "88407735541483887e0a201df564517def8decb351e9bb8bff2b899484f705b3"
+    },
+    {
+      "file": "data/limb-check.json",
+      "bytes": 573,
+      "sha256": "ed0388883b5277f9839c43ff2dc3c6b706f793c7ef9b16bb885e11e590248297"
+    },
+    {
+      "file": "data/limb-evidence.json",
+      "bytes": 5373,
+      "sha256": "478baf25e5ce5fa5eb6fd8489fc585fa8f9d20df0fadc60c69d168d1a0dcaca7"
+    },
+    {
+      "file": "data/limb-source-check.json",
+      "bytes": 1034,
+      "sha256": "3e1959bbcc885a0341568a4aa8c0951be83c917d228fc8ba59d0d75a860fc575"
+    },
+    {
+      "file": "data/limb-sources.json",
+      "bytes": 2397,
+      "sha256": "e431d66b495c62cb9234cf4f43c180c6af0a05c21ee12b5cb8e2d4fe5baa121f"
+    },
+    {
+      "file": "data/limb.json",
+      "bytes": 65552,
+      "sha256": "64780e4c2894a402513b1a67e79aeb7bad63fc4eaf00b31353dfb079e08d1a05"
+    },
+    {
+      "file": "data/lower-body-evidence.json",
+      "bytes": 25013,
+      "sha256": "7ea17633d9a19ff8fc73d761f7824bd9901edfe18d1b53772b7c99c0e4b74f4f"
+    },
+    {
+      "file": "data/lower-body.json",
+      "bytes": 81944,
+      "sha256": "4fc40d195782a4f1f6a76351f19662e1599651a3c9e0347f8b55544542c6458d"
+    },
+    {
+      "file": "data/male-bones-evidence.json",
+      "bytes": 7004,
+      "sha256": "7bd7c4c9bb3752cece7a786226814e32277292ae419203b30b98baedfe756cb8"
+    },
+    {
+      "file": "data/male-bones-source-check.json",
+      "bytes": 647,
+      "sha256": "fa6ed838651c57a2491921bac6ab9b7bfda9577810f4df5f356fc0d67c744c37"
+    },
+    {
+      "file": "data/male-bones.json",
+      "bytes": 332604,
+      "sha256": "20ab652cdc16411b46d34eaebf8bef576a4c037e16c86c74e2a85d6e6ab4aca8"
+    },
+    {
+      "file": "data/molecular-assets.json",
+      "bytes": 625,
+      "sha256": "2c917a98080a7b34d151d26f89ce5eae4323c8d8bc04c1f60627e54fa2ee920a"
+    },
+    {
+      "file": "data/molecular-catalogue.json",
+      "bytes": 25417,
+      "sha256": "b6728f85f0af7d2d0c03976191a4e511b264415ee0513130fd46a029b731b3ba"
+    },
+    {
+      "file": "data/molecular-check.json",
+      "bytes": 451,
+      "sha256": "6e49e339d0a204f4ab09b9473455d9ffd86f68759a6284c30c5dd2240cccb107"
+    },
+    {
+      "file": "data/molecular-source-check.json",
+      "bytes": 934,
+      "sha256": "f1bc9499390a5fdf530ba82b980ceb427fed43ea30568ccce0889eb7b5290b20"
+    },
+    {
+      "file": "data/molecular-sources.json",
+      "bytes": 5179,
+      "sha256": "a077c52071e3ec39fd4366b5e00c623e7f7cc0b26688104717b6a4a73228bfe3"
+    },
+    {
+      "file": "data/optimization.json",
+      "bytes": 12639,
+      "sha256": "ab8dec85f230b3ea02b684062f5b1876a0136ec8ae212a6dc1d54d663ddb90af"
+    },
+    {
+      "file": "data/pathway-assets.json",
+      "bytes": 4157,
+      "sha256": "50a73b5982c199da85d48c4fe638161a2b9be076f0f1572a1229854879f1a8a0"
+    },
+    {
+      "file": "data/pathway-evidence.json",
+      "bytes": 4622,
+      "sha256": "12d9b592f0a99bf1429dce6266f893311579be290858670f90270bf5c2bb6933"
+    },
+    {
+      "file": "data/phase-status.json",
+      "bytes": 16432,
+      "sha256": "b414b0e469f5742449ee9f1c12eba59b46c5723ee7eded0afd81a5c3163a0361"
+    },
+    {
+      "file": "data/proteasome-evidence.json",
+      "bytes": 19960,
+      "sha256": "790ded2b3957bd2a8b70d95fa3e8b34b1864a60d8b75be2028689bf9fbb51fe7"
+    },
+    {
+      "file": "data/provenance.json",
+      "bytes": 9257,
+      "sha256": "b87683a0cd7eaa7ffb1a9d8430c48d0eec967a92625a322342944a39185fd0de"
+    },
+    {
+      "file": "data/review-register.json",
+      "bytes": 39677,
+      "sha256": "0df97b6f5ff55b55bf851ecfc62644371faece9ddad791ac278c06604c35da5f"
+    },
+    {
+      "file": "data/review-targets.json",
+      "bytes": 166501,
+      "sha256": "429bf64d7ba4abce2fe7ec568c42bb1ca0d9f5bf1ab7ba1f7de06f18d967fa16"
+    },
+    {
+      "file": "data/shoulder-check.json",
+      "bytes": 716,
+      "sha256": "9ff78821fc88775996c3317f6b5caca7bd474808812fb85b73ef2350555a1168"
+    },
+    {
+      "file": "data/shoulder-evidence.json",
+      "bytes": 8736,
+      "sha256": "43cb7dffaac969785cc8d3ea7687aba8a82404775bbebc9d349d614fa43a491b"
+    },
+    {
+      "file": "data/shoulder-source-check.json",
+      "bytes": 684,
+      "sha256": "92104deac9e01481276b90e394b89f96ad1a5a49b8139147c79919cfa932e0db"
+    },
+    {
+      "file": "data/shoulder-sources.json",
+      "bytes": 4763,
+      "sha256": "764b87336dab43c9c48eb1a5aece44ed3a1abb187cc8b6fce37038d245d45f92"
+    },
+    {
+      "file": "data/shoulder.json",
+      "bytes": 82312,
+      "sha256": "2d6c6a2be26344f6b46d2026aca309113a63b689276bd6aa9c64fd5ceb934568"
+    },
+    {
+      "file": "data/sources.json",
+      "bytes": 34472,
+      "sha256": "686dd046844bfefa45bad317012c2634b7729711fee166f981b29a61f3f223d2"
+    },
+    {
+      "file": "data/structures.json",
+      "bytes": 48799,
+      "sha256": "9b20d8871b4f353f7d2a91b2461d43d247f4778bacfdd305e387145b52ea4a55"
+    },
+    {
+      "file": "data/thigh-check.json",
+      "bytes": 551,
+      "sha256": "90f47388ac54b5ef86555d992f3355bbf388e84a7a0d897a9104e9e7b3b0fd5e"
+    },
+    {
+      "file": "data/thigh-evidence.json",
+      "bytes": 7735,
+      "sha256": "b18f238ef0cae68beee4f6c2eebc204adb3e72de363722e92723c2994f719d3e"
+    },
+    {
+      "file": "data/thigh-source-check.json",
+      "bytes": 605,
+      "sha256": "a91827e39e03d496d3a3c889271f0cd9a74920dff63c4738ca2be1cbfda4988d"
+    },
+    {
+      "file": "data/thigh-sources.json",
+      "bytes": 3349,
+      "sha256": "6bc70c498e50e35c83be9b4b454c205472b729f96615041f927c8dd359507dd5"
+    },
+    {
+      "file": "data/thigh.json",
+      "bytes": 45955,
+      "sha256": "52e7ff1ad4cb205149ef40f68c921d2e16782ee770e02a46f28e031d16e9dd4a"
+    },
+    {
+      "file": "data/upper-check.json",
+      "bytes": 712,
+      "sha256": "87f5271834040b38d0268efecd2bbff718e3d5c599d0924837cef7bd943083cc"
+    },
+    {
+      "file": "data/upper-evidence.json",
+      "bytes": 6661,
+      "sha256": "199c2c20a331461302807b84a7d10be479c79656d5b56e9891fe58daed253a17"
+    },
+    {
+      "file": "data/upper-source-check.json",
+      "bytes": 1033,
+      "sha256": "1c8f3c3c40c9a064dfb345898c6d0bede080ea12b23f803212da9adb8ee440c9"
+    },
+    {
+      "file": "data/upper-sources.json",
+      "bytes": 2312,
+      "sha256": "424cbf5ecd2006889b5650848121c32d6dd0d8ac4533a9a5c6bbd020fcbc866e"
+    },
+    {
+      "file": "data/upper.json",
+      "bytes": 95211,
+      "sha256": "5d2e51c8ca5726b1a61c88efbbb5deb9031fd53468079ad313a852fb310dcaaf"
+    },
+    {
+      "file": "data/urinary-check.json",
+      "bytes": 668,
+      "sha256": "467b128f32a9abaa5264e1ff15e2c0f5c31e6eb3a5e9d0e3b2376ad3b5e1acdd"
+    },
+    {
+      "file": "data/urinary-evidence.json",
+      "bytes": 12205,
+      "sha256": "f51bad768dbb401071fdd12a5c96b6df1f728148be4b1c7a1c3ab155eca383d3"
+    },
+    {
+      "file": "data/urinary-pathway-evidence.json",
+      "bytes": 5346,
+      "sha256": "86426d89a6302baa0b5154ad4d5e7f9e069723519a15aa9abf7bc0bed71cb27c"
+    },
+    {
+      "file": "data/urinary-source-check.json",
+      "bytes": 542,
+      "sha256": "69fd5846f08adfcf775e3cf18640533214925c222592a475a17e4baf38af8333"
+    },
+    {
+      "file": "data/urinary-sources.json",
+      "bytes": 7448,
+      "sha256": "c72b047c0fdce9413c6db49a32fd53e396598ebc4c5cbe18e5ef2527a46a09b2"
+    },
+    {
+      "file": "data/urinary.json",
+      "bytes": 345044,
+      "sha256": "203ed0ebaaa8c7f577ba1057efe4df80a517505e163cad6a823e0b68624f53ea"
+    },
+    {
+      "file": "icon.svg",
+      "bytes": 354,
+      "sha256": "bcbe06988122c98cd519d4fa14589e467d5a05254aeca5cf90e3985edbe6bbb0"
+    },
+    {
+      "file": "index.html",
+      "bytes": 11737,
+      "sha256": "175cd00bbe974a9e24dc6d03f28904aea07f65a27e118dc87e57eb85147cec6a"
+    },
+    {
+      "file": "joints-state.js",
+      "bytes": 3414,
+      "sha256": "d54c99ca64b4db16beaf0d35c21587edcd1eb00fac6d1cf62a0819b9ca11e94b"
+    },
+    {
+      "file": "joints-viewer.js",
+      "bytes": 1991,
+      "sha256": "d963d17dba2ded72c46fcc0fa733884e5908f9cb60433aec5b91a9d1ba59e33f"
+    },
+    {
+      "file": "joints.css",
+      "bytes": 2110,
+      "sha256": "1d74cfc014802136bd26da152e18ecd51b71324b862db0461be77cc316c7921b"
+    },
+    {
+      "file": "joints.html",
+      "bytes": 8573,
+      "sha256": "d9c769f829b5b84067b62d3d99995f8a13ef1752edb87ac602cf6fba4a6cad27"
+    },
+    {
+      "file": "joints.js",
+      "bytes": 16824,
+      "sha256": "fdf58d6ae01bffe6f5eccb102fa7cf146429960eaf6d7ae62645b92c3a91376f"
+    },
+    {
+      "file": "knee.css",
+      "bytes": 997,
+      "sha256": "40ef5adf55ac3e42e54f47d34e9ede6d8b2a2c93de5ca82f639b193177d1f23e"
+    },
+    {
+      "file": "knee.js",
+      "bytes": 7877,
+      "sha256": "becdbffd115dd38605d1099de0ab023813797aca0e85a601c2eb7881f14a469c"
+    },
+    {
+      "file": "learn.html",
+      "bytes": 2624,
+      "sha256": "7b10340cd6fc034273fcd1cb57c1eea159c83ecfe1fa0efd8bd86ed7d6ae6332"
+    },
+    {
+      "file": "learning-state.js",
+      "bytes": 1324,
+      "sha256": "b3ff0210efdca8bf34a901595be30aa32f2b99b78c93b528544c572d32cca6ba"
+    },
+    {
+      "file": "learning.css",
+      "bytes": 3488,
+      "sha256": "81d82c1ad93cd9f6556a124faa00ce01ad750dbd17195e78bf03b7a4b0b387cb"
+    },
+    {
+      "file": "learning.js",
+      "bytes": 6498,
+      "sha256": "9db251b365af82c775b6059a816e773d17482d821b240c8630b42ce7000959de"
+    },
+    {
+      "file": "limb-state.js",
+      "bytes": 2755,
+      "sha256": "3ed39c21672798c1c9f3d754b21a7f092b2f8c5a7771bae835145410119fc0cd"
+    },
+    {
+      "file": "limb-viewer.js",
+      "bytes": 1863,
+      "sha256": "6a5e34fb58c7e13ecc8a851556c75ef8added11523094bda30b4124ba5319474"
+    },
+    {
+      "file": "limb.html",
+      "bytes": 7445,
+      "sha256": "24688798df0b206745dee679021feecc156bb56edf498a82a90ec114b919a264"
+    },
+    {
+      "file": "limb.js",
+      "bytes": 15004,
+      "sha256": "ef03b10891b6d60aa8afa7ca147d88344b16f86f1c9173cd8693b8aa2b7a0396"
+    },
+    {
+      "file": "lower-body.js",
+      "bytes": 6373,
+      "sha256": "564716ad8ecffeb1d2939e1c5543eb7ef76dd36eb62e890c818e8e37672f6ba5"
+    },
+    {
+      "file": "male-bones.css",
+      "bytes": 621,
+      "sha256": "d28f49dc46e47197616c258592a8a765e74dd50b83b8249d12851103d2b503b0"
+    },
+    {
+      "file": "male-bones.js",
+      "bytes": 6872,
+      "sha256": "62a8628559d73a0c01d04ba684c142c087a54e12c094fb36744222aeecf21798"
+    },
+    {
+      "file": "molecular-state.js",
+      "bytes": 1341,
+      "sha256": "3af6d2dab07cf3b9328694acdbc52b2cd1fbfe16e6a0c678e6f29f3a5db01bc7"
+    },
+    {
+      "file": "molecular.css",
+      "bytes": 4709,
+      "sha256": "4a20db29246d73b5dab4a778475fe18ed802f42ff36276c0cbe398d59f02841c"
+    },
+    {
+      "file": "molecular.html",
+      "bytes": 4905,
+      "sha256": "785577ce75de8976c756cadb391d6e7acfa397345daa4996c5b0186f86c53a66"
+    },
+    {
+      "file": "molecular.js",
+      "bytes": 8779,
+      "sha256": "995a747d749c6449eff624bd3d14168929663e7862529ea4b00e7845b1aae7a9"
+    },
+    {
+      "file": "molecule.css",
+      "bytes": 1213,
+      "sha256": "01d7ee23d7b41e41101f12940873420462a26d9b6a9b9423364060becb429f3a"
+    },
+    {
+      "file": "molecule.html",
+      "bytes": 1245,
+      "sha256": "ad7d80ebd51a522656a99d79fa6729eecf98964c3332cc1533cee76a8c334d3e"
+    },
+    {
+      "file": "molecule.js",
+      "bytes": 2218,
+      "sha256": "f8523db94f63cb8a5801ea44f80eb791828e09b3b89304923bfcb2d3fff7f065"
+    },
+    {
+      "file": "pathway-data.js",
+      "bytes": 5751,
+      "sha256": "0d8ffeaa85fccd43987e99905d021ba32ecb812ff7ec35e04311293b494ae212"
+    },
+    {
+      "file": "pathway-visuals.js",
+      "bytes": 6834,
+      "sha256": "f9f75a9e840527f4f985937e22535d5b649b234acae3dcf954b6be8f68e93c5e"
+    },
+    {
+      "file": "pathway.css",
+      "bytes": 10336,
+      "sha256": "f3674e4c8aac760f33acfcdd36c4eac5765b8973f174f4bc03a2afbce604813e"
+    },
+    {
+      "file": "pathway.js",
+      "bytes": 18591,
+      "sha256": "dc671a0d1e7537f5f16bd1c1488c71f45695ad1941826cf9e1b778cf4c143f34"
+    },
+    {
+      "file": "research-molecule.html",
+      "bytes": 1155,
+      "sha256": "9652bc6557a40d6821ac3f6e30311d54b05de3810bf343c332d23e2a4031a48f"
+    },
+    {
+      "file": "research-molecule.js",
+      "bytes": 2940,
+      "sha256": "0cd0043ce269c3b79b21ff1d82d956bb0b530bdd4cf2952c7ebb13a3e476278e"
+    },
+    {
+      "file": "review-state.js",
+      "bytes": 1484,
+      "sha256": "4fcb92cfe6f269788d111b78789155dce50b51f380031348e8be582af3c23e29"
+    },
+    {
+      "file": "review.css",
+      "bytes": 2757,
+      "sha256": "db1f565a23542548dcd93b21f92eb43d1f43b6f1171025fcb1b32f340fc24f29"
+    },
+    {
+      "file": "review.html",
+      "bytes": 4640,
+      "sha256": "6437ad3b7b5b53b3442f181893d57c48d1b937201175fa3490a81784b925f2ef"
+    },
+    {
+      "file": "review.js",
+      "bytes": 5322,
+      "sha256": "a8d48ffb44a8b9de4b188d22ccdfff78b58ceeaefd169595e30ba31a029a04d4"
+    },
+    {
+      "file": "shoulder-state.js",
+      "bytes": 3155,
+      "sha256": "8d6f6cd55676db7b7a7e6a754c8c5cc43d1af5bbb6c0a7ba0a2d4232df4fba69"
+    },
+    {
+      "file": "shoulder-viewer.js",
+      "bytes": 2117,
+      "sha256": "88b3beebfeeee533cd907c8cf5cd2d7b93e23a7607dd04c1cc8e30a6ea77ecb5"
+    },
+    {
+      "file": "shoulder.css",
+      "bytes": 1861,
+      "sha256": "47def2917200367261c59782afaa2b5d50092f9afa667c77577af044a22b8707"
+    },
+    {
+      "file": "shoulder.html",
+      "bytes": 8828,
+      "sha256": "1a957a87fcb3ff3ab4e2a27dd734e7e5fbbd701b4400879e041fb974614e3fb4"
+    },
+    {
+      "file": "shoulder.js",
+      "bytes": 17496,
+      "sha256": "100297a9f223c9918c2789a2bf2e0febd29127dec57f1aec000b96ff3eb3d003"
+    },
+    {
+      "file": "sources/3d-vh-f-skin.md",
+      "bytes": 1993,
+      "sha256": "431b43d3cd5e9114c60959625fafeb0e16acf232e932138fbb89b853f660cdea"
+    },
+    {
+      "file": "sources/3d-vh-f-united.md",
+      "bytes": 1813,
+      "sha256": "ad7566a1ba3e0fc361601eadf66e9471c6d6240d7de77ab23bf0da4f1ec4b811"
+    },
+    {
+      "file": "sources/6cmo-entry.json",
+      "bytes": 21058,
+      "sha256": "aa77bb1201ec70e0910e5d049ad42327460cfd75598d57f33fe54fde6fa7278e"
+    },
+    {
+      "file": "sources/BMFToolkit-LICENSE.txt",
+      "bytes": 1057,
+      "sha256": "6ec45e78555ea5fac185e3dbb644232cac36a7e2644041a1ed28b9f9e573b778"
+    },
+    {
+      "file": "sources/BMFToolkit-README.txt",
+      "bytes": 1570,
+      "sha256": "af35e31d146bf45b1d763ec4b6fd5bbb7ea12ec31d8ac55320326e5a53c29462"
+    },
+    {
+      "file": "sources/bp3d-detail/isa_element_parts.txt",
+      "bytes": 1081344,
+      "sha256": "ff0df5b446ab3cf5e6f7edeff2ee6ec181bee18ec6e71c0e964c7d72681e8761"
+    },
+    {
+      "file": "sources/bp3d-detail/isa_parts_list_e.txt",
+      "bytes": 128086,
+      "sha256": "ab7796deedd49205e77f3609a1cb8c53e2bbee14ecb5c9a6ca05227469780513"
+    },
+    {
+      "file": "sources/bp3d-detail/partof_element_parts.txt",
+      "bytes": 651179,
+      "sha256": "3f5f6df1028eb122b30de77c711597b6bb8e5541658e5985859fd228adbf88ea"
+    },
+    {
+      "file": "sources/bp3d-detail/partof_parts_list_e.txt",
+      "bytes": 59351,
+      "sha256": "9224080557053e6f1322f1e13ab27f0ecde0db19bb3b505f0631afad230eeebd"
+    },
+    {
+      "file": "sources/bp3d-shoulder/base-0.9-payloads.json",
+      "bytes": 9494,
+      "sha256": "503abef32a28bcec5f869860b0a4248318e2edcfa720138fb46f2bbb96137099"
+    },
+    {
+      "file": "sources/bp3d-shoulder/FJ1467.obj",
+      "bytes": 92591,
+      "sha256": "2f69f1a13c836539abca85d9b77f55f96319ad3fdd75c62f498eabe49b266bfe"
+    },
+    {
+      "file": "sources/bp3d-shoulder/FJ1468.obj",
+      "bytes": 223657,
+      "sha256": "09eebb4a8d72c91936b0bfde7f35829a58f56103ac158f559186698458bcc616"
+    },
+    {
+      "file": "sources/bp3d-shoulder/FJ1477.obj",
+      "bytes": 182250,
+      "sha256": "1d1c3b42eec0dffe696bd25cffa81784c87c15f16c9605050fdf1cb2f47698dd"
+    },
+    {
+      "file": "sources/bp3d-shoulder/FJ1478.obj",
+      "bytes": 105386,
+      "sha256": "2442d2b5ac30c5da42e72eeff83d143df51c7617001cbc6552096a504f29bc07"
+    },
+    {
+      "file": "sources/bp3d-shoulder/FJ1479.obj",
+      "bytes": 113287,
+      "sha256": "acc48f746bd07a117357a9c49a1a9850c96b85d7c63cf90a662a45717875a315"
+    },
+    {
+      "file": "sources/bp3d-shoulder/FJ1480.obj",
+      "bytes": 61608,
+      "sha256": "1ea653667afa5ff0bf0e01d71ac648819655241c130e8dd1778ed2f9561c34c5"
+    },
+    {
+      "file": "sources/bp3d-shoulder/FJ1485.obj",
+      "bytes": 104059,
+      "sha256": "5c2e838a39547c4cdbb799cd5a54258d4ff76ab54b2859aecbfae2ba4588c5d4"
+    },
+    {
+      "file": "sources/bp3d-shoulder/FJ1486.obj",
+      "bytes": 127901,
+      "sha256": "be5f40b153fd6ce0c8c274eb4c26be8d1a29b4bbe75dd0e4a0dfe5c4d251fa03"
+    },
+    {
+      "file": "sources/bp3d-shoulder/FJ1488.obj",
+      "bytes": 39761,
+      "sha256": "7eb9835056883a0e35954d39ff930c4c8c32d41db000e9f0d656e3c663401e56"
+    },
+    {
+      "file": "sources/bp3d-shoulder/FJ1500.obj",
+      "bytes": 69844,
+      "sha256": "28f61376a3a88a28d14c44e1c20e9b7a34129772c130afa003daceac801455b1"
+    },
+    {
+      "file": "sources/bp3d-shoulder/FJ1504.obj",
+      "bytes": 231733,
+      "sha256": "fdcbfd01f93e2d24bd73f5cb259a311c9f9e90de08c41573439844eef5f605dd"
+    },
+    {
+      "file": "sources/bp3d-shoulder/FJ1506.obj",
+      "bytes": 76172,
+      "sha256": "793771eceb64385269ddeeb09245e8c53b67499194f6fa98049b5e17aafa8e0c"
+    },
+    {
+      "file": "sources/bp3d-shoulder/FJ1507.obj",
+      "bytes": 93150,
+      "sha256": "217aa2d39fdaa682998c8a1a1ffe9c8b37fed881edbbeb8ed5c633fa1541eaac"
+    },
+    {
+      "file": "sources/bp3d-shoulder/FJ1508.obj",
+      "bytes": 38012,
+      "sha256": "f56e595b86cea659891664706cd4443acddd8dc69e4e5bb3855445eef302641a"
+    },
+    {
+      "file": "sources/bp3d-shoulder/FJ1512.obj",
+      "bytes": 161507,
+      "sha256": "2173b7cce29f11036907b80e068e9bd6c16f22359d6e7994af9684454b99b4d5"
+    },
+    {
+      "file": "sources/bp3d-shoulder/FJ1513.obj",
+      "bytes": 157136,
+      "sha256": "ef8308c92fd0d01d8c0d7ffd9238305eefc2f28710d7bb58f451512abdc08e99"
+    },
+    {
+      "file": "sources/bp3d-shoulder/FJ2264.obj",
+      "bytes": 201718,
+      "sha256": "a7aaef0dc149e6b481057266ee1b9a41720e0400a70697fbb5c15e7f8dd06187"
+    },
+    {
+      "file": "sources/bp3d-shoulder/FJ2268.obj",
+      "bytes": 108257,
+      "sha256": "192c0b2607e669dc89a6eadd2c11f2fff904f010e4dca81822209865df7e5752"
+    },
+    {
+      "file": "sources/bp3d-shoulder/FJ2269.obj",
+      "bytes": 130875,
+      "sha256": "24438422321aa6665de6394aa39e79fdeabdf2bc56427a3419da4dc630546464"
+    },
+    {
+      "file": "sources/bp3d-shoulder/FJ2270.obj",
+      "bytes": 1177969,
+      "sha256": "9340492869064c52e522a426c4c2bdb73f0ccfc8392dee56f01a8186f6187ba5"
+    },
+    {
+      "file": "sources/bp3d-shoulder/FJ2271.obj",
+      "bytes": 191590,
+      "sha256": "ce5b122fcc19c637684c1de1661697b03d487f3b013e8b4313fb095f81118813"
+    },
+    {
+      "file": "sources/bp3d-shoulder/FJ2272.obj",
+      "bytes": 1491867,
+      "sha256": "b57bd07b9e940b76500243e88b2d0f32fac59fff6ddea84419b254c82a6256f8"
+    },
+    {
+      "file": "sources/bp3d-shoulder/FJ2273.obj",
+      "bytes": 46379,
+      "sha256": "37154eff6530ba3cb17412723850f45c3ee5be9d0d9b78e737c7a1f356c87b3c"
+    },
+    {
+      "file": "sources/bp3d-shoulder/FJ2277.obj",
+      "bytes": 141227,
+      "sha256": "dd048b36f91cc5b0f16bc5a7bae5bca66aaaf0e3a95c1e2b5e55c397062c1647"
+    },
+    {
+      "file": "sources/bp3d-shoulder/FJ2287.obj",
+      "bytes": 151584,
+      "sha256": "82a121207952ed3f38b387186dbccef17f76fd6f2e90b080dc045796430a30f4"
+    },
+    {
+      "file": "sources/bp3d-shoulder/FJ2291.obj",
+      "bytes": 58208,
+      "sha256": "72f4c8d4e8465447611464bfa74df78924ffeaa9fc9829af32a4082518b6c02b"
+    },
+    {
+      "file": "sources/bp3d-shoulder/FJ2292.obj",
+      "bytes": 66898,
+      "sha256": "19ad27ed37b4fdc61653588976e81e138f28b063c52b270e5cdfb93364eac58b"
+    },
+    {
+      "file": "sources/bp3d-shoulder/FJ2298.obj",
+      "bytes": 48481,
+      "sha256": "41050856a7c2cbb79984a78346a0e3dc13e271758a04012f2283fee2182a2f29"
+    },
+    {
+      "file": "sources/bp3d-shoulder/FJ2299.obj",
+      "bytes": 30853,
+      "sha256": "33e6404f1b8680e62a83624d352991e69e6929c8b087a6b62dee74e79264e90e"
+    },
+    {
+      "file": "sources/bp3d-shoulder/FJ2303.obj",
+      "bytes": 117581,
+      "sha256": "7f065a02471a2664b8d258786de9eaa0a5923bdb3c346cc818908ba07faf243d"
+    },
+    {
+      "file": "sources/bp3d-shoulder/FJ2304.obj",
+      "bytes": 27672,
+      "sha256": "b82a47ccca2bb3affd63d8d1f86ad7c79a5a725bcbeb60a25711f1cd3275494e"
+    },
+    {
+      "file": "sources/bp3d-shoulder/FJ2305.obj",
+      "bytes": 128994,
+      "sha256": "b7d085f37da4801db31307961a176357a1d3a11e226c290e9883455376e9e254"
+    },
+    {
+      "file": "sources/bp3d-shoulder/FJ2306.obj",
+      "bytes": 100744,
+      "sha256": "172efef489fc9d6344d08dabff885ca31c27ed973215540291e1a9145041d996"
+    },
+    {
+      "file": "sources/bp3d-shoulder/FJ2341.obj",
+      "bytes": 159332,
+      "sha256": "0468a157795c7346d964d1884627464d5cfe9c4c8bcc84661aefdb2bc2d18259"
+    },
+    {
+      "file": "sources/bp3d-shoulder/FJ3349.obj",
+      "bytes": 42701,
+      "sha256": "0f824e639b13ea02959734a0d9bd8d7ca67d0b51f531a138d769e1d3b22e0c98"
+    },
+    {
+      "file": "sources/bp3d-shoulder/FJ3362.obj",
+      "bytes": 68321,
+      "sha256": "9a111cac8351e79dd1315aea90108fe56f78e4bf0159473e6ad727ba91b60e6d"
+    },
+    {
+      "file": "sources/bp3d-shoulder/FJ3368.obj",
+      "bytes": 256564,
+      "sha256": "85f5445a11ecb029b027db0b9b34933982836d442b19ff531d1ca35a3bc3a237"
+    },
+    {
+      "file": "sources/bp3d-shoulder/FJ3384.obj",
+      "bytes": 1743768,
+      "sha256": "1641b04e55f9d75bdd6f1f4f07ea596e5dea0a8cb6b348bff47281b8a0bc6e5d"
+    },
+    {
+      "file": "sources/bp3d-shoulder/FJ3391.obj",
+      "bytes": 54174,
+      "sha256": "0aad73148e036c980ab24dfa675fcc1f109e5c60d82c12f3696420cf93cb4a98"
+    },
+    {
+      "file": "sources/bp3d-shoulder/FJ3579.obj",
+      "bytes": 27662,
+      "sha256": "1fb9231343dce90a8d62061c63e0102eb72d117f131eda7876abfeb0060b6ad3"
+    },
+    {
+      "file": "sources/bp3d-shoulder/FJ3587.obj",
+      "bytes": 22980,
+      "sha256": "3ed476e466dbc681e284005f910b546a97ac24999236cae1ec7487149da7bb53"
+    },
+    {
+      "file": "sources/bp3d-thigh/FJ1395.obj",
+      "bytes": 341489,
+      "sha256": "0c22806bfd2a0f8745023a7d438250411f9d013f3d966c5c75335f5b57f8e142"
+    },
+    {
+      "file": "sources/bp3d-thigh/FJ1401.obj",
+      "bytes": 109236,
+      "sha256": "388e7598162d73b22c18d198b9fa4abb5359eb95ffbbfbf0941740df85e0a4f6"
+    },
+    {
+      "file": "sources/bp3d-thigh/FJ1402.obj",
+      "bytes": 174040,
+      "sha256": "f5165be945dbae2a81a1261b5f5c169c9ba677e80c70af263a08efc2f57f3f53"
+    },
+    {
+      "file": "sources/bp3d-thigh/FJ1403.obj",
+      "bytes": 478061,
+      "sha256": "e9a3ed2907b10d8f4d93c78f04eb0c4b3b96a44230958b90979a0d7142695fdd"
+    },
+    {
+      "file": "sources/bp3d-thigh/FJ1421.obj",
+      "bytes": 227763,
+      "sha256": "82d12d8359e66303a7e5a21c2b9b24b26d33b8bbeab55f8f97c87881e25e5fa7"
+    },
+    {
+      "file": "sources/bp3d-thigh/FJ1427.obj",
+      "bytes": 97969,
+      "sha256": "8dfb6a8868ddbf1e72679a821fb79ed49573ed6ceab40108bd0d5b8c109171ba"
+    },
+    {
+      "file": "sources/bp3d-thigh/FJ1433.obj",
+      "bytes": 389745,
+      "sha256": "a5f75907d784dd2a44d7efa96cb31009aba2afe43465336b105561751b19f8ef"
+    },
+    {
+      "file": "sources/bp3d-thigh/FJ1434.obj",
+      "bytes": 270306,
+      "sha256": "670d0351a8f017d4792ee7c5780557b5468a298e128cf44da9443d2712d24eb7"
+    },
+    {
+      "file": "sources/bp3d-thigh/FJ1435.obj",
+      "bytes": 307942,
+      "sha256": "1fdce0f7db538e4731207af06a293e41037c2474192f61ca2cb5b0d663b16894"
+    },
+    {
+      "file": "sources/bp3d-thigh/FJ1436.obj",
+      "bytes": 195220,
+      "sha256": "a9351992df5093e761784b73ca3f4a7d09d0c997e3cef2f840a45b863eb7097d"
+    },
+    {
+      "file": "sources/bp3d-thigh/FJ1441.obj",
+      "bytes": 305079,
+      "sha256": "c609da3e64f0fc6c295b66b575503e61cacc8bfd9a5e5ec9b79e4eb476da5bab"
+    },
+    {
+      "file": "sources/bp3d-thigh/FJ1442.obj",
+      "bytes": 464679,
+      "sha256": "f67be78d7d0ddc6e78c0683ce4bd5be7492e4137f8661bc54039cbf535a88880"
+    },
+    {
+      "file": "sources/bp3d-thigh/FJ1443.obj",
+      "bytes": 317804,
+      "sha256": "5bdb79f52849241e20ff2280332f20efd38f1b4bda1fb1337e10a5c3e466002b"
+    },
+    {
+      "file": "sources/bp3d-thigh/FJ1444.obj",
+      "bytes": 124350,
+      "sha256": "c071097501796cee5ff2a011b3d84c7bea4cb153241fce0f8b0a73d070bd990f"
+    },
+    {
+      "file": "sources/bp3d-thigh/FJ2057.obj",
+      "bytes": 331542,
+      "sha256": "b9a4618409103711ee922dac578f542734951f4bc65fa1368b12bdec331bc930"
+    },
+    {
+      "file": "sources/bp3d-thigh/FJ2135.obj",
+      "bytes": 404052,
+      "sha256": "4e74f0301c15232ce6cb744bd0439d779a9a77eef51b3cf26bab15a632ad2a95"
+    },
+    {
+      "file": "sources/bp3d-thigh/FJ2143.obj",
+      "bytes": 44505,
+      "sha256": "d9decbcc37ddafa41a0c01e316cff52a9259ed5292ddf2e199cf09414e872bae"
+    },
+    {
+      "file": "sources/bp3d-thigh/FJ2144.obj",
+      "bytes": 39050,
+      "sha256": "16f9661f23ad65a5856cf50be867e5ef282ea73fae50b853d44d9ab22676b1ab"
+    },
+    {
+      "file": "sources/bp3d-thigh/FJ2145.obj",
+      "bytes": 2029380,
+      "sha256": "dee8dea4b9f286f40abec150d46f04bc1a1bb2f1a78c91c2431c4d225c33f925"
+    },
+    {
+      "file": "sources/bp3d-thigh/FJ2158.obj",
+      "bytes": 67041,
+      "sha256": "1f8a97a4d0624c081ab2f274e4f8c6a967a411a48b4dba37fb436fba3bb2b6fd"
+    },
+    {
+      "file": "sources/bp3d-thigh/FJ2170.obj",
+      "bytes": 1088013,
+      "sha256": "4bc14302e06ca2162a6df730a7d9f8549b5e6e9b919ce34e35bbdbeec1b088b0"
+    },
+    {
+      "file": "sources/bp3d-thigh/FJ2171.obj",
+      "bytes": 1090014,
+      "sha256": "b54fb1bed98c0159e1c8501d3211d43080a085fb498d5c992015afc49e1e3dbc"
+    },
+    {
+      "file": "sources/bp3d-thigh/FJ2201.obj",
+      "bytes": 183152,
+      "sha256": "a94f2f4b3f0bfc81742e6483ef889ba9e920ac7d9c49ffbf76d404407446a811"
+    },
+    {
+      "file": "sources/bp3d-thigh/FJ2202.obj",
+      "bytes": 67227,
+      "sha256": "721a14350bd7ed82e62a7ac3d785cb5f272b4786c514b086a080a77903456895"
+    },
+    {
+      "file": "sources/bp3d-thigh/FJ3152.obj",
+      "bytes": 149387,
+      "sha256": "99de26e5435a8397b6f39b44ada75319d5e8fa1433e1ea38fdd8de9e079ed9a9"
+    },
+    {
+      "file": "sources/bp3d-thigh/FJ3365.obj",
+      "bytes": 192114,
+      "sha256": "5eff0f92905dd45bd0e79b1de0144dc15988c73c683468163255ba1452d58037"
+    },
+    {
+      "file": "sources/bp3d-thigh/FJ3366.obj",
+      "bytes": 69197,
+      "sha256": "d03fee02cf8eefad1ecfcb9246e3f43ad3c4615c21ce08dc5e2b6901c6395a86"
+    },
+    {
+      "file": "sources/bp3d-thigh/FJ3381.obj",
+      "bytes": 19205,
+      "sha256": "b513b8cb6b37e3eb4211fd35a4469efdf79de37887a0af8c582efc836a6f6307"
+    },
+    {
+      "file": "sources/bp3d-thigh/FJ3387.obj",
+      "bytes": 100137,
+      "sha256": "01879d7310938e82eecc02e1115332497e94085ff5cc1fa8eeee47ad1f5d3578"
+    },
+    {
+      "file": "sources/bp3d-thigh/FJ3567.obj",
+      "bytes": 24033,
+      "sha256": "6be9a8fa7f67d5ce6638daf7deacd7d4953c258e920b2ba21575be47edde8fe6"
+    },
+    {
+      "file": "sources/bp3d-thigh/FJ3568.obj",
+      "bytes": 44540,
+      "sha256": "503cc199a945ab1c061deacdc32165ac413f7c2d362375f17d576a3b2f235023"
+    },
+    {
+      "file": "sources/eye-female-left.md",
+      "bytes": 1845,
+      "sha256": "b23c7b215890c90875aa6cf31ba827c060be9d67d4729ba85dfb33b72eeeffef"
+    },
+    {
+      "file": "sources/eye-male-left.md",
+      "bytes": 1840,
+      "sha256": "b528b74cccbd83a483cf0106bc62104dd509886b5659c2763e59af075607d6d3"
+    },
+    {
+      "file": "sources/hra-knee/ASCT-B_VH_Knee.csv",
+      "bytes": 12204,
+      "sha256": "3bb5ffd96bd82d8e6ebeb89343ccb24feeb7d05ead7d613b761ade8716b441df"
+    },
+    {
+      "file": "sources/hra-knee/knee-female-left.md",
+      "bytes": 1761,
+      "sha256": "f3226247523eada9b2be5af3f923f93b136cea7606010f732dd7da0af88ac815"
+    },
+    {
+      "file": "sources/hra-knee/VH_F_Knee_L.glb",
+      "bytes": 347952,
+      "sha256": "7cf9a73e1332ba674d92577b50ace274a774c3044d990463dc37338bc119125f"
+    },
+    {
+      "file": "sources/hra-urinary/baseline-0.12-assets.json",
+      "bytes": 6520,
+      "sha256": "a94ed23b1b9e68fcb04bb44c1d33a7a1464ae6aabfceb01ced7e9c660600252f"
+    },
+    {
+      "file": "sources/hra-urinary/CREDIT.md",
+      "bytes": 1328,
+      "sha256": "62671d4f6f60e9d02921c542c04759f6edb866dcdbd7dfee9ac8e90a65093c61"
+    },
+    {
+      "file": "sources/hra-urinary/kidney-female-left.md",
+      "bytes": 1992,
+      "sha256": "1691cb50142b7071e42d71cf266a9d06e66eeaba76845324ac17792129a87f85"
+    },
+    {
+      "file": "sources/hra-urinary/kidney-female-right.md",
+      "bytes": 1995,
+      "sha256": "9c7a6fbfe9eb295f3ce953f5f1aa7bc60f05f50e09c86009a05d0e69a525a970"
+    },
+    {
+      "file": "sources/hra-urinary/kidney-male-left.md",
+      "bytes": 1981,
+      "sha256": "17e1b32a173f6981fa3151bc9a7f234984f78ecf2c9e5c23c421c4339da0a58c"
+    },
+    {
+      "file": "sources/hra-urinary/kidney-male-right.md",
+      "bytes": 1986,
+      "sha256": "859ecaa8db31f40f3c73e4baedfffe77605d3d23de6aee1180925ae9591421a7"
+    },
+    {
+      "file": "sources/hra-urinary/source-primitives.json",
+      "bytes": 143729,
+      "sha256": "5eccceb2dcc1876126accbbf75e39c7818452f4e67b613b39e2ee96212760270"
+    },
+    {
+      "file": "sources/hra-urinary/ureter-female-left.md",
+      "bytes": 1892,
+      "sha256": "ed10c39fe90f6a0cbc399e2054bf50aef15000ca88b718a623ac946b06864394"
+    },
+    {
+      "file": "sources/hra-urinary/ureter-female-right.md",
+      "bytes": 1895,
+      "sha256": "04de61f326a39000da3b4173c2ada6da91319cd551fd1aa1db2cb5f916f94919"
+    },
+    {
+      "file": "sources/hra-urinary/ureter-male-left.md",
+      "bytes": 1883,
+      "sha256": "23e73de7c28b1329e5ecec6d43dc6b2ea06cd604001e67bdadfa2f66c6aba6cc"
+    },
+    {
+      "file": "sources/hra-urinary/ureter-male-right.md",
+      "bytes": 1887,
+      "sha256": "8691f3c640e9e879b1d822b049ca61889801852d66ac1841a38a6089d6131dc5"
+    },
+    {
+      "file": "sources/hra-urinary/urinary-bladder-female.md",
+      "bytes": 1791,
+      "sha256": "142c26db284047e833b166f7c502498a8dca0dd5fed55f11c2b453a5ed35ec2a"
+    },
+    {
+      "file": "sources/hra-urinary/urinary-bladder-male.md",
+      "bytes": 1785,
+      "sha256": "6df8ce9d3cf55734a183e8ef81d84c376931becd3879f2db06b8e1d63d78a49c"
+    },
+    {
+      "file": "sources/hra-urinary/VH_F_Kidney_L.glb",
+      "bytes": 1330900,
+      "sha256": "8ac1228e4db8c07cbf9f6c6dc7ca522c5b8d61f641927233a29ae6609b577403"
+    },
+    {
+      "file": "sources/hra-urinary/VH_F_Kidney_R.glb",
+      "bytes": 1356976,
+      "sha256": "a67508e6948723d34a29fea2bc8c96931a8fe2f8a08293fd1c3161cfcf13968e"
+    },
+    {
+      "file": "sources/hra-urinary/VH_F_Ureter_L.glb",
+      "bytes": 707996,
+      "sha256": "90bdf4d8076691290dc89c3f212419bfdfc15018f210d54f359b162156206f46"
+    },
+    {
+      "file": "sources/hra-urinary/VH_F_Ureter_R.glb",
+      "bytes": 637764,
+      "sha256": "35259f8afd8850ed90cb3051d1d4d94575634bd28f6fa1513c906bdd4710bbb1"
+    },
+    {
+      "file": "sources/hra-urinary/VH_F_Urinary_Bladder.glb",
+      "bytes": 765100,
+      "sha256": "9c5732fc9628cd192bb8c8f2b4bbf22b9822a0dff5378a0d366d2f3cb2205b6a"
+    },
+    {
+      "file": "sources/hra-urinary/VH_M_Kidney_L.glb",
+      "bytes": 1536532,
+      "sha256": "733eef9ec169796196470e538dc248c4397bce0ff7ed679f7b7eb0bb9f185612"
+    },
+    {
+      "file": "sources/hra-urinary/VH_M_Kidney_R.glb",
+      "bytes": 1546868,
+      "sha256": "ff9821e0b8fb7fa6174a07b9cafb9f98bb25feca34ddc0e802beeefb24cd3779"
+    },
+    {
+      "file": "sources/hra-urinary/VH_M_Ureter_L.glb",
+      "bytes": 682796,
+      "sha256": "b6e27766b5e5663fe31d96052caa49cd4fab782eed39367c26fec517b3ba0ebb"
+    },
+    {
+      "file": "sources/hra-urinary/VH_M_Ureter_R.glb",
+      "bytes": 540712,
+      "sha256": "be2d0331aed637f2f291a342ee760dda41d3418a9e2e9a4070e1e845e3b3e581"
+    },
+    {
+      "file": "sources/hra-urinary/VH_M_Urinary_Bladder.glb",
+      "bytes": 198936,
+      "sha256": "43b7f17e3f498d5e494a7757ce86c183ae458f83724ceaf922f6bdd6a35ff339"
+    },
+    {
+      "file": "sources/open3d-joints/ac-capsule.drc",
+      "bytes": 7566,
+      "sha256": "e87d8b246ffbfab7866f1e251c985d35e29a25b17f057af38320eb7738df296d"
+    },
+    {
+      "file": "sources/open3d-joints/ac-clavicular-cartilage.drc",
+      "bytes": 1597,
+      "sha256": "775255022593560e5362a5ea51a30f98a501f3ac1b48f79537317c907323a7a1"
+    },
+    {
+      "file": "sources/open3d-joints/ac-disc.drc",
+      "bytes": 15037,
+      "sha256": "071067a0856e1dbe0c5dd5e1903376d2f6030b68449875f06c618e31cc95966a"
+    },
+    {
+      "file": "sources/open3d-joints/ac-scapular-cartilage.drc",
+      "bytes": 1498,
+      "sha256": "8fe077cacfefd0f88d1f7a6955d55fd432d8461d594e22a8703504db35f25952"
+    },
+    {
+      "file": "sources/open3d-joints/baseline-0.11-assets.json",
+      "bytes": 6023,
+      "sha256": "748461b84a6afd2427340fe159ad14b1e0feab929a255f1f182f3c4220ce3e5e"
+    },
+    {
+      "file": "sources/open3d-joints/clavicle.drc",
+      "bytes": 13964,
+      "sha256": "f0d28055bb623f68bc6d1495eeb8f79914bbf98dea3c75e2cb594575309ba6a4"
+    },
+    {
+      "file": "sources/open3d-joints/coracoacromial.drc",
+      "bytes": 2968,
+      "sha256": "798cae57fc455c46a4298b92606a51d1c786fc1fdef1afb69a9788aa10453994"
+    },
+    {
+      "file": "sources/open3d-joints/coracoclavicular.drc",
+      "bytes": 4915,
+      "sha256": "0c847a7a53a13630c6eb4e9cd63fa2078ee5df37f8d99158f962fbad6047a9d0"
+    },
+    {
+      "file": "sources/open3d-joints/coracohumeral.drc",
+      "bytes": 3150,
+      "sha256": "624a883a21df31e005378684497d6a24088fcd8c4014caa30c95fd0ab6178cd8"
+    },
+    {
+      "file": "sources/open3d-joints/costoclavicular.drc",
+      "bytes": 2586,
+      "sha256": "589390fc5442bfece2cb4b0d757e8b2a897c93fe9a6d10e92df14ca2bd9c88c5"
+    },
+    {
+      "file": "sources/open3d-joints/CREDIT.md",
+      "bytes": 2675,
+      "sha256": "d8b1597d67b21d5b99eda730a569cf088684d0c07d91e48b96458ae0d6df0b2c"
+    },
+    {
+      "file": "sources/open3d-joints/first-costal-cartilage.drc",
+      "bytes": 1577,
+      "sha256": "7f0bac096ce2d5a28bb2d78b4873bc2339be5db088b7657ec63b3e0278f5950c"
+    },
+    {
+      "file": "sources/open3d-joints/first-rib.drc",
+      "bytes": 7239,
+      "sha256": "65c0ff4f18b348e137b69977fe6d2ea7d9c3f35f2b08392126b60ce2ea12a99f"
+    },
+    {
+      "file": "sources/open3d-joints/gh-capsule.drc",
+      "bytes": 6984,
+      "sha256": "92da86d686f9b1d7e8f3fd061da6b53ace54d9900e9253124a341e9ba3085a87"
+    },
+    {
+      "file": "sources/open3d-joints/glenoid-cartilage.drc",
+      "bytes": 4327,
+      "sha256": "39872cbc1c16bf27dff021590fc8c91af8f1148050ef7aa063ee72198f148e4b"
+    },
+    {
+      "file": "sources/open3d-joints/glenoid-labrum.drc",
+      "bytes": 3409,
+      "sha256": "2e517b91b0f24e0d15c22641621180e871f1c1286df37f83a952d2fc54ca6f90"
+    },
+    {
+      "file": "sources/open3d-joints/humeral-cartilage.drc",
+      "bytes": 8566,
+      "sha256": "f9145874322450d712796740442ee40c1a5f899068d6522a64f344f7c4f8b55f"
+    },
+    {
+      "file": "sources/open3d-joints/humerus.drc",
+      "bytes": 21798,
+      "sha256": "b7242c107bb84e44acb094aeb3701ada9213dfaed9ca069cf149869ef060a7f1"
+    },
+    {
+      "file": "sources/open3d-joints/inferior-transverse-scapular.drc",
+      "bytes": 2477,
+      "sha256": "9e3c7f2dff8e5aa8f269f58bbfa5297051f90fca4a7dc665160158347eb40fbb"
+    },
+    {
+      "file": "sources/open3d-joints/interclavicular.drc",
+      "bytes": 3178,
+      "sha256": "c478703b20efd0d206403ca18e123048f1239f624a5d53c0148a4c7b08d6c47c"
+    },
+    {
+      "file": "sources/open3d-joints/manubrium.drc",
+      "bytes": 9733,
+      "sha256": "dc435a98fa5850ffa62f1a62a7e4e1a03b73cc881a57622e436f5266cbd7f810"
+    },
+    {
+      "file": "sources/open3d-joints/sc-capsule.drc",
+      "bytes": 3466,
+      "sha256": "348a3fb8fc6985927da0a2559bda548c49e3056ec41ba129820495fd3c921132"
+    },
+    {
+      "file": "sources/open3d-joints/sc-clavicular-cartilage.drc",
+      "bytes": 4725,
+      "sha256": "4dee20fd409e43ea39fed7d72824949f44643f8e013e4962071d9df0a6e8012a"
+    },
+    {
+      "file": "sources/open3d-joints/sc-disc.drc",
+      "bytes": 2185,
+      "sha256": "40eb454b7740d4f9a08c4a0b975899f7584696967e9c31c5f28fa28510a1e326"
+    },
+    {
+      "file": "sources/open3d-joints/sc-manubrial-cartilage.drc",
+      "bytes": 2799,
+      "sha256": "a17feba6592bf7a1575216dbeb354f672a972b8c593c14862136dd991c182f5a"
+    },
+    {
+      "file": "sources/open3d-joints/scapula.drc",
+      "bytes": 26165,
+      "sha256": "f34161e24322d2425ed634d81ed00999ea9bcf19e8dd829b39ebadb6bf1f3da5"
+    },
+    {
+      "file": "sources/open3d-joints/selected-source.obj",
+      "bytes": 2041743,
+      "sha256": "332f11ae8a9363ac92e76694a466ec499aa0cb0aa493f68e40ff83cb6c61438d"
+    },
+    {
+      "file": "sources/open3d-joints/source-catalogue.json",
+      "bytes": 20286,
+      "sha256": "683e0bfcecc9cc332e549a09c3403ac51559b00714a8713d8557472f46a0383a"
+    },
+    {
+      "file": "sources/open3d-joints/source-primitives.json",
+      "bytes": 18639,
+      "sha256": "6a9d38c644f67e45bd27897a1281a305c54cbe067b9243775839eb2b7b4726a0"
+    },
+    {
+      "file": "sources/open3d-joints/superior-transverse-scapular.drc",
+      "bytes": 1691,
+      "sha256": "d1fb8dfb07747d6458cac94a96953b8e8e27bea606d23660e88f6d33a4d74701"
+    },
+    {
+      "file": "sources/open3d-joints/withheld-overlays.json",
+      "bytes": 3566,
+      "sha256": "9d65603576285956ae9ac7f14a61a33d987714fb764c94bbb19a8a28734e8015"
+    },
+    {
+      "file": "sources/open3d-limb/acl.drc",
+      "bytes": 3727,
+      "sha256": "5add31efafb0ea6ec9fc528a7e5738f364662414f4245b0266b2f426db3341fb"
+    },
+    {
+      "file": "sources/open3d-limb/adductor-magnus.drc",
+      "bytes": 13354,
+      "sha256": "0777130bdb22bfb69f940bae0c67ebeee25b88e3d0f3e1ccf83100cd39a80fb1"
+    },
+    {
+      "file": "sources/open3d-limb/biceps-long-head.drc",
+      "bytes": 7703,
+      "sha256": "514cb235f8bb3c7f6949a11bc1002cd9d072854e26505e292fef7077a272069f"
+    },
+    {
+      "file": "sources/open3d-limb/common-fibular-nerve.drc",
+      "bytes": 9907,
+      "sha256": "f053a49697a9ca7288b498be83348d4d1c87f2aca0808f22335346beb881b3dd"
+    },
+    {
+      "file": "sources/open3d-limb/CREDIT.md",
+      "bytes": 1799,
+      "sha256": "056eadee60982a33cdf4e20b7e757c02e99d72dda352bf06831235f210440f6d"
+    },
+    {
+      "file": "sources/open3d-limb/fcl.drc",
+      "bytes": 4257,
+      "sha256": "f6bc3890e326aba36261a9847ea37efd6f17f73cdb65e42b54a818e6e6879936"
+    },
+    {
+      "file": "sources/open3d-limb/femoral-artery.drc",
+      "bytes": 5440,
+      "sha256": "8854da36ef1c394d415609a8b002d95fd4f712015247c4e715a150a6503eb996"
+    },
+    {
+      "file": "sources/open3d-limb/femoral-cartilage.drc",
+      "bytes": 19935,
+      "sha256": "b807939d5def87060ed42eec1eb726874264530a6c5c53cd9352d9eca3fd46d0"
+    },
+    {
+      "file": "sources/open3d-limb/femoral-nerve.drc",
+      "bytes": 4809,
+      "sha256": "1786576a8b9dac77458eef98ce692d8913e0bb5dba9b0fb58d3bdef9473016fe"
+    },
+    {
+      "file": "sources/open3d-limb/femoral-vein.drc",
+      "bytes": 6469,
+      "sha256": "2094318cf787ba0ea8b6bfa603239a042b21e8be1f982679c286bc701b472856"
+    },
+    {
+      "file": "sources/open3d-limb/femur.drc",
+      "bytes": 31781,
+      "sha256": "f18951cf9f62cb1764b89d4ddaa58f480595126c7609130b3ba77acf30a4e4c4"
+    },
+    {
+      "file": "sources/open3d-limb/fibula.drc",
+      "bytes": 8979,
+      "sha256": "70038e072cd7cd020ffd54adf0b498617fb81c38beb01b68b1c0a40f97613ac9"
+    },
+    {
+      "file": "sources/open3d-limb/gluteus-maximus.drc",
+      "bytes": 5005,
+      "sha256": "ae62e569e442d678edae8234e2d76aba54b12fc4bfb4413d86ea5efe07c06a03"
+    },
+    {
+      "file": "sources/open3d-limb/great-saphenous.drc",
+      "bytes": 12570,
+      "sha256": "92fd3770fc553c0e9d182c0d9e7df8577728c9aa7b8245ab7aa24c733c5bf950"
+    },
+    {
+      "file": "sources/open3d-limb/hip-bone.drc",
+      "bytes": 32985,
+      "sha256": "654449d55d5a578442d4a67a7f5c59897dae2bd423a9b65caa5e4575857f97fe"
+    },
+    {
+      "file": "sources/open3d-limb/knee-capsule.drc",
+      "bytes": 40980,
+      "sha256": "ab2308e5179f1fdb032c10feb3bf0cbf1c78557c0a802daa746065610bbfc5db"
+    },
+    {
+      "file": "sources/open3d-limb/lateral-femoral-cutaneous.drc",
+      "bytes": 40866,
+      "sha256": "f99220d5d1978fdaee6f3998bf96ac2fb58a98b948826e49048814dfc1cb5ba6"
+    },
+    {
+      "file": "sources/open3d-limb/lateral-meniscus.drc",
+      "bytes": 3434,
+      "sha256": "37caf4616f7c828086ea31fc33ccc5995331b7427e3940a513c36fe6aebca1e5"
+    },
+    {
+      "file": "sources/open3d-limb/medial-meniscus.drc",
+      "bytes": 3192,
+      "sha256": "eef6388cc8b0bccbdb762348e1cbbf2176db7418e1c4cb8e40f8b659ef9a0aa3"
+    },
+    {
+      "file": "sources/open3d-limb/obturator-anterior.drc",
+      "bytes": 22746,
+      "sha256": "ef4b067e749d2f48f297311117d25976b2e1f0d4f7a0bf36ba0ab5232125569a"
+    },
+    {
+      "file": "sources/open3d-limb/obturator-nerve.drc",
+      "bytes": 11003,
+      "sha256": "aae02224d45de0b5a21ea923cd7aa2003a3bff0c5cf9c7bed5ea08ce05a620da"
+    },
+    {
+      "file": "sources/open3d-limb/obturator-posterior.drc",
+      "bytes": 25290,
+      "sha256": "1b076fb6a8a58d133a9c204d556b9670f9dd8065c73a88546a61c7c5f3a7add2"
+    },
+    {
+      "file": "sources/open3d-limb/patella.drc",
+      "bytes": 4397,
+      "sha256": "39a8b6a7e00e2564463d9078d30cc35c31737d0333fb085bd79e118d0b3fe975"
+    },
+    {
+      "file": "sources/open3d-limb/patellar-cartilage.drc",
+      "bytes": 2693,
+      "sha256": "0ff0f63930bc48070b5d77d8cfbd605cc03c8fdbd1e5cac8274db26cdc77ee5c"
+    },
+    {
+      "file": "sources/open3d-limb/pcl.drc",
+      "bytes": 3910,
+      "sha256": "3c94e9b9f596274400b6791d44548a7264987b1342cd870e8754bdee2f97e560"
+    },
+    {
+      "file": "sources/open3d-limb/piriformis.drc",
+      "bytes": 7472,
+      "sha256": "73ff30bb9eeb4c48005ff87b04f0fb8abfb243d095e24a4b87e7c535bee80a20"
+    },
+    {
+      "file": "sources/open3d-limb/popliteal-artery.drc",
+      "bytes": 13959,
+      "sha256": "d044d631a44571ecc3278c1950f2202407349915165063c6e7fdad3867fd257d"
+    },
+    {
+      "file": "sources/open3d-limb/posterior-femoral-cutaneous.drc",
+      "bytes": 60310,
+      "sha256": "78786a0bffa4c354e10550845e8561cc5571c7cb2ff4ae59cdee60cadce8db8a"
+    },
+    {
+      "file": "sources/open3d-limb/rectus-femoris.drc",
+      "bytes": 6334,
+      "sha256": "172364216d1d5506ae5ddf6168a0dc0811d18529c020ce4abcfc9b10088fdd1d"
+    },
+    {
+      "file": "sources/open3d-limb/saphenous-cutaneous.drc",
+      "bytes": 74140,
+      "sha256": "8aba5545973d567f96b890cf3f3d49c18483f2be3df2b6f43b940a8cde8179c4"
+    },
+    {
+      "file": "sources/open3d-limb/saphenous-infrapatellar.drc",
+      "bytes": 15668,
+      "sha256": "15eab74f294f3914c43cb3dbb7a7b2f9b305889d0e25b4decc159be3901ee4a0"
+    },
+    {
+      "file": "sources/open3d-limb/saphenous-proximal.drc",
+      "bytes": 10069,
+      "sha256": "abead9b730d02e23d819d4bd6a7f7f711d47a7c731686b4e1d6d74bebcb4c05d"
+    },
+    {
+      "file": "sources/open3d-limb/sartorius.drc",
+      "bytes": 6439,
+      "sha256": "173723694dcb38344f6a6370788c3581bd2d4fbfaae3da9265c9e8634cc1ddb8"
+    },
+    {
+      "file": "sources/open3d-limb/sciatic-nerve.drc",
+      "bytes": 37060,
+      "sha256": "12625d6128edea05fb8ce473f3a820d686612c977bf9bb871a29e5fbd2f83417"
+    },
+    {
+      "file": "sources/open3d-limb/selected-source.obj",
+      "bytes": 8643858,
+      "sha256": "5de9064c0791b57d3b86a79a1e739cab873279859a3735d3fc889e67a9b2f804"
+    },
+    {
+      "file": "sources/open3d-limb/semitendinosus.drc",
+      "bytes": 5556,
+      "sha256": "45b33cf5bbc0f0a59a84882c93ba2b3c5d582066322bc67a58f0676ae880abe9"
+    },
+    {
+      "file": "sources/open3d-limb/source-catalogue.json",
+      "bytes": 19538,
+      "sha256": "e379a769b3a8a5d94a8ee130781725992e3699b02f3e34de393411a5d552c5b0"
+    },
+    {
+      "file": "sources/open3d-limb/source-primitives.json",
+      "bytes": 25569,
+      "sha256": "bd34b05750a9ebef5b66a070dbb0c82093080f891efa9f05f329e00565478436"
+    },
+    {
+      "file": "sources/open3d-limb/tibia.drc",
+      "bytes": 18670,
+      "sha256": "5b9155285704b7f7707c94afd92eb9a4fa579f50e2c6ed83df599a2a556853c2"
+    },
+    {
+      "file": "sources/open3d-limb/tibial-cartilage.drc",
+      "bytes": 7212,
+      "sha256": "7faed9ce4048621bdf7eaaaaf848b60dfa35c26ca251e42a9a0f44ff6027a494"
+    },
+    {
+      "file": "sources/open3d-limb/tibial-nerve.drc",
+      "bytes": 71984,
+      "sha256": "675fd0600a029a9af90ccb306d11ba33e70b70e1404205a5a9a5589cde7285fe"
+    },
+    {
+      "file": "sources/open3d-limb/vastus-intermedius.drc",
+      "bytes": 6186,
+      "sha256": "0cb1f5822458229a3f5db083bb7d490e7b4526ca65437d1753b955c12f4216af"
+    },
+    {
+      "file": "sources/open3d-upper/anterior-divisions.drc",
+      "bytes": 7356,
+      "sha256": "19f849f6d5b1e3922c5144e3951a70e4e44f6162e328ce2dd120344548c6282d"
+    },
+    {
+      "file": "sources/open3d-upper/axillary-artery.drc",
+      "bytes": 5371,
+      "sha256": "31caa68d803457a279fe87b18d805cce44300209bd579518f162cad34d4a0ea0"
+    },
+    {
+      "file": "sources/open3d-upper/axillary-vein.drc",
+      "bytes": 7225,
+      "sha256": "cfbe4aeac5ad19b3de26b168da9e0039607e0111a1ce439c13764c27eb343be0"
+    },
+    {
+      "file": "sources/open3d-upper/axillary.drc",
+      "bytes": 31648,
+      "sha256": "953d39692d2da37572440e3d1456617acd4e1ffc44e5528000814a0f038d1764"
+    },
+    {
+      "file": "sources/open3d-upper/baseline-0.10-assets.json",
+      "bytes": 5526,
+      "sha256": "f7e556874a76197329cfff2ec8acfe38d9d5884a4b4f926d31cbf427a840251d"
+    },
+    {
+      "file": "sources/open3d-upper/biceps-long.drc",
+      "bytes": 4626,
+      "sha256": "ec1d7220ae303f6aa24375487a5b4f16ced182ff420102e1a9e96f1dd6f2b201"
+    },
+    {
+      "file": "sources/open3d-upper/biceps-short.drc",
+      "bytes": 4631,
+      "sha256": "161a96c821fa13e2c33fcc1ccbd9094eecfca726dbe3b2f6d6e77e87c1c1e2e8"
+    },
+    {
+      "file": "sources/open3d-upper/brachial-artery.drc",
+      "bytes": 6223,
+      "sha256": "ec5398241c4ed0be32c0d93792ab60f12323c7dff06fa3a2a18e19a5a919716b"
+    },
+    {
+      "file": "sources/open3d-upper/brachialis.drc",
+      "bytes": 7003,
+      "sha256": "bf9934d5b1be20802b3fa70cbb1e8d60593b010de19e3737e356225dc6d368be"
+    },
+    {
+      "file": "sources/open3d-upper/clavicle.drc",
+      "bytes": 13964,
+      "sha256": "f0d28055bb623f68bc6d1495eeb8f79914bbf98dea3c75e2cb594575309ba6a4"
+    },
+    {
+      "file": "sources/open3d-upper/coracobrachialis.drc",
+      "bytes": 3907,
+      "sha256": "f956334819150ea64cc9c4b1ad8ab6ab591f2717fc34c2031dd8bae2e91a2b0c"
+    },
+    {
+      "file": "sources/open3d-upper/CREDIT.md",
+      "bytes": 2390,
+      "sha256": "76d3c568dbc9322cfdc962cee280ba23a5605a33ed9a055c6c138501d0e688db"
+    },
+    {
+      "file": "sources/open3d-upper/deltoid.drc",
+      "bytes": 6650,
+      "sha256": "d0b144526c46bb1a703fd023d3f93d3c7dce021054927c2fdd9b919d2facf747"
+    },
+    {
+      "file": "sources/open3d-upper/dorsal-scapular.drc",
+      "bytes": 24861,
+      "sha256": "9cf0f0e621aefc4c608d0e7b0ffae61f30d0db3d5aa55e0fe44650c4b113c637"
+    },
+    {
+      "file": "sources/open3d-upper/humerus.drc",
+      "bytes": 21798,
+      "sha256": "b7242c107bb84e44acb094aeb3701ada9213dfaed9ca069cf149869ef060a7f1"
+    },
+    {
+      "file": "sources/open3d-upper/inferior-trunk.drc",
+      "bytes": 2877,
+      "sha256": "01a5f96718c76b3e9bef4ef406c47f603d89af0bb482f1972ae35db3613c3673"
+    },
+    {
+      "file": "sources/open3d-upper/lateral-antebrachial-cutaneous.drc",
+      "bytes": 21358,
+      "sha256": "244eab64ad0492703613f443780c0977c9078c80532bd2dd1fadbe61af3ee393"
+    },
+    {
+      "file": "sources/open3d-upper/lateral-cord.drc",
+      "bytes": 1819,
+      "sha256": "a536fec31580726dc88f94f16073dea9eab35af8f8a546828af4c9700520e09a"
+    },
+    {
+      "file": "sources/open3d-upper/lateral-pectoral.drc",
+      "bytes": 18407,
+      "sha256": "e9714a4642075169f57965c45fb48e88aa5fbb3a786e9c9da79a5403321780d3"
+    },
+    {
+      "file": "sources/open3d-upper/long-thoracic.drc",
+      "bytes": 22662,
+      "sha256": "6110a4339a12632b8d08ba98933a2d721c9f609949bcc5cb0d563905f2e07d42"
+    },
+    {
+      "file": "sources/open3d-upper/lower-subscapular.drc",
+      "bytes": 27751,
+      "sha256": "0e02cf9712f8f6b4352418733d4cb6a709ce78de2448d866223d09c33a4ca5dd"
+    },
+    {
+      "file": "sources/open3d-upper/medial-antebrachial-cutaneous.drc",
+      "bytes": 62442,
+      "sha256": "fc1632b854db554d05eae1b5694b48466b7a63499d976dad76028674dd44c525"
+    },
+    {
+      "file": "sources/open3d-upper/medial-brachial-cutaneous.drc",
+      "bytes": 30488,
+      "sha256": "4d621f9b111a51900344497bffbf09f19955d3f3f6eb0f7139f01ee72a968538"
+    },
+    {
+      "file": "sources/open3d-upper/medial-cord.drc",
+      "bytes": 3708,
+      "sha256": "f0553a383846ae5117876b207d0290b28e6e5d0960d2e45a09acbba30849af6b"
+    },
+    {
+      "file": "sources/open3d-upper/medial-pectoral.drc",
+      "bytes": 15971,
+      "sha256": "1b35c11f66115da5cd23d70826257aff2813fb102faf7c04d197dd25c2c5a026"
+    },
+    {
+      "file": "sources/open3d-upper/median-lateral-root.drc",
+      "bytes": 1808,
+      "sha256": "cec56c397526ae364e3dd3b4940ab11288d5fc27e593b0d19e0a7e46eae5b2b1"
+    },
+    {
+      "file": "sources/open3d-upper/median-medial-root.drc",
+      "bytes": 1793,
+      "sha256": "bdd1dacb886c39a4d1075b9be458c07300cc73b48754995b0c509777af6ee415"
+    },
+    {
+      "file": "sources/open3d-upper/median.drc",
+      "bytes": 16481,
+      "sha256": "f6e94b3da21e543c6ae810e99760d7115c68a993dfde593f5350b35d0f64ab7e"
+    },
+    {
+      "file": "sources/open3d-upper/middle-trunk.drc",
+      "bytes": 2873,
+      "sha256": "eb68c053137415710e48f66ef1a5b312fc1a67c8fc8b93f943c50ae3259df401"
+    },
+    {
+      "file": "sources/open3d-upper/musculocutaneous.drc",
+      "bytes": 13024,
+      "sha256": "33c95689476188c0dbd98af6156c4905c18fff1263c706aa25e5d3b7f3d53700"
+    },
+    {
+      "file": "sources/open3d-upper/pectoralis-major.drc",
+      "bytes": 11022,
+      "sha256": "3c65170546833db9475f767508e59686a31d3b2270f26c91ed047438a6d58e29"
+    },
+    {
+      "file": "sources/open3d-upper/pectoralis-minor.drc",
+      "bytes": 4538,
+      "sha256": "daf25d9a0e6b8d8da50afeed56629e66ce1c68a779f5742e4ef41de8afafd502"
+    },
+    {
+      "file": "sources/open3d-upper/posterior-cord.drc",
+      "bytes": 2877,
+      "sha256": "1c4c70884a2192ba4521ea1f323b7bc352666680f7a5d4aeb863fd723dba5602"
+    },
+    {
+      "file": "sources/open3d-upper/posterior-divisions.drc",
+      "bytes": 6482,
+      "sha256": "2b85f4d52014392bfafd294e74c198e60f855a76ea495ad10e8828005eb1a069"
+    },
+    {
+      "file": "sources/open3d-upper/radial.drc",
+      "bytes": 15095,
+      "sha256": "6ba97730ad63c4b611eeba0a967417cac2b957edea9e77ed08a70d2636552a03"
+    },
+    {
+      "file": "sources/open3d-upper/radius.drc",
+      "bytes": 14373,
+      "sha256": "d2935c9846a1c9926ca927a431e421c570e2430532695585c0159e4929844df8"
+    },
+    {
+      "file": "sources/open3d-upper/root-c5.drc",
+      "bytes": 1755,
+      "sha256": "1c262e572bc0a6b4ff729331ccbc59d0bd31cf730f2b611cf7d10770e65d54f5"
+    },
+    {
+      "file": "sources/open3d-upper/root-c6.drc",
+      "bytes": 4038,
+      "sha256": "79311c121642cff21cbbbaae3f3cbc5966124e310a58e053e9afb19754b86779"
+    },
+    {
+      "file": "sources/open3d-upper/root-c7.drc",
+      "bytes": 2880,
+      "sha256": "f87022e4bc64d7d18069637ee4968e6ec69d75cdeb0e778248213d1d14a5b127"
+    },
+    {
+      "file": "sources/open3d-upper/root-c8.drc",
+      "bytes": 2890,
+      "sha256": "53a9e5b2ef8c4ef07c16755281cec55dc6f91f60663b511efdf44f8676eb67af"
+    },
+    {
+      "file": "sources/open3d-upper/root-t1.drc",
+      "bytes": 1795,
+      "sha256": "938c37f0ecdd8ebbb581f1b0573d8c2977f7713674cd0f2d00314a436a970854"
+    },
+    {
+      "file": "sources/open3d-upper/scapula.drc",
+      "bytes": 26165,
+      "sha256": "f34161e24322d2425ed634d81ed00999ea9bcf19e8dd829b39ebadb6bf1f3da5"
+    },
+    {
+      "file": "sources/open3d-upper/selected-source.obj",
+      "bytes": 6801344,
+      "sha256": "27d90f3f7c45033910b9347919a1ae43db117a90c15957e0f334a2da5954c88a"
+    },
+    {
+      "file": "sources/open3d-upper/source-catalogue.json",
+      "bytes": 20776,
+      "sha256": "0d3dc8bd66f84b689eb50a50caf685f77949edbd74a4957daef98343e3b0b7cc"
+    },
+    {
+      "file": "sources/open3d-upper/source-primitives.json",
+      "bytes": 31801,
+      "sha256": "075523e19a080fb9206d738b87205fec46af80b7145e34c332bc4140f21bb7ba"
+    },
+    {
+      "file": "sources/open3d-upper/subclavian-artery.drc",
+      "bytes": 3600,
+      "sha256": "1156a4e6488fda75bb0d0865beda84ecb78355076318ffec4a6d6cad7c37b655"
+    },
+    {
+      "file": "sources/open3d-upper/subclavian.drc",
+      "bytes": 5284,
+      "sha256": "da01a7e5a0c3de180f226247c23ad8783677dc6eb1e93339a359d61ea87017c5"
+    },
+    {
+      "file": "sources/open3d-upper/superior-trunk.drc",
+      "bytes": 2925,
+      "sha256": "36f120afc9d10c51aee6b8c8fddaf8e367541b064ef43eaa138051b10e30739d"
+    },
+    {
+      "file": "sources/open3d-upper/suprascapular.drc",
+      "bytes": 35230,
+      "sha256": "d65ae85911e7592b73468af5385ee152c7b80415fb87ca1aa9ababb0ffc6054a"
+    },
+    {
+      "file": "sources/open3d-upper/ulna.drc",
+      "bytes": 17908,
+      "sha256": "66dc05c41e8edca80a96ad6b5e2921b8f55a5d2497b5f437b5c1d117daf80f66"
+    },
+    {
+      "file": "sources/open3d-upper/ulnar.drc",
+      "bytes": 12060,
+      "sha256": "7c488b6a83326ca175d90add9a915baecac5fbbfdf2764b8d0e77d3a97bb46e9"
+    },
+    {
+      "file": "sources/open3d-upper/upper-subscapular.drc",
+      "bytes": 10364,
+      "sha256": "6348857c03e8313d5eea5adfecc23f4c25d51310eb4e88244f59cb1cc9fdbe4c"
+    },
+    {
+      "file": "sources/skin-male.md",
+      "bytes": 1848,
+      "sha256": "7202d2e9ac8ec4c2a13784dd9dcdf4a25ce9ec4495406c7400065bd66e9ee35a"
+    },
+    {
+      "file": "sources/vh-male-united.md",
+      "bytes": 1835,
+      "sha256": "b48b24de013c675dc637b338a3aabf89068dd348dd68b19f8c9e98e576861dce"
+    },
+    {
+      "file": "state.js",
+      "bytes": 2010,
+      "sha256": "1676c7b62279db11e1e39b7de1af0203ceaf126c850b65959b424273e10adbdf"
+    },
+    {
+      "file": "styles.css",
+      "bytes": 26188,
+      "sha256": "a71869d77d28126d160d7e017ea6aed092a61a6d27c457bb442fe61917eab18f"
+    },
+    {
+      "file": "thigh-state.js",
+      "bytes": 2458,
+      "sha256": "fab9bcde3ef6bf0803a84dc6d835fa221260b14490d96cf047efe7890458df0f"
+    },
+    {
+      "file": "thigh-viewer.js",
+      "bytes": 2097,
+      "sha256": "33f9c2c028b633f3dd2af7463766c6f33b0a7cf8e684ae9c91fde7f40b796cd9"
+    },
+    {
+      "file": "thigh.css",
+      "bytes": 4494,
+      "sha256": "914af62ed9a6aeb16cdadb829efb987a621a451455c52b416b37cdf7904a851b"
+    },
+    {
+      "file": "thigh.html",
+      "bytes": 7479,
+      "sha256": "03beef1e1dd1e1813f15fec5312ab3041f0fbea614d67513b860bfa5a218987b"
+    },
+    {
+      "file": "thigh.js",
+      "bytes": 16702,
+      "sha256": "21c664a1247b54700c50c31df1c2b081c97e73771788b228b00f7889a4eaae02"
+    },
+    {
+      "file": "upper-state.js",
+      "bytes": 3054,
+      "sha256": "c27792b78953b07556e0ccaaafe291d030a5d65e586a5101a6679e3cdfd2d869"
+    },
+    {
+      "file": "upper-viewer.js",
+      "bytes": 2029,
+      "sha256": "7a3d7173c8d30cd4d93907d04336f64ab49e0ef3286aab5c3bda3c4c6ccf1d6c"
+    },
+    {
+      "file": "upper.css",
+      "bytes": 1514,
+      "sha256": "ce5d9e63b358f8b28488ffabaeb181b6300753587dda1087678a2c6634fa6766"
+    },
+    {
+      "file": "upper.html",
+      "bytes": 8233,
+      "sha256": "c6815c4d6059d6ca734f63a85e323d7fdd5399867f92a9a8a97e84c983dd9bc9"
+    },
+    {
+      "file": "upper.js",
+      "bytes": 15474,
+      "sha256": "52676888da4c211faba807d85dd139c33e74b4285ef39138407bbb52a1244bd0"
+    },
+    {
+      "file": "urinary-content.js",
+      "bytes": 7555,
+      "sha256": "8534c72583c0a09faf8486ba30388133cf7bb07156c4236394101df3fafc58d1"
+    },
+    {
+      "file": "urinary-state.js",
+      "bytes": 5094,
+      "sha256": "9accc27e74ac3e94dcbc62cb4ba3efd191e66c29fa7012a7ac6b61cfc068b865"
+    },
+    {
+      "file": "urinary-viewer.js",
+      "bytes": 2133,
+      "sha256": "b47ec5e051e57db338908d67f27d0145d8a72446112e7271f2f13f9b499a990b"
+    },
+    {
+      "file": "urinary.css",
+      "bytes": 6639,
+      "sha256": "3282debfe677357ff0a877a044c859d02cded9569522662bcb0939604f564877"
+    },
+    {
+      "file": "urinary.html",
+      "bytes": 8738,
+      "sha256": "10fb19c8b469d03323a9d4e8b3506e944267b547f2a2615f9ba2b76c4a435f9e"
+    },
+    {
+      "file": "urinary.js",
+      "bytes": 22095,
+      "sha256": "65b0c4419e770e0eca407ad81c0c2e41e4377084e90ac8c3a539d2082a6c8b8d"
+    },
+    {
+      "file": "vendor/build/three.core.js",
+      "bytes": 1403455,
+      "sha256": "eb077d2417f61d3e6d9264c317cabc4ea35769ed6b0ab533067292a550784c20"
+    },
+    {
+      "file": "vendor/build/three.module.js",
+      "bytes": 603113,
+      "sha256": "c8211c69345d2e9949dc7a8ac969380497aa0600a5a8ac6a459c8cd02dd9cb8a"
+    },
+    {
+      "file": "vendor/examples/jsm/controls/OrbitControls.js",
+      "bytes": 38703,
+      "sha256": "b97879c748170baadeb3fb84cea1ffdf4674e283dc06042f34e2acb95a76042c"
+    },
+    {
+      "file": "vendor/examples/jsm/loaders/GLTFLoader.js",
+      "bytes": 114739,
+      "sha256": "67ac5551fdafa6e349bd80c8f8e5e39c136d6b2fb1ad647db9abb21dc86f9e4a"
+    },
+    {
+      "file": "vendor/examples/jsm/utils/BufferGeometryUtils.js",
+      "bytes": 35539,
+      "sha256": "fda7e946b8e0b5ab39b779206589e7a1079a22eb24efb89d7223e03fdfb1f751"
+    },
+    {
+      "file": "vendor/LICENSE",
+      "bytes": 1081,
+      "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601"
+    },
+    {
+      "file": "vendor/molstar/LICENSE",
+      "bytes": 1108,
+      "sha256": "eabd1831ed605a29cf9d7e60221c019c1bc026add81e3c0686ce5f24b3d4d500"
+    },
+    {
+      "file": "vendor/molstar/molstar.css",
+      "bytes": 72737,
+      "sha256": "9269edea08fd43848229b971d8102df163858a76417c6823d987b8e25df127f9"
+    },
+    {
+      "file": "vendor/molstar/molstar.js",
+      "bytes": 4825091,
+      "sha256": "aa6ffbbcf6f544755d3703144f8f30c5cf2183216a2162e5fd6349f03d2c57d9"
+    },
+    {
+      "file": "viewer.js",
+      "bytes": 11787,
+      "sha256": "7c3e16158ad7e35ff79995875b1be14c847a127eff80648abbf5b29df6d8b556"
+    }
+  ],
+  "policy": "Every shipped source/content change needs a new inventory and relevant regression/source checks. This manual inventory is not monitoring, medical approval, a backup service or a hosted rollback rehearsal.",
+  "expertApproval": false,
+  "browserTested": false
+}

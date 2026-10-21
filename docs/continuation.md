@@ -8,7 +8,7 @@ audience, or claim medical approval. Explain material choices and uncertainty.
 ## Resume from durable source
 
 This repository is the authoritative checkpoint. The Site is
-`appgprj_6ad6f22ed1848191a7fa4d669f5bd1d1`, currently at research edition 0.12.0.
+`appgprj_6ad6f22ed1848191a7fa4d669f5bd1d1`, currently at research edition 0.13.0.
 Use Sites `get_site` and a fresh write credential, then the supported Sites
 source helper before editing. Never rely on scratch paths from a prior run.
 Read README, CHANGELOG, the phase documents, `dist/data/phase-status.json` and
@@ -27,7 +27,48 @@ another session owns uncommitted changes, do not overwrite them: leave that run
 undisturbed and report deferred work. Never force-push to resolve concurrent
 changes. Re-read newer checkpoints and reconcile through the supported helper.
 
-## Current shoulder/girdle joint checkpoint (0.12.0)
+## Current urinary, molecular and learning checkpoint (0.13.0)
+
+Read `docs/phase-5-urinary.md`, `docs/phase-6-7-molecular.md` and
+`docs/learning-and-operations.md`. The owner's latest request is to get the
+remaining work done; continue concrete, source-backed implementation within the
+same private audience. Production acceptance still needs real independent review.
+
+`urinary.html` has 87 female and 79 male HRA selections from ten pinned original
+GLBs in the existing HRA repository commit. Preserve all 253121 positions/normals
+and 495377 triangles, including interleaved-source handling. Never merge the two
+references or register the microscopic drawings/images. Bladder dome/base both
+carry a fundus label: retain source-qualified names and conflict. Male papillae
+remain in kidney files, female in ureter files; this packaging discrepancy is not
+sexual dimorphism. No urethra/vessels or thickness/flow model is supplied.
+
+Two original diagrams contain 16 schematic targets. Both full original Siegerist
+2017 figures are CC BY 4.0; keep MCD left/control right, original bars and stain/
+depth context. Conti 2026 is link-only (CC BY-NC-ND); do not copy that artwork.
+Current OpenStax references are factual links, with no copied textbook art/prose.
+
+`molecular.html` supplies original 5LE5 human 20S and 3N0I D37 knob/glycan
+coordinates; the old 6CMO view is unchanged. Keep HeLa versus E. coli construct
+contexts, 233/30 unmodelled protein residues, 20S versus 26S limits and the
+GD1a glycoprotein-carried motif interpretation. D37 is a separate eye-surface
+infection topic, not a normal cell component or a complete entry/replication model.
+
+`learn.html`: four tours/19 steps and 12 unapproved source-linked self-checks.
+`review.html`: 754 whitelisted correction contexts; copy/download/local draft only,
+no submitted ticket or reviewer. Progress is local and invalidated on content
+version change. No AI backend, external messages or monitoring automation exists.
+`prepare-release.mjs`/`check-release.mjs` cover all runtime bytes; no hosted rollback
+rehearsal is claimed. Preserve all 13 earlier 3D assets and keep G19–G23/earlier
+gates open. CPU/source/schema checks and offline projections are not browser,
+learner, device or scientific acceptance. All acceptedPhases remain empty.
+
+The next runnable bounded Phase 5 audit is an exact source-labelled heart and
+supplied compartments/vessels, with licence/version, source-frame and sex-specific
+coverage checks. No invented valves, motion, flow or registered cellular depth.
+The broader organ/cell curriculum and all external acceptance gates remain open.
+Do not repeat completed urinary/proteasome/D37 source research as new progress.
+
+## Retained shoulder/girdle joint checkpoint (0.12.0)
 
 Read `docs/phase-3-shoulder-joints.md`. The new `joints.html` uses the exact
 pinned upper-limb source from 0.11.0, without registration to BodyParts3D.
@@ -58,12 +99,9 @@ selection cases, 6400 actual mesh visibility cases, 50 triangle/hidden picks and
 40 framing cases. Six offline source projections were inspected; this is not
 browser/device or medical acceptance. Keep G18 and all earlier gates open.
 
-The next runnable bounded Phase 5 task is one human kidney/urinary-organ source
-audit: verify licensed primary geometry, exact labels, laterality, whole-organ
-and context availability. Do not infer nephron geometry or registered microscopy,
-or claim complete urinary coverage. Earlier female, knee interpretation, expert
-and actual browser/device gates remain open. No phase is accepted. Do not repeat
-the completed shoulder-joint overlay/source audit as a new milestone.
+The selected urinary source audit and bounded organ-to-cell study are implemented
+in 0.13.0 above. Earlier female, knee interpretation, expert and actual browser/
+device gates remain open; no phase is accepted.
 
 ## Retained upper-limb nerve checkpoint (0.11.0)
 

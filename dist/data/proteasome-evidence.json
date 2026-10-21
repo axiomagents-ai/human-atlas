@@ -1,0 +1,884 @@
+{
+  "entryId": "5LE5",
+  "download": "https://files.rcsb.org/download/5LE5.cif",
+  "bytes": 9818704,
+  "sha256": "e3f4fbd1ac6d9182a394bf857454d84dccc4cf3ae18852bb9fb3e5c832ca848a",
+  "sourceCells": [
+    "HELA"
+  ],
+  "sourceOrganisms": [
+    "Homo sapiens"
+  ],
+  "coordinateRows": 52161,
+  "polymerCoordinateRows": 48432,
+  "nonPolymerComponents": [
+    {
+      "id": "CL",
+      "name": "CHLORIDE ION"
+    },
+    {
+      "id": "1PE",
+      "name": "PENTAETHYLENE GLYCOL"
+    },
+    {
+      "id": "K",
+      "name": "POTASSIUM ION"
+    },
+    {
+      "id": "MG",
+      "name": "MAGNESIUM ION"
+    },
+    {
+      "id": "HOH",
+      "name": "water"
+    }
+  ],
+  "nonPolymerCountsByComp": {
+    "CL": 57,
+    "1PE": 144,
+    "K": 6,
+    "MG": 10,
+    "HOH": 3512
+  },
+  "altLocationCounts": {
+    ".": 51677,
+    "A": 242,
+    "B": 242
+  },
+  "proteinChains": [
+    {
+      "labelAsymId": "A",
+      "authAsymId": "A",
+      "entityId": "1",
+      "name": "Proteasome subunit alpha type-2",
+      "coordinateRows": 1799,
+      "modeledResidues": 230,
+      "depositedResidues": 234,
+      "unmodeledResidues": 4,
+      "unmodeledLabelSequenceRanges": [
+        [
+          1,
+          3
+        ],
+        [
+          234,
+          234
+        ]
+      ],
+      "unmodeledAuthorSequenceRanges": [
+        [
+          0,
+          2
+        ],
+        [
+          233,
+          233
+        ]
+      ],
+      "modifiedResidueCoordinateRows": {}
+    },
+    {
+      "labelAsymId": "B",
+      "authAsymId": "B",
+      "entityId": "2",
+      "name": "Proteasome subunit alpha type-4",
+      "coordinateRows": 1942,
+      "modeledResidues": 248,
+      "depositedResidues": 261,
+      "unmodeledResidues": 13,
+      "unmodeledLabelSequenceRanges": [
+        [
+          1,
+          1
+        ],
+        [
+          250,
+          261
+        ]
+      ],
+      "unmodeledAuthorSequenceRanges": [
+        [
+          1,
+          1
+        ],
+        [
+          250,
+          261
+        ]
+      ],
+      "modifiedResidueCoordinateRows": {}
+    },
+    {
+      "labelAsymId": "C",
+      "authAsymId": "C",
+      "entityId": "3",
+      "name": "Proteasome subunit alpha type-7",
+      "coordinateRows": 1836,
+      "modeledResidues": 237,
+      "depositedResidues": 248,
+      "unmodeledResidues": 11,
+      "unmodeledLabelSequenceRanges": [
+        [
+          1,
+          1
+        ],
+        [
+          239,
+          248
+        ]
+      ],
+      "unmodeledAuthorSequenceRanges": [
+        [
+          1,
+          1
+        ],
+        [
+          239,
+          248
+        ]
+      ],
+      "modifiedResidueCoordinateRows": {
+        "YCM": 10
+      }
+    },
+    {
+      "labelAsymId": "D",
+      "authAsymId": "D",
+      "entityId": "4",
+      "name": "Proteasome subunit alpha type-5",
+      "coordinateRows": 1783,
+      "modeledResidues": 233,
+      "depositedResidues": 241,
+      "unmodeledResidues": 8,
+      "unmodeledLabelSequenceRanges": [
+        [
+          1,
+          8
+        ]
+      ],
+      "unmodeledAuthorSequenceRanges": [
+        [
+          1,
+          8
+        ]
+      ],
+      "modifiedResidueCoordinateRows": {}
+    },
+    {
+      "labelAsymId": "E",
+      "authAsymId": "E",
+      "entityId": "5",
+      "name": "Proteasome subunit alpha type-1",
+      "coordinateRows": 1833,
+      "modeledResidues": 234,
+      "depositedResidues": 263,
+      "unmodeledResidues": 29,
+      "unmodeledLabelSequenceRanges": [
+        [
+          1,
+          3
+        ],
+        [
+          238,
+          263
+        ]
+      ],
+      "unmodeledAuthorSequenceRanges": [
+        [
+          1,
+          3
+        ],
+        [
+          238,
+          263
+        ]
+      ],
+      "modifiedResidueCoordinateRows": {
+        "6V1": 15
+      }
+    },
+    {
+      "labelAsymId": "F",
+      "authAsymId": "F",
+      "entityId": "6",
+      "name": "Proteasome subunit alpha type-3",
+      "coordinateRows": 1890,
+      "modeledResidues": 239,
+      "depositedResidues": 255,
+      "unmodeledResidues": 16,
+      "unmodeledLabelSequenceRanges": [
+        [
+          1,
+          6
+        ],
+        [
+          246,
+          255
+        ]
+      ],
+      "unmodeledAuthorSequenceRanges": [
+        [
+          0,
+          5
+        ],
+        [
+          245,
+          254
+        ]
+      ],
+      "modifiedResidueCoordinateRows": {}
+    },
+    {
+      "labelAsymId": "G",
+      "authAsymId": "G",
+      "entityId": "7",
+      "name": "Proteasome subunit alpha type-6",
+      "coordinateRows": 1928,
+      "modeledResidues": 244,
+      "depositedResidues": 246,
+      "unmodeledResidues": 2,
+      "unmodeledLabelSequenceRanges": [
+        [
+          1,
+          1
+        ],
+        [
+          246,
+          246
+        ]
+      ],
+      "unmodeledAuthorSequenceRanges": [
+        [
+          1,
+          1
+        ],
+        [
+          246,
+          246
+        ]
+      ],
+      "modifiedResidueCoordinateRows": {
+        "6V1": 30,
+        "YCM": 10
+      }
+    },
+    {
+      "labelAsymId": "H",
+      "authAsymId": "H",
+      "entityId": "8",
+      "name": "Proteasome subunit beta type-7",
+      "coordinateRows": 1672,
+      "modeledResidues": 220,
+      "depositedResidues": 234,
+      "unmodeledResidues": 14,
+      "unmodeledLabelSequenceRanges": [
+        [
+          221,
+          234
+        ]
+      ],
+      "unmodeledAuthorSequenceRanges": [
+        [
+          221,
+          234
+        ]
+      ],
+      "modifiedResidueCoordinateRows": {}
+    },
+    {
+      "labelAsymId": "I",
+      "authAsymId": "I",
+      "entityId": "9",
+      "name": "Proteasome subunit beta type-3",
+      "coordinateRows": 1633,
+      "modeledResidues": 204,
+      "depositedResidues": 205,
+      "unmodeledResidues": 1,
+      "unmodeledLabelSequenceRanges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "unmodeledAuthorSequenceRanges": [
+        [
+          0,
+          0
+        ]
+      ],
+      "modifiedResidueCoordinateRows": {}
+    },
+    {
+      "labelAsymId": "J",
+      "authAsymId": "J",
+      "entityId": "10",
+      "name": "Proteasome subunit beta type-2",
+      "coordinateRows": 1585,
+      "modeledResidues": 196,
+      "depositedResidues": 201,
+      "unmodeledResidues": 5,
+      "unmodeledLabelSequenceRanges": [
+        [
+          197,
+          201
+        ]
+      ],
+      "unmodeledAuthorSequenceRanges": [
+        [
+          197,
+          201
+        ]
+      ],
+      "modifiedResidueCoordinateRows": {
+        "6V1": 15
+      }
+    },
+    {
+      "labelAsymId": "K",
+      "authAsymId": "K",
+      "entityId": "11",
+      "name": "Proteasome subunit beta type-5",
+      "coordinateRows": 1543,
+      "modeledResidues": 201,
+      "depositedResidues": 204,
+      "unmodeledResidues": 3,
+      "unmodeledLabelSequenceRanges": [
+        [
+          202,
+          204
+        ]
+      ],
+      "unmodeledAuthorSequenceRanges": [
+        [
+          202,
+          204
+        ]
+      ],
+      "modifiedResidueCoordinateRows": {}
+    },
+    {
+      "labelAsymId": "L",
+      "authAsymId": "L",
+      "entityId": "12",
+      "name": "Proteasome subunit beta type-1",
+      "coordinateRows": 1656,
+      "modeledResidues": 213,
+      "depositedResidues": 213,
+      "unmodeledResidues": 0,
+      "unmodeledLabelSequenceRanges": [],
+      "unmodeledAuthorSequenceRanges": [],
+      "modifiedResidueCoordinateRows": {}
+    },
+    {
+      "labelAsymId": "M",
+      "authAsymId": "M",
+      "entityId": "13",
+      "name": "Proteasome subunit beta type-4",
+      "coordinateRows": 1687,
+      "modeledResidues": 216,
+      "depositedResidues": 219,
+      "unmodeledResidues": 3,
+      "unmodeledLabelSequenceRanges": [
+        [
+          217,
+          219
+        ]
+      ],
+      "unmodeledAuthorSequenceRanges": [
+        [
+          217,
+          219
+        ]
+      ],
+      "modifiedResidueCoordinateRows": {}
+    },
+    {
+      "labelAsymId": "N",
+      "authAsymId": "N",
+      "entityId": "14",
+      "name": "Proteasome subunit beta type-6",
+      "coordinateRows": 1515,
+      "modeledResidues": 202,
+      "depositedResidues": 205,
+      "unmodeledResidues": 3,
+      "unmodeledLabelSequenceRanges": [
+        [
+          203,
+          205
+        ]
+      ],
+      "unmodeledAuthorSequenceRanges": [
+        [
+          203,
+          205
+        ]
+      ],
+      "modifiedResidueCoordinateRows": {}
+    },
+    {
+      "labelAsymId": "O",
+      "authAsymId": "O",
+      "entityId": "1",
+      "name": "Proteasome subunit alpha type-2",
+      "coordinateRows": 1779,
+      "modeledResidues": 230,
+      "depositedResidues": 234,
+      "unmodeledResidues": 4,
+      "unmodeledLabelSequenceRanges": [
+        [
+          1,
+          3
+        ],
+        [
+          234,
+          234
+        ]
+      ],
+      "unmodeledAuthorSequenceRanges": [
+        [
+          0,
+          2
+        ],
+        [
+          233,
+          233
+        ]
+      ],
+      "modifiedResidueCoordinateRows": {}
+    },
+    {
+      "labelAsymId": "P",
+      "authAsymId": "P",
+      "entityId": "2",
+      "name": "Proteasome subunit alpha type-4",
+      "coordinateRows": 1919,
+      "modeledResidues": 247,
+      "depositedResidues": 261,
+      "unmodeledResidues": 14,
+      "unmodeledLabelSequenceRanges": [
+        [
+          1,
+          1
+        ],
+        [
+          249,
+          261
+        ]
+      ],
+      "unmodeledAuthorSequenceRanges": [
+        [
+          1,
+          1
+        ],
+        [
+          249,
+          261
+        ]
+      ],
+      "modifiedResidueCoordinateRows": {}
+    },
+    {
+      "labelAsymId": "Q",
+      "authAsymId": "Q",
+      "entityId": "3",
+      "name": "Proteasome subunit alpha type-7",
+      "coordinateRows": 1821,
+      "modeledResidues": 234,
+      "depositedResidues": 248,
+      "unmodeledResidues": 14,
+      "unmodeledLabelSequenceRanges": [
+        [
+          1,
+          1
+        ],
+        [
+          200,
+          204
+        ],
+        [
+          241,
+          248
+        ]
+      ],
+      "unmodeledAuthorSequenceRanges": [
+        [
+          1,
+          1
+        ],
+        [
+          200,
+          204
+        ],
+        [
+          241,
+          248
+        ]
+      ],
+      "modifiedResidueCoordinateRows": {
+        "YCM": 10
+      }
+    },
+    {
+      "labelAsymId": "R",
+      "authAsymId": "R",
+      "entityId": "4",
+      "name": "Proteasome subunit alpha type-5",
+      "coordinateRows": 1773,
+      "modeledResidues": 233,
+      "depositedResidues": 241,
+      "unmodeledResidues": 8,
+      "unmodeledLabelSequenceRanges": [
+        [
+          1,
+          8
+        ]
+      ],
+      "unmodeledAuthorSequenceRanges": [
+        [
+          1,
+          8
+        ]
+      ],
+      "modifiedResidueCoordinateRows": {}
+    },
+    {
+      "labelAsymId": "S",
+      "authAsymId": "S",
+      "entityId": "5",
+      "name": "Proteasome subunit alpha type-1",
+      "coordinateRows": 1880,
+      "modeledResidues": 238,
+      "depositedResidues": 263,
+      "unmodeledResidues": 25,
+      "unmodeledLabelSequenceRanges": [
+        [
+          1,
+          1
+        ],
+        [
+          240,
+          263
+        ]
+      ],
+      "unmodeledAuthorSequenceRanges": [
+        [
+          1,
+          1
+        ],
+        [
+          240,
+          263
+        ]
+      ],
+      "modifiedResidueCoordinateRows": {
+        "6V1": 15
+      }
+    },
+    {
+      "labelAsymId": "T",
+      "authAsymId": "T",
+      "entityId": "6",
+      "name": "Proteasome subunit alpha type-3",
+      "coordinateRows": 1867,
+      "modeledResidues": 240,
+      "depositedResidues": 255,
+      "unmodeledResidues": 15,
+      "unmodeledLabelSequenceRanges": [
+        [
+          1,
+          5
+        ],
+        [
+          246,
+          255
+        ]
+      ],
+      "unmodeledAuthorSequenceRanges": [
+        [
+          0,
+          4
+        ],
+        [
+          245,
+          254
+        ]
+      ],
+      "modifiedResidueCoordinateRows": {}
+    },
+    {
+      "labelAsymId": "U",
+      "authAsymId": "U",
+      "entityId": "7",
+      "name": "Proteasome subunit alpha type-6",
+      "coordinateRows": 1820,
+      "modeledResidues": 235,
+      "depositedResidues": 246,
+      "unmodeledResidues": 11,
+      "unmodeledLabelSequenceRanges": [
+        [
+          1,
+          1
+        ],
+        [
+          185,
+          193
+        ],
+        [
+          246,
+          246
+        ]
+      ],
+      "unmodeledAuthorSequenceRanges": [
+        [
+          1,
+          1
+        ],
+        [
+          185,
+          193
+        ],
+        [
+          246,
+          246
+        ]
+      ],
+      "modifiedResidueCoordinateRows": {
+        "6V1": 30,
+        "YCM": 10
+      }
+    },
+    {
+      "labelAsymId": "V",
+      "authAsymId": "V",
+      "entityId": "8",
+      "name": "Proteasome subunit beta type-7",
+      "coordinateRows": 1655,
+      "modeledResidues": 220,
+      "depositedResidues": 234,
+      "unmodeledResidues": 14,
+      "unmodeledLabelSequenceRanges": [
+        [
+          221,
+          234
+        ]
+      ],
+      "unmodeledAuthorSequenceRanges": [
+        [
+          221,
+          234
+        ]
+      ],
+      "modifiedResidueCoordinateRows": {}
+    },
+    {
+      "labelAsymId": "W",
+      "authAsymId": "W",
+      "entityId": "9",
+      "name": "Proteasome subunit beta type-3",
+      "coordinateRows": 1604,
+      "modeledResidues": 204,
+      "depositedResidues": 205,
+      "unmodeledResidues": 1,
+      "unmodeledLabelSequenceRanges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "unmodeledAuthorSequenceRanges": [
+        [
+          0,
+          0
+        ]
+      ],
+      "modifiedResidueCoordinateRows": {}
+    },
+    {
+      "labelAsymId": "X",
+      "authAsymId": "X",
+      "entityId": "10",
+      "name": "Proteasome subunit beta type-2",
+      "coordinateRows": 1590,
+      "modeledResidues": 196,
+      "depositedResidues": 201,
+      "unmodeledResidues": 5,
+      "unmodeledLabelSequenceRanges": [
+        [
+          197,
+          201
+        ]
+      ],
+      "unmodeledAuthorSequenceRanges": [
+        [
+          197,
+          201
+        ]
+      ],
+      "modifiedResidueCoordinateRows": {
+        "6V1": 15
+      }
+    },
+    {
+      "labelAsymId": "Y",
+      "authAsymId": "Y",
+      "entityId": "11",
+      "name": "Proteasome subunit beta type-5",
+      "coordinateRows": 1564,
+      "modeledResidues": 199,
+      "depositedResidues": 204,
+      "unmodeledResidues": 5,
+      "unmodeledLabelSequenceRanges": [
+        [
+          200,
+          204
+        ]
+      ],
+      "unmodeledAuthorSequenceRanges": [
+        [
+          200,
+          204
+        ]
+      ],
+      "modifiedResidueCoordinateRows": {}
+    },
+    {
+      "labelAsymId": "Z",
+      "authAsymId": "Z",
+      "entityId": "12",
+      "name": "Proteasome subunit beta type-1",
+      "coordinateRows": 1644,
+      "modeledResidues": 213,
+      "depositedResidues": 213,
+      "unmodeledResidues": 0,
+      "unmodeledLabelSequenceRanges": [],
+      "unmodeledAuthorSequenceRanges": [],
+      "modifiedResidueCoordinateRows": {}
+    },
+    {
+      "labelAsymId": "AA",
+      "authAsymId": "a",
+      "entityId": "13",
+      "name": "Proteasome subunit beta type-4",
+      "coordinateRows": 1688,
+      "modeledResidues": 216,
+      "depositedResidues": 219,
+      "unmodeledResidues": 3,
+      "unmodeledLabelSequenceRanges": [
+        [
+          217,
+          219
+        ]
+      ],
+      "unmodeledAuthorSequenceRanges": [
+        [
+          217,
+          219
+        ]
+      ],
+      "modifiedResidueCoordinateRows": {}
+    },
+    {
+      "labelAsymId": "BA",
+      "authAsymId": "b",
+      "entityId": "14",
+      "name": "Proteasome subunit beta type-6",
+      "coordinateRows": 1526,
+      "modeledResidues": 203,
+      "depositedResidues": 205,
+      "unmodeledResidues": 2,
+      "unmodeledLabelSequenceRanges": [
+        [
+          204,
+          205
+        ]
+      ],
+      "unmodeledAuthorSequenceRanges": [
+        [
+          204,
+          205
+        ]
+      ],
+      "modifiedResidueCoordinateRows": {}
+    }
+  ],
+  "depositedPolymerResidues": 6458,
+  "modeledPolymerResidues": 6225,
+  "unmodeledPolymerResidues": 233,
+  "modifiedPolymerComponents": [
+    {
+      "id": "YCM",
+      "name": "S-(2-AMINO-2-OXOETHYL)-L-CYSTEINE",
+      "type": "L-peptide linking"
+    },
+    {
+      "id": "6V1",
+      "name": "(2~{R})-2-azanyl-3-[(3~{R})-1-ethyl-2,5-bis(oxidanylidene)pyrrolidin-3-yl]sulfanyl-propanoic acid",
+      "type": "L-peptide linking"
+    }
+  ],
+  "sourceVersion": "1.2, 2024-01-10",
+  "accessed": "2026-10-21",
+  "method": "X-RAY DIFFRACTION",
+  "resolutionAngstrom": 1.8,
+  "archiveLicense": "CC0 1.0",
+  "assembly": {
+    "id": "1",
+    "definedBy": "PISA software-defined assembly",
+    "proteinChains": 28,
+    "uniqueProteinEntities": 14,
+    "operator": "1, identity",
+    "sameAsDepositedCoordinates": true
+  },
+  "sources": [
+    {
+      "url": "https://www.rcsb.org/structure/5LE5",
+      "location": "Entry title; Experiment; Biological Assembly1; Entity/Macromolecule section; Version1.2 history"
+    },
+    {
+      "url": "https://doi.org/10.2210/pdb5LE5/pdb",
+      "location": "PDB accession"
+    },
+    {
+      "url": "https://doi.org/10.1126/science.aaf8993",
+      "location": "Schrader et al. Science353:594\u2013598, 5Aug2016; primary structure study"
+    },
+    {
+      "url": "https://www.wwpdb.org/about/usage-policies",
+      "location": "CC0 archive-data policy"
+    },
+    {
+      "url": "https://doi.org/10.1073/pnas.1608050113",
+      "location": "Schweitzer et al. PNAS113:7816\u20137821 (2016); primary26S/core-regulator distinction"
+    },
+    {
+      "url": "https://www.ks.uiuc.edu/Publications/Papers/paper.cgi?tbcode=SCHW2016",
+      "location": "Author-hosted abstract supporting19S substrate-recognition/deubiquitylation and ATPase functions; link-only, no copied text/art"
+    },
+    {
+      "url": "https://pdb101.rcsb.org/motm/166",
+      "location": "PDB-101 Proteasome, Oct2013; authoritative plain-language cross-check, link-only text"
+    }
+  ],
+  "limitations": [
+    "HeLa cell-line source for all14 entities, not a registered kidney/podocyte preparation or a model from the atlas body.",
+    "20S core only; no19S regulatory particles, ubiquitin-tagged substrate or ATP-driven substrate-unfolding trajectory is present. Do not claim a complete26S proteasome or animated measured degradation mechanism.",
+    "No anti-proteasome inhibitor is listed among deposited nonpolymer components, but crystallization additives/ions and modified cysteine residues are present; native does not mean chemically pristine.",
+    "233 deposited polymer residues lack modelled coordinates. Never fill them in or present gaps as observed absence in living cells.",
+    "Resolution1.80\u00c5 is an overall crystallographic determination metric, not uniform coordinate certainty or live dynamics.",
+    "PSMB gene/type names differ from conventional catalytic beta numbering. Use exact entity labels; do not mislabel beta type1 as catalytic beta1.",
+    "Archive coordinate dataCC0; portal artwork and copyrighted paper/article prose have separate terms. No portal artwork or paper body copied.",
+    "No medical/structural-biology review, DOM/WebGL rendering or target-device performance test has occurred."
+  ],
+  "file": "assets/molecules/5le5.cif",
+  "contentVersion": "0.13.0",
+  "reviewStatus": "draft",
+  "expertReviewer": null,
+  "expertReviewedAt": null,
+  "medicalApproval": false,
+  "browserTested": false,
+  "transformations": [
+    "Original downloaded mmCIF preserved byte-for-byte. No missing residues, atoms, membrane, DNA or other components invented.",
+    "Biological assembly 1 uses identity coordinates already present in this deposit. No additional biological assembly is generated.",
+    "Mol* display uses explanatory colours and may choose default alternate positions or representations; the original file retains all source rows."
+  ]
+}

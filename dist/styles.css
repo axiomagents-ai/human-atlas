@@ -27,3 +27,7 @@ dialog{border:1px solid var(--line);border-radius:10px;padding:30px;max-width:49
 .reference-options .eyebrow{margin-bottom:3px}
 .reference-options .small-note{margin:0 0 8px}
 @media(max-width:650px){.coverage-filter-row select{min-height:44px;max-width:230px;flex:1}}
+
+.atlas-quick-links{display:flex;gap:10px;flex-wrap:wrap;margin:13px 0 8px;font-size:9px;color:var(--green)}.atlas-quick-links a{min-height:28px;display:inline-flex;align-items:center}.atlas-studies{margin:3px 0 0;border:1px solid #d4ddca;border-radius:6px;flex-shrink:0;background:#f5f7ee}.atlas-studies>summary{padding:12px 10px;font-size:10px;color:#3d6449;cursor:pointer;line-height:1.6}.atlas-studies>summary span{float:right;font-size:9px;color:var(--muted)}.atlas-study-menu{max-height:245px;overflow:auto;padding:0 7px 8px;scrollbar-width:thin}.atlas-study-menu .regional-entry{margin-top:7px;padding:10px;font-size:10px}.atlas-study-menu .regional-entry span{font-size:7px;line-height:1.6;margin-bottom:5px}
+
+.explorer>.sidebar{overflow-y:auto;scrollbar-width:thin}.atlas-studies>summary:focus-visible{outline:2px solid #315f54;outline-offset:3px}

@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "release": "0.13.0",
+  "experimentalEntries": 2,
+  "originalCoordinateRows": 57152,
+  "sourceFocusTargets": 32,
+  "routeCases": 420,
+  "validatedFocusCommands": 32,
+  "rejectedUnknownOrCrossEntryCommands": 42,
+  "medicalApproval": false,
+  "browserTested": false,
+  "limitations": [
+    "Original mmCIF parsing, source metadata, route and command validation. No Mol* execution, DOM/WebGL/browser or device acceptance."
+  ]
+}

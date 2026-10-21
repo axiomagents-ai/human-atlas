@@ -1,0 +1,15 @@
+import fs from 'node:fs';import {layers,rodParts} from '../dist/pathway-data.js';import {boneParts} from '../dist/bone-tissue-data.js';
+const read=n=>JSON.parse(fs.readFileSync('dist/data/'+n+'.json','utf8')),modules=[];
+const add=(id,title,href,items,link)=>modules.push({id,title,href,targets:items.map(r=>({id:r.id,name:r.name||r.prompt,href:link(r),reference:r.reference||null}))});
+add('body','Whole-body references','index.html',read('structures'),r=>'index.html#body=male&layer='+r.layer+'&scene=body&structure='+r.id);
+add('bones','Individual male bones','index.html#scene=bones',read('male-bones'),r=>'index.html#body=male&layer=skeleton&scene=bones&structure='+r.id);
+add('lower-body','Separate female lower body','index.html#body=female&scene=lower-body',read('lower-body'),r=>'index.html#body=female&layer=skeleton&scene=lower-body&structure='+r.id);
+add('knee','Partial HRA knee','index.html#body=female&scene=knee',read('knee'),r=>'index.html#body=female&layer=skeleton&scene=knee&structure='+r.id);
+add('eye','Left-eye source geometry','index.html#scene=eye',read('eye'),r=>'index.html#scene=eye&structure='+r.id);
+add('vision','Retina, rod and 6CMO pathway','index.html#path=vision', [...layers.map(r=>({...r,stage:'retina'})),...rodParts.map(r=>({...r,stage:'rod'}))],r=>'index.html#path=vision&stage='+r.stage+'&part='+r.id);
+add('bone-tissue','Bone → tissue pathway','bone.html',boneParts,r=>'bone.html#stage='+r.stage+'&part='+r.id);
+for(const id of ['thigh','limb','shoulder','upper','joints'])add(id,{thigh:'Right-thigh study',limb:'Separate lower-limb study',shoulder:'Shoulder muscles & vessels',upper:'Upper-limb nerves',joints:'Shoulder-girdle joints'}[id],id+'.html',read(id),r=>id+'.html#structure='+r.id);
+add('urinary','Kidney & urinary pathway','urinary.html',read('urinary'),r=>'urinary.html#stage=organs&reference='+r.reference+'&structure='+r.id);
+for(const entry of read('molecular-catalogue'))add(entry.id,entry.title,'molecular.html#entry='+entry.id,entry.focuses,r=>'molecular.html#entry='+entry.id+'&section=structure&focus='+r.id);
+add('learning','Guided routes & practice','learn.html',read('learning').questions,r=>'learn.html#mode=practice&question='+r.id);
+fs.writeFileSync('dist/data/review-targets.json',JSON.stringify({version:'0.13.0',modules},null,2)+'\n');console.log(JSON.stringify({modules:modules.length,targets:modules.reduce((n,m)=>n+m.targets.length,0)}));

@@ -1,8 +1,13 @@
-# Human Atlas — private research prototype 0.12.0
+# Human Atlas — private research prototype 0.13.0
 
 The first implementation of the 20 October 2026 production roadmap. The user's goal is a university-quality visual atlas, from whole body to molecular structures. This version starts the source audit and engineering foundation. It is **not a medically approved atlas or a completed Phase 1**.
 
 ## Included
+
+- A separate female/male urinary organ study with 87/79 source selections, kidney-layer/collecting views and full source extents. Bladder-label conflicts and papilla file-organisation differences remain explicit.
+- A kidney → nephron → filtration-interface pathway with 16 selectable schematic targets and two unchanged original human microscopy figures. MCD/control specimens, staining, scale and representation changes remain explicit.
+- Original human 20S proteasome (5LE5) and adenovirus D37 knob/glycan (3N0I) experiments, with 32 exact chain targets, source constructs, missing residues and assembly limits. The infection topic stays separate from healthy anatomy.
+- Four guided study routes (19 steps), 12 source-linked draft self-checks and local progress. A review/correction page exports local, explicitly unsubmitted packets for 754 known contexts; no ticket service or AI backend is invented.
 
 - A shoulder/pectoral-girdle joint study with 25 source selections across glenohumeral, acromioclavicular and sternoclavicular joints. Compare cartilage, labrum, discs, continuous capsules and selected ligaments; reveal the socket or discs without moving anatomy. Nine named annotation overlays are withheld.
 
@@ -24,6 +29,12 @@ The first implementation of the 20 October 2026 production roadmap. The user's g
 - A lazy-loaded Mol* Viewer for original PDB 6CMO coordinates. The engineered, mixed-species construct, Gi versus transducin distinction, missing retinal ligand and unmodelled residues are stated.
 
 ## Architecture
+
+`urinary.html` lazy-loads one HRA reference at a time: 6.35 MB female or 5.82 MB male, with 253,121 total unchanged source positions/normals and 495,377 triangles. Leaving the organ step disposes its geometry/renderer. The microscopic maps and human images are separate representations, not a registered scan. See `docs/phase-5-urinary.md`.
+
+`molecular.html` uses the existing pinned Mol* renderer only when the experimental 3D step opens. Original 5LE5 and 3N0I coordinate files total 10.76 MB. Exact chain commands are whitelisted per entry; the previous 6CMO viewer remains unchanged. See `docs/phase-6-7-molecular.md`.
+
+`learn.html` and `review.html` add browser-local study marks/practice and correction exports. Data carry release versions; old-version progress is invalidated. Reports are never submitted by this static app. Manual release inventory and correction/withdrawal procedures are in `docs/learning-and-operations.md`.
 
 The new `joints.html` uses the same pinned Open3DModel frame as the nerve study. Its 1.29 MB GLB preserves all 27,358 decoded positions/normals and 50,718 ordered triangles. Three bone payloads match exactly, enabling explicit same-source navigation. Joint/tissue controls, reveal views, full extents, source-role audit, bookmarks and canonical visibility links retain the reference identity. All 12 earlier 3D asset hashes remain unchanged. See `docs/phase-3-shoulder-joints.md`.
 

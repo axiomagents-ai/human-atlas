@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "release": "0.13.0",
+  "filesCompared": 405,
+  "medicalApproval": false,
+  "browserTested": false,
+  "hostedRollbackRehearsed": false,
+  "limitations": [
+    "Local release inventory only. Package extraction is verified separately before deployment; no hosted rollback, device, accessibility or independent scientific acceptance."
+  ]
+}

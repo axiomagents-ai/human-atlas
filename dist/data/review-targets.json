@@ -1,0 +1,4609 @@
+{
+  "version": "0.13.0",
+  "modules": [
+    {
+      "id": "body",
+      "title": "Whole-body references",
+      "href": "index.html",
+      "targets": [
+        {
+          "id": "skin",
+          "name": "Skin surface",
+          "href": "index.html#body=male&layer=skin&scene=body&structure=skin",
+          "reference": "hra"
+        },
+        {
+          "id": "frontal",
+          "name": "Frontal bone",
+          "href": "index.html#body=male&layer=skeleton&scene=body&structure=frontal",
+          "reference": "skull"
+        },
+        {
+          "id": "occipital",
+          "name": "Occipital bone",
+          "href": "index.html#body=male&layer=skeleton&scene=body&structure=occipital",
+          "reference": "skull"
+        },
+        {
+          "id": "sphenoid",
+          "name": "Sphenoid bone",
+          "href": "index.html#body=male&layer=skeleton&scene=body&structure=sphenoid",
+          "reference": "skull"
+        },
+        {
+          "id": "ethmoid",
+          "name": "Ethmoid bone",
+          "href": "index.html#body=male&layer=skeleton&scene=body&structure=ethmoid",
+          "reference": "skull"
+        },
+        {
+          "id": "mandible",
+          "name": "Mandible",
+          "href": "index.html#body=male&layer=skeleton&scene=body&structure=mandible",
+          "reference": "skull"
+        },
+        {
+          "id": "hyoid",
+          "name": "Hyoid bone",
+          "href": "index.html#body=male&layer=skeleton&scene=body&structure=hyoid",
+          "reference": "skull"
+        },
+        {
+          "id": "left-parietal",
+          "name": "Left parietal bone",
+          "href": "index.html#body=male&layer=skeleton&scene=body&structure=left-parietal",
+          "reference": "skull"
+        },
+        {
+          "id": "right-parietal",
+          "name": "Right parietal bone",
+          "href": "index.html#body=male&layer=skeleton&scene=body&structure=right-parietal",
+          "reference": "skull"
+        },
+        {
+          "id": "left-temporal",
+          "name": "Left temporal bone",
+          "href": "index.html#body=male&layer=skeleton&scene=body&structure=left-temporal",
+          "reference": "skull"
+        },
+        {
+          "id": "right-temporal",
+          "name": "Right temporal bone",
+          "href": "index.html#body=male&layer=skeleton&scene=body&structure=right-temporal",
+          "reference": "skull"
+        },
+        {
+          "id": "left-maxilla",
+          "name": "Left maxilla",
+          "href": "index.html#body=male&layer=skeleton&scene=body&structure=left-maxilla",
+          "reference": "skull"
+        },
+        {
+          "id": "right-maxilla",
+          "name": "Right maxilla",
+          "href": "index.html#body=male&layer=skeleton&scene=body&structure=right-maxilla",
+          "reference": "skull"
+        },
+        {
+          "id": "left-zygomatic",
+          "name": "Left zygomatic bone",
+          "href": "index.html#body=male&layer=skeleton&scene=body&structure=left-zygomatic",
+          "reference": "skull"
+        },
+        {
+          "id": "right-zygomatic",
+          "name": "Right zygomatic bone",
+          "href": "index.html#body=male&layer=skeleton&scene=body&structure=right-zygomatic",
+          "reference": "skull"
+        },
+        {
+          "id": "left-nasal",
+          "name": "Left nasal bone",
+          "href": "index.html#body=male&layer=skeleton&scene=body&structure=left-nasal",
+          "reference": "skull"
+        },
+        {
+          "id": "right-nasal",
+          "name": "Right nasal bone",
+          "href": "index.html#body=male&layer=skeleton&scene=body&structure=right-nasal",
+          "reference": "skull"
+        },
+        {
+          "id": "atlas",
+          "name": "Atlas · C1",
+          "href": "index.html#body=male&layer=skeleton&scene=body&structure=atlas",
+          "reference": "spine"
+        },
+        {
+          "id": "axis",
+          "name": "Axis · C2",
+          "href": "index.html#body=male&layer=skeleton&scene=body&structure=axis",
+          "reference": "spine"
+        },
+        {
+          "id": "cervical",
+          "name": "Cervical vertebrae · C3–C7",
+          "href": "index.html#body=male&layer=skeleton&scene=body&structure=cervical",
+          "reference": "spine"
+        },
+        {
+          "id": "thoracic",
+          "name": "Thoracic vertebrae · T1–T12",
+          "href": "index.html#body=male&layer=skeleton&scene=body&structure=thoracic",
+          "reference": "spine"
+        },
+        {
+          "id": "lumbar",
+          "name": "Lumbar vertebrae",
+          "href": "index.html#body=male&layer=skeleton&scene=body&structure=lumbar",
+          "reference": "spine"
+        },
+        {
+          "id": "sacrum",
+          "name": "Sacrum",
+          "href": "index.html#body=male&layer=skeleton&scene=body&structure=sacrum",
+          "reference": "spine"
+        },
+        {
+          "id": "sternum",
+          "name": "Sternum",
+          "href": "index.html#body=male&layer=skeleton&scene=body&structure=sternum",
+          "reference": "thorax"
+        },
+        {
+          "id": "left-ribs",
+          "name": "Left ribs",
+          "href": "index.html#body=male&layer=skeleton&scene=body&structure=left-ribs",
+          "reference": "thorax"
+        },
+        {
+          "id": "left-clavicle",
+          "name": "Left clavicle",
+          "href": "index.html#body=male&layer=skeleton&scene=body&structure=left-clavicle",
+          "reference": "shoulder"
+        },
+        {
+          "id": "left-scapula",
+          "name": "Left scapula",
+          "href": "index.html#body=male&layer=skeleton&scene=body&structure=left-scapula",
+          "reference": "shoulder"
+        },
+        {
+          "id": "left-humerus",
+          "name": "Left humerus",
+          "href": "index.html#body=male&layer=skeleton&scene=body&structure=left-humerus",
+          "reference": "arm"
+        },
+        {
+          "id": "left-radius",
+          "name": "Left radius",
+          "href": "index.html#body=male&layer=skeleton&scene=body&structure=left-radius",
+          "reference": "arm"
+        },
+        {
+          "id": "left-ulna",
+          "name": "Left ulna",
+          "href": "index.html#body=male&layer=skeleton&scene=body&structure=left-ulna",
+          "reference": "arm"
+        },
+        {
+          "id": "left-hand",
+          "name": "Left hand bones",
+          "href": "index.html#body=male&layer=skeleton&scene=body&structure=left-hand",
+          "reference": "arm"
+        },
+        {
+          "id": "left-hip",
+          "name": "Left hip bone",
+          "href": "index.html#body=male&layer=skeleton&scene=body&structure=left-hip",
+          "reference": "pelvis"
+        },
+        {
+          "id": "left-femur",
+          "name": "Left femur",
+          "href": "index.html#body=male&layer=skeleton&scene=body&structure=left-femur",
+          "reference": "leg"
+        },
+        {
+          "id": "left-patella",
+          "name": "Left patella",
+          "href": "index.html#body=male&layer=skeleton&scene=body&structure=left-patella",
+          "reference": "leg"
+        },
+        {
+          "id": "left-tibia",
+          "name": "Left tibia",
+          "href": "index.html#body=male&layer=skeleton&scene=body&structure=left-tibia",
+          "reference": "leg"
+        },
+        {
+          "id": "left-fibula",
+          "name": "Left fibula",
+          "href": "index.html#body=male&layer=skeleton&scene=body&structure=left-fibula",
+          "reference": "leg"
+        },
+        {
+          "id": "left-foot",
+          "name": "Left foot bones",
+          "href": "index.html#body=male&layer=skeleton&scene=body&structure=left-foot",
+          "reference": "leg"
+        },
+        {
+          "id": "right-ribs",
+          "name": "Right ribs",
+          "href": "index.html#body=male&layer=skeleton&scene=body&structure=right-ribs",
+          "reference": "thorax"
+        },
+        {
+          "id": "right-clavicle",
+          "name": "Right clavicle",
+          "href": "index.html#body=male&layer=skeleton&scene=body&structure=right-clavicle",
+          "reference": "shoulder"
+        },
+        {
+          "id": "right-scapula",
+          "name": "Right scapula",
+          "href": "index.html#body=male&layer=skeleton&scene=body&structure=right-scapula",
+          "reference": "shoulder"
+        },
+        {
+          "id": "right-humerus",
+          "name": "Right humerus",
+          "href": "index.html#body=male&layer=skeleton&scene=body&structure=right-humerus",
+          "reference": "arm"
+        },
+        {
+          "id": "right-radius",
+          "name": "Right radius",
+          "href": "index.html#body=male&layer=skeleton&scene=body&structure=right-radius",
+          "reference": "arm"
+        },
+        {
+          "id": "right-ulna",
+          "name": "Right ulna",
+          "href": "index.html#body=male&layer=skeleton&scene=body&structure=right-ulna",
+          "reference": "arm"
+        },
+        {
+          "id": "right-hand",
+          "name": "Right hand bones",
+          "href": "index.html#body=male&layer=skeleton&scene=body&structure=right-hand",
+          "reference": "arm"
+        },
+        {
+          "id": "right-hip",
+          "name": "Right hip bone",
+          "href": "index.html#body=male&layer=skeleton&scene=body&structure=right-hip",
+          "reference": "pelvis"
+        },
+        {
+          "id": "right-femur",
+          "name": "Right femur",
+          "href": "index.html#body=male&layer=skeleton&scene=body&structure=right-femur",
+          "reference": "leg"
+        },
+        {
+          "id": "right-patella",
+          "name": "Right patella",
+          "href": "index.html#body=male&layer=skeleton&scene=body&structure=right-patella",
+          "reference": "leg"
+        },
+        {
+          "id": "right-tibia",
+          "name": "Right tibia",
+          "href": "index.html#body=male&layer=skeleton&scene=body&structure=right-tibia",
+          "reference": "leg"
+        },
+        {
+          "id": "right-fibula",
+          "name": "Right fibula",
+          "href": "index.html#body=male&layer=skeleton&scene=body&structure=right-fibula",
+          "reference": "leg"
+        },
+        {
+          "id": "right-foot",
+          "name": "Right foot bones",
+          "href": "index.html#body=male&layer=skeleton&scene=body&structure=right-foot",
+          "reference": "leg"
+        }
+      ]
+    },
+    {
+      "id": "bones",
+      "title": "Individual male bones",
+      "href": "index.html#scene=bones",
+      "targets": [
+        {
+          "id": "bone-fma52734",
+          "name": "Frontal bone",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma52734",
+          "reference": "skull"
+        },
+        {
+          "id": "bone-fma52735",
+          "name": "Occipital bone",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma52735",
+          "reference": "skull"
+        },
+        {
+          "id": "bone-fma52736",
+          "name": "Sphenoid bone",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma52736",
+          "reference": "skull"
+        },
+        {
+          "id": "bone-fma52738",
+          "name": "Right temporal bone",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma52738",
+          "reference": "skull"
+        },
+        {
+          "id": "bone-fma52739",
+          "name": "Left temporal bone",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma52739",
+          "reference": "skull"
+        },
+        {
+          "id": "bone-fma52740",
+          "name": "Ethmoid",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma52740",
+          "reference": "skull"
+        },
+        {
+          "id": "bone-fma52748",
+          "name": "Mandible",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma52748",
+          "reference": "skull"
+        },
+        {
+          "id": "bone-fma52749",
+          "name": "Hyoid bone",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma52749",
+          "reference": "skull"
+        },
+        {
+          "id": "bone-fma52788",
+          "name": "Right parietal bone",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma52788",
+          "reference": "skull"
+        },
+        {
+          "id": "bone-fma52789",
+          "name": "Left parietal bone",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma52789",
+          "reference": "skull"
+        },
+        {
+          "id": "bone-fma52892",
+          "name": "Right zygomatic bone",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma52892",
+          "reference": "skull"
+        },
+        {
+          "id": "bone-fma52893",
+          "name": "Left zygomatic bone",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma52893",
+          "reference": "skull"
+        },
+        {
+          "id": "bone-fma53645",
+          "name": "Right lacrimal bone",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma53645",
+          "reference": "skull"
+        },
+        {
+          "id": "bone-fma53646",
+          "name": "Left lacrimal bone",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma53646",
+          "reference": "skull"
+        },
+        {
+          "id": "bone-fma53647",
+          "name": "Right nasal bone",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma53647",
+          "reference": "skull"
+        },
+        {
+          "id": "bone-fma53648",
+          "name": "Left nasal bone",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma53648",
+          "reference": "skull"
+        },
+        {
+          "id": "bone-fma53649",
+          "name": "Right maxilla",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma53649",
+          "reference": "skull"
+        },
+        {
+          "id": "bone-fma53650",
+          "name": "Left maxilla",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma53650",
+          "reference": "skull"
+        },
+        {
+          "id": "bone-fma53655",
+          "name": "Right palatine bone",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma53655",
+          "reference": "skull"
+        },
+        {
+          "id": "bone-fma53656",
+          "name": "Left palatine bone",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma53656",
+          "reference": "skull"
+        },
+        {
+          "id": "bone-fma54737",
+          "name": "Right inferior nasal concha",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma54737",
+          "reference": "skull"
+        },
+        {
+          "id": "bone-fma54738",
+          "name": "Left inferior nasal concha",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma54738",
+          "reference": "skull"
+        },
+        {
+          "id": "bone-fma9710",
+          "name": "Vomer",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma9710",
+          "reference": "skull"
+        },
+        {
+          "id": "bone-fma10014",
+          "name": "T9 · Ninth thoracic vertebra",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma10014",
+          "reference": "spine"
+        },
+        {
+          "id": "bone-fma10037",
+          "name": "T10 · Tenth thoracic vertebra",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma10037",
+          "reference": "spine"
+        },
+        {
+          "id": "bone-fma10059",
+          "name": "T11 · Eleventh thoracic vertebra",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma10059",
+          "reference": "spine"
+        },
+        {
+          "id": "bone-fma10081",
+          "name": "T12 · Twelfth thoracic vertebra",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma10081",
+          "reference": "spine"
+        },
+        {
+          "id": "bone-fma12519",
+          "name": "C1 · Atlas",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma12519",
+          "reference": "spine"
+        },
+        {
+          "id": "bone-fma12520",
+          "name": "C2 · Axis",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma12520",
+          "reference": "spine"
+        },
+        {
+          "id": "bone-fma12521",
+          "name": "C3 · Third cervical vertebra",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma12521",
+          "reference": "spine"
+        },
+        {
+          "id": "bone-fma12522",
+          "name": "C4 · Fourth cervical vertebra",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma12522",
+          "reference": "spine"
+        },
+        {
+          "id": "bone-fma12523",
+          "name": "C5 · Fifth cervical vertebra",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma12523",
+          "reference": "spine"
+        },
+        {
+          "id": "bone-fma12524",
+          "name": "C6 · Sixth cervical vertebra",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma12524",
+          "reference": "spine"
+        },
+        {
+          "id": "bone-fma12525",
+          "name": "C7 · Seventh cervical vertebra",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma12525",
+          "reference": "spine"
+        },
+        {
+          "id": "bone-fma13072",
+          "name": "L1 · First lumbar vertebra",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma13072",
+          "reference": "spine"
+        },
+        {
+          "id": "bone-fma13073",
+          "name": "L2 · Second lumbar vertebra",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma13073",
+          "reference": "spine"
+        },
+        {
+          "id": "bone-fma13074",
+          "name": "L3 · Third lumbar vertebra",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma13074",
+          "reference": "spine"
+        },
+        {
+          "id": "bone-fma13075",
+          "name": "L4 · Fourth lumbar vertebra",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma13075",
+          "reference": "spine"
+        },
+        {
+          "id": "bone-fma13076",
+          "name": "L5 · Fifth lumbar vertebra",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma13076",
+          "reference": "spine"
+        },
+        {
+          "id": "bone-fma9165",
+          "name": "T1 · First thoracic vertebra",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma9165",
+          "reference": "spine"
+        },
+        {
+          "id": "bone-fma9187",
+          "name": "T2 · Second thoracic vertebra",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma9187",
+          "reference": "spine"
+        },
+        {
+          "id": "bone-fma9209",
+          "name": "T3 · Third thoracic vertebra",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma9209",
+          "reference": "spine"
+        },
+        {
+          "id": "bone-fma9248",
+          "name": "T4 · Fourth thoracic vertebra",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma9248",
+          "reference": "spine"
+        },
+        {
+          "id": "bone-fma9922",
+          "name": "T5 · Fifth thoracic vertebra",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma9922",
+          "reference": "spine"
+        },
+        {
+          "id": "bone-fma9945",
+          "name": "T6 · Sixth thoracic vertebra",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma9945",
+          "reference": "spine"
+        },
+        {
+          "id": "bone-fma9968",
+          "name": "T7 · Seventh thoracic vertebra",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma9968",
+          "reference": "spine"
+        },
+        {
+          "id": "bone-fma9991",
+          "name": "T8 · Eighth thoracic vertebra",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma9991",
+          "reference": "spine"
+        },
+        {
+          "id": "bone-fma7486",
+          "name": "Manubrium",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma7486",
+          "reference": "thorax"
+        },
+        {
+          "id": "bone-fma7487",
+          "name": "Body of sternum",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma7487",
+          "reference": "thorax"
+        },
+        {
+          "id": "bone-fma7488",
+          "name": "Xiphoid process",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma7488",
+          "reference": "thorax"
+        },
+        {
+          "id": "bone-fma7857",
+          "name": "Right first rib",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma7857",
+          "reference": "thorax"
+        },
+        {
+          "id": "bone-fma7882",
+          "name": "Right second rib",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma7882",
+          "reference": "thorax"
+        },
+        {
+          "id": "bone-fma7909",
+          "name": "Right third rib",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma7909",
+          "reference": "thorax"
+        },
+        {
+          "id": "bone-fma7957",
+          "name": "Right fourth rib",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma7957",
+          "reference": "thorax"
+        },
+        {
+          "id": "bone-fma7987",
+          "name": "Left first rib",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma7987",
+          "reference": "thorax"
+        },
+        {
+          "id": "bone-fma8012",
+          "name": "Left second rib",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma8012",
+          "reference": "thorax"
+        },
+        {
+          "id": "bone-fma8039",
+          "name": "Left third rib",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma8039",
+          "reference": "thorax"
+        },
+        {
+          "id": "bone-fma8066",
+          "name": "Right fifth rib",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma8066",
+          "reference": "thorax"
+        },
+        {
+          "id": "bone-fma8093",
+          "name": "Left fifth rib",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma8093",
+          "reference": "thorax"
+        },
+        {
+          "id": "bone-fma8148",
+          "name": "Left fourth rib",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma8148",
+          "reference": "thorax"
+        },
+        {
+          "id": "bone-fma8175",
+          "name": "Right sixth rib",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma8175",
+          "reference": "thorax"
+        },
+        {
+          "id": "bone-fma8202",
+          "name": "Left sixth rib",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma8202",
+          "reference": "thorax"
+        },
+        {
+          "id": "bone-fma8229",
+          "name": "Right seventh rib",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma8229",
+          "reference": "thorax"
+        },
+        {
+          "id": "bone-fma8256",
+          "name": "Left seventh rib",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma8256",
+          "reference": "thorax"
+        },
+        {
+          "id": "bone-fma8283",
+          "name": "Right eighth rib",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma8283",
+          "reference": "thorax"
+        },
+        {
+          "id": "bone-fma8310",
+          "name": "Left eighth rib",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma8310",
+          "reference": "thorax"
+        },
+        {
+          "id": "bone-fma8364",
+          "name": "Right ninth rib",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma8364",
+          "reference": "thorax"
+        },
+        {
+          "id": "bone-fma8391",
+          "name": "Left ninth rib",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma8391",
+          "reference": "thorax"
+        },
+        {
+          "id": "bone-fma8445",
+          "name": "Right tenth rib",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma8445",
+          "reference": "thorax"
+        },
+        {
+          "id": "bone-fma8472",
+          "name": "Left tenth rib",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma8472",
+          "reference": "thorax"
+        },
+        {
+          "id": "bone-fma8531",
+          "name": "Right eleventh rib",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma8531",
+          "reference": "thorax"
+        },
+        {
+          "id": "bone-fma8532",
+          "name": "Left eleventh rib",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma8532",
+          "reference": "thorax"
+        },
+        {
+          "id": "bone-fma8533",
+          "name": "Right twelfth rib",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma8533",
+          "reference": "thorax"
+        },
+        {
+          "id": "bone-fma8534",
+          "name": "Left twelfth rib",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma8534",
+          "reference": "thorax"
+        },
+        {
+          "id": "bone-fma13322",
+          "name": "Right clavicle",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma13322",
+          "reference": "shoulder"
+        },
+        {
+          "id": "bone-fma13323",
+          "name": "Left clavicle",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma13323",
+          "reference": "shoulder"
+        },
+        {
+          "id": "bone-fma13395",
+          "name": "Right scapula",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma13395",
+          "reference": "shoulder"
+        },
+        {
+          "id": "bone-fma13396",
+          "name": "Left scapula",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma13396",
+          "reference": "shoulder"
+        },
+        {
+          "id": "bone-fma23130",
+          "name": "Right humerus",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma23130",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma23131",
+          "name": "Left humerus",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma23131",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma23464",
+          "name": "Right radius",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma23464",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma23465",
+          "name": "Left radius",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma23465",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma23467",
+          "name": "Right ulna",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma23467",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma23468",
+          "name": "Left ulna",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma23468",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma23725",
+          "name": "Right trapezoid",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma23725",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma23938",
+          "name": "Middle phalanx of left index finger",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma23938",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma23940",
+          "name": "Middle phalanx of left middle finger",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma23940",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma23942",
+          "name": "Middle phalanx of left ring finger",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma23942",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma23944",
+          "name": "Middle phalanx of left little finger",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma23944",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma23951",
+          "name": "Distal phalanx of left thumb",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma23951",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma23953",
+          "name": "Distal phalanx of left index finger",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma23953",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma23955",
+          "name": "Distal phalanx of left middle finger",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma23955",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma23957",
+          "name": "Distal phalanx of left ring finger",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma23957",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma23959",
+          "name": "Distal phalanx of left little finger",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma23959",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma24435",
+          "name": "Right scaphoid",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24435",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma24436",
+          "name": "Left scaphoid",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24436",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma24437",
+          "name": "Right lunate",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24437",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma24438",
+          "name": "Left lunate",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24438",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma24439",
+          "name": "Right triquetral",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24439",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma24440",
+          "name": "Left triquetral",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24440",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma24441",
+          "name": "Right pisiform",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24441",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma24442",
+          "name": "Left pisiform",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24442",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma24443",
+          "name": "Right trapezium",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24443",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma24444",
+          "name": "Left trapezium",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24444",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma24445",
+          "name": "Left trapezoid",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24445",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma24446",
+          "name": "Right capitate",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24446",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma24447",
+          "name": "Left capitate",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24447",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma24448",
+          "name": "Right hamate",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24448",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma24449",
+          "name": "Left hamate",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24449",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma24450",
+          "name": "Proximal phalanx of right thumb",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24450",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma24451",
+          "name": "Proximal phalanx of right index finger",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24451",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma24452",
+          "name": "Proximal phalanx of right middle finger",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24452",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma24453",
+          "name": "Proximal phalanx of right ring finger",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24453",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma24454",
+          "name": "Proximal phalanx of right little finger",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24454",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma24455",
+          "name": "Middle phalanx of right index finger",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24455",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma24456",
+          "name": "Middle phalanx of right middle finger",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24456",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma24457",
+          "name": "Middle phalanx of right ring finger",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24457",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma24458",
+          "name": "Middle phalanx of right little finger",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24458",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma24459",
+          "name": "Distal phalanx of right thumb",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24459",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma24460",
+          "name": "Distal phalanx of right index finger",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24460",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma24461",
+          "name": "Distal phalanx of right middle finger",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24461",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma24462",
+          "name": "Distal phalanx of right ring finger",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24462",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma24463",
+          "name": "Distal phalanx of right little finger",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24463",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma24464",
+          "name": "Right first metacarpal bone",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24464",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma24465",
+          "name": "Left first metacarpal bone",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24465",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma24466",
+          "name": "Right second metacarpal bone",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24466",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma24467",
+          "name": "Left second metacarpal bone",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24467",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma24468",
+          "name": "Right third metacarpal bone",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24468",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma24469",
+          "name": "Left third metacarpal bone",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24469",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma24470",
+          "name": "Right fourth metacarpal bone",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24470",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma24471",
+          "name": "Left fourth metacarpal bone",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24471",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma24472",
+          "name": "Right fifth metacarpal bone",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24472",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma24473",
+          "name": "Left fifth metacarpal bone",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24473",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma65470",
+          "name": "Proximal phalanx of left thumb",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma65470",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma66791",
+          "name": "Proximal phalanx of left little finger",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma66791",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma71908",
+          "name": "Proximal phalanx of left middle finger",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma71908",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma71915",
+          "name": "Proximal phalanx of left index finger",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma71915",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma71916",
+          "name": "Proximal phalanx of left ring finger",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma71916",
+          "reference": "arm"
+        },
+        {
+          "id": "bone-fma16202",
+          "name": "Sacrum",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma16202",
+          "reference": "spine"
+        },
+        {
+          "id": "bone-fma16586",
+          "name": "Right hip bone",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma16586",
+          "reference": "pelvis"
+        },
+        {
+          "id": "bone-fma16587",
+          "name": "Left hip bone",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma16587",
+          "reference": "pelvis"
+        },
+        {
+          "id": "bone-fma230986",
+          "name": "Middle phalanx of right little toe",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma230986",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma230988",
+          "name": "Middle phalanx of left little toe",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma230988",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma24474",
+          "name": "Right femur",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24474",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma24475",
+          "name": "Left femur",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24475",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma24477",
+          "name": "Right tibia",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24477",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma24478",
+          "name": "Left tibia",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24478",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma24480",
+          "name": "Right fibula",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24480",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma24481",
+          "name": "Left fibula",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24481",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma24482",
+          "name": "Right talus",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24482",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma24483",
+          "name": "Left talus",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24483",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma24486",
+          "name": "Right patella",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24486",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma24487",
+          "name": "Left patella",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24487",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma24497",
+          "name": "Right calcaneus",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24497",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma24498",
+          "name": "Left calcaneus",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24498",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma24500",
+          "name": "Navicular bone of right foot",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24500",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma24501",
+          "name": "Navicular bone of left foot",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24501",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma24507",
+          "name": "Right first metatarsal bone",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24507",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma24508",
+          "name": "Left first metatarsal bone",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24508",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma24509",
+          "name": "Right second metatarsal bone",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24509",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma24510",
+          "name": "Left second metatarsal bone",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24510",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma24511",
+          "name": "Right third metatarsal bone",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24511",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma24512",
+          "name": "Left third metatarsal bone",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24512",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma24513",
+          "name": "Right fourth metatarsal bone",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24513",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma24514",
+          "name": "Left fourth metatarsal bone",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24514",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma24515",
+          "name": "Right fifth metatarsal bone",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24515",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma24516",
+          "name": "Left fifth metatarsal bone",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24516",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma24521",
+          "name": "Right medial cuneiform bone",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24521",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma24522",
+          "name": "Left medial cuneiform bone",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24522",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma24523",
+          "name": "Right intermediate cuneiform bone",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24523",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma24524",
+          "name": "Left intermediate cuneiform bone",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24524",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma24525",
+          "name": "Right lateral cuneiform bone",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24525",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma24526",
+          "name": "Left lateral cuneiform bone",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24526",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma24528",
+          "name": "Right cuboid bone",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24528",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma24529",
+          "name": "Left cuboid bone",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma24529",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma32634",
+          "name": "Proximal phalanx of right second toe",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma32634",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma32635",
+          "name": "Proximal phalanx of left second toe",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma32635",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma32636",
+          "name": "Proximal phalanx of right third toe",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma32636",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma32637",
+          "name": "Proximal phalanx of left third toe",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma32637",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma32638",
+          "name": "Proximal phalanx of right fourth toe",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma32638",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma32639",
+          "name": "Proximal phalanx of left fourth toe",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma32639",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma32640",
+          "name": "Proximal phalanx of right little toe",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma32640",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma32641",
+          "name": "Proximal phalanx of left little toe",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma32641",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma32642",
+          "name": "Middle phalanx of right second toe",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma32642",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma32643",
+          "name": "Middle phalanx of left second toe",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma32643",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma32644",
+          "name": "Middle phalanx of right third toe",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma32644",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma32645",
+          "name": "Middle phalanx of left third toe",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma32645",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma32646",
+          "name": "Middle phalanx of right fourth toe",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma32646",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma32647",
+          "name": "Middle phalanx of left fourth toe",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma32647",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma32650",
+          "name": "Distal phalanx of right big toe",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma32650",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma32651",
+          "name": "Distal phalanx of left big toe",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma32651",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma32652",
+          "name": "Distal phalanx of right second toe",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma32652",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma32653",
+          "name": "Distal phalanx of left second toe",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma32653",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma32654",
+          "name": "Distal phalanx of right third toe",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma32654",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma32655",
+          "name": "Distal phalanx of left third toe",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma32655",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma32656",
+          "name": "Distal phalanx of right fourth toe",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma32656",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma32657",
+          "name": "Distal phalanx of left fourth toe",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma32657",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma32658",
+          "name": "Distal phalanx of right little toe",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma32658",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma32659",
+          "name": "Distal phalanx of left little toe",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma32659",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma43253",
+          "name": "Proximal phalanx of right big toe",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma43253",
+          "reference": "leg"
+        },
+        {
+          "id": "bone-fma43254",
+          "name": "Proximal phalanx of left big toe",
+          "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma43254",
+          "reference": "leg"
+        }
+      ]
+    },
+    {
+      "id": "lower-body",
+      "title": "Separate female lower body",
+      "href": "index.html#body=female&scene=lower-body",
+      "targets": [
+        {
+          "id": "lower-sacrum",
+          "name": "Sacrum · source group",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-sacrum",
+          "reference": "spine"
+        },
+        {
+          "id": "lower-pelvisr",
+          "name": "Right hip bone",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-pelvisr",
+          "reference": "pelvis"
+        },
+        {
+          "id": "lower-pelvisl",
+          "name": "Left hip bone",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-pelvisl",
+          "reference": "pelvis"
+        },
+        {
+          "id": "lower-femurr",
+          "name": "Right femur",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-femurr",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-femurl",
+          "name": "Left femur",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-femurl",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-patellar",
+          "name": "Right patella",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-patellar",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-patellal",
+          "name": "Left patella",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-patellal",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-tibiar",
+          "name": "Right tibia",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-tibiar",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-tibial",
+          "name": "Left tibia",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-tibial",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-fibular",
+          "name": "Right fibula",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-fibular",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-fibulal",
+          "name": "Left fibula",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-fibulal",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-talusr",
+          "name": "Right talus",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-talusr",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-talusl",
+          "name": "Left talus",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-talusl",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-calcaneusr",
+          "name": "Right calcaneus",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-calcaneusr",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-calcaneusl",
+          "name": "Left calcaneus",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-calcaneusl",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-navicularr",
+          "name": "Right navicular",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-navicularr",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-navicularl",
+          "name": "Left navicular",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-navicularl",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-cuboidr",
+          "name": "Right cuboid",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-cuboidr",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-cuboidl",
+          "name": "Left cuboid",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-cuboidl",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-medialcuneiformr",
+          "name": "Right medial cuneiform",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-medialcuneiformr",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-medialcuneiforml",
+          "name": "Left medial cuneiform",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-medialcuneiforml",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-intermediatecuneiformr",
+          "name": "Right intermediate cuneiform",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-intermediatecuneiformr",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-intermediatecuneiforml",
+          "name": "Left intermediate cuneiform",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-intermediatecuneiforml",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-lateralcuneiformr",
+          "name": "Right lateral cuneiform",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-lateralcuneiformr",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-lateralcuneiforml",
+          "name": "Left lateral cuneiform",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-lateralcuneiforml",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-firstmetatarsalr",
+          "name": "Right metatarsal 1",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-firstmetatarsalr",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-firstmetatarsall",
+          "name": "Left metatarsal 1",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-firstmetatarsall",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-secondmetatarsalr",
+          "name": "Right metatarsal 2",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-secondmetatarsalr",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-secondmetatarsall",
+          "name": "Left metatarsal 2",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-secondmetatarsall",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-thirdmetatarsalr",
+          "name": "Right metatarsal 3",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-thirdmetatarsalr",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-thirdmetatarsall",
+          "name": "Left metatarsal 3",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-thirdmetatarsall",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-fourthmetatarsalr",
+          "name": "Right metatarsal 4",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-fourthmetatarsalr",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-fourthmetatarsall",
+          "name": "Left metatarsal 4",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-fourthmetatarsall",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-fifthmetatarsalr",
+          "name": "Right metatarsal 5",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-fifthmetatarsalr",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-fifthmetatarsall",
+          "name": "Left metatarsal 5",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-fifthmetatarsall",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-firstproxphalanxr",
+          "name": "Right toe 1 · proximal phalanx",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-firstproxphalanxr",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-firstproxphalanxl",
+          "name": "Left toe 1 · proximal phalanx",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-firstproxphalanxl",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-secondproxphalanxr",
+          "name": "Right toe 2 · proximal phalanx",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-secondproxphalanxr",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-secondproxphalanxl",
+          "name": "Left toe 2 · proximal phalanx",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-secondproxphalanxl",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-thirdproxphalanxr",
+          "name": "Right toe 3 · proximal phalanx",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-thirdproxphalanxr",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-thirdproxphalanxl",
+          "name": "Left toe 3 · proximal phalanx",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-thirdproxphalanxl",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-fourthproxphalanxr",
+          "name": "Right toe 4 · proximal phalanx",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-fourthproxphalanxr",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-fourthproxphalanxl",
+          "name": "Left toe 4 · proximal phalanx",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-fourthproxphalanxl",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-fifthproxphalanxr",
+          "name": "Right toe 5 · proximal phalanx",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-fifthproxphalanxr",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-fifthproxphalanxl",
+          "name": "Left toe 5 · proximal phalanx",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-fifthproxphalanxl",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-secondmidphalanxr",
+          "name": "Right toe 2 · middle phalanx",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-secondmidphalanxr",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-secondmidphalanxl",
+          "name": "Left toe 2 · middle phalanx",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-secondmidphalanxl",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-thirdmidphalanxr",
+          "name": "Right toe 3 · middle phalanx",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-thirdmidphalanxr",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-thirdmidphalanxl",
+          "name": "Left toe 3 · middle phalanx",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-thirdmidphalanxl",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-fourthmidphalanxr",
+          "name": "Right toe 4 · middle phalanx",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-fourthmidphalanxr",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-fourthmidphalanxl",
+          "name": "Left toe 4 · middle phalanx",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-fourthmidphalanxl",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-fifthmidphalanxr",
+          "name": "Right toe 5 · middle phalanx",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-fifthmidphalanxr",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-fifthmidphalanxl",
+          "name": "Left toe 5 · middle phalanx",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-fifthmidphalanxl",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-firstdistphalanxr",
+          "name": "Right toe 1 · distal phalanx",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-firstdistphalanxr",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-firstdistphalanxl",
+          "name": "Left toe 1 · distal phalanx",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-firstdistphalanxl",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-seconddistphalanxr",
+          "name": "Right toe 2 · distal phalanx",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-seconddistphalanxr",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-seconddistphalanxl",
+          "name": "Left toe 2 · distal phalanx",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-seconddistphalanxl",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-thirddistphalanxr",
+          "name": "Right toe 3 · distal phalanx",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-thirddistphalanxr",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-thirddistphalanxl",
+          "name": "Left toe 3 · distal phalanx",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-thirddistphalanxl",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-fourthdistphalanxr",
+          "name": "Right toe 4 · distal phalanx",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-fourthdistphalanxr",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-fourthdistphalanxl",
+          "name": "Left toe 4 · distal phalanx",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-fourthdistphalanxl",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-fifthdistphalanxr",
+          "name": "Right toe 5 · distal phalanx",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-fifthdistphalanxr",
+          "reference": "leg"
+        },
+        {
+          "id": "lower-fifthdistphalanxl",
+          "name": "Left toe 5 · distal phalanx",
+          "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-fifthdistphalanxl",
+          "reference": "leg"
+        }
+      ]
+    },
+    {
+      "id": "knee",
+      "title": "Partial HRA knee",
+      "href": "index.html#body=female&scene=knee",
+      "targets": [
+        {
+          "id": "knee-femur",
+          "name": "Femur · regional reference",
+          "href": "index.html#body=female&layer=skeleton&scene=knee&structure=knee-femur",
+          "reference": null
+        },
+        {
+          "id": "knee-tibia",
+          "name": "Tibia · regional reference",
+          "href": "index.html#body=female&layer=skeleton&scene=knee&structure=knee-tibia",
+          "reference": null
+        },
+        {
+          "id": "knee-fibula",
+          "name": "Fibula · regional reference",
+          "href": "index.html#body=female&layer=skeleton&scene=knee&structure=knee-fibula",
+          "reference": null
+        },
+        {
+          "id": "knee-patella",
+          "name": "Patella",
+          "href": "index.html#body=female&layer=skeleton&scene=knee&structure=knee-patella",
+          "reference": null
+        },
+        {
+          "id": "knee-femoral-cartilage",
+          "name": "Femoral articular cartilage",
+          "href": "index.html#body=female&layer=skeleton&scene=knee&structure=knee-femoral-cartilage",
+          "reference": null
+        },
+        {
+          "id": "knee-menisci",
+          "name": "Menisci · grouped source object",
+          "href": "index.html#body=female&layer=skeleton&scene=knee&structure=knee-menisci",
+          "reference": null
+        },
+        {
+          "id": "knee-anterior-cruciate-enthesis",
+          "name": "Anterior cruciate enthesis · source patch",
+          "href": "index.html#body=female&layer=skeleton&scene=knee&structure=knee-anterior-cruciate-enthesis",
+          "reference": null
+        },
+        {
+          "id": "knee-posterior-cruciate-enthesis",
+          "name": "Posterior cruciate enthesis · source patch",
+          "href": "index.html#body=female&layer=skeleton&scene=knee&structure=knee-posterior-cruciate-enthesis",
+          "reference": null
+        }
+      ]
+    },
+    {
+      "id": "eye",
+      "title": "Left-eye source geometry",
+      "href": "index.html#scene=eye",
+      "targets": [
+        {
+          "id": "eye-ora-serrata-of-retina",
+          "name": "Ora serrata of retina",
+          "href": "index.html#scene=eye&structure=eye-ora-serrata-of-retina",
+          "reference": null
+        },
+        {
+          "id": "eye-cornea",
+          "name": "Cornea",
+          "href": "index.html#scene=eye&structure=eye-cornea",
+          "reference": null
+        },
+        {
+          "id": "eye-ciliary-body",
+          "name": "Ciliary body",
+          "href": "index.html#scene=eye&structure=eye-ciliary-body",
+          "reference": null
+        },
+        {
+          "id": "eye-optic-choroid",
+          "name": "Optic choroid",
+          "href": "index.html#scene=eye&structure=eye-optic-choroid",
+          "reference": null
+        },
+        {
+          "id": "eye-iris",
+          "name": "Iris",
+          "href": "index.html#scene=eye&structure=eye-iris",
+          "reference": null
+        },
+        {
+          "id": "eye-lens",
+          "name": "Lens",
+          "href": "index.html#scene=eye&structure=eye-lens",
+          "reference": null
+        },
+        {
+          "id": "eye-suspensory-ligament-of-lens",
+          "name": "Suspensory ligament of lens",
+          "href": "index.html#scene=eye&structure=eye-suspensory-ligament-of-lens",
+          "reference": null
+        },
+        {
+          "id": "eye-retina",
+          "name": "Retina",
+          "href": "index.html#scene=eye&structure=eye-retina",
+          "reference": null
+        },
+        {
+          "id": "eye-sclera",
+          "name": "Sclera",
+          "href": "index.html#scene=eye&structure=eye-sclera",
+          "reference": null
+        }
+      ]
+    },
+    {
+      "id": "vision",
+      "title": "Retina, rod and 6CMO pathway",
+      "href": "index.html#path=vision",
+      "targets": [
+        {
+          "id": "rpe",
+          "name": "Retinal pigment epithelium",
+          "href": "index.html#path=vision&stage=retina&part=rpe",
+          "reference": null
+        },
+        {
+          "id": "segments",
+          "name": "Photoreceptor segments",
+          "href": "index.html#path=vision&stage=retina&part=segments",
+          "reference": null
+        },
+        {
+          "id": "elm",
+          "name": "External limiting membrane",
+          "href": "index.html#path=vision&stage=retina&part=elm",
+          "reference": null
+        },
+        {
+          "id": "onl",
+          "name": "Outer nuclear layer",
+          "href": "index.html#path=vision&stage=retina&part=onl",
+          "reference": null
+        },
+        {
+          "id": "opl",
+          "name": "Outer plexiform layer",
+          "href": "index.html#path=vision&stage=retina&part=opl",
+          "reference": null
+        },
+        {
+          "id": "inl",
+          "name": "Inner nuclear layer",
+          "href": "index.html#path=vision&stage=retina&part=inl",
+          "reference": null
+        },
+        {
+          "id": "ipl",
+          "name": "Inner plexiform layer",
+          "href": "index.html#path=vision&stage=retina&part=ipl",
+          "reference": null
+        },
+        {
+          "id": "gcl",
+          "name": "Ganglion cell layer",
+          "href": "index.html#path=vision&stage=retina&part=gcl",
+          "reference": null
+        },
+        {
+          "id": "nfl",
+          "name": "Nerve fibre layer",
+          "href": "index.html#path=vision&stage=retina&part=nfl",
+          "reference": null
+        },
+        {
+          "id": "ilm",
+          "name": "Internal limiting membrane",
+          "href": "index.html#path=vision&stage=retina&part=ilm",
+          "reference": null
+        },
+        {
+          "id": "outer-segment",
+          "name": "Outer segment & discs",
+          "href": "index.html#path=vision&stage=rod&part=outer-segment",
+          "reference": null
+        },
+        {
+          "id": "connecting-cilium",
+          "name": "Connecting cilium",
+          "href": "index.html#path=vision&stage=rod&part=connecting-cilium",
+          "reference": null
+        },
+        {
+          "id": "inner-segment",
+          "name": "Inner segment",
+          "href": "index.html#path=vision&stage=rod&part=inner-segment",
+          "reference": null
+        },
+        {
+          "id": "accessory",
+          "name": "Accessory inner segment",
+          "href": "index.html#path=vision&stage=rod&part=accessory",
+          "reference": null
+        },
+        {
+          "id": "mitochondria",
+          "name": "Mitochondria",
+          "href": "index.html#path=vision&stage=rod&part=mitochondria",
+          "reference": null
+        },
+        {
+          "id": "nucleus",
+          "name": "Nucleus",
+          "href": "index.html#path=vision&stage=rod&part=nucleus",
+          "reference": null
+        },
+        {
+          "id": "terminal",
+          "name": "Synaptic terminal",
+          "href": "index.html#path=vision&stage=rod&part=terminal",
+          "reference": null
+        }
+      ]
+    },
+    {
+      "id": "bone-tissue",
+      "title": "Bone → tissue pathway",
+      "href": "bone.html",
+      "targets": [
+        {
+          "id": "bt-cortex",
+          "name": "Compact cortex",
+          "href": "bone.html#stage=shaft&part=bt-cortex",
+          "reference": null
+        },
+        {
+          "id": "bt-periosteum",
+          "name": "Periosteum",
+          "href": "bone.html#stage=shaft&part=bt-periosteum",
+          "reference": null
+        },
+        {
+          "id": "bt-endosteum",
+          "name": "Endosteum",
+          "href": "bone.html#stage=shaft&part=bt-endosteum",
+          "reference": null
+        },
+        {
+          "id": "bt-marrow",
+          "name": "Medullary cavity",
+          "href": "bone.html#stage=shaft&part=bt-marrow",
+          "reference": null
+        },
+        {
+          "id": "bt-central-canal",
+          "name": "Central (Haversian) canal",
+          "href": "bone.html#stage=osteon&part=bt-central-canal",
+          "reference": null
+        },
+        {
+          "id": "bt-lamellae",
+          "name": "Concentric lamellae",
+          "href": "bone.html#stage=osteon&part=bt-lamellae",
+          "reference": null
+        },
+        {
+          "id": "bt-cement-line",
+          "name": "Cement line",
+          "href": "bone.html#stage=osteon&part=bt-cement-line",
+          "reference": null
+        },
+        {
+          "id": "bt-lacunae",
+          "name": "Osteocyte lacunae",
+          "href": "bone.html#stage=osteon&part=bt-lacunae",
+          "reference": null
+        },
+        {
+          "id": "bt-canaliculi",
+          "name": "Canaliculi",
+          "href": "bone.html#stage=osteon&part=bt-canaliculi",
+          "reference": null
+        },
+        {
+          "id": "bt-interstitial",
+          "name": "Interstitial lamellae",
+          "href": "bone.html#stage=osteon&part=bt-interstitial",
+          "reference": null
+        },
+        {
+          "id": "bt-cell-body",
+          "name": "Osteocyte cell body",
+          "href": "bone.html#stage=cell&part=bt-cell-body",
+          "reference": null
+        },
+        {
+          "id": "bt-lacuna",
+          "name": "Lacuna · space",
+          "href": "bone.html#stage=cell&part=bt-lacuna",
+          "reference": null
+        },
+        {
+          "id": "bt-process",
+          "name": "Cell process",
+          "href": "bone.html#stage=cell&part=bt-process",
+          "reference": null
+        },
+        {
+          "id": "bt-canaliculus",
+          "name": "Canaliculus · channel",
+          "href": "bone.html#stage=cell&part=bt-canaliculus",
+          "reference": null
+        },
+        {
+          "id": "bt-matrix",
+          "name": "Mineralised matrix",
+          "href": "bone.html#stage=cell&part=bt-matrix",
+          "reference": null
+        }
+      ]
+    },
+    {
+      "id": "thigh",
+      "title": "Right-thigh study",
+      "href": "thigh.html",
+      "targets": [
+        {
+          "id": "thigh-fma38928",
+          "name": "Right rectus femoris",
+          "href": "thigh.html#structure=thigh-fma38928",
+          "reference": null
+        },
+        {
+          "id": "thigh-fma38930",
+          "name": "Right vastus lateralis",
+          "href": "thigh.html#structure=thigh-fma38930",
+          "reference": null
+        },
+        {
+          "id": "thigh-fma38932",
+          "name": "Right vastus medialis",
+          "href": "thigh.html#structure=thigh-fma38932",
+          "reference": null
+        },
+        {
+          "id": "thigh-fma38934",
+          "name": "Right vastus intermedius",
+          "href": "thigh.html#structure=thigh-fma38934",
+          "reference": null
+        },
+        {
+          "id": "thigh-fma22354",
+          "name": "Right sartorius",
+          "href": "thigh.html#structure=thigh-fma22354",
+          "reference": null
+        },
+        {
+          "id": "thigh-fma22450",
+          "name": "Right pectineus",
+          "href": "thigh.html#structure=thigh-fma22450",
+          "reference": null
+        },
+        {
+          "id": "thigh-fma22452",
+          "name": "Right adductor brevis",
+          "href": "thigh.html#structure=thigh-fma22452",
+          "reference": null
+        },
+        {
+          "id": "thigh-fma22456",
+          "name": "Right adductor longus",
+          "href": "thigh.html#structure=thigh-fma22456",
+          "reference": null
+        },
+        {
+          "id": "thigh-fma22459",
+          "name": "Right adductor magnus",
+          "href": "thigh.html#structure=thigh-fma22459",
+          "reference": null
+        },
+        {
+          "id": "thigh-fma43883",
+          "name": "Right gracilis",
+          "href": "thigh.html#structure=thigh-fma43883",
+          "reference": null
+        },
+        {
+          "id": "thigh-fma22358",
+          "name": "Right semitendinosus",
+          "href": "thigh.html#structure=thigh-fma22358",
+          "reference": null
+        },
+        {
+          "id": "thigh-fma22448",
+          "name": "Right semimembranosus",
+          "href": "thigh.html#structure=thigh-fma22448",
+          "reference": null
+        },
+        {
+          "id": "thigh-fma45888",
+          "name": "Long head of right biceps femoris",
+          "href": "thigh.html#structure=thigh-fma45888",
+          "reference": null
+        },
+        {
+          "id": "thigh-fma45891",
+          "name": "Short head of right biceps femoris",
+          "href": "thigh.html#structure=thigh-fma45891",
+          "reference": null
+        },
+        {
+          "id": "thigh-fma16586",
+          "name": "Right hip bone",
+          "href": "thigh.html#structure=thigh-fma16586",
+          "reference": null
+        },
+        {
+          "id": "thigh-fma24474",
+          "name": "Right femur",
+          "href": "thigh.html#structure=thigh-fma24474",
+          "reference": null
+        },
+        {
+          "id": "thigh-fma24486",
+          "name": "Right patella",
+          "href": "thigh.html#structure=thigh-fma24486",
+          "reference": null
+        },
+        {
+          "id": "thigh-fma24477",
+          "name": "Right tibia",
+          "href": "thigh.html#structure=thigh-fma24477",
+          "reference": null
+        },
+        {
+          "id": "thigh-fma24480",
+          "name": "Right fibula",
+          "href": "thigh.html#structure=thigh-fma24480",
+          "reference": null
+        },
+        {
+          "id": "thigh-fma18806",
+          "name": "Right external iliac artery",
+          "href": "thigh.html#structure=thigh-fma18806",
+          "reference": null
+        },
+        {
+          "id": "thigh-fma70249",
+          "name": "Right femoral artery",
+          "href": "thigh.html#structure=thigh-fma70249",
+          "reference": null
+        },
+        {
+          "id": "thigh-fma20801",
+          "name": "Right lateral circumflex femoral artery",
+          "href": "thigh.html#structure=thigh-fma20801",
+          "reference": null
+        },
+        {
+          "id": "thigh-fma21422",
+          "name": "Descending branch of right lateral circumflex femoral artery",
+          "href": "thigh.html#structure=thigh-fma21422",
+          "reference": null
+        },
+        {
+          "id": "thigh-fma77380",
+          "name": "Right popliteal artery",
+          "href": "thigh.html#structure=thigh-fma77380",
+          "reference": null
+        },
+        {
+          "id": "thigh-fma18885",
+          "name": "Right external iliac vein",
+          "href": "thigh.html#structure=thigh-fma18885",
+          "reference": null
+        },
+        {
+          "id": "thigh-fma21188",
+          "name": "Right femoral vein",
+          "href": "thigh.html#structure=thigh-fma21188",
+          "reference": null
+        },
+        {
+          "id": "thigh-fma51042",
+          "name": "Right deep femoral vein",
+          "href": "thigh.html#structure=thigh-fma51042",
+          "reference": null
+        },
+        {
+          "id": "thigh-fma44920",
+          "name": "Right lateral circumflex femoral vein",
+          "href": "thigh.html#structure=thigh-fma44920",
+          "reference": null
+        },
+        {
+          "id": "thigh-fma44918",
+          "name": "Right medial circumflex femoral vein",
+          "href": "thigh.html#structure=thigh-fma44918",
+          "reference": null
+        },
+        {
+          "id": "thigh-fma21379",
+          "name": "Right great saphenous vein",
+          "href": "thigh.html#structure=thigh-fma21379",
+          "reference": null
+        },
+        {
+          "id": "thigh-fma44328",
+          "name": "Right popliteal vein",
+          "href": "thigh.html#structure=thigh-fma44328",
+          "reference": null
+        }
+      ]
+    },
+    {
+      "id": "limb",
+      "title": "Separate lower-limb study",
+      "href": "limb.html",
+      "targets": [
+        {
+          "id": "open3d-femoral-nerve",
+          "name": "Femoral nerve",
+          "href": "limb.html#structure=open3d-femoral-nerve",
+          "reference": "open3d-lower-limb"
+        },
+        {
+          "id": "open3d-obturator-nerve",
+          "name": "Obturator nerve",
+          "href": "limb.html#structure=open3d-obturator-nerve",
+          "reference": "open3d-lower-limb"
+        },
+        {
+          "id": "open3d-obturator-anterior",
+          "name": "Obturator nerve · anterior branch",
+          "href": "limb.html#structure=open3d-obturator-anterior",
+          "reference": "open3d-lower-limb"
+        },
+        {
+          "id": "open3d-obturator-posterior",
+          "name": "Obturator nerve · posterior branch",
+          "href": "limb.html#structure=open3d-obturator-posterior",
+          "reference": "open3d-lower-limb"
+        },
+        {
+          "id": "open3d-sciatic-nerve",
+          "name": "Sciatic nerve",
+          "href": "limb.html#structure=open3d-sciatic-nerve",
+          "reference": "open3d-lower-limb"
+        },
+        {
+          "id": "open3d-tibial-nerve",
+          "name": "Tibial nerve",
+          "href": "limb.html#structure=open3d-tibial-nerve",
+          "reference": "open3d-lower-limb"
+        },
+        {
+          "id": "open3d-common-fibular-nerve",
+          "name": "Common fibular nerve",
+          "href": "limb.html#structure=open3d-common-fibular-nerve",
+          "reference": "open3d-lower-limb"
+        },
+        {
+          "id": "open3d-lateral-femoral-cutaneous",
+          "name": "Lateral femoral cutaneous nerve",
+          "href": "limb.html#structure=open3d-lateral-femoral-cutaneous",
+          "reference": "open3d-lower-limb"
+        },
+        {
+          "id": "open3d-posterior-femoral-cutaneous",
+          "name": "Posterior cutaneous nerve of the thigh",
+          "href": "limb.html#structure=open3d-posterior-femoral-cutaneous",
+          "reference": "open3d-lower-limb"
+        },
+        {
+          "id": "open3d-saphenous-proximal",
+          "name": "Saphenous nerve · proximal source segment",
+          "href": "limb.html#structure=open3d-saphenous-proximal",
+          "reference": "open3d-lower-limb"
+        },
+        {
+          "id": "open3d-saphenous-cutaneous",
+          "name": "Saphenous nerve · medial crural cutaneous branches",
+          "href": "limb.html#structure=open3d-saphenous-cutaneous",
+          "reference": "open3d-lower-limb"
+        },
+        {
+          "id": "open3d-saphenous-infrapatellar",
+          "name": "Infrapatellar branch of saphenous nerve",
+          "href": "limb.html#structure=open3d-saphenous-infrapatellar",
+          "reference": "open3d-lower-limb"
+        },
+        {
+          "id": "open3d-hip-bone",
+          "name": "Hip bone",
+          "href": "limb.html#structure=open3d-hip-bone",
+          "reference": "open3d-lower-limb"
+        },
+        {
+          "id": "open3d-femur",
+          "name": "Femur",
+          "href": "limb.html#structure=open3d-femur",
+          "reference": "open3d-lower-limb"
+        },
+        {
+          "id": "open3d-tibia",
+          "name": "Tibia",
+          "href": "limb.html#structure=open3d-tibia",
+          "reference": "open3d-lower-limb"
+        },
+        {
+          "id": "open3d-fibula",
+          "name": "Fibula",
+          "href": "limb.html#structure=open3d-fibula",
+          "reference": "open3d-lower-limb"
+        },
+        {
+          "id": "open3d-patella",
+          "name": "Patella",
+          "href": "limb.html#structure=open3d-patella",
+          "reference": "open3d-lower-limb"
+        },
+        {
+          "id": "open3d-sartorius",
+          "name": "Sartorius",
+          "href": "limb.html#structure=open3d-sartorius",
+          "reference": "open3d-lower-limb"
+        },
+        {
+          "id": "open3d-rectus-femoris",
+          "name": "Rectus femoris",
+          "href": "limb.html#structure=open3d-rectus-femoris",
+          "reference": "open3d-lower-limb"
+        },
+        {
+          "id": "open3d-vastus-intermedius",
+          "name": "Vastus intermedius",
+          "href": "limb.html#structure=open3d-vastus-intermedius",
+          "reference": "open3d-lower-limb"
+        },
+        {
+          "id": "open3d-adductor-magnus",
+          "name": "Adductor magnus",
+          "href": "limb.html#structure=open3d-adductor-magnus",
+          "reference": "open3d-lower-limb"
+        },
+        {
+          "id": "open3d-piriformis",
+          "name": "Piriformis",
+          "href": "limb.html#structure=open3d-piriformis",
+          "reference": "open3d-lower-limb"
+        },
+        {
+          "id": "open3d-gluteus-maximus",
+          "name": "Gluteus maximus",
+          "href": "limb.html#structure=open3d-gluteus-maximus",
+          "reference": "open3d-lower-limb"
+        },
+        {
+          "id": "open3d-semitendinosus",
+          "name": "Semitendinosus",
+          "href": "limb.html#structure=open3d-semitendinosus",
+          "reference": "open3d-lower-limb"
+        },
+        {
+          "id": "open3d-biceps-long-head",
+          "name": "Biceps femoris · long head",
+          "href": "limb.html#structure=open3d-biceps-long-head",
+          "reference": "open3d-lower-limb"
+        },
+        {
+          "id": "open3d-femoral-artery",
+          "name": "Femoral artery",
+          "href": "limb.html#structure=open3d-femoral-artery",
+          "reference": "open3d-lower-limb"
+        },
+        {
+          "id": "open3d-femoral-vein",
+          "name": "Femoral vein",
+          "href": "limb.html#structure=open3d-femoral-vein",
+          "reference": "open3d-lower-limb"
+        },
+        {
+          "id": "open3d-popliteal-artery",
+          "name": "Popliteal artery",
+          "href": "limb.html#structure=open3d-popliteal-artery",
+          "reference": "open3d-lower-limb"
+        },
+        {
+          "id": "open3d-great-saphenous",
+          "name": "Great saphenous vein",
+          "href": "limb.html#structure=open3d-great-saphenous",
+          "reference": "open3d-lower-limb"
+        },
+        {
+          "id": "open3d-acl",
+          "name": "Anterior cruciate ligament",
+          "href": "limb.html#structure=open3d-acl",
+          "reference": "open3d-lower-limb"
+        },
+        {
+          "id": "open3d-pcl",
+          "name": "Posterior cruciate ligament",
+          "href": "limb.html#structure=open3d-pcl",
+          "reference": "open3d-lower-limb"
+        },
+        {
+          "id": "open3d-fcl",
+          "name": "Fibular collateral ligament",
+          "href": "limb.html#structure=open3d-fcl",
+          "reference": "open3d-lower-limb"
+        },
+        {
+          "id": "open3d-knee-capsule",
+          "name": "Knee joint capsule",
+          "href": "limb.html#structure=open3d-knee-capsule",
+          "reference": "open3d-lower-limb"
+        },
+        {
+          "id": "open3d-medial-meniscus",
+          "name": "Medial meniscus · main source object",
+          "href": "limb.html#structure=open3d-medial-meniscus",
+          "reference": "open3d-lower-limb"
+        },
+        {
+          "id": "open3d-lateral-meniscus",
+          "name": "Lateral meniscus · main source object",
+          "href": "limb.html#structure=open3d-lateral-meniscus",
+          "reference": "open3d-lower-limb"
+        },
+        {
+          "id": "open3d-femoral-cartilage",
+          "name": "Femoral articular cartilage · distal end",
+          "href": "limb.html#structure=open3d-femoral-cartilage",
+          "reference": "open3d-lower-limb"
+        },
+        {
+          "id": "open3d-tibial-cartilage",
+          "name": "Tibial articular cartilage · proximal end",
+          "href": "limb.html#structure=open3d-tibial-cartilage",
+          "reference": "open3d-lower-limb"
+        },
+        {
+          "id": "open3d-patellar-cartilage",
+          "name": "Patellar articular cartilage",
+          "href": "limb.html#structure=open3d-patellar-cartilage",
+          "reference": "open3d-lower-limb"
+        }
+      ]
+    },
+    {
+      "id": "shoulder",
+      "title": "Shoulder muscles & vessels",
+      "href": "shoulder.html",
+      "targets": [
+        {
+          "id": "shoulder-fma34680",
+          "name": "Clavicular part of right deltoid",
+          "href": "shoulder.html#structure=shoulder-fma34680",
+          "reference": "BodyParts3D male 4.0"
+        },
+        {
+          "id": "shoulder-fma34682",
+          "name": "Acromial part of right deltoid",
+          "href": "shoulder.html#structure=shoulder-fma34682",
+          "reference": "BodyParts3D male 4.0"
+        },
+        {
+          "id": "shoulder-fma34684",
+          "name": "Spinal part of right deltoid",
+          "href": "shoulder.html#structure=shoulder-fma34684",
+          "reference": "BodyParts3D male 4.0"
+        },
+        {
+          "id": "shoulder-fma32544",
+          "name": "Right supraspinatus",
+          "href": "shoulder.html#structure=shoulder-fma32544",
+          "reference": "BodyParts3D male 4.0"
+        },
+        {
+          "id": "shoulder-fma32547",
+          "name": "Right infraspinatus muscle",
+          "href": "shoulder.html#structure=shoulder-fma32547",
+          "reference": "BodyParts3D male 4.0"
+        },
+        {
+          "id": "shoulder-fma13414",
+          "name": "Right subscapularis",
+          "href": "shoulder.html#structure=shoulder-fma13414",
+          "reference": "BodyParts3D male 4.0"
+        },
+        {
+          "id": "shoulder-fma32553",
+          "name": "Right teres minor",
+          "href": "shoulder.html#structure=shoulder-fma32553",
+          "reference": "BodyParts3D male 4.0"
+        },
+        {
+          "id": "shoulder-fma32551",
+          "name": "Right teres major",
+          "href": "shoulder.html#structure=shoulder-fma32551",
+          "reference": "BodyParts3D male 4.0"
+        },
+        {
+          "id": "shoulder-fma37684",
+          "name": "Short head of right biceps brachii",
+          "href": "shoulder.html#structure=shoulder-fma37684",
+          "reference": "BodyParts3D male 4.0"
+        },
+        {
+          "id": "shoulder-fma37686",
+          "name": "Long head of right biceps brachii",
+          "href": "shoulder.html#structure=shoulder-fma37686",
+          "reference": "BodyParts3D male 4.0"
+        },
+        {
+          "id": "shoulder-fma37665",
+          "name": "Right coracobrachialis",
+          "href": "shoulder.html#structure=shoulder-fma37665",
+          "reference": "BodyParts3D male 4.0"
+        },
+        {
+          "id": "shoulder-fma37668",
+          "name": "Right brachialis",
+          "href": "shoulder.html#structure=shoulder-fma37668",
+          "reference": "BodyParts3D male 4.0"
+        },
+        {
+          "id": "shoulder-fma37695",
+          "name": "Medial head of right triceps brachii",
+          "href": "shoulder.html#structure=shoulder-fma37695",
+          "reference": "BodyParts3D male 4.0"
+        },
+        {
+          "id": "shoulder-fma37697",
+          "name": "Lateral head of right triceps brachii",
+          "href": "shoulder.html#structure=shoulder-fma37697",
+          "reference": "BodyParts3D male 4.0"
+        },
+        {
+          "id": "shoulder-fma37699",
+          "name": "Long head of right triceps brachii",
+          "href": "shoulder.html#structure=shoulder-fma37699",
+          "reference": "BodyParts3D male 4.0"
+        },
+        {
+          "id": "shoulder-fma37705",
+          "name": "Right anconeus",
+          "href": "shoulder.html#structure=shoulder-fma37705",
+          "reference": "BodyParts3D male 4.0"
+        },
+        {
+          "id": "shoulder-fma13322",
+          "name": "Right clavicle",
+          "href": "shoulder.html#structure=shoulder-fma13322",
+          "reference": "BodyParts3D male 4.0"
+        },
+        {
+          "id": "shoulder-fma13395",
+          "name": "Right scapula",
+          "href": "shoulder.html#structure=shoulder-fma13395",
+          "reference": "BodyParts3D male 4.0"
+        },
+        {
+          "id": "shoulder-fma23130",
+          "name": "Right humerus",
+          "href": "shoulder.html#structure=shoulder-fma23130",
+          "reference": "BodyParts3D male 4.0"
+        },
+        {
+          "id": "shoulder-fma23464",
+          "name": "Right radius",
+          "href": "shoulder.html#structure=shoulder-fma23464",
+          "reference": "BodyParts3D male 4.0"
+        },
+        {
+          "id": "shoulder-fma23467",
+          "name": "Right ulna",
+          "href": "shoulder.html#structure=shoulder-fma23467",
+          "reference": "BodyParts3D male 4.0"
+        },
+        {
+          "id": "shoulder-fma3953",
+          "name": "Right subclavian artery",
+          "href": "shoulder.html#structure=shoulder-fma3953",
+          "reference": "BodyParts3D male 4.0"
+        },
+        {
+          "id": "shoulder-fma22655",
+          "name": "Right axillary artery",
+          "href": "shoulder.html#structure=shoulder-fma22655",
+          "reference": "BodyParts3D male 4.0"
+        },
+        {
+          "id": "shoulder-fma22691",
+          "name": "Right brachial artery",
+          "href": "shoulder.html#structure=shoulder-fma22691",
+          "reference": "BodyParts3D male 4.0"
+        },
+        {
+          "id": "shoulder-fma22696",
+          "name": "Right deep brachial artery",
+          "href": "shoulder.html#structure=shoulder-fma22696",
+          "reference": "BodyParts3D male 4.0"
+        },
+        {
+          "id": "shoulder-fma22682",
+          "name": "Right anterior circumflex humeral artery",
+          "href": "shoulder.html#structure=shoulder-fma22682",
+          "reference": "BodyParts3D male 4.0"
+        },
+        {
+          "id": "shoulder-fma22685",
+          "name": "Right posterior circumflex humeral artery",
+          "href": "shoulder.html#structure=shoulder-fma22685",
+          "reference": "BodyParts3D male 4.0"
+        },
+        {
+          "id": "shoulder-fma22678",
+          "name": "Right subscapular artery",
+          "href": "shoulder.html#structure=shoulder-fma22678",
+          "reference": "BodyParts3D male 4.0"
+        },
+        {
+          "id": "shoulder-fma23180",
+          "name": "Right circumflex scapular artery",
+          "href": "shoulder.html#structure=shoulder-fma23180",
+          "reference": "BodyParts3D male 4.0"
+        },
+        {
+          "id": "shoulder-fma66321",
+          "name": "Right thoracodorsal artery",
+          "href": "shoulder.html#structure=shoulder-fma66321",
+          "reference": "BodyParts3D male 4.0"
+        },
+        {
+          "id": "shoulder-fma10698",
+          "name": "Right suprascapular artery",
+          "href": "shoulder.html#structure=shoulder-fma10698",
+          "reference": "BodyParts3D male 4.0"
+        },
+        {
+          "id": "shoulder-fma66563",
+          "name": "Trunk of right thoraco-acromial artery",
+          "href": "shoulder.html#structure=shoulder-fma66563",
+          "reference": "BodyParts3D male 4.0"
+        },
+        {
+          "id": "shoulder-fma4755",
+          "name": "Right subclavian vein",
+          "href": "shoulder.html#structure=shoulder-fma4755",
+          "reference": "BodyParts3D male 4.0"
+        },
+        {
+          "id": "shoulder-fma13330",
+          "name": "Right axillary vein",
+          "href": "shoulder.html#structure=shoulder-fma13330",
+          "reference": "BodyParts3D male 4.0"
+        },
+        {
+          "id": "shoulder-fma22935",
+          "name": "Right medial brachial vein",
+          "href": "shoulder.html#structure=shoulder-fma22935",
+          "reference": "BodyParts3D male 4.0"
+        },
+        {
+          "id": "shoulder-fma13325",
+          "name": "Right cephalic vein",
+          "href": "shoulder.html#structure=shoulder-fma13325",
+          "reference": "BodyParts3D male 4.0"
+        },
+        {
+          "id": "shoulder-fma22909",
+          "name": "Right basilic vein",
+          "href": "shoulder.html#structure=shoulder-fma22909",
+          "reference": "BodyParts3D male 4.0"
+        },
+        {
+          "id": "shoulder-fma22964",
+          "name": "Right median cubital vein",
+          "href": "shoulder.html#structure=shoulder-fma22964",
+          "reference": "BodyParts3D male 4.0"
+        },
+        {
+          "id": "shoulder-fma23114",
+          "name": "Right subscapular vein",
+          "href": "shoulder.html#structure=shoulder-fma23114",
+          "reference": "BodyParts3D male 4.0"
+        },
+        {
+          "id": "shoulder-fma71214",
+          "name": "Right thoracodorsal vein",
+          "href": "shoulder.html#structure=shoulder-fma71214",
+          "reference": "BodyParts3D male 4.0"
+        }
+      ]
+    },
+    {
+      "id": "upper",
+      "title": "Upper-limb nerves",
+      "href": "upper.html",
+      "targets": [
+        {
+          "id": "upper-root-c5",
+          "name": "C5 plexus root · source segment",
+          "href": "upper.html#structure=upper-root-c5",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "upper-root-c6",
+          "name": "C6 plexus root · source segment",
+          "href": "upper.html#structure=upper-root-c6",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "upper-root-c7",
+          "name": "C7 plexus root · source segment",
+          "href": "upper.html#structure=upper-root-c7",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "upper-root-c8",
+          "name": "C8 plexus root · source segment",
+          "href": "upper.html#structure=upper-root-c8",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "upper-root-t1",
+          "name": "T1 plexus root · source segment",
+          "href": "upper.html#structure=upper-root-t1",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "upper-superior-trunk",
+          "name": "Superior trunk",
+          "href": "upper.html#structure=upper-superior-trunk",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "upper-middle-trunk",
+          "name": "Middle trunk",
+          "href": "upper.html#structure=upper-middle-trunk",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "upper-inferior-trunk",
+          "name": "Inferior trunk",
+          "href": "upper.html#structure=upper-inferior-trunk",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "upper-anterior-divisions",
+          "name": "Anterior divisions · source group",
+          "href": "upper.html#structure=upper-anterior-divisions",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "upper-posterior-divisions",
+          "name": "Posterior divisions · source group",
+          "href": "upper.html#structure=upper-posterior-divisions",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "upper-lateral-cord",
+          "name": "Lateral cord",
+          "href": "upper.html#structure=upper-lateral-cord",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "upper-medial-cord",
+          "name": "Medial cord",
+          "href": "upper.html#structure=upper-medial-cord",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "upper-posterior-cord",
+          "name": "Posterior cord",
+          "href": "upper.html#structure=upper-posterior-cord",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "upper-axillary",
+          "name": "Axillary nerve · combined source object",
+          "href": "upper.html#structure=upper-axillary",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "upper-musculocutaneous",
+          "name": "Musculocutaneous nerve",
+          "href": "upper.html#structure=upper-musculocutaneous",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "upper-median",
+          "name": "Median nerve",
+          "href": "upper.html#structure=upper-median",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "upper-radial",
+          "name": "Radial nerve",
+          "href": "upper.html#structure=upper-radial",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "upper-ulnar",
+          "name": "Ulnar nerve",
+          "href": "upper.html#structure=upper-ulnar",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "upper-median-lateral-root",
+          "name": "Lateral root of median nerve",
+          "href": "upper.html#structure=upper-median-lateral-root",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "upper-median-medial-root",
+          "name": "Medial root of median nerve",
+          "href": "upper.html#structure=upper-median-medial-root",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "upper-suprascapular",
+          "name": "Suprascapular nerve",
+          "href": "upper.html#structure=upper-suprascapular",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "upper-dorsal-scapular",
+          "name": "Dorsal scapular nerve",
+          "href": "upper.html#structure=upper-dorsal-scapular",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "upper-long-thoracic",
+          "name": "Long thoracic nerve",
+          "href": "upper.html#structure=upper-long-thoracic",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "upper-upper-subscapular",
+          "name": "Upper subscapular nerve",
+          "href": "upper.html#structure=upper-upper-subscapular",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "upper-lower-subscapular",
+          "name": "Lower subscapular nerve",
+          "href": "upper.html#structure=upper-lower-subscapular",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "upper-subclavian",
+          "name": "Nerve to subclavius",
+          "href": "upper.html#structure=upper-subclavian",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "upper-lateral-pectoral",
+          "name": "Lateral pectoral nerve",
+          "href": "upper.html#structure=upper-lateral-pectoral",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "upper-medial-pectoral",
+          "name": "Medial pectoral nerve",
+          "href": "upper.html#structure=upper-medial-pectoral",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "upper-medial-brachial-cutaneous",
+          "name": "Medial brachial cutaneous nerve",
+          "href": "upper.html#structure=upper-medial-brachial-cutaneous",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "upper-medial-antebrachial-cutaneous",
+          "name": "Medial antebrachial cutaneous nerve",
+          "href": "upper.html#structure=upper-medial-antebrachial-cutaneous",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "upper-lateral-antebrachial-cutaneous",
+          "name": "Lateral antebrachial cutaneous nerve · source continuation",
+          "href": "upper.html#structure=upper-lateral-antebrachial-cutaneous",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "upper-clavicle",
+          "name": "Clavicle",
+          "href": "upper.html#structure=upper-clavicle",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "upper-scapula",
+          "name": "Scapula",
+          "href": "upper.html#structure=upper-scapula",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "upper-humerus",
+          "name": "Humerus",
+          "href": "upper.html#structure=upper-humerus",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "upper-radius",
+          "name": "Radius",
+          "href": "upper.html#structure=upper-radius",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "upper-ulna",
+          "name": "Ulna",
+          "href": "upper.html#structure=upper-ulna",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "upper-deltoid",
+          "name": "Deltoid",
+          "href": "upper.html#structure=upper-deltoid",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "upper-pectoralis-major",
+          "name": "Pectoralis major",
+          "href": "upper.html#structure=upper-pectoralis-major",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "upper-pectoralis-minor",
+          "name": "Pectoralis minor",
+          "href": "upper.html#structure=upper-pectoralis-minor",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "upper-coracobrachialis",
+          "name": "Coracobrachialis",
+          "href": "upper.html#structure=upper-coracobrachialis",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "upper-biceps-long",
+          "name": "Biceps brachii · long head",
+          "href": "upper.html#structure=upper-biceps-long",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "upper-biceps-short",
+          "name": "Biceps brachii · short head",
+          "href": "upper.html#structure=upper-biceps-short",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "upper-brachialis",
+          "name": "Brachialis",
+          "href": "upper.html#structure=upper-brachialis",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "upper-subclavian-artery",
+          "name": "Subclavian artery",
+          "href": "upper.html#structure=upper-subclavian-artery",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "upper-axillary-artery",
+          "name": "Axillary artery",
+          "href": "upper.html#structure=upper-axillary-artery",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "upper-brachial-artery",
+          "name": "Brachial artery",
+          "href": "upper.html#structure=upper-brachial-artery",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "upper-axillary-vein",
+          "name": "Axillary vein",
+          "href": "upper.html#structure=upper-axillary-vein",
+          "reference": "open3d-upper-limb"
+        }
+      ]
+    },
+    {
+      "id": "joints",
+      "title": "Shoulder-girdle joints",
+      "href": "joints.html",
+      "targets": [
+        {
+          "id": "joint-humerus",
+          "name": "Humerus",
+          "href": "joints.html#structure=joint-humerus",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "joint-clavicle",
+          "name": "Clavicle",
+          "href": "joints.html#structure=joint-clavicle",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "joint-scapula",
+          "name": "Scapula",
+          "href": "joints.html#structure=joint-scapula",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "joint-manubrium",
+          "name": "Manubrium",
+          "href": "joints.html#structure=joint-manubrium",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "joint-first-rib",
+          "name": "First rib · right",
+          "href": "joints.html#structure=joint-first-rib",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "joint-gh-capsule",
+          "name": "Glenohumeral joint capsule",
+          "href": "joints.html#structure=joint-gh-capsule",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "joint-ac-capsule",
+          "name": "Acromioclavicular joint capsule",
+          "href": "joints.html#structure=joint-ac-capsule",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "joint-sc-capsule",
+          "name": "Sternoclavicular joint capsule · right",
+          "href": "joints.html#structure=joint-sc-capsule",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "joint-humeral-cartilage",
+          "name": "Humeral-head articular cartilage",
+          "href": "joints.html#structure=joint-humeral-cartilage",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "joint-glenoid-cartilage",
+          "name": "Glenoid articular cartilage",
+          "href": "joints.html#structure=joint-glenoid-cartilage",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "joint-ac-clavicular-cartilage",
+          "name": "AC cartilage · clavicle side",
+          "href": "joints.html#structure=joint-ac-clavicular-cartilage",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "joint-ac-scapular-cartilage",
+          "name": "AC cartilage · acromion side",
+          "href": "joints.html#structure=joint-ac-scapular-cartilage",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "joint-sc-clavicular-cartilage",
+          "name": "SC cartilage · clavicle side",
+          "href": "joints.html#structure=joint-sc-clavicular-cartilage",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "joint-sc-manubrial-cartilage",
+          "name": "SC cartilage · manubrium side",
+          "href": "joints.html#structure=joint-sc-manubrial-cartilage",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "joint-first-costal-cartilage",
+          "name": "First costal cartilage · right",
+          "href": "joints.html#structure=joint-first-costal-cartilage",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "joint-glenoid-labrum",
+          "name": "Glenoid labrum",
+          "href": "joints.html#structure=joint-glenoid-labrum",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "joint-ac-disc",
+          "name": "Acromioclavicular articular disc",
+          "href": "joints.html#structure=joint-ac-disc",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "joint-sc-disc",
+          "name": "Sternoclavicular articular disc · right",
+          "href": "joints.html#structure=joint-sc-disc",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "joint-coracohumeral",
+          "name": "Coracohumeral ligament",
+          "href": "joints.html#structure=joint-coracohumeral",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "joint-coracoacromial",
+          "name": "Coracoacromial ligament",
+          "href": "joints.html#structure=joint-coracoacromial",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "joint-coracoclavicular",
+          "name": "Coracoclavicular ligament · continuous source object",
+          "href": "joints.html#structure=joint-coracoclavicular",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "joint-costoclavicular",
+          "name": "Costoclavicular ligament · right",
+          "href": "joints.html#structure=joint-costoclavicular",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "joint-interclavicular",
+          "name": "Interclavicular ligament · supplied source portion",
+          "href": "joints.html#structure=joint-interclavicular",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "joint-superior-transverse-scapular",
+          "name": "Superior transverse scapular ligament",
+          "href": "joints.html#structure=joint-superior-transverse-scapular",
+          "reference": "open3d-upper-limb"
+        },
+        {
+          "id": "joint-inferior-transverse-scapular",
+          "name": "Inferior transverse scapular ligament",
+          "href": "joints.html#structure=joint-inferior-transverse-scapular",
+          "reference": "open3d-upper-limb"
+        }
+      ]
+    },
+    {
+      "id": "urinary",
+      "title": "Kidney & urinary pathway",
+      "href": "urinary.html",
+      "targets": [
+        {
+          "id": "ur-female-kidney-left-1",
+          "name": "Left kidney capsule",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-kidney-left-1",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-kidney-left-2",
+          "name": "Left hilum region",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-kidney-left-2",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-kidney-left-5",
+          "name": "Left renal pyramid · A",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-kidney-left-5",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-kidney-left-6",
+          "name": "Left renal pyramid · B",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-kidney-left-6",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-kidney-left-7",
+          "name": "Left renal pyramid · C",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-kidney-left-7",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-kidney-left-8",
+          "name": "Left renal pyramid · D",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-kidney-left-8",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-kidney-left-9",
+          "name": "Left renal pyramid · E",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-kidney-left-9",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-kidney-left-10",
+          "name": "Left renal pyramid · F",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-kidney-left-10",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-kidney-left-11",
+          "name": "Left renal pyramid · G",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-kidney-left-11",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-kidney-left-12",
+          "name": "Left renal pyramid · H",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-kidney-left-12",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-kidney-left-13",
+          "name": "Left renal pyramid · I",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-kidney-left-13",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-kidney-left-14",
+          "name": "Left renal pyramid · J",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-kidney-left-14",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-kidney-left-15",
+          "name": "Left renal pyramid · K",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-kidney-left-15",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-kidney-left-17",
+          "name": "Left renal column",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-kidney-left-17",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-kidney-left-18",
+          "name": "Left outer renal cortex",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-kidney-left-18",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-kidney-right-1",
+          "name": "Right kidney capsule",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-kidney-right-1",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-kidney-right-2",
+          "name": "Right hilum region",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-kidney-right-2",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-kidney-right-4",
+          "name": "Right outer renal cortex",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-kidney-right-4",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-kidney-right-5",
+          "name": "Right renal column",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-kidney-right-5",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-kidney-right-8",
+          "name": "Right renal pyramid · A",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-kidney-right-8",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-kidney-right-9",
+          "name": "Right renal pyramid · B",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-kidney-right-9",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-kidney-right-10",
+          "name": "Right renal pyramid · C",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-kidney-right-10",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-kidney-right-11",
+          "name": "Right renal pyramid · D",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-kidney-right-11",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-kidney-right-12",
+          "name": "Right renal pyramid · E",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-kidney-right-12",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-kidney-right-13",
+          "name": "Right renal pyramid · F",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-kidney-right-13",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-kidney-right-14",
+          "name": "Right renal pyramid · G",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-kidney-right-14",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-kidney-right-15",
+          "name": "Right renal pyramid · H",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-kidney-right-15",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-kidney-right-16",
+          "name": "Right renal pyramid · I",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-kidney-right-16",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-kidney-right-17",
+          "name": "Right renal pyramid · J",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-kidney-right-17",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-ureter-left-3",
+          "name": "Left minor calyx · A",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-left-3",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-ureter-left-4",
+          "name": "Left minor calyx · B",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-left-4",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-ureter-left-5",
+          "name": "Left minor calyx · C",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-left-5",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-ureter-left-6",
+          "name": "Left minor calyx · D",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-left-6",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-ureter-left-7",
+          "name": "Left minor calyx · E",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-left-7",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-ureter-left-8",
+          "name": "Left minor calyx · F",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-left-8",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-ureter-left-9",
+          "name": "Left minor calyx · G",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-left-9",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-ureter-left-10",
+          "name": "Left minor calyx · H",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-left-10",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-ureter-left-11",
+          "name": "Left minor calyx · I",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-left-11",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-ureter-left-12",
+          "name": "Left minor calyx · J",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-left-12",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-ureter-left-14",
+          "name": "Left major calyx · A",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-left-14",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-ureter-left-15",
+          "name": "Left major calyx · B",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-left-15",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-ureter-left-16",
+          "name": "Left major calyx · C",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-left-16",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-ureter-left-17",
+          "name": "Left major calyx · D",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-left-17",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-ureter-left-19",
+          "name": "Left renal papilla · A",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-left-19",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-ureter-left-20",
+          "name": "Left renal papilla · B",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-left-20",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-ureter-left-21",
+          "name": "Left renal papilla · C",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-left-21",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-ureter-left-22",
+          "name": "Left renal papilla · D",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-left-22",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-ureter-left-23",
+          "name": "Left renal papilla · E",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-left-23",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-ureter-left-24",
+          "name": "Left renal papilla · F",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-left-24",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-ureter-left-25",
+          "name": "Left renal papilla · G",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-left-25",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-ureter-left-26",
+          "name": "Left renal papilla · H",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-left-26",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-ureter-left-27",
+          "name": "Left renal papilla · I",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-left-27",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-ureter-left-28",
+          "name": "Left renal papilla · J",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-left-28",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-ureter-left-29",
+          "name": "Left renal papilla · K",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-left-29",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-ureter-left-30",
+          "name": "Left renal pelvis",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-left-30",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-ureter-left-31",
+          "name": "Left ureter",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-left-31",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-ureter-right-3",
+          "name": "Right minor calyx · A",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-right-3",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-ureter-right-4",
+          "name": "Right minor calyx · B",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-right-4",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-ureter-right-5",
+          "name": "Right minor calyx · C",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-right-5",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-ureter-right-6",
+          "name": "Right minor calyx · D",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-right-6",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-ureter-right-7",
+          "name": "Right minor calyx · E",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-right-7",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-ureter-right-8",
+          "name": "Right minor calyx · F",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-right-8",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-ureter-right-9",
+          "name": "Right minor calyx · G",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-right-9",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-ureter-right-10",
+          "name": "Right minor calyx · H",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-right-10",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-ureter-right-11",
+          "name": "Right minor calyx · I",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-right-11",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-ureter-right-12",
+          "name": "Right minor calyx · J",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-right-12",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-ureter-right-14",
+          "name": "Right major calyx · A",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-right-14",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-ureter-right-15",
+          "name": "Right major calyx · B",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-right-15",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-ureter-right-16",
+          "name": "Right major calyx · C",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-right-16",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-ureter-right-18",
+          "name": "Right renal papilla · A",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-right-18",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-ureter-right-19",
+          "name": "Right renal papilla · B",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-right-19",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-ureter-right-20",
+          "name": "Right renal papilla · C",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-right-20",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-ureter-right-21",
+          "name": "Right renal papilla · D",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-right-21",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-ureter-right-22",
+          "name": "Right renal papilla · E",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-right-22",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-ureter-right-23",
+          "name": "Right renal papilla · F",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-right-23",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-ureter-right-24",
+          "name": "Right renal papilla · G",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-right-24",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-ureter-right-25",
+          "name": "Right renal papilla · H",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-right-25",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-ureter-right-26",
+          "name": "Right renal papilla · I",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-right-26",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-ureter-right-27",
+          "name": "Right renal papilla · J",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-right-27",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-ureter-right-28",
+          "name": "Right renal pelvis",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-right-28",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-ureter-right-29",
+          "name": "Right ureter",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-right-29",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-bladder-1",
+          "name": "Bladder surface · source dome",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-bladder-1",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-bladder-2",
+          "name": "Bladder neck smooth muscle",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-bladder-2",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-bladder-3",
+          "name": "Bladder surface · source base",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-bladder-3",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-bladder-4",
+          "name": "Bladder trigone region",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-bladder-4",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-bladder-6",
+          "name": "Right ureteral orifice region",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-bladder-6",
+          "reference": "female"
+        },
+        {
+          "id": "ur-female-bladder-7",
+          "name": "Left ureteral orifice region",
+          "href": "urinary.html#stage=organs&reference=female&structure=ur-female-bladder-7",
+          "reference": "female"
+        },
+        {
+          "id": "ur-male-kidney-left-1",
+          "name": "Left kidney capsule",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-left-1",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-kidney-left-2",
+          "name": "Left hilum region",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-left-2",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-kidney-left-4",
+          "name": "Left renal column",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-left-4",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-kidney-left-5",
+          "name": "Left outer renal cortex",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-left-5",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-kidney-left-8",
+          "name": "Left renal papilla · A",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-left-8",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-kidney-left-9",
+          "name": "Left renal papilla · B",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-left-9",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-kidney-left-10",
+          "name": "Left renal papilla · C",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-left-10",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-kidney-left-11",
+          "name": "Left renal papilla · D",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-left-11",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-kidney-left-12",
+          "name": "Left renal papilla · E",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-left-12",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-kidney-left-13",
+          "name": "Left renal papilla · F",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-left-13",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-kidney-left-14",
+          "name": "Left renal papilla · G",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-left-14",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-kidney-left-15",
+          "name": "Left renal papilla · H",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-left-15",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-kidney-left-16",
+          "name": "Left renal papilla · I",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-left-16",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-kidney-left-18",
+          "name": "Left renal pyramid · A",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-left-18",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-kidney-left-19",
+          "name": "Left renal pyramid · B",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-left-19",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-kidney-left-20",
+          "name": "Left renal pyramid · C",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-left-20",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-kidney-left-21",
+          "name": "Left renal pyramid · D",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-left-21",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-kidney-left-22",
+          "name": "Left renal pyramid · E",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-left-22",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-kidney-left-23",
+          "name": "Left renal pyramid · F",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-left-23",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-kidney-left-24",
+          "name": "Left renal pyramid · G",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-left-24",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-kidney-left-25",
+          "name": "Left renal pyramid · H",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-left-25",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-kidney-left-26",
+          "name": "Left renal pyramid · I",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-left-26",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-kidney-right-1",
+          "name": "Right kidney capsule",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-right-1",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-kidney-right-2",
+          "name": "Right hilum region",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-right-2",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-kidney-right-5",
+          "name": "Right renal papilla · J",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-right-5",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-kidney-right-6",
+          "name": "Right renal papilla · I",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-right-6",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-kidney-right-7",
+          "name": "Right renal papilla · H",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-right-7",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-kidney-right-8",
+          "name": "Right renal papilla · G",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-right-8",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-kidney-right-9",
+          "name": "Right renal papilla · F",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-right-9",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-kidney-right-10",
+          "name": "Right renal papilla · E",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-right-10",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-kidney-right-11",
+          "name": "Right renal papilla · D",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-right-11",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-kidney-right-12",
+          "name": "Right renal papilla · C",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-right-12",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-kidney-right-13",
+          "name": "Right renal papilla · B",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-right-13",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-kidney-right-14",
+          "name": "Right renal papilla · A",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-right-14",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-kidney-right-16",
+          "name": "Right renal pyramid · A",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-right-16",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-kidney-right-17",
+          "name": "Right renal pyramid · B",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-right-17",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-kidney-right-18",
+          "name": "Right renal pyramid · C",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-right-18",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-kidney-right-19",
+          "name": "Right renal pyramid · D",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-right-19",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-kidney-right-20",
+          "name": "Right renal pyramid · E",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-right-20",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-kidney-right-21",
+          "name": "Right renal pyramid · F",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-right-21",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-kidney-right-22",
+          "name": "Right renal pyramid · G",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-right-22",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-kidney-right-23",
+          "name": "Right renal pyramid · H",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-right-23",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-kidney-right-24",
+          "name": "Right renal pyramid · I",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-right-24",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-kidney-right-25",
+          "name": "Right renal pyramid · J",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-right-25",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-kidney-right-27",
+          "name": "Right renal column",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-right-27",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-kidney-right-28",
+          "name": "Right outer renal cortex",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-right-28",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-ureter-left-1",
+          "name": "Left renal pelvis",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-ureter-left-1",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-ureter-left-4",
+          "name": "Left major calyx · A",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-ureter-left-4",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-ureter-left-5",
+          "name": "Left major calyx · B",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-ureter-left-5",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-ureter-left-6",
+          "name": "Left major calyx · C",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-ureter-left-6",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-ureter-left-8",
+          "name": "Left minor calyx · A",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-ureter-left-8",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-ureter-left-9",
+          "name": "Left minor calyx · B",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-ureter-left-9",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-ureter-left-10",
+          "name": "Left minor calyx · C",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-ureter-left-10",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-ureter-left-11",
+          "name": "Left minor calyx · D",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-ureter-left-11",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-ureter-left-12",
+          "name": "Left minor calyx · E",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-ureter-left-12",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-ureter-left-13",
+          "name": "Left minor calyx · F",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-ureter-left-13",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-ureter-left-14",
+          "name": "Left minor calyx · G",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-ureter-left-14",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-ureter-left-15",
+          "name": "Left minor calyx · H",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-ureter-left-15",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-ureter-left-16",
+          "name": "Left minor calyx · I",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-ureter-left-16",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-ureter-left-17",
+          "name": "Left ureter",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-ureter-left-17",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-ureter-right-3",
+          "name": "Right major calyx · A",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-ureter-right-3",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-ureter-right-4",
+          "name": "Right major calyx · B",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-ureter-right-4",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-ureter-right-6",
+          "name": "Right minor calyx · A",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-ureter-right-6",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-ureter-right-7",
+          "name": "Right minor calyx · B",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-ureter-right-7",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-ureter-right-8",
+          "name": "Right minor calyx · C",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-ureter-right-8",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-ureter-right-9",
+          "name": "Right minor calyx · D",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-ureter-right-9",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-ureter-right-10",
+          "name": "Right minor calyx · E",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-ureter-right-10",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-ureter-right-11",
+          "name": "Right minor calyx · F",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-ureter-right-11",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-ureter-right-12",
+          "name": "Right minor calyx · G",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-ureter-right-12",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-ureter-right-13",
+          "name": "Right minor calyx · H",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-ureter-right-13",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-ureter-right-14",
+          "name": "Right minor calyx · I",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-ureter-right-14",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-ureter-right-15",
+          "name": "Right renal pelvis",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-ureter-right-15",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-ureter-right-16",
+          "name": "Right ureter",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-ureter-right-16",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-bladder-1",
+          "name": "Bladder neck smooth muscle",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-bladder-1",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-bladder-2",
+          "name": "Bladder surface · source dome",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-bladder-2",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-bladder-5",
+          "name": "Right ureteral orifice region",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-bladder-5",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-bladder-6",
+          "name": "Left ureteral orifice region",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-bladder-6",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-bladder-7",
+          "name": "Bladder surface · source base",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-bladder-7",
+          "reference": "male"
+        },
+        {
+          "id": "ur-male-bladder-8",
+          "name": "Bladder trigone region",
+          "href": "urinary.html#stage=organs&reference=male&structure=ur-male-bladder-8",
+          "reference": "male"
+        }
+      ]
+    },
+    {
+      "id": "proteasome",
+      "title": "Human 20S proteasome",
+      "href": "molecular.html#entry=proteasome",
+      "targets": [
+        {
+          "id": "mp-5le5-a",
+          "href": "molecular.html#entry=proteasome&section=structure&focus=mp-5le5-a",
+          "reference": null
+        },
+        {
+          "id": "mp-5le5-b",
+          "href": "molecular.html#entry=proteasome&section=structure&focus=mp-5le5-b",
+          "reference": null
+        },
+        {
+          "id": "mp-5le5-c",
+          "href": "molecular.html#entry=proteasome&section=structure&focus=mp-5le5-c",
+          "reference": null
+        },
+        {
+          "id": "mp-5le5-d",
+          "href": "molecular.html#entry=proteasome&section=structure&focus=mp-5le5-d",
+          "reference": null
+        },
+        {
+          "id": "mp-5le5-e",
+          "href": "molecular.html#entry=proteasome&section=structure&focus=mp-5le5-e",
+          "reference": null
+        },
+        {
+          "id": "mp-5le5-f",
+          "href": "molecular.html#entry=proteasome&section=structure&focus=mp-5le5-f",
+          "reference": null
+        },
+        {
+          "id": "mp-5le5-g",
+          "href": "molecular.html#entry=proteasome&section=structure&focus=mp-5le5-g",
+          "reference": null
+        },
+        {
+          "id": "mp-5le5-h",
+          "href": "molecular.html#entry=proteasome&section=structure&focus=mp-5le5-h",
+          "reference": null
+        },
+        {
+          "id": "mp-5le5-i",
+          "href": "molecular.html#entry=proteasome&section=structure&focus=mp-5le5-i",
+          "reference": null
+        },
+        {
+          "id": "mp-5le5-j",
+          "href": "molecular.html#entry=proteasome&section=structure&focus=mp-5le5-j",
+          "reference": null
+        },
+        {
+          "id": "mp-5le5-k",
+          "href": "molecular.html#entry=proteasome&section=structure&focus=mp-5le5-k",
+          "reference": null
+        },
+        {
+          "id": "mp-5le5-l",
+          "href": "molecular.html#entry=proteasome&section=structure&focus=mp-5le5-l",
+          "reference": null
+        },
+        {
+          "id": "mp-5le5-m",
+          "href": "molecular.html#entry=proteasome&section=structure&focus=mp-5le5-m",
+          "reference": null
+        },
+        {
+          "id": "mp-5le5-n",
+          "href": "molecular.html#entry=proteasome&section=structure&focus=mp-5le5-n",
+          "reference": null
+        },
+        {
+          "id": "mp-5le5-o",
+          "href": "molecular.html#entry=proteasome&section=structure&focus=mp-5le5-o",
+          "reference": null
+        },
+        {
+          "id": "mp-5le5-p",
+          "href": "molecular.html#entry=proteasome&section=structure&focus=mp-5le5-p",
+          "reference": null
+        },
+        {
+          "id": "mp-5le5-q",
+          "href": "molecular.html#entry=proteasome&section=structure&focus=mp-5le5-q",
+          "reference": null
+        },
+        {
+          "id": "mp-5le5-r",
+          "href": "molecular.html#entry=proteasome&section=structure&focus=mp-5le5-r",
+          "reference": null
+        },
+        {
+          "id": "mp-5le5-s",
+          "href": "molecular.html#entry=proteasome&section=structure&focus=mp-5le5-s",
+          "reference": null
+        },
+        {
+          "id": "mp-5le5-t",
+          "href": "molecular.html#entry=proteasome&section=structure&focus=mp-5le5-t",
+          "reference": null
+        },
+        {
+          "id": "mp-5le5-u",
+          "href": "molecular.html#entry=proteasome&section=structure&focus=mp-5le5-u",
+          "reference": null
+        },
+        {
+          "id": "mp-5le5-v",
+          "href": "molecular.html#entry=proteasome&section=structure&focus=mp-5le5-v",
+          "reference": null
+        },
+        {
+          "id": "mp-5le5-w",
+          "href": "molecular.html#entry=proteasome&section=structure&focus=mp-5le5-w",
+          "reference": null
+        },
+        {
+          "id": "mp-5le5-x",
+          "href": "molecular.html#entry=proteasome&section=structure&focus=mp-5le5-x",
+          "reference": null
+        },
+        {
+          "id": "mp-5le5-y",
+          "href": "molecular.html#entry=proteasome&section=structure&focus=mp-5le5-y",
+          "reference": null
+        },
+        {
+          "id": "mp-5le5-z",
+          "href": "molecular.html#entry=proteasome&section=structure&focus=mp-5le5-z",
+          "reference": null
+        },
+        {
+          "id": "mp-5le5-aa",
+          "href": "molecular.html#entry=proteasome&section=structure&focus=mp-5le5-aa",
+          "reference": null
+        },
+        {
+          "id": "mp-5le5-ba",
+          "href": "molecular.html#entry=proteasome&section=structure&focus=mp-5le5-ba",
+          "reference": null
+        }
+      ]
+    },
+    {
+      "id": "adenovirus",
+      "title": "Adenovirus D37 · an attachment example",
+      "href": "molecular.html#entry=adenovirus",
+      "targets": [
+        {
+          "id": "mp-3n0i-a",
+          "href": "molecular.html#entry=adenovirus&section=structure&focus=mp-3n0i-a",
+          "reference": null
+        },
+        {
+          "id": "mp-3n0i-b",
+          "href": "molecular.html#entry=adenovirus&section=structure&focus=mp-3n0i-b",
+          "reference": null
+        },
+        {
+          "id": "mp-3n0i-c",
+          "href": "molecular.html#entry=adenovirus&section=structure&focus=mp-3n0i-c",
+          "reference": null
+        },
+        {
+          "id": "mp-3n0i-glycan",
+          "href": "molecular.html#entry=adenovirus&section=structure&focus=mp-3n0i-glycan",
+          "reference": null
+        }
+      ]
+    },
+    {
+      "id": "learning",
+      "title": "Guided routes & practice",
+      "href": "learn.html",
+      "targets": [
+        {
+          "id": "ureter",
+          "name": "Which supplied structure carries urine from kidney toward bladder?",
+          "href": "learn.html#mode=practice&question=ureter",
+          "reference": null
+        },
+        {
+          "id": "collecting",
+          "name": "Which structure receives fluid downstream of multiple nephrons?",
+          "href": "learn.html#mode=practice&question=collecting",
+          "reference": null
+        },
+        {
+          "id": "blood-out",
+          "name": "Which route carries blood away from the glomerular capillary tuft?",
+          "href": "learn.html#mode=practice&question=blood-out",
+          "reference": null
+        },
+        {
+          "id": "reabsorption",
+          "name": "In tubular reabsorption, material moves in which direction?",
+          "href": "learn.html#mode=practice&question=reabsorption",
+          "reference": null
+        },
+        {
+          "id": "barrier",
+          "name": "Which item is extracellular rather than a podocyte cell extension?",
+          "href": "learn.html#mode=practice&question=barrier",
+          "reference": null
+        },
+        {
+          "id": "micrograph",
+          "name": "What do the left and right columns of the unchanged kidney figures compare?",
+          "href": "learn.html#mode=practice&question=micrograph",
+          "reference": null
+        },
+        {
+          "id": "core",
+          "name": "What does PDB 5LE5 supply?",
+          "href": "learn.html#mode=practice&question=core",
+          "reference": null
+        },
+        {
+          "id": "hela",
+          "name": "Which preparation context belongs to the 5LE5 source entities?",
+          "href": "learn.html#mode=practice&question=hela",
+          "reference": null
+        },
+        {
+          "id": "knob",
+          "name": "What is present in PDB 3N0I?",
+          "href": "learn.html#mode=practice&question=knob",
+          "reference": null
+        },
+        {
+          "id": "motif",
+          "name": "What is the careful interpretation of the GD1a-derived glycan contact?",
+          "href": "learn.html#mode=practice&question=motif",
+          "reference": null
+        },
+        {
+          "id": "reveal",
+          "name": "In the shoulder-joint Reveal socket view, what exposes the socket?",
+          "href": "learn.html#mode=practice&question=reveal",
+          "reference": null
+        },
+        {
+          "id": "registration",
+          "name": "How should the kidney organ, schematic and microscopy views be connected?",
+          "href": "learn.html#mode=practice&question=registration",
+          "reference": null
+        }
+      ]
+    }
+  ]
+}
