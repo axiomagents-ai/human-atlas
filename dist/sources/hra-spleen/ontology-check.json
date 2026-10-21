@@ -1,0 +1,67 @@
+[
+  {
+    "curie": "FMA:15837",
+    "canonicalLookupIRI": "http://purl.org/sig/ont/fma/fma15837",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma15837",
+    "sha256": "320ecc00a85873dcba9a1efb8d3eeed5bfb88bcc03ee3e49cb77ec8d3fa43cff",
+    "terms": [
+      {
+        "label": "Gastric impression of spleen",
+        "iri": "http://purl.org/sig/ont/fma/fma15837",
+        "isObsolete": false
+      }
+    ]
+  },
+  {
+    "curie": "FMA:15828",
+    "canonicalLookupIRI": "http://purl.org/sig/ont/fma/fma15828",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma15828",
+    "sha256": "8d41fec9bfd9d44593853e0e686963473fff4a9da453af1ac8dfd6d23315b894",
+    "terms": [
+      {
+        "label": "Diaphragmatic surface of spleen",
+        "iri": "http://purl.org/sig/ont/fma/fma15828",
+        "isObsolete": false
+      }
+    ]
+  },
+  {
+    "curie": "FMA:15838",
+    "canonicalLookupIRI": "http://purl.org/sig/ont/fma/fma15838",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma15838",
+    "sha256": "5908efc8d489916bdfd8cf14f50a3015259f636f84887a6421aefd24c025d17c",
+    "terms": [
+      {
+        "label": "Colic impression of spleen",
+        "iri": "http://purl.org/sig/ont/fma/fma15838",
+        "isObsolete": false
+      }
+    ]
+  },
+  {
+    "curie": "UBERON:0001248",
+    "canonicalLookupIRI": "http://purl.obolibrary.org/obo/UBERON_0001248",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0001248",
+    "sha256": "b6a7f172d596b904eb887b6a009c6fc644d004398a91adc25775b89c8b6e0a63",
+    "terms": [
+      {
+        "label": "hilum of spleen",
+        "iri": "http://purl.obolibrary.org/obo/UBERON_0001248",
+        "isObsolete": false
+      }
+    ]
+  },
+  {
+    "curie": "FMA:15839",
+    "canonicalLookupIRI": "http://purl.org/sig/ont/fma/fma15839",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma15839",
+    "sha256": "9829f73b52e1de421b404c67baede8301b71ea0b56412380d79f2490eb36f4cb",
+    "terms": [
+      {
+        "label": "Renal impression of spleen",
+        "iri": "http://purl.org/sig/ont/fma/fma15839",
+        "isObsolete": false
+      }
+    ]
+  }
+]

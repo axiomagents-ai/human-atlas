@@ -1,0 +1,117 @@
+{
+  "version": "0.22.0",
+  "accessed": "2026-10-21",
+  "reviewStatus": "draft",
+  "expertReviewer": null,
+  "expertReviewedAt": null,
+  "medicalApproval": false,
+  "browserTested": false,
+  "upstreamCommit": "b036a91aaf7234f462b1249d4a5f4fb0e982f412",
+  "license": "CC BY 4.0",
+  "inputs": [
+    {
+      "file": "VH_F_Spleen.glb",
+      "bytes": 276712,
+      "sha256": "e9ce0e379f86747c2d12ff56ea71a8389d97b7e1135c4e9ad1f6b4c32cf369d4",
+      "metadata": "spleen-female.md",
+      "metadataSHA256": "2c8ba5901d3aae1bf60f74b419b484befa86d9e94a853c65bf1a71451f4e5a99",
+      "reference": "female",
+      "sourceId": "hra-spleen-female",
+      "sourceVersion": "1.2",
+      "date": "2022-05-06",
+      "doi": "https://doi.org/10.48539/HBM459.JHVH.373",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/models/VH_F_Spleen.glb",
+      "metadataURL": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/markdown/ref-organs/spleen-female.md"
+    },
+    {
+      "file": "VH_M_Spleen.glb",
+      "bytes": 540236,
+      "sha256": "572ca93068f6e7506d5653ca16292ec3048ad52957d34f389cb67c8961a7c8fb",
+      "metadata": "spleen-male.md",
+      "metadataSHA256": "96fb392c149975c58385b0dd7788b83e60a78168c7938d3474dc4cc0dd8c92cc",
+      "reference": "male",
+      "sourceId": "hra-spleen-male",
+      "sourceVersion": "1.2",
+      "date": "2022-05-06",
+      "doi": "https://doi.org/10.48539/HBM662.GMWC.569",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/models/VH_M_Spleen.glb",
+      "metadataURL": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/markdown/ref-organs/spleen-male.md"
+    }
+  ],
+  "assets": [
+    {
+      "file": "assets/female-spleen.glb",
+      "bytes": 216828,
+      "sha256": "754e31d30ef2b4769531fb3daf9ebe1a12eae547687101e0b6fe4f2b4c9f1712",
+      "objects": 5,
+      "triangles": 8544,
+      "source": "hra-spleen-female",
+      "bounds": [
+        [
+          0.036774251610040665,
+          0.2855469882488251,
+          -0.15319287776947021
+        ],
+        [
+          0.12633490562438965,
+          0.38786211609840393,
+          -0.08225168287754059
+        ]
+      ]
+    },
+    {
+      "file": "assets/male-spleen.glb",
+      "bytes": 423524,
+      "sha256": "65172292f262e68db90922e992897829ea6b05a42592bd331cbf080288f0ee2c",
+      "objects": 5,
+      "triangles": 16872,
+      "source": "hra-spleen-male",
+      "bounds": [
+        [
+          0.025887958705425262,
+          0.3107449412345886,
+          -0.08084036409854889
+        ],
+        [
+          0.13629551231861115,
+          0.4293825030326843,
+          0.00779232382774353
+        ]
+      ]
+    }
+  ],
+  "counts": {
+    "female": {
+      "objects": 5,
+      "vertices": 4565,
+      "normals": 4565,
+      "triangles": 8544
+    },
+    "male": {
+      "objects": 5,
+      "vertices": 9014,
+      "normals": 9014,
+      "triangles": 16872
+    }
+  },
+  "preservation": {
+    "baseline": "sources/hra-spleen/baseline-0.21-assets.json",
+    "sha256": "cf65aaaf40780ba72511199f9ce58ba9c406fc32875827ec07799e1fceb1b25c",
+    "priorAssets": 29
+  },
+  "transformations": [
+    "All ten source objects retained: Float32 positions/normals byte for byte, respecting byteStride; every ordered triangle index value retained as UInt32.",
+    "Source metre coordinates and axes retained. No node transforms, decimation, smoothing, repair, weld, mirroring, rescaling, registration or source movement. Active scene recentered only for display.",
+    "Original UVs/materials replaced or omitted for teaching colours. Complete attributes and exact hierarchy remain in retained original GLBs and source catalogue."
+  ],
+  "limitations": [
+    "Separate female and male Visible Human-derived sources, not population norms, sex-difference evidence or registered to other organ modules.",
+    "Five surface patches per reference: gastric, diaphragmatic, colic, hilum and renal. All have source-index boundary edges. Individual patches are not closed tissue volumes; a hilum surface is not a segmented vessel or a functional opening.",
+    "No splenic artery/vein tree, lymphatic vessels, capsule, trabeculae, red/white pulp, cells or microscopic mesh supplied. No computed blood flow, immune simulation, tissue volume or source tissue registration.",
+    "Original separate tissue concepts distinguish blood surveillance from lymph filtering, red pulp from white pulp and cords from sinuses. No universal open/closed microcirculation route, marginal-zone geometry or fixed cell counts is asserted.",
+    "Metadata titles identify organ v1.2; female anatomical_structure_of retains #VHFSpleenV1.1 while male retains #VHMSpleen unchanged. This source-version mismatch is explicit, not normalized. Pinned release container v1.3 is distinct from organ version.",
+    "Source positions, normals and ordered triangles remain exact; source surfaces are not repaired, welded, moved or registered. Earlier 29 GLBs are unchanged.",
+    "All teaching text and SVG are original. Institutional references are linked; no external image, micrograph or passage copied. Upstream reviewers have not approved Human Atlas. Independent anatomy/histology/illustration, actual WebGL/device, accessibility and learner acceptance remain open."
+  ],
+  "browserInspectionRecord": "data/spleen-browser-check.json"
+}

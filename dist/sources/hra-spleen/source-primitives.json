@@ -1,0 +1,322 @@
+[
+  {
+    "id": "sp-female-1",
+    "sourceFile": "VH_F_Spleen.glb",
+    "sourceNode": 1,
+    "sourceMesh": 0,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "VH_F_gastric_surface_of_spleen",
+    "sourceExtras": {
+      "currentUVSet": "DiffuseUV",
+      "anatomical_structure_of": "#VHFSpleenV1.1",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "gastric surface of spleen",
+      "ontologyid": "FMA:15837",
+      "representation_of": "http://purl.org/sig/ont/fma/fma15837",
+      "glb_file_of_single_organs": "VH_F_Spleen&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 1,
+      "TANGENT": 2,
+      "NORMAL": 3,
+      "TEXCOORD_0": 4
+    },
+    "vertices": 974,
+    "triangles": 1778,
+    "positionSHA256": "f801c7bcaf37cda890736c65962eb34448bab1a16794b7e1400eb677d91ccbc0",
+    "normalSHA256": "6291fe4f3bfbd9b0a85d9c87a44d71f012ed23d28e59613c7caa9fb584145d45",
+    "indexSHA256": "48466e28ae022f6d2f347d5aa395406eacb4fe23058fcb84f3295c4dd1ed9ae0",
+    "retained": true
+  },
+  {
+    "id": "sp-female-2",
+    "sourceFile": "VH_F_Spleen.glb",
+    "sourceNode": 2,
+    "sourceMesh": 1,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "VH_F_diaphragmatic_surface_of_spleen",
+    "sourceExtras": {
+      "currentUVSet": "DiffuseUV",
+      "anatomical_structure_of": "#VHFSpleenV1.1",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "diaphragmatic surface of spleen",
+      "ontologyid": "FMA:15828",
+      "representation_of": "http://purl.org/sig/ont/fma/fma15828",
+      "glb_file_of_single_organs": "VH_F_Spleen&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 6,
+      "TANGENT": 7,
+      "NORMAL": 8,
+      "TEXCOORD_0": 9
+    },
+    "vertices": 2239,
+    "triangles": 4338,
+    "positionSHA256": "444735452faac03e3bbb7cd9fcd1543c028c4241e32be2b9150eff1c07c3c2d4",
+    "normalSHA256": "c35f2a009a03ea5727943ee73330b500e74ebd044b78022d2438b1e8006e431f",
+    "indexSHA256": "a65371ae78f11a91ffba3adb1e5fb77dfd5f21238b6604ef4db99ebe5a149e1d",
+    "retained": true
+  },
+  {
+    "id": "sp-female-3",
+    "sourceFile": "VH_F_Spleen.glb",
+    "sourceNode": 3,
+    "sourceMesh": 2,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "VH_F_colic_surface_of_spleen",
+    "sourceExtras": {
+      "currentUVSet": "DiffuseUV",
+      "anatomical_structure_of": "#VHFSpleenV1.1",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "colic surface of spleen",
+      "ontologyid": "FMA:15838",
+      "representation_of": "http://purl.org/sig/ont/fma/fma15838",
+      "glb_file_of_single_organs": "VH_F_Spleen&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 11,
+      "TANGENT": 12,
+      "NORMAL": 13,
+      "TEXCOORD_0": 14
+    },
+    "vertices": 83,
+    "triangles": 130,
+    "positionSHA256": "b466dc1a2ead6c6a3fa8f6105e36e670eef2807aaad0f417e88709385cfa4c4c",
+    "normalSHA256": "8f010e0b3389235ef7a6c3dca8a0b37b4aaeb1afe64cd2b36e0128d3fb8857e3",
+    "indexSHA256": "069bd33e2779100dd33e8f32be4aa5ebee6494318ed6fb7679d731762e08c3ea",
+    "retained": true
+  },
+  {
+    "id": "sp-female-4",
+    "sourceFile": "VH_F_Spleen.glb",
+    "sourceNode": 4,
+    "sourceMesh": 3,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "VH_F_hilum_of_spleen",
+    "sourceExtras": {
+      "currentUVSet": "DiffuseUV",
+      "anatomical_structure_of": "#VHFSpleenV1.1",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "hilum of spleen",
+      "ontologyid": "UBERON:0001248",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001248",
+      "glb_file_of_single_organs": "VH_F_Spleen&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 16,
+      "TANGENT": 17,
+      "NORMAL": 18,
+      "TEXCOORD_0": 19
+    },
+    "vertices": 816,
+    "triangles": 1506,
+    "positionSHA256": "a5cecf054c68c9a5ceee25640fc6d7fe6f98e0b0e3a9ab11b203d876e6696daa",
+    "normalSHA256": "1076d218228a4fa70fec8c16804d5da5ea08dc1d76e5d83d98bae92f46169ac4",
+    "indexSHA256": "ab5fa6a2c52736dfbb64f8efabf5d2405a3bef5a55363089bc08809b9975ba00",
+    "retained": true
+  },
+  {
+    "id": "sp-female-5",
+    "sourceFile": "VH_F_Spleen.glb",
+    "sourceNode": 5,
+    "sourceMesh": 4,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "VH_F_renal_surface_of_spleen",
+    "sourceExtras": {
+      "currentUVSet": "DiffuseUV",
+      "anatomical_structure_of": "#VHFSpleenV1.1",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "renal surface of spleen",
+      "ontologyid": "FMA:15839",
+      "representation_of": "http://purl.org/sig/ont/fma/fma15839",
+      "glb_file_of_single_organs": "VH_F_Spleen&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 21,
+      "TANGENT": 22,
+      "NORMAL": 23,
+      "TEXCOORD_0": 24
+    },
+    "vertices": 453,
+    "triangles": 792,
+    "positionSHA256": "4efbddc0508cec393a55e8b44b5dbeb44e2d233e9b245124f8b68c846f6c0f3f",
+    "normalSHA256": "0671ae7a73084ae00c62dd4928da5b4ae8ef0c003491354b41aee648d984b4e7",
+    "indexSHA256": "8fe8c507f9a5e92ca20a55c6091f2dd771cf954d9b6859864a82bf794d6d51cc",
+    "retained": true
+  },
+  {
+    "id": "sp-male-1",
+    "sourceFile": "VH_M_Spleen.glb",
+    "sourceNode": 1,
+    "sourceMesh": 0,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "VH_M_colic_surface_of_spleen",
+    "sourceExtras": {
+      "currentUVSet": "DiffuseUV",
+      "anatomical_structure_of": "#VHMSpleen",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "colic surface of spleen",
+      "ontologyid": "FMA:15838",
+      "representation_of": "http://purl.org/sig/ont/fma/fma15838",
+      "glb_file_of_single_organs": "VH_M_Spleen&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 1,
+      "TANGENT": 2,
+      "NORMAL": 3,
+      "TEXCOORD_0": 4
+    },
+    "vertices": 556,
+    "triangles": 1040,
+    "positionSHA256": "51572430109e60dbacc9b37d969cf8541b7f36ff4acd16d71ad268e17aad62b5",
+    "normalSHA256": "f6d54f36817cdd30393a6d788dd7e2ce2e4c1fc8793bf42fcf7352820bcd771b",
+    "indexSHA256": "10f5ca68b1d0c0adcca15b8608546014ab1532ec706bd8ff8d463b3a033586a5",
+    "retained": true
+  },
+  {
+    "id": "sp-male-2",
+    "sourceFile": "VH_M_Spleen.glb",
+    "sourceNode": 2,
+    "sourceMesh": 1,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "VH_M_diaphragmatic_surface_of_spleen",
+    "sourceExtras": {
+      "currentUVSet": "DiffuseUV",
+      "anatomical_structure_of": "#VHMSpleen",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "diaphragmatic surface of spleen",
+      "ontologyid": "FMA:15828",
+      "representation_of": "http://purl.org/sig/ont/fma/fma15828",
+      "glb_file_of_single_organs": "VH_M_Spleen&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 6,
+      "TANGENT": 7,
+      "NORMAL": 8,
+      "TEXCOORD_0": 9
+    },
+    "vertices": 3258,
+    "triangles": 6320,
+    "positionSHA256": "ce6287c1134f9c2e257dbd6f08059b3eed500846df5f810b1d1ebf1f65ca84bc",
+    "normalSHA256": "d1fa554c7d910ec58030f22511f85ae5374ed300a6eee2b0e57558eda9c28353",
+    "indexSHA256": "af362d4bd5636f402687b9fa2a7d7ebf52973b609fce2889cace92cd2667b9ed",
+    "retained": true
+  },
+  {
+    "id": "sp-male-3",
+    "sourceFile": "VH_M_Spleen.glb",
+    "sourceNode": 3,
+    "sourceMesh": 2,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "VH_M_gastric_surface_of_spleen",
+    "sourceExtras": {
+      "currentUVSet": "DiffuseUV",
+      "anatomical_structure_of": "#VHMSpleen",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "gastric surface of spleen",
+      "ontologyid": "FMA:15837",
+      "representation_of": "http://purl.org/sig/ont/fma/fma15837",
+      "glb_file_of_single_organs": "VH_M_Spleen&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 11,
+      "TANGENT": 12,
+      "NORMAL": 13,
+      "TEXCOORD_0": 14
+    },
+    "vertices": 1288,
+    "triangles": 2384,
+    "positionSHA256": "5bd7ad2ed1b2703e09ab9c26ac5de787de8966ae41c2efcd5cfa671f51c11c0c",
+    "normalSHA256": "f9e90fd4b5b375cfb2a26b50ddc38c48f8544133a94cc600dd65d247b54dcf7e",
+    "indexSHA256": "fa9cfd1aaf528efebf9ce2945f7955f80bbfad394cda3c3df468847011b2bb4f",
+    "retained": true
+  },
+  {
+    "id": "sp-male-4",
+    "sourceFile": "VH_M_Spleen.glb",
+    "sourceNode": 4,
+    "sourceMesh": 3,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "VH_M_hilum_of_spleen",
+    "sourceExtras": {
+      "currentUVSet": "DiffuseUV",
+      "anatomical_structure_of": "#VHMSpleen",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "hilum of spleen",
+      "ontologyid": "UBERON:0001248",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001248",
+      "glb_file_of_single_organs": "VH_M_Spleen&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 16,
+      "TANGENT": 17,
+      "NORMAL": 18,
+      "TEXCOORD_0": 19
+    },
+    "vertices": 2945,
+    "triangles": 5339,
+    "positionSHA256": "c2051a0fbe6e88701af480a0c1d02f5024464a519191adcced4826207c6ee473",
+    "normalSHA256": "284a6046862931672fab0032c7fbf6b4e6e74f75b59e9207a66e9923e56494f4",
+    "indexSHA256": "3ff4d9c9f8d04c361a231527f9bf7f38f5b78e717bc53e0e26b9d88146aa4133",
+    "retained": true
+  },
+  {
+    "id": "sp-male-5",
+    "sourceFile": "VH_M_Spleen.glb",
+    "sourceNode": 5,
+    "sourceMesh": 4,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "VH_M_renal_surface_of_spleen",
+    "sourceExtras": {
+      "currentUVSet": "DiffuseUV",
+      "anatomical_structure_of": "#VHMSpleen",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "renal surface of spleen",
+      "ontologyid": "FMA:15839",
+      "representation_of": "http://purl.org/sig/ont/fma/fma15839",
+      "glb_file_of_single_organs": "VH_M_Spleen&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 21,
+      "TANGENT": 22,
+      "NORMAL": 23,
+      "TEXCOORD_0": 24
+    },
+    "vertices": 967,
+    "triangles": 1789,
+    "positionSHA256": "46dc4f01f9590318e4ae3aa474a22802315fa1f9c4880500f689fa601020f253",
+    "normalSHA256": "27184363eac03bdf2cdd174ed921cbc9c48de07452b48273e9c6337b893ce7cd",
+    "indexSHA256": "b3eba248fe76a8ab2c8fac4a560a483ed8ab5c675748344e3bc688f0625f7c85",
+    "retained": true
+  }
+]

@@ -1,5 +1,5 @@
 {
-  "version": "0.21.0",
+  "version": "0.22.0",
   "reviewStatus": "draft",
   "medicalApproval": false,
   "browserTested": false,
@@ -440,6 +440,43 @@
           "title": "Understand concentration",
           "task": "Qualitative absorption of water and electrolytes concentrates stored bile; no transport rate is simulated.",
           "href": "biliary.html#stage=micro&part=gb-s-water"
+        }
+      ]
+    },
+    {
+      "id": "spleen-depth",
+      "title": "Spleen \u2192 pulp \u2192 immune compartments",
+      "intro": "Gross source anatomy and a separate tissue-relationship concept.",
+      "steps": [
+        {
+          "id": "source",
+          "title": "Read source coverage",
+          "task": "Inspect supplied gross surfaces and their source labels. Microscopic tissue is a separate concept.",
+          "href": "spleen.html"
+        },
+        {
+          "id": "blood",
+          "title": "Keep blood and lymph distinct",
+          "task": "The spleen monitors blood-borne material; it is not a lymph-filtering node.",
+          "href": "spleen.html#stage=micro&part=sp-s-blood"
+        },
+        {
+          "id": "pulp",
+          "title": "Compare two pulp contexts",
+          "task": "Compare red-pulp filtering with white-pulp immune organisation.",
+          "href": "spleen.html#stage=micro&part=sp-s-white-pulp"
+        },
+        {
+          "id": "spaces",
+          "title": "Distinguish tissue from blood space",
+          "task": "Compare splenic cords and endothelial-lined sinuses.",
+          "href": "spleen.html#stage=micro&part=sp-s-cords"
+        },
+        {
+          "id": "immune",
+          "title": "Separate immune areas",
+          "task": "Compare T-cell-rich PALS and B-cell follicles without assuming fixed geometry.",
+          "href": "spleen.html#stage=micro&part=sp-s-pals"
         }
       ]
     }
@@ -1864,6 +1901,134 @@
       "expertReviewer": null,
       "expertReviewedAt": null,
       "contentVersion": "0.17.0"
+    },
+    {
+      "id": "spleen-fluid",
+      "prompt": "Which fluid does the spleen primarily filter?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Blood"
+        },
+        {
+          "id": "1",
+          "text": "Afferent lymph"
+        },
+        {
+          "id": "2",
+          "text": "Bile"
+        },
+        {
+          "id": "3",
+          "text": "Urine"
+        }
+      ],
+      "answer": "0",
+      "explanation": "The spleen filters blood and responds to blood-borne antigens.",
+      "sources": [
+        "columbia-spleen"
+      ],
+      "href": "spleen.html#stage=micro&part=sp-s-blood",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.17.0"
+    },
+    {
+      "id": "spleen-cords",
+      "prompt": "What are splenic cords?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Hollow bile ducts"
+        },
+        {
+          "id": "1",
+          "text": "Cell-containing tissue between sinuses"
+        },
+        {
+          "id": "2",
+          "text": "Lymph vessels entering PALS"
+        },
+        {
+          "id": "3",
+          "text": "A measured vascular lumen"
+        }
+      ],
+      "answer": "1",
+      "explanation": "Cords and endothelial-lined blood sinuses are distinct structures.",
+      "sources": [
+        "yale-spleen-red"
+      ],
+      "href": "spleen.html#stage=micro&part=sp-s-cords",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.17.0"
+    },
+    {
+      "id": "spleen-pals",
+      "prompt": "Which cells predominate in PALS?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Red blood cells"
+        },
+        {
+          "id": "1",
+          "text": "Parietal cells"
+        },
+        {
+          "id": "2",
+          "text": "T lymphocytes"
+        },
+        {
+          "id": "3",
+          "text": "Chief cells"
+        }
+      ],
+      "answer": "2",
+      "explanation": "PALS is a T-cell-rich lymphoid region surrounding an arteriole.",
+      "sources": [
+        "yale-spleen-white"
+      ],
+      "href": "spleen.html#stage=micro&part=sp-s-pals",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.17.0"
+    },
+    {
+      "id": "spleen-support",
+      "prompt": "Which structure extends inward from the splenic capsule?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Gastric pit"
+        },
+        {
+          "id": "1",
+          "text": "Nephron"
+        },
+        {
+          "id": "2",
+          "text": "Cystic duct"
+        },
+        {
+          "id": "3",
+          "text": "Trabecula"
+        }
+      ],
+      "answer": "3",
+      "explanation": "Connective tissue trabeculae extend from the capsule and carry vessels.",
+      "sources": [
+        "columbia-spleen"
+      ],
+      "href": "spleen.html#stage=micro&part=sp-s-trabeculae",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.17.0"
     }
   ],
   "sources": [
@@ -2310,6 +2475,30 @@
       "section": "IS-A 99% polygon-reduction archive; FJ2817/FMA7202; FJ3080/FMA14539; FJ3079/FMA14668; FJ3123/FMA14669; FJ3096/FMA14670",
       "use": "Complete supplied reduced surfaces. Current publisher licence CC BY4.0; legacy OBJ headers retain earlier CC BY-SA2.1 Japan text. No app approval.",
       "license": "CC BY 4.0",
+      "accessed": "2026-10-21"
+    },
+    {
+      "id": "columbia-spleen",
+      "title": "Columbia University \u00b7 Spleen laboratory",
+      "url": "https://histologylab.ctl.columbia.edu/lab08/spleen/",
+      "section": "Slides 76 and 25 \u00b7 capsule, trabeculae, red/white pulp and central arterioles",
+      "use": "Primary university teaching source for tissue organisation. Text and images are linked, not copied.",
+      "accessed": "2026-10-21"
+    },
+    {
+      "id": "yale-spleen-red",
+      "title": "Histology@Yale \u00b7 Spleen red pulp",
+      "url": "https://medcell.org/histology/immune_system_lab/spleen_red_pulp.php",
+      "section": "Red pulp \u00b7 cords, sinus endothelial slits and venous drainage",
+      "use": "Primary university teaching source for qualitative red-pulp relationships. No image reused.",
+      "accessed": "2026-10-21"
+    },
+    {
+      "id": "yale-spleen-white",
+      "title": "Histology@Yale \u00b7 Spleen white pulp",
+      "url": "https://medcell.org/histology/immune_system_lab/spleen_white_pulp.php",
+      "section": "White pulp \u00b7 PALS, follicles and germinal centre context",
+      "use": "Primary university teaching source for selected immune-cell compartments. No fixed cell distribution or copied image.",
       "accessed": "2026-10-21"
     }
   ]

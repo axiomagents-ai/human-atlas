@@ -1,0 +1,24 @@
+{
+  "release": "0.22.0",
+  "date": "2026-10-21",
+  "browserTested": true,
+  "scope": "Supported Chrome preview DOM, SVG and WebGL failure fallback only",
+  "schematicPointerTargetsPassed": 12,
+  "keyboard": "End/ArrowUp focus; Enter activates list and SVG targets",
+  "sourceIdentity": "Female gastric source sp-female-1 switches by unique FMA:15837 to sp-male-3; surface and preferred impression labels both shown",
+  "hideRestore": true,
+  "ontologySynonymSearchMatches": 3,
+  "savedViewSurvivesReload": true,
+  "explanationDepthSurvivesReload": true,
+  "clipboard": "Success toast and exact canonical URL read from browser clipboard",
+  "correctionContext": "Selected central arteriole retained in local correction form, no report prepared or submitted",
+  "screenshots": [
+    "docs/qa/spleen-concept-browser.jpg"
+  ],
+  "fullPageCapture": "Timed out; viewport capture succeeded and lower diagram separately inspected",
+  "browser3DTested": false,
+  "webglAvailable": false,
+  "browserAcceptance": false,
+  "deviceAcceptance": false,
+  "medicalApproval": false
+}

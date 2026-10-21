@@ -8,7 +8,7 @@ audience, or claim medical approval. Explain material choices and uncertainty.
 ## Resume from durable source
 
 This repository is the authoritative checkpoint. The Site is
-`appgprj_6ad6f22ed1848191a7fa4d669f5bd1d1`, currently at research edition 0.21.0.
+`appgprj_6ad6f22ed1848191a7fa4d669f5bd1d1`, currently at research edition 0.22.0.
 Use Sites `get_site` and a fresh write credential, then the supported Sites
 source helper before editing. Never rely on scratch paths from a prior run.
 Read README, CHANGELOG, the phase documents, `dist/data/phase-status.json` and
@@ -27,7 +27,11 @@ another session owns uncommitted changes, do not overwrite them: leave that run
 undisturbed and report deferred work. Never force-push to resolve concurrent
 changes. Re-read newer checkpoints and reconcile through the supported helper.
 
-## Current biliary checkpoint (0.21.0)
+## Current spleen checkpoint (0.22.0)
+
+Read docs/phase-5-spleen.md. Five patches per reference, separate 12-target tissue map; all 32 review gates open. Totals: 13 tours / 64 steps / 48 questions / 1174 contexts across 25 modules. Next audit: bounded lymph-node or thymus source availability. Actual WebGL/device and independent acceptance remain open.
+
+## Previous biliary checkpoint (0.21.0)
 
 Read docs/phase-5-biliary.md and data/biliary evidence/check reports. Five male surfaces, 12 separate concepts, no female or separately identified common bile duct geometry. All 31 gates remain open. Current totals: 12 tours / 59 steps / 44 questions / 1148 correction contexts. Next runnable audit: bounded spleen/lymphatic sources.
 

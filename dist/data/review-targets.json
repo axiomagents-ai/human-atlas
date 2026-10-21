@@ -1,5 +1,5 @@
 {
-  "version": "0.21.0",
+  "version": "0.22.0",
   "modules": [
     {
       "id": "body",
@@ -6581,6 +6581,145 @@
       ]
     },
     {
+      "id": "spleen",
+      "title": "Spleen, blood & immune tissue",
+      "href": "spleen.html",
+      "targets": [
+        {
+          "id": "sp-female-1",
+          "name": "Gastric surface of spleen",
+          "href": "spleen.html#stage=anatomy&reference=female&structure=sp-female-1",
+          "reference": "female"
+        },
+        {
+          "id": "sp-female-2",
+          "name": "Diaphragmatic surface of spleen",
+          "href": "spleen.html#stage=anatomy&reference=female&structure=sp-female-2",
+          "reference": "female"
+        },
+        {
+          "id": "sp-female-3",
+          "name": "Colic surface of spleen",
+          "href": "spleen.html#stage=anatomy&reference=female&structure=sp-female-3",
+          "reference": "female"
+        },
+        {
+          "id": "sp-female-4",
+          "name": "Hilum of spleen",
+          "href": "spleen.html#stage=anatomy&reference=female&structure=sp-female-4",
+          "reference": "female"
+        },
+        {
+          "id": "sp-female-5",
+          "name": "Renal surface of spleen",
+          "href": "spleen.html#stage=anatomy&reference=female&structure=sp-female-5",
+          "reference": "female"
+        },
+        {
+          "id": "sp-male-1",
+          "name": "Colic surface of spleen",
+          "href": "spleen.html#stage=anatomy&reference=male&structure=sp-male-1",
+          "reference": "male"
+        },
+        {
+          "id": "sp-male-2",
+          "name": "Diaphragmatic surface of spleen",
+          "href": "spleen.html#stage=anatomy&reference=male&structure=sp-male-2",
+          "reference": "male"
+        },
+        {
+          "id": "sp-male-3",
+          "name": "Gastric surface of spleen",
+          "href": "spleen.html#stage=anatomy&reference=male&structure=sp-male-3",
+          "reference": "male"
+        },
+        {
+          "id": "sp-male-4",
+          "name": "Hilum of spleen",
+          "href": "spleen.html#stage=anatomy&reference=male&structure=sp-male-4",
+          "reference": "male"
+        },
+        {
+          "id": "sp-male-5",
+          "name": "Renal surface of spleen",
+          "href": "spleen.html#stage=anatomy&reference=male&structure=sp-male-5",
+          "reference": "male"
+        },
+        {
+          "id": "sp-s-blood",
+          "name": "Blood surveillance",
+          "href": "spleen.html#stage=micro&part=sp-s-blood",
+          "reference": null
+        },
+        {
+          "id": "sp-s-capsule",
+          "name": "Capsule",
+          "href": "spleen.html#stage=micro&part=sp-s-capsule",
+          "reference": null
+        },
+        {
+          "id": "sp-s-trabeculae",
+          "name": "Trabeculae",
+          "href": "spleen.html#stage=micro&part=sp-s-trabeculae",
+          "reference": null
+        },
+        {
+          "id": "sp-s-red-pulp",
+          "name": "Red pulp",
+          "href": "spleen.html#stage=micro&part=sp-s-red-pulp",
+          "reference": null
+        },
+        {
+          "id": "sp-s-cords",
+          "name": "Splenic cords",
+          "href": "spleen.html#stage=micro&part=sp-s-cords",
+          "reference": null
+        },
+        {
+          "id": "sp-s-sinuses",
+          "name": "Splenic sinuses",
+          "href": "spleen.html#stage=micro&part=sp-s-sinuses",
+          "reference": null
+        },
+        {
+          "id": "sp-s-macrophage",
+          "name": "Red-pulp macrophage",
+          "href": "spleen.html#stage=micro&part=sp-s-macrophage",
+          "reference": null
+        },
+        {
+          "id": "sp-s-white-pulp",
+          "name": "White pulp",
+          "href": "spleen.html#stage=micro&part=sp-s-white-pulp",
+          "reference": null
+        },
+        {
+          "id": "sp-s-pals",
+          "name": "Periarteriolar lymphoid sheath",
+          "href": "spleen.html#stage=micro&part=sp-s-pals",
+          "reference": null
+        },
+        {
+          "id": "sp-s-follicle",
+          "name": "B-cell follicle",
+          "href": "spleen.html#stage=micro&part=sp-s-follicle",
+          "reference": null
+        },
+        {
+          "id": "sp-s-arteriole",
+          "name": "Central arteriole",
+          "href": "spleen.html#stage=micro&part=sp-s-arteriole",
+          "reference": null
+        },
+        {
+          "id": "sp-s-outflow",
+          "name": "Venous outflow",
+          "href": "spleen.html#stage=micro&part=sp-s-outflow",
+          "reference": null
+        }
+      ]
+    },
+    {
       "id": "proteasome",
       "title": "Human 20S proteasome",
       "href": "molecular.html#entry=proteasome",
@@ -7021,6 +7160,30 @@
           "id": "biliary-source",
           "name": "Which geometry is missing from this module?",
           "href": "learn.html#mode=practice&question=biliary-source",
+          "reference": null
+        },
+        {
+          "id": "spleen-fluid",
+          "name": "Which fluid does the spleen primarily filter?",
+          "href": "learn.html#mode=practice&question=spleen-fluid",
+          "reference": null
+        },
+        {
+          "id": "spleen-cords",
+          "name": "What are splenic cords?",
+          "href": "learn.html#mode=practice&question=spleen-cords",
+          "reference": null
+        },
+        {
+          "id": "spleen-pals",
+          "name": "Which cells predominate in PALS?",
+          "href": "learn.html#mode=practice&question=spleen-pals",
+          "reference": null
+        },
+        {
+          "id": "spleen-support",
+          "name": "Which structure extends inward from the splenic capsule?",
+          "href": "learn.html#mode=practice&question=spleen-support",
           "reference": null
         }
       ]

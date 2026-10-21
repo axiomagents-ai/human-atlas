@@ -1,0 +1,40 @@
+{
+  "status": "passed",
+  "version": "0.22.0",
+  "entries": 10,
+  "originalFiles": 2,
+  "verticesCompared": 13579,
+  "normalsCompared": 13579,
+  "orderedTrianglesCompared": 25416,
+  "sourceIndexBoundaryEdges": {
+    "sp-female-1": 168,
+    "sp-female-2": 138,
+    "sp-female-3": 34,
+    "sp-female-4": 124,
+    "sp-female-5": 112,
+    "sp-male-1": 70,
+    "sp-male-2": 194,
+    "sp-male-3": 190,
+    "sp-male-4": 551,
+    "sp-male-5": 143
+  },
+  "sourceIndexNonManifoldEdges": {
+    "sp-female-1": 0,
+    "sp-female-2": 0,
+    "sp-female-3": 0,
+    "sp-female-4": 0,
+    "sp-female-5": 0,
+    "sp-male-1": 0,
+    "sp-male-2": 0,
+    "sp-male-3": 0,
+    "sp-male-4": 0,
+    "sp-male-5": 0
+  },
+  "earlier3DAssetsPreserved": 29,
+  "assets": {
+    "assets/female-spleen.glb": "754e31d30ef2b4769531fb3daf9ebe1a12eae547687101e0b6fe4f2b4c9f1712",
+    "assets/male-spleen.glb": "65172292f262e68db90922e992897829ea6b05a42592bd331cbf080288f0ee2c"
+  },
+  "medicalApproval": false,
+  "browserTested": false
+}

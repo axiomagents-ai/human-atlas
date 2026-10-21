@@ -1,0 +1,156 @@
+{
+  "female": [
+    {
+      "children": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "name": "VH_F_spleen"
+    },
+    {
+      "mesh": 0,
+      "name": "VH_F_gastric_surface_of_spleen",
+      "extras": {
+        "currentUVSet": "DiffuseUV",
+        "anatomical_structure_of": "#VHFSpleenV1.1",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "gastric surface of spleen",
+        "ontologyid": "FMA:15837",
+        "representation_of": "http://purl.org/sig/ont/fma/fma15837",
+        "glb_file_of_single_organs": "VH_F_Spleen&lf;"
+      }
+    },
+    {
+      "mesh": 1,
+      "name": "VH_F_diaphragmatic_surface_of_spleen",
+      "extras": {
+        "currentUVSet": "DiffuseUV",
+        "anatomical_structure_of": "#VHFSpleenV1.1",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "diaphragmatic surface of spleen",
+        "ontologyid": "FMA:15828",
+        "representation_of": "http://purl.org/sig/ont/fma/fma15828",
+        "glb_file_of_single_organs": "VH_F_Spleen&lf;"
+      }
+    },
+    {
+      "mesh": 2,
+      "name": "VH_F_colic_surface_of_spleen",
+      "extras": {
+        "currentUVSet": "DiffuseUV",
+        "anatomical_structure_of": "#VHFSpleenV1.1",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "colic surface of spleen",
+        "ontologyid": "FMA:15838",
+        "representation_of": "http://purl.org/sig/ont/fma/fma15838",
+        "glb_file_of_single_organs": "VH_F_Spleen&lf;"
+      }
+    },
+    {
+      "mesh": 3,
+      "name": "VH_F_hilum_of_spleen",
+      "extras": {
+        "currentUVSet": "DiffuseUV",
+        "anatomical_structure_of": "#VHFSpleenV1.1",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "hilum of spleen",
+        "ontologyid": "UBERON:0001248",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001248",
+        "glb_file_of_single_organs": "VH_F_Spleen&lf;"
+      }
+    },
+    {
+      "mesh": 4,
+      "name": "VH_F_renal_surface_of_spleen",
+      "extras": {
+        "currentUVSet": "DiffuseUV",
+        "anatomical_structure_of": "#VHFSpleenV1.1",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "renal surface of spleen",
+        "ontologyid": "FMA:15839",
+        "representation_of": "http://purl.org/sig/ont/fma/fma15839",
+        "glb_file_of_single_organs": "VH_F_Spleen&lf;"
+      }
+    }
+  ],
+  "male": [
+    {
+      "children": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "name": "VH_M_spleen"
+    },
+    {
+      "mesh": 0,
+      "name": "VH_M_colic_surface_of_spleen",
+      "extras": {
+        "currentUVSet": "DiffuseUV",
+        "anatomical_structure_of": "#VHMSpleen",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "colic surface of spleen",
+        "ontologyid": "FMA:15838",
+        "representation_of": "http://purl.org/sig/ont/fma/fma15838",
+        "glb_file_of_single_organs": "VH_M_Spleen&lf;"
+      }
+    },
+    {
+      "mesh": 1,
+      "name": "VH_M_diaphragmatic_surface_of_spleen",
+      "extras": {
+        "currentUVSet": "DiffuseUV",
+        "anatomical_structure_of": "#VHMSpleen",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "diaphragmatic surface of spleen",
+        "ontologyid": "FMA:15828",
+        "representation_of": "http://purl.org/sig/ont/fma/fma15828",
+        "glb_file_of_single_organs": "VH_M_Spleen&lf;"
+      }
+    },
+    {
+      "mesh": 2,
+      "name": "VH_M_gastric_surface_of_spleen",
+      "extras": {
+        "currentUVSet": "DiffuseUV",
+        "anatomical_structure_of": "#VHMSpleen",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "gastric surface of spleen",
+        "ontologyid": "FMA:15837",
+        "representation_of": "http://purl.org/sig/ont/fma/fma15837",
+        "glb_file_of_single_organs": "VH_M_Spleen&lf;"
+      }
+    },
+    {
+      "mesh": 3,
+      "name": "VH_M_hilum_of_spleen",
+      "extras": {
+        "currentUVSet": "DiffuseUV",
+        "anatomical_structure_of": "#VHMSpleen",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "hilum of spleen",
+        "ontologyid": "UBERON:0001248",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001248",
+        "glb_file_of_single_organs": "VH_M_Spleen&lf;"
+      }
+    },
+    {
+      "mesh": 4,
+      "name": "VH_M_renal_surface_of_spleen",
+      "extras": {
+        "currentUVSet": "DiffuseUV",
+        "anatomical_structure_of": "#VHMSpleen",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "renal surface of spleen",
+        "ontologyid": "FMA:15839",
+        "representation_of": "http://purl.org/sig/ont/fma/fma15839",
+        "glb_file_of_single_organs": "VH_M_Spleen&lf;"
+      }
+    }
+  ]
+}

@@ -1,0 +1,702 @@
+[
+  {
+    "ontologyLabel": "Gastric impression of spleen",
+    "id": "sp-female-1",
+    "name": "Gastric surface of spleen",
+    "reference": "female",
+    "group": "region",
+    "role": "FMA:15837",
+    "summary": "A source-labelled spleen surface patch, retained in this reference frame. It does not identify microscopic pulp, vascular lumens or measured tissue volumes.",
+    "sourceName": "VH_F_gastric_surface_of_spleen",
+    "sourceLabel": "gastric surface of spleen",
+    "sourceConcept": "FMA:15837",
+    "sourceNode": 1,
+    "sourceMesh": 0,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceFile": "VH_F_Spleen.glb",
+    "sourceSHA256": "e9ce0e379f86747c2d12ff56ea71a8389d97b7e1135c4e9ad1f6b4c32cf369d4",
+    "sourceExtras": {
+      "currentUVSet": "DiffuseUV",
+      "anatomical_structure_of": "#VHFSpleenV1.1",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "gastric surface of spleen",
+      "ontologyid": "FMA:15837",
+      "representation_of": "http://purl.org/sig/ont/fma/fma15837",
+      "glb_file_of_single_organs": "VH_F_Spleen&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 1,
+      "TANGENT": 2,
+      "NORMAL": 3,
+      "TEXCOORD_0": 4
+    },
+    "identityUncertain": false,
+    "labelNote": "Organ metadata titles identify v1.2; female source anatomical_structure_of retains #VHFSpleenV1.1, male #VHMSpleen. The five supplied surface patches remain separate from microscopic teaching concepts. Surface names describe anatomical relations, not internal pulp compartments or vascular lumens. Source uses surface wording; the corresponding FMA preferred label uses impression. Both identities remain explicit, without relabelling source geometry.",
+    "sources": [
+      "hra-spleen-female"
+    ],
+    "synonyms": [
+      "Gastric impression of spleen",
+      "gastric surface of spleen",
+      "gastric surface of spleen",
+      "female"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.22.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 974,
+    "triangles": 1778,
+    "positionSHA256": "f801c7bcaf37cda890736c65962eb34448bab1a16794b7e1400eb677d91ccbc0",
+    "normalSHA256": "6291fe4f3bfbd9b0a85d9c87a44d71f012ed23d28e59613c7caa9fb584145d45",
+    "indexSHA256": "48466e28ae022f6d2f347d5aa395406eacb4fe23058fcb84f3295c4dd1ed9ae0",
+    "bounds": [
+      [
+        0.04167570546269417,
+        0.30538928508758545,
+        -0.1290028989315033
+      ],
+      [
+        0.1241079717874527,
+        0.38616982102394104,
+        -0.08230707049369812
+      ]
+    ]
+  },
+  {
+    "ontologyLabel": "Diaphragmatic surface of spleen",
+    "id": "sp-female-2",
+    "name": "Diaphragmatic surface of spleen",
+    "reference": "female",
+    "group": "region",
+    "role": "FMA:15828",
+    "summary": "A source-labelled spleen surface patch, retained in this reference frame. It does not identify microscopic pulp, vascular lumens or measured tissue volumes.",
+    "sourceName": "VH_F_diaphragmatic_surface_of_spleen",
+    "sourceLabel": "diaphragmatic surface of spleen",
+    "sourceConcept": "FMA:15828",
+    "sourceNode": 2,
+    "sourceMesh": 1,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceFile": "VH_F_Spleen.glb",
+    "sourceSHA256": "e9ce0e379f86747c2d12ff56ea71a8389d97b7e1135c4e9ad1f6b4c32cf369d4",
+    "sourceExtras": {
+      "currentUVSet": "DiffuseUV",
+      "anatomical_structure_of": "#VHFSpleenV1.1",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "diaphragmatic surface of spleen",
+      "ontologyid": "FMA:15828",
+      "representation_of": "http://purl.org/sig/ont/fma/fma15828",
+      "glb_file_of_single_organs": "VH_F_Spleen&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 6,
+      "TANGENT": 7,
+      "NORMAL": 8,
+      "TEXCOORD_0": 9
+    },
+    "identityUncertain": false,
+    "labelNote": "Organ metadata titles identify v1.2; female source anatomical_structure_of retains #VHFSpleenV1.1, male #VHMSpleen. The five supplied surface patches remain separate from microscopic teaching concepts. Surface names describe anatomical relations, not internal pulp compartments or vascular lumens.",
+    "sources": [
+      "hra-spleen-female"
+    ],
+    "synonyms": [
+      "Diaphragmatic surface of spleen",
+      "diaphragmatic surface of spleen",
+      "diaphragmatic surface of spleen",
+      "female"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.22.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 2239,
+    "triangles": 4338,
+    "positionSHA256": "444735452faac03e3bbb7cd9fcd1543c028c4241e32be2b9150eff1c07c3c2d4",
+    "normalSHA256": "c35f2a009a03ea5727943ee73330b500e74ebd044b78022d2438b1e8006e431f",
+    "indexSHA256": "a65371ae78f11a91ffba3adb1e5fb77dfd5f21238b6604ef4db99ebe5a149e1d",
+    "bounds": [
+      [
+        0.036774251610040665,
+        0.2855469882488251,
+        -0.15319287776947021
+      ],
+      [
+        0.12633490562438965,
+        0.38786211609840393,
+        -0.0831056758761406
+      ]
+    ]
+  },
+  {
+    "ontologyLabel": "Colic impression of spleen",
+    "id": "sp-female-3",
+    "name": "Colic surface of spleen",
+    "reference": "female",
+    "group": "region",
+    "role": "FMA:15838",
+    "summary": "A source-labelled spleen surface patch, retained in this reference frame. It does not identify microscopic pulp, vascular lumens or measured tissue volumes.",
+    "sourceName": "VH_F_colic_surface_of_spleen",
+    "sourceLabel": "colic surface of spleen",
+    "sourceConcept": "FMA:15838",
+    "sourceNode": 3,
+    "sourceMesh": 2,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceFile": "VH_F_Spleen.glb",
+    "sourceSHA256": "e9ce0e379f86747c2d12ff56ea71a8389d97b7e1135c4e9ad1f6b4c32cf369d4",
+    "sourceExtras": {
+      "currentUVSet": "DiffuseUV",
+      "anatomical_structure_of": "#VHFSpleenV1.1",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "colic surface of spleen",
+      "ontologyid": "FMA:15838",
+      "representation_of": "http://purl.org/sig/ont/fma/fma15838",
+      "glb_file_of_single_organs": "VH_F_Spleen&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 11,
+      "TANGENT": 12,
+      "NORMAL": 13,
+      "TEXCOORD_0": 14
+    },
+    "identityUncertain": false,
+    "labelNote": "Organ metadata titles identify v1.2; female source anatomical_structure_of retains #VHFSpleenV1.1, male #VHMSpleen. The five supplied surface patches remain separate from microscopic teaching concepts. Surface names describe anatomical relations, not internal pulp compartments or vascular lumens. Source uses surface wording; the corresponding FMA preferred label uses impression. Both identities remain explicit, without relabelling source geometry.",
+    "sources": [
+      "hra-spleen-female"
+    ],
+    "synonyms": [
+      "Colic impression of spleen",
+      "colic surface of spleen",
+      "colic surface of spleen",
+      "female"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.22.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 83,
+    "triangles": 130,
+    "positionSHA256": "b466dc1a2ead6c6a3fa8f6105e36e670eef2807aaad0f417e88709385cfa4c4c",
+    "normalSHA256": "8f010e0b3389235ef7a6c3dca8a0b37b4aaeb1afe64cd2b36e0128d3fb8857e3",
+    "indexSHA256": "069bd33e2779100dd33e8f32be4aa5ebee6494318ed6fb7679d731762e08c3ea",
+    "bounds": [
+      [
+        0.1066533625125885,
+        0.2908746600151062,
+        -0.09163873642683029
+      ],
+      [
+        0.12320635467767715,
+        0.3087558150291443,
+        -0.08225168287754059
+      ]
+    ]
+  },
+  {
+    "ontologyLabel": "hilum of spleen",
+    "id": "sp-female-4",
+    "name": "Hilum of spleen",
+    "reference": "female",
+    "group": "region",
+    "role": "UBERON:0001248",
+    "summary": "A source-labelled spleen surface patch, retained in this reference frame. It does not identify microscopic pulp, vascular lumens or measured tissue volumes.",
+    "sourceName": "VH_F_hilum_of_spleen",
+    "sourceLabel": "hilum of spleen",
+    "sourceConcept": "UBERON:0001248",
+    "sourceNode": 4,
+    "sourceMesh": 3,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceFile": "VH_F_Spleen.glb",
+    "sourceSHA256": "e9ce0e379f86747c2d12ff56ea71a8389d97b7e1135c4e9ad1f6b4c32cf369d4",
+    "sourceExtras": {
+      "currentUVSet": "DiffuseUV",
+      "anatomical_structure_of": "#VHFSpleenV1.1",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "hilum of spleen",
+      "ontologyid": "UBERON:0001248",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001248",
+      "glb_file_of_single_organs": "VH_F_Spleen&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 16,
+      "TANGENT": 17,
+      "NORMAL": 18,
+      "TEXCOORD_0": 19
+    },
+    "identityUncertain": false,
+    "labelNote": "Organ metadata titles identify v1.2; female source anatomical_structure_of retains #VHFSpleenV1.1, male #VHMSpleen. The five supplied surface patches remain separate from microscopic teaching concepts. Surface names describe anatomical relations, not internal pulp compartments or vascular lumens.",
+    "sources": [
+      "hra-spleen-female"
+    ],
+    "synonyms": [
+      "hilum of spleen",
+      "hilum of spleen",
+      "hilum of spleen",
+      "female"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.22.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 816,
+    "triangles": 1506,
+    "positionSHA256": "a5cecf054c68c9a5ceee25640fc6d7fe6f98e0b0e3a9ab11b203d876e6696daa",
+    "normalSHA256": "1076d218228a4fa70fec8c16804d5da5ea08dc1d76e5d83d98bae92f46169ac4",
+    "indexSHA256": "ab5fa6a2c52736dfbb64f8efabf5d2405a3bef5a55363089bc08809b9975ba00",
+    "bounds": [
+      [
+        0.05695468932390213,
+        0.2966853976249695,
+        -0.12513013184070587
+      ],
+      [
+        0.10940999537706375,
+        0.3591134250164032,
+        -0.087284155189991
+      ]
+    ]
+  },
+  {
+    "ontologyLabel": "Renal impression of spleen",
+    "id": "sp-female-5",
+    "name": "Renal surface of spleen",
+    "reference": "female",
+    "group": "region",
+    "role": "FMA:15839",
+    "summary": "A source-labelled spleen surface patch, retained in this reference frame. It does not identify microscopic pulp, vascular lumens or measured tissue volumes.",
+    "sourceName": "VH_F_renal_surface_of_spleen",
+    "sourceLabel": "renal surface of spleen",
+    "sourceConcept": "FMA:15839",
+    "sourceNode": 5,
+    "sourceMesh": 4,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceFile": "VH_F_Spleen.glb",
+    "sourceSHA256": "e9ce0e379f86747c2d12ff56ea71a8389d97b7e1135c4e9ad1f6b4c32cf369d4",
+    "sourceExtras": {
+      "currentUVSet": "DiffuseUV",
+      "anatomical_structure_of": "#VHFSpleenV1.1",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "renal surface of spleen",
+      "ontologyid": "FMA:15839",
+      "representation_of": "http://purl.org/sig/ont/fma/fma15839",
+      "glb_file_of_single_organs": "VH_F_Spleen&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 21,
+      "TANGENT": 22,
+      "NORMAL": 23,
+      "TEXCOORD_0": 24
+    },
+    "identityUncertain": false,
+    "labelNote": "Organ metadata titles identify v1.2; female source anatomical_structure_of retains #VHFSpleenV1.1, male #VHMSpleen. The five supplied surface patches remain separate from microscopic teaching concepts. Surface names describe anatomical relations, not internal pulp compartments or vascular lumens. Source uses surface wording; the corresponding FMA preferred label uses impression. Both identities remain explicit, without relabelling source geometry.",
+    "sources": [
+      "hra-spleen-female"
+    ],
+    "synonyms": [
+      "Renal impression of spleen",
+      "renal surface of spleen",
+      "renal surface of spleen",
+      "female"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.22.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 453,
+    "triangles": 792,
+    "positionSHA256": "4efbddc0508cec393a55e8b44b5dbeb44e2d233e9b245124f8b68c846f6c0f3f",
+    "normalSHA256": "0671ae7a73084ae00c62dd4928da5b4ae8ef0c003491354b41aee648d984b4e7",
+    "indexSHA256": "8fe8c507f9a5e92ca20a55c6091f2dd771cf954d9b6859864a82bf794d6d51cc",
+    "bounds": [
+      [
+        0.04078330472111702,
+        0.28727778792381287,
+        -0.13478215038776398
+      ],
+      [
+        0.1115637868642807,
+        0.34087035059928894,
+        -0.08997498452663422
+      ]
+    ]
+  },
+  {
+    "ontologyLabel": "Colic impression of spleen",
+    "id": "sp-male-1",
+    "name": "Colic surface of spleen",
+    "reference": "male",
+    "group": "region",
+    "role": "FMA:15838",
+    "summary": "A source-labelled spleen surface patch, retained in this reference frame. It does not identify microscopic pulp, vascular lumens or measured tissue volumes.",
+    "sourceName": "VH_M_colic_surface_of_spleen",
+    "sourceLabel": "colic surface of spleen",
+    "sourceConcept": "FMA:15838",
+    "sourceNode": 1,
+    "sourceMesh": 0,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceFile": "VH_M_Spleen.glb",
+    "sourceSHA256": "572ca93068f6e7506d5653ca16292ec3048ad52957d34f389cb67c8961a7c8fb",
+    "sourceExtras": {
+      "currentUVSet": "DiffuseUV",
+      "anatomical_structure_of": "#VHMSpleen",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "colic surface of spleen",
+      "ontologyid": "FMA:15838",
+      "representation_of": "http://purl.org/sig/ont/fma/fma15838",
+      "glb_file_of_single_organs": "VH_M_Spleen&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 1,
+      "TANGENT": 2,
+      "NORMAL": 3,
+      "TEXCOORD_0": 4
+    },
+    "identityUncertain": false,
+    "labelNote": "Organ metadata titles identify v1.2; female source anatomical_structure_of retains #VHFSpleenV1.1, male #VHMSpleen. The five supplied surface patches remain separate from microscopic teaching concepts. Surface names describe anatomical relations, not internal pulp compartments or vascular lumens. Source uses surface wording; the corresponding FMA preferred label uses impression. Both identities remain explicit, without relabelling source geometry.",
+    "sources": [
+      "hra-spleen-male"
+    ],
+    "synonyms": [
+      "Colic impression of spleen",
+      "colic surface of spleen",
+      "colic surface of spleen",
+      "male"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.22.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 556,
+    "triangles": 1040,
+    "positionSHA256": "51572430109e60dbacc9b37d969cf8541b7f36ff4acd16d71ad268e17aad62b5",
+    "normalSHA256": "f6d54f36817cdd30393a6d788dd7e2ce2e4c1fc8793bf42fcf7352820bcd771b",
+    "indexSHA256": "10f5ca68b1d0c0adcca15b8608546014ab1532ec706bd8ff8d463b3a033586a5",
+    "bounds": [
+      [
+        0.1108250617980957,
+        0.31111377477645874,
+        -0.018590273335576057
+      ],
+      [
+        0.1323574036359787,
+        0.3628530502319336,
+        0.00779232382774353
+      ]
+    ]
+  },
+  {
+    "ontologyLabel": "Diaphragmatic surface of spleen",
+    "id": "sp-male-2",
+    "name": "Diaphragmatic surface of spleen",
+    "reference": "male",
+    "group": "region",
+    "role": "FMA:15828",
+    "summary": "A source-labelled spleen surface patch, retained in this reference frame. It does not identify microscopic pulp, vascular lumens or measured tissue volumes.",
+    "sourceName": "VH_M_diaphragmatic_surface_of_spleen",
+    "sourceLabel": "diaphragmatic surface of spleen",
+    "sourceConcept": "FMA:15828",
+    "sourceNode": 2,
+    "sourceMesh": 1,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceFile": "VH_M_Spleen.glb",
+    "sourceSHA256": "572ca93068f6e7506d5653ca16292ec3048ad52957d34f389cb67c8961a7c8fb",
+    "sourceExtras": {
+      "currentUVSet": "DiffuseUV",
+      "anatomical_structure_of": "#VHMSpleen",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "diaphragmatic surface of spleen",
+      "ontologyid": "FMA:15828",
+      "representation_of": "http://purl.org/sig/ont/fma/fma15828",
+      "glb_file_of_single_organs": "VH_M_Spleen&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 6,
+      "TANGENT": 7,
+      "NORMAL": 8,
+      "TEXCOORD_0": 9
+    },
+    "identityUncertain": false,
+    "labelNote": "Organ metadata titles identify v1.2; female source anatomical_structure_of retains #VHFSpleenV1.1, male #VHMSpleen. The five supplied surface patches remain separate from microscopic teaching concepts. Surface names describe anatomical relations, not internal pulp compartments or vascular lumens.",
+    "sources": [
+      "hra-spleen-male"
+    ],
+    "synonyms": [
+      "Diaphragmatic surface of spleen",
+      "diaphragmatic surface of spleen",
+      "diaphragmatic surface of spleen",
+      "male"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.22.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 3258,
+    "triangles": 6320,
+    "positionSHA256": "ce6287c1134f9c2e257dbd6f08059b3eed500846df5f810b1d1ebf1f65ca84bc",
+    "normalSHA256": "d1fa554c7d910ec58030f22511f85ae5374ed300a6eee2b0e57558eda9c28353",
+    "indexSHA256": "af362d4bd5636f402687b9fa2a7d7ebf52973b609fce2889cace92cd2667b9ed",
+    "bounds": [
+      [
+        0.025887958705425262,
+        0.3107449412345886,
+        -0.08084036409854889
+      ],
+      [
+        0.13629551231861115,
+        0.4293825030326843,
+        0.006847194395959377
+      ]
+    ]
+  },
+  {
+    "ontologyLabel": "Gastric impression of spleen",
+    "id": "sp-male-3",
+    "name": "Gastric surface of spleen",
+    "reference": "male",
+    "group": "region",
+    "role": "FMA:15837",
+    "summary": "A source-labelled spleen surface patch, retained in this reference frame. It does not identify microscopic pulp, vascular lumens or measured tissue volumes.",
+    "sourceName": "VH_M_gastric_surface_of_spleen",
+    "sourceLabel": "gastric surface of spleen",
+    "sourceConcept": "FMA:15837",
+    "sourceNode": 3,
+    "sourceMesh": 2,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceFile": "VH_M_Spleen.glb",
+    "sourceSHA256": "572ca93068f6e7506d5653ca16292ec3048ad52957d34f389cb67c8961a7c8fb",
+    "sourceExtras": {
+      "currentUVSet": "DiffuseUV",
+      "anatomical_structure_of": "#VHMSpleen",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "gastric surface of spleen",
+      "ontologyid": "FMA:15837",
+      "representation_of": "http://purl.org/sig/ont/fma/fma15837",
+      "glb_file_of_single_organs": "VH_M_Spleen&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 11,
+      "TANGENT": 12,
+      "NORMAL": 13,
+      "TEXCOORD_0": 14
+    },
+    "identityUncertain": false,
+    "labelNote": "Organ metadata titles identify v1.2; female source anatomical_structure_of retains #VHFSpleenV1.1, male #VHMSpleen. The five supplied surface patches remain separate from microscopic teaching concepts. Surface names describe anatomical relations, not internal pulp compartments or vascular lumens. Source uses surface wording; the corresponding FMA preferred label uses impression. Both identities remain explicit, without relabelling source geometry.",
+    "sources": [
+      "hra-spleen-male"
+    ],
+    "synonyms": [
+      "Gastric impression of spleen",
+      "gastric surface of spleen",
+      "gastric surface of spleen",
+      "male"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.22.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 1288,
+    "triangles": 2384,
+    "positionSHA256": "5bd7ad2ed1b2703e09ab9c26ac5de787de8966ae41c2efcd5cfa671f51c11c0c",
+    "normalSHA256": "f9e90fd4b5b375cfb2a26b50ddc38c48f8544133a94cc600dd65d247b54dcf7e",
+    "indexSHA256": "fa9cfd1aaf528efebf9ce2945f7955f80bbfad394cda3c3df468847011b2bb4f",
+    "bounds": [
+      [
+        0.02790721319615841,
+        0.3556784689426422,
+        -0.057414498180150986
+      ],
+      [
+        0.12931935489177704,
+        0.4291422665119171,
+        0.0052633630111813545
+      ]
+    ]
+  },
+  {
+    "ontologyLabel": "hilum of spleen",
+    "id": "sp-male-4",
+    "name": "Hilum of spleen",
+    "reference": "male",
+    "group": "region",
+    "role": "UBERON:0001248",
+    "summary": "A source-labelled spleen surface patch, retained in this reference frame. It does not identify microscopic pulp, vascular lumens or measured tissue volumes.",
+    "sourceName": "VH_M_hilum_of_spleen",
+    "sourceLabel": "hilum of spleen",
+    "sourceConcept": "UBERON:0001248",
+    "sourceNode": 4,
+    "sourceMesh": 3,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceFile": "VH_M_Spleen.glb",
+    "sourceSHA256": "572ca93068f6e7506d5653ca16292ec3048ad52957d34f389cb67c8961a7c8fb",
+    "sourceExtras": {
+      "currentUVSet": "DiffuseUV",
+      "anatomical_structure_of": "#VHMSpleen",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "hilum of spleen",
+      "ontologyid": "UBERON:0001248",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001248",
+      "glb_file_of_single_organs": "VH_M_Spleen&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 16,
+      "TANGENT": 17,
+      "NORMAL": 18,
+      "TEXCOORD_0": 19
+    },
+    "identityUncertain": false,
+    "labelNote": "Organ metadata titles identify v1.2; female source anatomical_structure_of retains #VHFSpleenV1.1, male #VHMSpleen. The five supplied surface patches remain separate from microscopic teaching concepts. Surface names describe anatomical relations, not internal pulp compartments or vascular lumens.",
+    "sources": [
+      "hra-spleen-male"
+    ],
+    "synonyms": [
+      "hilum of spleen",
+      "hilum of spleen",
+      "hilum of spleen",
+      "male"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.22.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 2945,
+    "triangles": 5339,
+    "positionSHA256": "c2051a0fbe6e88701af480a0c1d02f5024464a519191adcced4826207c6ee473",
+    "normalSHA256": "284a6046862931672fab0032c7fbf6b4e6e74f75b59e9207a66e9923e56494f4",
+    "indexSHA256": "3ff4d9c9f8d04c361a231527f9bf7f38f5b78e717bc53e0e26b9d88146aa4133",
+    "bounds": [
+      [
+        0.02964506857097149,
+        0.328429251909256,
+        -0.05939601734280586
+      ],
+      [
+        0.12537650763988495,
+        0.3906004726886749,
+        -0.0056234789080917835
+      ]
+    ]
+  },
+  {
+    "ontologyLabel": "Renal impression of spleen",
+    "id": "sp-male-5",
+    "name": "Renal surface of spleen",
+    "reference": "male",
+    "group": "region",
+    "role": "FMA:15839",
+    "summary": "A source-labelled spleen surface patch, retained in this reference frame. It does not identify microscopic pulp, vascular lumens or measured tissue volumes.",
+    "sourceName": "VH_M_renal_surface_of_spleen",
+    "sourceLabel": "renal surface of spleen",
+    "sourceConcept": "FMA:15839",
+    "sourceNode": 5,
+    "sourceMesh": 4,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceFile": "VH_M_Spleen.glb",
+    "sourceSHA256": "572ca93068f6e7506d5653ca16292ec3048ad52957d34f389cb67c8961a7c8fb",
+    "sourceExtras": {
+      "currentUVSet": "DiffuseUV",
+      "anatomical_structure_of": "#VHMSpleen",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "renal surface of spleen",
+      "ontologyid": "FMA:15839",
+      "representation_of": "http://purl.org/sig/ont/fma/fma15839",
+      "glb_file_of_single_organs": "VH_M_Spleen&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 21,
+      "TANGENT": 22,
+      "NORMAL": 23,
+      "TEXCOORD_0": 24
+    },
+    "identityUncertain": false,
+    "labelNote": "Organ metadata titles identify v1.2; female source anatomical_structure_of retains #VHFSpleenV1.1, male #VHMSpleen. The five supplied surface patches remain separate from microscopic teaching concepts. Surface names describe anatomical relations, not internal pulp compartments or vascular lumens. Source uses surface wording; the corresponding FMA preferred label uses impression. Both identities remain explicit, without relabelling source geometry.",
+    "sources": [
+      "hra-spleen-male"
+    ],
+    "synonyms": [
+      "Renal impression of spleen",
+      "renal surface of spleen",
+      "renal surface of spleen",
+      "male"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.22.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 967,
+    "triangles": 1789,
+    "positionSHA256": "46dc4f01f9590318e4ae3aa474a22802315fa1f9c4880500f689fa601020f253",
+    "normalSHA256": "27184363eac03bdf2cdd174ed921cbc9c48de07452b48273e9c6337b893ce7cd",
+    "indexSHA256": "b3eba248fe76a8ab2c8fac4a560a483ed8ab5c675748344e3bc688f0625f7c85",
+    "bounds": [
+      [
+        0.03418489545583725,
+        0.3107449412345886,
+        -0.07624258100986481
+      ],
+      [
+        0.11962037533521652,
+        0.3783024251461029,
+        -0.015173039399087429
+      ]
+    ]
+  }
+]

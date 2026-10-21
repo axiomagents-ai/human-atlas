@@ -1,0 +1,161 @@
+{
+  "_embedded" : {
+    "terms" : [ {
+      "iri" : "http://purl.obolibrary.org/obo/UBERON_0001248",
+      "lang" : "en",
+      "description" : [ "The splenic hilum is a location on the surface of the spleen. It is the point of attachment for the gastrosplenic ligament, and the point of insertion for the splenic artery and splenic vein. [WP,unvetted]." ],
+      "synonyms" : [ "spleen hilum", "splenic hilum", "hilum lienale", "hilum splenicum", "hilum splenicum", "hilum" ],
+      "annotation" : {
+        "database_cross_reference" : [ "EMAPA:19303", "FMA:15841", "MA:0002670", "NCIT:C33601", "SCTID:245377005", "Wikipedia:Splenic_hilum", "UMLS:C0229685" ],
+        "depiction" : [ "http://upload.wikimedia.org/wikipedia/commons/a/a2/Gray1188.png", "https://cdn.humanatlas.io/digital-objects/ref-organ/spleen-female/v1.3/assets/3d-vh-f-spleen.glb", "https://cdn.humanatlas.io/digital-objects/ref-organ/spleen-male/v1.3/assets/3d-vh-m-spleen.glb" ],
+        "id" : [ "UBERON:0001248" ]
+      },
+      "label" : "hilum of spleen",
+      "ontology_name" : "uberon",
+      "ontology_prefix" : "UBERON",
+      "ontology_iri" : "http://purl.obolibrary.org/obo/uberon.owl",
+      "is_obsolete" : false,
+      "term_replaced_by" : null,
+      "is_defining_ontology" : true,
+      "has_children" : false,
+      "is_root" : false,
+      "short_form" : "UBERON_0001248",
+      "obo_id" : "UBERON:0001248",
+      "in_subset" : [ "human_reference_atlas", "human_subset", "mouse_subset", "uberon_slim" ],
+      "obo_definition_citation" : [ {
+        "definition" : "The splenic hilum is a location on the surface of the spleen. It is the point of attachment for the gastrosplenic ligament, and the point of insertion for the splenic artery and splenic vein. [WP,unvetted].",
+        "oboXrefs" : [ {
+          "database" : "Wikipedia",
+          "id" : "Splenic_hilum",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Splenic_hilum"
+        } ]
+      } ],
+      "obo_xref" : [ {
+        "database" : "EMAPA",
+        "id" : "19303",
+        "description" : null,
+        "url" : "http://www.informatics.jax.org/vocab/gxd/anatomy/EMAPA:19303"
+      }, {
+        "database" : "FMA",
+        "id" : "15841",
+        "description" : null,
+        "url" : "http://purl.org/sig/ont/fma/15841"
+      }, {
+        "database" : "MA",
+        "id" : "0002670",
+        "description" : null,
+        "url" : "http://www.informatics.jax.org/searches/AMA.cgi?id=MA:0002670"
+      }, {
+        "database" : "NCIT",
+        "id" : "C33601",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/NCIT_C33601"
+      }, {
+        "database" : "SCTID",
+        "id" : "245377005",
+        "description" : null,
+        "url" : "http://purl.bioontology.org/ontology/SNOMEDCT/245377005"
+      }, {
+        "database" : "Wikipedia",
+        "id" : "Splenic_hilum",
+        "description" : null,
+        "url" : "http://en.wikipedia.org/wiki/Splenic_hilum"
+      }, {
+        "database" : "UMLS",
+        "id" : "C0229685",
+        "description" : "ncithesaurus:Splenic_Hilum",
+        "url" : "https://uts.nlm.nih.gov/uts/umls/concept/C0229685"
+      } ],
+      "obo_synonym" : [ {
+        "name" : "hilum lienale",
+        "scope" : "hasExactSynonym",
+        "type" : "latin term",
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "15841",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/15841"
+        }, {
+          "database" : "FMA",
+          "id" : "TA",
+          "description" : null,
+          "url" : null
+        } ]
+      }, {
+        "name" : "hilum splenicum",
+        "scope" : "hasExactSynonym",
+        "type" : "latin term",
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "15841",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/15841"
+        }, {
+          "database" : "FMA",
+          "id" : "TA",
+          "description" : null,
+          "url" : null
+        } ]
+      }, {
+        "name" : "hilum splenicum",
+        "scope" : "hasRelatedSynonym",
+        "type" : "latin term",
+        "xrefs" : [ {
+          "database" : "Wikipedia",
+          "id" : "Splenic_hilum",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Splenic_hilum"
+        } ]
+      }, {
+        "name" : "hilum",
+        "scope" : "hasBroadSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "EMAPA",
+          "id" : "19303",
+          "description" : null,
+          "url" : "http://www.informatics.jax.org/vocab/gxd/anatomy/EMAPA:19303"
+        } ]
+      } ],
+      "is_preferred_root" : false,
+      "_links" : {
+        "self" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001248?lang=en"
+        },
+        "parents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001248/parents"
+        },
+        "ancestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001248/ancestors"
+        },
+        "hierarchicalParents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001248/hierarchicalParents"
+        },
+        "hierarchicalAncestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001248/hierarchicalAncestors"
+        },
+        "jstree" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001248/jstree"
+        },
+        "graph" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001248/graph"
+        },
+        "part_of" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001248/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FBFO_0000050"
+        }
+      }
+    } ]
+  },
+  "_links" : {
+    "self" : {
+      "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0001248"
+    }
+  },
+  "page" : {
+    "size" : 1,
+    "totalElements" : 1,
+    "totalPages" : 1,
+    "number" : 0
+  }
+}
