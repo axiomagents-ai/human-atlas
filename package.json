@@ -1,6 +1,6 @@
 {
   "name": "human-atlas",
-  "version": "0.24.0",
+  "version": "0.25.0",
   "private": true,
   "type": "module",
   "description": "Private, source-linked anatomy research prototype",
@@ -26,6 +26,7 @@
     "check:biliary": "python scripts/check-biliary-source.py && node scripts/check-biliary.mjs",
     "check:spleen": "python scripts/check-spleen-source.py && node scripts/check-spleen.mjs",
     "check:lymph": "python scripts/check-lymph-source.py && node scripts/check-lymph.mjs",
-    "check:thymus": "python scripts/check-thymus-source.py && node scripts/check-thymus.mjs"
+    "check:thymus": "python scripts/check-thymus-source.py && node scripts/check-thymus.mjs",
+    "check:thyroid": "python scripts/check-thyroid-source.py && node scripts/check-thyroid.mjs"
   }
 }

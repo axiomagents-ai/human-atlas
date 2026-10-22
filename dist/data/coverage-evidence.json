@@ -186,7 +186,7 @@
       "result": "Primary provider identifies separately versioned reference objects. The current portal release is not imported or equated with the pinned v1.3 scene."
     }
   ],
-  "inputSnapshotRelease": "0.24.0",
+  "inputSnapshotRelease": "0.25.0",
   "inputSnapshotsAsOf": "2026-10-22",
   "inputSnapshots": [
     {
@@ -215,7 +215,7 @@
     },
     {
       "file": "data/sources.json",
-      "sha256": "6728b2c726ab8165123c3fdd8a17e1c223e982e47bdcd00ed04d56f66b7a4019"
+      "sha256": "43fb54765e9c448f19f80dc1c0bc50f066a8ec5dea5a71c2e0d386aa930c9bcf"
     }
   ],
   "limitations": [

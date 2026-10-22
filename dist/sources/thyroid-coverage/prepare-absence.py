@@ -1,0 +1,15 @@
+from pathlib import Path
+import json,hashlib,shutil,re,zipfile
+P=Path(__file__).parent;D=Path('/workspace/sites/human-atlas/dist/sources/bp3d-detail');H=lambda b:hashlib.sha256(b).hexdigest();pin='b036a91aaf7234f462b1249d4a5f4fb0e982f412';inputs=[]
+for name in ['hra-tree.json','current-head.json','bp3d-header-matches.json','ontology-check.json']:
+ b=(P/name).read_bytes();inputs.append({'file':name,'sha256':H(b),'bytes':len(b)})
+for name in ['isa_element_parts.txt','isa_parts_list_e.txt','partof_element_parts.txt','partof_parts_list_e.txt']:
+ b=(D/name).read_bytes();(P/name).write_bytes(b);inputs.append({'file':name,'sha256':H(b),'bytes':len(b),'url':'https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/'+name})
+a=Path('/workspace/scratch/stomach-audit/isa_BP3D_4.0_obj_99.zip');b=a.read_bytes();assert H(b)=='40665852c49f218326590e204db91064a1ecfc3c6f8cbd7bbbcaac62c7cd409e';z=zipfile.ZipFile(a);members=[n for n in z.namelist() if n.endswith('.obj')];matches=json.loads((P/'bp3d-header-matches.json').read_text());matchmeta=[]
+for x in matches:
+ raw=z.read(x['file']);matchmeta.append({'file':x['file'],'sha256':H(raw),'bytes':len(raw),'header':x['header']})
+(P/'bp3d-header-matches.json').write_text(json.dumps(matchmeta,indent=2)+'\n')
+for i in inputs:
+ if i['file']=='bp3d-header-matches.json':b=(P/i['file']).read_bytes();i.update(sha256=H(b),bytes=len(b))
+obj={'date':'2026-10-22','upstreamCommit':pin,'currentHead':json.loads((P/'current-head.json').read_text())['sha'],'hraTree':{'file':'hra-tree.json','sha256':H((P/'hra-tree.json').read_bytes()),'paths':len(json.loads((P/'hra-tree.json').read_text())['tree']),'truncated':False,'thyroidOrParathyroidPaths':[]},'bodyParts3D':{'version':'4.0','archive':'isa_BP3D_4.0_obj_99.zip','archiveSHA256':H(a.read_bytes()),'archiveURL':'https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_BP3D_4.0_obj_99.zip','objHeadersInspected':len(members),'relatedHeaderMatches':len(matches),'relatedHeaderFile':'bp3d-header-matches.json','thyroidGlandOrSubregionMatches':0,'metadataTables':[i['file'] for i in inputs if i['file'].endswith('.txt')]},'referenceCoverage':{'female':0,'male':0},'sourceMeshesImported':0,'substitutionPolicy':'No cartilage, artery, cricothyroid ligament or muscle substituted for thyroid gland. No invented lobe/isthmus/parathyroid geometry or sex counterpart.','searches':['thyroid / parathyroid in all HRA tree paths','thyroid / parathyroid labels in four BP3D metadata tables','FMA9603 and UBERON:0002046 thyroid gland terms in metadata','English original OBJ header scan across every IS-A99 archive OBJ'],'scopeLimit':'Bounded absence in checked HRA GitHub release tree and pinned BodyParts3D4.0 IS-A99 archive/tables, not a claim that no thyroid model exists elsewhere or in every newer HRA distribution.','inputs':inputs,'ontologyFile':'ontology-check.json'}
+(P/'availability.json').write_text(json.dumps(obj,indent=2)+'\n');(P/'inputs.json').write_text(json.dumps(inputs,indent=2)+'\n');print(json.dumps({'paths':obj['hraTree']['paths'],'objHeaders':len(members),'relatedMatches':len(matches),'glandMatches':0}))

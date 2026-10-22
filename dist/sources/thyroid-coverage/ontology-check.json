@@ -1,0 +1,28 @@
+[
+  {
+    "curie": "FMA:9603",
+    "canonicalLookupIRI": "http://purl.org/sig/ont/fma/fma9603",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma9603",
+    "sha256": "2c219e9101a8daedc930b090036188944eb82fd7e19ed7f6145362e206187ddd",
+    "terms": [
+      {
+        "label": "Thyroid gland",
+        "iri": "http://purl.org/sig/ont/fma/fma9603",
+        "isObsolete": false
+      }
+    ]
+  },
+  {
+    "curie": "UBERON:0002046",
+    "canonicalLookupIRI": "http://purl.obolibrary.org/obo/UBERON_0002046",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0002046",
+    "sha256": "04c06bc04a1043e469c7c44290adfcb98289cae4b4bfc5f27c8ec7079a7ab477",
+    "terms": [
+      {
+        "label": "thyroid gland",
+        "iri": "http://purl.obolibrary.org/obo/UBERON_0002046",
+        "isObsolete": false
+      }
+    ]
+  }
+]

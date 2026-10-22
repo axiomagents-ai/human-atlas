@@ -6,6 +6,7 @@ import {biliaryParts} from '../dist/biliary-content.js';
 import {splenicParts} from '../dist/spleen-content.js';
 import {lymphaticParts} from '../dist/lymph-content.js';
 import {thymicParts} from '../dist/thymus-content.js';
+import {thyroidParts} from '../dist/thyroid-content.js';
 const read=n=>JSON.parse(fs.readFileSync('dist/data/'+n+'.json','utf8')),modules=[];
 const add=(id,title,href,items,link)=>modules.push({id,title,href,targets:items.map(r=>({id:r.id,name:r.name||r.prompt,href:link(r),reference:r.reference||null}))});
 add('body','Whole-body references','index.html',read('structures'),r=>'index.html#body=male&layer='+r.layer+'&scene=body&structure='+r.id);
@@ -28,6 +29,7 @@ add('biliary','Gallbladder, ducts & concentration','biliary.html',[...read('bili
 add('spleen','Spleen, blood & immune tissue','spleen.html',[...read('spleen'),...splenicParts],r=>r.representation==='original schematic'?'spleen.html#stage=micro&part='+r.id:'spleen.html#stage=anatomy&reference='+r.reference+'&structure='+r.id);
 add('lymph','Lymph node, lymph routes & immune tissue','lymph.html',[...read('lymph'),...lymphaticParts],r=>r.representation==='original schematic'?'lymph.html#stage=micro&part='+r.id:'lymph.html#stage=anatomy&reference='+r.reference+'&structure='+r.id);
 add('thymus','Thymus, T cells & selection','thymus.html',[...read('thymus'),...thymicParts],r=>r.representation==='original schematic'?'thymus.html#stage=micro&part='+r.id:'thymus.html#stage=anatomy&reference='+r.reference+'&structure='+r.id);
+add('thyroid','Thyroid concepts · source geometry gap','thyroid.html',thyroidParts,r=>'thyroid.html#stage=micro&part='+r.id);
 for(const entry of read('molecular-catalogue'))add(entry.id,entry.title,'molecular.html#entry='+entry.id,entry.focuses,r=>'molecular.html#entry='+entry.id+'&section=structure&focus='+r.id);
 add('learning','Guided routes & practice','learn.html',read('learning').questions,r=>'learn.html#mode=practice&question='+r.id);
-fs.writeFileSync('dist/data/review-targets.json',JSON.stringify({version:'0.24.0',modules},null,2)+'\n');console.log(JSON.stringify({modules:modules.length,targets:modules.reduce((n,m)=>n+m.targets.length,0)}));
+fs.writeFileSync('dist/data/review-targets.json',JSON.stringify({version:'0.25.0',modules},null,2)+'\n');console.log(JSON.stringify({modules:modules.length,targets:modules.reduce((n,m)=>n+m.targets.length,0)}));

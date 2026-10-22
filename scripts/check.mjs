@@ -393,6 +393,8 @@ execFileSync('python',[path.join(root,'scripts/check-intestine-source.py')],{std
 execFileSync(process.execPath,[path.join(root,'scripts/check-intestine.mjs')],{stdio:'inherit',cwd:root});
 execFileSync('python',[path.join(root,'scripts/check-colon-source.py')],{stdio:'inherit',cwd:root});
 execFileSync(process.execPath,[path.join(root,'scripts/check-colon.mjs')],{stdio:'inherit',cwd:root});
+execFileSync('python',[path.join(root,'scripts/check-thyroid-source.py')],{stdio:'inherit',cwd:root});
+execFileSync(process.execPath,[path.join(root,'scripts/check-thyroid.mjs')],{stdio:'inherit',cwd:root});
 execFileSync('python',[path.join(root,'scripts/check-thymus-source.py')],{stdio:'inherit',cwd:root});
 execFileSync(process.execPath,[path.join(root,'scripts/check-thymus.mjs')],{stdio:'inherit',cwd:root});
 execFileSync('python',[path.join(root,'scripts/check-lymph-source.py')],{stdio:'inherit',cwd:root});

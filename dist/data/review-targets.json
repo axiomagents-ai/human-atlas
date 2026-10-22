@@ -1,5 +1,5 @@
 {
-  "version": "0.24.0",
+  "version": "0.25.0",
   "modules": [
     {
       "id": "body",
@@ -6986,6 +6986,85 @@
       ]
     },
     {
+      "id": "thyroid",
+      "title": "Thyroid concepts · source geometry gap",
+      "href": "thyroid.html",
+      "targets": [
+        {
+          "id": "ty-s-follicle",
+          "name": "Thyroid follicle",
+          "href": "thyroid.html#stage=micro&part=ty-s-follicle",
+          "reference": null
+        },
+        {
+          "id": "ty-s-lumen",
+          "name": "Follicular lumen",
+          "href": "thyroid.html#stage=micro&part=ty-s-lumen",
+          "reference": null
+        },
+        {
+          "id": "ty-s-colloid",
+          "name": "Colloid",
+          "href": "thyroid.html#stage=micro&part=ty-s-colloid",
+          "reference": null
+        },
+        {
+          "id": "ty-s-follicular",
+          "name": "Follicular cell",
+          "href": "thyroid.html#stage=micro&part=ty-s-follicular",
+          "reference": null
+        },
+        {
+          "id": "ty-s-apical",
+          "name": "Apical surface",
+          "href": "thyroid.html#stage=micro&part=ty-s-apical",
+          "reference": null
+        },
+        {
+          "id": "ty-s-basal",
+          "name": "Basal and blood-facing context",
+          "href": "thyroid.html#stage=micro&part=ty-s-basal",
+          "reference": null
+        },
+        {
+          "id": "ty-s-thyroglobulin",
+          "name": "Thyroglobulin",
+          "href": "thyroid.html#stage=micro&part=ty-s-thyroglobulin",
+          "reference": null
+        },
+        {
+          "id": "ty-s-release",
+          "name": "T3 and T4 release",
+          "href": "thyroid.html#stage=micro&part=ty-s-release",
+          "reference": null
+        },
+        {
+          "id": "ty-s-tsh",
+          "name": "TSH stimulation",
+          "href": "thyroid.html#stage=micro&part=ty-s-tsh",
+          "reference": null
+        },
+        {
+          "id": "ty-s-c-cell",
+          "name": "Parafollicular C cell",
+          "href": "thyroid.html#stage=micro&part=ty-s-c-cell",
+          "reference": null
+        },
+        {
+          "id": "ty-s-calcitonin",
+          "name": "Calcitonin",
+          "href": "thyroid.html#stage=micro&part=ty-s-calcitonin",
+          "reference": null
+        },
+        {
+          "id": "ty-s-parathyroid",
+          "name": "Parathyroid distinction",
+          "href": "thyroid.html#stage=micro&part=ty-s-parathyroid",
+          "reference": null
+        }
+      ]
+    },
+    {
       "id": "proteasome",
       "title": "Human 20S proteasome",
       "href": "molecular.html#entry=proteasome",
@@ -7498,6 +7577,30 @@
           "id": "thymus-age",
           "name": "What can the involution concept establish about source geometry?",
           "href": "learn.html#mode=practice&question=thymus-age",
+          "reference": null
+        },
+        {
+          "id": "thyroid-colloid",
+          "name": "Where is colloid in the follicle concept?",
+          "href": "learn.html#mode=practice&question=thyroid-colloid",
+          "reference": null
+        },
+        {
+          "id": "thyroid-polarity",
+          "name": "Which face of a follicular cell points toward colloid?",
+          "href": "learn.html#mode=practice&question=thyroid-polarity",
+          "reference": null
+        },
+        {
+          "id": "thyroid-release",
+          "name": "Where do released T3 and T4 go?",
+          "href": "learn.html#mode=practice&question=thyroid-release",
+          "reference": null
+        },
+        {
+          "id": "thyroid-cell",
+          "name": "Which pairing identifies separate endocrine sources?",
+          "href": "learn.html#mode=practice&question=thyroid-cell",
           "reference": null
         }
       ]

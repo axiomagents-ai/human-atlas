@@ -1,0 +1,46 @@
+[
+  {
+    "file": "hra-tree.json",
+    "sha256": "01365974785c6705e9d4681beb905f72572ab48abac33f7a0656bf22afa90fc2",
+    "bytes": 594715
+  },
+  {
+    "file": "current-head.json",
+    "sha256": "32bd581e7bb2c8606630750f75c1951e6c4d1df03bb71e63de11ce898416ae7f",
+    "bytes": 5487
+  },
+  {
+    "file": "bp3d-header-matches.json",
+    "sha256": "6f342589bf4dbf3aadf7cc7419c261d758e348785fdab61aed21fc54a2fc1c9f",
+    "bytes": 8471
+  },
+  {
+    "file": "ontology-check.json",
+    "sha256": "ce33e7810e19fd6edb9264a56c0f85d98b438ec311f4cca76bf69114e62666ae",
+    "bytes": 945
+  },
+  {
+    "file": "isa_element_parts.txt",
+    "sha256": "ff0df5b446ab3cf5e6f7edeff2ee6ec181bee18ec6e71c0e964c7d72681e8761",
+    "bytes": 1081344,
+    "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_element_parts.txt"
+  },
+  {
+    "file": "isa_parts_list_e.txt",
+    "sha256": "ab7796deedd49205e77f3609a1cb8c53e2bbee14ecb5c9a6ca05227469780513",
+    "bytes": 128086,
+    "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_parts_list_e.txt"
+  },
+  {
+    "file": "partof_element_parts.txt",
+    "sha256": "3f5f6df1028eb122b30de77c711597b6bb8e5541658e5985859fd228adbf88ea",
+    "bytes": 651179,
+    "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/partof_element_parts.txt"
+  },
+  {
+    "file": "partof_parts_list_e.txt",
+    "sha256": "9224080557053e6f1322f1e13ab27f0ecde0db19bb3b505f0631afad230eeebd",
+    "bytes": 59351,
+    "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/partof_parts_list_e.txt"
+  }
+]

@@ -8,7 +8,7 @@ audience, or claim medical approval. Explain material choices and uncertainty.
 ## Resume from durable source
 
 This repository is the authoritative checkpoint. The Site is
-`appgprj_6ad6f22ed1848191a7fa4d669f5bd1d1`, currently at research edition 0.24.0.
+`appgprj_6ad6f22ed1848191a7fa4d669f5bd1d1`, currently at research edition 0.25.0.
 Use Sites `get_site` and a fresh write credential, then the supported Sites
 source helper before editing. Never rely on scratch paths from a prior run.
 Read README, CHANGELOG, the phase documents, `dist/data/phase-status.json` and
@@ -27,7 +27,11 @@ another session owns uncommitted changes, do not overwrite them: leave that run
 undisturbed and report deferred work. Never force-push to resolve concurrent
 changes. Re-read newer checkpoints and reconcile through the supported helper.
 
-## Current thymus checkpoint (0.24.0)
+## Current thyroid checkpoint (0.25.0)
+
+Read docs/phase-5-thyroid.md. Concept-only module; female/male gland geometry absent in checked sources, no substitutes. Twelve interactive concepts, no Three/WebGL viewer. Totals: 16 tours / 79 steps / 60 questions / 1240 contexts in 28 modules. All 35 review gates open. Next: adrenal source audit. Do not repeat thyroid absence searches without new source evidence.
+
+## Previous thymus checkpoint (0.24.0)
 
 Read docs/phase-5-thymus.md. Two lobes per reference, unspecified source age, qualified metadata versions. Separate12-target tissue/selection map. Totals:15 tours /74steps /56questions /1224contexts in27modules. All34 review gates open. Next runnable task: thyroid source audit and separate follicular/endocrine concepts. Actual3D/device/scientific acceptance remain open.
 

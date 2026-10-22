@@ -1,0 +1,30 @@
+{
+  "version": "0.25.0",
+  "accessed": "2026-10-22",
+  "reviewStatus": "draft",
+  "expertReviewer": null,
+  "expertReviewedAt": null,
+  "medicalApproval": false,
+  "browserTested": false,
+  "referenceCoverage": {
+    "female": 0,
+    "male": 0
+  },
+  "sourceMeshesImported": 0,
+  "assets": [],
+  "coverageAudit": "sources/thyroid-coverage/availability.json",
+  "preservation": {
+    "baseline": "sources/thyroid-coverage/baseline-0.24-assets.json",
+    "sha256": "cb239001c0c04db1e85bc3fc2ac7fb5d206ecb32078fc934b6de5fcbe2130d1e",
+    "priorAssets": 35
+  },
+  "limitations": [
+    "No thyroid or parathyroid gland geometry in the checked pinned HRA GitHub tree, BodyParts3D4.0 metadata tables or IS-A99 OBJ headers. This is a bounded source gap, not a claim that no thyroid model exists elsewhere. Both source references remain explicitly unavailable.",
+    "Thyroid cartilage, named arteries, muscles and ligament are different anatomical structures and are not substituted. No invented gland, lobes, isthmus, parathyroid, source cell geometry or sex counterpart.",
+    "Twelve original concepts distinguish follicle/lumen/colloid, follicular cell polarity, thyroglobulin storage and blood-facing T3/T4 release. Qualitative TSH context is separate from measured hormone dynamics.",
+    "C-cell calcitonin and parathyroid chief-cell PTH are separate endocrine identities. No fixed C-cell ring, implied parathyroid geometry, source cell counts, transport/concentration/rates, clinical inference or physiological simulation.",
+    "All concepts are independent teaching illustrations without source tissue registration or a measured specimen. Institution references are linked; no external media or passages copied.",
+    "All35 previous GLBs unchanged. Independent histology/endocrinology/illustration, accessibility, learner and actual Mac/iPad acceptance remain open. There is no3D runtime in this concept-only module."
+  ],
+  "browserInspectionRecord": "data/thyroid-browser-check.json"
+}

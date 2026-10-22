@@ -1,11 +1,11 @@
 {
-  "release": "0.24.0",
+  "release": "0.25.0",
   "asOf": "2026-10-22",
   "files": [
     {
       "file": "app.js",
-      "bytes": 60425,
-      "sha256": "9141fa3c45876b7d6dcc1561f89b49a710e3974af09af8ac344e4da6ee7e917d"
+      "bytes": 60895,
+      "sha256": "bd2f4b9ac0be70b41298fd90502101406dd125236ef9774c86b5b9465120dd2d"
     },
     {
       "file": "assets/bone-tissue/genthial-2017-figure8.jpg",
@@ -275,7 +275,7 @@
     {
       "file": "biliary.html",
       "bytes": 8130,
-      "sha256": "28174ae0c25ab165409697211ae69a0689fdc1f75d657750cf128f0050bdaf36"
+      "sha256": "7e5fc5c12ad1707b680d28f05f0bfb9672e13a3bf77d03cbe7d1ae1297259716"
     },
     {
       "file": "biliary.js",
@@ -335,7 +335,7 @@
     {
       "file": "colon.html",
       "bytes": 8315,
-      "sha256": "b8e5edf52ef660b7be1e7afbc3ee88df305405730754f072c1aaba2b2a51d277"
+      "sha256": "ae2e661deef7b5227c60d527499c21c2ab7f5bc0ea8bd9108ac4042f8c6d3929"
     },
     {
       "file": "colon.js",
@@ -395,7 +395,7 @@
     {
       "file": "data/bone-tissue-check.json",
       "bytes": 831,
-      "sha256": "fba2ea02e719b935493ba1cfb5a590ef5cfc37a91e5474a856bc2ff6d5551c98"
+      "sha256": "b304f183bb68944755be9df835e6e5bd9283f190cf2389c01ab5710579280e02"
     },
     {
       "file": "data/bone-tissue-evidence.json",
@@ -435,7 +435,7 @@
     {
       "file": "data/coverage-evidence.json",
       "bytes": 7142,
-      "sha256": "159dc08b298e336936d48c42402c484462d665470fe7dc766ece8263937fdf0f"
+      "sha256": "af42f7caa7b944bb99339de660a0bcdaa6306c24041e4c8716c44529fdc86477"
     },
     {
       "file": "data/eye.json",
@@ -540,12 +540,12 @@
     {
       "file": "data/learning-review-check.json",
       "bytes": 529,
-      "sha256": "0c8584a7fee9dc8c9ac10a35b7e3abe4da108edf78b7cb5caa520099b9e848c8"
+      "sha256": "bea3311e034a23f37821448ce65f01f8cac2d1da393f58a5ad66f5cf7508cd7e"
     },
     {
       "file": "data/learning.json",
-      "bytes": 105075,
-      "sha256": "7f71d6685cf637138a01d09299125d69cc30cd2c0ec8ae29ce62edaf0ef9ee73"
+      "bytes": 112346,
+      "sha256": "7b02ff9f50b919737c8c979eb6184fcec7fb88bd17e056c228b1b6a33e4fd043"
     },
     {
       "file": "data/limb-check.json",
@@ -759,8 +759,8 @@
     },
     {
       "file": "data/phase-status.json",
-      "bytes": 24161,
-      "sha256": "1231b718f95bc3363ffcaebfc797913308f42235ca7ed77019c52fe10961e1df"
+      "bytes": 24892,
+      "sha256": "8ad5bb1348d1d2df5ca341fbe5a7b81164ca6b418684ff00676bf5d8c9f32b9f"
     },
     {
       "file": "data/proteasome-evidence.json",
@@ -774,13 +774,13 @@
     },
     {
       "file": "data/review-register.json",
-      "bytes": 66848,
-      "sha256": "983808168342c921dd748bcc3d8df7449b4558a4de9a8e257d2b5e7a848568bb"
+      "bytes": 68604,
+      "sha256": "4d4099d26dd90790c335f141476313b1283a91c421ef70a421e1db747bc02c3a"
     },
     {
       "file": "data/review-targets.json",
-      "bytes": 266443,
-      "sha256": "4b9a6ff6b3bf68db3b41e6fa5171b84a85ad74a91c13f203f330867c88a6e0fd"
+      "bytes": 269690,
+      "sha256": "4b48f7b900b5e808b32ec8532b13a04527d307fbfcf71b1f622014b99c85f0e9"
     },
     {
       "file": "data/shoulder-check.json",
@@ -809,8 +809,8 @@
     },
     {
       "file": "data/sources.json",
-      "bytes": 72517,
-      "sha256": "6728b2c726ab8165123c3fdd8a17e1c223e982e47bdcd00ed04d56f66b7a4019"
+      "bytes": 74577,
+      "sha256": "43fb54765e9c448f19f80dc1c0bc50f066a8ec5dea5a71c2e0d386aa930c9bcf"
     },
     {
       "file": "data/spleen-browser-check.json",
@@ -933,6 +933,36 @@
       "sha256": "0b26d9ebd7c7afa9a88a72b1095331348b6941795d7fff3cc11cd5e2b0f69286"
     },
     {
+      "file": "data/thyroid-browser-check.json",
+      "bytes": 961,
+      "sha256": "3dcd96050a9f2c13fcd6194cf51223998cb8c439d24b1c2a0a4885dbf030b2b2"
+    },
+    {
+      "file": "data/thyroid-check.json",
+      "bytes": 383,
+      "sha256": "61b801fa09cb20f7416803c7b332bf22e16f483daa079ee9d04d17afdfcd3439"
+    },
+    {
+      "file": "data/thyroid-evidence.json",
+      "bytes": 1991,
+      "sha256": "e4c9aa7f879a4a1ae16078479f86f10d76b714e46ffc842d61aec5877c7e163a"
+    },
+    {
+      "file": "data/thyroid-source-check.json",
+      "bytes": 314,
+      "sha256": "bc5185e18cad7b6ae9cc56b48c2a050ca2b3e20dcd38cfacef82e390e1ef4873"
+    },
+    {
+      "file": "data/thyroid-sources.json",
+      "bytes": 2091,
+      "sha256": "d7640ecde61b8f2344929f309c4ff30f19c4e6821ec8fb5915bd1de4a6b1f677"
+    },
+    {
+      "file": "data/thyroid.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
       "file": "data/upper-check.json",
       "bytes": 712,
       "sha256": "87f5271834040b38d0268efecd2bbff718e3d5c599d0924837cef7bd943083cc"
@@ -1015,7 +1045,7 @@
     {
       "file": "heart.html",
       "bytes": 8789,
-      "sha256": "4bd6d98bba03b3da2ba8d36006b28a8fb25b0e38c80c61cc00cf8f38d1c43058"
+      "sha256": "efaf971a5bffb5a7c23cf1d7f4491f3011afb3b8f19324d902467c7b66b3ea47"
     },
     {
       "file": "heart.js",
@@ -1029,8 +1059,8 @@
     },
     {
       "file": "index.html",
-      "bytes": 13318,
-      "sha256": "9154e73482b874fe095a8329df940c2a25ee1e7fe43d549823c5bd20ff9e9131"
+      "bytes": 13466,
+      "sha256": "580d4578616c1575d1b3ac672c91651138be9248c793bb557c95481908763829"
     },
     {
       "file": "intestine-content.js",
@@ -1060,7 +1090,7 @@
     {
       "file": "intestine.html",
       "bytes": 8252,
-      "sha256": "098a5724f6cb813e7b8f2acb2b821274286263cd4e66dc61d5e4fa48512b18bd"
+      "sha256": "043e5ee5b91b6a277f25b26c07061802dfd221277ebcb792d3795f3619cb6fde"
     },
     {
       "file": "intestine.js",
@@ -1105,7 +1135,7 @@
     {
       "file": "learn.html",
       "bytes": 2624,
-      "sha256": "bc7c7ca5ffb6f33d08cc071b9575878d277e40ab1a8b66bdb805a6d99efddbc7"
+      "sha256": "903504c2c34d2cefff2e746caf69e927f737290a8cf3141eda1b6def236111ba"
     },
     {
       "file": "learning-state.js",
@@ -1170,7 +1200,7 @@
     {
       "file": "liver.html",
       "bytes": 8717,
-      "sha256": "79f43726bba9c15f83faa3552f44db96351af07aec0635556fc7b9bf73297357"
+      "sha256": "538e4ba699be7dd1c4794d930271ef4ac7ec6a344d22aa0ef8ab0386514643f0"
     },
     {
       "file": "liver.js",
@@ -1210,7 +1240,7 @@
     {
       "file": "lungs.html",
       "bytes": 8916,
-      "sha256": "4d4405aee17083378ceeba4c1d40aa7f234d46b5027ebe86ebd57b514efc8646"
+      "sha256": "0bf0bedcbea19fd3ce5ad56c09b48cc719614d80bb25b0a76d18a102cfb81c89"
     },
     {
       "file": "lungs.js",
@@ -1245,7 +1275,7 @@
     {
       "file": "lymph.html",
       "bytes": 8417,
-      "sha256": "e85bb777b59e03c953c8a7b65b2f53961c1df6d3ec35caf525b3c5fe9bd43a07"
+      "sha256": "0457614940e5e4a2fef639bd178a29b885330724fd4aee686b74072d339733b5"
     },
     {
       "file": "lymph.js",
@@ -1325,7 +1355,7 @@
     {
       "file": "pancreas.html",
       "bytes": 8100,
-      "sha256": "22ea27c53888988bfd2abcd7d8dce4033fb8cfdee55e0462ddfa6d66cc6c00ad"
+      "sha256": "52c0abf593022b6144db8ab99d68beeee90ba9d4c5a59af38b0d59396627847b"
     },
     {
       "file": "pancreas.js",
@@ -1375,7 +1405,7 @@
     {
       "file": "review.html",
       "bytes": 4640,
-      "sha256": "c5ed2c6d7413f647afbc6f73f5a729458ef425883c61766c249257603d2ff795"
+      "sha256": "f49b344ed54b2ad3cad20bd048cf6e68d9e1bd0ce9d3c400252f137cdc9e025e"
     },
     {
       "file": "review.js",
@@ -3608,6 +3638,111 @@
       "sha256": "7202d2e9ac8ec4c2a13784dd9dcdf4a25ce9ec4495406c7400065bd66e9ee35a"
     },
     {
+      "file": "sources/thyroid-coverage/audit-summary.md",
+      "bytes": 1977,
+      "sha256": "4307b7f6ebb1bcc954e3de5a5acf47c970e939e91afebfb68f569bc9d73557a4"
+    },
+    {
+      "file": "sources/thyroid-coverage/audit.json",
+      "bytes": 15126,
+      "sha256": "765631a7c179f2f24357372ec2117c3419e63298ab097c2817da2d1bd9a233f6"
+    },
+    {
+      "file": "sources/thyroid-coverage/audit.py",
+      "bytes": 2452,
+      "sha256": "c0ba8fa0dd9a9eed217096aa77e02214166564a35236e8410a387aebda254b86"
+    },
+    {
+      "file": "sources/thyroid-coverage/availability.json",
+      "bytes": 3408,
+      "sha256": "0cd0408a59dfa9ab1058f1817460ea174713f192ae0cae0facb1530fa4fb0325"
+    },
+    {
+      "file": "sources/thyroid-coverage/baseline-0.24-assets.json",
+      "bytes": 17432,
+      "sha256": "cb239001c0c04db1e85bc3fc2ac7fb5d206ecb32078fc934b6de5fcbe2130d1e"
+    },
+    {
+      "file": "sources/thyroid-coverage/bp3d-header-matches.json",
+      "bytes": 8471,
+      "sha256": "6f342589bf4dbf3aadf7cc7419c261d758e348785fdab61aed21fc54a2fc1c9f"
+    },
+    {
+      "file": "sources/thyroid-coverage/concept-research-audit.md",
+      "bytes": 2979,
+      "sha256": "c8d29304c653037db34e3882dc2ad98ff82aec50cff0330811a1a66d4e033fb2"
+    },
+    {
+      "file": "sources/thyroid-coverage/concept-sources.json",
+      "bytes": 2091,
+      "sha256": "d7640ecde61b8f2344929f309c4ff30f19c4e6821ec8fb5915bd1de4a6b1f677"
+    },
+    {
+      "file": "sources/thyroid-coverage/CREDIT.md",
+      "bytes": 612,
+      "sha256": "a240c3743ce182c3f5b0e8a5d77e0e3dd5c7e9ecf47aaaad287ff1841c981dd7"
+    },
+    {
+      "file": "sources/thyroid-coverage/current-head.json",
+      "bytes": 5487,
+      "sha256": "32bd581e7bb2c8606630750f75c1951e6c4d1df03bb71e63de11ce898416ae7f"
+    },
+    {
+      "file": "sources/thyroid-coverage/hra-tree.json",
+      "bytes": 594715,
+      "sha256": "01365974785c6705e9d4681beb905f72572ab48abac33f7a0656bf22afa90fc2"
+    },
+    {
+      "file": "sources/thyroid-coverage/inputs.json",
+      "bytes": 1557,
+      "sha256": "99b6d99f5c10232bd851700a48c6356a17479614115581927d1dad4ac04d898e"
+    },
+    {
+      "file": "sources/thyroid-coverage/isa_element_parts.txt",
+      "bytes": 1081344,
+      "sha256": "ff0df5b446ab3cf5e6f7edeff2ee6ec181bee18ec6e71c0e964c7d72681e8761"
+    },
+    {
+      "file": "sources/thyroid-coverage/isa_parts_list_e.txt",
+      "bytes": 128086,
+      "sha256": "ab7796deedd49205e77f3609a1cb8c53e2bbee14ecb5c9a6ca05227469780513"
+    },
+    {
+      "file": "sources/thyroid-coverage/ontology-check.json",
+      "bytes": 945,
+      "sha256": "ce33e7810e19fd6edb9264a56c0f85d98b438ec311f4cca76bf69114e62666ae"
+    },
+    {
+      "file": "sources/thyroid-coverage/ontology/FMA-9603.json",
+      "bytes": 6163,
+      "sha256": "2c219e9101a8daedc930b090036188944eb82fd7e19ed7f6145362e206187ddd"
+    },
+    {
+      "file": "sources/thyroid-coverage/ontology/UBERON-0002046.json",
+      "bytes": 12067,
+      "sha256": "04c06bc04a1043e469c7c44290adfcb98289cae4b4bfc5f27c8ec7079a7ab477"
+    },
+    {
+      "file": "sources/thyroid-coverage/partof_element_parts.txt",
+      "bytes": 651179,
+      "sha256": "3f5f6df1028eb122b30de77c711597b6bb8e5541658e5985859fd228adbf88ea"
+    },
+    {
+      "file": "sources/thyroid-coverage/partof_parts_list_e.txt",
+      "bytes": 59351,
+      "sha256": "9224080557053e6f1322f1e13ab27f0ecde0db19bb3b505f0631afad230eeebd"
+    },
+    {
+      "file": "sources/thyroid-coverage/prepare-absence.py",
+      "bytes": 3114,
+      "sha256": "af55ac8840ebc6dc94183fc9ee56b2f55ba9a9381c0202bdee2dcd190dc75c47"
+    },
+    {
+      "file": "sources/thyroid-coverage/rescan-check.json",
+      "bytes": 282,
+      "sha256": "0f0e527b54b30fe127b49ff3daa807dde6f7d57ca6aad65f497e597f6393bff5"
+    },
+    {
       "file": "sources/vh-male-united.md",
       "bytes": 1835,
       "sha256": "b48b24de013c675dc637b338a3aabf89068dd348dd68b19f8c9e98e576861dce"
@@ -3640,7 +3775,7 @@
     {
       "file": "spleen.html",
       "bytes": 8033,
-      "sha256": "14b281e6a7c042c1a39d6a30489f9cbb2ced64c64184956e147678371663fcdf"
+      "sha256": "a98453b0dba18247e8f67072fca304218a05cf80df605b03441232c2ab4d26e7"
     },
     {
       "file": "spleen.js",
@@ -3680,7 +3815,7 @@
     {
       "file": "stomach.html",
       "bytes": 8023,
-      "sha256": "d8087b727cf9d964d082b18d8951b75e667111fe05eae1e6719426cbb15b89d3"
+      "sha256": "2c7036b4384d412764bf86763d9d2b6e945a25b4bb77a07d69303946c7e04225"
     },
     {
       "file": "stomach.js",
@@ -3745,12 +3880,42 @@
     {
       "file": "thymus.html",
       "bytes": 8171,
-      "sha256": "9e15f3ae0b486b82730ac930828c577db024ba9e059a34e06e518f54898c304e"
+      "sha256": "517664d52fdad4d150315d1a98e97a389da353ff8c6cf86f7c36e75a4edfef5b"
     },
     {
       "file": "thymus.js",
       "bytes": 17037,
       "sha256": "ce2eb9f7aa94ed60fe8c09a80a4e85fd9edb72b2215abbd0782e307d02ea9408"
+    },
+    {
+      "file": "thyroid-content.js",
+      "bytes": 6904,
+      "sha256": "b94bd04970633d14f5735428596579251af316d6c9fd937f767fb6d02434a884"
+    },
+    {
+      "file": "thyroid-map.js",
+      "bytes": 4270,
+      "sha256": "26a847b1826eee6d83461698ad4a6cbe9e50d5b8b0776111210aec2b94be341d"
+    },
+    {
+      "file": "thyroid-state.js",
+      "bytes": 574,
+      "sha256": "314fd0aae1eb472ff12a594e726aeffc07c659a542b3955d97c58beb13c8cefd"
+    },
+    {
+      "file": "thyroid.css",
+      "bytes": 2073,
+      "sha256": "80682720443f57fcaffc771b3c4c73c8c7ec1bfa4360870644a670f9d4fed170"
+    },
+    {
+      "file": "thyroid.html",
+      "bytes": 6831,
+      "sha256": "ebeb8d0a1d64e90f56787f35d76eb282981720f9e4296c1bdd6c729eb8ee5b0b"
+    },
+    {
+      "file": "thyroid.js",
+      "bytes": 7733,
+      "sha256": "546c5f21c08667bacd24354487bf558aad32dc85aa79cadd712252616798e00e"
     },
     {
       "file": "upper-state.js",

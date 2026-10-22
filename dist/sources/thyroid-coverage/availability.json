@@ -1,0 +1,88 @@
+{
+  "date": "2026-10-22",
+  "upstreamCommit": "b036a91aaf7234f462b1249d4a5f4fb0e982f412",
+  "currentHead": "b036a91aaf7234f462b1249d4a5f4fb0e982f412",
+  "hraTree": {
+    "file": "hra-tree.json",
+    "sha256": "01365974785c6705e9d4681beb905f72572ab48abac33f7a0656bf22afa90fc2",
+    "paths": 2292,
+    "truncated": false,
+    "thyroidOrParathyroidPaths": []
+  },
+  "bodyParts3D": {
+    "version": "4.0",
+    "archive": "isa_BP3D_4.0_obj_99.zip",
+    "archiveSHA256": "40665852c49f218326590e204db91064a1ecfc3c6f8cbd7bbbcaac62c7cd409e",
+    "archiveURL": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_BP3D_4.0_obj_99.zip",
+    "objHeadersInspected": 2234,
+    "relatedHeaderMatches": 10,
+    "relatedHeaderFile": "bp3d-header-matches.json",
+    "thyroidGlandOrSubregionMatches": 0,
+    "metadataTables": [
+      "isa_element_parts.txt",
+      "isa_parts_list_e.txt",
+      "partof_element_parts.txt",
+      "partof_parts_list_e.txt"
+    ]
+  },
+  "referenceCoverage": {
+    "female": 0,
+    "male": 0
+  },
+  "sourceMeshesImported": 0,
+  "substitutionPolicy": "No cartilage, artery, cricothyroid ligament or muscle substituted for thyroid gland. No invented lobe/isthmus/parathyroid geometry or sex counterpart.",
+  "searches": [
+    "thyroid / parathyroid in all HRA tree paths",
+    "thyroid / parathyroid labels in four BP3D metadata tables",
+    "FMA9603 and UBERON:0002046 thyroid gland terms in metadata",
+    "English original OBJ header scan across every IS-A99 archive OBJ"
+  ],
+  "scopeLimit": "Bounded absence in checked HRA GitHub release tree and pinned BodyParts3D4.0 IS-A99 archive/tables, not a claim that no thyroid model exists elsewhere or in every newer HRA distribution.",
+  "inputs": [
+    {
+      "file": "hra-tree.json",
+      "sha256": "01365974785c6705e9d4681beb905f72572ab48abac33f7a0656bf22afa90fc2",
+      "bytes": 594715
+    },
+    {
+      "file": "current-head.json",
+      "sha256": "32bd581e7bb2c8606630750f75c1951e6c4d1df03bb71e63de11ce898416ae7f",
+      "bytes": 5487
+    },
+    {
+      "file": "bp3d-header-matches.json",
+      "sha256": "6f342589bf4dbf3aadf7cc7419c261d758e348785fdab61aed21fc54a2fc1c9f",
+      "bytes": 8471
+    },
+    {
+      "file": "ontology-check.json",
+      "sha256": "ce33e7810e19fd6edb9264a56c0f85d98b438ec311f4cca76bf69114e62666ae",
+      "bytes": 945
+    },
+    {
+      "file": "isa_element_parts.txt",
+      "sha256": "ff0df5b446ab3cf5e6f7edeff2ee6ec181bee18ec6e71c0e964c7d72681e8761",
+      "bytes": 1081344,
+      "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_element_parts.txt"
+    },
+    {
+      "file": "isa_parts_list_e.txt",
+      "sha256": "ab7796deedd49205e77f3609a1cb8c53e2bbee14ecb5c9a6ca05227469780513",
+      "bytes": 128086,
+      "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_parts_list_e.txt"
+    },
+    {
+      "file": "partof_element_parts.txt",
+      "sha256": "3f5f6df1028eb122b30de77c711597b6bb8e5541658e5985859fd228adbf88ea",
+      "bytes": 651179,
+      "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/partof_element_parts.txt"
+    },
+    {
+      "file": "partof_parts_list_e.txt",
+      "sha256": "9224080557053e6f1322f1e13ab27f0ecde0db19bb3b505f0631afad230eeebd",
+      "bytes": 59351,
+      "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/partof_parts_list_e.txt"
+    }
+  ],
+  "ontologyFile": "ontology-check.json"
+}

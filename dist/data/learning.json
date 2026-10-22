@@ -1,5 +1,5 @@
 {
-  "version": "0.24.0",
+  "version": "0.25.0",
   "reviewStatus": "draft",
   "medicalApproval": false,
   "browserTested": false,
@@ -551,6 +551,43 @@
           "title": "Keep age evidence separate",
           "task": "Explore qualitative involution without assigning an age or functional output to the source model.",
           "href": "thymus.html#stage=micro&part=tm-s-involution"
+        }
+      ]
+    },
+    {
+      "id": "thyroid-depth",
+      "title": "Thyroid \u2192 follicle \u2192 endocrine release",
+      "intro": "A documented source geometry gap and a separate follicular/endocrine teaching concept.",
+      "steps": [
+        {
+          "id": "source",
+          "title": "Read the source geometry gap",
+          "task": "Both female and male gland models are absent in the checked datasets. Arteries and thyroid cartilage cannot substitute for the gland.",
+          "href": "thyroid.html#stage=coverage"
+        },
+        {
+          "id": "space",
+          "title": "Separate lining and cavity",
+          "task": "Compare follicular cells, the enclosed lumen and colloid.",
+          "href": "thyroid.html#stage=micro&part=ty-s-lumen"
+        },
+        {
+          "id": "polarity",
+          "title": "Compare two cell faces",
+          "task": "Locate the apical colloid-facing surface and the basal context toward surrounding tissue and blood.",
+          "href": "thyroid.html#stage=micro&part=ty-s-apical"
+        },
+        {
+          "id": "release",
+          "title": "Distinguish storage and release",
+          "task": "Compare thyroglobulin in colloid with T3 and T4 release toward capillaries.",
+          "href": "thyroid.html#stage=micro&part=ty-s-release"
+        },
+        {
+          "id": "cells",
+          "title": "Keep endocrine identities distinct",
+          "task": "Compare thyroid C-cell calcitonin with PTH from parathyroid chief cells.",
+          "href": "thyroid.html#stage=micro&part=ty-s-parathyroid"
         }
       ]
     }
@@ -2359,6 +2396,135 @@
       "expertReviewer": null,
       "expertReviewedAt": null,
       "contentVersion": "0.17.0"
+    },
+    {
+      "id": "thyroid-colloid",
+      "prompt": "Where is colloid in the follicle concept?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Within the follicular lumen"
+        },
+        {
+          "id": "1",
+          "text": "Inside a capillary"
+        },
+        {
+          "id": "2",
+          "text": "Inside every C cell"
+        },
+        {
+          "id": "3",
+          "text": "Within a parathyroid duct"
+        }
+      ],
+      "answer": "0",
+      "explanation": "Colloid occupies the extracellular follicular cavity, distinct from its epithelial lining.",
+      "sources": [
+        "yale-thyroid"
+      ],
+      "href": "thyroid.html#stage=micro&part=ty-s-colloid",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.17.0"
+    },
+    {
+      "id": "thyroid-polarity",
+      "prompt": "Which face of a follicular cell points toward colloid?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Basal"
+        },
+        {
+          "id": "1",
+          "text": "Apical"
+        },
+        {
+          "id": "2",
+          "text": "A capillary lumen"
+        },
+        {
+          "id": "3",
+          "text": "The whole source lobe"
+        }
+      ],
+      "answer": "1",
+      "explanation": "The apical surface faces the follicular lumen; the basal side rests on a basement membrane.",
+      "sources": [
+        "yale-thyroid-polarity"
+      ],
+      "href": "thyroid.html#stage=micro&part=ty-s-apical",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.17.0"
+    },
+    {
+      "id": "thyroid-release",
+      "prompt": "Where do released T3 and T4 go?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Into a salivary duct"
+        },
+        {
+          "id": "1",
+          "text": "Only into colloid storage"
+        },
+        {
+          "id": "2",
+          "text": "Toward nearby blood capillaries"
+        },
+        {
+          "id": "3",
+          "text": "Into a modelled parathyroid lumen"
+        }
+      ],
+      "answer": "2",
+      "explanation": "The concept distinguishes hormone entry into circulation from extracellular colloid storage.",
+      "sources": [
+        "duke-thyroid"
+      ],
+      "href": "thyroid.html#stage=micro&part=ty-s-release",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.17.0"
+    },
+    {
+      "id": "thyroid-cell",
+      "prompt": "Which pairing identifies separate endocrine sources?",
+      "options": [
+        {
+          "id": "0",
+          "text": "C cell \u2192 PTH; chief cell \u2192 T4"
+        },
+        {
+          "id": "1",
+          "text": "Follicular cell \u2192 insulin; C cell \u2192 bile"
+        },
+        {
+          "id": "2",
+          "text": "Chief cell \u2192 calcitonin; C cell \u2192 TSH"
+        },
+        {
+          "id": "3",
+          "text": "Thyroid C cell \u2192 calcitonin; parathyroid chief cell \u2192 PTH"
+        }
+      ],
+      "answer": "3",
+      "explanation": "Calcitonin and PTH come from different cell populations in distinct glands.",
+      "sources": [
+        "columbia-thyroid",
+        "columbia-parathyroid"
+      ],
+      "href": "thyroid.html#stage=micro&part=ty-s-parathyroid",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.17.0"
     }
   ],
   "sources": [
@@ -2893,6 +3059,46 @@
       "url": "https://tales.nmc.unibas.ch/en/histology-12/lymphatische-organe-anatomische-mikroskopie-51/thymus-adult-327",
       "section": "Human adult specimen \u00b7 qualitative thymic involution",
       "use": "University human-specimen teaching reference. This separate specimen supplies no age or registration for the source meshes. Images are linked, not copied.",
+      "accessed": "2026-10-22"
+    },
+    {
+      "id": "yale-thyroid",
+      "title": "Histology@Yale \u00b7 Thyroid",
+      "url": "https://medcell.org/histology/endocrine_systems_lab/thyroid.php",
+      "section": "Follicular epithelium, lumen and colloid",
+      "use": "Primary university histology teaching source. Tissue images linked only; no source registration or copied media.",
+      "accessed": "2026-10-22"
+    },
+    {
+      "id": "yale-thyroid-polarity",
+      "title": "Yale Team-Based Learning \u00b7 Endocrine system",
+      "url": "https://medcell.org/tbl/histology_of_the_endocrine_system/reading.php",
+      "section": "Thyroid \u00b7 apical/basal interfaces and basal release into circulation",
+      "use": "Primary university teaching source for qualitative follicular polarity. No transport kinetics, modelled cell count or copied figure.",
+      "accessed": "2026-10-22"
+    },
+    {
+      "id": "duke-thyroid",
+      "title": "Duke University \u00b7 Endocrine glands",
+      "url": "https://histology.oit.duke.edu/NormalBody/Endocrine/Endocrine_2024.html",
+      "section": "II. Thyroid gland \u00b7 thyroglobulin, pituitary TSH and T3/T4 release to capillaries",
+      "use": "Primary university teaching source. Human/animal teaching specimens remain distinct from app source anatomy; no clinical assessment or copied media.",
+      "accessed": "2026-10-22"
+    },
+    {
+      "id": "columbia-thyroid",
+      "title": "Columbia University \u00b7 Thyroid",
+      "url": "https://histologylab.ctl.columbia.edu/lab13/thyroid/",
+      "section": "Follicles, follicular cells and parafollicular calcitonin context",
+      "use": "Primary university teaching source; no embryological-origin claim, fixed cell layout, copied image or passage.",
+      "accessed": "2026-10-22"
+    },
+    {
+      "id": "columbia-parathyroid",
+      "title": "Columbia University \u00b7 Parathyroid",
+      "url": "https://histologylab.ctl.columbia.edu/lab13/parathyroid/",
+      "section": "Parathyroid chief cells and PTH",
+      "use": "Primary university teaching source for a bounded identity comparison; no inferred parathyroid mesh or calcium simulation.",
       "accessed": "2026-10-22"
     }
   ]

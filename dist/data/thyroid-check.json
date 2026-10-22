@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "release": "0.25.0",
+  "conceptTargets": 12,
+  "routeCases": 52,
+  "sourceGeometryImported": 0,
+  "priorGLBsPreserved": 35,
+  "medicalApproval": false,
+  "browserTested": false,
+  "limitations": [
+    "Concept/data/route and source-gap integrity only; scoped browser evidence is separate. No imported 3D geometry or expert/device/learner acceptance."
+  ]
+}

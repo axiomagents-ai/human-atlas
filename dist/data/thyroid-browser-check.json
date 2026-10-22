@@ -1,0 +1,22 @@
+{
+  "release": "0.25.0",
+  "date": "2026-10-22",
+  "browserTested": true,
+  "scope": "Supported Chrome DOM/SVG concept-only module",
+  "sourceGap": "Both female/male controls disabled; coverage stage visible; no viewer element or 3D runtime",
+  "coverageToConceptNavigation": true,
+  "schematicPointerTargetsPassed": 12,
+  "keyboard": "End/ArrowUp focus and Enter activates list/SVG targets",
+  "savedViewSurvivesReload": true,
+  "explanationDepthSurvivesReload": true,
+  "clipboard": "Graceful browser-address fallback; clipboard success not verified",
+  "correctionContext": "ty-s-parathyroid retained in local correction form; no report submitted",
+  "visual": "Upper follicle illustration and lower endocrine relationships inspected",
+  "screenshot": "docs/qa/thyroid-concept-browser.jpg",
+  "geometryImported": 0,
+  "webglRequired": false,
+  "browser3DTested": false,
+  "browserAcceptance": false,
+  "deviceAcceptance": false,
+  "medicalApproval": false
+}

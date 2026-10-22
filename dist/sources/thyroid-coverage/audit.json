@@ -1,0 +1,210 @@
+{
+  "status": "bounded_geometry_unavailable",
+  "release": "0.25.0",
+  "asOf": "2026-10-22",
+  "availability": {
+    "date": "2026-10-22",
+    "upstreamCommit": "b036a91aaf7234f462b1249d4a5f4fb0e982f412",
+    "currentHead": "b036a91aaf7234f462b1249d4a5f4fb0e982f412",
+    "hraTree": {
+      "file": "hra-tree.json",
+      "sha256": "01365974785c6705e9d4681beb905f72572ab48abac33f7a0656bf22afa90fc2",
+      "paths": 2292,
+      "truncated": false,
+      "thyroidOrParathyroidPaths": []
+    },
+    "bodyParts3D": {
+      "version": "4.0",
+      "archive": "isa_BP3D_4.0_obj_99.zip",
+      "archiveSHA256": "40665852c49f218326590e204db91064a1ecfc3c6f8cbd7bbbcaac62c7cd409e",
+      "archiveURL": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_BP3D_4.0_obj_99.zip",
+      "objHeadersInspected": 2234,
+      "relatedHeaderMatches": 10,
+      "relatedHeaderFile": "bp3d-header-matches.json",
+      "thyroidGlandOrSubregionMatches": 0,
+      "metadataTables": [
+        "isa_element_parts.txt",
+        "isa_parts_list_e.txt",
+        "partof_element_parts.txt",
+        "partof_parts_list_e.txt"
+      ]
+    },
+    "referenceCoverage": {
+      "female": 0,
+      "male": 0
+    },
+    "sourceMeshesImported": 0,
+    "substitutionPolicy": "No cartilage, artery, cricothyroid ligament or muscle substituted for thyroid gland. No invented lobe/isthmus/parathyroid geometry or sex counterpart.",
+    "searches": [
+      "thyroid / parathyroid in all HRA tree paths",
+      "thyroid / parathyroid labels in four BP3D metadata tables",
+      "FMA9603 and UBERON:0002046 thyroid gland terms in metadata",
+      "English original OBJ header scan across every IS-A99 archive OBJ"
+    ],
+    "scopeLimit": "Bounded absence in checked HRA GitHub release tree and pinned BodyParts3D4.0 IS-A99 archive/tables, not a claim that no thyroid model exists elsewhere or in every newer HRA distribution.",
+    "inputs": [
+      {
+        "file": "hra-tree.json",
+        "sha256": "01365974785c6705e9d4681beb905f72572ab48abac33f7a0656bf22afa90fc2",
+        "bytes": 594715
+      },
+      {
+        "file": "current-head.json",
+        "sha256": "32bd581e7bb2c8606630750f75c1951e6c4d1df03bb71e63de11ce898416ae7f",
+        "bytes": 5487
+      },
+      {
+        "file": "bp3d-header-matches.json",
+        "sha256": "6f342589bf4dbf3aadf7cc7419c261d758e348785fdab61aed21fc54a2fc1c9f",
+        "bytes": 8471
+      },
+      {
+        "file": "ontology-check.json",
+        "sha256": "ce33e7810e19fd6edb9264a56c0f85d98b438ec311f4cca76bf69114e62666ae",
+        "bytes": 945
+      },
+      {
+        "file": "isa_element_parts.txt",
+        "sha256": "ff0df5b446ab3cf5e6f7edeff2ee6ec181bee18ec6e71c0e964c7d72681e8761",
+        "bytes": 1081344,
+        "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_element_parts.txt"
+      },
+      {
+        "file": "isa_parts_list_e.txt",
+        "sha256": "ab7796deedd49205e77f3609a1cb8c53e2bbee14ecb5c9a6ca05227469780513",
+        "bytes": 128086,
+        "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_parts_list_e.txt"
+      },
+      {
+        "file": "partof_element_parts.txt",
+        "sha256": "3f5f6df1028eb122b30de77c711597b6bb8e5541658e5985859fd228adbf88ea",
+        "bytes": 651179,
+        "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/partof_element_parts.txt"
+      },
+      {
+        "file": "partof_parts_list_e.txt",
+        "sha256": "9224080557053e6f1322f1e13ab27f0ecde0db19bb3b505f0631afad230eeebd",
+        "bytes": 59351,
+        "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/partof_parts_list_e.txt"
+      }
+    ],
+    "ontologyFile": "ontology-check.json"
+  },
+  "metadataRelatedRows": {
+    "isa_element_parts.txt": [
+      "FMA10662\tinferior thyroid artery\tFJ2209",
+      "FMA10662\tinferior thyroid artery\tFJ2210",
+      "FMA10680\tleft inferior thyroid artery\tFJ2210",
+      "FMA10697\tright inferior thyroid artery\tFJ2209",
+      "FMA13343\tsternothyroid\tFJ1575",
+      "FMA13343\tsternothyroid\tFJ1597",
+      "FMA13350\tright sternothyroid\tFJ1597",
+      "FMA13351\tleft sternothyroid\tFJ1575",
+      "FMA46608\tzone of cricothyroid\tFJ2781",
+      "FMA46608\tzone of cricothyroid\tFJ2783",
+      "FMA46608\tzone of cricothyroid\tFJ2799",
+      "FMA46608\tzone of cricothyroid\tFJ2801",
+      "FMA46609\tstraight part of cricothyroid\tFJ2783",
+      "FMA46609\tstraight part of cricothyroid\tFJ2801",
+      "FMA46610\toblique part of cricothyroid\tFJ2781",
+      "FMA46610\toblique part of cricothyroid\tFJ2799",
+      "FMA46611\tstraight part of right cricothyroid\tFJ2801",
+      "FMA46612\tstraight part of left cricothyroid\tFJ2783",
+      "FMA46613\toblique part of right cricothyroid\tFJ2799",
+      "FMA46614\toblique part of left cricothyroid\tFJ2781",
+      "FMA55099\tthyroid cartilage\tFJ2808",
+      "FMA55233\tcricothyroid ligament\tFJ2789",
+      "FMA55237\tmedian cricothyroid ligament\tFJ2789"
+    ],
+    "isa_parts_list_e.txt": [
+      "FMA10662\tBP6213\tinferior thyroid artery",
+      "FMA10680\tBP6215\tleft inferior thyroid artery",
+      "FMA10697\tBP6214\tright inferior thyroid artery",
+      "FMA13343\tBP4922\tsternothyroid",
+      "FMA13350\tBP4923\tright sternothyroid",
+      "FMA13351\tBP4924\tleft sternothyroid",
+      "FMA46608\tBP8057\tzone of cricothyroid",
+      "FMA46609\tBP8056\tstraight part of cricothyroid",
+      "FMA46610\tBP8176\toblique part of cricothyroid",
+      "FMA46611\tBP8055\tstraight part of right cricothyroid",
+      "FMA46612\tBP8529\tstraight part of left cricothyroid",
+      "FMA46613\tBP9077\toblique part of right cricothyroid",
+      "FMA46614\tBP8175\toblique part of left cricothyroid",
+      "FMA55099\tBP7901\tthyroid cartilage",
+      "FMA55233\tBP8582\tcricothyroid ligament",
+      "FMA55237\tBP8581\tmedian cricothyroid ligament"
+    ],
+    "partof_element_parts.txt": [
+      "FMA10680\tleft inferior thyroid artery\tFJ2210",
+      "FMA10697\tright inferior thyroid artery\tFJ2209"
+    ],
+    "partof_parts_list_e.txt": [
+      "FMA10680\tBP6861\tleft inferior thyroid artery",
+      "FMA10697\tBP6803\tright inferior thyroid artery"
+    ]
+  },
+  "relatedOBJHeaders": [
+    {
+      "file": "isa_BP3D_4.0_obj_99/FJ1575.obj",
+      "sha256": "2b6162444c2c9447e9f0d2bb0947d9f95d76498ddf71a3277e96dabfef550f5f",
+      "bytes": 172843,
+      "header": "#\n# The license for this database is specified in the Creative Commons Attribution-Share Alike 2.1 Japan. If you use data from this database, please be sure attribute this database as follows: \"BodyParts3D, (c)  The Database Center for Life Science licensed under CC Attribution-Share Alike 2.1 Japan\".\n# http://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html\n#\n#\n# Compatibility version : 4.0\n# File ID : FJ1575\n# Representation ID : BP4924\n# Build-up logic : FMA 3.0 is_a\n# Concept ID : FMA13351\n# English name : Left sternothyroid\n# Bounds(mm): (2.475700,-141.164700,1301.807700)-(21.701400,-96.553600,1415.511000)\n# Volume(cm3): 4.769900\n#"
+    },
+    {
+      "file": "isa_BP3D_4.0_obj_99/FJ1597.obj",
+      "sha256": "82534889c09ad8efb043e374fdedb9af25dbffa59299d425f233c17173182c11",
+      "bytes": 176101,
+      "header": "#\n# The license for this database is specified in the Creative Commons Attribution-Share Alike 2.1 Japan. If you use data from this database, please be sure attribute this database as follows: \"BodyParts3D, (c)  The Database Center for Life Science licensed under CC Attribution-Share Alike 2.1 Japan\".\n# http://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html\n#\n#\n# Compatibility version : 4.0\n# File ID : FJ1597\n# Representation ID : BP4923\n# Build-up logic : FMA 3.0 is_a\n# Concept ID : FMA13350\n# English name : Right sternothyroid\n# Bounds(mm): (-23.010700,-141.242600,1301.795300)-(-3.785000,-96.565200,1415.726100)\n# Volume(cm3): 4.763100\n#"
+    },
+    {
+      "file": "isa_BP3D_4.0_obj_99/FJ2209.obj",
+      "sha256": "229bf9cfcf4a5ba6f8bedf79e17cf395dd6c6c3290cef1ac2519012a0305eed4",
+      "bytes": 32339,
+      "header": "#\n# The license for this database is specified in the Creative Commons Attribution-Share Alike 2.1 Japan. If you use data from this database, please be sure attribute this database as follows: \"BodyParts3D, (c)  The Database Center for Life Science licensed under CC Attribution-Share Alike 2.1 Japan\".\n# http://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html\n#\n#\n# Compatibility version : 4.0\n# File ID : FJ2209\n# Representation ID : BP6214\n# Build-up logic : FMA 3.0 is_a\n# Concept ID : FMA10697\n# English name : Right inferior thyroid artery\n# Bounds(mm): (-43.435200,-105.855200,1357.499300)-(-28.725100,-97.685900,1390.889600)\n# Volume(cm3): 0.045600\n#"
+    },
+    {
+      "file": "isa_BP3D_4.0_obj_99/FJ2210.obj",
+      "sha256": "b2a14e4d5558ba3132f99b12b09721fac476fa8997013e1e463229bd5c15c8e8",
+      "bytes": 31544,
+      "header": "#\n# The license for this database is specified in the Creative Commons Attribution-Share Alike 2.1 Japan. If you use data from this database, please be sure attribute this database as follows: \"BodyParts3D, (c)  The Database Center for Life Science licensed under CC Attribution-Share Alike 2.1 Japan\".\n# http://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html\n#\n#\n# Compatibility version : 4.0\n# File ID : FJ2210\n# Representation ID : BP6215\n# Build-up logic : FMA 3.0 is_a\n# Concept ID : FMA10680\n# English name : Left inferior thyroid artery\n# Bounds(mm): (28.736900,-105.849200,1357.505400)-(43.434400,-97.650800,1390.886200)\n# Volume(cm3): 0.044100\n#"
+    },
+    {
+      "file": "isa_BP3D_4.0_obj_99/FJ2781.obj",
+      "sha256": "d7b4c77ccec1ec98530377fdbac423bffda9535e39192b11442566118a63a198",
+      "bytes": 396827,
+      "header": "#\n# The license for this database is specified in the Creative Commons Attribution-Share Alike 2.1 Japan. If you use data from this database, please be sure attribute this database as follows: \"BodyParts3D, (c)  The Database Center for Life Science licensed under CC Attribution-Share Alike 2.1 Japan\".\n# http://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html\n#\n#\n# Compatibility version : 4.0\n# File ID : FJ2781\n# Representation ID : BP8175\n# Build-up logic : FMA 3.0 is_a\n# Concept ID : FMA46614\n# English name : Oblique part of left cricothyroid\n# Bounds(mm): (3.539800,-109.691000,1388.280000)-(11.853700,-93.497700,1401.420000)\n# Volume(cm3): 0.108400\n#"
+    },
+    {
+      "file": "isa_BP3D_4.0_obj_99/FJ2783.obj",
+      "sha256": "4df0efbaea3fbb676eafc3add4a1cdd772fac352950501389f39e16f0c90e98c",
+      "bytes": 244094,
+      "header": "#\n# The license for this database is specified in the Creative Commons Attribution-Share Alike 2.1 Japan. If you use data from this database, please be sure attribute this database as follows: \"BodyParts3D, (c)  The Database Center for Life Science licensed under CC Attribution-Share Alike 2.1 Japan\".\n# http://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html\n#\n#\n# Compatibility version : 4.0\n# File ID : FJ2783\n# Representation ID : BP8529\n# Build-up logic : FMA 3.0 is_a\n# Concept ID : FMA46612\n# English name : Straight part of left cricothyroid\n# Bounds(mm): (0.960200,-111.489000,1388.240000)-(10.697000,-104.616000,1398.560100)\n# Volume(cm3): 0.038200\n#"
+    },
+    {
+      "file": "isa_BP3D_4.0_obj_99/FJ2789.obj",
+      "sha256": "6b51f7e389da70fe5a128165073932cb98f1bf628a2ff46115c3a9f73e7a91d1",
+      "bytes": 165931,
+      "header": "#\n# The license for this database is specified in the Creative Commons Attribution-Share Alike 2.1 Japan. If you use data from this database, please be sure attribute this database as follows: \"BodyParts3D, (c)  The Database Center for Life Science licensed under CC Attribution-Share Alike 2.1 Japan\".\n# http://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html\n#\n#\n# Compatibility version : 4.0\n# File ID : FJ2789\n# Representation ID : BP8581\n# Build-up logic : FMA 3.0 is_a\n# Concept ID : FMA55237\n# English name : Median cricothyroid ligament\n# Bounds(mm): (-4.015200,-116.766000,1391.510000)-(2.707400,-108.959000,1404.450000)\n# Volume(cm3): 0.047900\n#"
+    },
+    {
+      "file": "isa_BP3D_4.0_obj_99/FJ2799.obj",
+      "sha256": "cf0213eeea0b73d9ab428e5caf50683475100d65d670d95a716ae1af1a541b03",
+      "bytes": 391682,
+      "header": "#\n# The license for this database is specified in the Creative Commons Attribution-Share Alike 2.1 Japan. If you use data from this database, please be sure attribute this database as follows: \"BodyParts3D, (c)  The Database Center for Life Science licensed under CC Attribution-Share Alike 2.1 Japan\".\n# http://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html\n#\n#\n# Compatibility version : 4.0\n# File ID : FJ2799\n# Representation ID : BP9077\n# Build-up logic : FMA 3.0 is_a\n# Concept ID : FMA46613\n# English name : Oblique part of right cricothyroid\n# Bounds(mm): (-13.171600,-109.689000,1388.290000)-(-4.844100,-93.509800,1401.400000)\n# Volume(cm3): 0.088900\n#"
+    },
+    {
+      "file": "isa_BP3D_4.0_obj_99/FJ2801.obj",
+      "sha256": "1611203625fd53e498d2b5cf40018ed71694a0d307c8502744f62687512fc19e",
+      "bytes": 238033,
+      "header": "#\n# The license for this database is specified in the Creative Commons Attribution-Share Alike 2.1 Japan. If you use data from this database, please be sure attribute this database as follows: \"BodyParts3D, (c)  The Database Center for Life Science licensed under CC Attribution-Share Alike 2.1 Japan\".\n# http://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html\n#\n#\n# Compatibility version : 4.0\n# File ID : FJ2801\n# Representation ID : BP8055\n# Build-up logic : FMA 3.0 is_a\n# Concept ID : FMA46611\n# English name : Straight part of right cricothyroid\n# Bounds(mm): (-12.019700,-111.490000,1388.260000)-(10.440000,-104.647000,1398.560100)\n# Volume(cm3): 0.043500\n#"
+    },
+    {
+      "file": "isa_BP3D_4.0_obj_99/FJ2808.obj",
+      "sha256": "48cd41bcd4044c7013ba10c971e212766afc970408f51875f9ef8e8c407c0687",
+      "bytes": 161651,
+      "header": "#\n# The license for this database is specified in the Creative Commons Attribution-Share Alike 2.1 Japan. If you use data from this database, please be sure attribute this database as follows: \"BodyParts3D, (c)  The Database Center for Life Science licensed under CC Attribution-Share Alike 2.1 Japan\".\n# http://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html\n#\n#\n# Compatibility version : 4.0\n# File ID : FJ2808\n# Representation ID : BP7901\n# Build-up logic : FMA 3.0 is_a\n# Concept ID : FMA55099\n# English name : Thyroid cartilage\n# Bounds(mm): (-19.980300,-122.446000,1391.410000)-(18.682500,-91.506100,1430.930100)\n# Volume(cm3): 3.434400\n#"
+    }
+  ],
+  "recommendation": "Keep both reference geometry controls unavailable and provide concept-only teaching. No fake source regions or replacement cartilage/arteries.",
+  "licence": "Existing BP3D metadata licence record/current publisher CC BY4.0; retained OBJ headers preserve legacy CC BY-SA2.1 Japan wording. No new source model imported."
+}
