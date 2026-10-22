@@ -1,0 +1,60 @@
+[
+  {
+    "id": "hra-thymus-female",
+    "title": "HRA \u00b7 Female thymus \u00b7 source versions qualified",
+    "url": "https://doi.org/10.48539/HBM956.TTND.385",
+    "section": "6 May 2022 \u00b7 metadata titles v1.2; male data/citation says v1.1; pinned v1.3 container",
+    "use": "Source geometry and exact metadata, CC BY 4.0. Upstream review is separate from Human Atlas approval.",
+    "license": "CC BY 4.0",
+    "accessed": "2026-10-22"
+  },
+  {
+    "id": "hra-thymus-male",
+    "title": "HRA \u00b7 Male thymus \u00b7 source versions qualified",
+    "url": "https://doi.org/10.48539/HBM823.SNLN.667",
+    "section": "6 May 2022 \u00b7 metadata titles v1.2; male data/citation says v1.1; pinned v1.3 container",
+    "use": "Source geometry and exact metadata, CC BY 4.0. Upstream review is separate from Human Atlas approval.",
+    "license": "CC BY 4.0",
+    "accessed": "2026-10-22"
+  },
+  {
+    "id": "leeds-thymus",
+    "title": "University of Leeds \u00b7 Thymus",
+    "url": "https://histology.leeds.ac.uk/home/lymphoid/thymus/",
+    "section": "Primary lymphoid role, cortex/medulla and epithelial tissue",
+    "use": "University teaching reference. Generic tissue relationships only; no copied images or fixed cell counts.",
+    "accessed": "2026-10-22"
+  },
+  {
+    "id": "columbia-thymus",
+    "title": "Columbia University \u00b7 Thymus",
+    "url": "https://histologylab.ctl.columbia.edu/lab08/thymus/",
+    "section": "Capsule/septa, epithelial-reticular cells and Hassall corpuscles",
+    "use": "University teaching reference; named slide ages apply to those slides, not to the atlas geometry. No copied media or age registration.",
+    "accessed": "2026-10-22"
+  },
+  {
+    "id": "yale-thymus",
+    "title": "Histology@Yale \u00b7 Immune system, thymus",
+    "url": "https://medcell.org/tbl/histology_of_the_immune_system/reading.php",
+    "section": "Thymus lobule, blood entry, cortical support and negative-selection context",
+    "use": "University teaching reference. Negative selection includes medulla and base of cortex; no mandatory single-location pipeline.",
+    "accessed": "2026-10-22"
+  },
+  {
+    "id": "bsi-thymus",
+    "title": "British Society for Immunology \u00b7 T-cell development in thymus",
+    "url": "https://www.immunology.org/public-information/bitesized-immunology/immune-development/t-cell-development-thymus",
+    "section": "Thymocytes, stromal interactions, positive selection and peripheral exit",
+    "use": "Official specialist-society teaching source. Mouse marker figure is not reused or presented as a human specimen; no fixed stage percentages.",
+    "accessed": "2026-10-22"
+  },
+  {
+    "id": "basel-thymus",
+    "title": "University of Basel \u00b7 Thymus, adult",
+    "url": "https://tales.nmc.unibas.ch/en/histology-12/lymphatische-organe-anatomische-mikroskopie-51/thymus-adult-327",
+    "section": "Human adult specimen \u00b7 qualitative thymic involution",
+    "use": "University human-specimen teaching reference. This separate specimen supplies no age or registration for the source meshes. Images are linked, not copied.",
+    "accessed": "2026-10-22"
+  }
+]

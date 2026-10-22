@@ -1,6 +1,20 @@
 # Human Atlas — private research prototype 0.20.0
 
 
+Two HRA lobe surfaces per female/male reference, with all 3334 positions/normals and 6594 ordered triangles preserved. All 33 prior GLBs unchanged. Visible Human provenance is linked, without population/sex-difference or cross-organ registration claims. Male right lobe has 60 source-index boundary edges; others 0. No nonmanifold edges, degenerates, duplicates or exact oriented position/normal triangle overlaps. Boundary counts do not establish functional closure or tissue volumes.
+
+Source age and degree of involution are unspecified. Original cortex, medulla, vessels, stroma, thymocytes and Hassall corpuscles are absent as segmented geometry. Metadata headings identify v1.2; male data-link/citation text says v1.1 while its download URL uses v1.2. Female internal anatomical_structure_of retains #VHFThymusV1.1, male #VHMThymus. All originals and raw fields retained. Left/right UBERON terms are exactlabel/URI matches and nonobsolete. Male COLOR_0/UV/material attributes remain in originals; runtime omits them for teaching materials. CC BY4.0, pinned ccf-releases b036a91aaf7234f462b1249d4a5f4fb0e982f412 v1.3 container.
+
+The original 12-target map separates tissue regions, thymocyte/epithelial populations, positive/negative selection, Hassall corpuscles, involution and entry/exit concepts. No mandatory one-location selection itinerary, fixed cell count, source-age inference, measured affinity/output, immune simulation or microscopic registration. Negative selection includes medulla and cortex-base context. The linked adult histology example and any source-article mouse illustration are distinct from the 3D sources; no external image or passage copied.
+
+Adds 5 guided steps and 4 questions. Totals: 15 tours, 74 steps, 56 questions, 1224 correction contexts across 27 modules. G34/A32 open; all 34 review gates open, reviewers null, acceptedPhases empty and medicalApproval false.
+
+Independent source/runtime comparison passes. Actual Three.js CPU: 110 routes, 8 mesh-visibility cases, 8 triangle-picking cases, 12 frame cases. Four offline projections visually inspected. Supported Chrome verifies all 12 pointer targets, keyboard, right-lobe reference switching, source-age/version limits, hide/restore, search, saved/reloaded state, exact clipboard URL and correction context. Upper/lower diagram layout inspected. WebGL could not start; actual 3D, Mac/iPad, accessibility, learner and independent scientific acceptance remain open.
+
+Next runnable audit: bounded thyroid source module with separate follicular/endocrine concepts. Immune-system and phase 5 acceptance remain unfinished.
+
+
+
 Seven objects per HRA catalogue female/male file: afferent vessel, capsule, follicle aggregate, efferent vessel, medulla, T-cell domain/paracortex and unresolved vascular aggregate. All 252530 positions/normals and 509326 ordered triangles preserve exact source payloads; all 31 prior GLBs unchanged. Source frames remain separate, without registration or donor-sex comparison.
 
 Metadata cites NIH Ce3D research with mouse/human caveats. The cited primary paper documents mouse research; exact GLB-to-specimen mapping, age and human donor identity remain unverified. File names and body-reference fields do not establish human specimen provenance. The source Yao_blood_vasculature name conflicts with Lymph vasculature label and UBERON:0004536 preferred lymph-vasculature term. All fields retained. The aggregate is qualified as unresolved, omitted from default overview/internal presets and never selected as a counterpart after file switching.

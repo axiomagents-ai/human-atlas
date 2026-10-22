@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "version": "0.24.0",
+  "entries": 4,
+  "originalFiles": 2,
+  "verticesCompared": 3334,
+  "normalsCompared": 3334,
+  "orderedTrianglesCompared": 6594,
+  "sourceIndexBoundaryEdges": {
+    "tm-female-1": 0,
+    "tm-female-2": 0,
+    "tm-male-1": 0,
+    "tm-male-2": 60
+  },
+  "sourceIndexNonManifoldEdges": {
+    "tm-female-1": 0,
+    "tm-female-2": 0,
+    "tm-male-1": 0,
+    "tm-male-2": 0
+  },
+  "earlier3DAssetsPreserved": 33,
+  "assets": {
+    "assets/female-thymus.glb": "2be55855a99e21a97fef5a246acee8e587dea971613eab199e00ef46a0db19af",
+    "assets/male-thymus.glb": "6255ad437336e577f9a7f54d14134870c6ef38355d9b69a593aa47306dce8db9"
+  },
+  "medicalApproval": false,
+  "browserTested": false
+}

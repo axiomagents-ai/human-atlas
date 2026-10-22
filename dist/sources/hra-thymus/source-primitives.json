@@ -1,0 +1,124 @@
+[
+  {
+    "id": "tm-female-1",
+    "sourceFile": "VH_F_Thymus.glb",
+    "sourceNode": 1,
+    "sourceMesh": 0,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "VH_F_thymus_lobe_L",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFThymusV1.1",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "left thymus lobe",
+      "ontologyid": "UBERON:0005457",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0005457",
+      "glb_file_of_single_organs": "VH_F_Thymus&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 1,
+      "NORMAL": 2
+    },
+    "vertices": 1074,
+    "triangles": 2144,
+    "positionSHA256": "103d3535b9709cb9efbeaed5a2b37c993dc47ca988d2af408a49e8a628c7abd5",
+    "normalSHA256": "340391d96efcc2df14625fe0e33764065559f51b2207c124e8c67582bd56518a",
+    "indexSHA256": "2ed637d79ef3a1190c3f273cfa023cfb012fe5ed561a169c1126d5c84b496a78",
+    "retained": true
+  },
+  {
+    "id": "tm-female-2",
+    "sourceFile": "VH_F_Thymus.glb",
+    "sourceNode": 2,
+    "sourceMesh": 1,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "VH_F_thymus_lobe_R",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFThymusV1.1",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "right thymus lobe",
+      "ontologyid": "UBERON:0005469",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0005469",
+      "glb_file_of_single_organs": "VH_F_Thymus&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 4,
+      "NORMAL": 5
+    },
+    "vertices": 862,
+    "triangles": 1720,
+    "positionSHA256": "d6bf3442aaeeae0610254a9e931edd054a34323795d660d0ea1ffb419c4f2111",
+    "normalSHA256": "585d41b7aedb9deb7d75abe727a2d0661820eb817d608ba1aeb568a0ec7c7b6e",
+    "indexSHA256": "4088a279b833f7218ec81812b3909468c2b568efa000d0a5849e465b7f144a4d",
+    "retained": true
+  },
+  {
+    "id": "tm-male-1",
+    "sourceFile": "VH_M_Thymus.glb",
+    "sourceNode": 1,
+    "sourceMesh": 0,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "VH_M_thymus_lobe_L",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMThymus",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "left thymus lobe",
+      "ontologyid": "UBERON:0005457",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0005457",
+      "glb_file_of_single_organs": "VH_M_Thymus&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 1,
+      "NORMAL": 2,
+      "COLOR_0": 3
+    },
+    "vertices": 789,
+    "triangles": 1574,
+    "positionSHA256": "19c047c874f6a7dcc0501c54085f5417900e737db41dda86d06c3c337a74e9a9",
+    "normalSHA256": "b2f201d35fbec2a062eee5475f9db2bc5cbe25059fe8d4a35c1ba11dca661ee6",
+    "indexSHA256": "81fa83fdf3be458cb4b9b171c78ad3f19f40ca29d86e347a18a379466b644875",
+    "retained": true
+  },
+  {
+    "id": "tm-male-2",
+    "sourceFile": "VH_M_Thymus.glb",
+    "sourceNode": 2,
+    "sourceMesh": 1,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceName": "VH_M_thymus_lobe_R",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMThymus",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "right thymus lobe",
+      "ontologyid": "UBERON:0005469",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0005469",
+      "glb_file_of_single_organs": "VH_M_Thymus&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 5,
+      "NORMAL": 6,
+      "COLOR_0": 7
+    },
+    "vertices": 609,
+    "triangles": 1156,
+    "positionSHA256": "9a83e3c134e6cb41cd086285d5cafb1962be8547ef712c477d4c322214ccc11e",
+    "normalSHA256": "7dd4679cba092c02b45bfdddc9214fd25099d03efbf4168cf349f59c2b45483c",
+    "indexSHA256": "d001870ac50f9cd775cb44c73d64dc6bd7d575eb8efa98f6f634995a28b360c6",
+    "retained": true
+  }
+]

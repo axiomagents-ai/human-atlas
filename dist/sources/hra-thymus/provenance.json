@@ -1,0 +1,19 @@
+{
+  "checkedDate": "2026-10-22",
+  "sourceDescription": {
+    "female": "Metadata credits Visible Human Female, NLM.",
+    "male": "Metadata credits Visible Human Male, NLM."
+  },
+  "age": "The retained organ metadata does not state specimen age. Do not infer organ developmental stage, involution, paediatric/adult proportions or sex differences from these meshes.",
+  "versionCaveats": [
+    "Female metadata title/data/citation identify v1.2 while source anatomical_structure_of retains #VHFThymusV1.1.",
+    "Male metadata heading identifies v1.2, but 3D Data link text and citation identify v1.1; URL belongs to v1.2 container. Male anatomical_structure_of is unversioned #VHMThymus.",
+    "Pinned repository v1.3 directory is distinct from linked organ version."
+  ],
+  "limitations": [
+    "Separate reference frames; no whole-body registration or quantitative donor-sex comparison.",
+    "Zero boundary counts do not establish anatomical closure, functional volume, lumen patency or absence of reconstruction simplification. Male right source lobe has60 boundaryedges.",
+    "Male COLOR_0 retained in original; runtime may omit for teaching materials with explicit transformation.",
+    "Metadata upstream reviewers have not reviewed Human Atlas."
+  ]
+}

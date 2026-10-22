@@ -1,5 +1,5 @@
 {
-  "version": "0.23.0",
+  "version": "0.24.0",
   "reviewStatus": "draft",
   "medicalApproval": false,
   "browserTested": false,
@@ -514,6 +514,43 @@
           "title": "Read the second entry route",
           "task": "HEVs admit circulating lymphocytes from blood; they are not afferent lymphatic vessels.",
           "href": "lymph.html#stage=micro&part=ln-s-hev"
+        }
+      ]
+    },
+    {
+      "id": "thymus-depth",
+      "title": "Thymus \u2192 tissue \u2192 T-cell development",
+      "intro": "Source anatomy and a separate qualitative development/tolerance concept.",
+      "steps": [
+        {
+          "id": "source",
+          "title": "Read the source coverage",
+          "task": "Inspect source labels and specimen limitations before entering the separate tissue concept.",
+          "href": "thymus.html"
+        },
+        {
+          "id": "regions",
+          "title": "Compare cortex and medulla",
+          "task": "Distinguish the dense cortical thymocyte context from the paler medullary context.",
+          "href": "thymus.html#stage=micro&part=tm-s-cortex"
+        },
+        {
+          "id": "cells",
+          "title": "Separate support and developing cells",
+          "task": "Compare epithelial stroma with thymocytes. They are different cell populations.",
+          "href": "thymus.html#stage=micro&part=tm-s-epithelium"
+        },
+        {
+          "id": "selection",
+          "title": "Compare selection concepts",
+          "task": "Positive and negative selection describe different survival and tolerance relationships, without a fixed single-location pipeline.",
+          "href": "thymus.html#stage=micro&part=tm-s-negative"
+        },
+        {
+          "id": "age",
+          "title": "Keep age evidence separate",
+          "task": "Explore qualitative involution without assigning an age or functional output to the source model.",
+          "href": "thymus.html#stage=micro&part=tm-s-involution"
         }
       ]
     }
@@ -2194,6 +2231,134 @@
       "expertReviewer": null,
       "expertReviewedAt": null,
       "contentVersion": "0.17.0"
+    },
+    {
+      "id": "thymus-role",
+      "prompt": "Which role belongs to the thymus?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Supporting T-cell development"
+        },
+        {
+          "id": "1",
+          "text": "Filtering afferent lymph through nodal sinuses"
+        },
+        {
+          "id": "2",
+          "text": "Making bile"
+        },
+        {
+          "id": "3",
+          "text": "Storing urine"
+        }
+      ],
+      "answer": "0",
+      "explanation": "The thymus provides an environment for developing T cells.",
+      "sources": [
+        "leeds-thymus"
+      ],
+      "href": "thymus.html#stage=micro&part=tm-s-role",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.17.0"
+    },
+    {
+      "id": "thymus-positive",
+      "prompt": "What does positive selection support?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Conversion of epithelial cells into T cells"
+        },
+        {
+          "id": "1",
+          "text": "Survival after appropriate self-peptide\u2013MHC recognition"
+        },
+        {
+          "id": "2",
+          "text": "Bile concentration"
+        },
+        {
+          "id": "3",
+          "text": "A measured lymph flow rate"
+        }
+      ],
+      "answer": "1",
+      "explanation": "The concept describes a survival relationship, not a numerical affinity test.",
+      "sources": [
+        "bsi-thymus"
+      ],
+      "href": "thymus.html#stage=micro&part=tm-s-positive",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.17.0"
+    },
+    {
+      "id": "thymus-epithelium",
+      "prompt": "How do epithelial stroma and thymocytes relate?",
+      "options": [
+        {
+          "id": "0",
+          "text": "They are the same cell type"
+        },
+        {
+          "id": "1",
+          "text": "They are two fluid spaces"
+        },
+        {
+          "id": "2",
+          "text": "Support cells and developing immune cells are distinct"
+        },
+        {
+          "id": "3",
+          "text": "Both are segmented blood vessels"
+        }
+      ],
+      "answer": "2",
+      "explanation": "The epithelial network supports a separate population of developing T cells.",
+      "sources": [
+        "columbia-thymus"
+      ],
+      "href": "thymus.html#stage=micro&part=tm-s-epithelium",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.17.0"
+    },
+    {
+      "id": "thymus-age",
+      "prompt": "What can the involution concept establish about source geometry?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Its exact donor age"
+        },
+        {
+          "id": "1",
+          "text": "A measured daily T-cell output"
+        },
+        {
+          "id": "2",
+          "text": "A calibrated cortex-to-fat ratio"
+        },
+        {
+          "id": "3",
+          "text": "No source age or functional output without matching evidence"
+        }
+      ],
+      "answer": "3",
+      "explanation": "The adult specimen is separate; age-related tissue changes do not date the 3D model.",
+      "sources": [
+        "basel-thymus"
+      ],
+      "href": "thymus.html#stage=micro&part=tm-s-involution",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.17.0"
     }
   ],
   "sources": [
@@ -2697,6 +2862,38 @@
       "section": "Follicle, germinal centre and B-cell context",
       "use": "Primary university teaching source for selected follicular concepts. No fixed cell distribution, immune simulation or copied image.",
       "accessed": "2026-10-21"
+    },
+    {
+      "id": "leeds-thymus",
+      "title": "University of Leeds \u00b7 Thymus",
+      "url": "https://histology.leeds.ac.uk/home/lymphoid/thymus/",
+      "section": "Primary lymphoid role, cortex/medulla and epithelial tissue",
+      "use": "University teaching reference. Generic tissue relationships only; no copied images or fixed cell counts.",
+      "accessed": "2026-10-22"
+    },
+    {
+      "id": "bsi-thymus",
+      "title": "British Society for Immunology \u00b7 T-cell development in thymus",
+      "url": "https://www.immunology.org/public-information/bitesized-immunology/immune-development/t-cell-development-thymus",
+      "section": "Thymocytes, stromal interactions, positive selection and peripheral exit",
+      "use": "Official specialist-society teaching source. Mouse marker figure is not reused or presented as a human specimen; no fixed stage percentages.",
+      "accessed": "2026-10-22"
+    },
+    {
+      "id": "columbia-thymus",
+      "title": "Columbia University \u00b7 Thymus",
+      "url": "https://histologylab.ctl.columbia.edu/lab08/thymus/",
+      "section": "Capsule/septa, epithelial-reticular cells and Hassall corpuscles",
+      "use": "University teaching reference; named slide ages apply to those slides, not to the atlas geometry. No copied media or age registration.",
+      "accessed": "2026-10-22"
+    },
+    {
+      "id": "basel-thymus",
+      "title": "University of Basel \u00b7 Thymus, adult",
+      "url": "https://tales.nmc.unibas.ch/en/histology-12/lymphatische-organe-anatomische-mikroskopie-51/thymus-adult-327",
+      "section": "Human adult specimen \u00b7 qualitative thymic involution",
+      "use": "University human-specimen teaching reference. This separate specimen supplies no age or registration for the source meshes. Images are linked, not copied.",
+      "accessed": "2026-10-22"
     }
   ]
 }

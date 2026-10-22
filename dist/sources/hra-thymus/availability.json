@@ -1,0 +1,35 @@
+{
+  "checkedDate": "2026-10-22",
+  "pinnedCommit": "b036a91aaf7234f462b1249d4a5f4fb0e982f412",
+  "currentHead": "b036a91aaf7234f462b1249d4a5f4fb0e982f412",
+  "treeSHA256": "01365974785c6705e9d4681beb905f72572ab48abac33f7a0656bf22afa90fc2",
+  "availableFiles": [
+    "v1.3/2d-ftu/2d-ftu-thymus-thymus-lobule.ai",
+    "v1.3/2d-ftu/2d-ftu-thymus-thymus-lobule.png",
+    "v1.3/2d-ftu/2d-ftu-thymus-thymus-lobule.svg",
+    "v1.3/asct-b/asct-b-vh-thymus.csv",
+    "v1.3/docs/2d-ftu/2d-ftu-thymus-thymus-lobule.html",
+    "v1.3/docs/asct-b/asct-b-vh-thymus.html",
+    "v1.3/docs/ref-organs/thymus-female.html",
+    "v1.3/docs/ref-organs/thymus-male.html",
+    "v1.3/markdown/2d-ftu/2d-ftu-thymus-thymus-lobule.md",
+    "v1.3/markdown/asct-b/asct-b-vh-thymus.md",
+    "v1.3/markdown/ref-organs/thymus-female.md",
+    "v1.3/markdown/ref-organs/thymus-male.md",
+    "v1.3/models/VH_F_Thymus.glb",
+    "v1.3/models/VH_M_Thymus.glb",
+    "v1.3/xml/2d-ftu-thymus-thymus-lobule.xml",
+    "v1.3/xml/asct-b-vh-thymus.xml"
+  ],
+  "selected": {
+    "female": [
+      "VH_F_Thymus.glb",
+      "thymus-female.md"
+    ],
+    "male": [
+      "VH_M_Thymus.glb",
+      "thymus-male.md"
+    ]
+  },
+  "sourceCoverage": "Two gross lobes per reference; no supplied microscopic cortex/medulla/lobule, capsule, vessels or cells in selected GLBs."
+}

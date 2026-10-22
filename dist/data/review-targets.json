@@ -1,5 +1,5 @@
 {
-  "version": "0.23.0",
+  "version": "0.24.0",
   "modules": [
     {
       "id": "body",
@@ -6883,6 +6883,109 @@
       ]
     },
     {
+      "id": "thymus",
+      "title": "Thymus, T cells & selection",
+      "href": "thymus.html",
+      "targets": [
+        {
+          "id": "tm-female-1",
+          "name": "Left thymus lobe",
+          "href": "thymus.html#stage=anatomy&reference=female&structure=tm-female-1",
+          "reference": "female"
+        },
+        {
+          "id": "tm-female-2",
+          "name": "Right thymus lobe",
+          "href": "thymus.html#stage=anatomy&reference=female&structure=tm-female-2",
+          "reference": "female"
+        },
+        {
+          "id": "tm-male-1",
+          "name": "Left thymus lobe",
+          "href": "thymus.html#stage=anatomy&reference=male&structure=tm-male-1",
+          "reference": "male"
+        },
+        {
+          "id": "tm-male-2",
+          "name": "Right thymus lobe",
+          "href": "thymus.html#stage=anatomy&reference=male&structure=tm-male-2",
+          "reference": "male"
+        },
+        {
+          "id": "tm-s-role",
+          "name": "T-cell development",
+          "href": "thymus.html#stage=micro&part=tm-s-role",
+          "reference": null
+        },
+        {
+          "id": "tm-s-capsule",
+          "name": "Capsule and septa",
+          "href": "thymus.html#stage=micro&part=tm-s-capsule",
+          "reference": null
+        },
+        {
+          "id": "tm-s-cortex",
+          "name": "Cortex",
+          "href": "thymus.html#stage=micro&part=tm-s-cortex",
+          "reference": null
+        },
+        {
+          "id": "tm-s-medulla",
+          "name": "Medulla",
+          "href": "thymus.html#stage=micro&part=tm-s-medulla",
+          "reference": null
+        },
+        {
+          "id": "tm-s-thymocyte",
+          "name": "Thymocyte",
+          "href": "thymus.html#stage=micro&part=tm-s-thymocyte",
+          "reference": null
+        },
+        {
+          "id": "tm-s-epithelium",
+          "name": "Epithelial stroma",
+          "href": "thymus.html#stage=micro&part=tm-s-epithelium",
+          "reference": null
+        },
+        {
+          "id": "tm-s-positive",
+          "name": "Positive selection",
+          "href": "thymus.html#stage=micro&part=tm-s-positive",
+          "reference": null
+        },
+        {
+          "id": "tm-s-negative",
+          "name": "Negative selection",
+          "href": "thymus.html#stage=micro&part=tm-s-negative",
+          "reference": null
+        },
+        {
+          "id": "tm-s-hassall",
+          "name": "Hassall corpuscles",
+          "href": "thymus.html#stage=micro&part=tm-s-hassall",
+          "reference": null
+        },
+        {
+          "id": "tm-s-entry",
+          "name": "Blood-borne progenitor entry",
+          "href": "thymus.html#stage=micro&part=tm-s-entry",
+          "reference": null
+        },
+        {
+          "id": "tm-s-exit",
+          "name": "T-cell exit",
+          "href": "thymus.html#stage=micro&part=tm-s-exit",
+          "reference": null
+        },
+        {
+          "id": "tm-s-involution",
+          "name": "Age-related involution",
+          "href": "thymus.html#stage=micro&part=tm-s-involution",
+          "reference": null
+        }
+      ]
+    },
+    {
       "id": "proteasome",
       "title": "Human 20S proteasome",
       "href": "molecular.html#entry=proteasome",
@@ -7371,6 +7474,30 @@
           "id": "lymph-follicle",
           "name": "What distinguishes a secondary follicle?",
           "href": "learn.html#mode=practice&question=lymph-follicle",
+          "reference": null
+        },
+        {
+          "id": "thymus-role",
+          "name": "Which role belongs to the thymus?",
+          "href": "learn.html#mode=practice&question=thymus-role",
+          "reference": null
+        },
+        {
+          "id": "thymus-positive",
+          "name": "What does positive selection support?",
+          "href": "learn.html#mode=practice&question=thymus-positive",
+          "reference": null
+        },
+        {
+          "id": "thymus-epithelium",
+          "name": "How do epithelial stroma and thymocytes relate?",
+          "href": "learn.html#mode=practice&question=thymus-epithelium",
+          "reference": null
+        },
+        {
+          "id": "thymus-age",
+          "name": "What can the involution concept establish about source geometry?",
+          "href": "learn.html#mode=practice&question=thymus-age",
           "reference": null
         }
       ]

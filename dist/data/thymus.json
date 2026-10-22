@@ -1,0 +1,276 @@
+[
+  {
+    "ontologyLabel": "left thymus lobe",
+    "id": "tm-female-1",
+    "name": "Left thymus lobe",
+    "reference": "female",
+    "group": "region",
+    "role": "UBERON:0005457",
+    "summary": "A supplied thymus lobe surface retained in its original source frame. Cortex, medulla, cells and functional tissue volume are not segmented by this object.",
+    "sourceName": "VH_F_thymus_lobe_L",
+    "sourceLabel": "left thymus lobe",
+    "sourceConcept": "UBERON:0005457",
+    "sourceNode": 1,
+    "sourceMesh": 0,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceFile": "VH_F_Thymus.glb",
+    "sourceSHA256": "fce2572d19c72282353730aaa30e2a25cef0b49c2e9fce3512e329f7dcc276a4",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFThymusV1.1",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "left thymus lobe",
+      "ontologyid": "UBERON:0005457",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0005457",
+      "glb_file_of_single_organs": "VH_F_Thymus&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 1,
+      "NORMAL": 2
+    },
+    "identityUncertain": false,
+    "labelNote": "Visible Human-derived lobe surface. No specimen age is provided here; lobe shape does not identify developmental stage or involution. Organ metadata v1.2 differs from female internal #VHFThymusV1.1; male retains #VHMThymus. Male metadata heading says v1.2 but data-link/citation text says v1.1. Original fields are preserved.",
+    "sources": [
+      "hra-thymus-female"
+    ],
+    "synonyms": [
+      "left thymus lobe",
+      "left thymus lobe",
+      "thymus lobe L",
+      "female"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.24.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 1074,
+    "triangles": 2144,
+    "positionSHA256": "103d3535b9709cb9efbeaed5a2b37c993dc47ca988d2af408a49e8a628c7abd5",
+    "normalSHA256": "340391d96efcc2df14625fe0e33764065559f51b2207c124e8c67582bd56518a",
+    "indexSHA256": "2ed637d79ef3a1190c3f273cfa023cfb012fe5ed561a169c1126d5c84b496a78",
+    "bounds": [
+      [
+        -0.008102339692413807,
+        0.444137305021286,
+        -0.05041510984301567
+      ],
+      [
+        0.06538226455450058,
+        0.5677068829536438,
+        0.003347811521962285
+      ]
+    ]
+  },
+  {
+    "ontologyLabel": "right thymus lobe",
+    "id": "tm-female-2",
+    "name": "Right thymus lobe",
+    "reference": "female",
+    "group": "region",
+    "role": "UBERON:0005469",
+    "summary": "A supplied thymus lobe surface retained in its original source frame. Cortex, medulla, cells and functional tissue volume are not segmented by this object.",
+    "sourceName": "VH_F_thymus_lobe_R",
+    "sourceLabel": "right thymus lobe",
+    "sourceConcept": "UBERON:0005469",
+    "sourceNode": 2,
+    "sourceMesh": 1,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceFile": "VH_F_Thymus.glb",
+    "sourceSHA256": "fce2572d19c72282353730aaa30e2a25cef0b49c2e9fce3512e329f7dcc276a4",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFThymusV1.1",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "right thymus lobe",
+      "ontologyid": "UBERON:0005469",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0005469",
+      "glb_file_of_single_organs": "VH_F_Thymus&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 4,
+      "NORMAL": 5
+    },
+    "identityUncertain": false,
+    "labelNote": "Visible Human-derived lobe surface. No specimen age is provided here; lobe shape does not identify developmental stage or involution. Organ metadata v1.2 differs from female internal #VHFThymusV1.1; male retains #VHMThymus. Male metadata heading says v1.2 but data-link/citation text says v1.1. Original fields are preserved.",
+    "sources": [
+      "hra-thymus-female"
+    ],
+    "synonyms": [
+      "right thymus lobe",
+      "right thymus lobe",
+      "thymus lobe R",
+      "female"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.24.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 862,
+    "triangles": 1720,
+    "positionSHA256": "d6bf3442aaeeae0610254a9e931edd054a34323795d660d0ea1ffb419c4f2111",
+    "normalSHA256": "585d41b7aedb9deb7d75abe727a2d0661820eb817d608ba1aeb568a0ec7c7b6e",
+    "indexSHA256": "4088a279b833f7218ec81812b3909468c2b568efa000d0a5849e465b7f144a4d",
+    "bounds": [
+      [
+        -0.02065114863216877,
+        0.44433173537254333,
+        -0.04854824021458626
+      ],
+      [
+        0.01644360087811947,
+        0.5630601644515991,
+        0.0010746049229055643
+      ]
+    ]
+  },
+  {
+    "ontologyLabel": "left thymus lobe",
+    "id": "tm-male-1",
+    "name": "Left thymus lobe",
+    "reference": "male",
+    "group": "region",
+    "role": "UBERON:0005457",
+    "summary": "A supplied thymus lobe surface retained in its original source frame. Cortex, medulla, cells and functional tissue volume are not segmented by this object.",
+    "sourceName": "VH_M_thymus_lobe_L",
+    "sourceLabel": "left thymus lobe",
+    "sourceConcept": "UBERON:0005457",
+    "sourceNode": 1,
+    "sourceMesh": 0,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceFile": "VH_M_Thymus.glb",
+    "sourceSHA256": "fd048515346fce788ade60c618743c875d26dd837815ab83f555c1ee2ff0a10d",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMThymus",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "left thymus lobe",
+      "ontologyid": "UBERON:0005457",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0005457",
+      "glb_file_of_single_organs": "VH_M_Thymus&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 1,
+      "NORMAL": 2,
+      "COLOR_0": 3
+    },
+    "identityUncertain": false,
+    "labelNote": "Visible Human-derived lobe surface. No specimen age is provided here; lobe shape does not identify developmental stage or involution. Organ metadata v1.2 differs from female internal #VHFThymusV1.1; male retains #VHMThymus. Male metadata heading says v1.2 but data-link/citation text says v1.1. Original fields are preserved.",
+    "sources": [
+      "hra-thymus-male"
+    ],
+    "synonyms": [
+      "left thymus lobe",
+      "left thymus lobe",
+      "thymus lobe L",
+      "male"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.24.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 789,
+    "triangles": 1574,
+    "positionSHA256": "19c047c874f6a7dcc0501c54085f5417900e737db41dda86d06c3c337a74e9a9",
+    "normalSHA256": "b2f201d35fbec2a062eee5475f9db2bc5cbe25059fe8d4a35c1ba11dca661ee6",
+    "indexSHA256": "81fa83fdf3be458cb4b9b171c78ad3f19f40ca29d86e347a18a379466b644875",
+    "bounds": [
+      [
+        -0.026719531044363976,
+        0.5001416802406311,
+        0.025749249383807182
+      ],
+      [
+        -0.0070663639344275,
+        0.5758303999900818,
+        0.05835413932800293
+      ]
+    ]
+  },
+  {
+    "ontologyLabel": "right thymus lobe",
+    "id": "tm-male-2",
+    "name": "Right thymus lobe",
+    "reference": "male",
+    "group": "region",
+    "role": "UBERON:0005469",
+    "summary": "A supplied thymus lobe surface retained in its original source frame. Cortex, medulla, cells and functional tissue volume are not segmented by this object.",
+    "sourceName": "VH_M_thymus_lobe_R",
+    "sourceLabel": "right thymus lobe",
+    "sourceConcept": "UBERON:0005469",
+    "sourceNode": 2,
+    "sourceMesh": 1,
+    "sourceParent": 0,
+    "sourceAncestors": [
+      0
+    ],
+    "sourceFile": "VH_M_Thymus.glb",
+    "sourceSHA256": "fd048515346fce788ade60c618743c875d26dd837815ab83f555c1ee2ff0a10d",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMThymus",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "right thymus lobe",
+      "ontologyid": "UBERON:0005469",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0005469",
+      "glb_file_of_single_organs": "VH_M_Thymus&lf;"
+    },
+    "sourceMaterial": 0,
+    "sourceAttributes": {
+      "POSITION": 5,
+      "NORMAL": 6,
+      "COLOR_0": 7
+    },
+    "identityUncertain": false,
+    "labelNote": "Visible Human-derived lobe surface. No specimen age is provided here; lobe shape does not identify developmental stage or involution. Organ metadata v1.2 differs from female internal #VHFThymusV1.1; male retains #VHMThymus. Male metadata heading says v1.2 but data-link/citation text says v1.1. Original fields are preserved.",
+    "sources": [
+      "hra-thymus-male"
+    ],
+    "synonyms": [
+      "right thymus lobe",
+      "right thymus lobe",
+      "thymus lobe R",
+      "male"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.24.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 609,
+    "triangles": 1156,
+    "positionSHA256": "9a83e3c134e6cb41cd086285d5cafb1962be8547ef712c477d4c322214ccc11e",
+    "normalSHA256": "7dd4679cba092c02b45bfdddc9214fd25099d03efbf4168cf349f59c2b45483c",
+    "indexSHA256": "d001870ac50f9cd775cb44c73d64dc6bd7d575eb8efa98f6f634995a28b360c6",
+    "bounds": [
+      [
+        -0.022744007408618927,
+        0.500427782535553,
+        0.033252134919166565
+      ],
+      [
+        0.010280323214828968,
+        0.573623538017273,
+        0.06082838028669357
+      ]
+    ]
+  }
+]

@@ -1,0 +1,112 @@
+{
+  "_embedded" : {
+    "terms" : [ {
+      "iri" : "http://purl.obolibrary.org/obo/UBERON_0005469",
+      "lang" : "en",
+      "description" : [ "A thymus lobe that is in the right side of a thymus." ],
+      "synonyms" : [ "right lobe of thymus", "right thymic lobe" ],
+      "annotation" : {
+        "database_cross_reference" : [ "FMA:71194", "RETIRED_EHDAA2:0001758", "SCTID:187981000" ],
+        "depiction" : [ "https://cdn.humanatlas.io/digital-objects/ref-organ/thymus-female/v1.3/assets/3d-vh-f-thymus.glb", "https://cdn.humanatlas.io/digital-objects/ref-organ/thymus-male/v1.3/assets/3d-vh-m-thymus.glb" ],
+        "id" : [ "UBERON:0005469" ],
+        "implements_design_pattern" : [ "https://github.com/obophenotype/uberon/wiki/Modeling-paired-structures-Design-Pattern" ]
+      },
+      "label" : "right thymus lobe",
+      "ontology_name" : "uberon",
+      "ontology_prefix" : "UBERON",
+      "ontology_iri" : "http://purl.obolibrary.org/obo/uberon.owl",
+      "is_obsolete" : false,
+      "term_replaced_by" : null,
+      "is_defining_ontology" : true,
+      "has_children" : false,
+      "is_root" : false,
+      "short_form" : "UBERON_0005469",
+      "obo_id" : "UBERON:0005469",
+      "in_subset" : [ "human_subset", "mouse_subset" ],
+      "obo_definition_citation" : [ {
+        "definition" : "A thymus lobe that is in the right side of a thymus.",
+        "oboXrefs" : [ {
+          "database" : "OBOL",
+          "id" : "automatic",
+          "description" : null,
+          "url" : null
+        } ]
+      } ],
+      "obo_xref" : [ {
+        "database" : "FMA",
+        "id" : "71194",
+        "description" : null,
+        "url" : "http://purl.org/sig/ont/fma/71194"
+      }, {
+        "database" : "RETIRED_EHDAA2",
+        "id" : "0001758",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/EHDAA2_0001758"
+      }, {
+        "database" : "SCTID",
+        "id" : "187981000",
+        "description" : null,
+        "url" : "http://purl.bioontology.org/ontology/SNOMEDCT/187981000"
+      } ],
+      "obo_synonym" : [ {
+        "name" : "right lobe of thymus",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "71194",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/71194"
+        } ]
+      }, {
+        "name" : "right thymic lobe",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "71194",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/71194"
+        } ]
+      } ],
+      "is_preferred_root" : false,
+      "_links" : {
+        "self" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0005469?lang=en"
+        },
+        "parents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0005469/parents"
+        },
+        "ancestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0005469/ancestors"
+        },
+        "hierarchicalParents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0005469/hierarchicalParents"
+        },
+        "hierarchicalAncestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0005469/hierarchicalAncestors"
+        },
+        "jstree" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0005469/jstree"
+        },
+        "graph" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0005469/graph"
+        },
+        "in_right_side_of" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0005469/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FBSPO_0000121"
+        }
+      }
+    } ]
+  },
+  "_links" : {
+    "self" : {
+      "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0005469"
+    }
+  },
+  "page" : {
+    "size" : 1,
+    "totalElements" : 1,
+    "totalPages" : 1,
+    "number" : 0
+  }
+}

@@ -1,0 +1,28 @@
+[
+  {
+    "curie": "UBERON:0005457",
+    "canonicalLookupIRI": "http://purl.obolibrary.org/obo/UBERON_0005457",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0005457",
+    "sha256": "217e0f38e273cbb32b5c1bc779d415c0b8d490e6d3ccc59d5cb23233a8d890a0",
+    "terms": [
+      {
+        "label": "left thymus lobe",
+        "iri": "http://purl.obolibrary.org/obo/UBERON_0005457",
+        "isObsolete": false
+      }
+    ]
+  },
+  {
+    "curie": "UBERON:0005469",
+    "canonicalLookupIRI": "http://purl.obolibrary.org/obo/UBERON_0005469",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0005469",
+    "sha256": "f3890e75e28ed419bebb7f5df34ee5cfeeb1a52b5cb5aad0af6a1e3b0ff5e398",
+    "terms": [
+      {
+        "label": "right thymus lobe",
+        "iri": "http://purl.obolibrary.org/obo/UBERON_0005469",
+        "isObsolete": false
+      }
+    ]
+  }
+]

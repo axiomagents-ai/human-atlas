@@ -1,0 +1,72 @@
+{
+  "female": [
+    {
+      "children": [
+        1,
+        2
+      ],
+      "name": "VH_F_thymus"
+    },
+    {
+      "mesh": 0,
+      "name": "VH_F_thymus_lobe_L",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFThymusV1.1",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "left thymus lobe",
+        "ontologyid": "UBERON:0005457",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0005457",
+        "glb_file_of_single_organs": "VH_F_Thymus&lf;"
+      }
+    },
+    {
+      "mesh": 1,
+      "name": "VH_F_thymus_lobe_R",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFThymusV1.1",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "right thymus lobe",
+        "ontologyid": "UBERON:0005469",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0005469",
+        "glb_file_of_single_organs": "VH_F_Thymus&lf;"
+      }
+    }
+  ],
+  "male": [
+    {
+      "children": [
+        1,
+        2
+      ],
+      "name": "VH_M_thymus"
+    },
+    {
+      "mesh": 0,
+      "name": "VH_M_thymus_lobe_L",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMThymus",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "left thymus lobe",
+        "ontologyid": "UBERON:0005457",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0005457",
+        "glb_file_of_single_organs": "VH_M_Thymus&lf;"
+      }
+    },
+    {
+      "mesh": 1,
+      "name": "VH_M_thymus_lobe_R",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMThymus",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "right thymus lobe",
+        "ontologyid": "UBERON:0005469",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0005469",
+        "glb_file_of_single_organs": "VH_M_Thymus&lf;"
+      }
+    }
+  ]
+}

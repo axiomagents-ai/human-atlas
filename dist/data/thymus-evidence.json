@@ -1,0 +1,117 @@
+{
+  "version": "0.24.0",
+  "accessed": "2026-10-22",
+  "reviewStatus": "draft",
+  "expertReviewer": null,
+  "expertReviewedAt": null,
+  "medicalApproval": false,
+  "browserTested": false,
+  "upstreamCommit": "b036a91aaf7234f462b1249d4a5f4fb0e982f412",
+  "license": "CC BY 4.0",
+  "inputs": [
+    {
+      "file": "VH_F_Thymus.glb",
+      "bytes": 71928,
+      "sha256": "fce2572d19c72282353730aaa30e2a25cef0b49c2e9fce3512e329f7dcc276a4",
+      "metadata": "thymus-female.md",
+      "metadataSHA256": "0068b804eb17dfba9a2b399c9f3d1a2ca5637099231fae4e1e01b7109fe0a2ab",
+      "reference": "female",
+      "sourceId": "hra-thymus-female",
+      "sourceVersion": "metadata v1.2; internal field V1.1",
+      "date": "2022-05-06",
+      "doi": "https://doi.org/10.48539/HBM956.TTND.385",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/models/VH_F_Thymus.glb",
+      "metadataURL": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/markdown/ref-organs/thymus-female.md"
+    },
+    {
+      "file": "VH_M_Thymus.glb",
+      "bytes": 74876,
+      "sha256": "fd048515346fce788ade60c618743c875d26dd837815ab83f555c1ee2ff0a10d",
+      "metadata": "thymus-male.md",
+      "metadataSHA256": "cc3698ddb9b4ac6f8838992584b9335cf7ceacf47b8f6a8540f6720b3ad57d8f",
+      "reference": "male",
+      "sourceId": "hra-thymus-male",
+      "sourceVersion": "metadata title v1.2; data-link/citation v1.1",
+      "date": "2022-05-06",
+      "doi": "https://doi.org/10.48539/HBM823.SNLN.667",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/models/VH_M_Thymus.glb",
+      "metadataURL": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/markdown/ref-organs/thymus-male.md"
+    }
+  ],
+  "assets": [
+    {
+      "file": "assets/female-thymus.glb",
+      "bytes": 94936,
+      "sha256": "2be55855a99e21a97fef5a246acee8e587dea971613eab199e00ef46a0db19af",
+      "objects": 2,
+      "triangles": 3864,
+      "source": "hra-thymus-female",
+      "bounds": [
+        [
+          -0.02065114863216877,
+          0.444137305021286,
+          -0.05041510984301567
+        ],
+        [
+          0.06538226455450058,
+          0.5677068829536438,
+          0.003347811521962285
+        ]
+      ]
+    },
+    {
+      "file": "assets/male-thymus.glb",
+      "bytes": 68392,
+      "sha256": "6255ad437336e577f9a7f54d14134870c6ef38355d9b69a593aa47306dce8db9",
+      "objects": 2,
+      "triangles": 2730,
+      "source": "hra-thymus-male",
+      "bounds": [
+        [
+          -0.026719531044363976,
+          0.5001416802406311,
+          0.025749249383807182
+        ],
+        [
+          0.010280323214828968,
+          0.5758303999900818,
+          0.06082838028669357
+        ]
+      ]
+    }
+  ],
+  "counts": {
+    "female": {
+      "objects": 2,
+      "vertices": 1936,
+      "normals": 1936,
+      "triangles": 3864
+    },
+    "male": {
+      "objects": 2,
+      "vertices": 1398,
+      "normals": 1398,
+      "triangles": 2730
+    }
+  },
+  "preservation": {
+    "baseline": "sources/hra-thymus/baseline-0.23-assets.json",
+    "sha256": "dcfbec126100ef1830227e9069d7a37eda24cdd4978b4ac83c7e606e49b09887",
+    "priorAssets": 33
+  },
+  "transformations": [
+    "All four source objects retained: Float32 positions/normals byte for byte, respecting byteStride; every ordered triangle index value retained as UInt32.",
+    "Source metre coordinates and axes retained. No node transforms, decimation, smoothing, repair, weld, mirroring, rescaling, registration or source movement. Active scene recentered only for display.",
+    "Original UVs/materials and male COLOR_0 vertex colours omitted or replaced for teaching colours. Complete attributes and exact hierarchy remain in retained original GLBs and source catalogue."
+  ],
+  "limitations": [
+    "Separate Visible Human-derived female/male HRA references, not population norms, sex-difference evidence or registered to other organ modules.",
+    "Two source lobes per reference. Cortex, medulla, septa, vessels, epithelial stroma, thymocytes and Hassall corpuscles have no segmented counterparts here. No source age, developmental stage or involution measurement is supplied.",
+    "Male right lobe node2 has60 source-index boundary edges; others0. Zero boundary edges do not establish tissue volume, vascular patency or a complete functional organ. No repairs, smoothing, welding, rescaling or source movement.",
+    "Organ metadata v1.2 in pinned v1.3 container; female anatomical_structure_of retains #VHFThymusV1.1, male #VHMThymus. Male metadata heading says v1.2 while its data-link/citation text says v1.1; the URL uses v1.2. All raw fields remain explicit.",
+    "Original12-target tissue/development concept is separate from source anatomy. Cortex/medulla, thymocyte/epithelial stroma, selection/tolerance and blood entry/exit are qualitative. No mandatory one-location selection pipeline, cell tracking, fixed counts, immune simulation or microscopic source registration.",
+    "Age-related involution is a general concept, not a diagnosis or a measured change of these source references. No inferred donor age, complete disappearance claim or functional immune assessment.",
+    "Earlier33GLBs unchanged. Original concept text/SVG; institutional primary references linked, no third-party media/passages copied. Upstream reviewers have not approved Human Atlas. Independent anatomy/immunology/histology/illustration, actual WebGL/device, accessibility and learner acceptance remain open."
+  ],
+  "browserInspectionRecord": "data/thymus-browser-check.json"
+}
