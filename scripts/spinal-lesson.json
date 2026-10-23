@@ -1,0 +1,315 @@
+{
+  "parts": [
+    {
+      "id": "sc-s-gray",
+      "name": "Spinal gray matter",
+      "text": "The inner gray matter includes neuronal cell bodies, dendrites and glia.",
+      "detail": "Its outline changes along the cord; this generic shape has no measured proportions.",
+      "sources": [
+        "leeds-spinal-tissue"
+      ],
+      "stage": "micro",
+      "step": 1,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.29.0"
+    },
+    {
+      "id": "sc-s-white",
+      "name": "Spinal white matter",
+      "text": "White matter surrounds the central gray matter and contains many myelinated axons.",
+      "detail": "Tissue colours are teaching colours, not a staining result or a tract reconstruction.",
+      "sources": [
+        "leeds-spinal-tissue"
+      ],
+      "stage": "micro",
+      "step": 2,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.29.0"
+    },
+    {
+      "id": "sc-s-dorsal-horn",
+      "name": "Dorsal horn",
+      "text": "Dorsal gray matter receives and processes sensory input.",
+      "detail": "Dorsal means posterior here. This is distinct from the dorsal root outside the cord.",
+      "sources": [
+        "uth-spinal-anatomy"
+      ],
+      "stage": "micro",
+      "step": 3,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.29.0"
+    },
+    {
+      "id": "sc-s-ventral-horn",
+      "name": "Ventral horn",
+      "text": "Ventral gray matter contains motor neurons whose axons reach skeletal muscle.",
+      "detail": "Ventral means anterior here. A horn is gray matter; a root is an axon route.",
+      "sources": [
+        "uth-spinal-anatomy"
+      ],
+      "stage": "micro",
+      "step": 4,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.29.0"
+    },
+    {
+      "id": "sc-s-central-canal",
+      "name": "Central-canal concept",
+      "text": "Ependymal cells line the spinal central canal.",
+      "detail": "The drawn opening is an anatomical concept, not evidence of lumen patency, continuity or size in a source model.",
+      "sources": [
+        "yale-spinal-ependymal"
+      ],
+      "stage": "micro",
+      "step": 5,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.29.0"
+    },
+    {
+      "id": "sc-s-dorsal-root",
+      "name": "Dorsal root · sensory entry",
+      "text": "Sensory afferent axons enter the cord through a dorsal root.",
+      "detail": "The arrow indicates travel toward the CNS. It does not specify a complete sensory pathway.",
+      "sources": [
+        "yale-spinal-cord"
+      ],
+      "stage": "micro",
+      "step": 6,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.29.0"
+    },
+    {
+      "id": "sc-s-ganglion",
+      "name": "Dorsal root ganglion",
+      "text": "Sensory neuron cell bodies lie in the dorsal root ganglion.",
+      "detail": "A pseudounipolar neuron has peripheral and central branches; its soma is outside the cord.",
+      "sources": [
+        "yale-spinal-ganglion"
+      ],
+      "stage": "micro",
+      "step": 7,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.29.0"
+    },
+    {
+      "id": "sc-s-ventral-root",
+      "name": "Ventral root · motor exit",
+      "text": "Motor efferent axons leave the cord through a ventral root.",
+      "detail": "The selected skeletal-motor example is not a complete representation of all ventral-root fibres.",
+      "sources": [
+        "yale-spinal-cord"
+      ],
+      "stage": "micro",
+      "step": 8,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.29.0"
+    },
+    {
+      "id": "sc-s-spinal-nerve",
+      "name": "Mixed spinal nerve",
+      "text": "Dorsal and ventral root fibres join in a spinal nerve containing sensory and motor axons.",
+      "detail": "Mixed describes different axons together, not one axon reversing between sensory and motor roles.",
+      "sources": [
+        "uth-spinal-anatomy"
+      ],
+      "stage": "micro",
+      "step": 9,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.29.0"
+    },
+    {
+      "id": "sc-s-interneuron",
+      "name": "Spinal interneuron",
+      "text": "Interneurons connect neurons within spinal circuits.",
+      "detail": "Their effects can be excitatory or inhibitory. The example is not a complete reflex circuit.",
+      "sources": [
+        "uth-spinal-synapses",
+        "uth-spinal-motor"
+      ],
+      "stage": "micro",
+      "step": 10,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.29.0"
+    },
+    {
+      "id": "sc-s-ascending",
+      "name": "Ascending route concept",
+      "text": "Ascending axon pathways convey information toward higher CNS levels.",
+      "detail": "This direction symbol has no named tract boundary, crossing point or source registration.",
+      "sources": [
+        "uth-spinal-anatomy"
+      ],
+      "stage": "micro",
+      "step": 11,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.29.0"
+    },
+    {
+      "id": "sc-s-descending",
+      "name": "Descending route concept",
+      "text": "Descending pathways from the brain influence spinal neurons and circuits.",
+      "detail": "They can shape movement and reflex responses; this symbol does not trace a full motor pathway.",
+      "sources": [
+        "uth-spinal-motor"
+      ],
+      "stage": "micro",
+      "step": 12,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.29.0"
+    }
+  ],
+  "tour": {
+    "id": "spinal-depth",
+    "title": "Spinal cord → tissue organisation → neural routes",
+    "intro": "Distinguish gross source coverage from the separate tissue and route concept.",
+    "steps": [
+      {
+        "id": "source",
+        "title": "Inspect actual spinal source coverage",
+        "task": "Check original identities, reference coverage and gaps before opening the separate concept.",
+        "href": "spinal.html"
+      },
+      {
+        "id": "tissue",
+        "title": "Compare inner gray and outer white matter",
+        "task": "Identify the generic tissue arrangement without inferring a microscopic section from a gross surface.",
+        "href": "spinal.html#stage=micro&part=sc-s-gray",
+        "sources": [
+          "leeds-spinal-tissue"
+        ]
+      },
+      {
+        "id": "sensory",
+        "title": "Follow sensory entry",
+        "task": "Distinguish sensory soma in the ganglion from the dorsal-root entry route.",
+        "href": "spinal.html#stage=micro&part=sc-s-ganglion",
+        "sources": [
+          "yale-spinal-ganglion",
+          "yale-spinal-cord"
+        ]
+      },
+      {
+        "id": "motor",
+        "title": "Separate horn, root and mixed nerve",
+        "task": "Compare ventral-horn cell bodies, motor exit and mixed axon bundles.",
+        "href": "spinal.html#stage=micro&part=sc-s-ventral-root",
+        "sources": [
+          "uth-spinal-anatomy",
+          "yale-spinal-cord"
+        ]
+      },
+      {
+        "id": "routes",
+        "title": "Compare local and long-route relationships",
+        "task": "Distinguish interneuron connections from ascending and descending direction symbols.",
+        "href": "spinal.html#stage=micro&part=sc-s-descending",
+        "sources": [
+          "uth-spinal-motor",
+          "uth-spinal-synapses"
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "spinal-tissue",
+      "prompt": "Which arrangement fits the generic spinal-cord cross-section?",
+      "options": [
+        "Inner gray matter surrounded by white matter",
+        "Only a thin outer gray cortex",
+        "White matter without axons",
+        "A completely empty centre"
+      ],
+      "correct": 0,
+      "explanation": "Spinal gray matter lies centrally, with white matter around it. Its shape varies along the cord.",
+      "sources": [
+        "leeds-spinal-tissue"
+      ],
+      "href": "spinal.html#stage=micro&part=sc-s-gray"
+    },
+    {
+      "id": "spinal-ganglion",
+      "prompt": "Where are the sensory neuron cell bodies in this root-entry concept?",
+      "options": [
+        "Inside the ventral root",
+        "In the dorsal root ganglion",
+        "In a white-matter arrow",
+        "Inside the central-canal lumen"
+      ],
+      "correct": 1,
+      "explanation": "The ganglion contains sensory somata; their central branches enter through the dorsal root.",
+      "sources": [
+        "yale-spinal-ganglion"
+      ],
+      "href": "spinal.html#stage=micro&part=sc-s-ganglion"
+    },
+    {
+      "id": "spinal-root",
+      "prompt": "Which route carries the selected motor output away from the cord?",
+      "options": [
+        "Dorsal root",
+        "Central canal",
+        "Ventral root",
+        "Dorsal-horn tissue outline"
+      ],
+      "correct": 2,
+      "explanation": "Motor efferent axons leave through the ventral root. The dorsal root carries sensory afferents inward.",
+      "sources": [
+        "yale-spinal-cord"
+      ],
+      "href": "spinal.html#stage=micro&part=sc-s-ventral-root"
+    },
+    {
+      "id": "spinal-descending",
+      "prompt": "What does a descending-route symbol mean here?",
+      "options": [
+        "A measured conduction speed",
+        "A complete reflex circuit",
+        "A registered tract boundary",
+        "Influence from higher CNS levels toward spinal circuits"
+      ],
+      "correct": 3,
+      "explanation": "Brain pathways descend to influence spinal neurons. The diagram supplies direction and relationship, without a full circuit.",
+      "sources": [
+        "uth-spinal-motor"
+      ],
+      "href": "spinal.html#stage=micro&part=sc-s-descending"
+    }
+  ]
+}

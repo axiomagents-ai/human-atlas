@@ -1,0 +1,39 @@
+{
+  "date": "2026-10-23",
+  "references": {
+    "female": {
+      "sourceFile": "VH_F_Spinal_Cord.glb",
+      "bytes": 7656588,
+      "sha256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+      "nodes": 30,
+      "meshes": 29,
+      "selected": 29,
+      "positions": 147293,
+      "normals": 147293,
+      "triangles": 288912,
+      "exactTriangleOverlaps": [],
+      "boundaryEdges": 5672,
+      "nonManifoldEdges": 0
+    },
+    "male": {
+      "sourceFile": "VH_M_Spinal_Cord.glb",
+      "bytes": 489992,
+      "sha256": "a7858d88c2237aa7d559c4c1d638923d213d2a9f46c575dea03d6ba67a9975c0",
+      "nodes": 31,
+      "meshes": 30,
+      "selected": 30,
+      "positions": 8993,
+      "normals": 8993,
+      "triangles": 16358,
+      "exactTriangleOverlaps": [],
+      "boundaryEdges": 1624,
+      "nonManifoldEdges": 0
+    }
+  },
+  "totals": {
+    "objects": 59,
+    "positions": 156286,
+    "normals": 156286,
+    "triangles": 305270
+  }
+}

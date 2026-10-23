@@ -1,0 +1,1084 @@
+[
+  {
+    "reference": "female",
+    "node": 0,
+    "name": "VH_F_spinal_cord",
+    "parent": null,
+    "children": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "mesh": null,
+    "extras": {}
+  },
+  {
+    "reference": "female",
+    "node": 1,
+    "name": "VH_F_C1_segment_of_cervical_spinal_cord",
+    "parent": 0,
+    "children": [],
+    "mesh": 0,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "C1 segment of cervical spinal cord",
+      "ontologyid": "UBERON:0006469",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006469",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "female",
+    "node": 2,
+    "name": "VH_F_C2_segment_of_cervical_spinal_cord",
+    "parent": 0,
+    "children": [],
+    "mesh": 1,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "C2 segment of cervical spinal cord",
+      "ontologyid": "UBERON:0006489",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006489",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "female",
+    "node": 3,
+    "name": "VH_F_C3_segment_of_cervical_spinal_cord",
+    "parent": 0,
+    "children": [],
+    "mesh": 2,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "C3 segment of cervical spinal cord",
+      "ontologyid": "UBERON:0006488",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006488",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "female",
+    "node": 4,
+    "name": "VH_F_C4_segment_of_cervical_spinal_cord",
+    "parent": 0,
+    "children": [],
+    "mesh": 3,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "C4 segment of cervical spinal cord",
+      "ontologyid": "UBERON:0006490",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006490",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "female",
+    "node": 5,
+    "name": "VH_F_C5_segment_of_cervical_spinal_cord",
+    "parent": 0,
+    "children": [],
+    "mesh": 4,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "C5 segment of cervical spinal cord",
+      "ontologyid": "UBERON:0006491",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006491",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "female",
+    "node": 6,
+    "name": "VH_F_C6_segment_of_cervical_spinal_cord",
+    "parent": 0,
+    "children": [],
+    "mesh": 5,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "C6 segment of cervical spinal cord",
+      "ontologyid": "UBERON:0006492",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006492",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "female",
+    "node": 7,
+    "name": "VH_F_C7_segment_of_cervical_spinal_cord",
+    "parent": 0,
+    "children": [],
+    "mesh": 6,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "C7 segment of cervical spinal cord",
+      "ontologyid": "UBERON:0006493",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006493",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "female",
+    "node": 8,
+    "name": "VH_F_C8_segment_of_cervical_spinal_cord",
+    "parent": 0,
+    "children": [],
+    "mesh": 7,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "C8 segment of cervical spinal cord",
+      "ontologyid": "UBERON:0006470",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006470",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "female",
+    "node": 9,
+    "name": "VH_F_first_thoracic_spinal_cord_segment",
+    "parent": 0,
+    "children": [],
+    "mesh": 8,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "first thoracic spinal cord segment",
+      "ontologyid": "UBERON:0006457",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006457",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "female",
+    "node": 10,
+    "name": "VH_F_second_thoracic_spinal_cord_segment",
+    "parent": 0,
+    "children": [],
+    "mesh": 9,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "second thoracic spinal cord segment",
+      "ontologyid": "UBERON:0006458",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006458",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "female",
+    "node": 11,
+    "name": "VH_F_third_thoracic_spinal_cord_segment",
+    "parent": 0,
+    "children": [],
+    "mesh": 10,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "third thoracic spinal cord segment",
+      "ontologyid": "UBERON:0006459",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006459",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "female",
+    "node": 12,
+    "name": "VH_F_fourth_thoracic_spinal_cord_segment",
+    "parent": 0,
+    "children": [],
+    "mesh": 11,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "fourth thoracic spinal cord segment",
+      "ontologyid": "UBERON:0006452",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006452",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "female",
+    "node": 13,
+    "name": "VH_F_fifth_thoracic_spinal_cord_segment",
+    "parent": 0,
+    "children": [],
+    "mesh": 12,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "fifth thoracic spinal cord segment",
+      "ontologyid": "UBERON:0006453",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006453",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "female",
+    "node": 14,
+    "name": "VH_F_seventh_thoracic_spinal_cord_segment",
+    "parent": 0,
+    "children": [],
+    "mesh": 13,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "seventh thoracic spinal cord segment",
+      "ontologyid": "UBERON:0006455",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006455",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "female",
+    "node": 15,
+    "name": "VH_F_eigth_thoracic_spinal_cord_segment",
+    "parent": 0,
+    "children": [],
+    "mesh": 14,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "eighth thoracic spinal cord segment",
+      "ontologyid": "UBERON:0006456",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006456",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "female",
+    "node": 16,
+    "name": "VH_F_sixth_thoracic_spinal_cord_segment",
+    "parent": 0,
+    "children": [],
+    "mesh": 15,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "sixth thoracic spinal cord segment",
+      "ontologyid": "UBERON:0006454",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006454",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "female",
+    "node": 17,
+    "name": "VH_F_ninth_thoracic_spinal_cord_segment",
+    "parent": 0,
+    "children": [],
+    "mesh": 16,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "ninth thoracic spinal cord segment",
+      "ontologyid": "UBERON:0006465",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006465",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "female",
+    "node": 18,
+    "name": "VH_F_tenth_thoracic_spinal_cord_segment",
+    "parent": 0,
+    "children": [],
+    "mesh": 17,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "tenth thoracic spinal cord segment",
+      "ontologyid": "UBERON:0006466",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006466",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "female",
+    "node": 19,
+    "name": "VH_F_eleventh_thoracic_spinal_cord_segment",
+    "parent": 0,
+    "children": [],
+    "mesh": 18,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "eleventh thoracic spinal cord segment",
+      "ontologyid": "UBERON:0006467",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006467",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "female",
+    "node": 20,
+    "name": "VH_F_twelfth_thoracic_spinal_cord_segment",
+    "parent": 0,
+    "children": [],
+    "mesh": 19,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "twelfth thoracic spinal cord segment",
+      "ontologyid": "UBERON:0006468",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006468",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "female",
+    "node": 21,
+    "name": "VH_F_first_lumbar_spinal_cord_segment",
+    "parent": 0,
+    "children": [],
+    "mesh": 20,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "first lumbar spinal cord segment",
+      "ontologyid": "UBERON:0006448",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006448",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "female",
+    "node": 22,
+    "name": "VH_F_second_lumbar_spinal_cord_segment",
+    "parent": 0,
+    "children": [],
+    "mesh": 21,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "second lumbar spinal cord segment",
+      "ontologyid": "UBERON:0006450",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006450",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "female",
+    "node": 23,
+    "name": "VH_F_third_lumbar_spinal_cord_segment",
+    "parent": 0,
+    "children": [],
+    "mesh": 22,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "third lumbar spinal cord segment",
+      "ontologyid": "UBERON:0006449",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006449",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "female",
+    "node": 24,
+    "name": "VH_F_fourth_lumbar_spinal_cord_segment",
+    "parent": 0,
+    "children": [],
+    "mesh": 23,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "fourth lumbar spinal cord segment",
+      "ontologyid": "UBERON:0006451",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006451",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "female",
+    "node": 25,
+    "name": "VH_F_fifth_lumbar_spinal_cord_segment",
+    "parent": 0,
+    "children": [],
+    "mesh": 24,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "fifth lumbar spinal cord segment",
+      "ontologyid": "UBERON:0006447",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006447",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "female",
+    "node": 26,
+    "name": "VH_F_first_sacral_spinal_cord_segment",
+    "parent": 0,
+    "children": [],
+    "mesh": 25,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "first sacral spinal cord segment",
+      "ontologyid": "UBERON:0006460",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006460",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "female",
+    "node": 27,
+    "name": "VH_F_second_sacral_spinal_cord_segment",
+    "parent": 0,
+    "children": [],
+    "mesh": 26,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "second sacral spinal cord segment",
+      "ontologyid": "UBERON:0006461",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006461",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "female",
+    "node": 28,
+    "name": "VH_F_third_sacral_spinal_cord_segment",
+    "parent": 0,
+    "children": [],
+    "mesh": 27,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "third sacral spinal cord segment",
+      "ontologyid": "UBERON:0006462",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006462",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "female",
+    "node": 29,
+    "name": "VH_F_fourth_sacral_spinal_cord_segment",
+    "parent": 0,
+    "children": [],
+    "mesh": 28,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "fourth sacral spinal cord segment",
+      "ontologyid": "UBERON:0006463",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006463",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "male",
+    "node": 0,
+    "name": "VH_M_spinal_cord",
+    "parent": null,
+    "children": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "mesh": null,
+    "extras": {}
+  },
+  {
+    "reference": "male",
+    "node": 1,
+    "name": "VH_M_C1_segment_of_cervical_spinal_cord",
+    "parent": 0,
+    "children": [],
+    "mesh": 0,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "C1 segment of cervical spinal cord",
+      "ontologyid": "UBERON:0006469",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006469",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "male",
+    "node": 2,
+    "name": "VH_M_C2_segment_of_cervical_spinal_cord",
+    "parent": 0,
+    "children": [],
+    "mesh": 1,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "C2 segment of cervical spinal cord",
+      "ontologyid": "UBERON:0006489",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006489",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "male",
+    "node": 3,
+    "name": "VH_M_C3_segment_of_cervical_spinal_cord",
+    "parent": 0,
+    "children": [],
+    "mesh": 2,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "C3 segment of cervical spinal cord",
+      "ontologyid": "UBERON:0006488",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006488",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "male",
+    "node": 4,
+    "name": "VH_M_C4_segment_of_cervical_spinal_cord",
+    "parent": 0,
+    "children": [],
+    "mesh": 3,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "C4 segment of cervical spinal cord",
+      "ontologyid": "UBERON:0006490",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006490",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "male",
+    "node": 5,
+    "name": "VH_M_C5_segment_of_cervical_spinal_cord",
+    "parent": 0,
+    "children": [],
+    "mesh": 4,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "C5 segment of cervical spinal cord",
+      "ontologyid": "UBERON:0006491",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006491",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "male",
+    "node": 6,
+    "name": "VH_M_C6_segment_of_cervical_spinal_cord",
+    "parent": 0,
+    "children": [],
+    "mesh": 5,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "C6 segment of cervical spinal cord",
+      "ontologyid": "UBERON:0006492",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006492",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "male",
+    "node": 7,
+    "name": "VH_M_C7_segment_of_cervical_spinal_cord",
+    "parent": 0,
+    "children": [],
+    "mesh": 6,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "C7 segment of cervical spinal cord",
+      "ontologyid": "UBERON:0006493",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006493",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "male",
+    "node": 8,
+    "name": "VH_M_C8_segment_of_cervical_spinal_cord",
+    "parent": 0,
+    "children": [],
+    "mesh": 7,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "C8 segment of cervical spinal cord",
+      "ontologyid": "UBERON:0006470",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006470",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "male",
+    "node": 9,
+    "name": "VH_M_first_thoracic_spinal_cord_segment",
+    "parent": 0,
+    "children": [],
+    "mesh": 8,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "first thoracic spinal cord segment",
+      "ontologyid": "UBERON:0006457",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006457",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "male",
+    "node": 10,
+    "name": "VH_M_second_thoracic_spinal_cord_segment",
+    "parent": 0,
+    "children": [],
+    "mesh": 9,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "second thoracic spinal cord segment",
+      "ontologyid": "UBERON:0006458",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006458",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "male",
+    "node": 11,
+    "name": "VH_M_third_thoracic_spinal_cord_segment",
+    "parent": 0,
+    "children": [],
+    "mesh": 10,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "third thoracic spinal cord segment",
+      "ontologyid": "UBERON:0006459",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006459",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "male",
+    "node": 12,
+    "name": "VH_M_fourth_thoracic_spinal_cord_segment",
+    "parent": 0,
+    "children": [],
+    "mesh": 11,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "fourth thoracic spinal cord segment",
+      "ontologyid": "UBERON:0006452",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006452",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "male",
+    "node": 13,
+    "name": "VH_M_fifth_thoracic_spinal_cord_segment",
+    "parent": 0,
+    "children": [],
+    "mesh": 12,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "fifth thoracic spinal cord segment",
+      "ontologyid": "UBERON:0006453",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006453",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "male",
+    "node": 14,
+    "name": "VH_M_sixth_thoracic_spinal_cord_segment",
+    "parent": 0,
+    "children": [],
+    "mesh": 13,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "sixth thoracic spinal cord segment",
+      "ontologyid": "UBERON:0006454",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006454",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "male",
+    "node": 15,
+    "name": "VH_M_seventh_thoracic_spinal_cord_segment",
+    "parent": 0,
+    "children": [],
+    "mesh": 14,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "seventh thoracic spinal cord segment",
+      "ontologyid": "UBERON:0006455",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006455",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "male",
+    "node": 16,
+    "name": "VH_M_eighth_thoracic_spinal_cord_segment",
+    "parent": 0,
+    "children": [],
+    "mesh": 15,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "eighth thoracic spinal cord segment",
+      "ontologyid": "UBERON:0006456",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006456",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "male",
+    "node": 17,
+    "name": "VH_M_ninth_thoracic_spinal_cord_segment",
+    "parent": 0,
+    "children": [],
+    "mesh": 16,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "ninth thoracic spinal cord segment",
+      "ontologyid": "UBERON:0006465",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006465",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "male",
+    "node": 18,
+    "name": "VH_M_tenth_thoracic_spinal_cord_segment",
+    "parent": 0,
+    "children": [],
+    "mesh": 17,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "tenth thoracic spinal cord segment",
+      "ontologyid": "UBERON:0006466",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006466",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "male",
+    "node": 19,
+    "name": "VH_M_eleventh_thoracic_spinal_cord_segment",
+    "parent": 0,
+    "children": [],
+    "mesh": 18,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "eleventh thoracic spinal cord segment",
+      "ontologyid": "UBERON:0006467",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006467",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "male",
+    "node": 20,
+    "name": "VH_M_twelfth_thoracic_spinal_cord_segment",
+    "parent": 0,
+    "children": [],
+    "mesh": 19,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "twelfth thoracic spinal cord segment",
+      "ontologyid": "UBERON:0006468",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006468",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "male",
+    "node": 21,
+    "name": "VH_M_first_lumbar_spinal_cord_segment",
+    "parent": 0,
+    "children": [],
+    "mesh": 20,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "first lumbar spinal cord segment",
+      "ontologyid": "UBERON:0006448",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006448",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "male",
+    "node": 22,
+    "name": "VH_M_second_lumbar_spinal_cord_segment",
+    "parent": 0,
+    "children": [],
+    "mesh": 21,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "second lumbar spinal cord segment",
+      "ontologyid": "UBERON:0006450",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006450",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "male",
+    "node": 23,
+    "name": "VH_M_third_lumbar_spinal_cord_segment",
+    "parent": 0,
+    "children": [],
+    "mesh": 22,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "third lumbar spinal cord segment",
+      "ontologyid": "UBERON:0006449",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006449",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "male",
+    "node": 24,
+    "name": "VH_M_fourth_lumbar_spinal_cord_segment",
+    "parent": 0,
+    "children": [],
+    "mesh": 23,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "fourth lumbar spinal cord segment",
+      "ontologyid": "UBERON:0006451",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006451",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "male",
+    "node": 25,
+    "name": "VH_M_fifth_lumbar_spinal_cord_segment",
+    "parent": 0,
+    "children": [],
+    "mesh": 24,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "fifth lumbar spinal cord segment",
+      "ontologyid": "UBERON:0006447",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006447",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "male",
+    "node": 26,
+    "name": "VH_M_first_sacral_spinal_cord_segment",
+    "parent": 0,
+    "children": [],
+    "mesh": 25,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "first sacral spinal cord segment",
+      "ontologyid": "UBERON:0006460",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006460",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "male",
+    "node": 27,
+    "name": "VH_M_second_sacral_spinal_cord_segment",
+    "parent": 0,
+    "children": [],
+    "mesh": 26,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "second sacral spinal cord segment",
+      "ontologyid": "UBERON:0006461",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006461",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "male",
+    "node": 28,
+    "name": "VH_M_third_sacral_spinal_cord_segment",
+    "parent": 0,
+    "children": [],
+    "mesh": 27,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "third sacral spinal cord segment",
+      "ontologyid": "UBERON:0006462",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006462",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "male",
+    "node": 29,
+    "name": "VH_M_fourth_sacral_spinal_cord_segment",
+    "parent": 0,
+    "children": [],
+    "mesh": 28,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "fourth sacral spinal cord segment",
+      "ontologyid": "UBERON:0006463",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006463",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    }
+  },
+  {
+    "reference": "male",
+    "node": 30,
+    "name": "VH_M_fifth_sacral_spinal_cord_segment",
+    "parent": 0,
+    "children": [],
+    "mesh": 29,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "fifth sacral spinal cord segment",
+      "ontologyid": "UBERON:0006464",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006464",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    }
+  }
+]

@@ -1,0 +1,248 @@
+{
+  "accessed": "2026-10-23",
+  "upstreamCommit": "b036a91aaf7234f462b1249d4a5f4fb0e982f412",
+  "modelVersion": "Spinal Cordv1.0",
+  "modelDate": "2022-05-06",
+  "metadataContainer": "v2.0",
+  "geometryContainer": "v1.2",
+  "creators": [
+    "Kristen Browne",
+    "Heidi Schlehlein"
+  ],
+  "license": "CC BY4.0",
+  "upstreamReviewer": "Vilas Menon",
+  "appReviewer": null,
+  "appExpertApproved": false,
+  "allRepresentationIRIsAgree": true,
+  "ontologyTermsNonobsolete": 30,
+  "sourceLabelPreferredLabelAliases": [
+    {
+      "sourceConcept": "UBERON:0006469",
+      "sourceLabel": "C1 segment of cervical spinal cord",
+      "ontologyLabel": "C1 segment of cervical spinal cord",
+      "segmentLabel": "C1"
+    },
+    {
+      "sourceConcept": "UBERON:0006489",
+      "sourceLabel": "C2 segment of cervical spinal cord",
+      "ontologyLabel": "C2 segment of cervical spinal cord",
+      "segmentLabel": "C2"
+    },
+    {
+      "sourceConcept": "UBERON:0006488",
+      "sourceLabel": "C3 segment of cervical spinal cord",
+      "ontologyLabel": "C3 segment of cervical spinal cord",
+      "segmentLabel": "C3"
+    },
+    {
+      "sourceConcept": "UBERON:0006490",
+      "sourceLabel": "C4 segment of cervical spinal cord",
+      "ontologyLabel": "C4 segment of cervical spinal cord",
+      "segmentLabel": "C4"
+    },
+    {
+      "sourceConcept": "UBERON:0006491",
+      "sourceLabel": "C5 segment of cervical spinal cord",
+      "ontologyLabel": "C5 segment of cervical spinal cord",
+      "segmentLabel": "C5"
+    },
+    {
+      "sourceConcept": "UBERON:0006492",
+      "sourceLabel": "C6 segment of cervical spinal cord",
+      "ontologyLabel": "C6 segment of cervical spinal cord",
+      "segmentLabel": "C6"
+    },
+    {
+      "sourceConcept": "UBERON:0006493",
+      "sourceLabel": "C7 segment of cervical spinal cord",
+      "ontologyLabel": "C7 segment of cervical spinal cord",
+      "segmentLabel": "C7"
+    },
+    {
+      "sourceConcept": "UBERON:0006470",
+      "sourceLabel": "C8 segment of cervical spinal cord",
+      "ontologyLabel": "C8 segment of cervical spinal cord",
+      "segmentLabel": "C8"
+    },
+    {
+      "sourceConcept": "UBERON:0006457",
+      "sourceLabel": "first thoracic spinal cord segment",
+      "ontologyLabel": "T1 segment of thoracic spinal cord",
+      "segmentLabel": "T1"
+    },
+    {
+      "sourceConcept": "UBERON:0006458",
+      "sourceLabel": "second thoracic spinal cord segment",
+      "ontologyLabel": "T2 segment of thoracic spinal cord",
+      "segmentLabel": "T2"
+    },
+    {
+      "sourceConcept": "UBERON:0006459",
+      "sourceLabel": "third thoracic spinal cord segment",
+      "ontologyLabel": "T3 segment of thoracic spinal cord",
+      "segmentLabel": "T3"
+    },
+    {
+      "sourceConcept": "UBERON:0006452",
+      "sourceLabel": "fourth thoracic spinal cord segment",
+      "ontologyLabel": "T4 segment of thoracic spinal cord",
+      "segmentLabel": "T4"
+    },
+    {
+      "sourceConcept": "UBERON:0006453",
+      "sourceLabel": "fifth thoracic spinal cord segment",
+      "ontologyLabel": "T5 segment of thoracic spinal cord",
+      "segmentLabel": "T5"
+    },
+    {
+      "sourceConcept": "UBERON:0006454",
+      "sourceLabel": "sixth thoracic spinal cord segment",
+      "ontologyLabel": "T6 segment of thoracic spinal cord",
+      "segmentLabel": "T6"
+    },
+    {
+      "sourceConcept": "UBERON:0006455",
+      "sourceLabel": "seventh thoracic spinal cord segment",
+      "ontologyLabel": "T7 segment of thoracic spinal cord",
+      "segmentLabel": "T7"
+    },
+    {
+      "sourceConcept": "UBERON:0006456",
+      "sourceLabel": "eighth thoracic spinal cord segment",
+      "ontologyLabel": "T8 segment of thoracic spinal cord",
+      "segmentLabel": "T8"
+    },
+    {
+      "sourceConcept": "UBERON:0006465",
+      "sourceLabel": "ninth thoracic spinal cord segment",
+      "ontologyLabel": "T9 segment of thoracic spinal cord",
+      "segmentLabel": "T9"
+    },
+    {
+      "sourceConcept": "UBERON:0006466",
+      "sourceLabel": "tenth thoracic spinal cord segment",
+      "ontologyLabel": "T10 segment of thoracic spinal cord",
+      "segmentLabel": "T10"
+    },
+    {
+      "sourceConcept": "UBERON:0006467",
+      "sourceLabel": "eleventh thoracic spinal cord segment",
+      "ontologyLabel": "T11 segment of thoracic spinal cord",
+      "segmentLabel": "T11"
+    },
+    {
+      "sourceConcept": "UBERON:0006468",
+      "sourceLabel": "twelfth thoracic spinal cord segment",
+      "ontologyLabel": "T12 segment of thoracic spinal cord",
+      "segmentLabel": "T12"
+    },
+    {
+      "sourceConcept": "UBERON:0006448",
+      "sourceLabel": "first lumbar spinal cord segment",
+      "ontologyLabel": "L1 segment of lumbar spinal cord",
+      "segmentLabel": "L1"
+    },
+    {
+      "sourceConcept": "UBERON:0006450",
+      "sourceLabel": "second lumbar spinal cord segment",
+      "ontologyLabel": "L2 segment of lumbar spinal cord",
+      "segmentLabel": "L2"
+    },
+    {
+      "sourceConcept": "UBERON:0006449",
+      "sourceLabel": "third lumbar spinal cord segment",
+      "ontologyLabel": "L3 segment of lumbar spinal cord",
+      "segmentLabel": "L3"
+    },
+    {
+      "sourceConcept": "UBERON:0006451",
+      "sourceLabel": "fourth lumbar spinal cord segment",
+      "ontologyLabel": "L4 segment of lumbar spinal cord",
+      "segmentLabel": "L4"
+    },
+    {
+      "sourceConcept": "UBERON:0006447",
+      "sourceLabel": "fifth lumbar spinal cord segment",
+      "ontologyLabel": "L5 segment of lumbar spinal cord",
+      "segmentLabel": "L5"
+    },
+    {
+      "sourceConcept": "UBERON:0006460",
+      "sourceLabel": "first sacral spinal cord segment",
+      "ontologyLabel": "S1 segment of sacral spinal cord",
+      "segmentLabel": "S1"
+    },
+    {
+      "sourceConcept": "UBERON:0006461",
+      "sourceLabel": "second sacral spinal cord segment",
+      "ontologyLabel": "S2 segment of sacral spinal cord",
+      "segmentLabel": "S2"
+    },
+    {
+      "sourceConcept": "UBERON:0006462",
+      "sourceLabel": "third sacral spinal cord segment",
+      "ontologyLabel": "S3 segment of sacral spinal cord",
+      "segmentLabel": "S3"
+    },
+    {
+      "sourceConcept": "UBERON:0006463",
+      "sourceLabel": "fourth sacral spinal cord segment",
+      "ontologyLabel": "S4 segment of sacral spinal cord",
+      "segmentLabel": "S4"
+    },
+    {
+      "sourceConcept": "UBERON:0006464",
+      "sourceLabel": "fifth sacral spinal cord segment",
+      "ontologyLabel": "S5 segment of sacral spinal cord",
+      "segmentLabel": "S5"
+    }
+  ],
+  "references": {
+    "female": {
+      "sourceBasis": "Visible Human Female data, according to source metadata",
+      "segments": [
+        "C1-C8",
+        "T1-T12",
+        "L1-L5",
+        "S1-S4"
+      ],
+      "missing": [
+        "S5",
+        "Co1",
+        "separate gray/white matter",
+        "nerve roots and rootlets",
+        "dorsal root ganglia",
+        "cauda equina",
+        "meninges",
+        "vasculature"
+      ],
+      "metadataVertebralVariant": "Source metadata notes six lumbar vertebrae and spinal-column length60.923cm; this is not a sixth lumbar spinal-cord segment or a measured app cord length."
+    },
+    "male": {
+      "sourceBasis": "Visible Human Male data, according to source metadata",
+      "segments": [
+        "C1-C8",
+        "T1-T12",
+        "L1-L5",
+        "S1-S5"
+      ],
+      "missing": [
+        "Co1",
+        "separate gray/white matter",
+        "nerve roots and rootlets",
+        "dorsal root ganglia",
+        "cauda equina",
+        "meninges",
+        "vasculature"
+      ]
+    }
+  },
+  "sourceFrame": "GLB coordinates retained without app transforms; all source nodes lack matrix/translation/rotation/scale. Separate source body frames; no claim of registration to separate app assets. Standard glTF axis/unit conventions do not establish independently validated anatomical orientation/calibration.",
+  "geometryCaveats": "Large reference resolution difference; no same-donor or population comparison, segment measurements, level mapping to vertebrae or clinical localisation. Source-index and coordinate-welded boundary counts agree, surfaces are not watertight solid models. No repair recommended or performed.",
+  "nameQuirks": [
+    "Female original node order has T7/T8 before T6; sort by semantic segmentLabel without changing sourceNode.",
+    "Female T8 sourceName misspells eighth as eigth; source label and ontology ID identify T8.",
+    "Female metadata how-to-cite DOI display text duplicates identifier; actual DOI link resolves unambiguously.",
+    "Source glb_file_of_single_organs retains literal &lf; artifact in node extras."
+  ]
+}

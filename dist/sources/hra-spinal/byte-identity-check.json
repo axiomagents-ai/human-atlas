@@ -1,0 +1,32 @@
+{
+  "accessed": "2026-10-23",
+  "upstreamCommit": "b036a91aaf7234f462b1249d4a5f4fb0e982f412",
+  "currentMainMatchesPinned": true,
+  "models": [
+    {
+      "reference": "female",
+      "sourceFile": "VH_F_Spinal_Cord.glb",
+      "pinnedRepositoryPath": "v1.2/models/VH_F_Spinal_Cord.glb",
+      "metadataLinksTo": "https://cdn.humanatlas.io/hra-releases/v1.2/models/VH_F_Spinal_Cord.glb",
+      "metadataFile": "3d-vh-f-spinal-cord.md",
+      "canonicalDownloadByteIdentical": true,
+      "historicalV13ContainerByteIdentical": true,
+      "gitBlobSHA1": "b7fe688162b02c9023f7de4ca2a78636282d404c",
+      "bytes": 7656588,
+      "sha256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8"
+    },
+    {
+      "reference": "male",
+      "sourceFile": "VH_M_Spinal_Cord.glb",
+      "pinnedRepositoryPath": "v1.2/models/VH_M_Spinal_Cord.glb",
+      "metadataLinksTo": "https://cdn.humanatlas.io/hra-releases/v1.2/models/VH_M_Spinal_Cord.glb",
+      "metadataFile": "3d-vh-m-spinal-cord.md",
+      "canonicalDownloadByteIdentical": true,
+      "historicalV13ContainerByteIdentical": true,
+      "gitBlobSHA1": "70ae7aaff86cf529df3da67600acac42bd5e82a7",
+      "bytes": 489992,
+      "sha256": "a7858d88c2237aa7d559c4c1d638923d213d2a9f46c575dea03d6ba67a9975c0"
+    }
+  ],
+  "note": "HRA release v2.0 metadata identifies Spinal Cord modelv1.0 dated2022-05-06 and explicitly links to v1.2-container GLBs. Do not call this modelv2.0. Its files are unchanged in v1.3-container. Original metadata citation DOI string duplicates the female DOI identifier in its display text; actual DOI link is unambiguous. CanonicalCDN download matches pinned exact Git blob."
+}

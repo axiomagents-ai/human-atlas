@@ -1,5 +1,5 @@
 {
-  "version": "0.28.0",
+  "version": "0.29.0",
   "reviewStatus": "draft",
   "medicalApproval": false,
   "browserTested": false,
@@ -737,6 +737,58 @@
           "sources": [
             "uth-neuron-networks",
             "uth-cns-synapses"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spinal-depth",
+      "title": "Spinal cord \u2192 tissue organisation \u2192 neural routes",
+      "intro": "Distinguish gross source coverage from the separate tissue and route concept.",
+      "steps": [
+        {
+          "id": "source",
+          "title": "Inspect actual spinal source coverage",
+          "task": "Check original identities, reference coverage and gaps before opening the separate concept.",
+          "href": "spinal.html"
+        },
+        {
+          "id": "tissue",
+          "title": "Compare inner gray and outer white matter",
+          "task": "Identify the generic tissue arrangement without inferring a microscopic section from a gross surface.",
+          "href": "spinal.html#stage=micro&part=sc-s-gray",
+          "sources": [
+            "leeds-spinal-tissue"
+          ]
+        },
+        {
+          "id": "sensory",
+          "title": "Follow sensory entry",
+          "task": "Distinguish sensory soma in the ganglion from the dorsal-root entry route.",
+          "href": "spinal.html#stage=micro&part=sc-s-ganglion",
+          "sources": [
+            "yale-spinal-ganglion",
+            "yale-spinal-cord"
+          ]
+        },
+        {
+          "id": "motor",
+          "title": "Separate horn, root and mixed nerve",
+          "task": "Compare ventral-horn cell bodies, motor exit and mixed axon bundles.",
+          "href": "spinal.html#stage=micro&part=sc-s-ventral-root",
+          "sources": [
+            "uth-spinal-anatomy",
+            "yale-spinal-cord"
+          ]
+        },
+        {
+          "id": "routes",
+          "title": "Compare local and long-route relationships",
+          "task": "Distinguish interneuron connections from ascending and descending direction symbols.",
+          "href": "spinal.html#stage=micro&part=sc-s-descending",
+          "sources": [
+            "uth-spinal-motor",
+            "uth-spinal-synapses"
           ]
         }
       ]
@@ -3059,6 +3111,134 @@
       "expertReviewer": null,
       "expertReviewedAt": null,
       "contentVersion": "0.17.0"
+    },
+    {
+      "id": "spinal-tissue",
+      "prompt": "Which arrangement fits the generic spinal-cord cross-section?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Inner gray matter surrounded by white matter"
+        },
+        {
+          "id": "1",
+          "text": "Only a thin outer gray cortex"
+        },
+        {
+          "id": "2",
+          "text": "White matter without axons"
+        },
+        {
+          "id": "3",
+          "text": "A completely empty centre"
+        }
+      ],
+      "explanation": "Spinal gray matter lies centrally, with white matter around it. Its shape varies along the cord.",
+      "sources": [
+        "leeds-spinal-tissue"
+      ],
+      "href": "spinal.html#stage=micro&part=sc-s-gray",
+      "answer": "0",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.29.0"
+    },
+    {
+      "id": "spinal-ganglion",
+      "prompt": "Where are the sensory neuron cell bodies in this root-entry concept?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Inside the ventral root"
+        },
+        {
+          "id": "1",
+          "text": "In the dorsal root ganglion"
+        },
+        {
+          "id": "2",
+          "text": "In a white-matter arrow"
+        },
+        {
+          "id": "3",
+          "text": "Inside the central-canal lumen"
+        }
+      ],
+      "explanation": "The ganglion contains sensory somata; their central branches enter through the dorsal root.",
+      "sources": [
+        "yale-spinal-ganglion"
+      ],
+      "href": "spinal.html#stage=micro&part=sc-s-ganglion",
+      "answer": "1",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.29.0"
+    },
+    {
+      "id": "spinal-root",
+      "prompt": "Which route carries the selected motor output away from the cord?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Dorsal root"
+        },
+        {
+          "id": "1",
+          "text": "Central canal"
+        },
+        {
+          "id": "2",
+          "text": "Ventral root"
+        },
+        {
+          "id": "3",
+          "text": "Dorsal-horn tissue outline"
+        }
+      ],
+      "explanation": "Motor efferent axons leave through the ventral root. The dorsal root carries sensory afferents inward.",
+      "sources": [
+        "yale-spinal-cord"
+      ],
+      "href": "spinal.html#stage=micro&part=sc-s-ventral-root",
+      "answer": "2",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.29.0"
+    },
+    {
+      "id": "spinal-descending",
+      "prompt": "What does a descending-route symbol mean here?",
+      "options": [
+        {
+          "id": "0",
+          "text": "A measured conduction speed"
+        },
+        {
+          "id": "1",
+          "text": "A complete reflex circuit"
+        },
+        {
+          "id": "2",
+          "text": "A registered tract boundary"
+        },
+        {
+          "id": "3",
+          "text": "Influence from higher CNS levels toward spinal circuits"
+        }
+      ],
+      "explanation": "Brain pathways descend to influence spinal neurons. The diagram supplies direction and relationship, without a full circuit.",
+      "sources": [
+        "uth-spinal-motor"
+      ],
+      "href": "spinal.html#stage=micro&part=sc-s-descending",
+      "answer": "3",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.29.0"
     }
   ],
   "sources": [
@@ -3737,6 +3917,87 @@
       "section": "Action potentials, synaptic integration and convergence/divergence",
       "use": "Qualitative axonal electrical signalling and network influences; no measured voltage, timing or whole-brain functional map.",
       "license": "Linked reference only; no external images or passages reproduced.",
+      "accessed": "2026-10-23"
+    },
+    {
+      "id": "hra-spinal-female",
+      "title": "HRA \u00b7 female spinal cord reference",
+      "url": "https://doi.org/10.48539/HBM625.LDJN.633",
+      "section": "Spinal Cord v1.0 (HRA v2.0 metadata, v1.2 source geometry) \u00b76May2022",
+      "use": "All supplied cord-segment surfaces, CC BY4.0. Source labels identify cord segments rather than vertebral levels. Reference frames and mesh resolution remain separate.",
+      "license": "CC BY 4.0",
+      "accessed": "2026-10-23"
+    },
+    {
+      "id": "hra-spinal-male",
+      "title": "HRA \u00b7 male spinal cord reference",
+      "url": "https://doi.org/10.48539/HBM366.MTJD.685",
+      "section": "Spinal Cord v1.0 (HRA v2.0 metadata, v1.2 source geometry) \u00b76May2022",
+      "use": "All supplied cord-segment surfaces, CC BY4.0. Source labels identify cord segments rather than vertebral levels. Reference frames and mesh resolution remain separate.",
+      "license": "CC BY 4.0",
+      "accessed": "2026-10-23"
+    },
+    {
+      "id": "leeds-spinal-tissue",
+      "title": "University of Leeds \u00b7 CNS histology",
+      "url": "https://histology.leeds.ac.uk/home/tissue_types/nerves/nerves_cns/",
+      "section": "Spinal gray/white arrangement and tissue components",
+      "use": "Tissue relationships only; no source image or passage copied.",
+      "license": "Reference link only; original Human Atlas paraphrase and schematic. No source image or substantial passage reused.",
+      "accessed": "2026-10-23"
+    },
+    {
+      "id": "uth-spinal-anatomy",
+      "title": "UTHealth \u00b7 Anatomy of the Spinal Cord",
+      "url": "https://nba.uth.tmc.edu/neuroscience/m/s2/chapter03.html",
+      "section": "Nachum Dafny \u00b7 sections3.3,3.4,3.8\u20133.10 \u00b7 revised7July2026",
+      "use": "Horns, mixed nerves and ascending direction; no clinical localisation or measured segment mapping.",
+      "license": "Reference link only; original Human Atlas paraphrase and schematic. No source image or substantial passage reused.",
+      "accessed": "2026-10-23"
+    },
+    {
+      "id": "yale-spinal-ependymal",
+      "title": "Histology@Yale \u00b7 Ependymal Cells",
+      "url": "https://medcell.org/histology/nervous_system_lab/ependymal_cells.php",
+      "section": "Ependymal lining of the spinal central canal",
+      "use": "Lining relationship only; no lumen patency, continuity, CSF production rate or flow model.",
+      "license": "Reference link only; original Human Atlas paraphrase and schematic. No source image or substantial passage reused.",
+      "accessed": "2026-10-23"
+    },
+    {
+      "id": "yale-spinal-cord",
+      "title": "Histology@Yale \u00b7 Spinal Cord",
+      "url": "https://medcell.org/histology/nervous_system_lab/spinal_cord.php",
+      "section": "Dorsal afferent entry and ventral efferent exit",
+      "use": "Root direction and separation only; no copied images or detailed complete pathway.",
+      "license": "Reference link only; original Human Atlas paraphrase and schematic. No source image or substantial passage reused.",
+      "accessed": "2026-10-23"
+    },
+    {
+      "id": "yale-spinal-ganglion",
+      "title": "Histology@Yale \u00b7 Dorsal Root Ganglion",
+      "url": "https://medcell.org/histology/nervous_system_lab/dorsal_root_ganglion.php",
+      "section": "Sensory soma and peripheral/central branches",
+      "use": "Generic sensory neuron relationship; no traced source neuron or clinical inference.",
+      "license": "Reference link only; original Human Atlas paraphrase and schematic. No source image or substantial passage reused.",
+      "accessed": "2026-10-23"
+    },
+    {
+      "id": "uth-spinal-synapses",
+      "title": "UTHealth \u00b7 Synaptic Transmission in the CNS",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s1/chapter06.html",
+      "section": "John H.Byrne \u00b7 section6.1 \u00b7 revisedSummer2023",
+      "use": "Interneuron relationship only; no complete reflex circuit, numerical physiology or copied diagram.",
+      "license": "Reference link only; original Human Atlas paraphrase and schematic. No source image or substantial passage reused.",
+      "accessed": "2026-10-23"
+    },
+    {
+      "id": "uth-spinal-motor",
+      "title": "UTHealth \u00b7 Spinal Reflexes and Descending Motor Pathways",
+      "url": "https://nba.uth.tmc.edu/neuroscience/m/s3/chapter02.html",
+      "section": "James Knierim \u00b7 sections2.1\u20132.3 \u00b7 reviewed7July2026",
+      "use": "Excitatory/inhibitory spinal relationships and descending influence; no full motor circuit or clinical assessment.",
+      "license": "Reference link only; original Human Atlas paraphrase and schematic. No source image or substantial passage reused.",
       "accessed": "2026-10-23"
     }
   ]

@@ -1,0 +1,126 @@
+{
+  "version": "0.29.0",
+  "accessed": "2026-10-23",
+  "reviewStatus": "draft",
+  "expertReviewer": null,
+  "expertReviewedAt": null,
+  "medicalApproval": false,
+  "browserTested": false,
+  "upstreamCommit": "b036a91aaf7234f462b1249d4a5f4fb0e982f412",
+  "license": "CC BY 4.0",
+  "inputs": [
+    {
+      "file": "VH_F_Spinal_Cord.glb",
+      "reference": "female",
+      "sourceId": "hra-spinal-female",
+      "bytes": 7656588,
+      "sha256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+      "sourceVersion": "Spinal Cord v1.0 (HRA v2.0 metadata, v1.2 source geometry)",
+      "date": "2022-05-06",
+      "license": "CC BY 4.0",
+      "metadata": "spinal-female.md",
+      "metadataSHA256": "a1bfb2de314251a5c5da3931a3e6db320c305ee1a572f4154efef708f0d49ea7",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.2/models/VH_F_Spinal_Cord.glb",
+      "metadataURL": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v2.0/markdown/ref-organs/3d-vh-f-spinal-cord.md",
+      "doi": "https://doi.org/10.48539/HBM625.LDJN.633",
+      "accessed": "2026-10-23",
+      "retainedRepositoryPath": "docs/source-archive/hra-spinal/VH_F_Spinal_Cord.glb"
+    },
+    {
+      "file": "VH_M_Spinal_Cord.glb",
+      "reference": "male",
+      "sourceId": "hra-spinal-male",
+      "bytes": 489992,
+      "sha256": "a7858d88c2237aa7d559c4c1d638923d213d2a9f46c575dea03d6ba67a9975c0",
+      "sourceVersion": "Spinal Cord v1.0 (HRA v2.0 metadata, v1.2 source geometry)",
+      "date": "2022-05-06",
+      "license": "CC BY 4.0",
+      "metadata": "spinal-male.md",
+      "metadataSHA256": "b3d6aed7fd7f5cf46f1128ce918df1de18b9b44df3d625ff9f39f6a2d0caca4e",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.2/models/VH_M_Spinal_Cord.glb",
+      "metadataURL": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v2.0/markdown/ref-organs/3d-vh-m-spinal-cord.md",
+      "doi": "https://doi.org/10.48539/HBM366.MTJD.685",
+      "accessed": "2026-10-23",
+      "retainedRepositoryPath": "docs/source-archive/hra-spinal/VH_M_Spinal_Cord.glb"
+    }
+  ],
+  "assets": [
+    {
+      "file": "assets/female-spinal.glb",
+      "bytes": 7028940,
+      "sha256": "7a7a4bc5f3bc242435f9b3b49010ba6883d502554c679caf2dc5cf8d0d1eda84",
+      "objects": 29,
+      "triangles": 288912,
+      "source": "hra-spinal-female",
+      "bounds": [
+        [
+          -0.016174115240573883,
+          0.30194953083992004,
+          -0.14568373560905457
+        ],
+        [
+          0.0017260074382647872,
+          0.7107705473899841,
+          -0.06378345936536789
+        ]
+      ]
+    },
+    {
+      "file": "assets/male-spinal.glb",
+      "bytes": 439464,
+      "sha256": "325e43cce2e99401f2dac44c13d93a892376c59d61aae6996b18d43f218f3617",
+      "objects": 30,
+      "triangles": 16358,
+      "source": "hra-spinal-male",
+      "bounds": [
+        [
+          -0.013561515137553215,
+          0.28449493646621704,
+          -0.0815236046910286
+        ],
+        [
+          0.007147521711885929,
+          0.7496781945228577,
+          -0.0018885802710428834
+        ]
+      ]
+    }
+  ],
+  "counts": {
+    "female": {
+      "objects": 29,
+      "vertices": 147293,
+      "normals": 147293,
+      "triangles": 288912
+    },
+    "male": {
+      "objects": 30,
+      "vertices": 8993,
+      "normals": 8993,
+      "triangles": 16358
+    }
+  },
+  "referenceCoverage": {
+    "female": 29,
+    "male": 30
+  },
+  "preservation": {
+    "baseline": "sources/hra-spinal/baseline-0.28-assets.json",
+    "sha256": "bff69c1e0f0c8e09b4f91d1938fd5c40e359202f011d41a92d0f1ff86678e13c",
+    "priorAssets": 39
+  },
+  "transformations": [
+    "All59 source meshes retained. Original Float32 positions/normals and ordered triangle index values preserved; runtime indices UInt32. Source COLOR_0 and materials omitted for teaching colours. No source node transforms exist. Original coordinates and axes retained, with display root recentering only.",
+    "No app repair, decimation, smoothing, welding, mirroring, rescaling, segmentation, cord-to-vertebra alignment or registration to other modules. References keep separate source frames. Original GLBs retained in the versioned repository outside the web payload; pinned upstream source downloads remain linked.",
+    "List order is natural segment order. Original source node numbers and hierarchy remain intact, including female T7/T8 before T6 and original typographic variants. Ontology identifiers and representation_of fields agree; preferred labels may use a different ordinal/segment notation."
+  ],
+  "limitations": [
+    "Female source has29 segments: C1\u2013C8,T1\u2013T12,L1\u2013L5,S1\u2013S4. Male has30 with S5. Female S5 and coccygeal segments are absent; unavailable geometry is not mirrored or substituted. A source-labelled cord segment is not a vertebral level.",
+    "HRA v2.0 catalogue metadata explicitly links v1.2-container GLBs, modelv1.0 dated6May2022, CC BY4.0. Do not relabel these as modelv2.0. Female metadata describes six lumbar vertebrae, while the supplied cord labels remain L1\u2013L5. No sixth lumbar cord segment is inferred.",
+    "Source references have substantially different mesh resolution: female147293 vertices/288912 triangles; male8993/16358. They are individual reconstructions rather than population norms or evidence of sex differences. No registration to the separate skeleton, brain, pituitary or other modules.",
+    "Source-index boundary edges: female5672 and male1624; nonmanifold0, zero repeated-index/zero-area/duplicate-oriented-PN triangles or exact cross-object PN overlaps. Segment interfaces remain open, without repairs or inferred functional closure, tissue volume or lumen patency. No boundaries are interpreted as clinical defects.",
+    "Gray/white matter, dorsal/ventral horns, central canal, roots, ganglia, spinal nerves, meninges and microscopic structures are not separately segmented. The original transverse diagram and selected routes are illustrative, not source-registered, measured neural activity, a complete reflex circuit or clinical localisation.",
+    "All39 prior runtime GLBs unchanged. Text/SVG original with university primary references; no external images/passages copied. Independent neuroanatomy/histology/illustration, actual WebGL/device, accessibility and learner acceptance remain open."
+  ],
+  "browserInspectionRecord": "data/spinal-browser-check.json"
+}

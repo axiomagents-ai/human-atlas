@@ -1,0 +1,123 @@
+{
+  "_embedded" : {
+    "terms" : [ {
+      "iri" : "http://purl.obolibrary.org/obo/UBERON_0006458",
+      "lang" : "en",
+      "description" : [ "The segment of the spinal cord that corresponds to the second thoracic vertebra in most mammals." ],
+      "synonyms" : [ "T2 spinal cord segment", "second thoracic spinal cord segment", "t2 segment" ],
+      "annotation" : {
+        "database_cross_reference" : [ "BIRNLEX:1454", "FMA:62422", "SCTID:278763003", "UMLS:C0457860" ],
+        "depiction" : [ "https://cdn.humanatlas.io/digital-objects/ref-organ/spinal-cord-female/v1.1/assets/3d-vh-f-spinal-cord.glb", "https://cdn.humanatlas.io/digital-objects/ref-organ/spinal-cord-male/v1.1/assets/3d-vh-m-spinal-cord.glb" ],
+        "id" : [ "UBERON:0006458" ]
+      },
+      "label" : "T2 segment of thoracic spinal cord",
+      "ontology_name" : "uberon",
+      "ontology_prefix" : "UBERON",
+      "ontology_iri" : "http://purl.obolibrary.org/obo/uberon.owl",
+      "is_obsolete" : false,
+      "term_replaced_by" : null,
+      "is_defining_ontology" : true,
+      "has_children" : false,
+      "is_root" : false,
+      "short_form" : "UBERON_0006458",
+      "obo_id" : "UBERON:0006458",
+      "in_subset" : [ "defined_by_ordinal_series", "human_reference_atlas", "human_subset", "mouse_subset" ],
+      "obo_definition_citation" : [ {
+        "definition" : "The segment of the spinal cord that corresponds to the second thoracic vertebra in most mammals.",
+        "oboXrefs" : [ {
+          "database" : "PMID",
+          "id" : "19876658",
+          "description" : null,
+          "url" : "https://pubmed.ncbi.nlm.nih.gov/19876658"
+        } ]
+      } ],
+      "obo_xref" : [ {
+        "database" : "BIRNLEX",
+        "id" : "1454",
+        "description" : null,
+        "url" : "http://uri.neuinfo.org/nif/nifstd/birnlex_1454"
+      }, {
+        "database" : "FMA",
+        "id" : "62422",
+        "description" : null,
+        "url" : "http://purl.org/sig/ont/fma/62422"
+      }, {
+        "database" : "SCTID",
+        "id" : "278763003",
+        "description" : null,
+        "url" : "http://purl.bioontology.org/ontology/SNOMEDCT/278763003"
+      }, {
+        "database" : "UMLS",
+        "id" : "C0457860",
+        "description" : "BIRNLEX:1454",
+        "url" : "https://uts.nlm.nih.gov/uts/umls/concept/C0457860"
+      } ],
+      "obo_synonym" : [ {
+        "name" : "T2 spinal cord segment",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "BIRNLEX",
+          "id" : "1454",
+          "description" : null,
+          "url" : "http://uri.neuinfo.org/nif/nifstd/birnlex_1454"
+        } ]
+      }, {
+        "name" : "second thoracic spinal cord segment",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "BIRNLEX",
+          "id" : "1454",
+          "description" : null,
+          "url" : "http://uri.neuinfo.org/nif/nifstd/birnlex_1454"
+        } ]
+      }, {
+        "name" : "t2 segment",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "62422",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/62422"
+        } ]
+      } ],
+      "is_preferred_root" : false,
+      "_links" : {
+        "self" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0006458?lang=en"
+        },
+        "parents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0006458/parents"
+        },
+        "ancestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0006458/ancestors"
+        },
+        "hierarchicalParents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0006458/hierarchicalParents"
+        },
+        "hierarchicalAncestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0006458/hierarchicalAncestors"
+        },
+        "jstree" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0006458/jstree"
+        },
+        "graph" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0006458/graph"
+        }
+      }
+    } ]
+  },
+  "_links" : {
+    "self" : {
+      "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0006458"
+    }
+  },
+  "page" : {
+    "size" : 1,
+    "totalElements" : 1,
+    "totalPages" : 1,
+    "number" : 0
+  }
+}

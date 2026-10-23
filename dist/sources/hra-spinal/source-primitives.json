@@ -1,0 +1,3483 @@
+[
+  {
+    "reference": "female",
+    "sourceFile": "VH_F_Spinal_Cord.glb",
+    "sourceNode": 1,
+    "sourceName": "VH_F_C1_segment_of_cervical_spinal_cord",
+    "sourceParent": 0,
+    "sourceMesh": 0,
+    "sourceLabel": "C1 segment of cervical spinal cord",
+    "sourceConcept": "UBERON:0006469",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "C1 segment of cervical spinal cord",
+      "ontologyid": "UBERON:0006469",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006469",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    },
+    "vertices": 5048,
+    "triangles": 9996,
+    "positionSHA256": "99b5e47a2ca3e8e77c1e952be6891656ec57aa9f0d9ae4e2e16e95495c2717f6",
+    "normalSHA256": "592e09888421703bf4ed89a04ddecf8339ed01c6936e5d16648fb1d5651ef2be",
+    "indexSHA256": "73ace3b2637d06bb71f6c54a39fc1dd465842a133349f0ddc1b2c35c7b06d487",
+    "sourceAttributes": {
+      "POSITION": 1,
+      "NORMAL": 2,
+      "COLOR_0": 3
+    },
+    "sourceIndices": 0,
+    "bounds": [
+      [
+        -0.01603899896144867,
+        0.6983774900436401,
+        -0.07502055913209915
+      ],
+      [
+        -0.005439166910946369,
+        0.7107705473899841,
+        -0.06589215248823166
+      ]
+    ],
+    "id": "sc-female-1",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006469",
+    "group": "cervical",
+    "sourceSHA256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+    "identityUncertain": false,
+    "segmentLabel": "C1",
+    "coordinateWeldedBoundaryEdges": 98,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 5048,
+    "sourceIndexBoundaryEdges": 98,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "female",
+    "sourceFile": "VH_F_Spinal_Cord.glb",
+    "sourceNode": 2,
+    "sourceName": "VH_F_C2_segment_of_cervical_spinal_cord",
+    "sourceParent": 0,
+    "sourceMesh": 1,
+    "sourceLabel": "C2 segment of cervical spinal cord",
+    "sourceConcept": "UBERON:0006489",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "C2 segment of cervical spinal cord",
+      "ontologyid": "UBERON:0006489",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006489",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    },
+    "vertices": 5130,
+    "triangles": 10032,
+    "positionSHA256": "b3bd54dc66326a87baac72abdfe9807f3fa399bc60c6838137666e20a35a68fa",
+    "normalSHA256": "157127cb646ed494fc759d3a8feb80fb0747863a40cde974f579b1278abd9b3c",
+    "indexSHA256": "da4da74387f274abe234b8f31cb7648ca567c21387bb5687128e5fdbb92ed24c",
+    "sourceAttributes": {
+      "POSITION": 5,
+      "NORMAL": 6,
+      "COLOR_0": 7
+    },
+    "sourceIndices": 4,
+    "bounds": [
+      [
+        -0.016174115240573883,
+        0.6874337792396545,
+        -0.07448787242174149
+      ],
+      [
+        -0.005981950554996729,
+        0.6986536979675293,
+        -0.06507667154073715
+      ]
+    ],
+    "id": "sc-female-2",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006489",
+    "group": "cervical",
+    "sourceSHA256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+    "identityUncertain": false,
+    "segmentLabel": "C2",
+    "coordinateWeldedBoundaryEdges": 228,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 5130,
+    "sourceIndexBoundaryEdges": 228,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "female",
+    "sourceFile": "VH_F_Spinal_Cord.glb",
+    "sourceNode": 3,
+    "sourceName": "VH_F_C3_segment_of_cervical_spinal_cord",
+    "sourceParent": 0,
+    "sourceMesh": 2,
+    "sourceLabel": "C3 segment of cervical spinal cord",
+    "sourceConcept": "UBERON:0006488",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "C3 segment of cervical spinal cord",
+      "ontologyid": "UBERON:0006488",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006488",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    },
+    "vertices": 5096,
+    "triangles": 9996,
+    "positionSHA256": "3e92faa622f714827eb64e5ec756fb6b1e2a351e491d49edc68f95513d315c83",
+    "normalSHA256": "3f769d81d0bb6c3861bf3bafe00f05d3cfe08c735e321006868acc563190c525",
+    "indexSHA256": "e4a3d6d7c5352c2f4df0530f4e7f69b4b24b2dc818a2f829cf61873985e7166a",
+    "sourceAttributes": {
+      "POSITION": 9,
+      "NORMAL": 10,
+      "COLOR_0": 11
+    },
+    "sourceIndices": 8,
+    "bounds": [
+      [
+        -0.01607769913971424,
+        0.6723440289497375,
+        -0.07383525371551514
+      ],
+      [
+        -0.004848193842917681,
+        0.6875258684158325,
+        -0.06382022053003311
+      ]
+    ],
+    "id": "sc-female-3",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006488",
+    "group": "cervical",
+    "sourceSHA256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+    "identityUncertain": false,
+    "segmentLabel": "C3",
+    "coordinateWeldedBoundaryEdges": 196,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 5096,
+    "sourceIndexBoundaryEdges": 196,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "female",
+    "sourceFile": "VH_F_Spinal_Cord.glb",
+    "sourceNode": 4,
+    "sourceName": "VH_F_C4_segment_of_cervical_spinal_cord",
+    "sourceParent": 0,
+    "sourceMesh": 3,
+    "sourceLabel": "C4 segment of cervical spinal cord",
+    "sourceConcept": "UBERON:0006490",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "C4 segment of cervical spinal cord",
+      "ontologyid": "UBERON:0006490",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006490",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    },
+    "vertices": 5088,
+    "triangles": 9964,
+    "positionSHA256": "f0713ab2b1ce8ca230f0523d1c0bb06ba40d773813d8fc32cb84016c30813752",
+    "normalSHA256": "a36b2e2c8a37ad70439b298703e354e447284bc2352544b5c2521831d4a5386e",
+    "indexSHA256": "25442c9fb29599f2c63a48e101efa48aedd2448d94c77088c76189e5f11bc6e9",
+    "sourceAttributes": {
+      "POSITION": 13,
+      "NORMAL": 14,
+      "COLOR_0": 15
+    },
+    "sourceIndices": 12,
+    "bounds": [
+      [
+        -0.015120362862944603,
+        0.660021185874939,
+        -0.07181926816701889
+      ],
+      [
+        -0.003574485657736659,
+        0.6724287867546082,
+        -0.06378345936536789
+      ]
+    ],
+    "id": "sc-female-4",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006490",
+    "group": "cervical",
+    "sourceSHA256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+    "identityUncertain": false,
+    "segmentLabel": "C4",
+    "coordinateWeldedBoundaryEdges": 212,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 5088,
+    "sourceIndexBoundaryEdges": 212,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "female",
+    "sourceFile": "VH_F_Spinal_Cord.glb",
+    "sourceNode": 5,
+    "sourceName": "VH_F_C5_segment_of_cervical_spinal_cord",
+    "sourceParent": 0,
+    "sourceMesh": 4,
+    "sourceLabel": "C5 segment of cervical spinal cord",
+    "sourceConcept": "UBERON:0006491",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "C5 segment of cervical spinal cord",
+      "ontologyid": "UBERON:0006491",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006491",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    },
+    "vertices": 5096,
+    "triangles": 9984,
+    "positionSHA256": "feb26f3eb7d65d1711f258a40af89ba0e5c647da53f63ede9a24646fc6bc57b7",
+    "normalSHA256": "515c3792d35d264321e65659c2c3315f4187a66895f744a946e3884b429f486c",
+    "indexSHA256": "08ed6c7c67bf20eebce0498512fcb0a2fd3383085a4de84620e6d23b0cd83dd5",
+    "sourceAttributes": {
+      "POSITION": 17,
+      "NORMAL": 18,
+      "COLOR_0": 19
+    },
+    "sourceIndices": 16,
+    "bounds": [
+      [
+        -0.012937631458044052,
+        0.6473326086997986,
+        -0.0741492509841919
+      ],
+      [
+        -0.00347729679197073,
+        0.6606974601745605,
+        -0.06488187611103058
+      ]
+    ],
+    "id": "sc-female-5",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006491",
+    "group": "cervical",
+    "sourceSHA256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+    "identityUncertain": false,
+    "segmentLabel": "C5",
+    "coordinateWeldedBoundaryEdges": 208,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 5096,
+    "sourceIndexBoundaryEdges": 208,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "female",
+    "sourceFile": "VH_F_Spinal_Cord.glb",
+    "sourceNode": 6,
+    "sourceName": "VH_F_C6_segment_of_cervical_spinal_cord",
+    "sourceParent": 0,
+    "sourceMesh": 5,
+    "sourceLabel": "C6 segment of cervical spinal cord",
+    "sourceConcept": "UBERON:0006492",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "C6 segment of cervical spinal cord",
+      "ontologyid": "UBERON:0006492",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006492",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    },
+    "vertices": 5088,
+    "triangles": 9964,
+    "positionSHA256": "e8160145a041e7591dc7d59177efa2c594430563ec0e0adeb1daa3e346483ee4",
+    "normalSHA256": "a314f075fffec6c03e3c7f13c9920e873aa95c601e3e1679c5765e20e0591404",
+    "indexSHA256": "522c4f8973b63865902ff96b3498aada7882e5a0b02a6856da8e023face3c37a",
+    "sourceAttributes": {
+      "POSITION": 21,
+      "NORMAL": 22,
+      "COLOR_0": 23
+    },
+    "sourceIndices": 20,
+    "bounds": [
+      [
+        -0.01239973958581686,
+        0.6362096667289734,
+        -0.07959236204624176
+      ],
+      [
+        -0.0031263541895896196,
+        0.6506366729736328,
+        -0.06726671755313873
+      ]
+    ],
+    "id": "sc-female-6",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006492",
+    "group": "cervical",
+    "sourceSHA256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+    "identityUncertain": false,
+    "segmentLabel": "C6",
+    "coordinateWeldedBoundaryEdges": 212,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 5088,
+    "sourceIndexBoundaryEdges": 212,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "female",
+    "sourceFile": "VH_F_Spinal_Cord.glb",
+    "sourceNode": 7,
+    "sourceName": "VH_F_C7_segment_of_cervical_spinal_cord",
+    "sourceParent": 0,
+    "sourceMesh": 6,
+    "sourceLabel": "C7 segment of cervical spinal cord",
+    "sourceConcept": "UBERON:0006493",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "C7 segment of cervical spinal cord",
+      "ontologyid": "UBERON:0006493",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006493",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    },
+    "vertices": 5016,
+    "triangles": 9856,
+    "positionSHA256": "495b8ad1bd6bcf6896a09146f8fad5690ca64e28684be2bcd00ed41653fd48f8",
+    "normalSHA256": "e3007055de5569a128122630cdf28b11c1184a6e5cbca7e38b4442e51f872c4f",
+    "indexSHA256": "76a6f08b6b940daab003bc1acac8bbe7b88a838e3e683ec6e78a21854ec630fd",
+    "sourceAttributes": {
+      "POSITION": 25,
+      "NORMAL": 26,
+      "COLOR_0": 27
+    },
+    "sourceIndices": 24,
+    "bounds": [
+      [
+        -0.012357053346931934,
+        0.6212589144706726,
+        -0.08707384020090103
+      ],
+      [
+        -0.0032973671332001686,
+        0.6396700739860535,
+        -0.07237619906663895
+      ]
+    ],
+    "id": "sc-female-7",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006493",
+    "group": "cervical",
+    "sourceSHA256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+    "identityUncertain": false,
+    "segmentLabel": "C7",
+    "coordinateWeldedBoundaryEdges": 176,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 5016,
+    "sourceIndexBoundaryEdges": 176,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "female",
+    "sourceFile": "VH_F_Spinal_Cord.glb",
+    "sourceNode": 8,
+    "sourceName": "VH_F_C8_segment_of_cervical_spinal_cord",
+    "sourceParent": 0,
+    "sourceMesh": 7,
+    "sourceLabel": "C8 segment of cervical spinal cord",
+    "sourceConcept": "UBERON:0006470",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "C8 segment of cervical spinal cord",
+      "ontologyid": "UBERON:0006470",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006470",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    },
+    "vertices": 5115,
+    "triangles": 10044,
+    "positionSHA256": "82a4a8fd739495b7f0caa763e4f4818a8ca0b5ee3c35a8aa2520edae62edc1b6",
+    "normalSHA256": "c9d79ef6273d79788b72f4284e38b8743f7818668ef04d316f6f12f34e1f0646",
+    "indexSHA256": "2b6d19d88394b089da81616f4f9df3bc6ee9b33e2230a3e7d076b73de7b74e1e",
+    "sourceAttributes": {
+      "POSITION": 29,
+      "NORMAL": 30,
+      "COLOR_0": 31
+    },
+    "sourceIndices": 28,
+    "bounds": [
+      [
+        -0.012286062352359295,
+        0.6073822379112244,
+        -0.09351962804794312
+      ],
+      [
+        -0.0031976508907973766,
+        0.6245354413986206,
+        -0.08023044466972351
+      ]
+    ],
+    "id": "sc-female-8",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006470",
+    "group": "cervical",
+    "sourceSHA256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+    "identityUncertain": false,
+    "segmentLabel": "C8",
+    "coordinateWeldedBoundaryEdges": 186,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 5115,
+    "sourceIndexBoundaryEdges": 186,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "female",
+    "sourceFile": "VH_F_Spinal_Cord.glb",
+    "sourceNode": 9,
+    "sourceName": "VH_F_first_thoracic_spinal_cord_segment",
+    "sourceParent": 0,
+    "sourceMesh": 8,
+    "sourceLabel": "first thoracic spinal cord segment",
+    "sourceConcept": "UBERON:0006457",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "first thoracic spinal cord segment",
+      "ontologyid": "UBERON:0006457",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006457",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    },
+    "vertices": 5084,
+    "triangles": 10004,
+    "positionSHA256": "6cbe085e61b3681c9db2d16342fe5550603e675a3f34653ce1294c0b56649d49",
+    "normalSHA256": "4464490ff5daf4ab6d9c7df951affd0bf7ee44d1c1433c408b03342a418ffec5",
+    "indexSHA256": "0128c84ea98c3f1c056a00dca8e04cb4f661ae5de2ba243c52d24bcd91b732ea",
+    "sourceAttributes": {
+      "POSITION": 33,
+      "NORMAL": 34,
+      "COLOR_0": 35
+    },
+    "sourceIndices": 32,
+    "bounds": [
+      [
+        -0.011741552501916885,
+        0.5902500152587891,
+        -0.10189605504274368
+      ],
+      [
+        -0.0028572939336299896,
+        0.611372709274292,
+        -0.08677259087562561
+      ]
+    ],
+    "id": "sc-female-9",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006457",
+    "group": "thoracic",
+    "sourceSHA256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+    "identityUncertain": false,
+    "segmentLabel": "T1",
+    "coordinateWeldedBoundaryEdges": 164,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 5084,
+    "sourceIndexBoundaryEdges": 164,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "female",
+    "sourceFile": "VH_F_Spinal_Cord.glb",
+    "sourceNode": 10,
+    "sourceName": "VH_F_second_thoracic_spinal_cord_segment",
+    "sourceParent": 0,
+    "sourceMesh": 9,
+    "sourceLabel": "second thoracic spinal cord segment",
+    "sourceConcept": "UBERON:0006458",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "second thoracic spinal cord segment",
+      "ontologyid": "UBERON:0006458",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006458",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    },
+    "vertices": 5100,
+    "triangles": 10030,
+    "positionSHA256": "a6482aff8138993ad98ef32e5cf3fccdb70caba3faa302cddce8ff7c84d8a2f9",
+    "normalSHA256": "68fcce3f0ce5e444ebcd6b574d494c3385f5dd0e17d252f18e106d54642074d0",
+    "indexSHA256": "6f2374d994749a939b81ba1c2f0eb34e3c0743215c9ad962041e3ecfe218e7a1",
+    "sourceAttributes": {
+      "POSITION": 37,
+      "NORMAL": 38,
+      "COLOR_0": 39
+    },
+    "sourceIndices": 36,
+    "bounds": [
+      [
+        -0.011109856888651848,
+        0.5739650130271912,
+        -0.10947847366333008
+      ],
+      [
+        -0.002213821280747652,
+        0.5936112403869629,
+        -0.09487390518188477
+      ]
+    ],
+    "id": "sc-female-10",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006458",
+    "group": "thoracic",
+    "sourceSHA256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+    "identityUncertain": false,
+    "segmentLabel": "T2",
+    "coordinateWeldedBoundaryEdges": 170,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 5100,
+    "sourceIndexBoundaryEdges": 170,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "female",
+    "sourceFile": "VH_F_Spinal_Cord.glb",
+    "sourceNode": 11,
+    "sourceName": "VH_F_third_thoracic_spinal_cord_segment",
+    "sourceParent": 0,
+    "sourceMesh": 10,
+    "sourceLabel": "third thoracic spinal cord segment",
+    "sourceConcept": "UBERON:0006459",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "third thoracic spinal cord segment",
+      "ontologyid": "UBERON:0006459",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006459",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    },
+    "vertices": 5022,
+    "triangles": 9882,
+    "positionSHA256": "e6470f7df4b394caff60f8db85b8b3ab95cf017a40754395a5a212054b5a9011",
+    "normalSHA256": "0a52053f98be7d8eb116fc5fba4039c4d44247ce56c0ab637837febf4f844e43",
+    "indexSHA256": "5dde8262236ea582e95cec283462eed8705aed1021bcec07b8731d230a29c204",
+    "sourceAttributes": {
+      "POSITION": 41,
+      "NORMAL": 42,
+      "COLOR_0": 43
+    },
+    "sourceIndices": 40,
+    "bounds": [
+      [
+        -0.011819076724350452,
+        0.5568360090255737,
+        -0.11784736067056656
+      ],
+      [
+        -0.0020869255531579256,
+        0.5774348378181458,
+        -0.10222776979207993
+      ]
+    ],
+    "id": "sc-female-11",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006459",
+    "group": "thoracic",
+    "sourceSHA256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+    "identityUncertain": false,
+    "segmentLabel": "T3",
+    "coordinateWeldedBoundaryEdges": 162,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 5022,
+    "sourceIndexBoundaryEdges": 162,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "female",
+    "sourceFile": "VH_F_Spinal_Cord.glb",
+    "sourceNode": 12,
+    "sourceName": "VH_F_fourth_thoracic_spinal_cord_segment",
+    "sourceParent": 0,
+    "sourceMesh": 11,
+    "sourceLabel": "fourth thoracic spinal cord segment",
+    "sourceConcept": "UBERON:0006452",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "fourth thoracic spinal cord segment",
+      "ontologyid": "UBERON:0006452",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006452",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    },
+    "vertices": 5092,
+    "triangles": 10032,
+    "positionSHA256": "0d3381df8961569711d914dd18e88bb84507eb85894698e7ff567ff0fef723b3",
+    "normalSHA256": "c1447c836a5e4f0f2b18890f5f971ec087229b07204f9c35b53c083fbb3c58cc",
+    "indexSHA256": "a2ef757f0cea6205289f031017ff10b052402858ff851a75680e6cf8cbe24cb0",
+    "sourceAttributes": {
+      "POSITION": 45,
+      "NORMAL": 46,
+      "COLOR_0": 47
+    },
+    "sourceIndices": 44,
+    "bounds": [
+      [
+        -0.011821908876299858,
+        0.5356879830360413,
+        -0.12646649777889252
+      ],
+      [
+        -0.0008935260702855885,
+        0.5593023896217346,
+        -0.11127527803182602
+      ]
+    ],
+    "id": "sc-female-12",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006452",
+    "group": "thoracic",
+    "sourceSHA256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+    "identityUncertain": false,
+    "segmentLabel": "T4",
+    "coordinateWeldedBoundaryEdges": 152,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 5092,
+    "sourceIndexBoundaryEdges": 152,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "female",
+    "sourceFile": "VH_F_Spinal_Cord.glb",
+    "sourceNode": 13,
+    "sourceName": "VH_F_fifth_thoracic_spinal_cord_segment",
+    "sourceParent": 0,
+    "sourceMesh": 12,
+    "sourceLabel": "fifth thoracic spinal cord segment",
+    "sourceConcept": "UBERON:0006453",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "fifth thoracic spinal cord segment",
+      "ontologyid": "UBERON:0006453",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006453",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    },
+    "vertices": 5070,
+    "triangles": 9984,
+    "positionSHA256": "9036302f3b2e5260434f25e7d417daa7862b7958197a0f1729975087ce236e6a",
+    "normalSHA256": "de222586a7a787cbe2baa20fbddb7a731abfa12843487dc96449cedc47cd1800",
+    "indexSHA256": "2bd26349ab01de207eac5220950f89d4584d63af03634dd28159438c3f47882e",
+    "sourceAttributes": {
+      "POSITION": 49,
+      "NORMAL": 50,
+      "COLOR_0": 51
+    },
+    "sourceIndices": 48,
+    "bounds": [
+      [
+        -0.01145198754966259,
+        0.514066219329834,
+        -0.13308963179588318
+      ],
+      [
+        -0.000673751812428236,
+        0.537470281124115,
+        -0.12006795406341553
+      ]
+    ],
+    "id": "sc-female-13",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006453",
+    "group": "thoracic",
+    "sourceSHA256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+    "identityUncertain": false,
+    "segmentLabel": "T5",
+    "coordinateWeldedBoundaryEdges": 156,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 5070,
+    "sourceIndexBoundaryEdges": 156,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "female",
+    "sourceFile": "VH_F_Spinal_Cord.glb",
+    "sourceNode": 14,
+    "sourceName": "VH_F_seventh_thoracic_spinal_cord_segment",
+    "sourceParent": 0,
+    "sourceMesh": 13,
+    "sourceLabel": "seventh thoracic spinal cord segment",
+    "sourceConcept": "UBERON:0006455",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "seventh thoracic spinal cord segment",
+      "ontologyid": "UBERON:0006455",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006455",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    },
+    "vertices": 5070,
+    "triangles": 9984,
+    "positionSHA256": "544c6fce02cce959fdd78d246ee557ac30f4c4122ae0c2bed548f28b8347d9c6",
+    "normalSHA256": "e0b5379e4756375add95c190ced75e69e77530ec9cc2eec049e7d3a565d03075",
+    "indexSHA256": "c3c4d2df2bcf0a1427471dd1c1a21fcf4abb0de8e57dcebc85749778c8da0bea",
+    "sourceAttributes": {
+      "POSITION": 53,
+      "NORMAL": 54,
+      "COLOR_0": 55
+    },
+    "sourceIndices": 52,
+    "bounds": [
+      [
+        -0.010755748488008976,
+        0.46752455830574036,
+        -0.14191675186157227
+      ],
+      [
+        -0.0005385875701904297,
+        0.48962607979774475,
+        -0.13137169182300568
+      ]
+    ],
+    "id": "sc-female-14",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006455",
+    "group": "thoracic",
+    "sourceSHA256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+    "identityUncertain": false,
+    "segmentLabel": "T7",
+    "coordinateWeldedBoundaryEdges": 156,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 5070,
+    "sourceIndexBoundaryEdges": 156,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "female",
+    "sourceFile": "VH_F_Spinal_Cord.glb",
+    "sourceNode": 15,
+    "sourceName": "VH_F_eigth_thoracic_spinal_cord_segment",
+    "sourceParent": 0,
+    "sourceMesh": 14,
+    "sourceLabel": "eighth thoracic spinal cord segment",
+    "sourceConcept": "UBERON:0006456",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "eighth thoracic spinal cord segment",
+      "ontologyid": "UBERON:0006456",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006456",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    },
+    "vertices": 5133,
+    "triangles": 10092,
+    "positionSHA256": "cbad38d591f10f2eb68dae6790a4823549a86846395f6ebe1cc8c172f66d6490",
+    "normalSHA256": "809d8b37aa9bb8a805373d222b85d436f4d33607e4c84f0615d51d7e1fa18186",
+    "indexSHA256": "0114af21b9cf23b6b6055525a16567ca6dfe487d7c6ab332e98931f4bf001c5b",
+    "sourceAttributes": {
+      "POSITION": 57,
+      "NORMAL": 58,
+      "COLOR_0": 59
+    },
+    "sourceIndices": 56,
+    "bounds": [
+      [
+        -0.011024932377040386,
+        0.4489229917526245,
+        -0.14352819323539734
+      ],
+      [
+        -0.0012090301606804132,
+        0.4676056206226349,
+        -0.13450117409229279
+      ]
+    ],
+    "id": "sc-female-15",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006456",
+    "group": "thoracic",
+    "sourceSHA256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+    "identityUncertain": false,
+    "segmentLabel": "T8",
+    "coordinateWeldedBoundaryEdges": 174,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 5133,
+    "sourceIndexBoundaryEdges": 174,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "female",
+    "sourceFile": "VH_F_Spinal_Cord.glb",
+    "sourceNode": 16,
+    "sourceName": "VH_F_sixth_thoracic_spinal_cord_segment",
+    "sourceParent": 0,
+    "sourceMesh": 15,
+    "sourceLabel": "sixth thoracic spinal cord segment",
+    "sourceConcept": "UBERON:0006454",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "sixth thoracic spinal cord segment",
+      "ontologyid": "UBERON:0006454",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006454",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    },
+    "vertices": 5041,
+    "triangles": 9940,
+    "positionSHA256": "ce10c1d803677589c40aabee64a5428413ef7781f809378642b2152fa3faf75f",
+    "normalSHA256": "40da5f97a9b6e940ff93ff3ce32c9bbd0d04137fee528d8d01624b62a2628ce9",
+    "indexSHA256": "aa025f5b0d9ace338491edba8d0f10c5b520cf599acb4c9dc171f4c95ed09ce8",
+    "sourceAttributes": {
+      "POSITION": 61,
+      "NORMAL": 62,
+      "COLOR_0": 63
+    },
+    "sourceIndices": 60,
+    "bounds": [
+      [
+        -0.011325006373226643,
+        0.4889683127403259,
+        -0.13817071914672852
+      ],
+      [
+        -0.0007684898446314037,
+        0.5159235596656799,
+        -0.12642426788806915
+      ]
+    ],
+    "id": "sc-female-16",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006454",
+    "group": "thoracic",
+    "sourceSHA256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+    "identityUncertain": false,
+    "segmentLabel": "T6",
+    "coordinateWeldedBoundaryEdges": 142,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 5041,
+    "sourceIndexBoundaryEdges": 142,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "female",
+    "sourceFile": "VH_F_Spinal_Cord.glb",
+    "sourceNode": 17,
+    "sourceName": "VH_F_ninth_thoracic_spinal_cord_segment",
+    "sourceParent": 0,
+    "sourceMesh": 16,
+    "sourceLabel": "ninth thoracic spinal cord segment",
+    "sourceConcept": "UBERON:0006465",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "ninth thoracic spinal cord segment",
+      "ontologyid": "UBERON:0006465",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006465",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    },
+    "vertices": 5082,
+    "triangles": 10010,
+    "positionSHA256": "aee017412dba7ed3ef5d61e40bc5618495fe016cc22a80ba88e0d72c81007149",
+    "normalSHA256": "1dc9c895751375c17bc9aafb8225c124b2c3f9d207db50442a995cc4c1db79ff",
+    "indexSHA256": "34905aa9fd49c23ebbd20699725cade03c577b881b9cd9b486eb6458d59dbad9",
+    "sourceAttributes": {
+      "POSITION": 65,
+      "NORMAL": 66,
+      "COLOR_0": 67
+    },
+    "sourceIndices": 64,
+    "bounds": [
+      [
+        -0.010719290003180504,
+        0.42591094970703125,
+        -0.1444120556116104
+      ],
+      [
+        -0.0010692786891013384,
+        0.4490114450454712,
+        -0.13538777828216553
+      ]
+    ],
+    "id": "sc-female-17",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006465",
+    "group": "thoracic",
+    "sourceSHA256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+    "identityUncertain": false,
+    "segmentLabel": "T9",
+    "coordinateWeldedBoundaryEdges": 154,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 5082,
+    "sourceIndexBoundaryEdges": 154,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "female",
+    "sourceFile": "VH_F_Spinal_Cord.glb",
+    "sourceNode": 18,
+    "sourceName": "VH_F_tenth_thoracic_spinal_cord_segment",
+    "sourceParent": 0,
+    "sourceMesh": 17,
+    "sourceLabel": "tenth thoracic spinal cord segment",
+    "sourceConcept": "UBERON:0006466",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "tenth thoracic spinal cord segment",
+      "ontologyid": "UBERON:0006466",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006466",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    },
+    "vertices": 5100,
+    "triangles": 10030,
+    "positionSHA256": "ece8488087a1fd7a94bfe3ddf9e5cd8021451313d126c24d71abf81861f70a47",
+    "normalSHA256": "8903abc27bc8d397dbe26ca3723d82d2622909bcb9b389c0323b81ffd767c92f",
+    "indexSHA256": "7f03d720577ea7914ce8e797e04c16c8e9cc47abb8079efec730ea0979cda368",
+    "sourceAttributes": {
+      "POSITION": 69,
+      "NORMAL": 70,
+      "COLOR_0": 71
+    },
+    "sourceIndices": 68,
+    "bounds": [
+      [
+        -0.010938338935375214,
+        0.4057595431804657,
+        -0.14568373560905457
+      ],
+      [
+        -0.0009957790607586503,
+        0.42601045966148376,
+        -0.13533006608486176
+      ]
+    ],
+    "id": "sc-female-18",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006466",
+    "group": "thoracic",
+    "sourceSHA256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+    "identityUncertain": false,
+    "segmentLabel": "T10",
+    "coordinateWeldedBoundaryEdges": 170,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 5100,
+    "sourceIndexBoundaryEdges": 170,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "female",
+    "sourceFile": "VH_F_Spinal_Cord.glb",
+    "sourceNode": 19,
+    "sourceName": "VH_F_eleventh_thoracic_spinal_cord_segment",
+    "sourceParent": 0,
+    "sourceMesh": 18,
+    "sourceLabel": "eleventh thoracic spinal cord segment",
+    "sourceConcept": "UBERON:0006467",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "eleventh thoracic spinal cord segment",
+      "ontologyid": "UBERON:0006467",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006467",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    },
+    "vertices": 5060,
+    "triangles": 9936,
+    "positionSHA256": "e1684f85ad72ceff023c9fdf5d458f21c0b1ac8480964a621d1b1fca08b955dc",
+    "normalSHA256": "95cc329819e3bf14422a407a0f8bc771420fc7fe497bc080de25de0ad580abcc",
+    "indexSHA256": "6fbac7bc3d48983ac3b83a6537c2ecfec68aa9b84670cf4e8dc53f43a24f20a3",
+    "sourceAttributes": {
+      "POSITION": 73,
+      "NORMAL": 74,
+      "COLOR_0": 75
+    },
+    "sourceIndices": 72,
+    "bounds": [
+      [
+        -0.01039836835116148,
+        0.3885607421398163,
+        -0.1456761360168457
+      ],
+      [
+        0.0005052947672083974,
+        0.405861496925354,
+        -0.13635998964309692
+      ]
+    ],
+    "id": "sc-female-19",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006467",
+    "group": "thoracic",
+    "sourceSHA256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+    "identityUncertain": false,
+    "segmentLabel": "T11",
+    "coordinateWeldedBoundaryEdges": 184,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 5060,
+    "sourceIndexBoundaryEdges": 184,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "female",
+    "sourceFile": "VH_F_Spinal_Cord.glb",
+    "sourceNode": 20,
+    "sourceName": "VH_F_twelfth_thoracic_spinal_cord_segment",
+    "sourceParent": 0,
+    "sourceMesh": 19,
+    "sourceLabel": "twelfth thoracic spinal cord segment",
+    "sourceConcept": "UBERON:0006468",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "twelfth thoracic spinal cord segment",
+      "ontologyid": "UBERON:0006468",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006468",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    },
+    "vertices": 5076,
+    "triangles": 9964,
+    "positionSHA256": "aa4c2f24c0faaf51e6168df48fd6b6b21caa816727a1d81509283d304da075b6",
+    "normalSHA256": "e501745d507a3dd442936e731e12432ef2072491e6a7c5a9f9af80a193a36417",
+    "indexSHA256": "724e4e440a6a506e4efb8268a7bf0442a9fe5e3ae0b6190ee734255c83554e45",
+    "sourceAttributes": {
+      "POSITION": 77,
+      "NORMAL": 78,
+      "COLOR_0": 79
+    },
+    "sourceIndices": 76,
+    "bounds": [
+      [
+        -0.00917057041078806,
+        0.3711942732334137,
+        -0.1450994610786438
+      ],
+      [
+        0.0015575217548757792,
+        0.3886600732803345,
+        -0.1356070190668106
+      ]
+    ],
+    "id": "sc-female-20",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006468",
+    "group": "thoracic",
+    "sourceSHA256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+    "identityUncertain": false,
+    "segmentLabel": "T12",
+    "coordinateWeldedBoundaryEdges": 188,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 5076,
+    "sourceIndexBoundaryEdges": 188,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "female",
+    "sourceFile": "VH_F_Spinal_Cord.glb",
+    "sourceNode": 21,
+    "sourceName": "VH_F_first_lumbar_spinal_cord_segment",
+    "sourceParent": 0,
+    "sourceMesh": 20,
+    "sourceLabel": "first lumbar spinal cord segment",
+    "sourceConcept": "UBERON:0006448",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "first lumbar spinal cord segment",
+      "ontologyid": "UBERON:0006448",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006448",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    },
+    "vertices": 5040,
+    "triangles": 9870,
+    "positionSHA256": "e65008bf4263ebb6023257757e53fddd4e421f88afbe0cd8d141ad9575aff9b3",
+    "normalSHA256": "163bdb81228a89c74c84eb461d0461faaf4cbbcd456fe9b70f50abeb174ff004",
+    "indexSHA256": "578fd734fc70817ee60c6c4499221cf75954300f5271f0c336b41a90674eade7",
+    "sourceAttributes": {
+      "POSITION": 81,
+      "NORMAL": 82,
+      "COLOR_0": 83
+    },
+    "sourceIndices": 80,
+    "bounds": [
+      [
+        -0.009933395311236382,
+        0.3571089208126068,
+        -0.14445418119430542
+      ],
+      [
+        0.0017260074382647872,
+        0.37129777669906616,
+        -0.13494588434696198
+      ]
+    ],
+    "id": "sc-female-21",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006448",
+    "group": "lumbar",
+    "sourceSHA256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+    "identityUncertain": false,
+    "segmentLabel": "L1",
+    "coordinateWeldedBoundaryEdges": 210,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 5040,
+    "sourceIndexBoundaryEdges": 210,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "female",
+    "sourceFile": "VH_F_Spinal_Cord.glb",
+    "sourceNode": 22,
+    "sourceName": "VH_F_second_lumbar_spinal_cord_segment",
+    "sourceParent": 0,
+    "sourceMesh": 21,
+    "sourceLabel": "second lumbar spinal cord segment",
+    "sourceConcept": "UBERON:0006450",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "second lumbar spinal cord segment",
+      "ontologyid": "UBERON:0006450",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006450",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    },
+    "vertices": 5130,
+    "triangles": 9990,
+    "positionSHA256": "90d3ca7dfc7286052be78383feffd25c3fef43e10e3e790c6906f487d32f42cb",
+    "normalSHA256": "8fa91aedff68c8cf65048cfbdaad6fc2ec0fe73dc68d934d0a409400bd32acf9",
+    "indexSHA256": "f04c2998b3399dbeec4ea37115761ab851aee81bc793b43e99d7e1a2b7cb2ed1",
+    "sourceAttributes": {
+      "POSITION": 85,
+      "NORMAL": 86,
+      "COLOR_0": 87
+    },
+    "sourceIndices": 84,
+    "bounds": [
+      [
+        -0.010177630931138992,
+        0.3483584523200989,
+        -0.14312370121479034
+      ],
+      [
+        0.0017219638684764504,
+        0.3572085499763489,
+        -0.13403929769992828
+      ]
+    ],
+    "id": "sc-female-22",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006450",
+    "group": "lumbar",
+    "sourceSHA256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+    "identityUncertain": false,
+    "segmentLabel": "L2",
+    "coordinateWeldedBoundaryEdges": 270,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 5130,
+    "sourceIndexBoundaryEdges": 270,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "female",
+    "sourceFile": "VH_F_Spinal_Cord.glb",
+    "sourceNode": 23,
+    "sourceName": "VH_F_third_lumbar_spinal_cord_segment",
+    "sourceParent": 0,
+    "sourceMesh": 22,
+    "sourceLabel": "third lumbar spinal cord segment",
+    "sourceConcept": "UBERON:0006449",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "third lumbar spinal cord segment",
+      "ontologyid": "UBERON:0006449",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006449",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    },
+    "vertices": 5040,
+    "triangles": 9828,
+    "positionSHA256": "065c1ae400e2f36b887479376b11a9997ff177673044daaf28fc3ba49f23b3fc",
+    "normalSHA256": "99666add10644f3a61e16941651a9433917301c7b5d6eb4048032e296d7715b3",
+    "indexSHA256": "0ce7d95d12b5913b2e332bac9da1457ad080c95a2a91903318e9cf4a87e12570",
+    "sourceAttributes": {
+      "POSITION": 89,
+      "NORMAL": 90,
+      "COLOR_0": 91
+    },
+    "sourceIndices": 88,
+    "bounds": [
+      [
+        -0.010205945931375027,
+        0.3389784097671509,
+        -0.14191220700740814
+      ],
+      [
+        0.0014675712445750833,
+        0.3484550714492798,
+        -0.1336890012025833
+      ]
+    ],
+    "id": "sc-female-23",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006449",
+    "group": "lumbar",
+    "sourceSHA256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+    "identityUncertain": false,
+    "segmentLabel": "L3",
+    "coordinateWeldedBoundaryEdges": 252,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 5040,
+    "sourceIndexBoundaryEdges": 252,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "female",
+    "sourceFile": "VH_F_Spinal_Cord.glb",
+    "sourceNode": 24,
+    "sourceName": "VH_F_fourth_lumbar_spinal_cord_segment",
+    "sourceParent": 0,
+    "sourceMesh": 23,
+    "sourceLabel": "fourth lumbar spinal cord segment",
+    "sourceConcept": "UBERON:0006451",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "fourth lumbar spinal cord segment",
+      "ontologyid": "UBERON:0006451",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006451",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    },
+    "vertices": 5043,
+    "triangles": 9840,
+    "positionSHA256": "01d9e3981d18720735b7f45e82e0d36ab90ccc4086ea54909bb7a6c8a42567d4",
+    "normalSHA256": "1c0dd7b406adfd5f81dcd2e38c28b48bc2f4833f71b1e5266b5a98467391fecf",
+    "indexSHA256": "a2025c34aa4bce783a716812354c87d06090bc179cfd1d129d213ba670e36919",
+    "sourceAttributes": {
+      "POSITION": 93,
+      "NORMAL": 94,
+      "COLOR_0": 95
+    },
+    "sourceIndices": 92,
+    "bounds": [
+      [
+        -0.00919849332422018,
+        0.33058181405067444,
+        -0.14068065583705902
+      ],
+      [
+        0.0008356666658073664,
+        0.3390647768974304,
+        -0.1336953341960907
+      ]
+    ],
+    "id": "sc-female-24",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006451",
+    "group": "lumbar",
+    "sourceSHA256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+    "identityUncertain": false,
+    "segmentLabel": "L4",
+    "coordinateWeldedBoundaryEdges": 246,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 5043,
+    "sourceIndexBoundaryEdges": 246,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "female",
+    "sourceFile": "VH_F_Spinal_Cord.glb",
+    "sourceNode": 25,
+    "sourceName": "VH_F_fifth_lumbar_spinal_cord_segment",
+    "sourceParent": 0,
+    "sourceMesh": 24,
+    "sourceLabel": "fifth lumbar spinal cord segment",
+    "sourceConcept": "UBERON:0006447",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "fifth lumbar spinal cord segment",
+      "ontologyid": "UBERON:0006447",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006447",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    },
+    "vertices": 5143,
+    "triangles": 10008,
+    "positionSHA256": "2b886d4f5a6463614e7cd2a26e6b33214831d7639c7dbb7259053e0d8cb180c1",
+    "normalSHA256": "f5d261832c1696dabd8e9e0fc49f613191e3faab7364ef8a64514b776f00d23b",
+    "indexSHA256": "6c671825c4b40bf01f3e1bad40517856b3280a68156e963dbac4da949410c27f",
+    "sourceAttributes": {
+      "POSITION": 97,
+      "NORMAL": 98,
+      "COLOR_0": 99
+    },
+    "sourceIndices": 96,
+    "bounds": [
+      [
+        -0.008592948317527771,
+        0.32466620206832886,
+        -0.14017638564109802
+      ],
+      [
+        4.6501158067258075e-05,
+        0.3306601643562317,
+        -0.13374198973178864
+      ]
+    ],
+    "id": "sc-female-25",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006447",
+    "group": "lumbar",
+    "sourceSHA256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+    "identityUncertain": false,
+    "segmentLabel": "L5",
+    "coordinateWeldedBoundaryEdges": 278,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 5143,
+    "sourceIndexBoundaryEdges": 278,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "female",
+    "sourceFile": "VH_F_Spinal_Cord.glb",
+    "sourceNode": 26,
+    "sourceName": "VH_F_first_sacral_spinal_cord_segment",
+    "sourceParent": 0,
+    "sourceMesh": 25,
+    "sourceLabel": "first sacral spinal cord segment",
+    "sourceConcept": "UBERON:0006460",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "first sacral spinal cord segment",
+      "ontologyid": "UBERON:0006460",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006460",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    },
+    "vertices": 5080,
+    "triangles": 9906,
+    "positionSHA256": "6d1dc8f4ca85dcbcc2a39393b1ed569e4aa771ce78cdeb6d0e42fe593d6e8be5",
+    "normalSHA256": "d11fc367c661bb5c6e3dc7ffd39f354f604a847c22ee3db517407a87f0cf303d",
+    "indexSHA256": "0c669dee9d3f642c60bd062a0031de75f6b6c05a411943f6765ace2719fa3041",
+    "sourceAttributes": {
+      "POSITION": 101,
+      "NORMAL": 102,
+      "COLOR_0": 103
+    },
+    "sourceIndices": 100,
+    "bounds": [
+      [
+        -0.008127078413963318,
+        0.3184923529624939,
+        -0.1397823691368103
+      ],
+      [
+        -0.0006083583575673401,
+        0.3247373104095459,
+        -0.13383212685585022
+      ]
+    ],
+    "id": "sc-female-26",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006460",
+    "group": "sacral",
+    "sourceSHA256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+    "identityUncertain": false,
+    "segmentLabel": "S1",
+    "coordinateWeldedBoundaryEdges": 254,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 5080,
+    "sourceIndexBoundaryEdges": 254,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "female",
+    "sourceFile": "VH_F_Spinal_Cord.glb",
+    "sourceNode": 27,
+    "sourceName": "VH_F_second_sacral_spinal_cord_segment",
+    "sourceParent": 0,
+    "sourceMesh": 26,
+    "sourceLabel": "second sacral spinal cord segment",
+    "sourceConcept": "UBERON:0006461",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "second sacral spinal cord segment",
+      "ontologyid": "UBERON:0006461",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006461",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    },
+    "vertices": 5166,
+    "triangles": 10080,
+    "positionSHA256": "a6279cadbe5f1925960f920fe5e2ecbb1114d6bd71f8270b4ab152c4986d609c",
+    "normalSHA256": "76d370034833e58c40c4a442c93467e15d65ca0baeef513c706d933046d42039",
+    "indexSHA256": "53b276fd94739545eaa631383bf5148abb697f6a773b82152b57f58b8cc9f549",
+    "sourceAttributes": {
+      "POSITION": 105,
+      "NORMAL": 106,
+      "COLOR_0": 107
+    },
+    "sourceIndices": 104,
+    "bounds": [
+      [
+        -0.0075452327728271484,
+        0.3131069839000702,
+        -0.13915111124515533
+      ],
+      [
+        -0.001302585587836802,
+        0.31855425238609314,
+        -0.13386234641075134
+      ]
+    ],
+    "id": "sc-female-27",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006461",
+    "group": "sacral",
+    "sourceSHA256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+    "identityUncertain": false,
+    "segmentLabel": "S2",
+    "coordinateWeldedBoundaryEdges": 252,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 5166,
+    "sourceIndexBoundaryEdges": 252,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "female",
+    "sourceFile": "VH_F_Spinal_Cord.glb",
+    "sourceNode": 28,
+    "sourceName": "VH_F_third_sacral_spinal_cord_segment",
+    "sourceParent": 0,
+    "sourceMesh": 27,
+    "sourceLabel": "third sacral spinal cord segment",
+    "sourceConcept": "UBERON:0006462",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "third sacral spinal cord segment",
+      "ontologyid": "UBERON:0006462",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006462",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    },
+    "vertices": 5104,
+    "triangles": 9976,
+    "positionSHA256": "6c0b6ec669205c865d429171431f58da84eebc530b95016498d69cae02e5d1a6",
+    "normalSHA256": "699ae1243065dc293d734a9615f06ea092f5ac58bd50359b2ad967c1ad0d0622",
+    "indexSHA256": "fcbbdc218fb975972deffc9a8e431be662d517866b82c7af2039b0032d53f5ef",
+    "sourceAttributes": {
+      "POSITION": 109,
+      "NORMAL": 110,
+      "COLOR_0": 111
+    },
+    "sourceIndices": 108,
+    "bounds": [
+      [
+        -0.007143993396311998,
+        0.30764827132225037,
+        -0.13851550221443176
+      ],
+      [
+        -0.0017311382107436657,
+        0.3131624460220337,
+        -0.1337813287973404
+      ]
+    ],
+    "id": "sc-female-28",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006462",
+    "group": "sacral",
+    "sourceSHA256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+    "identityUncertain": false,
+    "segmentLabel": "S3",
+    "coordinateWeldedBoundaryEdges": 232,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 5104,
+    "sourceIndexBoundaryEdges": 232,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "female",
+    "sourceFile": "VH_F_Spinal_Cord.glb",
+    "sourceNode": 29,
+    "sourceName": "VH_F_fourth_sacral_spinal_cord_segment",
+    "sourceParent": 0,
+    "sourceMesh": 28,
+    "sourceLabel": "fourth sacral spinal cord segment",
+    "sourceConcept": "UBERON:0006463",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSpinalCord",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "fourth sacral spinal cord segment",
+      "ontologyid": "UBERON:0006463",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006463",
+      "glb_file_of_single_organs": "VH_F_Spinal_Cord&lf;"
+    },
+    "vertices": 4940,
+    "triangles": 9690,
+    "positionSHA256": "b27b525ed20ca52cac5780f3172e5849d4515654dc71356acf2cdacf5d4d4f22",
+    "normalSHA256": "7cb368757e9c49e8129305c0d2450a6ae7494814749c4977d14f99157f17c5df",
+    "indexSHA256": "15c41946ea1fe332787b2d0d18f9fd3bff4ed022b8752d42f87a9936c0c2b535",
+    "sourceAttributes": {
+      "POSITION": 113,
+      "NORMAL": 114,
+      "COLOR_0": 115
+    },
+    "sourceIndices": 112,
+    "bounds": [
+      [
+        -0.006623401306569576,
+        0.30194953083992004,
+        -0.13767200708389282
+      ],
+      [
+        -0.0021233081351965666,
+        0.30769455432891846,
+        -0.13377301394939423
+      ]
+    ],
+    "id": "sc-female-29",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006463",
+    "group": "sacral",
+    "sourceSHA256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+    "identityUncertain": false,
+    "segmentLabel": "S4",
+    "coordinateWeldedBoundaryEdges": 190,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 4940,
+    "sourceIndexBoundaryEdges": 190,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "male",
+    "sourceFile": "VH_M_Spinal_Cord.glb",
+    "sourceNode": 1,
+    "sourceName": "VH_M_C1_segment_of_cervical_spinal_cord",
+    "sourceParent": 0,
+    "sourceMesh": 0,
+    "sourceLabel": "C1 segment of cervical spinal cord",
+    "sourceConcept": "UBERON:0006469",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "C1 segment of cervical spinal cord",
+      "ontologyid": "UBERON:0006469",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006469",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    },
+    "vertices": 377,
+    "triangles": 718,
+    "positionSHA256": "b55946a9356a76f4c5c93d7e91594f3d1362fdafb5c1994b1b8365505761c54e",
+    "normalSHA256": "26ed9f477b51937488f05fd791e9fccf42aa5380d9a2cba3ed8f6fdaf791c176",
+    "indexSHA256": "407b3014020e9782cdd4b7d5f90a3716ff7cc350aff641d2ade915277889ce14",
+    "sourceAttributes": {
+      "POSITION": 1,
+      "NORMAL": 2,
+      "COLOR_0": 3
+    },
+    "sourceIndices": 0,
+    "bounds": [
+      [
+        -0.009900550357997417,
+        0.7441418170928955,
+        -0.013464154675602913
+      ],
+      [
+        0.0038780211471021175,
+        0.7496781945228577,
+        -0.0022988892160356045
+      ]
+    ],
+    "id": "sc-male-1",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006469",
+    "group": "cervical",
+    "sourceSHA256": "a7858d88c2237aa7d559c4c1d638923d213d2a9f46c575dea03d6ba67a9975c0",
+    "identityUncertain": false,
+    "segmentLabel": "C1",
+    "coordinateWeldedBoundaryEdges": 34,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 377,
+    "sourceIndexBoundaryEdges": 34,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "male",
+    "sourceFile": "VH_M_Spinal_Cord.glb",
+    "sourceNode": 2,
+    "sourceName": "VH_M_C2_segment_of_cervical_spinal_cord",
+    "sourceParent": 0,
+    "sourceMesh": 1,
+    "sourceLabel": "C2 segment of cervical spinal cord",
+    "sourceConcept": "UBERON:0006489",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "C2 segment of cervical spinal cord",
+      "ontologyid": "UBERON:0006489",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006489",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    },
+    "vertices": 139,
+    "triangles": 210,
+    "positionSHA256": "6ea8e0aa319a1dfcd5adb8e2858b0795a5d1d98ca0e09e181437f4c6b7cc4756",
+    "normalSHA256": "0c0e8cd967e629a4881012d7b9f8d246d2f634baab323096ac007bf6f8ba9d20",
+    "indexSHA256": "d09fc8bbdbfda91cbdf6340224214f8c197e1bbba3645a52fd98905024abde3f",
+    "sourceAttributes": {
+      "POSITION": 5,
+      "NORMAL": 6,
+      "COLOR_0": 7
+    },
+    "sourceIndices": 4,
+    "bounds": [
+      [
+        -0.00946449302136898,
+        0.7377391457557678,
+        -0.013383750803768635
+      ],
+      [
+        0.003120269626379013,
+        0.7462776303291321,
+        -0.0023006820119917393
+      ]
+    ],
+    "id": "sc-male-2",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006489",
+    "group": "cervical",
+    "sourceSHA256": "a7858d88c2237aa7d559c4c1d638923d213d2a9f46c575dea03d6ba67a9975c0",
+    "identityUncertain": false,
+    "segmentLabel": "C2",
+    "coordinateWeldedBoundaryEdges": 68,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 139,
+    "sourceIndexBoundaryEdges": 68,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "male",
+    "sourceFile": "VH_M_Spinal_Cord.glb",
+    "sourceNode": 3,
+    "sourceName": "VH_M_C3_segment_of_cervical_spinal_cord",
+    "sourceParent": 0,
+    "sourceMesh": 2,
+    "sourceLabel": "C3 segment of cervical spinal cord",
+    "sourceConcept": "UBERON:0006488",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "C3 segment of cervical spinal cord",
+      "ontologyid": "UBERON:0006488",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006488",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    },
+    "vertices": 298,
+    "triangles": 534,
+    "positionSHA256": "a7fd09d92d6f862c586148d76e294b24c89cb23e0bf6e8387878216b3935eb09",
+    "normalSHA256": "a84482afaf3bcdee303d352c966c359e2ba991487b4270d3bec081c3b08d9c46",
+    "indexSHA256": "246a361c6b71753dabfc5bbd13a282d1fb8ebb63adfd51f5573d01e3da8530c8",
+    "sourceAttributes": {
+      "POSITION": 9,
+      "NORMAL": 10,
+      "COLOR_0": 11
+    },
+    "sourceIndices": 8,
+    "bounds": [
+      [
+        -0.010649490170180798,
+        0.7220115661621094,
+        -0.012869061902165413
+      ],
+      [
+        0.0024095915723592043,
+        0.7402148246765137,
+        -0.0018885802710428834
+      ]
+    ],
+    "id": "sc-male-3",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006488",
+    "group": "cervical",
+    "sourceSHA256": "a7858d88c2237aa7d559c4c1d638923d213d2a9f46c575dea03d6ba67a9975c0",
+    "identityUncertain": false,
+    "segmentLabel": "C3",
+    "coordinateWeldedBoundaryEdges": 62,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 298,
+    "sourceIndexBoundaryEdges": 62,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "male",
+    "sourceFile": "VH_M_Spinal_Cord.glb",
+    "sourceNode": 4,
+    "sourceName": "VH_M_C4_segment_of_cervical_spinal_cord",
+    "sourceParent": 0,
+    "sourceMesh": 3,
+    "sourceLabel": "C4 segment of cervical spinal cord",
+    "sourceConcept": "UBERON:0006490",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "C4 segment of cervical spinal cord",
+      "ontologyid": "UBERON:0006490",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006490",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    },
+    "vertices": 259,
+    "triangles": 460,
+    "positionSHA256": "b7947d64e302e48b330ef6f6f325a60671b14e8352738c8d9fbc32d86d314a19",
+    "normalSHA256": "8fa22fd66147484650a7d71dc71825a8a38a8a4fe5c308be89e26de1a036b707",
+    "indexSHA256": "baed5a4e82e01d66ef9256cb731833126f8ddae493927081a5d557333585a362",
+    "sourceAttributes": {
+      "POSITION": 13,
+      "NORMAL": 14,
+      "COLOR_0": 15
+    },
+    "sourceIndices": 12,
+    "bounds": [
+      [
+        -0.01084823627024889,
+        0.7061173915863037,
+        -0.013936948031187057
+      ],
+      [
+        0.0011461639078333974,
+        0.7244595289230347,
+        -0.0037522411439567804
+      ]
+    ],
+    "id": "sc-male-4",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006490",
+    "group": "cervical",
+    "sourceSHA256": "a7858d88c2237aa7d559c4c1d638923d213d2a9f46c575dea03d6ba67a9975c0",
+    "identityUncertain": false,
+    "segmentLabel": "C4",
+    "coordinateWeldedBoundaryEdges": 58,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 259,
+    "sourceIndexBoundaryEdges": 58,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "male",
+    "sourceFile": "VH_M_Spinal_Cord.glb",
+    "sourceNode": 5,
+    "sourceName": "VH_M_C5_segment_of_cervical_spinal_cord",
+    "sourceParent": 0,
+    "sourceMesh": 4,
+    "sourceLabel": "C5 segment of cervical spinal cord",
+    "sourceConcept": "UBERON:0006491",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "C5 segment of cervical spinal cord",
+      "ontologyid": "UBERON:0006491",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006491",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    },
+    "vertices": 322,
+    "triangles": 586,
+    "positionSHA256": "0894abfa11bcf4ccd8f31a6b0bd671fe7cf0609d4bc4efc8a0f878e600799953",
+    "normalSHA256": "2f4bee22059d48963e6dd500b4aac199164472e9ddb4409f9ac044656637f9ea",
+    "indexSHA256": "285c534d31eb55818edb613e8d6855b6453dff279af54118f84724da6d6b5b18",
+    "sourceAttributes": {
+      "POSITION": 17,
+      "NORMAL": 18,
+      "COLOR_0": 19
+    },
+    "sourceIndices": 16,
+    "bounds": [
+      [
+        -0.01078948937356472,
+        0.6888169646263123,
+        -0.01551243755966425
+      ],
+      [
+        0.0025119399651885033,
+        0.7104122042655945,
+        -0.005172109697014093
+      ]
+    ],
+    "id": "sc-male-5",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006491",
+    "group": "cervical",
+    "sourceSHA256": "a7858d88c2237aa7d559c4c1d638923d213d2a9f46c575dea03d6ba67a9975c0",
+    "identityUncertain": false,
+    "segmentLabel": "C5",
+    "coordinateWeldedBoundaryEdges": 58,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 322,
+    "sourceIndexBoundaryEdges": 58,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "male",
+    "sourceFile": "VH_M_Spinal_Cord.glb",
+    "sourceNode": 6,
+    "sourceName": "VH_M_C6_segment_of_cervical_spinal_cord",
+    "sourceParent": 0,
+    "sourceMesh": 5,
+    "sourceLabel": "C6 segment of cervical spinal cord",
+    "sourceConcept": "UBERON:0006492",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "C6 segment of cervical spinal cord",
+      "ontologyid": "UBERON:0006492",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006492",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    },
+    "vertices": 285,
+    "triangles": 516,
+    "positionSHA256": "ddf6983d2193229b7d565830ede6ca67cfd7f47527746c03d111a299e6fc46a2",
+    "normalSHA256": "ca4d8e42d40e209299a18d16f9f9159ec333a6fe59d5e4c3a104e7305ffbecca",
+    "indexSHA256": "de65285a43b6ebc1a7412f29eb58b050418ff4e2c4c4e4afa104034c51e374e6",
+    "sourceAttributes": {
+      "POSITION": 21,
+      "NORMAL": 22,
+      "COLOR_0": 23
+    },
+    "sourceIndices": 20,
+    "bounds": [
+      [
+        -0.010878066532313824,
+        0.6738330721855164,
+        -0.0164006557315588
+      ],
+      [
+        0.0025954819284379482,
+        0.6911020278930664,
+        -0.005160074215382338
+      ]
+    ],
+    "id": "sc-male-6",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006492",
+    "group": "cervical",
+    "sourceSHA256": "a7858d88c2237aa7d559c4c1d638923d213d2a9f46c575dea03d6ba67a9975c0",
+    "identityUncertain": false,
+    "segmentLabel": "C6",
+    "coordinateWeldedBoundaryEdges": 54,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 285,
+    "sourceIndexBoundaryEdges": 54,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "male",
+    "sourceFile": "VH_M_Spinal_Cord.glb",
+    "sourceNode": 7,
+    "sourceName": "VH_M_C7_segment_of_cervical_spinal_cord",
+    "sourceParent": 0,
+    "sourceMesh": 6,
+    "sourceLabel": "C7 segment of cervical spinal cord",
+    "sourceConcept": "UBERON:0006493",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "C7 segment of cervical spinal cord",
+      "ontologyid": "UBERON:0006493",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006493",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    },
+    "vertices": 234,
+    "triangles": 416,
+    "positionSHA256": "f508d991be59d5bf949d698047dc1531e7571ebc44d21b3ab65efd0538fa3b2b",
+    "normalSHA256": "d60c409d92a84514aae63781c7226729c015f1226cdd8d05cdcac5bda4de5d09",
+    "indexSHA256": "ac887026fe525bee423c956760d32a833f3246524a23f1489c8bb5bfefbf443f",
+    "sourceAttributes": {
+      "POSITION": 25,
+      "NORMAL": 26,
+      "COLOR_0": 27
+    },
+    "sourceIndices": 24,
+    "bounds": [
+      [
+        -0.010677414014935493,
+        0.6610604524612427,
+        -0.0190749354660511
+      ],
+      [
+        0.002243957482278347,
+        0.6755184531211853,
+        -0.007224678993225098
+      ]
+    ],
+    "id": "sc-male-7",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006493",
+    "group": "cervical",
+    "sourceSHA256": "a7858d88c2237aa7d559c4c1d638923d213d2a9f46c575dea03d6ba67a9975c0",
+    "identityUncertain": false,
+    "segmentLabel": "C7",
+    "coordinateWeldedBoundaryEdges": 52,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 234,
+    "sourceIndexBoundaryEdges": 52,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "male",
+    "sourceFile": "VH_M_Spinal_Cord.glb",
+    "sourceNode": 8,
+    "sourceName": "VH_M_C8_segment_of_cervical_spinal_cord",
+    "sourceParent": 0,
+    "sourceMesh": 7,
+    "sourceLabel": "C8 segment of cervical spinal cord",
+    "sourceConcept": "UBERON:0006470",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "C8 segment of cervical spinal cord",
+      "ontologyid": "UBERON:0006470",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006470",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    },
+    "vertices": 286,
+    "triangles": 520,
+    "positionSHA256": "97aed5f18ad7c47fbf4161fbfd6e8139a539ec6b49ff5dcfc334046e2983944b",
+    "normalSHA256": "afef037952f55bdb7338a56db72f2a5d53faf560af21fd62e1de3244a284e34e",
+    "indexSHA256": "ca4ebd8d788cd7a24a7da0078c3d4d72595bfeb277df95a6b629da9c4f14366d",
+    "sourceAttributes": {
+      "POSITION": 29,
+      "NORMAL": 30,
+      "COLOR_0": 31
+    },
+    "sourceIndices": 28,
+    "bounds": [
+      [
+        -0.011401671916246414,
+        0.6454408168792725,
+        -0.023702004924416542
+      ],
+      [
+        0.0015591048868373036,
+        0.6634129881858826,
+        -0.01041324157267809
+      ]
+    ],
+    "id": "sc-male-8",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006470",
+    "group": "cervical",
+    "sourceSHA256": "a7858d88c2237aa7d559c4c1d638923d213d2a9f46c575dea03d6ba67a9975c0",
+    "identityUncertain": false,
+    "segmentLabel": "C8",
+    "coordinateWeldedBoundaryEdges": 52,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 286,
+    "sourceIndexBoundaryEdges": 52,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "male",
+    "sourceFile": "VH_M_Spinal_Cord.glb",
+    "sourceNode": 9,
+    "sourceName": "VH_M_first_thoracic_spinal_cord_segment",
+    "sourceParent": 0,
+    "sourceMesh": 8,
+    "sourceLabel": "first thoracic spinal cord segment",
+    "sourceConcept": "UBERON:0006457",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "first thoracic spinal cord segment",
+      "ontologyid": "UBERON:0006457",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006457",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    },
+    "vertices": 289,
+    "triangles": 524,
+    "positionSHA256": "bf4146ede17c14a2a695bdc075c2fd12d51951ba09759134ee8133d82298dae0",
+    "normalSHA256": "df5596b3ad96314d1cd3eb97ee0b4a8574c0f0fe0fef4667ebbf20d5d6b18e92",
+    "indexSHA256": "f7328d87f28baf31282fcfa1d84c269efb0d21ab69f5e2affeb99f6a5e7457eb",
+    "sourceAttributes": {
+      "POSITION": 33,
+      "NORMAL": 34,
+      "COLOR_0": 35
+    },
+    "sourceIndices": 32,
+    "bounds": [
+      [
+        -0.011480559594929218,
+        0.6297168731689453,
+        -0.02969813533127308
+      ],
+      [
+        -5.878448428120464e-05,
+        0.6488306522369385,
+        -0.015685399994254112
+      ]
+    ],
+    "id": "sc-male-9",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006457",
+    "group": "thoracic",
+    "sourceSHA256": "a7858d88c2237aa7d559c4c1d638923d213d2a9f46c575dea03d6ba67a9975c0",
+    "identityUncertain": false,
+    "segmentLabel": "T1",
+    "coordinateWeldedBoundaryEdges": 54,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 289,
+    "sourceIndexBoundaryEdges": 54,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "male",
+    "sourceFile": "VH_M_Spinal_Cord.glb",
+    "sourceNode": 10,
+    "sourceName": "VH_M_second_thoracic_spinal_cord_segment",
+    "sourceParent": 0,
+    "sourceMesh": 9,
+    "sourceLabel": "second thoracic spinal cord segment",
+    "sourceConcept": "UBERON:0006458",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "second thoracic spinal cord segment",
+      "ontologyid": "UBERON:0006458",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006458",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    },
+    "vertices": 441,
+    "triangles": 828,
+    "positionSHA256": "23dbe5b2d2c2ba980d36976f710877cdb964434062dfd882be2e8b6e0c9550c0",
+    "normalSHA256": "65b9dd2894213be59d66cedd05509b15296c95a6f82894d06529ae246cf085a8",
+    "indexSHA256": "525f1a5380e12a71697fe4b9d983bcad1d67c808d8ba3402ea43e5adf0382375",
+    "sourceAttributes": {
+      "POSITION": 37,
+      "NORMAL": 38,
+      "COLOR_0": 39
+    },
+    "sourceIndices": 36,
+    "bounds": [
+      [
+        -0.012180671095848083,
+        0.6079546809196472,
+        -0.041150882840156555
+      ],
+      [
+        -0.0011239623418077826,
+        0.6342166066169739,
+        -0.02261340245604515
+      ]
+    ],
+    "id": "sc-male-10",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006458",
+    "group": "thoracic",
+    "sourceSHA256": "a7858d88c2237aa7d559c4c1d638923d213d2a9f46c575dea03d6ba67a9975c0",
+    "identityUncertain": false,
+    "segmentLabel": "T2",
+    "coordinateWeldedBoundaryEdges": 54,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 441,
+    "sourceIndexBoundaryEdges": 54,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "male",
+    "sourceFile": "VH_M_Spinal_Cord.glb",
+    "sourceNode": 11,
+    "sourceName": "VH_M_third_thoracic_spinal_cord_segment",
+    "sourceParent": 0,
+    "sourceMesh": 10,
+    "sourceLabel": "third thoracic spinal cord segment",
+    "sourceConcept": "UBERON:0006459",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "third thoracic spinal cord segment",
+      "ontologyid": "UBERON:0006459",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006459",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    },
+    "vertices": 338,
+    "triangles": 624,
+    "positionSHA256": "f95cd5eb4b265efd156418d9a8d93fa8bba213b25738ae5ad52bcd8d8abc4586",
+    "normalSHA256": "d23a4ab7984b41a400b8f0ff8e070472d0d7e55a5caf1a8eb38bfebaa628f3cd",
+    "indexSHA256": "2b272a1c499f4eace5a6e572e20ef6371adf1376562d61ca9da24f94c3b747f0",
+    "sourceAttributes": {
+      "POSITION": 41,
+      "NORMAL": 42,
+      "COLOR_0": 43
+    },
+    "sourceIndices": 40,
+    "bounds": [
+      [
+        -0.012983398512005806,
+        0.5909777879714966,
+        -0.04966095834970474
+      ],
+      [
+        -0.0035948562435805798,
+        0.6112629175186157,
+        -0.034507572650909424
+      ]
+    ],
+    "id": "sc-male-11",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006459",
+    "group": "thoracic",
+    "sourceSHA256": "a7858d88c2237aa7d559c4c1d638923d213d2a9f46c575dea03d6ba67a9975c0",
+    "identityUncertain": false,
+    "segmentLabel": "T3",
+    "coordinateWeldedBoundaryEdges": 52,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 338,
+    "sourceIndexBoundaryEdges": 52,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "male",
+    "sourceFile": "VH_M_Spinal_Cord.glb",
+    "sourceNode": 12,
+    "sourceName": "VH_M_fourth_thoracic_spinal_cord_segment",
+    "sourceParent": 0,
+    "sourceMesh": 11,
+    "sourceLabel": "fourth thoracic spinal cord segment",
+    "sourceConcept": "UBERON:0006452",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "fourth thoracic spinal cord segment",
+      "ontologyid": "UBERON:0006452",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006452",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    },
+    "vertices": 494,
+    "triangles": 934,
+    "positionSHA256": "fcaca465e66b9e596b33d167e02c2acd2bad20175b076d88966e0222f824f86b",
+    "normalSHA256": "be82bd700f2bdb928e52bc5f41a2c9f32e80939ff95ce64de2574eb0fce8167b",
+    "indexSHA256": "ae4a2ad2d3787591848c50ba6f3cdc878b2794956af7578e4e289afb1a438d28",
+    "sourceAttributes": {
+      "POSITION": 45,
+      "NORMAL": 46,
+      "COLOR_0": 47
+    },
+    "sourceIndices": 44,
+    "bounds": [
+      [
+        -0.013324088416993618,
+        0.564926266670227,
+        -0.06115634739398956
+      ],
+      [
+        -0.004133033566176891,
+        0.5939287543296814,
+        -0.04341452941298485
+      ]
+    ],
+    "id": "sc-male-12",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006452",
+    "group": "thoracic",
+    "sourceSHA256": "a7858d88c2237aa7d559c4c1d638923d213d2a9f46c575dea03d6ba67a9975c0",
+    "identityUncertain": false,
+    "segmentLabel": "T4",
+    "coordinateWeldedBoundaryEdges": 54,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 494,
+    "sourceIndexBoundaryEdges": 54,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "male",
+    "sourceFile": "VH_M_Spinal_Cord.glb",
+    "sourceNode": 13,
+    "sourceName": "VH_M_fifth_thoracic_spinal_cord_segment",
+    "sourceParent": 0,
+    "sourceMesh": 12,
+    "sourceLabel": "fifth thoracic spinal cord segment",
+    "sourceConcept": "UBERON:0006453",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "fifth thoracic spinal cord segment",
+      "ontologyid": "UBERON:0006453",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006453",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    },
+    "vertices": 381,
+    "triangles": 706,
+    "positionSHA256": "9c48eed844b64dacdae213532f79e09e6b645a145acc1a9ab31d8520b370f585",
+    "normalSHA256": "6fab563cc50f8c345e7ae89dde2f3256d245e07b5966609b1a7374959954859a",
+    "indexSHA256": "677da8716e133713dbbf1dbb88b8a2197bda7b48bc88f6917b8908d5ae42e212",
+    "sourceAttributes": {
+      "POSITION": 49,
+      "NORMAL": 50,
+      "COLOR_0": 51
+    },
+    "sourceIndices": 48,
+    "bounds": [
+      [
+        -0.013561515137553215,
+        0.5440232753753662,
+        -0.06860150396823883
+      ],
+      [
+        -0.005244293250143528,
+        0.568451464176178,
+        -0.055209897458553314
+      ]
+    ],
+    "id": "sc-male-13",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006453",
+    "group": "thoracic",
+    "sourceSHA256": "a7858d88c2237aa7d559c4c1d638923d213d2a9f46c575dea03d6ba67a9975c0",
+    "identityUncertain": false,
+    "segmentLabel": "T5",
+    "coordinateWeldedBoundaryEdges": 56,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 381,
+    "sourceIndexBoundaryEdges": 56,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "male",
+    "sourceFile": "VH_M_Spinal_Cord.glb",
+    "sourceNode": 14,
+    "sourceName": "VH_M_sixth_thoracic_spinal_cord_segment",
+    "sourceParent": 0,
+    "sourceMesh": 13,
+    "sourceLabel": "sixth thoracic spinal cord segment",
+    "sourceConcept": "UBERON:0006454",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "sixth thoracic spinal cord segment",
+      "ontologyid": "UBERON:0006454",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006454",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    },
+    "vertices": 490,
+    "triangles": 920,
+    "positionSHA256": "14a7c17c1a8b3640f3d9ba2c7edd2d3ddfa6beae361ab5e4314c583ee89be609",
+    "normalSHA256": "3a65554e37fdc08226222a41fe111377174fabe27ace7ab5a0e85d9de7f8f76f",
+    "indexSHA256": "53a168fed3d2a4e7f6062f5d91149fbc8d780348a6c666b9fe76242457c76bb5",
+    "sourceAttributes": {
+      "POSITION": 53,
+      "NORMAL": 54,
+      "COLOR_0": 55
+    },
+    "sourceIndices": 52,
+    "bounds": [
+      [
+        -0.013543433509767056,
+        0.5166141986846924,
+        -0.07576124370098114
+      ],
+      [
+        -0.005145530682057142,
+        0.5458368062973022,
+        -0.0616992749273777
+      ]
+    ],
+    "id": "sc-male-14",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006454",
+    "group": "thoracic",
+    "sourceSHA256": "a7858d88c2237aa7d559c4c1d638923d213d2a9f46c575dea03d6ba67a9975c0",
+    "identityUncertain": false,
+    "segmentLabel": "T6",
+    "coordinateWeldedBoundaryEdges": 60,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 490,
+    "sourceIndexBoundaryEdges": 60,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "male",
+    "sourceFile": "VH_M_Spinal_Cord.glb",
+    "sourceNode": 15,
+    "sourceName": "VH_M_seventh_thoracic_spinal_cord_segment",
+    "sourceParent": 0,
+    "sourceMesh": 14,
+    "sourceLabel": "seventh thoracic spinal cord segment",
+    "sourceConcept": "UBERON:0006455",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "seventh thoracic spinal cord segment",
+      "ontologyid": "UBERON:0006455",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006455",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    },
+    "vertices": 468,
+    "triangles": 876,
+    "positionSHA256": "3d85edab88bc8c858e5e5584f2dfa81666674a5ebb3cbea3396fc025e7963293",
+    "normalSHA256": "6fded0425a061aa7f923ebc725d4a68e1e5d3539acf72987478974f2bd8a6faa",
+    "indexSHA256": "dc5f89e211fccaa6e60df9ef75264e5c935f2d26049c28a4b8b47738045ab8db",
+    "sourceAttributes": {
+      "POSITION": 57,
+      "NORMAL": 58,
+      "COLOR_0": 59
+    },
+    "sourceIndices": 56,
+    "bounds": [
+      [
+        -0.013317947275936604,
+        0.49035462737083435,
+        -0.0801471620798111
+      ],
+      [
+        -0.003982200752943754,
+        0.5194786787033081,
+        -0.06900917738676071
+      ]
+    ],
+    "id": "sc-male-15",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006455",
+    "group": "thoracic",
+    "sourceSHA256": "a7858d88c2237aa7d559c4c1d638923d213d2a9f46c575dea03d6ba67a9975c0",
+    "identityUncertain": false,
+    "segmentLabel": "T7",
+    "coordinateWeldedBoundaryEdges": 60,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 468,
+    "sourceIndexBoundaryEdges": 60,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "male",
+    "sourceFile": "VH_M_Spinal_Cord.glb",
+    "sourceNode": 16,
+    "sourceName": "VH_M_eighth_thoracic_spinal_cord_segment",
+    "sourceParent": 0,
+    "sourceMesh": 15,
+    "sourceLabel": "eighth thoracic spinal cord segment",
+    "sourceConcept": "UBERON:0006456",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "eighth thoracic spinal cord segment",
+      "ontologyid": "UBERON:0006456",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006456",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    },
+    "vertices": 441,
+    "triangles": 826,
+    "positionSHA256": "3e7e12e489d7bd4035b24e9f73665f41946a6cb5ebaf242a9fb1707085de7756",
+    "normalSHA256": "322dbd8207ec6be403f40b35dffd2a5f99f18386d0dcf266a443642ec8216f14",
+    "indexSHA256": "ddc4453ce22133538885b0dd300f6900f5e681f4f760fd96dea828c4d4ef12d8",
+    "sourceAttributes": {
+      "POSITION": 61,
+      "NORMAL": 62,
+      "COLOR_0": 63
+    },
+    "sourceIndices": 60,
+    "bounds": [
+      [
+        -0.012113380245864391,
+        0.4656195640563965,
+        -0.0815236046910286
+      ],
+      [
+        -0.002261199988424778,
+        0.4920298159122467,
+        -0.07347884774208069
+      ]
+    ],
+    "id": "sc-male-16",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006456",
+    "group": "thoracic",
+    "sourceSHA256": "a7858d88c2237aa7d559c4c1d638923d213d2a9f46c575dea03d6ba67a9975c0",
+    "identityUncertain": false,
+    "segmentLabel": "T8",
+    "coordinateWeldedBoundaryEdges": 56,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 441,
+    "sourceIndexBoundaryEdges": 56,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "male",
+    "sourceFile": "VH_M_Spinal_Cord.glb",
+    "sourceNode": 17,
+    "sourceName": "VH_M_ninth_thoracic_spinal_cord_segment",
+    "sourceParent": 0,
+    "sourceMesh": 16,
+    "sourceLabel": "ninth thoracic spinal cord segment",
+    "sourceConcept": "UBERON:0006465",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "ninth thoracic spinal cord segment",
+      "ontologyid": "UBERON:0006465",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006465",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    },
+    "vertices": 340,
+    "triangles": 624,
+    "positionSHA256": "6f1f1c4abdd229d225c21b349400160fa5671dec20aaa57dd13ef8c0004899bd",
+    "normalSHA256": "bd70dbf9b775ba2d398d8d73815d880cfeee30681b9a7f81b7c2e9e01fc2d1f3",
+    "indexSHA256": "f73a92821f530cff6f9148134724b56b380b2b65d46feadaddb2ee27f8629e08",
+    "sourceAttributes": {
+      "POSITION": 65,
+      "NORMAL": 66,
+      "COLOR_0": 67
+    },
+    "sourceIndices": 64,
+    "bounds": [
+      [
+        -0.0103305047377944,
+        0.4463953375816345,
+        -0.0815042108297348
+      ],
+      [
+        -0.00014396666665561497,
+        0.4678613841533661,
+        -0.07443927228450775
+      ]
+    ],
+    "id": "sc-male-17",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006465",
+    "group": "thoracic",
+    "sourceSHA256": "a7858d88c2237aa7d559c4c1d638923d213d2a9f46c575dea03d6ba67a9975c0",
+    "identityUncertain": false,
+    "segmentLabel": "T9",
+    "coordinateWeldedBoundaryEdges": 56,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 340,
+    "sourceIndexBoundaryEdges": 56,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "male",
+    "sourceFile": "VH_M_Spinal_Cord.glb",
+    "sourceNode": 18,
+    "sourceName": "VH_M_tenth_thoracic_spinal_cord_segment",
+    "sourceParent": 0,
+    "sourceMesh": 17,
+    "sourceLabel": "tenth thoracic spinal cord segment",
+    "sourceConcept": "UBERON:0006466",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "tenth thoracic spinal cord segment",
+      "ontologyid": "UBERON:0006466",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006466",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    },
+    "vertices": 444,
+    "triangles": 832,
+    "positionSHA256": "a476f8a628d3400719eabab94fe5f311e5daca4a1f0c264b50c2e3d5b9d2f4f0",
+    "normalSHA256": "2134b606e77ab7879071d52eec65d96e4cb8648128b4bc85332c04a369cfad83",
+    "indexSHA256": "878fb7f23890e661851349c47871e20106214ff5b9cc998419428a9ccbfd5b4c",
+    "sourceAttributes": {
+      "POSITION": 69,
+      "NORMAL": 70,
+      "COLOR_0": 71
+    },
+    "sourceIndices": 68,
+    "bounds": [
+      [
+        -0.008799857459962368,
+        0.4209529757499695,
+        -0.08104703575372696
+      ],
+      [
+        0.0014873886248096824,
+        0.4486299753189087,
+        -0.07123420387506485
+      ]
+    ],
+    "id": "sc-male-18",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006466",
+    "group": "thoracic",
+    "sourceSHA256": "a7858d88c2237aa7d559c4c1d638923d213d2a9f46c575dea03d6ba67a9975c0",
+    "identityUncertain": false,
+    "segmentLabel": "T10",
+    "coordinateWeldedBoundaryEdges": 56,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 444,
+    "sourceIndexBoundaryEdges": 56,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "male",
+    "sourceFile": "VH_M_Spinal_Cord.glb",
+    "sourceNode": 19,
+    "sourceName": "VH_M_eleventh_thoracic_spinal_cord_segment",
+    "sourceParent": 0,
+    "sourceMesh": 18,
+    "sourceLabel": "eleventh thoracic spinal cord segment",
+    "sourceConcept": "UBERON:0006467",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "eleventh thoracic spinal cord segment",
+      "ontologyid": "UBERON:0006467",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006467",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    },
+    "vertices": 288,
+    "triangles": 522,
+    "positionSHA256": "f8b1906d5a4177eb713f40b44b66271e2d7c5e5d515065f3c321d0cbb14b241d",
+    "normalSHA256": "337de43ace2c3030465bcaeac31cc9c665331c0063199aa1471f994cfbc939f0",
+    "indexSHA256": "5aa0acfb22a9fdca8a6a936082bf95fd19a57614086fdf25caa53346fae187ae",
+    "sourceAttributes": {
+      "POSITION": 73,
+      "NORMAL": 74,
+      "COLOR_0": 75
+    },
+    "sourceIndices": 72,
+    "bounds": [
+      [
+        -0.006806373596191406,
+        0.4051112234592438,
+        -0.07783298194408417
+      ],
+      [
+        0.0025088500697165728,
+        0.4226437211036682,
+        -0.06941226869821548
+      ]
+    ],
+    "id": "sc-male-19",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006467",
+    "group": "thoracic",
+    "sourceSHA256": "a7858d88c2237aa7d559c4c1d638923d213d2a9f46c575dea03d6ba67a9975c0",
+    "identityUncertain": false,
+    "segmentLabel": "T11",
+    "coordinateWeldedBoundaryEdges": 54,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 288,
+    "sourceIndexBoundaryEdges": 54,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "male",
+    "sourceFile": "VH_M_Spinal_Cord.glb",
+    "sourceNode": 20,
+    "sourceName": "VH_M_twelfth_thoracic_spinal_cord_segment",
+    "sourceParent": 0,
+    "sourceMesh": 19,
+    "sourceLabel": "twelfth thoracic spinal cord segment",
+    "sourceConcept": "UBERON:0006468",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "twelfth thoracic spinal cord segment",
+      "ontologyid": "UBERON:0006468",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006468",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    },
+    "vertices": 286,
+    "triangles": 520,
+    "positionSHA256": "d41f006c7cc3ebf2a32594b0a4a01625b9a932b5028d965dc64309ddcfedb3a6",
+    "normalSHA256": "3b136318e93ffc186b5fb54adac94139878b32c13a20b86c053b008fe610a7db",
+    "indexSHA256": "6d7241cd58a49052d8498b915d01faf9585aebe4b680fad86de1add65d351963",
+    "sourceAttributes": {
+      "POSITION": 77,
+      "NORMAL": 78,
+      "COLOR_0": 79
+    },
+    "sourceIndices": 76,
+    "bounds": [
+      [
+        -0.0057076262310147285,
+        0.3891621232032776,
+        -0.07625331729650497
+      ],
+      [
+        0.0035311125684529543,
+        0.4060634970664978,
+        -0.06731241196393967
+      ]
+    ],
+    "id": "sc-male-20",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006468",
+    "group": "thoracic",
+    "sourceSHA256": "a7858d88c2237aa7d559c4c1d638923d213d2a9f46c575dea03d6ba67a9975c0",
+    "identityUncertain": false,
+    "segmentLabel": "T12",
+    "coordinateWeldedBoundaryEdges": 52,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 286,
+    "sourceIndexBoundaryEdges": 52,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "male",
+    "sourceFile": "VH_M_Spinal_Cord.glb",
+    "sourceNode": 21,
+    "sourceName": "VH_M_first_lumbar_spinal_cord_segment",
+    "sourceParent": 0,
+    "sourceMesh": 20,
+    "sourceLabel": "first lumbar spinal cord segment",
+    "sourceConcept": "UBERON:0006448",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "first lumbar spinal cord segment",
+      "ontologyid": "UBERON:0006448",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006448",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    },
+    "vertices": 289,
+    "triangles": 524,
+    "positionSHA256": "46beed412178c3bd2d4871f0a38e57d461a58fad217285f387aa27d8b9841c87",
+    "normalSHA256": "7e7eecfcdcd8aa75ca7260c3c60ba9341ce2efd5c9eb1461eaab4434f7e55658",
+    "indexSHA256": "5aacdd01d818f78234196261feaa6bcd1e579cd8eaf00780faf07f7b32ecc0e4",
+    "sourceAttributes": {
+      "POSITION": 81,
+      "NORMAL": 82,
+      "COLOR_0": 83
+    },
+    "sourceIndices": 80,
+    "bounds": [
+      [
+        -0.004772987216711044,
+        0.37269026041030884,
+        -0.07417724281549454
+      ],
+      [
+        0.004558372311294079,
+        0.3902311623096466,
+        -0.06472854316234589
+      ]
+    ],
+    "id": "sc-male-21",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006448",
+    "group": "lumbar",
+    "sourceSHA256": "a7858d88c2237aa7d559c4c1d638923d213d2a9f46c575dea03d6ba67a9975c0",
+    "identityUncertain": false,
+    "segmentLabel": "L1",
+    "coordinateWeldedBoundaryEdges": 54,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 289,
+    "sourceIndexBoundaryEdges": 54,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "male",
+    "sourceFile": "VH_M_Spinal_Cord.glb",
+    "sourceNode": 22,
+    "sourceName": "VH_M_second_lumbar_spinal_cord_segment",
+    "sourceParent": 0,
+    "sourceMesh": 21,
+    "sourceLabel": "second lumbar spinal cord segment",
+    "sourceConcept": "UBERON:0006450",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "second lumbar spinal cord segment",
+      "ontologyid": "UBERON:0006450",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006450",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    },
+    "vertices": 280,
+    "triangles": 502,
+    "positionSHA256": "5d657a2ea56a7a016149e0bf08043960c2311b756fef1a52a557df454a5d791c",
+    "normalSHA256": "894a9b8bbfc8d883b914fa9ec76b9fb4d43b6a7e4b70a5021b88dedfbd78f56a",
+    "indexSHA256": "035d0e155380af814e1346b9bb29adfaeccdbc35e4127a961be654e66843245b",
+    "sourceAttributes": {
+      "POSITION": 85,
+      "NORMAL": 86,
+      "COLOR_0": 87
+    },
+    "sourceIndices": 84,
+    "bounds": [
+      [
+        -0.004323501605540514,
+        0.357481449842453,
+        -0.07159917801618576
+      ],
+      [
+        0.005721549969166517,
+        0.3744870722293854,
+        -0.061665039509534836
+      ]
+    ],
+    "id": "sc-male-22",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006450",
+    "group": "lumbar",
+    "sourceSHA256": "a7858d88c2237aa7d559c4c1d638923d213d2a9f46c575dea03d6ba67a9975c0",
+    "identityUncertain": false,
+    "segmentLabel": "L2",
+    "coordinateWeldedBoundaryEdges": 58,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 280,
+    "sourceIndexBoundaryEdges": 58,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "male",
+    "sourceFile": "VH_M_Spinal_Cord.glb",
+    "sourceNode": 23,
+    "sourceName": "VH_M_third_lumbar_spinal_cord_segment",
+    "sourceParent": 0,
+    "sourceMesh": 22,
+    "sourceLabel": "third lumbar spinal cord segment",
+    "sourceConcept": "UBERON:0006449",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "third lumbar spinal cord segment",
+      "ontologyid": "UBERON:0006449",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006449",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    },
+    "vertices": 191,
+    "triangles": 324,
+    "positionSHA256": "609e43af9f22d031cb9a33db61a23e2c3c93767cb0a9891d0fc1944e497179f6",
+    "normalSHA256": "0825b3d99fdb64b7d5fd8f67532c3f552e637dee6ae50363abd1d9eea990201d",
+    "indexSHA256": "1513992335f29657b2b234da0917168f7def20f94725c3104c28db1c868909bb",
+    "sourceAttributes": {
+      "POSITION": 89,
+      "NORMAL": 90,
+      "COLOR_0": 91
+    },
+    "sourceIndices": 88,
+    "bounds": [
+      [
+        -0.003663940355181694,
+        0.34799277782440186,
+        -0.06916411966085434
+      ],
+      [
+        0.0058988952077925205,
+        0.3603568971157074,
+        -0.059493329375982285
+      ]
+    ],
+    "id": "sc-male-23",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006449",
+    "group": "lumbar",
+    "sourceSHA256": "a7858d88c2237aa7d559c4c1d638923d213d2a9f46c575dea03d6ba67a9975c0",
+    "identityUncertain": false,
+    "segmentLabel": "L3",
+    "coordinateWeldedBoundaryEdges": 58,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 191,
+    "sourceIndexBoundaryEdges": 58,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "male",
+    "sourceFile": "VH_M_Spinal_Cord.glb",
+    "sourceNode": 24,
+    "sourceName": "VH_M_fourth_lumbar_spinal_cord_segment",
+    "sourceParent": 0,
+    "sourceMesh": 23,
+    "sourceLabel": "fourth lumbar spinal cord segment",
+    "sourceConcept": "UBERON:0006451",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "fourth lumbar spinal cord segment",
+      "ontologyid": "UBERON:0006451",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006451",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    },
+    "vertices": 184,
+    "triangles": 312,
+    "positionSHA256": "3032543607933174f6aab0079c46a7cc789097777d2dd701bfb3c3de6cfb8d3a",
+    "normalSHA256": "5bc4206c877389ad759bdf664e15a2b7ca845fc64ffcc3408893ff04659705cd",
+    "indexSHA256": "981ebd5fec9a42e24add7c345d4192cf46fe9e47b0e429863661bd383ba72fc8",
+    "sourceAttributes": {
+      "POSITION": 93,
+      "NORMAL": 94,
+      "COLOR_0": 95
+    },
+    "sourceIndices": 92,
+    "bounds": [
+      [
+        -0.003273620503023267,
+        0.338534414768219,
+        -0.06675952672958374
+      ],
+      [
+        0.006022300571203232,
+        0.35078269243240356,
+        -0.05708179250359535
+      ]
+    ],
+    "id": "sc-male-24",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006451",
+    "group": "lumbar",
+    "sourceSHA256": "a7858d88c2237aa7d559c4c1d638923d213d2a9f46c575dea03d6ba67a9975c0",
+    "identityUncertain": false,
+    "segmentLabel": "L4",
+    "coordinateWeldedBoundaryEdges": 56,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 184,
+    "sourceIndexBoundaryEdges": 56,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "male",
+    "sourceFile": "VH_M_Spinal_Cord.glb",
+    "sourceNode": 25,
+    "sourceName": "VH_M_fifth_lumbar_spinal_cord_segment",
+    "sourceParent": 0,
+    "sourceMesh": 24,
+    "sourceLabel": "fifth lumbar spinal cord segment",
+    "sourceConcept": "UBERON:0006447",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "fifth lumbar spinal cord segment",
+      "ontologyid": "UBERON:0006447",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006447",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    },
+    "vertices": 187,
+    "triangles": 318,
+    "positionSHA256": "e00377016d915e96b53815f804cb01f6595956d20541c7eb4c69462aa41f7443",
+    "normalSHA256": "79388168003eaf42f625b1168db2068b166b0e3880e989d7c3c8438614908659",
+    "indexSHA256": "cfcb9efbcd6416dcb2100bb94632ae8f431f04d0f9334a80970b980d72b60ed2",
+    "sourceAttributes": {
+      "POSITION": 97,
+      "NORMAL": 98,
+      "COLOR_0": 99
+    },
+    "sourceIndices": 96,
+    "bounds": [
+      [
+        -0.0026188278570771217,
+        0.32755541801452637,
+        -0.06455734372138977
+      ],
+      [
+        0.006972847040742636,
+        0.3405457139015198,
+        -0.05497047305107117
+      ]
+    ],
+    "id": "sc-male-25",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006447",
+    "group": "lumbar",
+    "sourceSHA256": "a7858d88c2237aa7d559c4c1d638923d213d2a9f46c575dea03d6ba67a9975c0",
+    "identityUncertain": false,
+    "segmentLabel": "L5",
+    "coordinateWeldedBoundaryEdges": 56,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 187,
+    "sourceIndexBoundaryEdges": 56,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "male",
+    "sourceFile": "VH_M_Spinal_Cord.glb",
+    "sourceNode": 26,
+    "sourceName": "VH_M_first_sacral_spinal_cord_segment",
+    "sourceParent": 0,
+    "sourceMesh": 25,
+    "sourceLabel": "first sacral spinal cord segment",
+    "sourceConcept": "UBERON:0006460",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "first sacral spinal cord segment",
+      "ontologyid": "UBERON:0006460",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006460",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    },
+    "vertices": 129,
+    "triangles": 204,
+    "positionSHA256": "eb3dc0eb5d435e2c0f02d0b1b13725356129bf48f71e82d1da0c9c85caccde76",
+    "normalSHA256": "fb247912a1d265da5c5195c670269851fcdde7e64c000432c6003772bc978a51",
+    "indexSHA256": "b671cca02d8e168172eaf0c0fe9eda38d02157812759c5fe199163ab993f7615",
+    "sourceAttributes": {
+      "POSITION": 101,
+      "NORMAL": 102,
+      "COLOR_0": 103
+    },
+    "sourceIndices": 100,
+    "bounds": [
+      [
+        -0.001977310050278902,
+        0.32289618253707886,
+        -0.06251277774572372
+      ],
+      [
+        0.007147521711885929,
+        0.33109310269355774,
+        -0.05384387820959091
+      ]
+    ],
+    "id": "sc-male-26",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006460",
+    "group": "sacral",
+    "sourceSHA256": "a7858d88c2237aa7d559c4c1d638923d213d2a9f46c575dea03d6ba67a9975c0",
+    "identityUncertain": false,
+    "segmentLabel": "S1",
+    "coordinateWeldedBoundaryEdges": 54,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 129,
+    "sourceIndexBoundaryEdges": 54,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "male",
+    "sourceFile": "VH_M_Spinal_Cord.glb",
+    "sourceNode": 27,
+    "sourceName": "VH_M_second_sacral_spinal_cord_segment",
+    "sourceParent": 0,
+    "sourceMesh": 26,
+    "sourceLabel": "second sacral spinal cord segment",
+    "sourceConcept": "UBERON:0006461",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "second sacral spinal cord segment",
+      "ontologyid": "UBERON:0006461",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006461",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    },
+    "vertices": 182,
+    "triangles": 310,
+    "positionSHA256": "9148ec557850dcb3695982425e09cfa0782698ae13e43f84b7fed218e4d31829",
+    "normalSHA256": "2a172f816d63dd90db73bdbb2d11dd69db2eac79883934080044fed03ca18bd7",
+    "indexSHA256": "1ce17746aa77d54bd3e006558361df9b8b8a41565d1650ccf3c398738cf3b2d5",
+    "sourceAttributes": {
+      "POSITION": 105,
+      "NORMAL": 106,
+      "COLOR_0": 107
+    },
+    "sourceIndices": 104,
+    "bounds": [
+      [
+        -0.0013422775082290173,
+        0.31389468908309937,
+        -0.060883864760398865
+      ],
+      [
+        0.007073745597153902,
+        0.32470008730888367,
+        -0.05270885303616524
+      ]
+    ],
+    "id": "sc-male-27",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006461",
+    "group": "sacral",
+    "sourceSHA256": "a7858d88c2237aa7d559c4c1d638923d213d2a9f46c575dea03d6ba67a9975c0",
+    "identityUncertain": false,
+    "segmentLabel": "S2",
+    "coordinateWeldedBoundaryEdges": 54,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 182,
+    "sourceIndexBoundaryEdges": 54,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "male",
+    "sourceFile": "VH_M_Spinal_Cord.glb",
+    "sourceNode": 28,
+    "sourceName": "VH_M_third_sacral_spinal_cord_segment",
+    "sourceParent": 0,
+    "sourceMesh": 27,
+    "sourceLabel": "third sacral spinal cord segment",
+    "sourceConcept": "UBERON:0006462",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "third sacral spinal cord segment",
+      "ontologyid": "UBERON:0006462",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006462",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    },
+    "vertices": 184,
+    "triangles": 314,
+    "positionSHA256": "be39db7b8ba8d58c14fc3d9537fabe7de8ed8f5522a58810710f73db05c33133",
+    "normalSHA256": "cdd0bc88e911b51da5728e1d89e51f4d9966cacaff128ca17548f386253f19a5",
+    "indexSHA256": "e77d316371e3039f4344c8e4373ec35b5cb4d5b751d5059c2e0e065eced6b82b",
+    "sourceAttributes": {
+      "POSITION": 109,
+      "NORMAL": 110,
+      "COLOR_0": 111
+    },
+    "sourceIndices": 108,
+    "bounds": [
+      [
+        0.0001076126063708216,
+        0.3047378361225128,
+        -0.05763828009366989
+      ],
+      [
+        0.006558914203196764,
+        0.31633132696151733,
+        -0.05091544985771179
+      ]
+    ],
+    "id": "sc-male-28",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006462",
+    "group": "sacral",
+    "sourceSHA256": "a7858d88c2237aa7d559c4c1d638923d213d2a9f46c575dea03d6ba67a9975c0",
+    "identityUncertain": false,
+    "segmentLabel": "S3",
+    "coordinateWeldedBoundaryEdges": 54,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 184,
+    "sourceIndexBoundaryEdges": 54,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "male",
+    "sourceFile": "VH_M_Spinal_Cord.glb",
+    "sourceNode": 29,
+    "sourceName": "VH_M_fourth_sacral_spinal_cord_segment",
+    "sourceParent": 0,
+    "sourceMesh": 28,
+    "sourceLabel": "fourth sacral spinal cord segment",
+    "sourceConcept": "UBERON:0006463",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "fourth sacral spinal cord segment",
+      "ontologyid": "UBERON:0006463",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006463",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    },
+    "vertices": 182,
+    "triangles": 312,
+    "positionSHA256": "c94666a434b87877bdc39134c67ee19edb9970f97b0bc981317df2ffdd901edb",
+    "normalSHA256": "67613e9b9c6e3fe48e5f670166ee1b0cd6f5322781a963d91fb1ea42d8b50b17",
+    "indexSHA256": "456413a381fdd1f795020869c84b3782d0e9c17571c2fb1ee32893d3fc15755e",
+    "sourceAttributes": {
+      "POSITION": 113,
+      "NORMAL": 114,
+      "COLOR_0": 115
+    },
+    "sourceIndices": 112,
+    "bounds": [
+      [
+        0.0016425704816356301,
+        0.2955646812915802,
+        -0.054634321480989456
+      ],
+      [
+        0.006159438751637936,
+        0.30574831366539,
+        -0.04872047156095505
+      ]
+    ],
+    "id": "sc-male-29",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006463",
+    "group": "sacral",
+    "sourceSHA256": "a7858d88c2237aa7d559c4c1d638923d213d2a9f46c575dea03d6ba67a9975c0",
+    "identityUncertain": false,
+    "segmentLabel": "S4",
+    "coordinateWeldedBoundaryEdges": 52,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 182,
+    "sourceIndexBoundaryEdges": 52,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "male",
+    "sourceFile": "VH_M_Spinal_Cord.glb",
+    "sourceNode": 30,
+    "sourceName": "VH_M_fifth_sacral_spinal_cord_segment",
+    "sourceParent": 0,
+    "sourceMesh": 29,
+    "sourceLabel": "fifth sacral spinal cord segment",
+    "sourceConcept": "UBERON:0006464",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMSpinalCord",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "fifth sacral spinal cord segment",
+      "ontologyid": "UBERON:0006464",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006464",
+      "glb_file_of_single_organs": "VH_M_Spinal_Cord&lf;"
+    },
+    "vertices": 285,
+    "triangles": 542,
+    "positionSHA256": "8ccd869f1cd2ca590eb86f461ef78977f39b49451e29712d4eaa9f875b437ab2",
+    "normalSHA256": "5f229a151712ed9f656be287d55032f914f27849279fc8e10e7b2e1cdcfe6665",
+    "indexSHA256": "04b2b2df004d0a22650df68e5e529eeb15e323d96ea077d948051912d5bc6d0c",
+    "sourceAttributes": {
+      "POSITION": 117,
+      "NORMAL": 118,
+      "COLOR_0": 119
+    },
+    "sourceIndices": 116,
+    "bounds": [
+      [
+        0.0031280899420380592,
+        0.28449493646621704,
+        -0.051199570298194885
+      ],
+      [
+        0.006060485728085041,
+        0.29645633697509766,
+        -0.04544227570295334
+      ]
+    ],
+    "id": "sc-male-30",
+    "side": "midline",
+    "sourceSide": "midline",
+    "role": "UBERON:0006464",
+    "group": "sacral",
+    "sourceSHA256": "a7858d88c2237aa7d559c4c1d638923d213d2a9f46c575dea03d6ba67a9975c0",
+    "identityUncertain": false,
+    "segmentLabel": "S5",
+    "coordinateWeldedBoundaryEdges": 26,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 285,
+    "sourceIndexBoundaryEdges": 26,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  }
+]

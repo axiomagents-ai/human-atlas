@@ -1,0 +1,123 @@
+{
+  "_embedded" : {
+    "terms" : [ {
+      "iri" : "http://purl.obolibrary.org/obo/UBERON_0006462",
+      "lang" : "en",
+      "description" : [ "The segment of the spinal cord that corresponds to the third sacral vertebra in most mammals." ],
+      "synonyms" : [ "S3 segment", "S3 spinal cord segment", "third sacral spinal cord segment" ],
+      "annotation" : {
+        "database_cross_reference" : [ "BIRNLEX:1544", "FMA:256629", "SCTID:278782007", "UMLS:C0457878" ],
+        "depiction" : [ "https://cdn.humanatlas.io/digital-objects/ref-organ/spinal-cord-female/v1.1/assets/3d-vh-f-spinal-cord.glb", "https://cdn.humanatlas.io/digital-objects/ref-organ/spinal-cord-male/v1.1/assets/3d-vh-m-spinal-cord.glb" ],
+        "id" : [ "UBERON:0006462" ]
+      },
+      "label" : "S3 segment of sacral spinal cord",
+      "ontology_name" : "uberon",
+      "ontology_prefix" : "UBERON",
+      "ontology_iri" : "http://purl.obolibrary.org/obo/uberon.owl",
+      "is_obsolete" : false,
+      "term_replaced_by" : null,
+      "is_defining_ontology" : true,
+      "has_children" : false,
+      "is_root" : false,
+      "short_form" : "UBERON_0006462",
+      "obo_id" : "UBERON:0006462",
+      "in_subset" : [ "defined_by_ordinal_series", "human_reference_atlas", "human_subset", "mouse_subset" ],
+      "obo_definition_citation" : [ {
+        "definition" : "The segment of the spinal cord that corresponds to the third sacral vertebra in most mammals.",
+        "oboXrefs" : [ {
+          "database" : "PMID",
+          "id" : "26724926",
+          "description" : null,
+          "url" : "https://pubmed.ncbi.nlm.nih.gov/26724926"
+        } ]
+      } ],
+      "obo_xref" : [ {
+        "database" : "BIRNLEX",
+        "id" : "1544",
+        "description" : null,
+        "url" : "http://uri.neuinfo.org/nif/nifstd/birnlex_1544"
+      }, {
+        "database" : "FMA",
+        "id" : "256629",
+        "description" : null,
+        "url" : "http://purl.org/sig/ont/fma/256629"
+      }, {
+        "database" : "SCTID",
+        "id" : "278782007",
+        "description" : null,
+        "url" : "http://purl.bioontology.org/ontology/SNOMEDCT/278782007"
+      }, {
+        "database" : "UMLS",
+        "id" : "C0457878",
+        "description" : "BIRNLEX:1544",
+        "url" : "https://uts.nlm.nih.gov/uts/umls/concept/C0457878"
+      } ],
+      "obo_synonym" : [ {
+        "name" : "S3 segment",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "256629",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/256629"
+        } ]
+      }, {
+        "name" : "S3 spinal cord segment",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "BIRNLEX",
+          "id" : "1544",
+          "description" : null,
+          "url" : "http://uri.neuinfo.org/nif/nifstd/birnlex_1544"
+        } ]
+      }, {
+        "name" : "third sacral spinal cord segment",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "BIRNLEX",
+          "id" : "1544",
+          "description" : null,
+          "url" : "http://uri.neuinfo.org/nif/nifstd/birnlex_1544"
+        } ]
+      } ],
+      "is_preferred_root" : false,
+      "_links" : {
+        "self" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0006462?lang=en"
+        },
+        "parents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0006462/parents"
+        },
+        "ancestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0006462/ancestors"
+        },
+        "hierarchicalParents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0006462/hierarchicalParents"
+        },
+        "hierarchicalAncestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0006462/hierarchicalAncestors"
+        },
+        "jstree" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0006462/jstree"
+        },
+        "graph" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0006462/graph"
+        }
+      }
+    } ]
+  },
+  "_links" : {
+    "self" : {
+      "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0006462"
+    }
+  },
+  "page" : {
+    "size" : 1,
+    "totalElements" : 1,
+    "totalPages" : 1,
+    "number" : 0
+  }
+}

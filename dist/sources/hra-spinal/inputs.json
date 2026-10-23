@@ -1,0 +1,36 @@
+[
+  {
+    "file": "VH_F_Spinal_Cord.glb",
+    "reference": "female",
+    "sourceId": "hra-spinal-female",
+    "bytes": 7656588,
+    "sha256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+    "sourceVersion": "Spinal Cord v1.0 (HRA v2.0 metadata, v1.2 source geometry)",
+    "date": "2022-05-06",
+    "license": "CC BY 4.0",
+    "metadata": "3d-vh-f-spinal-cord.md",
+    "metadataSHA256": "a1bfb2de314251a5c5da3931a3e6db320c305ee1a572f4154efef708f0d49ea7",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.2/models/VH_F_Spinal_Cord.glb",
+    "metadataURL": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v2.0/markdown/ref-organs/3d-vh-f-spinal-cord.md",
+    "doi": "https://doi.org/10.48539/HBM625.LDJN.633",
+    "accessed": "2026-10-23",
+    "retainedRepositoryPath": "docs/source-archive/hra-spinal/VH_F_Spinal_Cord.glb"
+  },
+  {
+    "file": "VH_M_Spinal_Cord.glb",
+    "reference": "male",
+    "sourceId": "hra-spinal-male",
+    "bytes": 489992,
+    "sha256": "a7858d88c2237aa7d559c4c1d638923d213d2a9f46c575dea03d6ba67a9975c0",
+    "sourceVersion": "Spinal Cord v1.0 (HRA v2.0 metadata, v1.2 source geometry)",
+    "date": "2022-05-06",
+    "license": "CC BY 4.0",
+    "metadata": "3d-vh-m-spinal-cord.md",
+    "metadataSHA256": "b3d6aed7fd7f5cf46f1128ce918df1de18b9b44df3d625ff9f39f6a2d0caca4e",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.2/models/VH_M_Spinal_Cord.glb",
+    "metadataURL": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v2.0/markdown/ref-organs/3d-vh-m-spinal-cord.md",
+    "doi": "https://doi.org/10.48539/HBM366.MTJD.685",
+    "accessed": "2026-10-23",
+    "retainedRepositoryPath": "docs/source-archive/hra-spinal/VH_M_Spinal_Cord.glb"
+  }
+]

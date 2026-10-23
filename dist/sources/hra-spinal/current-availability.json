@@ -1,0 +1,23 @@
+[
+  {
+    "file": "current-head.json",
+    "url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/commits/main",
+    "bytes": 5487,
+    "sha256": "32bd581e7bb2c8606630750f75c1951e6c4d1df03bb71e63de11ce898416ae7f",
+    "ok": true
+  },
+  {
+    "file": "canonical-female.glb",
+    "url": "https://cdn.humanatlas.io/hra-releases/v1.2/models/VH_F_Spinal_Cord.glb",
+    "bytes": 7656588,
+    "sha256": "d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8",
+    "ok": true
+  },
+  {
+    "file": "canonical-male.glb",
+    "url": "https://cdn.humanatlas.io/hra-releases/v1.2/models/VH_M_Spinal_Cord.glb",
+    "bytes": 489992,
+    "sha256": "a7858d88c2237aa7d559c4c1d638923d213d2a9f46c575dea03d6ba67a9975c0",
+    "ok": true
+  }
+]

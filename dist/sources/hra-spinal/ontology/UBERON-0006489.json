@@ -1,0 +1,128 @@
+{
+  "_embedded" : {
+    "terms" : [ {
+      "iri" : "http://purl.obolibrary.org/obo/UBERON_0006489",
+      "lang" : "en",
+      "description" : [ "The segment of the spinal cord that corresponds to the second cervical vertebra in most mammals." ],
+      "synonyms" : [ "C2 segment", "C2 spinal cord segment", "second cervical spinal cord segment" ],
+      "annotation" : {
+        "database_cross_reference" : [ "BIRNLEX:752", "FMA:71180", "SCTID:278755004", "UMLS:C0457852" ],
+        "depiction" : [ "https://cdn.humanatlas.io/digital-objects/ref-organ/spinal-cord-female/v1.1/assets/3d-vh-f-spinal-cord.glb", "https://cdn.humanatlas.io/digital-objects/ref-organ/spinal-cord-male/v1.1/assets/3d-vh-m-spinal-cord.glb" ],
+        "id" : [ "UBERON:0006489" ]
+      },
+      "label" : "C2 segment of cervical spinal cord",
+      "ontology_name" : "uberon",
+      "ontology_prefix" : "UBERON",
+      "ontology_iri" : "http://purl.obolibrary.org/obo/uberon.owl",
+      "is_obsolete" : false,
+      "term_replaced_by" : null,
+      "is_defining_ontology" : true,
+      "has_children" : false,
+      "is_root" : false,
+      "short_form" : "UBERON_0006489",
+      "obo_id" : "UBERON:0006489",
+      "in_subset" : [ "defined_by_ordinal_series", "human_reference_atlas", "human_subset", "mouse_subset" ],
+      "obo_definition_citation" : [ {
+        "definition" : "The segment of the spinal cord that corresponds to the second cervical vertebra in most mammals.",
+        "oboXrefs" : [ {
+          "database" : "PMID",
+          "id" : "19876658",
+          "description" : null,
+          "url" : "https://pubmed.ncbi.nlm.nih.gov/19876658"
+        }, {
+          "database" : null,
+          "id" : "https://github.com/obophenotype/uberon/issues/725",
+          "description" : null,
+          "url" : "https://github.com/obophenotype/uberon/issues/725"
+        } ]
+      } ],
+      "obo_xref" : [ {
+        "database" : "BIRNLEX",
+        "id" : "752",
+        "description" : null,
+        "url" : "http://uri.neuinfo.org/nif/nifstd/birnlex_752"
+      }, {
+        "database" : "FMA",
+        "id" : "71180",
+        "description" : null,
+        "url" : "http://purl.org/sig/ont/fma/71180"
+      }, {
+        "database" : "SCTID",
+        "id" : "278755004",
+        "description" : null,
+        "url" : "http://purl.bioontology.org/ontology/SNOMEDCT/278755004"
+      }, {
+        "database" : "UMLS",
+        "id" : "C0457852",
+        "description" : "BIRNLEX:752",
+        "url" : "https://uts.nlm.nih.gov/uts/umls/concept/C0457852"
+      } ],
+      "obo_synonym" : [ {
+        "name" : "C2 segment",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "71180",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/71180"
+        } ]
+      }, {
+        "name" : "C2 spinal cord segment",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "BIRNLEX",
+          "id" : "752",
+          "description" : null,
+          "url" : "http://uri.neuinfo.org/nif/nifstd/birnlex_752"
+        } ]
+      }, {
+        "name" : "second cervical spinal cord segment",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "BIRNLEX",
+          "id" : "752",
+          "description" : null,
+          "url" : "http://uri.neuinfo.org/nif/nifstd/birnlex_752"
+        } ]
+      } ],
+      "is_preferred_root" : false,
+      "_links" : {
+        "self" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0006489?lang=en"
+        },
+        "parents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0006489/parents"
+        },
+        "ancestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0006489/ancestors"
+        },
+        "hierarchicalParents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0006489/hierarchicalParents"
+        },
+        "hierarchicalAncestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0006489/hierarchicalAncestors"
+        },
+        "jstree" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0006489/jstree"
+        },
+        "graph" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0006489/graph"
+        }
+      }
+    } ]
+  },
+  "_links" : {
+    "self" : {
+      "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0006489"
+    }
+  },
+  "page" : {
+    "size" : 1,
+    "totalElements" : 1,
+    "totalPages" : 1,
+    "number" : 0
+  }
+}

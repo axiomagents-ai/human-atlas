@@ -1,0 +1,123 @@
+{
+  "_embedded" : {
+    "terms" : [ {
+      "iri" : "http://purl.obolibrary.org/obo/UBERON_0006449",
+      "lang" : "en",
+      "description" : [ "The segment of the spinal cord that corresponds to the third lumbar vertebra in most mammals." ],
+      "synonyms" : [ "L3 segment", "L3 spinal cord segment", "third lumbar spinal cord segment" ],
+      "annotation" : {
+        "database_cross_reference" : [ "BIRNLEX:1340", "FMA:71189", "SCTID:278778005", "UMLS:C0457874" ],
+        "depiction" : [ "https://cdn.humanatlas.io/digital-objects/ref-organ/spinal-cord-female/v1.1/assets/3d-vh-f-spinal-cord.glb", "https://cdn.humanatlas.io/digital-objects/ref-organ/spinal-cord-male/v1.1/assets/3d-vh-m-spinal-cord.glb" ],
+        "id" : [ "UBERON:0006449" ]
+      },
+      "label" : "L3 segment of lumbar spinal cord",
+      "ontology_name" : "uberon",
+      "ontology_prefix" : "UBERON",
+      "ontology_iri" : "http://purl.obolibrary.org/obo/uberon.owl",
+      "is_obsolete" : false,
+      "term_replaced_by" : null,
+      "is_defining_ontology" : true,
+      "has_children" : false,
+      "is_root" : false,
+      "short_form" : "UBERON_0006449",
+      "obo_id" : "UBERON:0006449",
+      "in_subset" : [ "defined_by_ordinal_series", "human_reference_atlas", "human_subset", "mouse_subset" ],
+      "obo_definition_citation" : [ {
+        "definition" : "The segment of the spinal cord that corresponds to the third lumbar vertebra in most mammals.",
+        "oboXrefs" : [ {
+          "database" : "PMID",
+          "id" : "19876658",
+          "description" : null,
+          "url" : "https://pubmed.ncbi.nlm.nih.gov/19876658"
+        } ]
+      } ],
+      "obo_xref" : [ {
+        "database" : "BIRNLEX",
+        "id" : "1340",
+        "description" : null,
+        "url" : "http://uri.neuinfo.org/nif/nifstd/birnlex_1340"
+      }, {
+        "database" : "FMA",
+        "id" : "71189",
+        "description" : null,
+        "url" : "http://purl.org/sig/ont/fma/71189"
+      }, {
+        "database" : "SCTID",
+        "id" : "278778005",
+        "description" : null,
+        "url" : "http://purl.bioontology.org/ontology/SNOMEDCT/278778005"
+      }, {
+        "database" : "UMLS",
+        "id" : "C0457874",
+        "description" : "BIRNLEX:1340",
+        "url" : "https://uts.nlm.nih.gov/uts/umls/concept/C0457874"
+      } ],
+      "obo_synonym" : [ {
+        "name" : "L3 segment",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "71189",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/71189"
+        } ]
+      }, {
+        "name" : "L3 spinal cord segment",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "BIRNLEX",
+          "id" : "1340",
+          "description" : null,
+          "url" : "http://uri.neuinfo.org/nif/nifstd/birnlex_1340"
+        } ]
+      }, {
+        "name" : "third lumbar spinal cord segment",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "BIRNLEX",
+          "id" : "1340",
+          "description" : null,
+          "url" : "http://uri.neuinfo.org/nif/nifstd/birnlex_1340"
+        } ]
+      } ],
+      "is_preferred_root" : false,
+      "_links" : {
+        "self" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0006449?lang=en"
+        },
+        "parents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0006449/parents"
+        },
+        "ancestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0006449/ancestors"
+        },
+        "hierarchicalParents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0006449/hierarchicalParents"
+        },
+        "hierarchicalAncestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0006449/hierarchicalAncestors"
+        },
+        "jstree" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0006449/jstree"
+        },
+        "graph" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0006449/graph"
+        }
+      }
+    } ]
+  },
+  "_links" : {
+    "self" : {
+      "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0006449"
+    }
+  },
+  "page" : {
+    "size" : 1,
+    "totalElements" : 1,
+    "totalPages" : 1,
+    "number" : 0
+  }
+}

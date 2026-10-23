@@ -1,0 +1,35 @@
+{
+  "release": "0.29.0",
+  "date": "2026-10-23",
+  "status": "passed_scoped_dom_svg_fallback",
+  "browser": "Supported cloud Chrome / managed Sites preview",
+  "sourceSelections": {
+    "female": 29,
+    "male": 30
+  },
+  "referenceSwitches": [
+    "C1 female to male preserves exact source concept",
+    "S5 male to female clears selection and search has no result"
+  ],
+  "sourceIdentity": "C1 source label, original name, ontology ID, node/mesh/parent and pinned v1.2 source download inspected. Source focus/isolation disabled after WebGL failure.",
+  "searchHideRestore": "C8 search, hide and restore; sacral preset marks25 non-sacral female objects hidden. Actual mesh checks are separate.",
+  "pointerConceptTargets": 12,
+  "keyboard": "List End focuses descending, ArrowUp selects ascending on Enter; SVG Enter selects ganglion.",
+  "savedReloadedState": true,
+  "clipboard": "Success toast and canonical URL read from browser clipboard, retaining reference, stage, source/part, groups and explanation depth.",
+  "correctionContext": "Actual selected ganglion link opens spinal/sc-s-ganglion. No report submitted.",
+  "lesson": "Five-step spinal route opens;99 steps and76 practice questions displayed across20 routes.",
+  "visualInspection": [
+    "Upper transverse tissue/root concept",
+    "Middle tissue/root target cards and lower ascending/descending symbols",
+    "Four offline source projections"
+  ],
+  "screenshot": "docs/qa/spinal-concept-browser.jpg",
+  "webglTested": false,
+  "medicalApproval": false,
+  "browserTested": false,
+  "limitations": [
+    "WebGL2 could not initialize. Source list and explanations remain available, focus/isolation disabled. Actual browser3D, device performance, accessibility, learner and independent scientific acceptance remain open."
+  ],
+  "atlasNavigation": "Expanded regional-studies menu and followed the actual spinal entry to its heading."
+}

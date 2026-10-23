@@ -1,0 +1,83 @@
+[
+  {
+    "id": "hra-spinal-female",
+    "title": "HRA \u00b7 female spinal cord reference",
+    "url": "https://doi.org/10.48539/HBM625.LDJN.633",
+    "section": "Spinal Cord v1.0 (HRA v2.0 metadata, v1.2 source geometry) \u00b76May2022",
+    "use": "All supplied cord-segment surfaces, CC BY4.0. Source labels identify cord segments rather than vertebral levels. Reference frames and mesh resolution remain separate.",
+    "license": "CC BY 4.0",
+    "accessed": "2026-10-23"
+  },
+  {
+    "id": "hra-spinal-male",
+    "title": "HRA \u00b7 male spinal cord reference",
+    "url": "https://doi.org/10.48539/HBM366.MTJD.685",
+    "section": "Spinal Cord v1.0 (HRA v2.0 metadata, v1.2 source geometry) \u00b76May2022",
+    "use": "All supplied cord-segment surfaces, CC BY4.0. Source labels identify cord segments rather than vertebral levels. Reference frames and mesh resolution remain separate.",
+    "license": "CC BY 4.0",
+    "accessed": "2026-10-23"
+  },
+  {
+    "id": "leeds-spinal-tissue",
+    "title": "University of Leeds \u00b7 CNS histology",
+    "url": "https://histology.leeds.ac.uk/home/tissue_types/nerves/nerves_cns/",
+    "section": "Spinal gray/white arrangement and tissue components",
+    "use": "Tissue relationships only; no source image or passage copied.",
+    "license": "Reference link only; original Human Atlas paraphrase and schematic. No source image or substantial passage reused.",
+    "accessed": "2026-10-23"
+  },
+  {
+    "id": "uth-spinal-anatomy",
+    "title": "UTHealth \u00b7 Anatomy of the Spinal Cord",
+    "url": "https://nba.uth.tmc.edu/neuroscience/m/s2/chapter03.html",
+    "section": "Nachum Dafny \u00b7 sections3.3,3.4,3.8\u20133.10 \u00b7 revised7July2026",
+    "use": "Horns, mixed nerves and ascending direction; no clinical localisation or measured segment mapping.",
+    "license": "Reference link only; original Human Atlas paraphrase and schematic. No source image or substantial passage reused.",
+    "accessed": "2026-10-23"
+  },
+  {
+    "id": "yale-spinal-ependymal",
+    "title": "Histology@Yale \u00b7 Ependymal Cells",
+    "url": "https://medcell.org/histology/nervous_system_lab/ependymal_cells.php",
+    "section": "Ependymal lining of the spinal central canal",
+    "use": "Lining relationship only; no lumen patency, continuity, CSF production rate or flow model.",
+    "license": "Reference link only; original Human Atlas paraphrase and schematic. No source image or substantial passage reused.",
+    "accessed": "2026-10-23"
+  },
+  {
+    "id": "yale-spinal-cord",
+    "title": "Histology@Yale \u00b7 Spinal Cord",
+    "url": "https://medcell.org/histology/nervous_system_lab/spinal_cord.php",
+    "section": "Dorsal afferent entry and ventral efferent exit",
+    "use": "Root direction and separation only; no copied images or detailed complete pathway.",
+    "license": "Reference link only; original Human Atlas paraphrase and schematic. No source image or substantial passage reused.",
+    "accessed": "2026-10-23"
+  },
+  {
+    "id": "yale-spinal-ganglion",
+    "title": "Histology@Yale \u00b7 Dorsal Root Ganglion",
+    "url": "https://medcell.org/histology/nervous_system_lab/dorsal_root_ganglion.php",
+    "section": "Sensory soma and peripheral/central branches",
+    "use": "Generic sensory neuron relationship; no traced source neuron or clinical inference.",
+    "license": "Reference link only; original Human Atlas paraphrase and schematic. No source image or substantial passage reused.",
+    "accessed": "2026-10-23"
+  },
+  {
+    "id": "uth-spinal-synapses",
+    "title": "UTHealth \u00b7 Synaptic Transmission in the CNS",
+    "url": "https://nba.uth.tmc.edu/neuroscience/s1/chapter06.html",
+    "section": "John H.Byrne \u00b7 section6.1 \u00b7 revisedSummer2023",
+    "use": "Interneuron relationship only; no complete reflex circuit, numerical physiology or copied diagram.",
+    "license": "Reference link only; original Human Atlas paraphrase and schematic. No source image or substantial passage reused.",
+    "accessed": "2026-10-23"
+  },
+  {
+    "id": "uth-spinal-motor",
+    "title": "UTHealth \u00b7 Spinal Reflexes and Descending Motor Pathways",
+    "url": "https://nba.uth.tmc.edu/neuroscience/m/s3/chapter02.html",
+    "section": "James Knierim \u00b7 sections2.1\u20132.3 \u00b7 reviewed7July2026",
+    "use": "Excitatory/inhibitory spinal relationships and descending influence; no full motor circuit or clinical assessment.",
+    "license": "Reference link only; original Human Atlas paraphrase and schematic. No source image or substantial passage reused.",
+    "accessed": "2026-10-23"
+  }
+]

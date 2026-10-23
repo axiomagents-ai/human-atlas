@@ -1,4 +1,21 @@
-# Human Atlas — private research prototype 0.28.0
+# Human Atlas — private research prototype 0.29.0
+
+
+## Spinal-cord checkpoint · 0.29.0
+
+All 29 female and 30 male HRA spinal-cord segment surfaces are now selectable. The female reference has C1–C8, T1–T12, L1–L5 and S1–S4; male additionally has S5. Female S5 and both coccygeal segments remain unavailable. Cord segments are not vertebral levels. Female metadata describes six lumbar vertebrae; no sixth lumbar cord segment is inferred. Original source names and node order, including ordinal aliases and a typographic variant, are retained; the list uses natural segment order.
+
+The import preserves all 156,286 Float32 positions/normals and 305,270 ordered triangle values in separate original frames. Source colours/materials are replaced for teaching, with no repair, decimation, rescaling, mirroring or registration to other modules. Source-index and exact-position-welded boundaries remain 5,672 female / 1,624 male; there are no nonmanifold edges, degenerates, duplicate-oriented-PN triangles or exact cross-object PN overlaps. Open segment surfaces are not watertight tissue volumes or functional neural circuits. Reference resolution differs markedly and does not establish sex differences. All 39 earlier runtime GLBs remain unchanged.
+
+HRA v2.0 catalogue metadata explicitly links v1.2-container source GLBs, spinal-cord model v1.0, dated 6 May 2022, CC BY4.0. Official CDN bytes match pinned Git sources. All 59 representation URIs agree with their source ontology IDs; 30 UBERON terms are nonobsolete. Raw GLBs live in docs/source-archive/hra-spinal in the versioned project; metadata, catalogues, source audit, raw ontology replies, provenance and byte-identity receipts are retained in the web packet. Pinned source download links remain visible. These files are separate source references, not aligned to the app skeleton or brain.
+
+The separate original 12-part concept distinguishes inner gray matter, surrounding white matter, dorsal/ventral horns, ependymal canal lining, sensory dorsal-root entry, ganglion somata, ventral motor exit, mixed spinal nerve, interneurons and ascending/descending directions. The sensory soma sits on a side branch within the ganglion symbol, and mixed-nerve sensory/motor axons remain distinct. No compulsory dorsal-horn synapse, complete reflex, named tract boundaries, measured activity, source lumen patency or clinical localisation is inferred. No tissue, roots, ganglia, nerves or meninges are separately segmented by the gross source.
+
+Adds five guided steps and four questions: 20 tours / 99 steps / 76 draft questions / 1,406 correction contexts across 32 modules. G39/A37 are open; all 39 gates remain open with reviewers null. acceptedPhases remains empty, medicalApproval false, phase5 partial.
+
+Independent source-byte/identity/topology and actual Three.js CPU checks pass: 4,986 route cases, 59 reference switches, 944 mesh-visibility cases, 118 triangle-picking cases and 123 frame cases. Supported Chrome checks source identity, C1 switching, missing female S5, search/hide/restore, sacral preset, all 12 SVG targets, list/SVG keyboard, detail depth, saved/reloaded state, clipboard URL, actual selected correction context and lesson entry. Upper/middle/lower diagram and four offline source projections visually inspected. WebGL2 cannot initialize in this browser, so actual browser3D/device, accessibility, learner and independent neuroanatomy/histology/illustration acceptance remain open.
+
+Next runnable milestone: bounded reproductive/pelvic source audit beginning with uterus/uterine-tube coverage, identities, specimen/reference provenance, frames and missing structures before separate tissue concepts. No invented tubes, lumen patency, cycles, pregnancy simulation, registration or clinical interpretation.
 
 ## Brain checkpoint · 0.28.0
 

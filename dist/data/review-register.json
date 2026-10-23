@@ -1,5 +1,5 @@
 {
-  "release": "0.28.0",
+  "release": "0.29.0",
   "state": "private-research-prototype",
   "medical_approval": false,
   "reviewer_appointments": [],
@@ -312,6 +312,14 @@
       "reviewer": null,
       "state": "open",
       "evidence_needed": "Review20/283 source objects per reference, mirrored/resized Allen derivation, Brainv1.3/HRA v2.0 licence update and byte-identity evidence, generic labels versus atlas halves, same-side counterpart mapping and60nonmanifold source edges/reference. Review separate neural tissue, neuronal components, CNS glial/myelin and electrical/chemical signal concepts. No complete-brain, registered cell, functional-circuit, one-region-one-function or clinical inference. ActualWebGL/device/accessibility/learner and scientific acceptance open."
+    },
+    {
+      "id": "G39",
+      "name": "Spinal cord source segments and neural-route concepts",
+      "owner_role": "Neuroanatomist / histologist and medical illustrator",
+      "reviewer": null,
+      "state": "open",
+      "evidence_needed": "Review all59 supplied segment identities, female missingS5/coccygeal gaps, different reference resolution, source frame preservation, open segment topology, modelv1.0/v1.2-container provenance and distinction between cord segments and vertebral levels. Review separate gray/white tissue, horn/root distinction, ganglion soma, mixed nerve and local/long route concepts without compulsory sensory synapse, complete reflex or clinical localisation. ActualWebGL/device/accessibility/learner and scientific acceptance open."
     }
   ],
   "asset_gaps": [
@@ -561,6 +569,13 @@
       "severity": "major",
       "description": "Brain module contains20 selected region objects per reference, with60 nonmanifold source edges each. Both files derive from a mirrored/resized half-brain atlas. Whole lobes, complete cerebellum/brainstem and whole-brain coverage, registered microscopy/cells and complete functional connectivity are not supplied.",
       "owner_role": "Neuroanatomist and medical 3D artist",
+      "state": "open"
+    },
+    {
+      "id": "A37",
+      "severity": "major",
+      "description": "Female S5, both coccygeal cord and separately segmented gray/white matter, roots, ganglia, spinal nerves and meninges unavailable. Open segment surfaces are not closed tissue volumes. Cord-to-vertebral alignment, source-registered microscopic tissues and complete reflex/tract geometry are not supplied.",
+      "owner_role": "Neuroanatomist and medical3D artist",
       "state": "open"
     }
   ],
@@ -1109,6 +1124,27 @@
       "vertices_compared": 119164,
       "normals_compared": 119164,
       "triangles_compared": 238312,
+      "medical_approval": false,
+      "browser_tested": false,
+      "browser_text_schematic_smoke_tested": true,
+      "webgl_tested": false,
+      "full_system_requirement_complete": false
+    },
+    {
+      "release": "0.29.0",
+      "phase": 5,
+      "status": "partial_requirement_implemented_integrity_checked",
+      "record": "data/spinal-evidence.json",
+      "source_comparison": "data/spinal-source-check.json",
+      "checks": "data/spinal-check.json",
+      "entries": 59,
+      "female_entries": 29,
+      "male_entries": 30,
+      "schematic_targets": 12,
+      "prior_3d_assets_preserved": 39,
+      "vertices_compared": 156286,
+      "normals_compared": 156286,
+      "triangles_compared": 305270,
       "medical_approval": false,
       "browser_tested": false,
       "browser_text_schematic_smoke_tested": true,

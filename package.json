@@ -1,6 +1,6 @@
 {
   "name": "human-atlas",
-  "version": "0.28.0",
+  "version": "0.29.0",
   "private": true,
   "type": "module",
   "description": "Private, source-linked anatomy research prototype",
@@ -30,6 +30,7 @@
     "check:thyroid": "python scripts/check-thyroid-source.py && node scripts/check-thyroid.mjs",
     "check:adrenal": "python scripts/check-adrenal-source.py && node scripts/check-adrenal.mjs",
     "check:pituitary": "python scripts/check-pituitary-source.py && node scripts/check-pituitary.mjs",
-    "check:brain": "python scripts/check-brain-source.py && node scripts/check-brain.mjs"
+    "check:brain": "python scripts/check-brain-source.py && node scripts/check-brain.mjs",
+    "check:spinal": "python scripts/check-spinal-source.py && node scripts/check-spinal.mjs"
   }
 }
