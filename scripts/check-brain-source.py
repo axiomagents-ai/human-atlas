@@ -24,7 +24,7 @@ def oriented(d,b,ni):
  return out
 originals={};runtime={};source_objects=0
 for i in e['inputs']:
- raw=(OUT/'sources/hra-brain'/i['file']).read_bytes();assert H(raw)==pins[i['file']]==i['sha256'] and len(raw)==i['bytes'];assert H((OUT/'sources/hra-brain'/i['metadata']).read_bytes())==i['metadataSHA256']
+ raw=(ROOT/i['retainedRepositoryPath']).read_bytes();assert H(raw)==pins[i['file']]==i['sha256'] and len(raw)==i['bytes'];assert H((OUT/'sources/hra-brain'/i['metadata']).read_bytes())==i['metadataSHA256']
  d,b=glb(raw);assert not d.get('images') and not d.get('textures');assert not any(any(k in n for k in ['matrix','translation','rotation','scale']) for n in d['nodes'])
  originals[i['file']]=(d,b);source_objects+=sum('mesh' in n for n in d['nodes'])
 for a in e['assets']:

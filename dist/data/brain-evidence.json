@@ -11,6 +11,7 @@
   "inputs": [
     {
       "file": "3d-vh-f-allen-brain.glb",
+      "retainedRepositoryPath": "docs/source-archive/hra-brain/3d-vh-f-allen-brain.glb",
       "bytes": 11977884,
       "sha256": "c5711a1a8bc62ca930b8bcf076def15315c11f5ad9bc7901e51f698406d38dbc",
       "metadata": "brain-female.md",
@@ -25,6 +26,7 @@
     },
     {
       "file": "3d-vh-m-allen-brain.glb",
+      "retainedRepositoryPath": "docs/source-archive/hra-brain/3d-vh-m-allen-brain.glb",
       "bytes": 11977312,
       "sha256": "2b9ad5b53e40e9f0936da74f7be38d2eed15604e26358c3870a0ea13499b9a35",
       "metadata": "brain-male.md",
@@ -102,14 +104,14 @@
   "transformations": [
     "Upstream Allen half-brain atlas was mirrored and resized to fit Visible Human body references. This upstream derivation is not performed by Human Atlas and does not establish independent male/female donor brains.",
     "Human Atlas selects20 of283 source mesh objects per file, retaining Float32 position/normal bytes and every ordered index value as UInt32. Original source coordinates and axes retained; active scene recentered for display only.",
-    "No app mirroring, rescaling, registration, smoothing, welding, repair or decimation. Source materials omitted/replaced for teaching colours; complete originals and hierarchy retained."
+    "No app mirroring, rescaling, registration, smoothing, welding, repair or decimation. Source materials omitted/replaced for teaching colours; complete originals retained in the versioned repository, with hierarchy/checksums in the web packet and pinned upstream downloads linked."
   ],
   "limitations": [
     "Bounded selection only: bilateral precentral/postcentral/superior-frontal/superior-temporal/cuneus, putamen, hypothalamus, corpus-callosum source halves, pontine-tegmentum and superior-colliculus objects. No whole lobes, complete brainstem, cerebellum or complete brain coverage is claimed.",
     "Both body references derive from the same mirrored/resized Allen atlas. They are not independent donor brains, population norms, sex-difference evidence or registered to the separate pituitary/eye/other organ modules.",
     "Generic ontology labels describe paired source atlas objects and are not upgraded to two complete organs. Left/right and exact original node names remain visible. Four selected pontine representation_of fields use the same CURIE rather than a full URI; raw encoding is preserved. Missing/conflicting unselected identities remain in the full retained source catalogue.",
     "Selected topology has0 source-index boundary edges and60 nonmanifold edges per reference, including18 in each tiny hypothalamic object. No repair; zero boundaries do not prove valid tissue volumes, vascular patency, axonal connectivity or functional completeness.",
-    "HRA v2.0 metadata identifies modelv1.3 and explicitly records updated CC BY4.0 licensing. Its GLBs are byte-identical to the historical v1.3-container modelv1.2 files, whose metadata cites Allen terms. Both metadata generations and byte-identity receipt are retained.",
+    "HRA v2.0 metadata identifies modelv1.3 and explicitly records updated CC BY4.0 licensing. Its GLBs are byte-identical to the historical v1.3-container modelv1.2 files, whose metadata cites Allen terms. Both metadata generations and byte-identity receipt are retained. Full original GLBs are stored in the versioned repository outside the web payload; pinned upstream downloads remain linked.",
     "Original12-target gray/white matter, neuron, glia/myelin and neural-signalling diagram is separate from gross source regions. No traced neurons, fixed proportions, measured voltage/conduction, complete connectome, one-region-one-function mapping or clinical localisation.",
     "All37 earlier GLBs unchanged. No copied external images/passages; university primary references linked. All content remains draft. Independent neuroanatomy/histology/illustration, actual WebGL/device, accessibility and learner acceptance remain open."
   ],
