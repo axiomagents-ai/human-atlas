@@ -1,0 +1,286 @@
+{
+  "_embedded" : {
+    "terms" : [ {
+      "iri" : "http://purl.obolibrary.org/obo/UBERON_0001898",
+      "lang" : "en",
+      "description" : [ "A specialized brain region of the ventral diencephalon arising near the end of the segmentation period; the embryonic hypothalamic region will give rise to the posterior pituitary gland as well as a number of brain nuclei. [ZFA]. One of the most important functions of the hypothalamus is to link the nervous system to the endocrine system via the pituitary gland (hypophysis).[Wikipedia]." ],
+      "synonyms" : [ "preoptico-hypothalamic area", "preoptico-hypothalamic region", "Hy", "hypothalamus" ],
+      "annotation" : {
+        "database_cross_reference" : [ "AAO:0010484", "BAMS:HY", "BAMS:Hy", "BIRNLEX:734", "BM:Die-Hy", "BTO:0000614", "CALOHA:TS-0469", "DHBA:10467", "EFO:0000107", "EHDAA2:0000802", "EHDAA:5446", "EMAPA:17536", "EV:0100225", "FMA:62008", "GAID:460", "HBA:4540", "MA:0000173", "MAT:0000112", "MBA:1097", "MESH:D007031", "MIAA:0000112", "NCIT:C12458", "SCTID:264483005", "TAO:0000032", "VHOG:0000179", "Wikipedia:Hypothalamus", "XAO:0004070", "ZFA:0000032", "galen:Hypothalamus", "UMLS:C0020663", "neuronames:292" ],
+        "depiction" : [ "http://upload.wikimedia.org/wikipedia/commons/9/9f/LocationOfHypothalamus.jpg", "https://cdn.humanatlas.io/digital-objects/ref-organ/brain-female/v1.4/assets/3d-allen-f-brain.glb", "https://cdn.humanatlas.io/digital-objects/ref-organ/brain-male/v1.4/assets/3d-allen-m-brain.glb" ],
+        "dubious for taxon" : [ "http://purl.obolibrary.org/obo/NCBITaxon_7737" ],
+        "external_definition" : [ "A specialized brain region of the ventral diencephalon arising near the end of the segmentation period; the embryonic hypothalamic region will give rise to the posterior pituitary gland as well as a number of brain nuclei. Kimmel et al, 1995.[TAO]", "Part of the diencephalon ventral to the thalamus consisting of connecting fibers and is a center for control of the autonomous nervous system.[AAO]" ],
+        "has_relational_adjective" : [ "hypothalamic" ],
+        "homology_notes" : [ "For instance, the vertebrate ventral diencephalon generates the hypothalamus which functions as a major endocrine center in cooperation with the hypophysis, the anterior part of the pituitary gland, located just ventral to the hypothalamus. In the amphioxus brain, the presence of a hypothalamus-like structure has been reported associated with the ventrally located Hatschek's pit, the hypothetical hypophysial homologue. It is thus conceivable that a hypothalamus-like structure originally involved in endocrine functions may have already been present before the establishment of vertebrates.[well established][VHOG]" ],
+        "id" : [ "UBERON:0001898" ],
+        "mutually spatially disjoint with" : [ "http://purl.obolibrary.org/obo/UBERON_0001897" ],
+        "present in taxon" : [ "http://purl.obolibrary.org/obo/NCBITaxon_7742", "http://purl.obolibrary.org/obo/NCBITaxon_117569" ],
+        "taxon_notes" : [ "all vertebrates contain a hypothalamus" ]
+      },
+      "label" : "hypothalamus",
+      "ontology_name" : "uberon",
+      "ontology_prefix" : "UBERON",
+      "ontology_iri" : "http://purl.obolibrary.org/obo/uberon.owl",
+      "is_obsolete" : false,
+      "term_replaced_by" : null,
+      "is_defining_ontology" : true,
+      "has_children" : true,
+      "is_root" : false,
+      "short_form" : "UBERON_0001898",
+      "obo_id" : "UBERON:0001898",
+      "in_subset" : [ "efo_slim", "human_reference_atlas", "human_subset", "mouse_subset", "pheno_slim", "uberon_slim", "vertebrate_core" ],
+      "obo_definition_citation" : [ {
+        "definition" : "A specialized brain region of the ventral diencephalon arising near the end of the segmentation period; the embryonic hypothalamic region will give rise to the posterior pituitary gland as well as a number of brain nuclei. [ZFA]. One of the most important functions of the hypothalamus is to link the nervous system to the endocrine system via the pituitary gland (hypophysis).[Wikipedia].",
+        "oboXrefs" : [ {
+          "database" : "Wikipedia",
+          "id" : "Hypothalamus",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Hypothalamus"
+        }, {
+          "database" : "ZFIN",
+          "id" : "curator",
+          "description" : null,
+          "url" : "https://zfin.org/curator"
+        } ]
+      } ],
+      "obo_xref" : [ {
+        "database" : "AAO",
+        "id" : "0010484",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/AAO_0010484"
+      }, {
+        "database" : "BAMS",
+        "id" : "HY",
+        "description" : null,
+        "url" : null
+      }, {
+        "database" : "BAMS",
+        "id" : "Hy",
+        "description" : null,
+        "url" : null
+      }, {
+        "database" : "BIRNLEX",
+        "id" : "734",
+        "description" : null,
+        "url" : "http://uri.neuinfo.org/nif/nifstd/birnlex_734"
+      }, {
+        "database" : "BM",
+        "id" : "Die-Hy",
+        "description" : null,
+        "url" : null
+      }, {
+        "database" : "BTO",
+        "id" : "0000614",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/BTO_0000614"
+      }, {
+        "database" : "CALOHA",
+        "id" : "TS-0469",
+        "description" : null,
+        "url" : "https://www.nextprot.org/term/TS-0469"
+      }, {
+        "database" : "DHBA",
+        "id" : "10467",
+        "description" : null,
+        "url" : "https://purl.brain-bican.org/ontology/dhbao/DHBA_10467"
+      }, {
+        "database" : "EFO",
+        "id" : "0000107",
+        "description" : null,
+        "url" : "http://www.ebi.ac.uk/efo/EFO_0000107"
+      }, {
+        "database" : "EHDAA2",
+        "id" : "0000802",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/EHDAA2_0000802"
+      }, {
+        "database" : "EHDAA",
+        "id" : "5446",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/EHDAA_5446"
+      }, {
+        "database" : "EMAPA",
+        "id" : "17536",
+        "description" : null,
+        "url" : "http://www.informatics.jax.org/vocab/gxd/anatomy/EMAPA:17536"
+      }, {
+        "database" : "EV",
+        "id" : "0100225",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/EV_0100225"
+      }, {
+        "database" : "FMA",
+        "id" : "62008",
+        "description" : null,
+        "url" : "http://purl.org/sig/ont/fma/62008"
+      }, {
+        "database" : "GAID",
+        "id" : "460",
+        "description" : null,
+        "url" : null
+      }, {
+        "database" : "HBA",
+        "id" : "4540",
+        "description" : null,
+        "url" : "https://purl.brain-bican.org/ontology/hbao/HBA_4540"
+      }, {
+        "database" : "MA",
+        "id" : "0000173",
+        "description" : null,
+        "url" : "http://www.informatics.jax.org/searches/AMA.cgi?id=MA:0000173"
+      }, {
+        "database" : "MAT",
+        "id" : "0000112",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/MAT_0000112"
+      }, {
+        "database" : "MBA",
+        "id" : "1097",
+        "description" : null,
+        "url" : "https://purl.brain-bican.org/ontology/mbao/MBA_1097"
+      }, {
+        "database" : "MESH",
+        "id" : "D007031",
+        "description" : null,
+        "url" : "http://id.nlm.nih.gov/mesh/D007031"
+      }, {
+        "database" : "MIAA",
+        "id" : "0000112",
+        "description" : null,
+        "url" : null
+      }, {
+        "database" : "NCIT",
+        "id" : "C12458",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/NCIT_C12458"
+      }, {
+        "database" : "SCTID",
+        "id" : "264483005",
+        "description" : null,
+        "url" : "http://purl.bioontology.org/ontology/SNOMEDCT/264483005"
+      }, {
+        "database" : "TAO",
+        "id" : "0000032",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/TAO_0000032"
+      }, {
+        "database" : "VHOG",
+        "id" : "0000179",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/VHOG_0000179"
+      }, {
+        "database" : "Wikipedia",
+        "id" : "Hypothalamus",
+        "description" : null,
+        "url" : "http://en.wikipedia.org/wiki/Hypothalamus"
+      }, {
+        "database" : "XAO",
+        "id" : "0004070",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/XAO_0004070"
+      }, {
+        "database" : "ZFA",
+        "id" : "0000032",
+        "description" : null,
+        "url" : "https://zfin.org/action/ontology/term/ZFA:0000032"
+      }, {
+        "database" : "galen",
+        "id" : "Hypothalamus",
+        "description" : null,
+        "url" : null
+      }, {
+        "database" : "UMLS",
+        "id" : "C0020663",
+        "description" : "ncithesaurus:Hypothalamus",
+        "url" : "https://uts.nlm.nih.gov/uts/umls/concept/C0020663"
+      }, {
+        "database" : "neuronames",
+        "id" : "292",
+        "description" : "BIRNLEX:734",
+        "url" : "http://braininfo.rprc.washington.edu/centraldirectory.aspx?ID=292"
+      } ],
+      "obo_synonym" : [ {
+        "name" : "hypothalamus",
+        "scope" : "hasRelatedSynonym",
+        "type" : "latin term",
+        "xrefs" : [ {
+          "database" : "Wikipedia",
+          "id" : "Hypothalamus",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Hypothalamus"
+        } ]
+      }, {
+        "name" : "Hy",
+        "scope" : "hasBroadSynonym",
+        "type" : "abbreviation",
+        "xrefs" : [ {
+          "database" : "BIRNLEX",
+          "id" : "734",
+          "description" : null,
+          "url" : "http://uri.neuinfo.org/nif/nifstd/birnlex_734"
+        }, {
+          "database" : "NIFSTD",
+          "id" : "NeuroNames_abbrevSource",
+          "description" : null,
+          "url" : null
+        } ]
+      } ],
+      "is_preferred_root" : false,
+      "_links" : {
+        "self" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001898?lang=en"
+        },
+        "parents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001898/parents"
+        },
+        "ancestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001898/ancestors"
+        },
+        "hierarchicalParents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001898/hierarchicalParents"
+        },
+        "hierarchicalAncestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001898/hierarchicalAncestors"
+        },
+        "jstree" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001898/jstree"
+        },
+        "children" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001898/children"
+        },
+        "descendants" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001898/descendants"
+        },
+        "hierarchicalChildren" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001898/hierarchicalChildren"
+        },
+        "hierarchicalDescendants" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001898/hierarchicalDescendants"
+        },
+        "graph" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001898/graph"
+        },
+        "part_of" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001898/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FBFO_0000050"
+        },
+        "capable_of" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001898/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002215"
+        },
+        "contributes_to_morphology_of" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001898/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002433"
+        }
+      }
+    } ]
+  },
+  "_links" : {
+    "self" : {
+      "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0001898"
+    }
+  },
+  "page" : {
+    "size" : 1,
+    "totalElements" : 1,
+    "totalPages" : 1,
+    "number" : 0
+  }
+}

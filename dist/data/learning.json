@@ -1,5 +1,5 @@
 {
-  "version": "0.27.0",
+  "version": "0.28.0",
   "reviewStatus": "draft",
   "medicalApproval": false,
   "browserTested": false,
@@ -687,6 +687,56 @@
           "href": "pituitary.html#stage=micro&part=pi-s-release",
           "sources": [
             "basel-pituitary"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "brain-depth",
+      "title": "Brain \u2192 neural tissue \u2192 signalling concepts",
+      "intro": "Keep gross source anatomy separate from original tissue and communication concepts.",
+      "steps": [
+        {
+          "id": "source",
+          "title": "Inspect actual brain source coverage",
+          "task": "Read supplied source identities, reference coverage and gaps before entering the separate teaching concept.",
+          "href": "brain.html"
+        },
+        {
+          "id": "tissue",
+          "title": "Compare gray and white matter",
+          "task": "Distinguish cortical gray matter from underlying white matter without interpreting a gross surface as microscopic tissue.",
+          "href": "brain.html#stage=micro&part=br-s-gray",
+          "sources": [
+            "tartu-cns"
+          ]
+        },
+        {
+          "id": "neuron",
+          "title": "Separate neuronal components",
+          "task": "Compare soma, dendrites and axon while keeping illustrative shape and branching distinct from source anatomy.",
+          "href": "brain.html#stage=micro&part=br-s-axon",
+          "sources": [
+            "genoa-neuron"
+          ]
+        },
+        {
+          "id": "glia",
+          "title": "Distinguish axon and myelin",
+          "task": "Compare a CNS axon with oligodendrocyte-derived myelin and other glial roles.",
+          "href": "brain.html#stage=micro&part=br-s-oligodendrocyte",
+          "sources": [
+            "leeds-cns-glia"
+          ]
+        },
+        {
+          "id": "signal",
+          "title": "Compare electrical and chemical events",
+          "task": "Follow an axonal action potential and a separate chemical synapse; distinguish excitatory and inhibitory influences in networks.",
+          "href": "brain.html#stage=micro&part=br-s-synapse",
+          "sources": [
+            "uth-neuron-networks",
+            "uth-cns-synapses"
           ]
         }
       ]
@@ -2881,6 +2931,134 @@
       "expertReviewer": null,
       "expertReviewedAt": null,
       "contentVersion": "0.17.0"
+    },
+    {
+      "id": "brain-tissue",
+      "prompt": "Which statement fits cerebral white matter?",
+      "options": [
+        {
+          "id": "0",
+          "text": "It contains many myelinated axons and glia"
+        },
+        {
+          "id": "1",
+          "text": "It contains only neuronal cell bodies"
+        },
+        {
+          "id": "2",
+          "text": "It is a map of every synaptic connection"
+        },
+        {
+          "id": "3",
+          "text": "It is an empty fluid space"
+        }
+      ],
+      "answer": "0",
+      "explanation": "White matter is rich in myelinated axons and also contains glial cells.",
+      "sources": [
+        "tartu-cns"
+      ],
+      "href": "brain.html#stage=micro&part=br-s-white",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.17.0"
+    },
+    {
+      "id": "brain-myelin",
+      "prompt": "Which cell produces CNS myelin?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Schwann cell"
+        },
+        {
+          "id": "1",
+          "text": "Oligodendrocyte"
+        },
+        {
+          "id": "2",
+          "text": "Cortical neuron nucleus"
+        },
+        {
+          "id": "3",
+          "text": "Red blood cell"
+        }
+      ],
+      "answer": "1",
+      "explanation": "Oligodendrocytes form central myelin; Schwann cells form peripheral myelin.",
+      "sources": [
+        "leeds-cns-glia"
+      ],
+      "href": "brain.html#stage=micro&part=br-s-oligodendrocyte",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.17.0"
+    },
+    {
+      "id": "brain-synapse",
+      "prompt": "What crosses the cleft in this chemical-synapse example?",
+      "options": [
+        {
+          "id": "0",
+          "text": "An intact axon"
+        },
+        {
+          "id": "1",
+          "text": "A whole postsynaptic neuron"
+        },
+        {
+          "id": "2",
+          "text": "Released neurotransmitter"
+        },
+        {
+          "id": "3",
+          "text": "A myelin sheath"
+        }
+      ],
+      "answer": "2",
+      "explanation": "Released neurotransmitter reaches receptors across the gap between the cells.",
+      "sources": [
+        "uth-cns-synapses"
+      ],
+      "href": "brain.html#stage=micro&part=br-s-synapse",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.17.0"
+    },
+    {
+      "id": "brain-circuit",
+      "prompt": "Which description fits a neural network?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Every input must trigger a new action potential"
+        },
+        {
+          "id": "1",
+          "text": "All neurons have only excitatory effects"
+        },
+        {
+          "id": "2",
+          "text": "Each neuron connects to exactly one neighbour"
+        },
+        {
+          "id": "3",
+          "text": "Converging and diverging connections include interacting influences"
+        }
+      ],
+      "answer": "3",
+      "explanation": "Networks combine inputs and outputs; excitation and inhibition influence whether cells fire.",
+      "sources": [
+        "uth-neuron-networks"
+      ],
+      "href": "brain.html#stage=micro&part=br-s-circuit",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.17.0"
     }
   ],
   "sources": [
@@ -3524,6 +3702,42 @@
       "use": "Qualitative anterior-pituitary regulation and thyrotroph\u2013TSH identity.",
       "accessed": "2026-10-23",
       "license": "Linked educational reference; no external text or images reproduced."
+    },
+    {
+      "id": "tartu-cns",
+      "title": "University of Tartu \u00b7 Central nervous system",
+      "url": "https://sisu.ut.ee/histology/central-nervous-system/",
+      "section": "Gray/white matter and cerebral cortical arrangement",
+      "use": "Tissue composition and cortical/deeper distinction; no source-mesh registration or fixed cell proportions.",
+      "license": "Linked reference only; no external images or passages reproduced.",
+      "accessed": "2026-10-23"
+    },
+    {
+      "id": "leeds-cns-glia",
+      "title": "University of Leeds \u00b7 Supporting cells in CNS",
+      "url": "https://histology.leeds.ac.uk/home/tissue_types/nerves/nerve_support_cell/",
+      "section": "Oligodendrocytes, myelin and selected glial roles",
+      "use": "Central versus peripheral myelin and qualitative glial roles; no disease model, measured sheath or cell-ratio claim.",
+      "license": "Linked reference only; no external images or passages reproduced.",
+      "accessed": "2026-10-23"
+    },
+    {
+      "id": "uth-cns-synapses",
+      "title": "UTHealth McGovern Medical School \u00b7 CNS synaptic transmission",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s1/chapter06.html",
+      "section": "Excitatory/inhibitory responses and6.9 chemical versus electrical transmission",
+      "use": "Selected chemical-synapse and postsynaptic response concepts; not all synapses are chemical or all inputs spike-triggering.",
+      "license": "Linked reference only; no external images or passages reproduced.",
+      "accessed": "2026-10-23"
+    },
+    {
+      "id": "uth-neuron-networks",
+      "title": "UTHealth McGovern Medical School \u00b7 Neurons and neuronal networks",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s1/introduction.html",
+      "section": "Action potentials, synaptic integration and convergence/divergence",
+      "use": "Qualitative axonal electrical signalling and network influences; no measured voltage, timing or whole-brain functional map.",
+      "license": "Linked reference only; no external images or passages reproduced.",
+      "accessed": "2026-10-23"
     }
   ]
 }

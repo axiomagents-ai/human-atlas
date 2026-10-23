@@ -1,0 +1,2162 @@
+[
+  {
+    "reference": "female",
+    "sourceFile": "3d-vh-f-allen-brain.glb",
+    "sourceNode": 11,
+    "sourceName": "Allen_putamen_L",
+    "sourceParent": 2,
+    "sourceMesh": 9,
+    "sourceLabel": "left putamen",
+    "sourceConcept": "UBERON:0008884",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFAllenBrain",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "left putamen",
+      "ontologyid": "UBERON:0008884",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0008884",
+      "glb_file_of_single_organs": "Allen_F_Brain&lf;"
+    },
+    "vertices": 1051,
+    "triangles": 2098,
+    "positionSHA256": "eb4cd85d974617b3f3a0ec99af2e95ab5ec16f043b7524ba632441aa04ae4d50",
+    "normalSHA256": "00ea2167db994effd01cd65bc7a631c75b238fb9badd85c99569b66162e12ac2",
+    "indexSHA256": "0799fb16ff8985f1b85f8dddbccf9553a8c87695a43f5bbe6e16f388085b5177",
+    "sourceAttributes": {
+      "POSITION": 28,
+      "NORMAL": 29
+    },
+    "sourceIndices": 27,
+    "bounds": [
+      [
+        -0.037807345390319824,
+        0.7775478363037109,
+        -0.06918363273143768
+      ],
+      [
+        -0.017598986625671387,
+        0.8020410537719727,
+        -0.02794182300567627
+      ]
+    ],
+    "id": "br-female-11",
+    "side": "l",
+    "sourceSide": "l",
+    "role": "putamen-l",
+    "group": "deep",
+    "sourceSHA256": "c5711a1a8bc62ca930b8bcf076def15315c11f5ad9bc7901e51f698406d38dbc",
+    "identityUncertain": false,
+    "sourceIndexBoundaryEdges": 0,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "female",
+    "sourceFile": "3d-vh-f-allen-brain.glb",
+    "sourceNode": 52,
+    "sourceName": "Allen_corpus_callosum_L",
+    "sourceParent": 2,
+    "sourceMesh": 50,
+    "sourceLabel": "corpus callosum",
+    "sourceConcept": "UBERON:0002336",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFAllenBrain",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "corpus callosum",
+      "ontologyid": "UBERON:0002336",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002336",
+      "glb_file_of_single_organs": "Allen_F_Brain&lf;"
+    },
+    "vertices": 3019,
+    "triangles": 6034,
+    "positionSHA256": "59facd8f31ae08cdde8fd5e5f45aea2bfaa1a76d938e717be7c2232765138114",
+    "normalSHA256": "8212598129b0aa778dcd774f32dc27ab549f336e94cc066402be67cb7ec7f406",
+    "indexSHA256": "d71789be1a1e34c8c723c665da66255ce85b978d63cdea23c4f1dbe0751918ad",
+    "sourceAttributes": {
+      "POSITION": 151,
+      "NORMAL": 152
+    },
+    "sourceIndices": 150,
+    "bounds": [
+      [
+        -0.021463565528392792,
+        0.7803791761398315,
+        -0.09493797272443771
+      ],
+      [
+        -0.003268867963925004,
+        0.8161739110946655,
+        -0.017419638112187386
+      ]
+    ],
+    "id": "br-female-52",
+    "side": "l",
+    "sourceSide": "l",
+    "role": "corpus_callosum-l",
+    "group": "commissural",
+    "sourceSHA256": "c5711a1a8bc62ca930b8bcf076def15315c11f5ad9bc7901e51f698406d38dbc",
+    "identityUncertain": false,
+    "sourceIndexBoundaryEdges": 0,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "female",
+    "sourceFile": "3d-vh-f-allen-brain.glb",
+    "sourceNode": 65,
+    "sourceName": "Allen_precentral_gyrus_L",
+    "sourceParent": 2,
+    "sourceMesh": 63,
+    "sourceLabel": "precentral gyrus",
+    "sourceConcept": "UBERON:0002703",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFAllenBrain",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "precentral gyrus",
+      "ontologyid": "UBERON:0002703",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002703",
+      "glb_file_of_single_organs": "Allen_F_Brain&lf;"
+    },
+    "vertices": 5543,
+    "triangles": 11082,
+    "positionSHA256": "0779cad630838291df080946dffddd1cac88f47a02c723c3866768be59065e54",
+    "normalSHA256": "7fddc14a730d37b4ebb15f391f0e2be1ddabdff6d2c3700d44dd21965506e855",
+    "indexSHA256": "7afb2a8d901e89bc48216b67ec900a6df1014a2dea9047e41a5bfd70219ad749",
+    "sourceAttributes": {
+      "POSITION": 190,
+      "NORMAL": 191
+    },
+    "sourceIndices": 189,
+    "bounds": [
+      [
+        -0.06717116385698318,
+        0.7872797250747681,
+        -0.10270339995622635
+      ],
+      [
+        -0.010862368158996105,
+        0.8548829555511475,
+        -0.03747418150305748
+      ]
+    ],
+    "id": "br-female-65",
+    "side": "l",
+    "sourceSide": "l",
+    "role": "precentral_gyrus-l",
+    "group": "cortical",
+    "sourceSHA256": "c5711a1a8bc62ca930b8bcf076def15315c11f5ad9bc7901e51f698406d38dbc",
+    "identityUncertain": false,
+    "sourceIndexBoundaryEdges": 0,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "female",
+    "sourceFile": "3d-vh-f-allen-brain.glb",
+    "sourceNode": 66,
+    "sourceName": "Allen_superior_frontal_gyrus_L",
+    "sourceParent": 2,
+    "sourceMesh": 64,
+    "sourceLabel": "superior frontal gyrus",
+    "sourceConcept": "UBERON:0002661",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFAllenBrain",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "superior frontal gyrus",
+      "ontologyid": "UBERON:0002661",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002661",
+      "glb_file_of_single_organs": "Allen_F_Brain&lf;"
+    },
+    "vertices": 10150,
+    "triangles": 20300,
+    "positionSHA256": "7ddcf5750950367b2f8db0b84fb42eb1fef31edeba20c9b0e052ec3e72e3d42d",
+    "normalSHA256": "b02db2303f6539b0fa3addfdcb0a55c03c6a99aa72be912f539d851b06c379a0",
+    "indexSHA256": "e1d473ddb472fe21517af3fb507c276159ccad0194744f192554e3107978afbd",
+    "sourceAttributes": {
+      "POSITION": 193,
+      "NORMAL": 194
+    },
+    "sourceIndices": 192,
+    "bounds": [
+      [
+        -0.03534615784883499,
+        0.8028379678726196,
+        -0.08565641194581985
+      ],
+      [
+        -0.002759594237431884,
+        0.8571181893348694,
+        0.014279617927968502
+      ]
+    ],
+    "id": "br-female-66",
+    "side": "l",
+    "sourceSide": "l",
+    "role": "superior_frontal_gyrus-l",
+    "group": "cortical",
+    "sourceSHA256": "c5711a1a8bc62ca930b8bcf076def15315c11f5ad9bc7901e51f698406d38dbc",
+    "identityUncertain": false,
+    "sourceIndexBoundaryEdges": 0,
+    "sourceIndexNonManifoldEdges": 6,
+    "maximumEdgeIncidence": 4,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "female",
+    "sourceFile": "3d-vh-f-allen-brain.glb",
+    "sourceNode": 77,
+    "sourceName": "Allen_postcentral_gyrus_L",
+    "sourceParent": 2,
+    "sourceMesh": 75,
+    "sourceLabel": "postcentral gyrus",
+    "sourceConcept": "UBERON:0002581",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFAllenBrain",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "postcentral gyrus",
+      "ontologyid": "UBERON:0002581",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002581",
+      "glb_file_of_single_organs": "Allen_F_Brain&lf;"
+    },
+    "vertices": 4544,
+    "triangles": 9084,
+    "positionSHA256": "9e852c2964254c07a9fb8fd51492ca0517fa0fed87ae8c1d1b8dc8ec602667ad",
+    "normalSHA256": "85df95031ec5906ada20c131c7bc4903cbcfa60a5ac97082bd711af53a35c1cd",
+    "indexSHA256": "961b617671d600575277f06f0ca4e4e0c0b4b15cbe33941bafff418a2e989e8e",
+    "sourceAttributes": {
+      "POSITION": 226,
+      "NORMAL": 227
+    },
+    "sourceIndices": 225,
+    "bounds": [
+      [
+        -0.07111937552690506,
+        0.7929831743240356,
+        -0.11440858244895935
+      ],
+      [
+        -0.01142051164060831,
+        0.8520649671554565,
+        -0.04875972494482994
+      ]
+    ],
+    "id": "br-female-77",
+    "side": "l",
+    "sourceSide": "l",
+    "role": "postcentral_gyrus-l",
+    "group": "cortical",
+    "sourceSHA256": "c5711a1a8bc62ca930b8bcf076def15315c11f5ad9bc7901e51f698406d38dbc",
+    "identityUncertain": false,
+    "sourceIndexBoundaryEdges": 0,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "female",
+    "sourceFile": "3d-vh-f-allen-brain.glb",
+    "sourceNode": 83,
+    "sourceName": "Allen_superior_temporal_gyrus_L",
+    "sourceParent": 2,
+    "sourceMesh": 81,
+    "sourceLabel": "superior temporal gyrus",
+    "sourceConcept": "UBERON:0002769",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFAllenBrain",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "superior temporal gyrus",
+      "ontologyid": "UBERON:0002769",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002769",
+      "glb_file_of_single_organs": "Allen_F_Brain&lf;"
+    },
+    "vertices": 2100,
+    "triangles": 4198,
+    "positionSHA256": "1b7efaada572ebef8cde87c4132379a27f9dc6beee1f153c406cb313f296fc1e",
+    "normalSHA256": "30d8db0824c28b60752d89e510795d0f8f35624bf28c888bbbe630085cb09a54",
+    "indexSHA256": "1a72afec888335153adcce04f5ae74002542b95d4708d48fbc44d7c266daa61b",
+    "sourceAttributes": {
+      "POSITION": 244,
+      "NORMAL": 245
+    },
+    "sourceIndices": 243,
+    "bounds": [
+      [
+        -0.07390612363815308,
+        0.7578097581863403,
+        -0.09967504441738129
+      ],
+      [
+        -0.040597252547740936,
+        0.7979346513748169,
+        -0.024427536875009537
+      ]
+    ],
+    "id": "br-female-83",
+    "side": "l",
+    "sourceSide": "l",
+    "role": "superior_temporal_gyrus-l",
+    "group": "cortical",
+    "sourceSHA256": "c5711a1a8bc62ca930b8bcf076def15315c11f5ad9bc7901e51f698406d38dbc",
+    "identityUncertain": false,
+    "sourceIndexBoundaryEdges": 0,
+    "sourceIndexNonManifoldEdges": 4,
+    "maximumEdgeIncidence": 4,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "female",
+    "sourceFile": "3d-vh-f-allen-brain.glb",
+    "sourceNode": 92,
+    "sourceName": "Allen_cuneus_L",
+    "sourceParent": 2,
+    "sourceMesh": 90,
+    "sourceLabel": "cuneus cortex",
+    "sourceConcept": "UBERON:0006092",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFAllenBrain",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "cuneus cortex",
+      "ontologyid": "UBERON:0006092",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006092",
+      "glb_file_of_single_organs": "Allen_F_Brain&lf;"
+    },
+    "vertices": 3013,
+    "triangles": 6032,
+    "positionSHA256": "13786b47e118498ac3b517426e707b77a683bb839f3258070e6d56bcc224a04f",
+    "normalSHA256": "3c90e6066b423a830ba8f9e9a2f35254146202e2f4229d6aaa8fd08a6d32d9e3",
+    "indexSHA256": "57afb9108117b93a7eb9891f0d1cf3a88e24c4d2db814cb3d759e7d22ca917b2",
+    "sourceAttributes": {
+      "POSITION": 271,
+      "NORMAL": 272
+    },
+    "sourceIndices": 270,
+    "bounds": [
+      [
+        -0.03292315453290939,
+        0.7576165795326233,
+        -0.14441730082035065
+      ],
+      [
+        -0.007979633286595345,
+        0.8035496473312378,
+        -0.10518116503953934
+      ]
+    ],
+    "id": "br-female-92",
+    "side": "l",
+    "sourceSide": "l",
+    "role": "cuneus-l",
+    "group": "cortical",
+    "sourceSHA256": "c5711a1a8bc62ca930b8bcf076def15315c11f5ad9bc7901e51f698406d38dbc",
+    "identityUncertain": false,
+    "sourceIndexBoundaryEdges": 0,
+    "sourceIndexNonManifoldEdges": 1,
+    "maximumEdgeIncidence": 4,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "female",
+    "sourceFile": "3d-vh-f-allen-brain.glb",
+    "sourceNode": 112,
+    "sourceName": "Allen_superior_colliculus_L",
+    "sourceParent": 2,
+    "sourceMesh": 110,
+    "sourceLabel": "superior colliculus",
+    "sourceConcept": "UBERON:0001945",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFAllenBrain",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "superior colliculus",
+      "ontologyid": "UBERON:0001945",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001945",
+      "glb_file_of_single_organs": "Allen_F_Brain&lf;"
+    },
+    "vertices": 38,
+    "triangles": 72,
+    "positionSHA256": "a41e3ad5ac8be083b264cd338966df218ad61c3dd7ea6880564f7570b940aed4",
+    "normalSHA256": "d1cc75d249e858f790c1002dc41298f77c1612549ed8e95e5e8ffb547a085d46",
+    "indexSHA256": "f7eea41c7445dbb88c9dca8ada67e979590bcc997b611ebb743fe5afe3102ef4",
+    "sourceAttributes": {
+      "POSITION": 331,
+      "NORMAL": 332
+    },
+    "sourceIndices": 330,
+    "bounds": [
+      [
+        -0.016452549025416374,
+        0.7706909775733948,
+        -0.08049093186855316
+      ],
+      [
+        -0.006123017519712448,
+        0.7783800363540649,
+        -0.07205475121736526
+      ]
+    ],
+    "id": "br-female-112",
+    "side": "l",
+    "sourceSide": "l",
+    "role": "superior_colliculus-l",
+    "group": "brainstem",
+    "sourceSHA256": "c5711a1a8bc62ca930b8bcf076def15315c11f5ad9bc7901e51f698406d38dbc",
+    "identityUncertain": false,
+    "sourceIndexBoundaryEdges": 0,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "female",
+    "sourceFile": "3d-vh-f-allen-brain.glb",
+    "sourceNode": 119,
+    "sourceName": "Allen_pontine_tegmentum_L",
+    "sourceParent": 2,
+    "sourceMesh": 117,
+    "sourceLabel": "pontine tegmentum",
+    "sourceConcept": "UBERON:0003023",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFAllenBrain",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "pontine tegmentum",
+      "ontologyid": "UBERON:0003023",
+      "representation_of": "UBERON:0003023",
+      "glb_file_of_single_organs": "Allen_F_Brain&lf;"
+    },
+    "vertices": 266,
+    "triangles": 528,
+    "positionSHA256": "9e9e4dcce909b97e20e0e0e176f4ae64aea1697d5d9c1420c07fb0da2297a9c6",
+    "normalSHA256": "711d7f5d0d09b82058aa2a9b7b7afb73df526ba18a0a23a35b68baa25d9c3754",
+    "indexSHA256": "64d37b7573a4048a0aae66499445ab09e27c99d91f677fcf25f2c80efdf51fc4",
+    "sourceAttributes": {
+      "POSITION": 352,
+      "NORMAL": 353
+    },
+    "sourceIndices": 351,
+    "bounds": [
+      [
+        -0.01895749755203724,
+        0.7361955046653748,
+        -0.07772892713546753
+      ],
+      [
+        -0.006099812686443329,
+        0.7651504874229431,
+        -0.06447899341583252
+      ]
+    ],
+    "id": "br-female-119",
+    "side": "l",
+    "sourceSide": "l",
+    "role": "pontine_tegmentum-l",
+    "group": "brainstem",
+    "sourceSHA256": "c5711a1a8bc62ca930b8bcf076def15315c11f5ad9bc7901e51f698406d38dbc",
+    "identityUncertain": false,
+    "sourceIndexBoundaryEdges": 0,
+    "sourceIndexNonManifoldEdges": 1,
+    "maximumEdgeIncidence": 4,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "female",
+    "sourceFile": "3d-vh-f-allen-brain.glb",
+    "sourceNode": 147,
+    "sourceName": "Allen_putamen_R",
+    "sourceParent": 138,
+    "sourceMesh": 144,
+    "sourceLabel": "right putamen",
+    "sourceConcept": "UBERON:0008885",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFAllenBrain",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "right putamen",
+      "ontologyid": "UBERON:0008885",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0008885",
+      "glb_file_of_single_organs": "Allen_F_Brain&lf;"
+    },
+    "vertices": 1051,
+    "triangles": 2098,
+    "positionSHA256": "fce563b3a8ef3de4a051510014429bb5aa6bf042f36e6fea605b39abc412fbec",
+    "normalSHA256": "ab922ea6ee02bb3246eb7f9da45c650ef4f3004dbc52a1bba13ec491cc71a615",
+    "indexSHA256": "21c42aa9c4683d97360789107b32f4087fcd25bfc233b7262b3198448dad2c40",
+    "sourceAttributes": {
+      "POSITION": 433,
+      "NORMAL": 434
+    },
+    "sourceIndices": 432,
+    "bounds": [
+      [
+        0.008267240598797798,
+        0.7759107947349548,
+        -0.07133662700653076
+      ],
+      [
+        0.026301300153136253,
+        0.8007484078407288,
+        -0.0294724740087986
+      ]
+    ],
+    "id": "br-female-147",
+    "side": "r",
+    "sourceSide": "r",
+    "role": "putamen-r",
+    "group": "deep",
+    "sourceSHA256": "c5711a1a8bc62ca930b8bcf076def15315c11f5ad9bc7901e51f698406d38dbc",
+    "identityUncertain": false,
+    "sourceIndexBoundaryEdges": 0,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "female",
+    "sourceFile": "3d-vh-f-allen-brain.glb",
+    "sourceNode": 186,
+    "sourceName": "Allen_corpus_callosum_R",
+    "sourceParent": 138,
+    "sourceMesh": 183,
+    "sourceLabel": "corpus callosum",
+    "sourceConcept": "UBERON:0002336",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFAllenBrain",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "corpus callosum",
+      "ontologyid": "UBERON:0002336",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002336",
+      "glb_file_of_single_organs": "Allen_F_Brain&lf;"
+    },
+    "vertices": 3019,
+    "triangles": 6034,
+    "positionSHA256": "015f42bd5d7c410e7a7d1dfd338de880a48cf4d1beba043e25e57a0345516345",
+    "normalSHA256": "bf9abc2bc33c6cc69bdbdbddac588e59c412edb9698f6e126457b11066b93409",
+    "indexSHA256": "df9574581799b1432bdd6be3326c5f6fe8f2f0a25ebc4c7c778f34e3e4f685c0",
+    "sourceAttributes": {
+      "POSITION": 550,
+      "NORMAL": 551
+    },
+    "sourceIndices": 549,
+    "bounds": [
+      [
+        -0.006921757943928242,
+        0.779865562915802,
+        -0.09575064480304718
+      ],
+      [
+        0.011282035149633884,
+        0.8156367540359497,
+        -0.01819097064435482
+      ]
+    ],
+    "id": "br-female-186",
+    "side": "r",
+    "sourceSide": "r",
+    "role": "corpus_callosum-r",
+    "group": "commissural",
+    "sourceSHA256": "c5711a1a8bc62ca930b8bcf076def15315c11f5ad9bc7901e51f698406d38dbc",
+    "identityUncertain": false,
+    "sourceIndexBoundaryEdges": 0,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "female",
+    "sourceFile": "3d-vh-f-allen-brain.glb",
+    "sourceNode": 199,
+    "sourceName": "Allen_precentral_gyrus_R",
+    "sourceParent": 138,
+    "sourceMesh": 196,
+    "sourceLabel": "precentral gyrus",
+    "sourceConcept": "UBERON:0002703",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFAllenBrain",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "precentral gyrus",
+      "ontologyid": "UBERON:0002703",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002703",
+      "glb_file_of_single_organs": "Allen_F_Brain&lf;"
+    },
+    "vertices": 5543,
+    "triangles": 11082,
+    "positionSHA256": "2dd3802cf42c6d1b9c70b181c2db7d41a35e43736eff31f20a63522129721b1f",
+    "normalSHA256": "e76e2fbfce1da532011b48c976360dc79e75954cd1daa17c46ef2a8dbe50d158",
+    "indexSHA256": "6ba721807fe46fbe19c5e461e22149aa147eb20e142fa571f4ad5f3058979d87",
+    "sourceAttributes": {
+      "POSITION": 589,
+      "NORMAL": 590
+    },
+    "sourceIndices": 588,
+    "bounds": [
+      [
+        0.0006839039851911366,
+        0.7848159670829773,
+        -0.10326482355594635
+      ],
+      [
+        0.057817697525024414,
+        0.8543190360069275,
+        -0.04122583940625191
+      ]
+    ],
+    "id": "br-female-199",
+    "side": "r",
+    "sourceSide": "r",
+    "role": "precentral_gyrus-r",
+    "group": "cortical",
+    "sourceSHA256": "c5711a1a8bc62ca930b8bcf076def15315c11f5ad9bc7901e51f698406d38dbc",
+    "identityUncertain": false,
+    "sourceIndexBoundaryEdges": 0,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "female",
+    "sourceFile": "3d-vh-f-allen-brain.glb",
+    "sourceNode": 200,
+    "sourceName": "Allen_superior_frontal_gyrus_R",
+    "sourceParent": 138,
+    "sourceMesh": 197,
+    "sourceLabel": "superior frontal gyrus",
+    "sourceConcept": "UBERON:0002661",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFAllenBrain",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "superior frontal gyrus",
+      "ontologyid": "UBERON:0002661",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002661",
+      "glb_file_of_single_organs": "Allen_F_Brain&lf;"
+    },
+    "vertices": 10150,
+    "triangles": 20300,
+    "positionSHA256": "bc783562b6d22266a1a26173aa4fe7d4f929b0676be8b9a7cc9d5355b83d3c0e",
+    "normalSHA256": "6713df87223c0163acace5ac82a3da424e9bebfaedb4cf4ff1966c4901c8b67f",
+    "indexSHA256": "5b8ecad8d690578cdbc127a1e6c0e85680d02b80c484e672e4f520e48ca9dbc5",
+    "sourceAttributes": {
+      "POSITION": 592,
+      "NORMAL": 593
+    },
+    "sourceIndices": 591,
+    "bounds": [
+      [
+        -0.0038064911495894194,
+        0.8016899824142456,
+        -0.0862206518650055
+      ],
+      [
+        0.03019149973988533,
+        0.8566551208496094,
+        0.013204493559896946
+      ]
+    ],
+    "id": "br-female-200",
+    "side": "r",
+    "sourceSide": "r",
+    "role": "superior_frontal_gyrus-r",
+    "group": "cortical",
+    "sourceSHA256": "c5711a1a8bc62ca930b8bcf076def15315c11f5ad9bc7901e51f698406d38dbc",
+    "identityUncertain": false,
+    "sourceIndexBoundaryEdges": 0,
+    "sourceIndexNonManifoldEdges": 6,
+    "maximumEdgeIncidence": 4,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "female",
+    "sourceFile": "3d-vh-f-allen-brain.glb",
+    "sourceNode": 211,
+    "sourceName": "Allen_postcentral_gyrus_R",
+    "sourceParent": 138,
+    "sourceMesh": 208,
+    "sourceLabel": "postcentral gyrus",
+    "sourceConcept": "UBERON:0002581",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFAllenBrain",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "postcentral gyrus",
+      "ontologyid": "UBERON:0002581",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002581",
+      "glb_file_of_single_organs": "Allen_F_Brain&lf;"
+    },
+    "vertices": 4544,
+    "triangles": 9084,
+    "positionSHA256": "34ee3ebd730b3d0c8ed277f5463b4607177c1bf91601d3386db6e7c2cf3de04c",
+    "normalSHA256": "572edf8a4128f6827225435f4b00baa7e68290b1293d359890e3cdeb31954ad0",
+    "indexSHA256": "9f5cc549bd291c8033630f07a2787cb8fb1fc885dd47a78fd311f084a4dd65c0",
+    "sourceAttributes": {
+      "POSITION": 625,
+      "NORMAL": 626
+    },
+    "sourceIndices": 624,
+    "bounds": [
+      [
+        0.0002700829354580492,
+        0.7899609208106995,
+        -0.11596482992172241
+      ],
+      [
+        0.060512397438287735,
+        0.8514770269393921,
+        -0.05329149588942528
+      ]
+    ],
+    "id": "br-female-211",
+    "side": "r",
+    "sourceSide": "r",
+    "role": "postcentral_gyrus-r",
+    "group": "cortical",
+    "sourceSHA256": "c5711a1a8bc62ca930b8bcf076def15315c11f5ad9bc7901e51f698406d38dbc",
+    "identityUncertain": false,
+    "sourceIndexBoundaryEdges": 0,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "female",
+    "sourceFile": "3d-vh-f-allen-brain.glb",
+    "sourceNode": 217,
+    "sourceName": "Allen_superior_temporal_gyrus_R",
+    "sourceParent": 138,
+    "sourceMesh": 214,
+    "sourceLabel": "superior temporal gyrus",
+    "sourceConcept": "UBERON:0002769",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFAllenBrain",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "superior temporal gyrus",
+      "ontologyid": "UBERON:0002769",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002769",
+      "glb_file_of_single_organs": "Allen_F_Brain&lf;"
+    },
+    "vertices": 2100,
+    "triangles": 4198,
+    "positionSHA256": "d7016fe3fac88f33bc1f6de884a81e7bd95785635b2036afb9009e562e2a00d2",
+    "normalSHA256": "ff075da2fbb5cf3ce6896522e92e72dccb309d0f8cdd3f1c111fdf7fd17f2e81",
+    "indexSHA256": "0cce54014418842ee47b8306741da193a2f14d4343b9b994e1d7bdbd87b743ce",
+    "sourceAttributes": {
+      "POSITION": 643,
+      "NORMAL": 644
+    },
+    "sourceIndices": 642,
+    "bounds": [
+      [
+        0.03088979236781597,
+        0.755898654460907,
+        -0.10461517423391342
+      ],
+      [
+        0.061627257615327835,
+        0.7947422862052917,
+        -0.02725614421069622
+      ]
+    ],
+    "id": "br-female-217",
+    "side": "r",
+    "sourceSide": "r",
+    "role": "superior_temporal_gyrus-r",
+    "group": "cortical",
+    "sourceSHA256": "c5711a1a8bc62ca930b8bcf076def15315c11f5ad9bc7901e51f698406d38dbc",
+    "identityUncertain": false,
+    "sourceIndexBoundaryEdges": 0,
+    "sourceIndexNonManifoldEdges": 4,
+    "maximumEdgeIncidence": 4,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "female",
+    "sourceFile": "3d-vh-f-allen-brain.glb",
+    "sourceNode": 226,
+    "sourceName": "Allen_cuneus_R",
+    "sourceParent": 138,
+    "sourceMesh": 223,
+    "sourceLabel": "cuneus cortex",
+    "sourceConcept": "UBERON:0006092",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFAllenBrain",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "cuneus cortex",
+      "ontologyid": "UBERON:0006092",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006092",
+      "glb_file_of_single_organs": "Allen_F_Brain&lf;"
+    },
+    "vertices": 3013,
+    "triangles": 6032,
+    "positionSHA256": "1aea958596a4ed7148f905e61373df29bbf7e3f94a559fa211ea830bffcec3f3",
+    "normalSHA256": "d8fa92d6fa272fcdebd33d59d8466c1d24379962c9a204cfdfe029ef19117e4f",
+    "indexSHA256": "33d202698b1666f0fdfe7c08300d25c2c594b68a6387034c8043281e2d044aa2",
+    "sourceAttributes": {
+      "POSITION": 670,
+      "NORMAL": 671
+    },
+    "sourceIndices": 669,
+    "bounds": [
+      [
+        -0.008634287863969803,
+        0.7573365569114685,
+        -0.1448548138141632
+      ],
+      [
+        0.017790133133530617,
+        0.8030019402503967,
+        -0.10700702667236328
+      ]
+    ],
+    "id": "br-female-226",
+    "side": "r",
+    "sourceSide": "r",
+    "role": "cuneus-r",
+    "group": "cortical",
+    "sourceSHA256": "c5711a1a8bc62ca930b8bcf076def15315c11f5ad9bc7901e51f698406d38dbc",
+    "identityUncertain": false,
+    "sourceIndexBoundaryEdges": 0,
+    "sourceIndexNonManifoldEdges": 1,
+    "maximumEdgeIncidence": 4,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "female",
+    "sourceFile": "3d-vh-f-allen-brain.glb",
+    "sourceNode": 247,
+    "sourceName": "Allen_superior_colliculus_R",
+    "sourceParent": 138,
+    "sourceMesh": 244,
+    "sourceLabel": "superior colliculus",
+    "sourceConcept": "UBERON:0001945",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFAllenBrain",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "superior colliculus",
+      "ontologyid": "UBERON:0001945",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001945",
+      "glb_file_of_single_organs": "Allen_F_Brain&lf;"
+    },
+    "vertices": 38,
+    "triangles": 72,
+    "positionSHA256": "c708f8c07f1860d00e18ae1ae790f2258cc24c650eebcb024e739a9bc7629439",
+    "normalSHA256": "7d25b850fa667ad615e3bf5abcc47a7e24f8c7858d96d63768b83f16d4826bce",
+    "indexSHA256": "236b3d780a1cbfa47aaf80f4c40b8c65fac4c2006c4e631fb12c5b88ccfea130",
+    "sourceAttributes": {
+      "POSITION": 733,
+      "NORMAL": 734
+    },
+    "sourceIndices": 732,
+    "bounds": [
+      [
+        -0.006797383073717356,
+        0.7705473899841309,
+        -0.08082260191440582
+      ],
+      [
+        0.0038296212442219257,
+        0.7782034277915955,
+        -0.07280746102333069
+      ]
+    ],
+    "id": "br-female-247",
+    "side": "r",
+    "sourceSide": "r",
+    "role": "superior_colliculus-r",
+    "group": "brainstem",
+    "sourceSHA256": "c5711a1a8bc62ca930b8bcf076def15315c11f5ad9bc7901e51f698406d38dbc",
+    "identityUncertain": false,
+    "sourceIndexBoundaryEdges": 0,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "female",
+    "sourceFile": "3d-vh-f-allen-brain.glb",
+    "sourceNode": 255,
+    "sourceName": "Allen_pontine_tegmentum_R",
+    "sourceParent": 138,
+    "sourceMesh": 252,
+    "sourceLabel": "pontine tegmentum",
+    "sourceConcept": "UBERON:0003023",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFAllenBrain",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "pontine tegmentum",
+      "ontologyid": "UBERON:0003023",
+      "representation_of": "UBERON:0003023",
+      "glb_file_of_single_organs": "Allen_F_Brain&lf;"
+    },
+    "vertices": 266,
+    "triangles": 528,
+    "positionSHA256": "951a341b6827123a2c06cd2096e536f29593415c7c064d17c9fd4f275bc0e48f",
+    "normalSHA256": "9d483ab6360eec6356ce5a0ccf764a42bb5446ebb3e4796c4b4bf4a5a4348e2d",
+    "indexSHA256": "fe8c8e565d7a046ddba7bf17852cd1e3b96aa32dab6d117b6f335f022f97b570",
+    "sourceAttributes": {
+      "POSITION": 757,
+      "NORMAL": 758
+    },
+    "sourceIndices": 756,
+    "bounds": [
+      [
+        -0.007444518618285656,
+        0.7357972264289856,
+        -0.07811248302459717
+      ],
+      [
+        0.004787939600646496,
+        0.7646663784980774,
+        -0.06455754488706589
+      ]
+    ],
+    "id": "br-female-255",
+    "side": "r",
+    "sourceSide": "r",
+    "role": "pontine_tegmentum-r",
+    "group": "brainstem",
+    "sourceSHA256": "c5711a1a8bc62ca930b8bcf076def15315c11f5ad9bc7901e51f698406d38dbc",
+    "identityUncertain": false,
+    "sourceIndexBoundaryEdges": 0,
+    "sourceIndexNonManifoldEdges": 1,
+    "maximumEdgeIncidence": 4,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "female",
+    "sourceFile": "3d-vh-f-allen-brain.glb",
+    "sourceNode": 274,
+    "sourceName": "Allen_hypothalamus_L",
+    "sourceParent": 138,
+    "sourceMesh": 271,
+    "sourceLabel": "hypothalamus",
+    "sourceConcept": "UBERON:0001898",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFAllenBrain",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "hypothalamus",
+      "ontologyid": "UBERON:0001898",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001898",
+      "glb_file_of_single_organs": "Allen_F_Brain&lf;"
+    },
+    "vertices": 67,
+    "triangles": 150,
+    "positionSHA256": "5109fd5c03aabb7ffa1af79c406f43c557ef6401b2c7a130421efe5da64b7a4c",
+    "normalSHA256": "3ebac6fc6c3f79ea75720fbb4f000e922cda95494538c30ed85b18ee4cd4ba89",
+    "indexSHA256": "2e0b5ee617c31355856dc65cd1d5f06008744c5a449752bbdcd3c260117c05ef",
+    "sourceAttributes": {
+      "POSITION": 814,
+      "NORMAL": 815
+    },
+    "sourceIndices": 813,
+    "bounds": [
+      [
+        -0.011325040832161903,
+        0.7707767486572266,
+        -0.060180697590112686
+      ],
+      [
+        -0.005398671608418226,
+        0.7803673148155212,
+        -0.05460479110479355
+      ]
+    ],
+    "id": "br-female-274",
+    "side": "l",
+    "sourceSide": "l",
+    "role": "hypothalamus-l",
+    "group": "deep",
+    "sourceSHA256": "c5711a1a8bc62ca930b8bcf076def15315c11f5ad9bc7901e51f698406d38dbc",
+    "identityUncertain": false,
+    "sourceIndexBoundaryEdges": 0,
+    "sourceIndexNonManifoldEdges": 18,
+    "maximumEdgeIncidence": 4,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "female",
+    "sourceFile": "3d-vh-f-allen-brain.glb",
+    "sourceNode": 275,
+    "sourceName": "Allen_hypothalamus_R",
+    "sourceParent": 138,
+    "sourceMesh": 272,
+    "sourceLabel": "hypothalamus",
+    "sourceConcept": "UBERON:0001898",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFAllenBrain",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "hypothalamus",
+      "ontologyid": "UBERON:0001898",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001898",
+      "glb_file_of_single_organs": "Allen_F_Brain&lf;"
+    },
+    "vertices": 67,
+    "triangles": 150,
+    "positionSHA256": "bdf6e799995f2474a69b3e1dd6ace31ab5939b8ddd2d44900a07979e36fec22f",
+    "normalSHA256": "741ff06e32b4c8813e41c8c7df695d0ac4d292fab6e9e4cf703b2b2c1dbb3cf3",
+    "indexSHA256": "caa291cc522f7eed335a50cb23acfae13a8ff9c5275ef5cb48a8d4b5056431fd",
+    "sourceAttributes": {
+      "POSITION": 817,
+      "NORMAL": 818
+    },
+    "sourceIndices": 816,
+    "bounds": [
+      [
+        -0.005868922919034958,
+        0.7706812024116516,
+        -0.060332801192998886
+      ],
+      [
+        0.0002773991145659238,
+        0.7802484035491943,
+        -0.05475623533129692
+      ]
+    ],
+    "id": "br-female-275",
+    "side": "r",
+    "sourceSide": "r",
+    "role": "hypothalamus-r",
+    "group": "deep",
+    "sourceSHA256": "c5711a1a8bc62ca930b8bcf076def15315c11f5ad9bc7901e51f698406d38dbc",
+    "identityUncertain": false,
+    "sourceIndexBoundaryEdges": 0,
+    "sourceIndexNonManifoldEdges": 18,
+    "maximumEdgeIncidence": 4,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "male",
+    "sourceFile": "3d-vh-m-allen-brain.glb",
+    "sourceNode": 10,
+    "sourceName": "Allen_putamen_L",
+    "sourceParent": 1,
+    "sourceMesh": 8,
+    "sourceLabel": "left putamen",
+    "sourceConcept": "UBERON:0008884",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMAllenBrain",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "left putamen",
+      "ontologyid": "UBERON:0008884",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0008884",
+      "glb_file_of_single_organs": "Allen_M_Brain&lf;"
+    },
+    "vertices": 1051,
+    "triangles": 2098,
+    "positionSHA256": "10876b6e76618f7b180cc528aff74e98cdb7c7cc7afaabbc0f0ad1c42dbf3b83",
+    "normalSHA256": "f90595033e61064164cf4c9c9a4957422a64f6062ae769e1b8bfdc1cbb2c826b",
+    "indexSHA256": "0799fb16ff8985f1b85f8dddbccf9553a8c87695a43f5bbe6e16f388085b5177",
+    "sourceAttributes": {
+      "POSITION": 25,
+      "NORMAL": 26
+    },
+    "sourceIndices": 24,
+    "bounds": [
+      [
+        -0.031405601650476456,
+        0.8230446577072144,
+        -0.005766153335571289
+      ],
+      [
+        -0.011197242885828018,
+        0.8475378155708313,
+        0.035475652664899826
+      ]
+    ],
+    "id": "br-male-10",
+    "side": "l",
+    "sourceSide": "l",
+    "role": "putamen-l",
+    "group": "deep",
+    "sourceSHA256": "2b9ad5b53e40e9f0936da74f7be38d2eed15604e26358c3870a0ea13499b9a35",
+    "identityUncertain": false,
+    "sourceIndexBoundaryEdges": 0,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "male",
+    "sourceFile": "3d-vh-m-allen-brain.glb",
+    "sourceNode": 51,
+    "sourceName": "Allen_corpus_callosum_L",
+    "sourceParent": 1,
+    "sourceMesh": 49,
+    "sourceLabel": "corpus callosum",
+    "sourceConcept": "UBERON:0002336",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMAllenBrain",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "corpus callosum",
+      "ontologyid": "UBERON:0002336",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002336",
+      "glb_file_of_single_organs": "Allen_M_Brain&lf;"
+    },
+    "vertices": 3019,
+    "triangles": 6034,
+    "positionSHA256": "19e7c0d9b64add611798ad22244f9fa1371d3ccde5b31d3600b3f749a66af7ca",
+    "normalSHA256": "82665b5579ae9e737fac41d70e757afa736e1f26ff236ea146621127a155df9a",
+    "indexSHA256": "d71789be1a1e34c8c723c665da66255ce85b978d63cdea23c4f1dbe0751918ad",
+    "sourceAttributes": {
+      "POSITION": 148,
+      "NORMAL": 149
+    },
+    "sourceIndices": 147,
+    "bounds": [
+      [
+        -0.015061835758388042,
+        0.825875997543335,
+        -0.03152048960328102
+      ],
+      [
+        0.0031328771729022264,
+        0.861670732498169,
+        0.04599783942103386
+      ]
+    ],
+    "id": "br-male-51",
+    "side": "l",
+    "sourceSide": "l",
+    "role": "corpus_callosum-l",
+    "group": "commissural",
+    "sourceSHA256": "2b9ad5b53e40e9f0936da74f7be38d2eed15604e26358c3870a0ea13499b9a35",
+    "identityUncertain": false,
+    "sourceIndexBoundaryEdges": 0,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "male",
+    "sourceFile": "3d-vh-m-allen-brain.glb",
+    "sourceNode": 64,
+    "sourceName": "Allen_precentral_gyrus_L",
+    "sourceParent": 1,
+    "sourceMesh": 62,
+    "sourceLabel": "precentral gyrus",
+    "sourceConcept": "UBERON:0002703",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMAllenBrain",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "precentral gyrus",
+      "ontologyid": "UBERON:0002703",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002703",
+      "glb_file_of_single_organs": "Allen_M_Brain&lf;"
+    },
+    "vertices": 5543,
+    "triangles": 11082,
+    "positionSHA256": "de2fdcc29e34966744310b0b0de0957d2d345ae10e1efaf1871273e5712482bc",
+    "normalSHA256": "0d8774dadd3c9b3abeec70732f8509fa7e452a94d2bb53b075494a5205a58e39",
+    "indexSHA256": "7afb2a8d901e89bc48216b67ec900a6df1014a2dea9047e41a5bfd70219ad749",
+    "sourceAttributes": {
+      "POSITION": 187,
+      "NORMAL": 188
+    },
+    "sourceIndices": 186,
+    "bounds": [
+      [
+        -0.060769423842430115,
+        0.8327765464782715,
+        -0.03928590565919876
+      ],
+      [
+        -0.004460639785975218,
+        0.9003797769546509,
+        0.025943288579583168
+      ]
+    ],
+    "id": "br-male-64",
+    "side": "l",
+    "sourceSide": "l",
+    "role": "precentral_gyrus-l",
+    "group": "cortical",
+    "sourceSHA256": "2b9ad5b53e40e9f0936da74f7be38d2eed15604e26358c3870a0ea13499b9a35",
+    "identityUncertain": false,
+    "sourceIndexBoundaryEdges": 0,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "male",
+    "sourceFile": "3d-vh-m-allen-brain.glb",
+    "sourceNode": 65,
+    "sourceName": "Allen_superior_frontal_gyrus_L",
+    "sourceParent": 1,
+    "sourceMesh": 63,
+    "sourceLabel": "superior frontal gyrus",
+    "sourceConcept": "UBERON:0002661",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMAllenBrain",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "superior frontal gyrus",
+      "ontologyid": "UBERON:0002661",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002661",
+      "glb_file_of_single_organs": "Allen_M_Brain&lf;"
+    },
+    "vertices": 10150,
+    "triangles": 20300,
+    "positionSHA256": "6b74617886919fb3c70acdb6bcaa1ae5783af30d10b8774a4a5b802ac1febe5c",
+    "normalSHA256": "4c9e99b396cede05a649abbf8898f6e9f1d036450508ad5974bec29c2dbac840",
+    "indexSHA256": "e1d473ddb472fe21517af3fb507c276159ccad0194744f192554e3107978afbd",
+    "sourceAttributes": {
+      "POSITION": 190,
+      "NORMAL": 191
+    },
+    "sourceIndices": 189,
+    "bounds": [
+      [
+        -0.028944415971636772,
+        0.8483347296714783,
+        -0.022238940000534058
+      ],
+      [
+        0.003642139257863164,
+        0.9026150107383728,
+        0.07769709080457687
+      ]
+    ],
+    "id": "br-male-65",
+    "side": "l",
+    "sourceSide": "l",
+    "role": "superior_frontal_gyrus-l",
+    "group": "cortical",
+    "sourceSHA256": "2b9ad5b53e40e9f0936da74f7be38d2eed15604e26358c3870a0ea13499b9a35",
+    "identityUncertain": false,
+    "sourceIndexBoundaryEdges": 0,
+    "sourceIndexNonManifoldEdges": 6,
+    "maximumEdgeIncidence": 4,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "male",
+    "sourceFile": "3d-vh-m-allen-brain.glb",
+    "sourceNode": 76,
+    "sourceName": "Allen_postcentral_gyrus_L",
+    "sourceParent": 1,
+    "sourceMesh": 74,
+    "sourceLabel": "postcentral gyrus",
+    "sourceConcept": "UBERON:0002581",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMAllenBrain",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "postcentral gyrus",
+      "ontologyid": "UBERON:0002581",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002581",
+      "glb_file_of_single_organs": "Allen_M_Brain&lf;"
+    },
+    "vertices": 4544,
+    "triangles": 9084,
+    "positionSHA256": "72f9d56973177a7c5faabfd0fb559e9202105f3db41b31a60151fb313429be35",
+    "normalSHA256": "a3677f60b7b1128343c8902aa71ec64cb5860ca2736fd55a41c995c003f818e2",
+    "indexSHA256": "961b617671d600575277f06f0ca4e4e0c0b4b15cbe33941bafff418a2e989e8e",
+    "sourceAttributes": {
+      "POSITION": 223,
+      "NORMAL": 224
+    },
+    "sourceIndices": 222,
+    "bounds": [
+      [
+        -0.06471763551235199,
+        0.8384798765182495,
+        -0.05099109560251236
+      ],
+      [
+        -0.0050187683664262295,
+        0.89756178855896,
+        0.014657754451036453
+      ]
+    ],
+    "id": "br-male-76",
+    "side": "l",
+    "sourceSide": "l",
+    "role": "postcentral_gyrus-l",
+    "group": "cortical",
+    "sourceSHA256": "2b9ad5b53e40e9f0936da74f7be38d2eed15604e26358c3870a0ea13499b9a35",
+    "identityUncertain": false,
+    "sourceIndexBoundaryEdges": 0,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "male",
+    "sourceFile": "3d-vh-m-allen-brain.glb",
+    "sourceNode": 82,
+    "sourceName": "Allen_superior_temporal_gyrus_L",
+    "sourceParent": 1,
+    "sourceMesh": 80,
+    "sourceLabel": "superior temporal gyrus",
+    "sourceConcept": "UBERON:0002769",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMAllenBrain",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "superior temporal gyrus",
+      "ontologyid": "UBERON:0002769",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002769",
+      "glb_file_of_single_organs": "Allen_M_Brain&lf;"
+    },
+    "vertices": 2100,
+    "triangles": 4198,
+    "positionSHA256": "60420a47ca2ce5a02b4e365d371cf7632fe036055a37709934d338c57a425ee1",
+    "normalSHA256": "ccea4f03fca2b8698fc3a474567997264dcd6cb35565eb20ff4db732c266a0c9",
+    "indexSHA256": "1a72afec888335153adcce04f5ae74002542b95d4708d48fbc44d7c266daa61b",
+    "sourceAttributes": {
+      "POSITION": 241,
+      "NORMAL": 242
+    },
+    "sourceIndices": 240,
+    "bounds": [
+      [
+        -0.0675043836236,
+        0.8033065795898438,
+        -0.036257561296224594
+      ],
+      [
+        -0.034195516258478165,
+        0.8434314727783203,
+        0.03898994252085686
+      ]
+    ],
+    "id": "br-male-82",
+    "side": "l",
+    "sourceSide": "l",
+    "role": "superior_temporal_gyrus-l",
+    "group": "cortical",
+    "sourceSHA256": "2b9ad5b53e40e9f0936da74f7be38d2eed15604e26358c3870a0ea13499b9a35",
+    "identityUncertain": false,
+    "sourceIndexBoundaryEdges": 0,
+    "sourceIndexNonManifoldEdges": 4,
+    "maximumEdgeIncidence": 4,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "male",
+    "sourceFile": "3d-vh-m-allen-brain.glb",
+    "sourceNode": 91,
+    "sourceName": "Allen_cuneus_L",
+    "sourceParent": 1,
+    "sourceMesh": 89,
+    "sourceLabel": "cuneus cortex",
+    "sourceConcept": "UBERON:0006092",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMAllenBrain",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "cuneus cortex",
+      "ontologyid": "UBERON:0006092",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006092",
+      "glb_file_of_single_organs": "Allen_M_Brain&lf;"
+    },
+    "vertices": 3013,
+    "triangles": 6032,
+    "positionSHA256": "57f690c957a76afa02df5ffce3bc2c8ca7472101ad6b9a86e4709df819902101",
+    "normalSHA256": "7da3128a79ffeafaffdf246a2d76c4ec01d4a807d744b9c0054ab2979314c5cd",
+    "indexSHA256": "57afb9108117b93a7eb9891f0d1cf3a88e24c4d2db814cb3d759e7d22ca917b2",
+    "sourceAttributes": {
+      "POSITION": 268,
+      "NORMAL": 269
+    },
+    "sourceIndices": 267,
+    "bounds": [
+      [
+        -0.026521414518356323,
+        0.8031134009361267,
+        -0.08099982142448425
+      ],
+      [
+        -0.001577892224304378,
+        0.8490464091300964,
+        -0.041763678193092346
+      ]
+    ],
+    "id": "br-male-91",
+    "side": "l",
+    "sourceSide": "l",
+    "role": "cuneus-l",
+    "group": "cortical",
+    "sourceSHA256": "2b9ad5b53e40e9f0936da74f7be38d2eed15604e26358c3870a0ea13499b9a35",
+    "identityUncertain": false,
+    "sourceIndexBoundaryEdges": 0,
+    "sourceIndexNonManifoldEdges": 1,
+    "maximumEdgeIncidence": 4,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "male",
+    "sourceFile": "3d-vh-m-allen-brain.glb",
+    "sourceNode": 111,
+    "sourceName": "Allen_superior_colliculus_L",
+    "sourceParent": 1,
+    "sourceMesh": 109,
+    "sourceLabel": "superior colliculus",
+    "sourceConcept": "UBERON:0001945",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMAllenBrain",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "superior colliculus",
+      "ontologyid": "UBERON:0001945",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001945",
+      "glb_file_of_single_organs": "Allen_M_Brain&lf;"
+    },
+    "vertices": 38,
+    "triangles": 72,
+    "positionSHA256": "08e89e7caf65bcb7f06c2c18db59ac08d5a444e6aa11c4318a0b5ee897a09363",
+    "normalSHA256": "4d4b7815259a70362e780c458edf150f7a3eca4281a3b6ad3aeecc756b360cd1",
+    "indexSHA256": "f7eea41c7445dbb88c9dca8ada67e979590bcc997b611ebb743fe5afe3102ef4",
+    "sourceAttributes": {
+      "POSITION": 328,
+      "NORMAL": 329
+    },
+    "sourceIndices": 327,
+    "bounds": [
+      [
+        -0.010050811804831028,
+        0.8161877393722534,
+        -0.01707345061004162
+      ],
+      [
+        0.0002787208359222859,
+        0.8238767981529236,
+        -0.00863727554678917
+      ]
+    ],
+    "id": "br-male-111",
+    "side": "l",
+    "sourceSide": "l",
+    "role": "superior_colliculus-l",
+    "group": "brainstem",
+    "sourceSHA256": "2b9ad5b53e40e9f0936da74f7be38d2eed15604e26358c3870a0ea13499b9a35",
+    "identityUncertain": false,
+    "sourceIndexBoundaryEdges": 0,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "male",
+    "sourceFile": "3d-vh-m-allen-brain.glb",
+    "sourceNode": 118,
+    "sourceName": "Allen_pontine_tegmentum_L",
+    "sourceParent": 1,
+    "sourceMesh": 116,
+    "sourceLabel": "pontine tegmentum",
+    "sourceConcept": "UBERON:0003023",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMAllenBrain",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "pontine tegmentum",
+      "ontologyid": "UBERON:0003023",
+      "representation_of": "UBERON:0003023",
+      "glb_file_of_single_organs": "Allen_M_Brain&lf;"
+    },
+    "vertices": 266,
+    "triangles": 528,
+    "positionSHA256": "ec5f8531a796d3c2acf52a7895384095c7deb89417f8a87408f606c1ec1c9b1c",
+    "normalSHA256": "931a99027c01cbce763c45d6b8d439a7437e757dd6b0a6d2ee6ecebfae925724",
+    "indexSHA256": "64d37b7573a4048a0aae66499445ab09e27c99d91f677fcf25f2c80efdf51fc4",
+    "sourceAttributes": {
+      "POSITION": 349,
+      "NORMAL": 350
+    },
+    "sourceIndices": 348,
+    "bounds": [
+      [
+        -0.012555751949548721,
+        0.7816922664642334,
+        -0.01431144680827856
+      ],
+      [
+        0.00030193329439498484,
+        0.8106472492218018,
+        -0.001061515766195953
+      ]
+    ],
+    "id": "br-male-118",
+    "side": "l",
+    "sourceSide": "l",
+    "role": "pontine_tegmentum-l",
+    "group": "brainstem",
+    "sourceSHA256": "2b9ad5b53e40e9f0936da74f7be38d2eed15604e26358c3870a0ea13499b9a35",
+    "identityUncertain": false,
+    "sourceIndexBoundaryEdges": 0,
+    "sourceIndexNonManifoldEdges": 1,
+    "maximumEdgeIncidence": 4,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "male",
+    "sourceFile": "3d-vh-m-allen-brain.glb",
+    "sourceNode": 146,
+    "sourceName": "Allen_putamen_R",
+    "sourceParent": 137,
+    "sourceMesh": 143,
+    "sourceLabel": "right putamen",
+    "sourceConcept": "UBERON:0008885",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMAllenBrain",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "right putamen",
+      "ontologyid": "UBERON:0008885",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0008885",
+      "glb_file_of_single_organs": "Allen_M_Brain&lf;"
+    },
+    "vertices": 1051,
+    "triangles": 2098,
+    "positionSHA256": "3b0913e5ef3f532648479e35a5b0f89ebb37f2485d9d779bec9a4f48289e4c81",
+    "normalSHA256": "b8bdca476b9c624f3227d99bf899b4d4090d597701280bba7e918511de8775e2",
+    "indexSHA256": "21c42aa9c4683d97360789107b32f4087fcd25bfc233b7262b3198448dad2c40",
+    "sourceAttributes": {
+      "POSITION": 430,
+      "NORMAL": 431
+    },
+    "sourceIndices": 429,
+    "bounds": [
+      [
+        0.014668979682028294,
+        0.8214076161384583,
+        -0.007919149473309517
+      ],
+      [
+        0.032703038305044174,
+        0.8462452292442322,
+        0.0339449979364872
+      ]
+    ],
+    "id": "br-male-146",
+    "side": "r",
+    "sourceSide": "r",
+    "role": "putamen-r",
+    "group": "deep",
+    "sourceSHA256": "2b9ad5b53e40e9f0936da74f7be38d2eed15604e26358c3870a0ea13499b9a35",
+    "identityUncertain": false,
+    "sourceIndexBoundaryEdges": 0,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "male",
+    "sourceFile": "3d-vh-m-allen-brain.glb",
+    "sourceNode": 185,
+    "sourceName": "Allen_corpus_callosum_R",
+    "sourceParent": 137,
+    "sourceMesh": 182,
+    "sourceLabel": "corpus callosum",
+    "sourceConcept": "UBERON:0002336",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMAllenBrain",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "corpus callosum",
+      "ontologyid": "UBERON:0002336",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002336",
+      "glb_file_of_single_organs": "Allen_M_Brain&lf;"
+    },
+    "vertices": 3019,
+    "triangles": 6034,
+    "positionSHA256": "36a5b295e23da61127dbc28d0a582ebfcec073890754f21a3acfc51456b711d5",
+    "normalSHA256": "b0cbe3363d692061ddce32d85662dda7e39b77c7b463c550d70def9e172fe608",
+    "indexSHA256": "df9574581799b1432bdd6be3326c5f6fe8f2f0a25ebc4c7c778f34e3e4f685c0",
+    "sourceAttributes": {
+      "POSITION": 547,
+      "NORMAL": 548
+    },
+    "sourceIndices": 546,
+    "bounds": [
+      [
+        -0.0005200195009820163,
+        0.8253623843193054,
+        -0.03233315423130989
+      ],
+      [
+        0.01768377237021923,
+        0.8611335754394531,
+        0.045226506888866425
+      ]
+    ],
+    "id": "br-male-185",
+    "side": "r",
+    "sourceSide": "r",
+    "role": "corpus_callosum-r",
+    "group": "commissural",
+    "sourceSHA256": "2b9ad5b53e40e9f0936da74f7be38d2eed15604e26358c3870a0ea13499b9a35",
+    "identityUncertain": false,
+    "sourceIndexBoundaryEdges": 0,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "male",
+    "sourceFile": "3d-vh-m-allen-brain.glb",
+    "sourceNode": 198,
+    "sourceName": "Allen_precentral_gyrus_R",
+    "sourceParent": 137,
+    "sourceMesh": 195,
+    "sourceLabel": "precentral gyrus",
+    "sourceConcept": "UBERON:0002703",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMAllenBrain",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "precentral gyrus",
+      "ontologyid": "UBERON:0002703",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002703",
+      "glb_file_of_single_organs": "Allen_M_Brain&lf;"
+    },
+    "vertices": 5543,
+    "triangles": 11082,
+    "positionSHA256": "3d90caf68dd612481913c15a87a7db7f15e2166d76e3bb9bd2f714c14b741700",
+    "normalSHA256": "f19e0c6623fa62220afad6d5e59bad0897c5513ffbb036fce5bb53353bf734a7",
+    "indexSHA256": "6ba721807fe46fbe19c5e461e22149aa147eb20e142fa571f4ad5f3058979d87",
+    "sourceAttributes": {
+      "POSITION": 586,
+      "NORMAL": 587
+    },
+    "sourceIndices": 585,
+    "bounds": [
+      [
+        0.0070856474339962006,
+        0.8303127884864807,
+        -0.03984733670949936
+      ],
+      [
+        0.06421943753957748,
+        0.8998158574104309,
+        0.022191638126969337
+      ]
+    ],
+    "id": "br-male-198",
+    "side": "r",
+    "sourceSide": "r",
+    "role": "precentral_gyrus-r",
+    "group": "cortical",
+    "sourceSHA256": "2b9ad5b53e40e9f0936da74f7be38d2eed15604e26358c3870a0ea13499b9a35",
+    "identityUncertain": false,
+    "sourceIndexBoundaryEdges": 0,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "male",
+    "sourceFile": "3d-vh-m-allen-brain.glb",
+    "sourceNode": 199,
+    "sourceName": "Allen_superior_frontal_gyrus_R",
+    "sourceParent": 137,
+    "sourceMesh": 196,
+    "sourceLabel": "superior frontal gyrus",
+    "sourceConcept": "UBERON:0002661",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMAllenBrain",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "superior frontal gyrus",
+      "ontologyid": "UBERON:0002661",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002661",
+      "glb_file_of_single_organs": "Allen_M_Brain&lf;"
+    },
+    "vertices": 10150,
+    "triangles": 20300,
+    "positionSHA256": "323a4407e3d016ef87e0dba8d08678f45183149917f38cf0c9c3b393ac606629",
+    "normalSHA256": "932a6d322da7bd8f5bf7617b0c5ec1de97aa710e2515dc26d97c9e273df6ef48",
+    "indexSHA256": "5b8ecad8d690578cdbc127a1e6c0e85680d02b80c484e672e4f520e48ca9dbc5",
+    "sourceAttributes": {
+      "POSITION": 589,
+      "NORMAL": 590
+    },
+    "sourceIndices": 588,
+    "bounds": [
+      [
+        0.002595252823084593,
+        0.847186803817749,
+        -0.0228031724691391
+      ],
+      [
+        0.036593247205019,
+        0.9021519422531128,
+        0.07662197202444077
+      ]
+    ],
+    "id": "br-male-199",
+    "side": "r",
+    "sourceSide": "r",
+    "role": "superior_frontal_gyrus-r",
+    "group": "cortical",
+    "sourceSHA256": "2b9ad5b53e40e9f0936da74f7be38d2eed15604e26358c3870a0ea13499b9a35",
+    "identityUncertain": false,
+    "sourceIndexBoundaryEdges": 0,
+    "sourceIndexNonManifoldEdges": 6,
+    "maximumEdgeIncidence": 4,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "male",
+    "sourceFile": "3d-vh-m-allen-brain.glb",
+    "sourceNode": 210,
+    "sourceName": "Allen_postcentral_gyrus_R",
+    "sourceParent": 137,
+    "sourceMesh": 207,
+    "sourceLabel": "postcentral gyrus",
+    "sourceConcept": "UBERON:0002581",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMAllenBrain",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "postcentral gyrus",
+      "ontologyid": "UBERON:0002581",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002581",
+      "glb_file_of_single_organs": "Allen_M_Brain&lf;"
+    },
+    "vertices": 4544,
+    "triangles": 9084,
+    "positionSHA256": "da19ed6413822168e93d9234255e955b6f97fddc4cfc8c372ec72967c67ebefa",
+    "normalSHA256": "f9ecd058b3547be8607a7bb8fc51dca00a0f3001bce388bcfefeb9f52954ee42",
+    "indexSHA256": "9f5cc549bd291c8033630f07a2787cb8fb1fc885dd47a78fd311f084a4dd65c0",
+    "sourceAttributes": {
+      "POSITION": 622,
+      "NORMAL": 623
+    },
+    "sourceIndices": 621,
+    "bounds": [
+      [
+        0.0066718291491270065,
+        0.8354577422142029,
+        -0.05254735052585602
+      ],
+      [
+        0.0669141337275505,
+        0.8969738483428955,
+        0.010125979781150818
+      ]
+    ],
+    "id": "br-male-210",
+    "side": "r",
+    "sourceSide": "r",
+    "role": "postcentral_gyrus-r",
+    "group": "cortical",
+    "sourceSHA256": "2b9ad5b53e40e9f0936da74f7be38d2eed15604e26358c3870a0ea13499b9a35",
+    "identityUncertain": false,
+    "sourceIndexBoundaryEdges": 0,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "male",
+    "sourceFile": "3d-vh-m-allen-brain.glb",
+    "sourceNode": 216,
+    "sourceName": "Allen_superior_temporal_gyrus_R",
+    "sourceParent": 137,
+    "sourceMesh": 213,
+    "sourceLabel": "superior temporal gyrus",
+    "sourceConcept": "UBERON:0002769",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMAllenBrain",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "superior temporal gyrus",
+      "ontologyid": "UBERON:0002769",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002769",
+      "glb_file_of_single_organs": "Allen_M_Brain&lf;"
+    },
+    "vertices": 2100,
+    "triangles": 4198,
+    "positionSHA256": "49c32b5f84f0c119a59c7f12d6caf1d2354c889dfe7fe4632181f153158cfaf9",
+    "normalSHA256": "dd7a9ceefac924f9c1e14a2f1a5dd40a7a4d1ec0f6761fa864c73471e60a4646",
+    "indexSHA256": "0cce54014418842ee47b8306741da193a2f14d4343b9b994e1d7bdbd87b743ce",
+    "sourceAttributes": {
+      "POSITION": 640,
+      "NORMAL": 641
+    },
+    "sourceIndices": 639,
+    "bounds": [
+      [
+        0.037291526794433594,
+        0.8013954758644104,
+        -0.041197679936885834
+      ],
+      [
+        0.0680290013551712,
+        0.8402391076087952,
+        0.03616133704781532
+      ]
+    ],
+    "id": "br-male-216",
+    "side": "r",
+    "sourceSide": "r",
+    "role": "superior_temporal_gyrus-r",
+    "group": "cortical",
+    "sourceSHA256": "2b9ad5b53e40e9f0936da74f7be38d2eed15604e26358c3870a0ea13499b9a35",
+    "identityUncertain": false,
+    "sourceIndexBoundaryEdges": 0,
+    "sourceIndexNonManifoldEdges": 4,
+    "maximumEdgeIncidence": 4,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "male",
+    "sourceFile": "3d-vh-m-allen-brain.glb",
+    "sourceNode": 225,
+    "sourceName": "Allen_cuneus_R",
+    "sourceParent": 137,
+    "sourceMesh": 222,
+    "sourceLabel": "cuneus cortex",
+    "sourceConcept": "UBERON:0006092",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMAllenBrain",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "cuneus cortex",
+      "ontologyid": "UBERON:0006092",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006092",
+      "glb_file_of_single_organs": "Allen_M_Brain&lf;"
+    },
+    "vertices": 3013,
+    "triangles": 6032,
+    "positionSHA256": "a6866d0a14afc0cb164cb71630a8b33f7b9a56d1274dd8defcc253df79e6c334",
+    "normalSHA256": "87e38b057cfd3a80bf55ae406ba574870c71a379c435acdcba84e20fccef6a7a",
+    "indexSHA256": "33d202698b1666f0fdfe7c08300d25c2c594b68a6387034c8043281e2d044aa2",
+    "sourceAttributes": {
+      "POSITION": 667,
+      "NORMAL": 668
+    },
+    "sourceIndices": 666,
+    "bounds": [
+      [
+        -0.0022325515747070312,
+        0.8028333783149719,
+        -0.08143731951713562
+      ],
+      [
+        0.024191875010728836,
+        0.8484986424446106,
+        -0.04358953237533569
+      ]
+    ],
+    "id": "br-male-225",
+    "side": "r",
+    "sourceSide": "r",
+    "role": "cuneus-r",
+    "group": "cortical",
+    "sourceSHA256": "2b9ad5b53e40e9f0936da74f7be38d2eed15604e26358c3870a0ea13499b9a35",
+    "identityUncertain": false,
+    "sourceIndexBoundaryEdges": 0,
+    "sourceIndexNonManifoldEdges": 1,
+    "maximumEdgeIncidence": 4,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "male",
+    "sourceFile": "3d-vh-m-allen-brain.glb",
+    "sourceNode": 246,
+    "sourceName": "Allen_superior_colliculus_R",
+    "sourceParent": 137,
+    "sourceMesh": 243,
+    "sourceLabel": "superior colliculus",
+    "sourceConcept": "UBERON:0001945",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMAllenBrain",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "superior colliculus",
+      "ontologyid": "UBERON:0001945",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001945",
+      "glb_file_of_single_organs": "Allen_M_Brain&lf;"
+    },
+    "vertices": 38,
+    "triangles": 72,
+    "positionSHA256": "afec2535d6c6f3655bc3398e652182d6748a9dba1d178d197e2366bfe2c403f3",
+    "normalSHA256": "7d25b850fa667ad615e3bf5abcc47a7e24f8c7858d96d63768b83f16d4826bce",
+    "indexSHA256": "236b3d780a1cbfa47aaf80f4c40b8c65fac4c2006c4e631fb12c5b88ccfea130",
+    "sourceAttributes": {
+      "POSITION": 730,
+      "NORMAL": 731
+    },
+    "sourceIndices": 729,
+    "bounds": [
+      [
+        -0.00039564131293445826,
+        0.8160442113876343,
+        -0.017405128106474876
+      ],
+      [
+        0.010231360793113708,
+        0.8237002491950989,
+        -0.009389981627464294
+      ]
+    ],
+    "id": "br-male-246",
+    "side": "r",
+    "sourceSide": "r",
+    "role": "superior_colliculus-r",
+    "group": "brainstem",
+    "sourceSHA256": "2b9ad5b53e40e9f0936da74f7be38d2eed15604e26358c3870a0ea13499b9a35",
+    "identityUncertain": false,
+    "sourceIndexBoundaryEdges": 0,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "male",
+    "sourceFile": "3d-vh-m-allen-brain.glb",
+    "sourceNode": 254,
+    "sourceName": "Allen_pontine_tegmentum_R",
+    "sourceParent": 137,
+    "sourceMesh": 251,
+    "sourceLabel": "pontine tegmentum",
+    "sourceConcept": "UBERON:0003023",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMAllenBrain",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "pontine tegmentum",
+      "ontologyid": "UBERON:0003023",
+      "representation_of": "UBERON:0003023",
+      "glb_file_of_single_organs": "Allen_M_Brain&lf;"
+    },
+    "vertices": 266,
+    "triangles": 528,
+    "positionSHA256": "e224bc9aa56b1176a126723a00ace1b04951f0193fd0840b51c29576a5b7746a",
+    "normalSHA256": "d1f4cfb64b7eb9a4c928aeffeacce66e6cfbc9bfb9417a97c53a6dc597e9bc22",
+    "indexSHA256": "fe8c8e565d7a046ddba7bf17852cd1e3b96aa32dab6d117b6f335f022f97b570",
+    "sourceAttributes": {
+      "POSITION": 754,
+      "NORMAL": 755
+    },
+    "sourceIndices": 753,
+    "bounds": [
+      [
+        -0.0010427855886518955,
+        0.7812939882278442,
+        -0.014695005491375923
+      ],
+      [
+        0.01118967030197382,
+        0.8101631999015808,
+        -0.0011400699149817228
+      ]
+    ],
+    "id": "br-male-254",
+    "side": "r",
+    "sourceSide": "r",
+    "role": "pontine_tegmentum-r",
+    "group": "brainstem",
+    "sourceSHA256": "2b9ad5b53e40e9f0936da74f7be38d2eed15604e26358c3870a0ea13499b9a35",
+    "identityUncertain": false,
+    "sourceIndexBoundaryEdges": 0,
+    "sourceIndexNonManifoldEdges": 1,
+    "maximumEdgeIncidence": 4,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "male",
+    "sourceFile": "3d-vh-m-allen-brain.glb",
+    "sourceNode": 273,
+    "sourceName": "Allen_hypothalamus_L",
+    "sourceParent": 137,
+    "sourceMesh": 270,
+    "sourceLabel": "hypothalamus",
+    "sourceConcept": "UBERON:0001898",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMAllenBrain",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "hypothalamus",
+      "ontologyid": "UBERON:0001898",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001898",
+      "glb_file_of_single_organs": "Allen_M_Brain&lf;"
+    },
+    "vertices": 67,
+    "triangles": 150,
+    "positionSHA256": "873cb83d4600a4ea8da3c008ba2899f614a05294500c7474e947f369675db2e5",
+    "normalSHA256": "ac6cd2b68e506c94e4288713a5fe9b2357205657ccd8866af712d848271fbbf0",
+    "indexSHA256": "2e0b5ee617c31355856dc65cd1d5f06008744c5a449752bbdcd3c260117c05ef",
+    "sourceAttributes": {
+      "POSITION": 811,
+      "NORMAL": 812
+    },
+    "sourceIndices": 810,
+    "bounds": [
+      [
+        -0.004923305474221706,
+        0.81627357006073,
+        0.0032367801759392023
+      ],
+      [
+        0.0010030745761469007,
+        0.8258641362190247,
+        0.008812684565782547
+      ]
+    ],
+    "id": "br-male-273",
+    "side": "l",
+    "sourceSide": "l",
+    "role": "hypothalamus-l",
+    "group": "deep",
+    "sourceSHA256": "2b9ad5b53e40e9f0936da74f7be38d2eed15604e26358c3870a0ea13499b9a35",
+    "identityUncertain": false,
+    "sourceIndexBoundaryEdges": 0,
+    "sourceIndexNonManifoldEdges": 18,
+    "maximumEdgeIncidence": 4,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  },
+  {
+    "reference": "male",
+    "sourceFile": "3d-vh-m-allen-brain.glb",
+    "sourceNode": 274,
+    "sourceName": "Allen_hypothalamus_R",
+    "sourceParent": 137,
+    "sourceMesh": 271,
+    "sourceLabel": "hypothalamus",
+    "sourceConcept": "UBERON:0001898",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMAllenBrain",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "hypothalamus",
+      "ontologyid": "UBERON:0001898",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001898",
+      "glb_file_of_single_organs": "Allen_M_Brain&lf;"
+    },
+    "vertices": 67,
+    "triangles": 150,
+    "positionSHA256": "b21228b4c73dcfb15d5c877a6980d4023f4295db6b48b5ad2db59373a83355eb",
+    "normalSHA256": "0ebefe85a5cf88e490ef3260eb28978a78c634919c56eb95326008be875bb90f",
+    "indexSHA256": "caa291cc522f7eed335a50cb23acfae13a8ff9c5275ef5cb48a8d4b5056431fd",
+    "sourceAttributes": {
+      "POSITION": 814,
+      "NORMAL": 815
+    },
+    "sourceIndices": 813,
+    "bounds": [
+      [
+        0.0005328178522177041,
+        0.8161779642105103,
+        0.0030846786685287952
+      ],
+      [
+        0.00667913444340229,
+        0.8257452249526978,
+        0.00866124127060175
+      ]
+    ],
+    "id": "br-male-274",
+    "side": "r",
+    "sourceSide": "r",
+    "role": "hypothalamus-r",
+    "group": "deep",
+    "sourceSHA256": "2b9ad5b53e40e9f0936da74f7be38d2eed15604e26358c3870a0ea13499b9a35",
+    "identityUncertain": false,
+    "sourceIndexBoundaryEdges": 0,
+    "sourceIndexNonManifoldEdges": 18,
+    "maximumEdgeIncidence": 4,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0
+  }
+]

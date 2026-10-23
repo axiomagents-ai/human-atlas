@@ -1,0 +1,183 @@
+{
+  "_embedded" : {
+    "terms" : [ {
+      "iri" : "http://purl.obolibrary.org/obo/UBERON_0002661",
+      "lang" : "en",
+      "description" : [ "Component of the frontal lobe, lateral aspect. The rostral boundary is the first appearance of the superior frontal sulcus whereas the caudal boundary is the midpoint of the paracentral sulcus on the 'inflated' surface. The medial and lateral boundaries are the medial aspect of the frontal lobe and the superior frontal sulcus respectively (Christine Fennema-Notestine)." ],
+      "synonyms" : [ "gyrus F1", "gyrus frontalis primus", "gyrus frontalis superior", "marginal gyrus", "superior frontal convolution" ],
+      "annotation" : {
+        "database_cross_reference" : [ "BAMS:SFG", "BIRNLEX:1303", "BTO:0004836", "DHBA:12115", "EFO:0001991", "FMA:61857", "HBA:4021", "NCIT:C33674", "SCTID:279166005", "Wikipedia:Superior_frontal_gyrus", "UMLS:C0152296", "neuronames:83" ],
+        "depiction" : [ "http://upload.wikimedia.org/wikipedia/commons/5/50/Superior_frontal_gyrus.png", "https://cdn.humanatlas.io/digital-objects/ref-organ/brain-female/v1.4/assets/3d-allen-f-brain.glb", "https://cdn.humanatlas.io/digital-objects/ref-organ/brain-male/v1.4/assets/3d-allen-m-brain.glb" ],
+        "id" : [ "UBERON:0002661" ]
+      },
+      "label" : "superior frontal gyrus",
+      "ontology_name" : "uberon",
+      "ontology_prefix" : "UBERON",
+      "ontology_iri" : "http://purl.obolibrary.org/obo/uberon.owl",
+      "is_obsolete" : false,
+      "term_replaced_by" : null,
+      "is_defining_ontology" : true,
+      "has_children" : false,
+      "is_root" : false,
+      "short_form" : "UBERON_0002661",
+      "obo_id" : "UBERON:0002661",
+      "in_subset" : [ "efo_slim", "human_reference_atlas", "human_subset", "mouse_subset", "uberon_slim" ],
+      "obo_definition_citation" : [ {
+        "definition" : "Component of the frontal lobe, lateral aspect. The rostral boundary is the first appearance of the superior frontal sulcus whereas the caudal boundary is the midpoint of the paracentral sulcus on the 'inflated' surface. The medial and lateral boundaries are the medial aspect of the frontal lobe and the superior frontal sulcus respectively (Christine Fennema-Notestine).",
+        "oboXrefs" : [ {
+          "database" : "BIRNLEX",
+          "id" : "1303",
+          "description" : null,
+          "url" : "http://uri.neuinfo.org/nif/nifstd/birnlex_1303"
+        } ]
+      } ],
+      "obo_xref" : [ {
+        "database" : "BAMS",
+        "id" : "SFG",
+        "description" : null,
+        "url" : null
+      }, {
+        "database" : "BIRNLEX",
+        "id" : "1303",
+        "description" : null,
+        "url" : "http://uri.neuinfo.org/nif/nifstd/birnlex_1303"
+      }, {
+        "database" : "BTO",
+        "id" : "0004836",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/BTO_0004836"
+      }, {
+        "database" : "DHBA",
+        "id" : "12115",
+        "description" : null,
+        "url" : "https://purl.brain-bican.org/ontology/dhbao/DHBA_12115"
+      }, {
+        "database" : "EFO",
+        "id" : "0001991",
+        "description" : null,
+        "url" : "http://www.ebi.ac.uk/efo/EFO_0001991"
+      }, {
+        "database" : "FMA",
+        "id" : "61857",
+        "description" : null,
+        "url" : "http://purl.org/sig/ont/fma/61857"
+      }, {
+        "database" : "HBA",
+        "id" : "4021",
+        "description" : null,
+        "url" : "https://purl.brain-bican.org/ontology/hbao/HBA_4021"
+      }, {
+        "database" : "NCIT",
+        "id" : "C33674",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/NCIT_C33674"
+      }, {
+        "database" : "SCTID",
+        "id" : "279166005",
+        "description" : null,
+        "url" : "http://purl.bioontology.org/ontology/SNOMEDCT/279166005"
+      }, {
+        "database" : "Wikipedia",
+        "id" : "Superior_frontal_gyrus",
+        "description" : null,
+        "url" : "http://en.wikipedia.org/wiki/Superior_frontal_gyrus"
+      }, {
+        "database" : "UMLS",
+        "id" : "C0152296",
+        "description" : "ncithesaurus:Superior_Frontal_Convolution",
+        "url" : "https://uts.nlm.nih.gov/uts/umls/concept/C0152296"
+      }, {
+        "database" : "neuronames",
+        "id" : "83",
+        "description" : "BIRNLEX:1303",
+        "url" : "http://braininfo.rprc.washington.edu/centraldirectory.aspx?ID=83"
+      } ],
+      "obo_synonym" : [ {
+        "name" : "marginal gyrus",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "61857",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/61857"
+        } ]
+      }, {
+        "name" : "superior frontal convolution",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "61857",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/61857"
+        } ]
+      }, {
+        "name" : "gyrus F1",
+        "scope" : "hasRelatedSynonym",
+        "type" : "latin term",
+        "xrefs" : [ {
+          "database" : "NeuroNames",
+          "id" : "83",
+          "description" : null,
+          "url" : "http://braininfo.rprc.washington.edu/centraldirectory.aspx?ID=83"
+        } ]
+      }, {
+        "name" : "gyrus frontalis primus",
+        "scope" : "hasRelatedSynonym",
+        "type" : "latin term",
+        "xrefs" : [ {
+          "database" : "NeuroNames",
+          "id" : "83",
+          "description" : null,
+          "url" : "http://braininfo.rprc.washington.edu/centraldirectory.aspx?ID=83"
+        } ]
+      }, {
+        "name" : "gyrus frontalis superior",
+        "scope" : "hasRelatedSynonym",
+        "type" : "latin term",
+        "xrefs" : [ {
+          "database" : "Wikipedia",
+          "id" : "Superior_frontal_gyrus",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Superior_frontal_gyrus"
+        } ]
+      } ],
+      "is_preferred_root" : false,
+      "_links" : {
+        "self" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002661?lang=en"
+        },
+        "parents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002661/parents"
+        },
+        "ancestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002661/ancestors"
+        },
+        "hierarchicalParents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002661/hierarchicalParents"
+        },
+        "hierarchicalAncestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002661/hierarchicalAncestors"
+        },
+        "jstree" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002661/jstree"
+        },
+        "graph" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002661/graph"
+        }
+      }
+    } ]
+  },
+  "_links" : {
+    "self" : {
+      "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0002661"
+    }
+  },
+  "page" : {
+    "size" : 1,
+    "totalElements" : 1,
+    "totalPages" : 1,
+    "number" : 0
+  }
+}

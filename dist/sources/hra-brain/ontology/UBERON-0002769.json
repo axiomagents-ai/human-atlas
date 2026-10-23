@@ -1,0 +1,181 @@
+{
+  "_embedded" : {
+    "terms" : [ {
+      "iri" : "http://purl.obolibrary.org/obo/UBERON_0002769",
+      "lang" : "en",
+      "description" : [ "Component of the temporal lobe, lateral aspect. The rostral boundary is the rostral extent of the ssuperior temporal sulcus. The caudal boundary is the cauday portion of the superior temporal gyrus (posterior to becoming continuous with the supramarginal gyrus). The medial boundary is the lateral fissure (and when present the supramarginal gyrus), and the lateral boundary is the superior temporal suclus (Christine Fennema-Notestine)." ],
+      "synonyms" : [ "gyrus temporalis superior", "gyrus temporalis superior" ],
+      "annotation" : {
+        "database_cross_reference" : [ "BAMS:STG", "BIRNLEX:1648", "BM:Tel-STG", "DHBA:12140", "EFO:0001944", "FMA:61905", "HBA:4133", "NCIT:C33698", "SCTID:362345008", "Wikipedia:Superior_temporal_gyrus", "ncithesaurus:Superior_Temporal_Gyrus", "BTO:0006177", "UMLS:C0152309", "neuronames:136" ],
+        "depiction" : [ "http://upload.wikimedia.org/wikipedia/commons/1/1d/Superior_temporal_gyrus.png", "https://cdn.humanatlas.io/digital-objects/ref-organ/brain-female/v1.4/assets/3d-allen-f-brain.glb", "https://cdn.humanatlas.io/digital-objects/ref-organ/brain-male/v1.4/assets/3d-allen-m-brain.glb" ],
+        "id" : [ "UBERON:0002769" ]
+      },
+      "label" : "superior temporal gyrus",
+      "ontology_name" : "uberon",
+      "ontology_prefix" : "UBERON",
+      "ontology_iri" : "http://purl.obolibrary.org/obo/uberon.owl",
+      "is_obsolete" : false,
+      "term_replaced_by" : null,
+      "is_defining_ontology" : true,
+      "has_children" : true,
+      "is_root" : false,
+      "short_form" : "UBERON_0002769",
+      "obo_id" : "UBERON:0002769",
+      "in_subset" : [ "efo_slim", "human_reference_atlas", "human_subset", "mouse_subset", "pheno_slim", "uberon_slim" ],
+      "obo_definition_citation" : [ {
+        "definition" : "Component of the temporal lobe, lateral aspect. The rostral boundary is the rostral extent of the ssuperior temporal sulcus. The caudal boundary is the cauday portion of the superior temporal gyrus (posterior to becoming continuous with the supramarginal gyrus). The medial boundary is the lateral fissure (and when present the supramarginal gyrus), and the lateral boundary is the superior temporal suclus (Christine Fennema-Notestine).",
+        "oboXrefs" : [ {
+          "database" : "BIRNLEX",
+          "id" : "1648",
+          "description" : null,
+          "url" : "http://uri.neuinfo.org/nif/nifstd/birnlex_1648"
+        } ]
+      } ],
+      "obo_xref" : [ {
+        "database" : "BAMS",
+        "id" : "STG",
+        "description" : null,
+        "url" : null
+      }, {
+        "database" : "BIRNLEX",
+        "id" : "1648",
+        "description" : null,
+        "url" : "http://uri.neuinfo.org/nif/nifstd/birnlex_1648"
+      }, {
+        "database" : "BM",
+        "id" : "Tel-STG",
+        "description" : null,
+        "url" : null
+      }, {
+        "database" : "DHBA",
+        "id" : "12140",
+        "description" : null,
+        "url" : "https://purl.brain-bican.org/ontology/dhbao/DHBA_12140"
+      }, {
+        "database" : "EFO",
+        "id" : "0001944",
+        "description" : null,
+        "url" : "http://www.ebi.ac.uk/efo/EFO_0001944"
+      }, {
+        "database" : "FMA",
+        "id" : "61905",
+        "description" : null,
+        "url" : "http://purl.org/sig/ont/fma/61905"
+      }, {
+        "database" : "HBA",
+        "id" : "4133",
+        "description" : null,
+        "url" : "https://purl.brain-bican.org/ontology/hbao/HBA_4133"
+      }, {
+        "database" : "NCIT",
+        "id" : "C33698",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/NCIT_C33698"
+      }, {
+        "database" : "SCTID",
+        "id" : "362345008",
+        "description" : null,
+        "url" : "http://purl.bioontology.org/ontology/SNOMEDCT/362345008"
+      }, {
+        "database" : "Wikipedia",
+        "id" : "Superior_temporal_gyrus",
+        "description" : null,
+        "url" : "http://en.wikipedia.org/wiki/Superior_temporal_gyrus"
+      }, {
+        "database" : "ncithesaurus",
+        "id" : "Superior_Temporal_Gyrus",
+        "description" : null,
+        "url" : null
+      }, {
+        "database" : "BTO",
+        "id" : "0006177",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/BTO_0006177"
+      }, {
+        "database" : "UMLS",
+        "id" : "C0152309",
+        "description" : "BIRNLEX:1648",
+        "url" : "https://uts.nlm.nih.gov/uts/umls/concept/C0152309"
+      }, {
+        "database" : "neuronames",
+        "id" : "136",
+        "description" : "BIRNLEX:1648",
+        "url" : "http://braininfo.rprc.washington.edu/centraldirectory.aspx?ID=136"
+      } ],
+      "obo_synonym" : [ {
+        "name" : "gyrus temporalis superior",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "BIRNLEX",
+          "id" : "1648",
+          "description" : null,
+          "url" : "http://uri.neuinfo.org/nif/nifstd/birnlex_1648"
+        } ]
+      }, {
+        "name" : "gyrus temporalis superior",
+        "scope" : "hasRelatedSynonym",
+        "type" : "latin term",
+        "xrefs" : [ {
+          "database" : "Wikipedia",
+          "id" : "Superior_temporal_gyrus",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Superior_temporal_gyrus"
+        } ]
+      } ],
+      "is_preferred_root" : false,
+      "_links" : {
+        "self" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002769?lang=en"
+        },
+        "parents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002769/parents"
+        },
+        "ancestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002769/ancestors"
+        },
+        "hierarchicalParents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002769/hierarchicalParents"
+        },
+        "hierarchicalAncestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002769/hierarchicalAncestors"
+        },
+        "jstree" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002769/jstree"
+        },
+        "children" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002769/children"
+        },
+        "descendants" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002769/descendants"
+        },
+        "hierarchicalChildren" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002769/hierarchicalChildren"
+        },
+        "hierarchicalDescendants" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002769/hierarchicalDescendants"
+        },
+        "graph" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002769/graph"
+        },
+        "part_of" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002769/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FBFO_0000050"
+        },
+        "contributes_to_morphology_of" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002769/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002433"
+        }
+      }
+    } ]
+  },
+  "_links" : {
+    "self" : {
+      "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0002769"
+    }
+  },
+  "page" : {
+    "size" : 1,
+    "totalElements" : 1,
+    "totalPages" : 1,
+    "number" : 0
+  }
+}

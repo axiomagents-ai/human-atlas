@@ -1,0 +1,215 @@
+{
+  "_embedded" : {
+    "terms" : [ {
+      "iri" : "http://purl.obolibrary.org/obo/UBERON_0002336",
+      "lang" : "en",
+      "description" : [ "White matter structure containing massive numbers of commissural fibers connecting cortical areas in the two cerebral hemispheres. It is subdivided into a genu, a rostrum, a body, and a splenium. (MM)." ],
+      "synonyms" : [ ],
+      "annotation" : {
+        "database_cross_reference" : [ "BAMS:CC", "BAMS:cc", "BIRNLEX:1087", "BM:Tel-CC", "BTO:0000615", "CALOHA:TS-0180", "DHBA:10561", "EFO:0001390", "EMAPA:35253", "EV:0100305", "FMA:86464", "GAID:683", "HBA:9222", "MA:0000188", "MAT:0000286", "MBA:776", "MESH:D003337", "MIAA:0000286", "NCIT:C12446", "SCTID:362354006", "VHOG:0001608", "Wikipedia:Corpus_callosum", "neuronames:191", "UMLS:C0010090" ],
+        "depiction" : [ "http://upload.wikimedia.org/wikipedia/commons/a/aa/Gray733.png", "https://cdn.humanatlas.io/digital-objects/ref-organ/brain-female/v1.4/assets/3d-allen-f-brain.glb", "https://cdn.humanatlas.io/digital-objects/ref-organ/brain-male/v1.4/assets/3d-allen-m-brain.glb" ],
+        "external_definition" : [ "The largest commissure of the brain connecting the cerebral hemispheres. [TFD][VHOG]" ],
+        "homology_notes" : [ "In addition to the anterior commissure, placental mammals have a phylogenetically new forebrain commissure, the corpus callosum, which primarily interconnects the neocortex of the cerebral hemispheres.[well established][VHOG]" ],
+        "id" : [ "UBERON:0002336" ],
+        "never in taxon" : [ "http://purl.obolibrary.org/obo/NCBITaxon_9255" ],
+        "taxon_notes" : [ "The corpus callosum is found only in placental mammals. other groups do have other brain structures that allow for communication between the two hemispheres, such as the anterior commissure, which serves as the primary mode of interhemispheric communication in marsupials." ]
+      },
+      "label" : "corpus callosum",
+      "ontology_name" : "uberon",
+      "ontology_prefix" : "UBERON",
+      "ontology_iri" : "http://purl.obolibrary.org/obo/uberon.owl",
+      "is_obsolete" : false,
+      "term_replaced_by" : null,
+      "is_defining_ontology" : true,
+      "has_children" : true,
+      "is_root" : false,
+      "short_form" : "UBERON_0002336",
+      "obo_id" : "UBERON:0002336",
+      "in_subset" : [ "efo_slim", "human_reference_atlas", "human_subset", "mouse_subset", "pheno_slim", "uberon_slim" ],
+      "obo_definition_citation" : [ {
+        "definition" : "White matter structure containing massive numbers of commissural fibers connecting cortical areas in the two cerebral hemispheres. It is subdivided into a genu, a rostrum, a body, and a splenium. (MM).",
+        "oboXrefs" : [ {
+          "database" : "BIRNLEX",
+          "id" : "1087",
+          "description" : null,
+          "url" : "http://uri.neuinfo.org/nif/nifstd/birnlex_1087"
+        } ]
+      } ],
+      "obo_xref" : [ {
+        "database" : "BAMS",
+        "id" : "CC",
+        "description" : null,
+        "url" : null
+      }, {
+        "database" : "BAMS",
+        "id" : "cc",
+        "description" : null,
+        "url" : null
+      }, {
+        "database" : "BIRNLEX",
+        "id" : "1087",
+        "description" : null,
+        "url" : "http://uri.neuinfo.org/nif/nifstd/birnlex_1087"
+      }, {
+        "database" : "BM",
+        "id" : "Tel-CC",
+        "description" : null,
+        "url" : null
+      }, {
+        "database" : "BTO",
+        "id" : "0000615",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/BTO_0000615"
+      }, {
+        "database" : "CALOHA",
+        "id" : "TS-0180",
+        "description" : null,
+        "url" : "https://www.nextprot.org/term/TS-0180"
+      }, {
+        "database" : "DHBA",
+        "id" : "10561",
+        "description" : null,
+        "url" : "https://purl.brain-bican.org/ontology/dhbao/DHBA_10561"
+      }, {
+        "database" : "EFO",
+        "id" : "0001390",
+        "description" : null,
+        "url" : "http://www.ebi.ac.uk/efo/EFO_0001390"
+      }, {
+        "database" : "EMAPA",
+        "id" : "35253",
+        "description" : null,
+        "url" : "http://www.informatics.jax.org/vocab/gxd/anatomy/EMAPA:35253"
+      }, {
+        "database" : "EV",
+        "id" : "0100305",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/EV_0100305"
+      }, {
+        "database" : "FMA",
+        "id" : "86464",
+        "description" : null,
+        "url" : "http://purl.org/sig/ont/fma/86464"
+      }, {
+        "database" : "GAID",
+        "id" : "683",
+        "description" : null,
+        "url" : null
+      }, {
+        "database" : "HBA",
+        "id" : "9222",
+        "description" : null,
+        "url" : "https://purl.brain-bican.org/ontology/hbao/HBA_9222"
+      }, {
+        "database" : "MA",
+        "id" : "0000188",
+        "description" : null,
+        "url" : "http://www.informatics.jax.org/searches/AMA.cgi?id=MA:0000188"
+      }, {
+        "database" : "MAT",
+        "id" : "0000286",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/MAT_0000286"
+      }, {
+        "database" : "MBA",
+        "id" : "776",
+        "description" : null,
+        "url" : "https://purl.brain-bican.org/ontology/mbao/MBA_776"
+      }, {
+        "database" : "MESH",
+        "id" : "D003337",
+        "description" : null,
+        "url" : "http://id.nlm.nih.gov/mesh/D003337"
+      }, {
+        "database" : "MIAA",
+        "id" : "0000286",
+        "description" : null,
+        "url" : null
+      }, {
+        "database" : "NCIT",
+        "id" : "C12446",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/NCIT_C12446"
+      }, {
+        "database" : "SCTID",
+        "id" : "362354006",
+        "description" : null,
+        "url" : "http://purl.bioontology.org/ontology/SNOMEDCT/362354006"
+      }, {
+        "database" : "VHOG",
+        "id" : "0001608",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/VHOG_0001608"
+      }, {
+        "database" : "Wikipedia",
+        "id" : "Corpus_callosum",
+        "description" : null,
+        "url" : "http://en.wikipedia.org/wiki/Corpus_callosum"
+      }, {
+        "database" : "neuronames",
+        "id" : "191",
+        "description" : null,
+        "url" : "http://braininfo.rprc.washington.edu/centraldirectory.aspx?ID=191"
+      }, {
+        "database" : "UMLS",
+        "id" : "C0010090",
+        "description" : "ncithesaurus:Corpus_Callosum",
+        "url" : "https://uts.nlm.nih.gov/uts/umls/concept/C0010090"
+      } ],
+      "obo_synonym" : null,
+      "is_preferred_root" : false,
+      "_links" : {
+        "self" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002336?lang=en"
+        },
+        "parents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002336/parents"
+        },
+        "ancestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002336/ancestors"
+        },
+        "hierarchicalParents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002336/hierarchicalParents"
+        },
+        "hierarchicalAncestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002336/hierarchicalAncestors"
+        },
+        "jstree" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002336/jstree"
+        },
+        "children" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002336/children"
+        },
+        "descendants" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002336/descendants"
+        },
+        "hierarchicalChildren" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002336/hierarchicalChildren"
+        },
+        "hierarchicalDescendants" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002336/hierarchicalDescendants"
+        },
+        "graph" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002336/graph"
+        },
+        "in_taxon" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002336/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002162"
+        },
+        "contributes_to_morphology_of" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002336/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002433"
+        }
+      }
+    } ]
+  },
+  "_links" : {
+    "self" : {
+      "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0002336"
+    }
+  },
+  "page" : {
+    "size" : 1,
+    "totalElements" : 1,
+    "totalPages" : 1,
+    "number" : 0
+  }
+}

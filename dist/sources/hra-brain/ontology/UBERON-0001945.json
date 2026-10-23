@@ -1,0 +1,323 @@
+{
+  "_embedded" : {
+    "terms" : [ {
+      "iri" : "http://purl.obolibrary.org/obo/UBERON_0001945",
+      "lang" : "en",
+      "description" : [ "). In hagfish, lamprey, and shark it is a relatively small structure, but in teleost fish it is greatly expanded, in some cases becoming the largest structure in the brain. (See the adjoining drawing of a codfish brain.) In amphibians, reptiles, and especially birds it is also a very significant component, but in mammals it is dwarfed by the massive expansion of the cerebral cortex.", "Part of the midbrain tecturm consisting of paired bodies that sit caudal to the thalamus and surround the pineal gland in the mesencephalon of vertebrate brains. It comprises the rostral aspect of the midbrain, posterior to the periaqueductal gray and adjacent superior the inferior colliculus. The inferior and superior colliculi are known collectively as the corpora quadrigemina (Latin, quadruplet bodies). It consists of several identified cellular layers and also comprises the brachium of the superior colliculus and commissure of supeior colliculus from Wikipedia.org and Neuronames (MM)." ],
+      "synonyms" : [ "anterior colliculus", "anterior corpus quadrigeminum", "corpora bigemina", "cranial colliculus", "dorsal midbrain", "optic lobe", "optic tectum", "tectal lobe", "tectum opticum", "tectum", "colliculus bigeminalis oralis", "colliculus cranialis", "colliculus rostralis", "colliculus superior", "corpus quadrigeminum superius", "layers of the superior colliculus", "lobus opticus", "nates", "optic tectum", "strata (grisea et alba) colliculi cranialis", "strata (grisea et alba) colliculi superioris" ],
+      "annotation" : {
+        "database_cross_reference" : [ "AAO:0010609", "BAMS:SC", "BIRNLEX:1040", "BM:MB-Tec-SC", "BTO:0000965", "DHBA:12292", "DMBA:16678", "EFO:0002474", "EMAPA:32869", "EV:0100245", "FMA:62403", "GAID:576", "HBA:9114", "MA:0001068", "MESH:D013477", "TAO:0000445", "Wikipedia:Superior_colliculus", "XAO:0003226", "ZFA:0000445", "UMLS:C0228405", "neuronames:473" ],
+        "depiction" : [ "http://upload.wikimedia.org/wikipedia/commons/d/da/Cn3nucleus.png", "https://cdn.humanatlas.io/digital-objects/ref-organ/brain-female/v1.4/assets/3d-allen-f-brain.glb", "https://cdn.humanatlas.io/digital-objects/ref-organ/brain-male/v1.4/assets/3d-allen-m-brain.glb" ],
+        "external_definition" : [ "The brain structure where the two separate inputs from the two eyes are combined into a single, integrated map.[AAO]", "The roof of the midbrain, morphologically visible by the end of the segmentation period. Kimmel et al, 1995.[TAO]" ],
+        "id" : [ "UBERON:0001945" ],
+        "taxon_notes" : [ "The tectum is a layered structure, with a number of layers that vary by species. The superficial layers are sensory-related, and receive input from the eyes as well as other sensory systems.[1] The optic tectum is one of the fundamental components of the vertebrate brain, existing across the full range of species from hagfish to human.[4] (See the brain article for background.) Some aspects of the structure are very consistent, including a structure composed of a number of layers, with a dense input from the optic nerve to the superficial layers and another strong input conveying somatosensory input to deeper layers. Other aspects are highly variable, such as the total number of layers (from 3 in the African lungfish to 15 in the goldfish[5]), and the number of different types of cells (from 2 in the lungfish to 27 in the house sparrow[5]", "The term SC is used when discussing mammals, and OT for other vertebrates[WP]" ]
+      },
+      "label" : "superior colliculus",
+      "ontology_name" : "uberon",
+      "ontology_prefix" : "UBERON",
+      "ontology_iri" : "http://purl.obolibrary.org/obo/uberon.owl",
+      "is_obsolete" : false,
+      "term_replaced_by" : null,
+      "is_defining_ontology" : true,
+      "has_children" : true,
+      "is_root" : false,
+      "short_form" : "UBERON_0001945",
+      "obo_id" : "UBERON:0001945",
+      "in_subset" : [ "efo_slim", "human_reference_atlas", "human_subset", "mouse_subset", "pheno_slim", "uberon_slim", "vertebrate_core" ],
+      "obo_definition_citation" : [ {
+        "definition" : "Part of the midbrain tecturm consisting of paired bodies that sit caudal to the thalamus and surround the pineal gland in the mesencephalon of vertebrate brains. It comprises the rostral aspect of the midbrain, posterior to the periaqueductal gray and adjacent superior the inferior colliculus. The inferior and superior colliculi are known collectively as the corpora quadrigemina (Latin, quadruplet bodies). It consists of several identified cellular layers and also comprises the brachium of the superior colliculus and commissure of supeior colliculus from Wikipedia.org and Neuronames (MM).",
+        "oboXrefs" : [ {
+          "database" : "BIRNLEX",
+          "id" : "1040",
+          "description" : null,
+          "url" : "http://uri.neuinfo.org/nif/nifstd/birnlex_1040"
+        } ]
+      } ],
+      "obo_xref" : [ {
+        "database" : "AAO",
+        "id" : "0010609",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/AAO_0010609"
+      }, {
+        "database" : "BAMS",
+        "id" : "SC",
+        "description" : null,
+        "url" : null
+      }, {
+        "database" : "BIRNLEX",
+        "id" : "1040",
+        "description" : null,
+        "url" : "http://uri.neuinfo.org/nif/nifstd/birnlex_1040"
+      }, {
+        "database" : "BM",
+        "id" : "MB-Tec-SC",
+        "description" : null,
+        "url" : null
+      }, {
+        "database" : "BTO",
+        "id" : "0000965",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/BTO_0000965"
+      }, {
+        "database" : "DHBA",
+        "id" : "12292",
+        "description" : null,
+        "url" : "https://purl.brain-bican.org/ontology/dhbao/DHBA_12292"
+      }, {
+        "database" : "DMBA",
+        "id" : "16678",
+        "description" : null,
+        "url" : "https://purl.brain-bican.org/ontology/dmbao/DMBA_16678"
+      }, {
+        "database" : "EFO",
+        "id" : "0002474",
+        "description" : null,
+        "url" : "http://www.ebi.ac.uk/efo/EFO_0002474"
+      }, {
+        "database" : "EMAPA",
+        "id" : "32869",
+        "description" : null,
+        "url" : "http://www.informatics.jax.org/vocab/gxd/anatomy/EMAPA:32869"
+      }, {
+        "database" : "EV",
+        "id" : "0100245",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/EV_0100245"
+      }, {
+        "database" : "FMA",
+        "id" : "62403",
+        "description" : null,
+        "url" : "http://purl.org/sig/ont/fma/62403"
+      }, {
+        "database" : "GAID",
+        "id" : "576",
+        "description" : null,
+        "url" : null
+      }, {
+        "database" : "HBA",
+        "id" : "9114",
+        "description" : null,
+        "url" : "https://purl.brain-bican.org/ontology/hbao/HBA_9114"
+      }, {
+        "database" : "MA",
+        "id" : "0001068",
+        "description" : null,
+        "url" : "http://www.informatics.jax.org/searches/AMA.cgi?id=MA:0001068"
+      }, {
+        "database" : "MESH",
+        "id" : "D013477",
+        "description" : null,
+        "url" : "http://id.nlm.nih.gov/mesh/D013477"
+      }, {
+        "database" : "TAO",
+        "id" : "0000445",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/TAO_0000445"
+      }, {
+        "database" : "Wikipedia",
+        "id" : "Superior_colliculus",
+        "description" : null,
+        "url" : "http://en.wikipedia.org/wiki/Superior_colliculus"
+      }, {
+        "database" : "XAO",
+        "id" : "0003226",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/XAO_0003226"
+      }, {
+        "database" : "ZFA",
+        "id" : "0000445",
+        "description" : null,
+        "url" : "https://zfin.org/action/ontology/term/ZFA:0000445"
+      }, {
+        "database" : "UMLS",
+        "id" : "C0228405",
+        "description" : "BIRNLEX:1040",
+        "url" : "https://uts.nlm.nih.gov/uts/umls/concept/C0228405"
+      }, {
+        "database" : "neuronames",
+        "id" : "473",
+        "description" : "BIRNLEX:1040",
+        "url" : "http://braininfo.rprc.washington.edu/centraldirectory.aspx?ID=473"
+      } ],
+      "obo_synonym" : [ {
+        "name" : "optic tectum",
+        "scope" : "hasExactSynonym",
+        "type" : "taxonomic disambiguation",
+        "xrefs" : [ {
+          "database" : "NCBITaxon",
+          "id" : "32443",
+          "description" : null,
+          "url" : "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=32443"
+        }, {
+          "database" : "NCBITaxon",
+          "id" : "7777",
+          "description" : null,
+          "url" : "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=7777"
+        }, {
+          "database" : "Wikipedia",
+          "id" : "Superior_colliculus",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Superior_colliculus"
+        }, {
+          "database" : "ZFA",
+          "id" : "0000445",
+          "description" : null,
+          "url" : "https://zfin.org/action/ontology/term/ZFA:0000445"
+        } ]
+      }, {
+        "name" : "colliculus bigeminalis oralis",
+        "scope" : "hasRelatedSynonym",
+        "type" : "latin term",
+        "xrefs" : [ {
+          "database" : "NeuroNames",
+          "id" : "473",
+          "description" : null,
+          "url" : "http://braininfo.rprc.washington.edu/centraldirectory.aspx?ID=473"
+        } ]
+      }, {
+        "name" : "colliculus cranialis",
+        "scope" : "hasRelatedSynonym",
+        "type" : "latin term",
+        "xrefs" : [ {
+          "database" : "NeuroNames",
+          "id" : "473",
+          "description" : null,
+          "url" : "http://braininfo.rprc.washington.edu/centraldirectory.aspx?ID=473"
+        } ]
+      }, {
+        "name" : "colliculus rostralis",
+        "scope" : "hasRelatedSynonym",
+        "type" : "latin term",
+        "xrefs" : [ {
+          "database" : "NeuroNames",
+          "id" : "473",
+          "description" : null,
+          "url" : "http://braininfo.rprc.washington.edu/centraldirectory.aspx?ID=473"
+        } ]
+      }, {
+        "name" : "colliculus superior",
+        "scope" : "hasRelatedSynonym",
+        "type" : "latin term",
+        "xrefs" : [ {
+          "database" : "NeuroNames",
+          "id" : "473",
+          "description" : null,
+          "url" : "http://braininfo.rprc.washington.edu/centraldirectory.aspx?ID=473"
+        } ]
+      }, {
+        "name" : "corpus quadrigeminum superius",
+        "scope" : "hasRelatedSynonym",
+        "type" : "latin term",
+        "xrefs" : [ {
+          "database" : "NeuroNames",
+          "id" : "473",
+          "description" : null,
+          "url" : "http://braininfo.rprc.washington.edu/centraldirectory.aspx?ID=473"
+        } ]
+      }, {
+        "name" : "layers of the superior colliculus",
+        "scope" : "hasRelatedSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "NeuroNames",
+          "id" : "473",
+          "description" : null,
+          "url" : "http://braininfo.rprc.washington.edu/centraldirectory.aspx?ID=473"
+        } ]
+      }, {
+        "name" : "lobus opticus",
+        "scope" : "hasRelatedSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "BTO",
+          "id" : "0000965",
+          "description" : null,
+          "url" : "http://purl.obolibrary.org/obo/BTO_0000965"
+        } ]
+      }, {
+        "name" : "nates",
+        "scope" : "hasRelatedSynonym",
+        "type" : "latin term",
+        "xrefs" : [ {
+          "database" : "NeuroNames",
+          "id" : "473",
+          "description" : null,
+          "url" : "http://braininfo.rprc.washington.edu/centraldirectory.aspx?ID=473"
+        } ]
+      }, {
+        "name" : "strata (grisea et alba) colliculi cranialis",
+        "scope" : "hasRelatedSynonym",
+        "type" : "latin term",
+        "xrefs" : [ {
+          "database" : "NeuroNames",
+          "id" : "473",
+          "description" : null,
+          "url" : "http://braininfo.rprc.washington.edu/centraldirectory.aspx?ID=473"
+        } ]
+      }, {
+        "name" : "strata (grisea et alba) colliculi superioris",
+        "scope" : "hasRelatedSynonym",
+        "type" : "latin term",
+        "xrefs" : [ {
+          "database" : "NeuroNames",
+          "id" : "473",
+          "description" : null,
+          "url" : "http://braininfo.rprc.washington.edu/centraldirectory.aspx?ID=473"
+        } ]
+      } ],
+      "is_preferred_root" : false,
+      "_links" : {
+        "self" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001945?lang=en"
+        },
+        "parents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001945/parents"
+        },
+        "ancestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001945/ancestors"
+        },
+        "hierarchicalParents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001945/hierarchicalParents"
+        },
+        "hierarchicalAncestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001945/hierarchicalAncestors"
+        },
+        "jstree" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001945/jstree"
+        },
+        "children" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001945/children"
+        },
+        "descendants" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001945/descendants"
+        },
+        "hierarchicalChildren" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001945/hierarchicalChildren"
+        },
+        "hierarchicalDescendants" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001945/hierarchicalDescendants"
+        },
+        "graph" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001945/graph"
+        },
+        "part_of" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001945/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FBFO_0000050"
+        },
+        "in_lateral_side_of" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001945/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FBSPO_0000126"
+        }
+      }
+    } ]
+  },
+  "_links" : {
+    "self" : {
+      "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0001945"
+    }
+  },
+  "page" : {
+    "size" : 1,
+    "totalElements" : 1,
+    "totalPages" : 1,
+    "number" : 0
+  }
+}

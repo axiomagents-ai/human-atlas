@@ -1,0 +1,186 @@
+{
+  "_embedded" : {
+    "terms" : [ {
+      "iri" : "http://purl.obolibrary.org/obo/UBERON_0002703",
+      "lang" : "en",
+      "description" : [ "Component of the frontal lobe. The appearance and disappearance of the central sulcus is the rostral and caudal boundaries of the precentral gyrus respectively. The medial boundary is specific frontal gyri (superior, middle and inferior) whereas the lateral boundary is the medial bank of the central sulcus (Christine Fennema-Notestine)." ],
+      "synonyms" : [ "anterior central gyrus", "gyrus centralis anterior", "gyrus praecentralis", "motor cortex (Noback)", "precentral convolution", "prerolandic gyrus" ],
+      "annotation" : {
+        "database_cross_reference" : [ "BAMS:PrG", "BIRNLEX:1455", "DHBA:12114", "EFO:0001373", "FMA:61894", "HBA:4010", "NCIT:C33393", "Wikipedia:Precentral_gyrus", "UMLS:C0152299", "neuronames:89" ],
+        "depiction" : [ "http://upload.wikimedia.org/wikipedia/commons/e/eb/Ba4.png", "https://cdn.humanatlas.io/digital-objects/ref-organ/brain-female/v1.4/assets/3d-allen-f-brain.glb", "https://cdn.humanatlas.io/digital-objects/ref-organ/brain-male/v1.4/assets/3d-allen-m-brain.glb" ],
+        "id" : [ "UBERON:0002703" ]
+      },
+      "label" : "precentral gyrus",
+      "ontology_name" : "uberon",
+      "ontology_prefix" : "UBERON",
+      "ontology_iri" : "http://purl.obolibrary.org/obo/uberon.owl",
+      "is_obsolete" : false,
+      "term_replaced_by" : null,
+      "is_defining_ontology" : true,
+      "has_children" : false,
+      "is_root" : false,
+      "short_form" : "UBERON_0002703",
+      "obo_id" : "UBERON:0002703",
+      "in_subset" : [ "efo_slim", "human_subset", "mouse_subset", "pheno_slim", "uberon_slim" ],
+      "obo_definition_citation" : [ {
+        "definition" : "Component of the frontal lobe. The appearance and disappearance of the central sulcus is the rostral and caudal boundaries of the precentral gyrus respectively. The medial boundary is specific frontal gyri (superior, middle and inferior) whereas the lateral boundary is the medial bank of the central sulcus (Christine Fennema-Notestine).",
+        "oboXrefs" : [ {
+          "database" : "BIRNLEX",
+          "id" : "1455",
+          "description" : null,
+          "url" : "http://uri.neuinfo.org/nif/nifstd/birnlex_1455"
+        } ]
+      } ],
+      "obo_xref" : [ {
+        "database" : "BAMS",
+        "id" : "PrG",
+        "description" : null,
+        "url" : null
+      }, {
+        "database" : "BIRNLEX",
+        "id" : "1455",
+        "description" : null,
+        "url" : "http://uri.neuinfo.org/nif/nifstd/birnlex_1455"
+      }, {
+        "database" : "DHBA",
+        "id" : "12114",
+        "description" : null,
+        "url" : "https://purl.brain-bican.org/ontology/dhbao/DHBA_12114"
+      }, {
+        "database" : "EFO",
+        "id" : "0001373",
+        "description" : null,
+        "url" : "http://www.ebi.ac.uk/efo/EFO_0001373"
+      }, {
+        "database" : "FMA",
+        "id" : "61894",
+        "description" : null,
+        "url" : "http://purl.org/sig/ont/fma/61894"
+      }, {
+        "database" : "HBA",
+        "id" : "4010",
+        "description" : null,
+        "url" : "https://purl.brain-bican.org/ontology/hbao/HBA_4010"
+      }, {
+        "database" : "NCIT",
+        "id" : "C33393",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/NCIT_C33393"
+      }, {
+        "database" : "Wikipedia",
+        "id" : "Precentral_gyrus",
+        "description" : null,
+        "url" : "http://en.wikipedia.org/wiki/Precentral_gyrus"
+      }, {
+        "database" : "UMLS",
+        "id" : "C0152299",
+        "description" : "ncithesaurus:Precentral_Gyrus",
+        "url" : "https://uts.nlm.nih.gov/uts/umls/concept/C0152299"
+      }, {
+        "database" : "neuronames",
+        "id" : "89",
+        "description" : "BIRNLEX:1455",
+        "url" : "http://braininfo.rprc.washington.edu/centraldirectory.aspx?ID=89"
+      } ],
+      "obo_synonym" : [ {
+        "name" : "precentral convolution",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "61894",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/61894"
+        } ]
+      }, {
+        "name" : "prerolandic gyrus",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "61894",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/61894"
+        } ]
+      }, {
+        "name" : "anterior central gyrus",
+        "scope" : "hasRelatedSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "NeuroNames",
+          "id" : "89",
+          "description" : null,
+          "url" : "http://braininfo.rprc.washington.edu/centraldirectory.aspx?ID=89"
+        } ]
+      }, {
+        "name" : "gyrus centralis anterior",
+        "scope" : "hasRelatedSynonym",
+        "type" : "latin term",
+        "xrefs" : [ {
+          "database" : "NeuroNames",
+          "id" : "89",
+          "description" : null,
+          "url" : "http://braininfo.rprc.washington.edu/centraldirectory.aspx?ID=89"
+        } ]
+      }, {
+        "name" : "gyrus praecentralis",
+        "scope" : "hasRelatedSynonym",
+        "type" : "latin term",
+        "xrefs" : [ {
+          "database" : "NeuroNames",
+          "id" : "89",
+          "description" : null,
+          "url" : "http://braininfo.rprc.washington.edu/centraldirectory.aspx?ID=89"
+        } ]
+      }, {
+        "name" : "motor cortex (Noback)",
+        "scope" : "hasRelatedSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "NeuroNames",
+          "id" : "89",
+          "description" : null,
+          "url" : "http://braininfo.rprc.washington.edu/centraldirectory.aspx?ID=89"
+        } ]
+      } ],
+      "is_preferred_root" : false,
+      "_links" : {
+        "self" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002703?lang=en"
+        },
+        "parents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002703/parents"
+        },
+        "ancestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002703/ancestors"
+        },
+        "hierarchicalParents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002703/hierarchicalParents"
+        },
+        "hierarchicalAncestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002703/hierarchicalAncestors"
+        },
+        "jstree" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002703/jstree"
+        },
+        "graph" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002703/graph"
+        },
+        "part_of" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002703/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FBFO_0000050"
+        }
+      }
+    } ]
+  },
+  "_links" : {
+    "self" : {
+      "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0002703"
+    }
+  },
+  "page" : {
+    "size" : 1,
+    "totalElements" : 1,
+    "totalPages" : 1,
+    "number" : 0
+  }
+}

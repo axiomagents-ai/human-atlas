@@ -1,3 +1,4 @@
+import {brainParts} from '../dist/brain-content.js';
 import {pituitaryParts} from '../dist/pituitary-content.js';
 import {adrenalParts} from '../dist/adrenal-content.js';
 import fs from 'node:fs';import {layers,rodParts} from '../dist/pathway-data.js';import {boneParts} from '../dist/bone-tissue-data.js';import {heartRoute} from '../dist/heart-content.js';import {alveolarParts} from '../dist/lungs-content.js';import {hepaticParts} from '../dist/liver-content.js';import {pancreaticParts} from '../dist/pancreas-content.js';
@@ -34,6 +35,7 @@ add('thymus','Thymus, T cells & selection','thymus.html',[...read('thymus'),...t
 add('thyroid','Thyroid concepts · source geometry gap','thyroid.html',thyroidParts,r=>'thyroid.html#stage=micro&part='+r.id);
 add('adrenal','Adrenal glands & endocrine routes','adrenal.html',[...read('adrenal'),...adrenalParts],r=>r.representation==='original schematic'?'adrenal.html#stage=micro&part='+r.id:'adrenal.html#stage=anatomy&reference=male&structure='+r.id);
 add('pituitary','Pituitary & hypothalamic routes','pituitary.html',[...read('pituitary'),...pituitaryParts],r=>r.representation==='original schematic'?'pituitary.html#stage=micro&part='+r.id:'pituitary.html#stage=anatomy&reference=male&structure='+r.id);
+add('brain','Selected brain regions & neural tissue','brain.html',[...read('brain'),...brainParts],r=>r.representation==='original schematic'?'brain.html#stage=micro&part='+r.id:'brain.html#stage=anatomy&reference='+r.reference+'&structure='+r.id);
 for(const entry of read('molecular-catalogue'))add(entry.id,entry.title,'molecular.html#entry='+entry.id,entry.focuses,r=>'molecular.html#entry='+entry.id+'&section=structure&focus='+r.id);
 add('learning','Guided routes & practice','learn.html',read('learning').questions,r=>'learn.html#mode=practice&question='+r.id);
-fs.writeFileSync('dist/data/review-targets.json',JSON.stringify({version:'0.27.0',modules},null,2)+'\n');console.log(JSON.stringify({modules:modules.length,targets:modules.reduce((n,m)=>n+m.targets.length,0)}));
+fs.writeFileSync('dist/data/review-targets.json',JSON.stringify({version:'0.28.0',modules},null,2)+'\n');console.log(JSON.stringify({modules:modules.length,targets:modules.reduce((n,m)=>n+m.targets.length,0)}));

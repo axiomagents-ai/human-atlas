@@ -1,0 +1,26 @@
+{
+  "upstreamCommit": "b036a91aaf7234f462b1249d4a5f4fb0e982f412",
+  "models": [
+    {
+      "reference": "female",
+      "canonicalFile": "3d-vh-f-allen-brain.glb",
+      "canonicalPath": "v2.0/models/3d-vh-f-allen-brain.glb",
+      "historicalPath": "v1.3/models/Allen_F_Brain.glb",
+      "bytes": 11977884,
+      "sha256": "c5711a1a8bc62ca930b8bcf076def15315c11f5ad9bc7901e51f698406d38dbc",
+      "byteIdentical": true,
+      "gitBlobSHA1": "46be1ef8f30b42b1bda45efc909d09badc2c1013"
+    },
+    {
+      "reference": "male",
+      "canonicalFile": "3d-vh-m-allen-brain.glb",
+      "canonicalPath": "v2.0/models/3d-vh-m-allen-brain.glb",
+      "historicalPath": "v1.3/models/Allen_M_Brain.glb",
+      "bytes": 11977312,
+      "sha256": "2b9ad5b53e40e9f0936da74f7be38d2eed15604e26358c3870a0ea13499b9a35",
+      "byteIdentical": true,
+      "gitBlobSHA1": "b87f9f5cae36ef916d526a0dc300c466980a84ff"
+    }
+  ],
+  "note": "Exact canonical v2.0 bytes equal historical v1.3-container files. v2.0 metadata explicitly identifies Brain modelv1.3 under CC BY4.0; historical container metadata identifies modelv1.2 under older Allen terms. Do not conflate container and model versions."
+}

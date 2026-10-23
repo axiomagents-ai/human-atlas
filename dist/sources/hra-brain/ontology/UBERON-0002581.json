@@ -1,0 +1,221 @@
+{
+  "_embedded" : {
+    "terms" : [ {
+      "iri" : "http://purl.obolibrary.org/obo/UBERON_0002581",
+      "lang" : "en",
+      "description" : [ "Component of the parietal lobe. The appearance and disappearance of the central sulcus were the rostral and caudal boundaries of the postcentral gyrus respectively. The medial and lateral boundaries were the lateral bank of the precentral gyrus and the lateral fissure and/or the medial bank of the superior parietal gyrus respectively (Christine Fennema-Notestine)." ],
+      "synonyms" : [ "gyrus centralis posterior", "gyrus postcentralis", "post central gyrus", "postcentral convolution", "posterior central gyrus", "postrolandic gyrus", "somatosensory cortex" ],
+      "annotation" : {
+        "database_cross_reference" : [ "BAMS:PoG", "BIRNLEX:1070", "BTO:0004354", "DHBA:12132", "EFO:0001383", "FMA:61896", "HBA:4085", "NCIT:C33346", "SCTID:279167001", "Wikipedia:Postcentral_gyrus", "UMLS:C0152302", "neuronames:105" ],
+        "depiction" : [ "https://cdn.humanatlas.io/digital-objects/ref-organ/brain-female/v1.4/assets/3d-allen-f-brain.glb", "https://cdn.humanatlas.io/digital-objects/ref-organ/brain-male/v1.4/assets/3d-allen-m-brain.glb", "https://upload.wikimedia.org/wikipedia/commons/6/66/Postcentral_gyrus.png" ],
+        "id" : [ "UBERON:0002581" ]
+      },
+      "label" : "postcentral gyrus",
+      "ontology_name" : "uberon",
+      "ontology_prefix" : "UBERON",
+      "ontology_iri" : "http://purl.obolibrary.org/obo/uberon.owl",
+      "is_obsolete" : false,
+      "term_replaced_by" : null,
+      "is_defining_ontology" : true,
+      "has_children" : true,
+      "is_root" : false,
+      "short_form" : "UBERON_0002581",
+      "obo_id" : "UBERON:0002581",
+      "in_subset" : [ "efo_slim", "human_reference_atlas", "human_subset", "mouse_subset", "pheno_slim", "uberon_slim" ],
+      "obo_definition_citation" : [ {
+        "definition" : "Component of the parietal lobe. The appearance and disappearance of the central sulcus were the rostral and caudal boundaries of the postcentral gyrus respectively. The medial and lateral boundaries were the lateral bank of the precentral gyrus and the lateral fissure and/or the medial bank of the superior parietal gyrus respectively (Christine Fennema-Notestine).",
+        "oboXrefs" : [ {
+          "database" : "BIRNLEX",
+          "id" : "1070",
+          "description" : null,
+          "url" : "http://uri.neuinfo.org/nif/nifstd/birnlex_1070"
+        } ]
+      } ],
+      "obo_xref" : [ {
+        "database" : "BAMS",
+        "id" : "PoG",
+        "description" : null,
+        "url" : null
+      }, {
+        "database" : "BIRNLEX",
+        "id" : "1070",
+        "description" : null,
+        "url" : "http://uri.neuinfo.org/nif/nifstd/birnlex_1070"
+      }, {
+        "database" : "BTO",
+        "id" : "0004354",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/BTO_0004354"
+      }, {
+        "database" : "DHBA",
+        "id" : "12132",
+        "description" : null,
+        "url" : "https://purl.brain-bican.org/ontology/dhbao/DHBA_12132"
+      }, {
+        "database" : "EFO",
+        "id" : "0001383",
+        "description" : null,
+        "url" : "http://www.ebi.ac.uk/efo/EFO_0001383"
+      }, {
+        "database" : "FMA",
+        "id" : "61896",
+        "description" : null,
+        "url" : "http://purl.org/sig/ont/fma/61896"
+      }, {
+        "database" : "HBA",
+        "id" : "4085",
+        "description" : null,
+        "url" : "https://purl.brain-bican.org/ontology/hbao/HBA_4085"
+      }, {
+        "database" : "NCIT",
+        "id" : "C33346",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/NCIT_C33346"
+      }, {
+        "database" : "SCTID",
+        "id" : "279167001",
+        "description" : null,
+        "url" : "http://purl.bioontology.org/ontology/SNOMEDCT/279167001"
+      }, {
+        "database" : "Wikipedia",
+        "id" : "Postcentral_gyrus",
+        "description" : null,
+        "url" : "http://en.wikipedia.org/wiki/Postcentral_gyrus"
+      }, {
+        "database" : "UMLS",
+        "id" : "C0152302",
+        "description" : "ncithesaurus:Postcentral_Gyrus",
+        "url" : "https://uts.nlm.nih.gov/uts/umls/concept/C0152302"
+      }, {
+        "database" : "neuronames",
+        "id" : "105",
+        "description" : "BIRNLEX:1070",
+        "url" : "http://braininfo.rprc.washington.edu/centraldirectory.aspx?ID=105"
+      } ],
+      "obo_synonym" : [ {
+        "name" : "gyrus postcentralis",
+        "scope" : "hasExactSynonym",
+        "type" : "latin term",
+        "xrefs" : [ {
+          "database" : "NeuroNames",
+          "id" : "105",
+          "description" : null,
+          "url" : "http://braininfo.rprc.washington.edu/centraldirectory.aspx?ID=105"
+        } ]
+      }, {
+        "name" : "postcentral convolution",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "61896",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/61896"
+        } ]
+      }, {
+        "name" : "posterior central gyrus",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "61896",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/61896"
+        } ]
+      }, {
+        "name" : "postrolandic gyrus",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "61896",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/61896"
+        } ]
+      }, {
+        "name" : "gyrus centralis posterior",
+        "scope" : "hasRelatedSynonym",
+        "type" : "latin term",
+        "xrefs" : [ {
+          "database" : "NeuroNames",
+          "id" : "105",
+          "description" : null,
+          "url" : "http://braininfo.rprc.washington.edu/centraldirectory.aspx?ID=105"
+        } ]
+      }, {
+        "name" : "post central gyrus",
+        "scope" : "hasRelatedSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "NeuroNames",
+          "id" : "105",
+          "description" : null,
+          "url" : "http://braininfo.rprc.washington.edu/centraldirectory.aspx?ID=105"
+        } ]
+      }, {
+        "name" : "somatosensory cortex",
+        "scope" : "hasRelatedSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "Wikipedia",
+          "id" : "Postcentral_gyrus",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Postcentral_gyrus"
+        } ]
+      } ],
+      "is_preferred_root" : false,
+      "_links" : {
+        "self" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002581?lang=en"
+        },
+        "parents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002581/parents"
+        },
+        "ancestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002581/ancestors"
+        },
+        "hierarchicalParents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002581/hierarchicalParents"
+        },
+        "hierarchicalAncestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002581/hierarchicalAncestors"
+        },
+        "jstree" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002581/jstree"
+        },
+        "children" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002581/children"
+        },
+        "descendants" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002581/descendants"
+        },
+        "hierarchicalChildren" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002581/hierarchicalChildren"
+        },
+        "hierarchicalDescendants" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002581/hierarchicalDescendants"
+        },
+        "graph" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002581/graph"
+        },
+        "part_of" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002581/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FBFO_0000050"
+        },
+        "contributes_to_morphology_of" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002581/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002433"
+        }
+      }
+    } ]
+  },
+  "_links" : {
+    "self" : {
+      "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0002581"
+    }
+  },
+  "page" : {
+    "size" : 1,
+    "totalElements" : 1,
+    "totalPages" : 1,
+    "number" : 0
+  }
+}

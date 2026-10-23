@@ -1,0 +1,30 @@
+{
+  "release": "0.28.0",
+  "date": "2026-10-23",
+  "status": "passed_scoped_dom_svg_fallback",
+  "browser": "Supported cloud Chrome / managed Sites preview",
+  "sourceSelectionsPerReference": 20,
+  "sameSideSwitchesInspected": [
+    "Corpus callosum left female\u2192male",
+    "Hypothalamus left male\u2192female"
+  ],
+  "revealPreset": "Other-region preset disables cortical group;10 cortical objects marked Hidden,10 other objects visible. CPU mesh checks are separate.",
+  "searchHideRestore": "Hypothalamus returns two side-qualified objects; source hide/restore verified.",
+  "pointerConceptTargets": 12,
+  "keyboard": "List End focuses br-s-circuit, ArrowUp focuses br-s-response, Enter selects; SVG Enter selects axon.",
+  "savedReloadedState": true,
+  "clipboard": "Success toast and matching canonical URL read from browser clipboard.",
+  "correctionContext": "Actual selected neuron-cell-body link opens brain/br-s-soma. No report submitted.",
+  "lesson": "Five-step brain route opens correctly;19 routes,94 steps and72 practice questions displayed.",
+  "visualInspection": [
+    "Upper/middle and lower concept diagram",
+    "Four offline selected-source projections"
+  ],
+  "screenshot": "docs/qa/brain-concept-browser.jpg",
+  "webglTested": false,
+  "medicalApproval": false,
+  "browserTested": false,
+  "limitations": [
+    "WebGL2 could not initialize. Source list and explanations remain available; focus/isolation disabled. Actual browser3D, device performance, accessibility, learner and scientific acceptance remain open."
+  ]
+}

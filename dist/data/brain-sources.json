@@ -1,0 +1,65 @@
+[
+  {
+    "id": "hra-brain-female",
+    "title": "HRA / Allen \u00b7 brain model fitted to female body reference",
+    "url": "https://doi.org/10.48539/HBM425.NDKM.969",
+    "section": "Brain v1.3 \u00b7 15 Dec 2023 \u00b7 HRA release v2.0",
+    "use": "Selected source geometry, CC BY 4.0. Original half-brain atlas mirrored and resized upstream. Both body references are derived from the same atlas, not independent donor brains.",
+    "license": "CC BY 4.0",
+    "accessed": "2026-10-23"
+  },
+  {
+    "id": "hra-brain-male",
+    "title": "HRA / Allen \u00b7 brain model fitted to male body reference",
+    "url": "https://doi.org/10.48539/HBM929.XKCL.339",
+    "section": "Brain v1.3 \u00b7 15 Dec 2023 \u00b7 HRA release v2.0",
+    "use": "Selected source geometry, CC BY 4.0. Original half-brain atlas mirrored and resized upstream. Both body references are derived from the same atlas, not independent donor brains.",
+    "license": "CC BY 4.0",
+    "accessed": "2026-10-23"
+  },
+  {
+    "id": "tartu-cns",
+    "title": "University of Tartu \u00b7 Central nervous system",
+    "url": "https://sisu.ut.ee/histology/central-nervous-system/",
+    "section": "Gray/white matter and cerebral cortical arrangement",
+    "use": "Tissue composition and cortical/deeper distinction; no source-mesh registration or fixed cell proportions.",
+    "license": "Linked reference only; no external images or passages reproduced.",
+    "accessed": "2026-10-23"
+  },
+  {
+    "id": "genoa-neuron",
+    "title": "University of Genoa \u00b7 Nervous tissue",
+    "url": "https://istologia.unige.it/en/nervous_tissue",
+    "section": "The neuron \u00b7 soma, dendrites, axon and synaptic endings",
+    "use": "Selected neuronal component identities; specimen images, cell counts and universal morphology claims are not imported.",
+    "license": "Linked reference only; no external images or passages reproduced.",
+    "accessed": "2026-10-23"
+  },
+  {
+    "id": "leeds-cns-glia",
+    "title": "University of Leeds \u00b7 Supporting cells in CNS",
+    "url": "https://histology.leeds.ac.uk/home/tissue_types/nerves/nerve_support_cell/",
+    "section": "Oligodendrocytes, myelin and selected glial roles",
+    "use": "Central versus peripheral myelin and qualitative glial roles; no disease model, measured sheath or cell-ratio claim.",
+    "license": "Linked reference only; no external images or passages reproduced.",
+    "accessed": "2026-10-23"
+  },
+  {
+    "id": "uth-neuron-networks",
+    "title": "UTHealth McGovern Medical School \u00b7 Neurons and neuronal networks",
+    "url": "https://nba.uth.tmc.edu/neuroscience/s1/introduction.html",
+    "section": "Action potentials, synaptic integration and convergence/divergence",
+    "use": "Qualitative axonal electrical signalling and network influences; no measured voltage, timing or whole-brain functional map.",
+    "license": "Linked reference only; no external images or passages reproduced.",
+    "accessed": "2026-10-23"
+  },
+  {
+    "id": "uth-cns-synapses",
+    "title": "UTHealth McGovern Medical School \u00b7 CNS synaptic transmission",
+    "url": "https://nba.uth.tmc.edu/neuroscience/s1/chapter06.html",
+    "section": "Excitatory/inhibitory responses and6.9 chemical versus electrical transmission",
+    "use": "Selected chemical-synapse and postsynaptic response concepts; not all synapses are chemical or all inputs spike-triggering.",
+    "license": "Linked reference only; no external images or passages reproduced.",
+    "accessed": "2026-10-23"
+  }
+]

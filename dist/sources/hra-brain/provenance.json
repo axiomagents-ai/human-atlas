@@ -1,0 +1,79 @@
+{
+  "date": "2026-10-23",
+  "upstreamCommit": "b036a91aaf7234f462b1249d4a5f4fb0e982f412",
+  "dataset": "HRA Brain Female/Male v1.3, release container v2.0; Allen Human Reference Atlas3D2020 derivative",
+  "models": [
+    {
+      "path": "v2.0/models/3d-vh-f-allen-brain.glb",
+      "file": "3d-vh-f-allen-brain.glb",
+      "sha256": "c5711a1a8bc62ca930b8bcf076def15315c11f5ad9bc7901e51f698406d38dbc",
+      "bytes": 11977884,
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v2.0/models/3d-vh-f-allen-brain.glb",
+      "historicalV13ByteIdentical": true
+    },
+    {
+      "path": "v2.0/models/3d-vh-m-allen-brain.glb",
+      "file": "3d-vh-m-allen-brain.glb",
+      "sha256": "2b9ad5b53e40e9f0936da74f7be38d2eed15604e26358c3870a0ea13499b9a35",
+      "bytes": 11977312,
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v2.0/models/3d-vh-m-allen-brain.glb",
+      "historicalV13ByteIdentical": true
+    }
+  ],
+  "metadata": [
+    {
+      "path": "v1.3/markdown/ref-organs/brain-female.md",
+      "file": "v1.3__markdown__ref-organs__brain-female.md",
+      "bytes": 2160,
+      "sha256": "08766157c7ea7bddd83e9b96c51d2d25e15660d98ea9f42ab5f5798a894dbff6",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/markdown/ref-organs/brain-female.md"
+    },
+    {
+      "path": "v1.3/markdown/ref-organs/brain-male.md",
+      "file": "v1.3__markdown__ref-organs__brain-male.md",
+      "bytes": 2153,
+      "sha256": "6b2cdcbe1259b783ec009b9597068c221138c3f3b5a772a613bbe7a419dd4438",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/markdown/ref-organs/brain-male.md"
+    },
+    {
+      "path": "v2.0/markdown/ref-organs/3d-f-brain.md",
+      "file": "v2.0__markdown__ref-organs__3d-f-brain.md",
+      "bytes": 2155,
+      "sha256": "eb60fa8e24dfa06222741ae1de753d7b1f61c26fc36a383befc3cf7c160286ca",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v2.0/markdown/ref-organs/3d-f-brain.md"
+    },
+    {
+      "path": "v2.0/markdown/ref-organs/3d-m-brain.md",
+      "file": "v2.0__markdown__ref-organs__3d-m-brain.md",
+      "bytes": 2153,
+      "sha256": "76c4990cc5158080ade4d37d5f8f4aa1a1e84ad0a14f031a5ebc480de1fadf4a",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v2.0/markdown/ref-organs/3d-m-brain.md"
+    }
+  ],
+  "creators": [
+    "Kristen Browne",
+    "Heidi Schlehlein"
+  ],
+  "projectLead": "Katy B\u00f6rner",
+  "upstreamReviewer": "Song-Lin Ding (source reviewer only, no Human Atlas acceptance)",
+  "license": "CC BY4.0",
+  "bodyProvenance": "One atlas hemisphere mirrored, whole brain resized to Visible Human Female/Male references. Not evidence of biological sex differences. Underlying Allen3D atlas parcellations on ICBM2009b Nonlinear Symmetric MRI reference; do not equate to direct histology or independent donor acquisition.",
+  "transformationPolicy": "No local transform/registration/scaling/recentering is applied to stored positions. Source decoded Float32 positions/normals and ordered indices should be retained exactly; runtime Uint32 indices are a type expansion, not reordering. All original source extras, UV/material attributes retained in originals even when omitted for teaching materials in runtime.",
+  "missingFromBoundedStudy": [
+    "Complete brain coverage",
+    "Microscopic cortical/cellular meshes",
+    "Neuronal circuits",
+    "Pituitary registration",
+    "Functional volumes or physiological simulation"
+  ],
+  "primarySources": [
+    {
+      "url": "https://3d.nih.gov/entries/20960?version=1",
+      "use": "Modelv1.3 provenance, mirroring/resizing and CC BY4.0 update."
+    },
+    {
+      "url": "https://community.brain-map.org/t/allen-human-reference-atlas-3d-2020-new/405",
+      "use": "Allen institute original atlas description, underlying symmetric MRI template and Sept2022 CC BY4.0 terms update."
+    }
+  ]
+}

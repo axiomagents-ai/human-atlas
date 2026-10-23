@@ -1,0 +1,312 @@
+{
+  "parts": [
+    {
+      "id": "br-s-gray",
+      "name": "Cortical gray matter",
+      "text": "Cortical gray matter contains neuronal cell bodies, dendrites and glial cells.",
+      "detail": "The cerebral cortex is one gray-matter arrangement; gray matter also forms deeper nuclei.",
+      "sources": [
+        "tartu-cns"
+      ],
+      "stage": "micro",
+      "step": 1,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.28.0"
+    },
+    {
+      "id": "br-s-white",
+      "name": "White matter",
+      "text": "White matter contains many myelinated axons and glial cells.",
+      "detail": "In the cerebrum it lies beneath the cortical gray matter; this is a tissue distinction, not a complete connection map.",
+      "sources": [
+        "tartu-cns"
+      ],
+      "stage": "micro",
+      "step": 2,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.28.0"
+    },
+    {
+      "id": "br-s-soma",
+      "name": "Neuron cell body",
+      "text": "The soma contains a neuron’s nucleus and cellular organelles.",
+      "detail": "The example shape is illustrative; neuronal morphologies vary.",
+      "sources": [
+        "genoa-neuron"
+      ],
+      "stage": "micro",
+      "step": 3,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.28.0"
+    },
+    {
+      "id": "br-s-dendrite",
+      "name": "Dendrite",
+      "text": "Dendrites receive many neuronal inputs.",
+      "detail": "Branching and contact patterns vary; this icon is not a traced human neuron.",
+      "sources": [
+        "genoa-neuron"
+      ],
+      "stage": "micro",
+      "step": 4,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.28.0"
+    },
+    {
+      "id": "br-s-axon",
+      "name": "Axon",
+      "text": "An axon carries signals toward its terminal regions.",
+      "detail": "Axon, soma and dendrites are different neuronal components; drawn branch lengths are not measurements.",
+      "sources": [
+        "genoa-neuron"
+      ],
+      "stage": "micro",
+      "step": 5,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.28.0"
+    },
+    {
+      "id": "br-s-glia",
+      "name": "Glial cells",
+      "text": "Neural tissue includes several non-neuronal glial populations.",
+      "detail": "Myelin production, metabolic support and immune roles belong to different glial types.",
+      "sources": [
+        "leeds-cns-glia"
+      ],
+      "stage": "micro",
+      "step": 6,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.28.0"
+    },
+    {
+      "id": "br-s-oligodendrocyte",
+      "name": "Oligodendrocyte",
+      "text": "Oligodendrocytes form myelin around axon segments in the central nervous system.",
+      "detail": "They differ from Schwann cells, which form peripheral myelin.",
+      "sources": [
+        "leeds-cns-glia"
+      ],
+      "stage": "micro",
+      "step": 7,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.28.0"
+    },
+    {
+      "id": "br-s-myelin",
+      "name": "Myelin sheath",
+      "text": "Myelin insulates axon segments and supports faster action-potential conduction.",
+      "detail": "Not every axon is myelinated; the drawn wrapping has no calibrated thickness.",
+      "sources": [
+        "leeds-cns-glia"
+      ],
+      "stage": "micro",
+      "step": 8,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.28.0"
+    },
+    {
+      "id": "br-s-action-potential",
+      "name": "Axonal action potential",
+      "text": "An action potential is a brief electrical change that propagates along an axon.",
+      "detail": "This differs from neurotransmitter crossing a chemical synapse; no voltage trace or conduction speed is simulated.",
+      "sources": [
+        "uth-neuron-networks"
+      ],
+      "stage": "micro",
+      "step": 9,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.28.0"
+    },
+    {
+      "id": "br-s-synapse",
+      "name": "Chemical synapse",
+      "text": "A presynaptic terminal releases neurotransmitter across a cleft toward postsynaptic receptors.",
+      "detail": "This selected chemical-synapse example does not represent electrical synapses or every contact arrangement.",
+      "sources": [
+        "uth-cns-synapses"
+      ],
+      "stage": "micro",
+      "step": 10,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.28.0"
+    },
+    {
+      "id": "br-s-response",
+      "name": "Postsynaptic response",
+      "text": "Chemical synaptic input can increase or decrease the likelihood of postsynaptic firing.",
+      "detail": "A synaptic input does not automatically trigger an action potential; the response depends on the synapse and cell.",
+      "sources": [
+        "uth-cns-synapses"
+      ],
+      "stage": "micro",
+      "step": 11,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.28.0"
+    },
+    {
+      "id": "br-s-circuit",
+      "name": "Neural circuit concept",
+      "text": "Neurons participate in networks with converging and diverging connections.",
+      "detail": "Excitatory and inhibitory inputs interact; a few symbols do not reconstruct a whole brain circuit or localise a function.",
+      "sources": [
+        "uth-neuron-networks"
+      ],
+      "stage": "micro",
+      "step": 12,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.28.0"
+    }
+  ],
+  "tour": {
+    "id": "brain-depth",
+    "title": "Brain → neural tissue → signalling concepts",
+    "intro": "Keep gross source anatomy separate from original tissue and communication concepts.",
+    "steps": [
+      {
+        "id": "source",
+        "title": "Inspect actual brain source coverage",
+        "task": "Read supplied source identities, reference coverage and gaps before entering the separate teaching concept.",
+        "href": "brain.html"
+      },
+      {
+        "id": "tissue",
+        "title": "Compare gray and white matter",
+        "task": "Distinguish cortical gray matter from underlying white matter without interpreting a gross surface as microscopic tissue.",
+        "href": "brain.html#stage=micro&part=br-s-gray",
+        "sources": [
+          "tartu-cns"
+        ]
+      },
+      {
+        "id": "neuron",
+        "title": "Separate neuronal components",
+        "task": "Compare soma, dendrites and axon while keeping illustrative shape and branching distinct from source anatomy.",
+        "href": "brain.html#stage=micro&part=br-s-axon",
+        "sources": [
+          "genoa-neuron"
+        ]
+      },
+      {
+        "id": "glia",
+        "title": "Distinguish axon and myelin",
+        "task": "Compare a CNS axon with oligodendrocyte-derived myelin and other glial roles.",
+        "href": "brain.html#stage=micro&part=br-s-oligodendrocyte",
+        "sources": [
+          "leeds-cns-glia"
+        ]
+      },
+      {
+        "id": "signal",
+        "title": "Compare electrical and chemical events",
+        "task": "Follow an axonal action potential and a separate chemical synapse; distinguish excitatory and inhibitory influences in networks.",
+        "href": "brain.html#stage=micro&part=br-s-synapse",
+        "sources": [
+          "uth-neuron-networks",
+          "uth-cns-synapses"
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "brain-tissue",
+      "prompt": "Which statement fits cerebral white matter?",
+      "options": [
+        "It contains many myelinated axons and glia",
+        "It contains only neuronal cell bodies",
+        "It is a map of every synaptic connection",
+        "It is an empty fluid space"
+      ],
+      "correct": 0,
+      "explanation": "White matter is rich in myelinated axons and also contains glial cells.",
+      "sources": [
+        "tartu-cns"
+      ],
+      "href": "brain.html#stage=micro&part=br-s-white"
+    },
+    {
+      "id": "brain-myelin",
+      "prompt": "Which cell produces CNS myelin?",
+      "options": [
+        "Schwann cell",
+        "Oligodendrocyte",
+        "Cortical neuron nucleus",
+        "Red blood cell"
+      ],
+      "correct": 1,
+      "explanation": "Oligodendrocytes form central myelin; Schwann cells form peripheral myelin.",
+      "sources": [
+        "leeds-cns-glia"
+      ],
+      "href": "brain.html#stage=micro&part=br-s-oligodendrocyte"
+    },
+    {
+      "id": "brain-synapse",
+      "prompt": "What crosses the cleft in this chemical-synapse example?",
+      "options": [
+        "An intact axon",
+        "A whole postsynaptic neuron",
+        "Released neurotransmitter",
+        "A myelin sheath"
+      ],
+      "correct": 2,
+      "explanation": "Released neurotransmitter reaches receptors across the gap between the cells.",
+      "sources": [
+        "uth-cns-synapses"
+      ],
+      "href": "brain.html#stage=micro&part=br-s-synapse"
+    },
+    {
+      "id": "brain-circuit",
+      "prompt": "Which description fits a neural network?",
+      "options": [
+        "Every input must trigger a new action potential",
+        "All neurons have only excitatory effects",
+        "Each neuron connects to exactly one neighbour",
+        "Converging and diverging connections include interacting influences"
+      ],
+      "correct": 3,
+      "explanation": "Networks combine inputs and outputs; excitation and inhibition influence whether cells fire.",
+      "sources": [
+        "uth-neuron-networks"
+      ],
+      "href": "brain.html#stage=micro&part=br-s-circuit"
+    }
+  ]
+}

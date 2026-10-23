@@ -1,0 +1,29 @@
+{
+  "date": "2026-10-23",
+  "upstreamCommit": "b036a91aaf7234f462b1249d4a5f4fb0e982f412",
+  "currentHead": "b036a91aaf7234f462b1249d4a5f4fb0e982f412",
+  "hra": {
+    "paths": 2292,
+    "truncated": false,
+    "canonicalModelContainer": "v2.0",
+    "brainModelVersion": "v1.3",
+    "sourceMeshObjectsPerReference": 283,
+    "selectedMeshObjectsPerReference": 20,
+    "selectedReferenceCoverage": {
+      "female": 20,
+      "male": 20
+    }
+  },
+  "scope": "Ten bilateral named atlas object categories, not whole lobes, a complete brain, microscopic layers or a functional circuit. The original files retain unselected surfaces. Missing ontology fields and label conflicts elsewhere in the original are not repaired or generalized into this selected packet.",
+  "sourceProvenance": "Allen Human Reference Atlas3D2020 hemisphere was mirrored and resized to fit Visible Human Female/Male bodies; these are related atlas derivatives, not independently acquired sex-specific brains.",
+  "identityPolicy": "Exact original node index, name, label, ontology URI, parent and side from name retained; generic labels do not alone establish laterality or uniquely select a counterpart. Same reference and exact source name/side is required.",
+  "license": "Current pinned v2.0 metadata identifies Brain modelv1.3 as CC BY4.0; exact byte identity with older Allen-named files retained in byte-identity-check.json.",
+  "limits": [
+    "No source-registered microscopic tissue, neuronal/cellular counts, hormonal pathways or clinical localisation.",
+    "No anatomical alignment to the separate BP3D pituitary or other imported references.",
+    "Cortical selected parcels are atlas anatomical objects, not complete frontal/parietal/temporal/occipital lobes or calibrated cytoarchitectonic fields.",
+    "Hypothalamus and other selected objects retain nonmanifold source topology; no repair or functional tissue-volume inference.",
+    "Both corpus-callosum objects are source half-objects, not two complete corpus callosa.",
+    "Generic UBERON concepts are not fabricated side-specific ontology identifiers."
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "version": "0.28.0",
+  "accessed": "2026-10-23",
+  "reviewStatus": "draft",
+  "expertReviewer": null,
+  "expertReviewedAt": null,
+  "medicalApproval": false,
+  "browserTested": false,
+  "upstreamCommit": "b036a91aaf7234f462b1249d4a5f4fb0e982f412",
+  "license": "CC BY 4.0",
+  "inputs": [
+    {
+      "file": "3d-vh-f-allen-brain.glb",
+      "bytes": 11977884,
+      "sha256": "c5711a1a8bc62ca930b8bcf076def15315c11f5ad9bc7901e51f698406d38dbc",
+      "metadata": "brain-female.md",
+      "metadataSHA256": "eb60fa8e24dfa06222741ae1de753d7b1f61c26fc36a383befc3cf7c160286ca",
+      "reference": "female",
+      "sourceId": "hra-brain-female",
+      "sourceVersion": "Brain v1.3 in HRA release v2.0",
+      "date": "2023-12-15",
+      "doi": "https://doi.org/10.48539/HBM425.NDKM.969",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v2.0/models/3d-vh-f-allen-brain.glb",
+      "metadataURL": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v2.0/markdown/ref-organs/3d-f-brain.md"
+    },
+    {
+      "file": "3d-vh-m-allen-brain.glb",
+      "bytes": 11977312,
+      "sha256": "2b9ad5b53e40e9f0936da74f7be38d2eed15604e26358c3870a0ea13499b9a35",
+      "metadata": "brain-male.md",
+      "metadataSHA256": "76c4990cc5158080ade4d37d5f8f4aa1a1e84ad0a14f031a5ebc480de1fadf4a",
+      "reference": "male",
+      "sourceId": "hra-brain-male",
+      "sourceVersion": "Brain v1.3 in HRA release v2.0",
+      "date": "2023-12-15",
+      "doi": "https://doi.org/10.48539/HBM929.XKCL.339",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v2.0/models/3d-vh-m-allen-brain.glb",
+      "metadataURL": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v2.0/markdown/ref-organs/3d-m-brain.md"
+    }
+  ],
+  "assets": [
+    {
+      "file": "assets/female-brain.glb",
+      "bytes": 2878336,
+      "sha256": "32479b068c037c830b10f748646a146523e781f153914412d514c6b91a62fe7d",
+      "objects": 20,
+      "triangles": 119156,
+      "source": "hra-brain-female",
+      "bounds": [
+        [
+          -0.07390612363815308,
+          0.7357972264289856,
+          -0.1448548138141632
+        ],
+        [
+          0.061627257615327835,
+          0.8571181893348694,
+          0.014279617927968502
+        ]
+      ]
+    },
+    {
+      "file": "assets/male-brain.glb",
+      "bytes": 2878168,
+      "sha256": "43e8c5f7d8940d4aac2b49f944be1b27ef4399247c6fbc085555dc51f63b048b",
+      "objects": 20,
+      "triangles": 119156,
+      "source": "hra-brain-male",
+      "bounds": [
+        [
+          -0.0675043836236,
+          0.7812939882278442,
+          -0.08143731951713562
+        ],
+        [
+          0.0680290013551712,
+          0.9026150107383728,
+          0.07769709080457687
+        ]
+      ]
+    }
+  ],
+  "counts": {
+    "female": {
+      "objects": 20,
+      "vertices": 59582,
+      "normals": 59582,
+      "triangles": 119156
+    },
+    "male": {
+      "objects": 20,
+      "vertices": 59582,
+      "normals": 59582,
+      "triangles": 119156
+    }
+  },
+  "preservation": {
+    "baseline": "sources/hra-brain/baseline-0.27-assets.json",
+    "sha256": "5b26732637a73d1b58be47220f26dc3688f23ef43d317aa1be464da0f310af11",
+    "priorAssets": 37
+  },
+  "transformations": [
+    "Upstream Allen half-brain atlas was mirrored and resized to fit Visible Human body references. This upstream derivation is not performed by Human Atlas and does not establish independent male/female donor brains.",
+    "Human Atlas selects20 of283 source mesh objects per file, retaining Float32 position/normal bytes and every ordered index value as UInt32. Original source coordinates and axes retained; active scene recentered for display only.",
+    "No app mirroring, rescaling, registration, smoothing, welding, repair or decimation. Source materials omitted/replaced for teaching colours; complete originals and hierarchy retained."
+  ],
+  "limitations": [
+    "Bounded selection only: bilateral precentral/postcentral/superior-frontal/superior-temporal/cuneus, putamen, hypothalamus, corpus-callosum source halves, pontine-tegmentum and superior-colliculus objects. No whole lobes, complete brainstem, cerebellum or complete brain coverage is claimed.",
+    "Both body references derive from the same mirrored/resized Allen atlas. They are not independent donor brains, population norms, sex-difference evidence or registered to the separate pituitary/eye/other organ modules.",
+    "Generic ontology labels describe paired source atlas objects and are not upgraded to two complete organs. Left/right and exact original node names remain visible. Four selected pontine representation_of fields use the same CURIE rather than a full URI; raw encoding is preserved. Missing/conflicting unselected identities remain in the full retained source catalogue.",
+    "Selected topology has0 source-index boundary edges and60 nonmanifold edges per reference, including18 in each tiny hypothalamic object. No repair; zero boundaries do not prove valid tissue volumes, vascular patency, axonal connectivity or functional completeness.",
+    "HRA v2.0 metadata identifies modelv1.3 and explicitly records updated CC BY4.0 licensing. Its GLBs are byte-identical to the historical v1.3-container modelv1.2 files, whose metadata cites Allen terms. Both metadata generations and byte-identity receipt are retained.",
+    "Original12-target gray/white matter, neuron, glia/myelin and neural-signalling diagram is separate from gross source regions. No traced neurons, fixed proportions, measured voltage/conduction, complete connectome, one-region-one-function mapping or clinical localisation.",
+    "All37 earlier GLBs unchanged. No copied external images/passages; university primary references linked. All content remains draft. Independent neuroanatomy/histology/illustration, actual WebGL/device, accessibility and learner acceptance remain open."
+  ],
+  "browserInspectionRecord": "data/brain-browser-check.json"
+}

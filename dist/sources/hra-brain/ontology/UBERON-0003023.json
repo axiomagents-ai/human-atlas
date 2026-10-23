@@ -1,0 +1,217 @@
+{
+  "_embedded" : {
+    "terms" : [ {
+      "iri" : "http://purl.obolibrary.org/obo/UBERON_0003023",
+      "lang" : "en",
+      "description" : [ "Dorsal portion of the pons, containing cranial nervee nuclei, ascending and descending tracts and reticular nuclei. It is continuous with the reticular formation of the medulla (Carpenter, A Core Text of Neuroanatomy, 3rd ed, 1985, pg 133)." ],
+      "synonyms" : [ "dorsal pons", "dorsal portion of pons", "pars dorsalis pontis", "pars posterior pontis", "tegmental portion of pons", "tegmentum of pons", "tegmentum pontis", "tegmentum pontis" ],
+      "annotation" : {
+        "database_cross_reference" : [ "BAMS:PTg", "BIRNLEX:923", "DHBA:12416", "FMA:71108", "HBA:9135", "SCTID:362401009", "Wikipedia:Pontine_tegmentum", "MESH:D065821", "UMLS:C0228426", "neuronames:557" ],
+        "depiction" : [ "https://cdn.humanatlas.io/digital-objects/ref-organ/brain-female/v1.4/assets/3d-allen-f-brain.glb", "https://cdn.humanatlas.io/digital-objects/ref-organ/brain-male/v1.4/assets/3d-allen-m-brain.glb", "https://upload.wikimedia.org/wikipedia/commons/9/9c/Brainstem_Abducens.png" ],
+        "function_notes" : [ "involved in the initiation of REM sleep [Wikipedia:Pontine_tegmentum]" ],
+        "id" : [ "UBERON:0003023" ]
+      },
+      "label" : "pontine tegmentum",
+      "ontology_name" : "uberon",
+      "ontology_prefix" : "UBERON",
+      "ontology_iri" : "http://purl.obolibrary.org/obo/uberon.owl",
+      "is_obsolete" : false,
+      "term_replaced_by" : null,
+      "is_defining_ontology" : true,
+      "has_children" : true,
+      "is_root" : false,
+      "short_form" : "UBERON_0003023",
+      "obo_id" : "UBERON:0003023",
+      "in_subset" : [ "human_reference_atlas", "human_subset", "mouse_subset", "uberon_slim" ],
+      "obo_definition_citation" : [ {
+        "definition" : "Dorsal portion of the pons, containing cranial nervee nuclei, ascending and descending tracts and reticular nuclei. It is continuous with the reticular formation of the medulla (Carpenter, A Core Text of Neuroanatomy, 3rd ed, 1985, pg 133).",
+        "oboXrefs" : [ {
+          "database" : "BIRNLEX",
+          "id" : "923",
+          "description" : null,
+          "url" : "http://uri.neuinfo.org/nif/nifstd/birnlex_923"
+        } ]
+      } ],
+      "obo_xref" : [ {
+        "database" : "BAMS",
+        "id" : "PTg",
+        "description" : null,
+        "url" : null
+      }, {
+        "database" : "BIRNLEX",
+        "id" : "923",
+        "description" : null,
+        "url" : "http://uri.neuinfo.org/nif/nifstd/birnlex_923"
+      }, {
+        "database" : "DHBA",
+        "id" : "12416",
+        "description" : null,
+        "url" : "https://purl.brain-bican.org/ontology/dhbao/DHBA_12416"
+      }, {
+        "database" : "FMA",
+        "id" : "71108",
+        "description" : null,
+        "url" : "http://purl.org/sig/ont/fma/71108"
+      }, {
+        "database" : "HBA",
+        "id" : "9135",
+        "description" : null,
+        "url" : "https://purl.brain-bican.org/ontology/hbao/HBA_9135"
+      }, {
+        "database" : "SCTID",
+        "id" : "362401009",
+        "description" : null,
+        "url" : "http://purl.bioontology.org/ontology/SNOMEDCT/362401009"
+      }, {
+        "database" : "Wikipedia",
+        "id" : "Pontine_tegmentum",
+        "description" : null,
+        "url" : "http://en.wikipedia.org/wiki/Pontine_tegmentum"
+      }, {
+        "database" : "MESH",
+        "id" : "D065821",
+        "description" : null,
+        "url" : "http://id.nlm.nih.gov/mesh/D065821"
+      }, {
+        "database" : "UMLS",
+        "id" : "C0228426",
+        "description" : "BIRNLEX:923",
+        "url" : "https://uts.nlm.nih.gov/uts/umls/concept/C0228426"
+      }, {
+        "database" : "neuronames",
+        "id" : "557",
+        "description" : "BIRNLEX:923",
+        "url" : "http://braininfo.rprc.washington.edu/centraldirectory.aspx?ID=557"
+      } ],
+      "obo_synonym" : [ {
+        "name" : "dorsal portion of pons",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "71108",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/71108"
+        } ]
+      }, {
+        "name" : "tegmental portion of pons",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "71108",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/71108"
+        } ]
+      }, {
+        "name" : "tegmentum of pons",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "71108",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/71108"
+        } ]
+      }, {
+        "name" : "tegmentum pontis",
+        "scope" : "hasExactSynonym",
+        "type" : "latin term",
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "71108",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/71108"
+        }, {
+          "database" : "FMA",
+          "id" : "TA",
+          "description" : null,
+          "url" : null
+        } ]
+      }, {
+        "name" : "pars dorsalis pontis",
+        "scope" : "hasRelatedSynonym",
+        "type" : "latin term",
+        "xrefs" : [ {
+          "database" : "NeuroNames",
+          "id" : "557",
+          "description" : null,
+          "url" : "http://braininfo.rprc.washington.edu/centraldirectory.aspx?ID=557"
+        } ]
+      }, {
+        "name" : "pars posterior pontis",
+        "scope" : "hasRelatedSynonym",
+        "type" : "latin term",
+        "xrefs" : [ {
+          "database" : "NeuroNames",
+          "id" : "557",
+          "description" : null,
+          "url" : "http://braininfo.rprc.washington.edu/centraldirectory.aspx?ID=557"
+        } ]
+      }, {
+        "name" : "tegmentum pontis",
+        "scope" : "hasRelatedSynonym",
+        "type" : "latin term",
+        "xrefs" : [ {
+          "database" : "Wikipedia",
+          "id" : "Pontine_tegmentum",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Pontine_tegmentum"
+        } ]
+      } ],
+      "is_preferred_root" : false,
+      "_links" : {
+        "self" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0003023?lang=en"
+        },
+        "parents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0003023/parents"
+        },
+        "ancestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0003023/ancestors"
+        },
+        "hierarchicalParents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0003023/hierarchicalParents"
+        },
+        "hierarchicalAncestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0003023/hierarchicalAncestors"
+        },
+        "jstree" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0003023/jstree"
+        },
+        "children" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0003023/children"
+        },
+        "descendants" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0003023/descendants"
+        },
+        "hierarchicalChildren" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0003023/hierarchicalChildren"
+        },
+        "hierarchicalDescendants" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0003023/hierarchicalDescendants"
+        },
+        "graph" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0003023/graph"
+        },
+        "part_of" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0003023/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FBFO_0000050"
+        },
+        "has_part" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0003023/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FBFO_0000051"
+        }
+      }
+    } ]
+  },
+  "_links" : {
+    "self" : {
+      "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0003023"
+    }
+  },
+  "page" : {
+    "size" : 1,
+    "totalElements" : 1,
+    "totalPages" : 1,
+    "number" : 0
+  }
+}

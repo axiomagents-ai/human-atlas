@@ -1,0 +1,51 @@
+{
+  "date": "2026-10-23",
+  "selectedStems": [
+    "precentral_gyrus",
+    "postcentral_gyrus",
+    "superior_frontal_gyrus",
+    "superior_temporal_gyrus",
+    "cuneus",
+    "putamen",
+    "hypothalamus",
+    "corpus_callosum",
+    "pontine_tegmentum",
+    "superior_colliculus"
+  ],
+  "references": {
+    "female": {
+      "sourceFile": "3d-vh-f-allen-brain.glb",
+      "bytes": 11977884,
+      "sha256": "c5711a1a8bc62ca930b8bcf076def15315c11f5ad9bc7901e51f698406d38dbc",
+      "nodes": 286,
+      "meshes": 283,
+      "selected": 20,
+      "positions": 59582,
+      "normals": 59582,
+      "triangles": 119156,
+      "exactTriangleOverlaps": [],
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 60
+    },
+    "male": {
+      "sourceFile": "3d-vh-m-allen-brain.glb",
+      "bytes": 11977312,
+      "sha256": "2b9ad5b53e40e9f0936da74f7be38d2eed15604e26358c3870a0ea13499b9a35",
+      "nodes": 286,
+      "meshes": 283,
+      "selected": 20,
+      "positions": 59582,
+      "normals": 59582,
+      "triangles": 119156,
+      "exactTriangleOverlaps": [],
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 60
+    }
+  },
+  "totals": {
+    "objects": 40,
+    "positions": 119164,
+    "normals": 119164,
+    "triangles": 238312
+  }
+}

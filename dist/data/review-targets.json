@@ -1,5 +1,5 @@
 {
-  "version": "0.27.0",
+  "version": "0.28.0",
   "modules": [
     {
       "id": "body",
@@ -7241,6 +7241,325 @@
       ]
     },
     {
+      "id": "brain",
+      "title": "Selected brain regions & neural tissue",
+      "href": "brain.html",
+      "targets": [
+        {
+          "id": "br-female-11",
+          "name": "Left putamen · left atlas object",
+          "href": "brain.html#stage=anatomy&reference=female&structure=br-female-11",
+          "reference": "female"
+        },
+        {
+          "id": "br-female-52",
+          "name": "Corpus callosum · left atlas object",
+          "href": "brain.html#stage=anatomy&reference=female&structure=br-female-52",
+          "reference": "female"
+        },
+        {
+          "id": "br-female-65",
+          "name": "Precentral gyrus · left atlas object",
+          "href": "brain.html#stage=anatomy&reference=female&structure=br-female-65",
+          "reference": "female"
+        },
+        {
+          "id": "br-female-66",
+          "name": "Superior frontal gyrus · left atlas object",
+          "href": "brain.html#stage=anatomy&reference=female&structure=br-female-66",
+          "reference": "female"
+        },
+        {
+          "id": "br-female-77",
+          "name": "Postcentral gyrus · left atlas object",
+          "href": "brain.html#stage=anatomy&reference=female&structure=br-female-77",
+          "reference": "female"
+        },
+        {
+          "id": "br-female-83",
+          "name": "Superior temporal gyrus · left atlas object",
+          "href": "brain.html#stage=anatomy&reference=female&structure=br-female-83",
+          "reference": "female"
+        },
+        {
+          "id": "br-female-92",
+          "name": "Cuneus cortex · left atlas object",
+          "href": "brain.html#stage=anatomy&reference=female&structure=br-female-92",
+          "reference": "female"
+        },
+        {
+          "id": "br-female-112",
+          "name": "Superior colliculus · left atlas object",
+          "href": "brain.html#stage=anatomy&reference=female&structure=br-female-112",
+          "reference": "female"
+        },
+        {
+          "id": "br-female-119",
+          "name": "Pontine tegmentum · left atlas object",
+          "href": "brain.html#stage=anatomy&reference=female&structure=br-female-119",
+          "reference": "female"
+        },
+        {
+          "id": "br-female-147",
+          "name": "Right putamen · right atlas object",
+          "href": "brain.html#stage=anatomy&reference=female&structure=br-female-147",
+          "reference": "female"
+        },
+        {
+          "id": "br-female-186",
+          "name": "Corpus callosum · right atlas object",
+          "href": "brain.html#stage=anatomy&reference=female&structure=br-female-186",
+          "reference": "female"
+        },
+        {
+          "id": "br-female-199",
+          "name": "Precentral gyrus · right atlas object",
+          "href": "brain.html#stage=anatomy&reference=female&structure=br-female-199",
+          "reference": "female"
+        },
+        {
+          "id": "br-female-200",
+          "name": "Superior frontal gyrus · right atlas object",
+          "href": "brain.html#stage=anatomy&reference=female&structure=br-female-200",
+          "reference": "female"
+        },
+        {
+          "id": "br-female-211",
+          "name": "Postcentral gyrus · right atlas object",
+          "href": "brain.html#stage=anatomy&reference=female&structure=br-female-211",
+          "reference": "female"
+        },
+        {
+          "id": "br-female-217",
+          "name": "Superior temporal gyrus · right atlas object",
+          "href": "brain.html#stage=anatomy&reference=female&structure=br-female-217",
+          "reference": "female"
+        },
+        {
+          "id": "br-female-226",
+          "name": "Cuneus cortex · right atlas object",
+          "href": "brain.html#stage=anatomy&reference=female&structure=br-female-226",
+          "reference": "female"
+        },
+        {
+          "id": "br-female-247",
+          "name": "Superior colliculus · right atlas object",
+          "href": "brain.html#stage=anatomy&reference=female&structure=br-female-247",
+          "reference": "female"
+        },
+        {
+          "id": "br-female-255",
+          "name": "Pontine tegmentum · right atlas object",
+          "href": "brain.html#stage=anatomy&reference=female&structure=br-female-255",
+          "reference": "female"
+        },
+        {
+          "id": "br-female-274",
+          "name": "Hypothalamus · left atlas object",
+          "href": "brain.html#stage=anatomy&reference=female&structure=br-female-274",
+          "reference": "female"
+        },
+        {
+          "id": "br-female-275",
+          "name": "Hypothalamus · right atlas object",
+          "href": "brain.html#stage=anatomy&reference=female&structure=br-female-275",
+          "reference": "female"
+        },
+        {
+          "id": "br-male-10",
+          "name": "Left putamen · left atlas object",
+          "href": "brain.html#stage=anatomy&reference=male&structure=br-male-10",
+          "reference": "male"
+        },
+        {
+          "id": "br-male-51",
+          "name": "Corpus callosum · left atlas object",
+          "href": "brain.html#stage=anatomy&reference=male&structure=br-male-51",
+          "reference": "male"
+        },
+        {
+          "id": "br-male-64",
+          "name": "Precentral gyrus · left atlas object",
+          "href": "brain.html#stage=anatomy&reference=male&structure=br-male-64",
+          "reference": "male"
+        },
+        {
+          "id": "br-male-65",
+          "name": "Superior frontal gyrus · left atlas object",
+          "href": "brain.html#stage=anatomy&reference=male&structure=br-male-65",
+          "reference": "male"
+        },
+        {
+          "id": "br-male-76",
+          "name": "Postcentral gyrus · left atlas object",
+          "href": "brain.html#stage=anatomy&reference=male&structure=br-male-76",
+          "reference": "male"
+        },
+        {
+          "id": "br-male-82",
+          "name": "Superior temporal gyrus · left atlas object",
+          "href": "brain.html#stage=anatomy&reference=male&structure=br-male-82",
+          "reference": "male"
+        },
+        {
+          "id": "br-male-91",
+          "name": "Cuneus cortex · left atlas object",
+          "href": "brain.html#stage=anatomy&reference=male&structure=br-male-91",
+          "reference": "male"
+        },
+        {
+          "id": "br-male-111",
+          "name": "Superior colliculus · left atlas object",
+          "href": "brain.html#stage=anatomy&reference=male&structure=br-male-111",
+          "reference": "male"
+        },
+        {
+          "id": "br-male-118",
+          "name": "Pontine tegmentum · left atlas object",
+          "href": "brain.html#stage=anatomy&reference=male&structure=br-male-118",
+          "reference": "male"
+        },
+        {
+          "id": "br-male-146",
+          "name": "Right putamen · right atlas object",
+          "href": "brain.html#stage=anatomy&reference=male&structure=br-male-146",
+          "reference": "male"
+        },
+        {
+          "id": "br-male-185",
+          "name": "Corpus callosum · right atlas object",
+          "href": "brain.html#stage=anatomy&reference=male&structure=br-male-185",
+          "reference": "male"
+        },
+        {
+          "id": "br-male-198",
+          "name": "Precentral gyrus · right atlas object",
+          "href": "brain.html#stage=anatomy&reference=male&structure=br-male-198",
+          "reference": "male"
+        },
+        {
+          "id": "br-male-199",
+          "name": "Superior frontal gyrus · right atlas object",
+          "href": "brain.html#stage=anatomy&reference=male&structure=br-male-199",
+          "reference": "male"
+        },
+        {
+          "id": "br-male-210",
+          "name": "Postcentral gyrus · right atlas object",
+          "href": "brain.html#stage=anatomy&reference=male&structure=br-male-210",
+          "reference": "male"
+        },
+        {
+          "id": "br-male-216",
+          "name": "Superior temporal gyrus · right atlas object",
+          "href": "brain.html#stage=anatomy&reference=male&structure=br-male-216",
+          "reference": "male"
+        },
+        {
+          "id": "br-male-225",
+          "name": "Cuneus cortex · right atlas object",
+          "href": "brain.html#stage=anatomy&reference=male&structure=br-male-225",
+          "reference": "male"
+        },
+        {
+          "id": "br-male-246",
+          "name": "Superior colliculus · right atlas object",
+          "href": "brain.html#stage=anatomy&reference=male&structure=br-male-246",
+          "reference": "male"
+        },
+        {
+          "id": "br-male-254",
+          "name": "Pontine tegmentum · right atlas object",
+          "href": "brain.html#stage=anatomy&reference=male&structure=br-male-254",
+          "reference": "male"
+        },
+        {
+          "id": "br-male-273",
+          "name": "Hypothalamus · left atlas object",
+          "href": "brain.html#stage=anatomy&reference=male&structure=br-male-273",
+          "reference": "male"
+        },
+        {
+          "id": "br-male-274",
+          "name": "Hypothalamus · right atlas object",
+          "href": "brain.html#stage=anatomy&reference=male&structure=br-male-274",
+          "reference": "male"
+        },
+        {
+          "id": "br-s-gray",
+          "name": "Cortical gray matter",
+          "href": "brain.html#stage=micro&part=br-s-gray",
+          "reference": null
+        },
+        {
+          "id": "br-s-white",
+          "name": "White matter",
+          "href": "brain.html#stage=micro&part=br-s-white",
+          "reference": null
+        },
+        {
+          "id": "br-s-soma",
+          "name": "Neuron cell body",
+          "href": "brain.html#stage=micro&part=br-s-soma",
+          "reference": null
+        },
+        {
+          "id": "br-s-dendrite",
+          "name": "Dendrite",
+          "href": "brain.html#stage=micro&part=br-s-dendrite",
+          "reference": null
+        },
+        {
+          "id": "br-s-axon",
+          "name": "Axon",
+          "href": "brain.html#stage=micro&part=br-s-axon",
+          "reference": null
+        },
+        {
+          "id": "br-s-glia",
+          "name": "Glial cells",
+          "href": "brain.html#stage=micro&part=br-s-glia",
+          "reference": null
+        },
+        {
+          "id": "br-s-oligodendrocyte",
+          "name": "Oligodendrocyte",
+          "href": "brain.html#stage=micro&part=br-s-oligodendrocyte",
+          "reference": null
+        },
+        {
+          "id": "br-s-myelin",
+          "name": "Myelin sheath",
+          "href": "brain.html#stage=micro&part=br-s-myelin",
+          "reference": null
+        },
+        {
+          "id": "br-s-action-potential",
+          "name": "Axonal action potential",
+          "href": "brain.html#stage=micro&part=br-s-action-potential",
+          "reference": null
+        },
+        {
+          "id": "br-s-synapse",
+          "name": "Chemical synapse",
+          "href": "brain.html#stage=micro&part=br-s-synapse",
+          "reference": null
+        },
+        {
+          "id": "br-s-response",
+          "name": "Postsynaptic response",
+          "href": "brain.html#stage=micro&part=br-s-response",
+          "reference": null
+        },
+        {
+          "id": "br-s-circuit",
+          "name": "Neural circuit concept",
+          "href": "brain.html#stage=micro&part=br-s-circuit",
+          "reference": null
+        }
+      ]
+    },
+    {
       "id": "proteasome",
       "title": "Human 20S proteasome",
       "href": "molecular.html#entry=proteasome",
@@ -7825,6 +8144,30 @@
           "id": "pituitary-tsh",
           "name": "Which anterior cell–output pairing is correct?",
           "href": "learn.html#mode=practice&question=pituitary-tsh",
+          "reference": null
+        },
+        {
+          "id": "brain-tissue",
+          "name": "Which statement fits cerebral white matter?",
+          "href": "learn.html#mode=practice&question=brain-tissue",
+          "reference": null
+        },
+        {
+          "id": "brain-myelin",
+          "name": "Which cell produces CNS myelin?",
+          "href": "learn.html#mode=practice&question=brain-myelin",
+          "reference": null
+        },
+        {
+          "id": "brain-synapse",
+          "name": "What crosses the cleft in this chemical-synapse example?",
+          "href": "learn.html#mode=practice&question=brain-synapse",
+          "reference": null
+        },
+        {
+          "id": "brain-circuit",
+          "name": "Which description fits a neural network?",
+          "href": "learn.html#mode=practice&question=brain-circuit",
           "reference": null
         }
       ]
