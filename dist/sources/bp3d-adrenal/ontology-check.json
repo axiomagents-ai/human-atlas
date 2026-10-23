@@ -1,0 +1,41 @@
+[
+  {
+    "curie": "FMA:15630",
+    "canonicalLookupIRI": "http://purl.org/sig/ont/fma/fma15630",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma15630",
+    "sha256": "b155b8d72006bbd95058c8eb2f0072de3d3f5a8644c5accf03396d4fc4e39839",
+    "terms": [
+      {
+        "label": "Left adrenal gland",
+        "iri": "http://purl.org/sig/ont/fma/fma15630",
+        "isObsolete": false
+      }
+    ]
+  },
+  {
+    "curie": "FMA:15629",
+    "canonicalLookupIRI": "http://purl.org/sig/ont/fma/fma15629",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma15629",
+    "sha256": "4dcbde17883083784469fa288f96eea5e4af30f509fe41dac4dc25ab7c67c767",
+    "terms": [
+      {
+        "label": "Right adrenal gland",
+        "iri": "http://purl.org/sig/ont/fma/fma15629",
+        "isObsolete": false
+      }
+    ]
+  },
+  {
+    "curie": "FMA:9604",
+    "canonicalLookupIRI": "http://purl.org/sig/ont/fma/fma9604",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma9604",
+    "sha256": "d79d804b7e4cb321196eab759ed9cda7995f2adc6356870a2d4515063fc7ab85",
+    "terms": [
+      {
+        "label": "Adrenal gland",
+        "iri": "http://purl.org/sig/ont/fma/fma9604",
+        "isObsolete": false
+      }
+    ]
+  }
+]

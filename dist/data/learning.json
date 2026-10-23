@@ -1,5 +1,5 @@
 {
-  "version": "0.25.0",
+  "version": "0.26.0",
   "reviewStatus": "draft",
   "medicalApproval": false,
   "browserTested": false,
@@ -588,6 +588,56 @@
           "title": "Keep endocrine identities distinct",
           "task": "Compare thyroid C-cell calcitonin with PTH from parathyroid chief cells.",
           "href": "thyroid.html#stage=micro&part=ty-s-parathyroid"
+        }
+      ]
+    },
+    {
+      "id": "adrenal-depth",
+      "title": "Adrenal \u2192 cortical zones \u2192 distinct endocrine signals",
+      "intro": "Separate source anatomy from an original qualitative teaching concept.",
+      "steps": [
+        {
+          "id": "source",
+          "title": "Inspect source coverage",
+          "task": "Read supplied anatomy identities before entering the separate adrenal teaching concept.",
+          "href": "adrenal.html"
+        },
+        {
+          "id": "tissues",
+          "title": "Separate cortex and medulla",
+          "task": "Compare the two endocrine tissues and their blood destination.",
+          "href": "adrenal.html#stage=micro&part=ad-s-medulla",
+          "sources": [
+            "columbia-adrenal"
+          ]
+        },
+        {
+          "id": "zones",
+          "title": "Compare cortical outputs",
+          "task": "Match cortical zones with mineralocorticoids, glucocorticoids and adrenal androgens.",
+          "href": "adrenal.html#stage=micro&part=ad-s-glomerulosa",
+          "sources": [
+            "yale-adrenal"
+          ]
+        },
+        {
+          "id": "control",
+          "title": "Compare cortical stimuli",
+          "task": "Contrast ACTH with angiotensin II and potassium as distinct regulatory inputs.",
+          "href": "adrenal.html#stage=micro&part=ad-s-raas",
+          "sources": [
+            "csu-acth",
+            "csu-raas"
+          ]
+        },
+        {
+          "id": "neural",
+          "title": "Trace medullary signalling",
+          "task": "Follow sympathetic input to chromaffin cells and catecholamine release.",
+          "href": "adrenal.html#stage=micro&part=ad-s-sympathetic",
+          "sources": [
+            "csu-medulla"
+          ]
         }
       ]
     }
@@ -2525,6 +2575,134 @@
       "expertReviewer": null,
       "expertReviewedAt": null,
       "contentVersion": "0.17.0"
+    },
+    {
+      "id": "adrenal-zones",
+      "prompt": "Which pairing describes a principal cortical output?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Glomerulosa \u2192 mineralocorticoids"
+        },
+        {
+          "id": "1",
+          "text": "Glomerulosa \u2192 catecholamines"
+        },
+        {
+          "id": "2",
+          "text": "Medulla \u2192 adrenal androgens"
+        },
+        {
+          "id": "3",
+          "text": "Chromaffin cell \u2192 cortisol"
+        }
+      ],
+      "answer": "0",
+      "explanation": "The glomerulosa produces mineralocorticoids such as aldosterone.",
+      "sources": [
+        "yale-adrenal"
+      ],
+      "href": "adrenal.html#stage=micro&part=ad-s-glomerulosa",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.17.0"
+    },
+    {
+      "id": "adrenal-blood",
+      "prompt": "Where do adrenal endocrine outputs go?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Into an excretory duct"
+        },
+        {
+          "id": "1",
+          "text": "Into the circulation"
+        },
+        {
+          "id": "2",
+          "text": "Only into the capsule"
+        },
+        {
+          "id": "3",
+          "text": "Into an external body cavity"
+        }
+      ],
+      "answer": "1",
+      "explanation": "Endocrine secretion delivers hormones to blood.",
+      "sources": [
+        "columbia-adrenal"
+      ],
+      "href": "adrenal.html#stage=micro&part=ad-s-blood",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.17.0"
+    },
+    {
+      "id": "adrenal-aldosterone",
+      "prompt": "Which signals stimulate aldosterone secretion?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Only ACTH in every circumstance"
+        },
+        {
+          "id": "1",
+          "text": "Only medullary acetylcholine"
+        },
+        {
+          "id": "2",
+          "text": "Angiotensin II and increased blood potassium"
+        },
+        {
+          "id": "3",
+          "text": "A follicular colloid signal"
+        }
+      ],
+      "answer": "2",
+      "explanation": "Aldosterone regulation includes angiotensin II and potassium.",
+      "sources": [
+        "csu-raas"
+      ],
+      "href": "adrenal.html#stage=micro&part=ad-s-raas",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.17.0"
+    },
+    {
+      "id": "adrenal-control",
+      "prompt": "Which input\u2013output pairing fits the medulla?",
+      "options": [
+        {
+          "id": "0",
+          "text": "TSH \u2192 cortical steroids"
+        },
+        {
+          "id": "1",
+          "text": "ACTH \u2192 every adrenal output"
+        },
+        {
+          "id": "2",
+          "text": "Angiotensin II \u2192 chromaffin catecholamines"
+        },
+        {
+          "id": "3",
+          "text": "Preganglionic sympathetic input \u2192 chromaffin catecholamines"
+        }
+      ],
+      "answer": "3",
+      "explanation": "Neural acetylcholine stimulates medullary chromaffin secretion.",
+      "sources": [
+        "csu-medulla"
+      ],
+      "href": "adrenal.html#stage=micro&part=ad-s-sympathetic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.17.0"
     }
   ],
   "sources": [
@@ -3099,6 +3277,38 @@
       "url": "https://histologylab.ctl.columbia.edu/lab13/parathyroid/",
       "section": "Parathyroid chief cells and PTH",
       "use": "Primary university teaching source for a bounded identity comparison; no inferred parathyroid mesh or calcium simulation.",
+      "accessed": "2026-10-22"
+    },
+    {
+      "id": "yale-adrenal",
+      "title": "Yale Histology: Endocrine Systems Lab",
+      "url": "https://medcell.org/histology/endocrine_systems_lab.php",
+      "section": "Adrenal Gland",
+      "use": "Qualitative cortical zones, steroid classes and example hormones.",
+      "accessed": "2026-10-22"
+    },
+    {
+      "id": "columbia-adrenal",
+      "title": "Columbia University: Adrenal Gland",
+      "url": "https://histologylab.ctl.columbia.edu/lab13/adrenal-gland/",
+      "section": "Capsule, cortex, medulla and vasculature",
+      "use": "Separate tissue compartments and endocrine blood destination.",
+      "accessed": "2026-10-22"
+    },
+    {
+      "id": "csu-raas",
+      "title": "Colorado State University: Renin-Angiotensin System",
+      "url": "https://vivo.colostate.edu/hbooks/pathphys/endocrine/otherendo/ras.html",
+      "section": "Aldosterone regulation",
+      "use": "Angiotensin II and blood potassium as aldosterone stimuli.",
+      "accessed": "2026-10-22"
+    },
+    {
+      "id": "csu-medulla",
+      "title": "Colorado State University: Adrenal Medullary Hormones",
+      "url": "https://vivo.colostate.edu/hbooks/pathphys/endocrine/adrenal/medhormones.html",
+      "section": "Catecholamines and secretion control",
+      "use": "Chromaffin catecholamines and preganglionic sympathetic stimulation.",
       "accessed": "2026-10-22"
     }
   ]

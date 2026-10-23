@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "version": "0.26.0",
+  "entries": 2,
+  "originalFiles": 2,
+  "verticesCompared": 3149,
+  "normalsCompared": 3149,
+  "orderedTrianglesCompared": 6290,
+  "topology": {
+    "ad-male-fj3129": {
+      "sourceIndexBoundaryEdges": 0,
+      "sourceIndexNonManifoldEdges": 0
+    },
+    "ad-male-fj3130": {
+      "sourceIndexBoundaryEdges": 0,
+      "sourceIndexNonManifoldEdges": 0
+    }
+  },
+  "earlier3DAssetsPreserved": 35,
+  "assets": {
+    "assets/male-adrenal.glb": "ced781ea1f6f619f58c2f11abd4ac6a35caf67b37ac2b71e87b93e48bdb8e628"
+  },
+  "medicalApproval": false,
+  "browserTested": false
+}

@@ -1,0 +1,26 @@
+{
+  "release": "0.26.0",
+  "date": "2026-10-23",
+  "status": "passed_scoped_dom_svg_fallback",
+  "browser": "Supported cloud Chrome / managed Sites preview",
+  "sourceSelectionsInspected": 2,
+  "femaleControlDisabled": true,
+  "pointerConceptTargets": 12,
+  "keyboard": "List End/ArrowUp/Enter and SVG Enter; selected detail and URL verified.",
+  "savedReloadedState": true,
+  "clipboard": "Success toast and matching canonical URL read from browser clipboard.",
+  "searchHideRestore": true,
+  "correctionContext": "Actual selected endocrine blood destination link opens adrenal/ad-s-blood. No report submitted.",
+  "lesson": "Five-step adrenal route opens correctly; 17 routes, 84 steps and 64 practice questions displayed.",
+  "visualInspection": [
+    "Upper and lower concept diagram",
+    "Offline front/back source projections"
+  ],
+  "screenshot": "docs/qa/adrenal-concept-browser.jpg",
+  "webglTested": false,
+  "medicalApproval": false,
+  "browserTested": false,
+  "limitations": [
+    "WebGL 2 could not initialize. Source-list and explanatory fallback available; focus/isolation disabled. Actual browser 3D, device performance, accessibility, learner and expert acceptance remain open."
+  ]
+}

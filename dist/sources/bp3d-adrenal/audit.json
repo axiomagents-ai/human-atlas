@@ -1,0 +1,235 @@
+{
+  "dataset": "BodyParts3D 4.0 male IS-A99",
+  "archiveSHA256": "40665852c49f218326590e204db91064a1ecfc3c6f8cbd7bbbcaac62c7cd409e",
+  "metadataSHA256": "ff0df5b446ab3cf5e6f7edeff2ee6ec181bee18ec6e71c0e964c7d72681e8761",
+  "entries": [
+    {
+      "file": "FJ3129.obj",
+      "element": "FJ3129",
+      "concept": "FMA15630",
+      "sourceHeader": {
+        "Compatibility version": "4.0",
+        "File ID": "FJ3129",
+        "Representation ID": "BP9014",
+        "Build-up logic": "FMA 3.0 is_a",
+        "Concept ID": "FMA15630",
+        "English name": "Left adrenal gland"
+      },
+      "bytes": 247431,
+      "sha256": "bff9553c5d66c854bb54577136eb734dfd004075323013456f1e995ac8f8e545",
+      "positions": 2000,
+      "normals": 2000,
+      "triangles": 3996,
+      "sourcePositionFloat64SHA256": "8f8100c60b9f77ec23fa3675da0f80fef12716dfb8b45919676d8b5e24b6c676",
+      "sourceNormalFloat64SHA256": "145932fb7581723cea3e4003b9a4eb112703090964ea27ba00108a14303a8ae0",
+      "convertedPositionSHA256": "04a85221a253ed79ba25960c8f065f4876987df1a320f989ae876d225878e87a",
+      "convertedNormalSHA256": "59b13931e6ba4915fdf082c87ec4057d6d45155a496b1612a1ad491b0014fd18",
+      "u32IndexSHA256": "76e1a4232434a4e5698d30431d8856a7ba23502c32ef00a971553bd951d19630",
+      "sourceBoundsMM": [
+        [
+          27.315,
+          -83.2855,
+          1063.34
+        ],
+        [
+          75.4916,
+          -63.135,
+          1108.22
+        ]
+      ],
+      "convertedBoundsM": [
+        [
+          0.02731500007212162,
+          1.0633399486541748,
+          0.06313499808311462
+        ],
+        [
+          0.07549159973859787,
+          1.1082199811935425,
+          0.08328550308942795
+        ]
+      ],
+      "sourceIndexBoundaryEdges": 0,
+      "sourceIndexNonManifoldEdges": 0,
+      "maximumEdgeIncidence": 2,
+      "repeatedIndexTriangles": 0,
+      "zeroAreaConvertedTriangles": 0,
+      "duplicateOrientedPositionNormalTriangles": 0,
+      "allConceptMappings": [
+        {
+          "concept id": "FMA9604",
+          "name": "adrenal gland",
+          "element file id": "FJ3129"
+        },
+        {
+          "concept id": "FMA15630",
+          "name": "left adrenal gland",
+          "element file id": "FJ3129"
+        },
+        {
+          "concept id": "FMA55661",
+          "name": "parenchymatous organ",
+          "element file id": "FJ3129"
+        },
+        {
+          "concept id": "FMA55663",
+          "name": "corticomedullary organ",
+          "element file id": "FJ3129"
+        },
+        {
+          "concept id": "FMA55670",
+          "name": "solid organ",
+          "element file id": "FJ3129"
+        },
+        {
+          "concept id": "FMA61775",
+          "name": "physical anatomical entity",
+          "element file id": "FJ3129"
+        },
+        {
+          "concept id": "FMA62955",
+          "name": "anatomical entity",
+          "element file id": "FJ3129"
+        },
+        {
+          "concept id": "FMA67135",
+          "name": "anatomical structure",
+          "element file id": "FJ3129"
+        },
+        {
+          "concept id": "FMA67165",
+          "name": "material anatomical entity",
+          "element file id": "FJ3129"
+        },
+        {
+          "concept id": "FMA67498",
+          "name": "organ",
+          "element file id": "FJ3129"
+        }
+      ]
+    },
+    {
+      "file": "FJ3130.obj",
+      "element": "FJ3130",
+      "concept": "FMA15629",
+      "sourceHeader": {
+        "Compatibility version": "4.0",
+        "File ID": "FJ3130",
+        "Representation ID": "BP9132",
+        "Build-up logic": "FMA 3.0 is_a",
+        "Concept ID": "FMA15629",
+        "English name": "Right adrenal gland"
+      },
+      "bytes": 137872,
+      "sha256": "c4d17a1accdd2e684d919582c36c1d51c7b6d382e221525c87e04c2575ccc3c6",
+      "positions": 1149,
+      "normals": 1149,
+      "triangles": 2294,
+      "sourcePositionFloat64SHA256": "54582aca2d34cbec5865688285fb65960aa497f198243805019e3be01022da7f",
+      "sourceNormalFloat64SHA256": "e5a946a66fc6a32e05419ff61db28436bb1c534b5444a417aa2e9ee42a0ed509",
+      "convertedPositionSHA256": "4f14f8b3fc189d1d690a72ba612ca50eaebf8a144f3a96b95426d9e7ee00e29b",
+      "convertedNormalSHA256": "dc87f9c44fa728fe18b2941fa3074acc1b43cb7425fc6f92941a54b4a72e3d7a",
+      "u32IndexSHA256": "69b2313e88ad8d93e0fe1ceed615d7a3b47d791cf0b6b80e8193554c465509b4",
+      "sourceBoundsMM": [
+        [
+          -62.5344,
+          -102.342,
+          1045.52
+        ],
+        [
+          -30.6302,
+          -75.1055,
+          1087.8
+        ]
+      ],
+      "convertedBoundsM": [
+        [
+          -0.062534399330616,
+          1.0455199480056763,
+          0.07510550320148468
+        ],
+        [
+          -0.03063019923865795,
+          1.0878000259399414,
+          0.10234200209379196
+        ]
+      ],
+      "sourceIndexBoundaryEdges": 0,
+      "sourceIndexNonManifoldEdges": 0,
+      "maximumEdgeIncidence": 2,
+      "repeatedIndexTriangles": 0,
+      "zeroAreaConvertedTriangles": 0,
+      "duplicateOrientedPositionNormalTriangles": 0,
+      "allConceptMappings": [
+        {
+          "concept id": "FMA9604",
+          "name": "adrenal gland",
+          "element file id": "FJ3130"
+        },
+        {
+          "concept id": "FMA15629",
+          "name": "right adrenal gland",
+          "element file id": "FJ3130"
+        },
+        {
+          "concept id": "FMA55661",
+          "name": "parenchymatous organ",
+          "element file id": "FJ3130"
+        },
+        {
+          "concept id": "FMA55663",
+          "name": "corticomedullary organ",
+          "element file id": "FJ3130"
+        },
+        {
+          "concept id": "FMA55670",
+          "name": "solid organ",
+          "element file id": "FJ3130"
+        },
+        {
+          "concept id": "FMA61775",
+          "name": "physical anatomical entity",
+          "element file id": "FJ3130"
+        },
+        {
+          "concept id": "FMA62955",
+          "name": "anatomical entity",
+          "element file id": "FJ3130"
+        },
+        {
+          "concept id": "FMA67135",
+          "name": "anatomical structure",
+          "element file id": "FJ3130"
+        },
+        {
+          "concept id": "FMA67165",
+          "name": "material anatomical entity",
+          "element file id": "FJ3130"
+        },
+        {
+          "concept id": "FMA67498",
+          "name": "organ",
+          "element file id": "FJ3130"
+        }
+      ]
+    }
+  ],
+  "exactTriangleOverlaps": [],
+  "totals": {
+    "objects": 2,
+    "positions": 3149,
+    "normals": 3149,
+    "triangles": 6290
+  },
+  "coverage": {
+    "male": 2,
+    "female": 0
+  },
+  "caveats": [
+    "Only adrenal gland elements are retained; no cortex or medulla segmentation.",
+    "Generic FMA9604 adrenal gland aggregates same left/right unique objects; do not duplicate.",
+    "Exact triangle overlap test does not establish lumen patency, functional volume or absence of spatial intersection.",
+    "Source header volumes retained raw, not app measurements.",
+    "No source cortex, medulla, zone, cell or hormone geometry; male constructed reference only, no female substitution."
+  ]
+}

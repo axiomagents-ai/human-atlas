@@ -1,6 +1,6 @@
 {
-  "release": "0.25.0",
-  "asOf": "2026-10-22",
+  "release": "0.26.0",
+  "asOf": "2026-10-23",
   "acceptedPhases": [],
   "medicalApproval": false,
   "policy": "A prototype is not an accepted phase. Work in phase order on runnable tasks; record external blockers instead of inventing sign-off. Later draft engineering can proceed after documenting an earlier external blocker, but cannot imply that earlier phase is complete.",
@@ -13,7 +13,8 @@
         "Expert appointments and budgets are not secured.",
         "Female complete skeleton source is unresolved."
       ],
-      "acceptance": "Every imported asset has an explicit licence, origin, transformations, source version and a review route."
+      "acceptance": "Every imported asset has an explicit licence, origin, transformations, source version and a review route.",
+      "implemented": []
     },
     {
       "phase": 1,
@@ -39,7 +40,8 @@
         "Human histology/eye and structural-biology approval absent.",
         "Browser transitions and devices not accepted."
       ],
-      "acceptance": "Organ, tissue, defined cell and experimental molecule connected with explicit scale, species, specimen, representation and source context."
+      "acceptance": "Organ, tissue, defined cell and experimental molecule connected with explicit scale, species, specimen, representation and source context.",
+      "implemented": []
     },
     {
       "phase": 3,
@@ -93,6 +95,7 @@
       "title": "Organ systems and expanded eye",
       "status": "partial_prototype",
       "remaining": [
+        "Adrenal coverage remains partial: no female source geometry, segmented capsule/cortex/medulla/zones, vessels, nerves or cells. Independent endocrine/histology/illustration and actual WebGL/device acceptance remain open.",
         "Thyroid gland geometry absent in bounded checked HRA/BP3D sources: no male/female gland, lobes/isthmus, parathyroid or source microscopic tissue. Teaching content and illustration require endocrine/histology review; no measured hormones or clinical function inference. Do not repeat the same source search without new source evidence.",
         "Thymus coverage remains partial: source age and degree of involution unspecified, male right lobe open boundaries, metadata version inconsistencies, no segmented cortex/medulla, vessels, epithelial stroma, thymocytes or Hassall corpuscles. Independent immunology/histology/illustration and actual WebGL/device interpretation remain open.",
         "Lymph-node coverage is partial: Ce3D mouse/human provenance and exact specimen mapping unresolved, blood-name versus lymph-label vascular identity conflict, female medulla/vascular nonmanifold source topology. No human donor, complete nodal network, connected sinus/vascular lumens, cell registration or functional immune/flow model. Independent scientific/WebGL/device acceptance open.",
@@ -126,7 +129,8 @@
         "Separate female/male HRA spleen references: five source surface patches each, 13579 positions/normals and 25416 ordered triangles preserved. Open patch boundaries, source surface versus FMA impression wording and female source-version mismatch remain explicit. Original 12-target blood/pulp/immune tissue concept has no microscopic registration or universal microcirculation model.",
         "Qualified HRA lymph-node catalogue models: seven objects each, 252530 exact source positions/normals and 509326 triangles preserved. Ce3D mouse-research provenance is distinct from human donor anatomy. Conflicting vascular identity is unresolved, omitted from default presets and unmatched on reference switch. Original 12-target lymph-space/immune-tissue/HEV concept remains separate from source models.",
         "Separate HRA thymus references: two lobe surfaces each, all3334 positions/normals and6594 ordered triangles preserved. Source age unspecified, female internal-version and male metadata citation/title differences retained. Original12-target thymocyte/stroma/tissue/selection concept has no age attribution, fixed selection-site pipeline or microscopic registration.",
-        "Concept-only thyroid module with explicit female/male geometry gaps. Checked2292 HRA paths,4 BodyParts3D tables and2234 pinned OBJ headers contain no gland geometry; thyroid cartilage/arteries/muscles are not substituted. Original12-target follicle/polarity/thyroglobulin/T3T4/C-cell versus PTH diagram; no3D geometry or source registration."
+        "Concept-only thyroid module with explicit female/male geometry gaps. Checked2292 HRA paths,4 BodyParts3D tables and2234 pinned OBJ headers contain no gland geometry; thyroid cartilage/arteries/muscles are not substituted. Original12-target follicle/polarity/thyroglobulin/T3T4/C-cell versus PTH diagram; no3D geometry or source registration.",
+        "Bounded BodyParts3D male adrenal study: two unique left/right gland surfaces retain 3149 source positions/normals and 6290 ordered triangles. Female source unavailable; generic aggregate not duplicated. Twelve separate cortical/medullary/endocrine concepts without microscopic registration or hormone dynamics."
       ]
     },
     {
@@ -168,8 +172,8 @@
       ],
       "acceptance": "Progressive lessons and meaningful assessments; optional tutor only with approved retrieval/citations and an authorized service.",
       "implemented": [
-        "Sixteen guided study routes with 79 explicit steps, valid source-specific study links and browser-local marks.",
-        "Sixty source-linked draft self-check questions with deterministic answer evaluation, explanations, related-study links and local progress invalidated on content-version change. Core learning uses no AI backend."
+        "Seventeen guided study routes with 84 explicit steps, valid source-specific study links and browser-local marks.",
+        "Sixty-four source-linked draft self-check questions with deterministic answer evaluation, explanations, related-study links and local progress invalidated on content-version change. Core learning uses no AI backend."
       ]
     },
     {
@@ -183,7 +187,7 @@
       ],
       "acceptance": "All relevant review gates pass with evidence, accessibility/performance acceptance, corrections process and verified rollback.",
       "implemented": [
-        "Review/remaining-work page and local correction form with 1240 whitelisted contexts across 28 modules. Download/copy exports are explicitly not submitted or assigned.",
+        "Review/remaining-work page and local correction form with 1258 whitelisted contexts across 29 modules. Download/copy exports are explicitly not submitted or assigned.",
         "Dated release file inventory and local byte-integrity/per-object-size checks. Supported-helper package bytes and extraction are verified before native private deployment."
       ]
     },
@@ -202,24 +206,17 @@
   ],
   "lastImplementationMilestone": {
     "phase": 5,
-    "additionalDraftPhases": [
-      6,
-      8,
-      9,
-      10
-    ],
-    "title": "Thyroid source-gap audit and separate follicular/endocrine concepts",
-    "status": "concept_requirements_implemented_geometry_unavailable",
-    "release": "0.25.0",
-    "evidence": "data/thyroid-evidence.json",
+    "title": "Adrenal source glands and separate endocrine concepts",
+    "status": "partial_requirement_implemented_integrity_checked",
+    "release": "0.26.0",
+    "evidence": "data/adrenal-evidence.json",
     "additionalEvidence": [
-      "data/thyroid-source-check.json",
-      "data/thyroid-check.json",
-      "data/thyroid-browser-check.json",
-      "data/learning-review-check.json",
-      "data/release-integrity.json"
+      "data/adrenal-source-check.json",
+      "data/adrenal-check.json",
+      "data/adrenal-browser-check.json",
+      "data/learning-review-check.json"
     ],
-    "sourceGeometryImported": 0,
+    "sourceGeometryImported": 2,
     "browserTested": false,
     "browserTextSchematicSmokeTested": true,
     "webglTested": false,
@@ -227,7 +224,7 @@
   },
   "nextRunnable": {
     "phase": 5,
-    "requirement": "Audit a bounded adrenal source module: actual reference coverage, source identities/topology and missing layers. Keep cortex/medulla, steroid/catecholamine and endocrine-route concepts separate from gross geometry; no invented tissue registration or hormone dynamics. Thyroid geometry remains an explicit source blocker.",
+    "requirement": "Audit bounded pituitary source availability, reference coverage, source identity and missing structures. Keep anterior/posterior tissue and endocrine relationships separate from gross geometry, without invented hypothalamic connections, source registration or measured hormone dynamics.",
     "earlierOpenGates": [
       "Complete female whole-body coverage and lumbar numbering",
       "Complete bone/joint inventory, source-role interpretation and regional acceptance",

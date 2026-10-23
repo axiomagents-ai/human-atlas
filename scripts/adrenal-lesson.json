@@ -1,0 +1,312 @@
+{
+  "parts": [
+    {
+      "id": "ad-s-capsule",
+      "name": "Connective-tissue capsule",
+      "text": "A connective-tissue capsule surrounds the adrenal gland.",
+      "detail": "This supporting boundary is distinct from hormone-producing tissue.",
+      "sources": [
+        "columbia-adrenal"
+      ],
+      "stage": "micro",
+      "step": 1,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.26.0"
+    },
+    {
+      "id": "ad-s-cortex",
+      "name": "Adrenal cortex",
+      "text": "The outer cortex produces steroid hormones.",
+      "detail": "Its endocrine tissue differs from the medulla; steroid synthesis uses cholesterol.",
+      "sources": [
+        "yale-adrenal"
+      ],
+      "stage": "micro",
+      "step": 2,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.26.0"
+    },
+    {
+      "id": "ad-s-glomerulosa",
+      "name": "Zona glomerulosa",
+      "text": "The outer cortical zone produces mineralocorticoids, including aldosterone.",
+      "detail": "This identifies a principal output class, not an exclusive chemical inventory.",
+      "sources": [
+        "yale-adrenal"
+      ],
+      "stage": "micro",
+      "step": 3,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.26.0"
+    },
+    {
+      "id": "ad-s-fasciculata",
+      "name": "Zona fasciculata",
+      "text": "This cortical zone produces glucocorticoids, including cortisol.",
+      "detail": "The example connects a zone with a hormone class without assigning a secretion rate.",
+      "sources": [
+        "yale-adrenal"
+      ],
+      "stage": "micro",
+      "step": 4,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.26.0"
+    },
+    {
+      "id": "ad-s-reticularis",
+      "name": "Zona reticularis",
+      "text": "The inner cortical zone produces adrenal androgens.",
+      "detail": "Zone names describe cortical organisation; their drawn widths are not measurements.",
+      "sources": [
+        "yale-adrenal"
+      ],
+      "stage": "micro",
+      "step": 5,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.26.0"
+    },
+    {
+      "id": "ad-s-medulla",
+      "name": "Adrenal medulla",
+      "text": "Medullary endocrine tissue differs from the surrounding steroid-producing cortex.",
+      "detail": "A teaching section separates these identities without claiming that every specimen section contains both.",
+      "sources": [
+        "columbia-adrenal"
+      ],
+      "stage": "micro",
+      "step": 6,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.26.0"
+    },
+    {
+      "id": "ad-s-chromaffin",
+      "name": "Chromaffin cell",
+      "text": "Chromaffin cells are endocrine cells of the adrenal medulla.",
+      "detail": "Their secretory identity differs from that of cortical steroid-producing cells.",
+      "sources": [
+        "csu-medulla"
+      ],
+      "stage": "micro",
+      "step": 7,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.26.0"
+    },
+    {
+      "id": "ad-s-catecholamines",
+      "name": "Medullary catecholamines",
+      "text": "The medulla releases catecholamines such as epinephrine and norepinephrine.",
+      "detail": "These hormones differ chemically from cortical steroids.",
+      "sources": [
+        "csu-medulla"
+      ],
+      "stage": "micro",
+      "step": 8,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.26.0"
+    },
+    {
+      "id": "ad-s-blood",
+      "name": "Endocrine blood destination",
+      "text": "Adrenal hormones enter the circulation.",
+      "detail": "Nearby blood spaces provide an endocrine destination; they are not an excretory duct.",
+      "sources": [
+        "columbia-adrenal"
+      ],
+      "stage": "micro",
+      "step": 9,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.26.0"
+    },
+    {
+      "id": "ad-s-acth",
+      "name": "ACTH and glucocorticoids",
+      "text": "Anterior-pituitary ACTH stimulates adrenal glucocorticoid secretion.",
+      "detail": "This relationship does not make ACTH the shared primary stimulus for all adrenal outputs.",
+      "sources": [
+        "csu-acth"
+      ],
+      "stage": "micro",
+      "step": 10,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.26.0"
+    },
+    {
+      "id": "ad-s-raas",
+      "name": "Aldosterone stimuli",
+      "text": "Angiotensin II and increased blood potassium stimulate aldosterone secretion.",
+      "detail": "This qualitative control relationship differs from the ACTH–glucocorticoid relationship.",
+      "sources": [
+        "csu-raas"
+      ],
+      "stage": "micro",
+      "step": 11,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.26.0"
+    },
+    {
+      "id": "ad-s-sympathetic",
+      "name": "Sympathetic medullary input",
+      "text": "Preganglionic sympathetic fibres stimulate chromaffin secretion.",
+      "detail": "Acetylcholine conveys this neural input; the endocrine output is catecholamine release.",
+      "sources": [
+        "csu-medulla"
+      ],
+      "stage": "micro",
+      "step": 12,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.26.0"
+    }
+  ],
+  "tour": {
+    "id": "adrenal-depth",
+    "title": "Adrenal → cortical zones → distinct endocrine signals",
+    "intro": "Separate source anatomy from an original qualitative teaching concept.",
+    "steps": [
+      {
+        "id": "source",
+        "title": "Inspect source coverage",
+        "task": "Read supplied anatomy identities before entering the separate adrenal teaching concept.",
+        "href": "adrenal.html"
+      },
+      {
+        "id": "tissues",
+        "title": "Separate cortex and medulla",
+        "task": "Compare the two endocrine tissues and their blood destination.",
+        "href": "adrenal.html#stage=micro&part=ad-s-medulla",
+        "sources": [
+          "columbia-adrenal"
+        ]
+      },
+      {
+        "id": "zones",
+        "title": "Compare cortical outputs",
+        "task": "Match cortical zones with mineralocorticoids, glucocorticoids and adrenal androgens.",
+        "href": "adrenal.html#stage=micro&part=ad-s-glomerulosa",
+        "sources": [
+          "yale-adrenal"
+        ]
+      },
+      {
+        "id": "control",
+        "title": "Compare cortical stimuli",
+        "task": "Contrast ACTH with angiotensin II and potassium as distinct regulatory inputs.",
+        "href": "adrenal.html#stage=micro&part=ad-s-raas",
+        "sources": [
+          "csu-acth",
+          "csu-raas"
+        ]
+      },
+      {
+        "id": "neural",
+        "title": "Trace medullary signalling",
+        "task": "Follow sympathetic input to chromaffin cells and catecholamine release.",
+        "href": "adrenal.html#stage=micro&part=ad-s-sympathetic",
+        "sources": [
+          "csu-medulla"
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "adrenal-zones",
+      "prompt": "Which pairing describes a principal cortical output?",
+      "options": [
+        "Glomerulosa → mineralocorticoids",
+        "Glomerulosa → catecholamines",
+        "Medulla → adrenal androgens",
+        "Chromaffin cell → cortisol"
+      ],
+      "correct": 0,
+      "explanation": "The glomerulosa produces mineralocorticoids such as aldosterone.",
+      "sources": [
+        "yale-adrenal"
+      ],
+      "href": "adrenal.html#stage=micro&part=ad-s-glomerulosa"
+    },
+    {
+      "id": "adrenal-blood",
+      "prompt": "Where do adrenal endocrine outputs go?",
+      "options": [
+        "Into an excretory duct",
+        "Into the circulation",
+        "Only into the capsule",
+        "Into an external body cavity"
+      ],
+      "correct": 1,
+      "explanation": "Endocrine secretion delivers hormones to blood.",
+      "sources": [
+        "columbia-adrenal"
+      ],
+      "href": "adrenal.html#stage=micro&part=ad-s-blood"
+    },
+    {
+      "id": "adrenal-aldosterone",
+      "prompt": "Which signals stimulate aldosterone secretion?",
+      "options": [
+        "Only ACTH in every circumstance",
+        "Only medullary acetylcholine",
+        "Angiotensin II and increased blood potassium",
+        "A follicular colloid signal"
+      ],
+      "correct": 2,
+      "explanation": "Aldosterone regulation includes angiotensin II and potassium.",
+      "sources": [
+        "csu-raas"
+      ],
+      "href": "adrenal.html#stage=micro&part=ad-s-raas"
+    },
+    {
+      "id": "adrenal-control",
+      "prompt": "Which input–output pairing fits the medulla?",
+      "options": [
+        "TSH → cortical steroids",
+        "ACTH → every adrenal output",
+        "Angiotensin II → chromaffin catecholamines",
+        "Preganglionic sympathetic input → chromaffin catecholamines"
+      ],
+      "correct": 3,
+      "explanation": "Neural acetylcholine stimulates medullary chromaffin secretion.",
+      "sources": [
+        "csu-medulla"
+      ],
+      "href": "adrenal.html#stage=micro&part=ad-s-sympathetic"
+    }
+  ]
+}

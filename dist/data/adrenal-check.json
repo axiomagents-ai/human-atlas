@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "release": "0.26.0",
+  "sourceSelections": 2,
+  "schematicTargets": 12,
+  "identifiedSourceConcepts": 2,
+  "routeCases": 55,
+  "restoredVisibilityCases": 1,
+  "unavailableReferenceRejectionCases": 2,
+  "sourceSelectionCases": 2,
+  "sourceRevealCases": 2,
+  "actualMeshVisibilityCases": 4,
+  "actualTrianglePickingCases": 4,
+  "frameCases": 6,
+  "verticesCompared": 3149,
+  "normalsCompared": 3149,
+  "orderedTrianglesCompared": 6290,
+  "prior3DAssetsPreserved": 35,
+  "medicalApproval": false,
+  "browserTested": false,
+  "limitations": [
+    "Original-source/data and actual Three.js CPU geometry only. Scoped browser DOM/SVG/fallback evidence is separate; 3D/device/medical acceptance remains open."
+  ]
+}

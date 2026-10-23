@@ -1,0 +1,24 @@
+{
+  "dataset": "BodyParts3D4.0 male IS-A99 constructed reference",
+  "archive": {
+    "filename": "isa_BP3D_4.0_obj_99.zip",
+    "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_BP3D_4.0_obj_99.zip",
+    "sha256": "40665852c49f218326590e204db91064a1ecfc3c6f8cbd7bbbcaac62c7cd409e"
+  },
+  "metadata": "isa_element_parts.txt",
+  "sourceAge": "Not established; no age, population norm or sex-difference claim",
+  "publisherLicenseURL": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+  "publisherCurrentLicense": "CC BY4.0 (verified2026-10-22); full page retained",
+  "legacyHeaderLicense": "Original OBJ headers retain earlier CC BY-SA2.1Japan wording unchanged",
+  "transformations": [
+    "Positions (x,z,-y)/1000 to metres, Float32.",
+    "Normals (nx,nz,-ny), Float32, no recomputation.",
+    "Each original ordered triangle and source vertex/normal order retained. No decimation, repair, welding, mirroring or source registration."
+  ],
+  "limits": [
+    "Female geometry unavailable. No cortex, medulla, zonation, capsule, cells, vascular lumens, hormone measurements or functional volumes.",
+    "Source header volume and bounds are raw source metadata, not app measurements.",
+    "Unrelated suprarenal vessels remain unimported.",
+    "Source-index boundary/nonmanifold zero does not establish biological closure, vascular patency or tissue-volume validity."
+  ]
+}

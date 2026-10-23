@@ -1,5 +1,5 @@
 {
-  "version": "0.25.0",
+  "version": "0.26.0",
   "modules": [
     {
       "id": "body",
@@ -7065,6 +7065,97 @@
       ]
     },
     {
+      "id": "adrenal",
+      "title": "Adrenal glands & endocrine routes",
+      "href": "adrenal.html",
+      "targets": [
+        {
+          "id": "ad-male-fj3129",
+          "name": "Left adrenal gland",
+          "href": "adrenal.html#stage=anatomy&reference=male&structure=ad-male-fj3129",
+          "reference": "male"
+        },
+        {
+          "id": "ad-male-fj3130",
+          "name": "Right adrenal gland",
+          "href": "adrenal.html#stage=anatomy&reference=male&structure=ad-male-fj3130",
+          "reference": "male"
+        },
+        {
+          "id": "ad-s-capsule",
+          "name": "Connective-tissue capsule",
+          "href": "adrenal.html#stage=micro&part=ad-s-capsule",
+          "reference": null
+        },
+        {
+          "id": "ad-s-cortex",
+          "name": "Adrenal cortex",
+          "href": "adrenal.html#stage=micro&part=ad-s-cortex",
+          "reference": null
+        },
+        {
+          "id": "ad-s-glomerulosa",
+          "name": "Zona glomerulosa",
+          "href": "adrenal.html#stage=micro&part=ad-s-glomerulosa",
+          "reference": null
+        },
+        {
+          "id": "ad-s-fasciculata",
+          "name": "Zona fasciculata",
+          "href": "adrenal.html#stage=micro&part=ad-s-fasciculata",
+          "reference": null
+        },
+        {
+          "id": "ad-s-reticularis",
+          "name": "Zona reticularis",
+          "href": "adrenal.html#stage=micro&part=ad-s-reticularis",
+          "reference": null
+        },
+        {
+          "id": "ad-s-medulla",
+          "name": "Adrenal medulla",
+          "href": "adrenal.html#stage=micro&part=ad-s-medulla",
+          "reference": null
+        },
+        {
+          "id": "ad-s-chromaffin",
+          "name": "Chromaffin cell",
+          "href": "adrenal.html#stage=micro&part=ad-s-chromaffin",
+          "reference": null
+        },
+        {
+          "id": "ad-s-catecholamines",
+          "name": "Medullary catecholamines",
+          "href": "adrenal.html#stage=micro&part=ad-s-catecholamines",
+          "reference": null
+        },
+        {
+          "id": "ad-s-blood",
+          "name": "Endocrine blood destination",
+          "href": "adrenal.html#stage=micro&part=ad-s-blood",
+          "reference": null
+        },
+        {
+          "id": "ad-s-acth",
+          "name": "ACTH and glucocorticoids",
+          "href": "adrenal.html#stage=micro&part=ad-s-acth",
+          "reference": null
+        },
+        {
+          "id": "ad-s-raas",
+          "name": "Aldosterone stimuli",
+          "href": "adrenal.html#stage=micro&part=ad-s-raas",
+          "reference": null
+        },
+        {
+          "id": "ad-s-sympathetic",
+          "name": "Sympathetic medullary input",
+          "href": "adrenal.html#stage=micro&part=ad-s-sympathetic",
+          "reference": null
+        }
+      ]
+    },
+    {
       "id": "proteasome",
       "title": "Human 20S proteasome",
       "href": "molecular.html#entry=proteasome",
@@ -7601,6 +7692,30 @@
           "id": "thyroid-cell",
           "name": "Which pairing identifies separate endocrine sources?",
           "href": "learn.html#mode=practice&question=thyroid-cell",
+          "reference": null
+        },
+        {
+          "id": "adrenal-zones",
+          "name": "Which pairing describes a principal cortical output?",
+          "href": "learn.html#mode=practice&question=adrenal-zones",
+          "reference": null
+        },
+        {
+          "id": "adrenal-blood",
+          "name": "Where do adrenal endocrine outputs go?",
+          "href": "learn.html#mode=practice&question=adrenal-blood",
+          "reference": null
+        },
+        {
+          "id": "adrenal-aldosterone",
+          "name": "Which signals stimulate aldosterone secretion?",
+          "href": "learn.html#mode=practice&question=adrenal-aldosterone",
+          "reference": null
+        },
+        {
+          "id": "adrenal-control",
+          "name": "Which input–output pairing fits the medulla?",
+          "href": "learn.html#mode=practice&question=adrenal-control",
           "reference": null
         }
       ]

@@ -1,0 +1,63 @@
+{
+  "date": "2026-10-22",
+  "upstreamCommit": "b036a91aaf7234f462b1249d4a5f4fb0e982f412",
+  "currentHead": "b036a91aaf7234f462b1249d4a5f4fb0e982f412",
+  "hra": {
+    "paths": 2292,
+    "truncated": false,
+    "adrenalOrSuprarenalPaths": []
+  },
+  "sourceChoice": "Bounded alternative: BodyParts3D4.0 male IS-A99 archive",
+  "referenceCoverage": {
+    "male": 2,
+    "female": 0
+  },
+  "sourceElements": [
+    "FJ3129",
+    "FJ3130"
+  ],
+  "excludedGenericAggregate": "FMA9604 contains these same two elements; not duplicated",
+  "scopeLimit": "No HRA model in this pinned/current GitHub release tree. Does not prove universal unavailability elsewhere. Female source not supplied here.",
+  "inputs": [
+    {
+      "file": "hra-tree.json",
+      "bytes": 594715,
+      "sha256": "01365974785c6705e9d4681beb905f72572ab48abac33f7a0656bf22afa90fc2"
+    },
+    {
+      "file": "current-head.json",
+      "bytes": 5487,
+      "sha256": "32bd581e7bb2c8606630750f75c1951e6c4d1df03bb71e63de11ce898416ae7f"
+    },
+    {
+      "file": "isa_element_parts.txt",
+      "bytes": 1081344,
+      "sha256": "ff0df5b446ab3cf5e6f7edeff2ee6ec181bee18ec6e71c0e964c7d72681e8761"
+    },
+    {
+      "file": "isa_parts_list_e.txt",
+      "bytes": 128086,
+      "sha256": "ab7796deedd49205e77f3609a1cb8c53e2bbee14ecb5c9a6ca05227469780513"
+    },
+    {
+      "file": "partof_element_parts.txt",
+      "bytes": 651179,
+      "sha256": "3f5f6df1028eb122b30de77c711597b6bb8e5541658e5985859fd228adbf88ea"
+    },
+    {
+      "file": "partof_parts_list_e.txt",
+      "bytes": 59351,
+      "sha256": "9224080557053e6f1322f1e13ab27f0ecde0db19bb3b505f0631afad230eeebd"
+    },
+    {
+      "file": "ontology-check.json",
+      "bytes": 1384,
+      "sha256": "f2b918e7d52feb0c5bffa350c148a5c4de23496027ddcb71a46230b92d0c9e86"
+    },
+    {
+      "file": "publisher-license.html",
+      "bytes": 14694,
+      "sha256": "f2d38d23259855d1af19a0090b02acfc808a69c6c48212a7b09fa69136846db9"
+    }
+  ]
+}
