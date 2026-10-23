@@ -1,0 +1,27 @@
+{
+  "release": "0.27.0",
+  "date": "2026-10-23",
+  "status": "passed_scoped_dom_svg_fallback",
+  "browser": "Supported cloud Chrome / managed Sites preview",
+  "sourceSelectionsInspected": 1,
+  "femaleControlDisabled": true,
+  "sourceIdentity": "FJ1796 / FMA13889; 609 vertices / 1164 triangles displayed.",
+  "pointerConceptTargets": 12,
+  "keyboard": "List End focuses pi-s-release, ArrowUp focuses pi-s-pituicyte, Enter selects; SVG Enter also selects.",
+  "savedReloadedState": true,
+  "clipboard": "Success toast and matching canonical URL read from browser clipboard.",
+  "searchHideRestore": "Hypophysis returns source gland, suprarenal returns zero; hide/restore and all-hidden state verified.",
+  "correctionContext": "Actual selected posterior neural tissue link opens pituitary/pi-s-posterior. No report submitted.",
+  "lesson": "Five-step pituitary route opens correctly; 18 routes, 89 steps and 68 practice questions displayed.",
+  "visualInspection": [
+    "Upper and lower concept diagram",
+    "Offline front/back source projections"
+  ],
+  "screenshot": "docs/qa/pituitary-concept-browser.jpg",
+  "webglTested": false,
+  "medicalApproval": false,
+  "browserTested": false,
+  "limitations": [
+    "WebGL 2 could not initialize. Source-list and explanatory fallback available; focus/isolation disabled. Actual browser 3D, device performance, accessibility, learner and expert acceptance remain open."
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "release": "0.26.0",
+  "release": "0.27.0",
   "asOf": "2026-10-23",
   "files": [
     {
@@ -30,17 +30,17 @@
     {
       "file": "adrenal.html",
       "bytes": 8151,
-      "sha256": "5ea820e6cc8ec9272009bcb46393166701a338c504856d1cf59eb7694c63217f"
+      "sha256": "862900215840ff7aa3592589fe85dc618ca1d66d4d86df0886970a327cb82547"
     },
     {
       "file": "adrenal.js",
-      "bytes": 16627,
-      "sha256": "acef0f70098e134b28f32ec882e60645d5bb9d8a3c1ef1d1fbb7ef7a35519c12"
+      "bytes": 16616,
+      "sha256": "bd7b5c6b0a76cd65a89fbdeec40fedb918dcebc48074710197bfd4f42286d819"
     },
     {
       "file": "app.js",
-      "bytes": 61302,
-      "sha256": "68874c84563bf6e36c5fe913c92e24d35572bfe923b2744fe40063895ade97be"
+      "bytes": 61757,
+      "sha256": "c70df64933b53df8eae9bf8b658968533f1819b5b5135b72ecbba97f845ce37f"
     },
     {
       "file": "assets/bone-tissue/genthial-2017-figure8.jpg",
@@ -183,6 +183,11 @@
       "sha256": "a58cc20f203e07dd707743b1f35738dddd9b3bfe09ca89ff94e23765b4011cdb"
     },
     {
+      "file": "assets/male-pituitary.glb",
+      "bytes": 29812,
+      "sha256": "f3014b01f21e9f6c88ebd3adc05cb44aeea33358d72e1be89aeb6ad6fe1875f1"
+    },
+    {
       "file": "assets/male-shoulder.glb",
       "bytes": 3261300,
       "sha256": "79e8b0e014183156ce5b32e38cfb3f0bdda5cbd67464d10d3863a56771af8f80"
@@ -315,7 +320,7 @@
     {
       "file": "biliary.html",
       "bytes": 8130,
-      "sha256": "d206f573972ecab94a7d1ccebbe08d0c25d57f40d0a144cf6302ccc2132c211c"
+      "sha256": "990726f95100240ec4c87ca79eeafc6fb599494214d1db560c54277aa51eeae9"
     },
     {
       "file": "biliary.js",
@@ -375,7 +380,7 @@
     {
       "file": "colon.html",
       "bytes": 8315,
-      "sha256": "2794a4b0f532ef65c6648959d39d3963dbc1738f923bb79dd80e3e5128914dd3"
+      "sha256": "b360261b77f0edd48f70b864e1596e9964084b0006701e35a3a315d9e46d1556"
     },
     {
       "file": "colon.js",
@@ -424,8 +429,8 @@
     },
     {
       "file": "data/assets.json",
-      "bytes": 16437,
-      "sha256": "f7dec9e8cbbe3f0e91d3abf8e6c7a080c43371ab86ff36b586d6e7862f916ebd"
+      "bytes": 16887,
+      "sha256": "6b1453f38dd578ca57586eeb2dddbdbfe8bb2e512aa92bf32142b8d38fa9db10"
     },
     {
       "file": "data/biliary-browser-check.json",
@@ -465,7 +470,7 @@
     {
       "file": "data/bone-tissue-check.json",
       "bytes": 831,
-      "sha256": "96fc029f9c1e29d46681a77b6a5c5bd2e5a6da64671dbae8e86c40c969acf4bb"
+      "sha256": "d70784066fb33dc53e27304370ba6d8e3de867c0bd99dfc824198d238b58f86a"
     },
     {
       "file": "data/bone-tissue-evidence.json",
@@ -505,7 +510,7 @@
     {
       "file": "data/coverage-evidence.json",
       "bytes": 7142,
-      "sha256": "2496eb07f1c584c4595ffbb731368ecb1bb4067e912205f3b1236c06e3c6fd2d"
+      "sha256": "f35cb613594bc12f6e8ab09216e58514ab305786569289e4a3eb578f115b366a"
     },
     {
       "file": "data/eye.json",
@@ -610,12 +615,12 @@
     {
       "file": "data/learning-review-check.json",
       "bytes": 530,
-      "sha256": "2b13f35a3658fe6c5f46a3b52ba671608cc69ce7b4b986d191eac0a15e24f426"
+      "sha256": "f26388a43484430940ec52d9485ff5f8b7b68e14fa98704da5e25e236b23edc2"
     },
     {
       "file": "data/learning.json",
-      "bytes": 118948,
-      "sha256": "d3a4fa228cff389f37793dc3a621209a4c67231abe19cf98144c647036f23285"
+      "bytes": 126701,
+      "sha256": "373a75aa860459dc699e917bf78cfa434233477aab3eae52bec741a4d9ee2fd3"
     },
     {
       "file": "data/limb-check.json",
@@ -829,8 +834,38 @@
     },
     {
       "file": "data/phase-status.json",
-      "bytes": 25339,
-      "sha256": "a16be4749bef9035949a8588788187b91671d03cfd62599ea0ac124e8691e9fa"
+      "bytes": 26164,
+      "sha256": "da14d157455a1cb0a82f0f92e61aa9349a1b86a7d1e563afb25cc287e8fedb83"
+    },
+    {
+      "file": "data/pituitary-browser-check.json",
+      "bytes": 1422,
+      "sha256": "f0525a9161cc7b1101a5a6ec19ed1f7a4eb3de42972397083eb3d4f642f84ccc"
+    },
+    {
+      "file": "data/pituitary-check.json",
+      "bytes": 732,
+      "sha256": "0a2652ae5d60f42fcbfa37742e76a88805d496522d271e70fefff759def18e62"
+    },
+    {
+      "file": "data/pituitary-evidence.json",
+      "bytes": 3900,
+      "sha256": "0ed0570205a8ee3f3bdd5ccb17b615a7731bd6cd42c41a6a0c9cf8022d9e7192"
+    },
+    {
+      "file": "data/pituitary-source-check.json",
+      "bytes": 510,
+      "sha256": "9e79bc9aecaacaaa057fefc1f154a9a19951d88158c6c52305a2b56ca689e2f3"
+    },
+    {
+      "file": "data/pituitary-sources.json",
+      "bytes": 3322,
+      "sha256": "37b43b1fccc4dd9b401c560a11edf1419de4aedf5b9de4c2e477062b05651756"
+    },
+    {
+      "file": "data/pituitary.json",
+      "bytes": 2490,
+      "sha256": "a81f273860526885a86096c4d8973ebefc3642d1dab31987549e437fc27b4969"
     },
     {
       "file": "data/proteasome-evidence.json",
@@ -844,13 +879,13 @@
     },
     {
       "file": "data/review-register.json",
-      "bytes": 69889,
-      "sha256": "ee52ba3f3501dabd6ef625783cd26b2c145beb4e592dea5b8b35e2ba1ddc7227"
+      "bytes": 71817,
+      "sha256": "e53bac959c0a15ded1197c06f9ee1b5ae729deb5d8a5e36f4a28c6dd9bac1186"
     },
     {
       "file": "data/review-targets.json",
-      "bytes": 273427,
-      "sha256": "e6d297a2abd3e4fe323bb630eab45613e769570e12931fb72258f6f2f56e447b"
+      "bytes": 277131,
+      "sha256": "366b48ca44a0546d0424137dd6225a6d27358151b44f4420dd4605ed507c4e18"
     },
     {
       "file": "data/shoulder-check.json",
@@ -879,8 +914,8 @@
     },
     {
       "file": "data/sources.json",
-      "bytes": 76721,
-      "sha256": "215a8538efb5723f85aadc748da33c1b2c4531c6728335b53fc9036e808b1b67"
+      "bytes": 79601,
+      "sha256": "849df3a2cea404456afc38130b6d6047cbcf0e9ade15d342cb184799555b1397"
     },
     {
       "file": "data/spleen-browser-check.json",
@@ -1115,7 +1150,7 @@
     {
       "file": "heart.html",
       "bytes": 8789,
-      "sha256": "5f905aab0b1e3a3007942b970b6e7ec13bb031ef07c0f9703608641c0b359803"
+      "sha256": "46787bb60ddbc3451eac29cf9c4c160058e61cf345a1a17f0e1ff86fcc5f0161"
     },
     {
       "file": "heart.js",
@@ -1129,8 +1164,8 @@
     },
     {
       "file": "index.html",
-      "bytes": 13595,
-      "sha256": "4cf6209d1947f9a481d446930d5ee3bfb3b1d303ca289ad010088bdfd0a928c3"
+      "bytes": 13734,
+      "sha256": "046b4ba13e3448e3ec03bd0cabcb796715a64f6a76e8d69802ea03d0147d1ec8"
     },
     {
       "file": "intestine-content.js",
@@ -1160,7 +1195,7 @@
     {
       "file": "intestine.html",
       "bytes": 8252,
-      "sha256": "d5a10a591658bb7ddd9d94eedc5b66ab52089923bb45a23cd025c351034caa6a"
+      "sha256": "1d4ee2f322035f3e7b62f1e6c33110dba31cde5a25f797c76935a0a780219ef0"
     },
     {
       "file": "intestine.js",
@@ -1205,7 +1240,7 @@
     {
       "file": "learn.html",
       "bytes": 2624,
-      "sha256": "20140e731d17947cb3d5a9db1484da48c8f0423f27cc29c426de37634bdc4cb2"
+      "sha256": "55ddf4b23608889daa4df5b6f985595dd59dcaeea08e3dd965772f6ac27a27ab"
     },
     {
       "file": "learning-state.js",
@@ -1270,7 +1305,7 @@
     {
       "file": "liver.html",
       "bytes": 8717,
-      "sha256": "c6df4a9db91e4390e9c6ef0275f86a4efd6bf1da469afd5f462400145198c317"
+      "sha256": "97c2bd1fae9120fc26395127a7bca12cc9fa650e645e13bee8190e08ae8eb09e"
     },
     {
       "file": "liver.js",
@@ -1310,7 +1345,7 @@
     {
       "file": "lungs.html",
       "bytes": 8916,
-      "sha256": "1ec85d1cbe9670bed19184a72140ab3eb065996511439b5023f56521b4785566"
+      "sha256": "c667efeb75f68933fae008057c34e7f403a4df2e5a290e6a14cf8e0d3b12b037"
     },
     {
       "file": "lungs.js",
@@ -1345,7 +1380,7 @@
     {
       "file": "lymph.html",
       "bytes": 8417,
-      "sha256": "1e3df182552c42f57ba922edb4fc485a23a809311b836ed1de5e44e346730d5b"
+      "sha256": "e900290ef22f7235ef3555da82f0e75cdafa67ed5368e6ba3f412e935bf1474a"
     },
     {
       "file": "lymph.js",
@@ -1425,7 +1460,7 @@
     {
       "file": "pancreas.html",
       "bytes": 8100,
-      "sha256": "2a4e21cf80cdc917d31447f741aa8cd812edc2ae717df2b36aaf7272b590c279"
+      "sha256": "5b706934fd65e58690b4a70d376fca5fab9579959908503ac1ad498c410cf68b"
     },
     {
       "file": "pancreas.js",
@@ -1453,6 +1488,41 @@
       "sha256": "dc671a0d1e7537f5f16bd1c1488c71f45695ad1941826cf9e1b778cf4c143f34"
     },
     {
+      "file": "pituitary-content.js",
+      "bytes": 7169,
+      "sha256": "741f959ba11163d9a27b119391c047d61367f9c608b481051541ec25048df2ff"
+    },
+    {
+      "file": "pituitary-map.js",
+      "bytes": 3546,
+      "sha256": "bc2f46e1ad2cc70e3817d90b04070d0d661c906e42fea4451fe426500990c347"
+    },
+    {
+      "file": "pituitary-state.js",
+      "bytes": 3455,
+      "sha256": "d6e3e3f9c9ab127909bd57bb21bbe093751c933ffdf8ba0cdc8ec94197b49a3a"
+    },
+    {
+      "file": "pituitary-viewer.js",
+      "bytes": 1977,
+      "sha256": "361fca2e8b07c0280b7496cdf0647565c982947bea13bf2795e2a22934259398"
+    },
+    {
+      "file": "pituitary.css",
+      "bytes": 1777,
+      "sha256": "88fca880fbabb2323c03c969523e87e9d3bc25d979f6d71934426a4987187386"
+    },
+    {
+      "file": "pituitary.html",
+      "bytes": 8190,
+      "sha256": "b8b3c7d3ce9f6db01ae6a3269577e63d4fa9b004505aff8f5fbe909e535d9842"
+    },
+    {
+      "file": "pituitary.js",
+      "bytes": 16721,
+      "sha256": "725719456ed9c38a5b07f5e77f8276da1506592715cdb9d5e87f7b66c4e2aafa"
+    },
+    {
       "file": "research-molecule.html",
       "bytes": 1155,
       "sha256": "9652bc6557a40d6821ac3f6e30311d54b05de3810bf343c332d23e2a4031a48f"
@@ -1475,7 +1545,7 @@
     {
       "file": "review.html",
       "bytes": 4640,
-      "sha256": "bd4d82bc9aef3a22f1aef54fba22f7a47245dc74946c37f378dd5fb4ff409b9a"
+      "sha256": "734931ed0a984831ea7370960f796ad6732f6514f42a65afba917bc55dc14c9d"
     },
     {
       "file": "review.js",
@@ -1751,6 +1821,136 @@
       "file": "sources/bp3d-detail/partof_parts_list_e.txt",
       "bytes": 59351,
       "sha256": "9224080557053e6f1322f1e13ab27f0ecde0db19bb3b505f0631afad230eeebd"
+    },
+    {
+      "file": "sources/bp3d-pituitary/archive-check.json",
+      "bytes": 238,
+      "sha256": "f100bc5e0e05614a6586ea6a2be0f090fcffe63a74a1c3a0b605761a2a740bcf"
+    },
+    {
+      "file": "sources/bp3d-pituitary/audit.json",
+      "bytes": 3997,
+      "sha256": "0b8da7514647d4ec5c74df8fc6d9945952ce1a3741087f267c8dc6f0c6974c83"
+    },
+    {
+      "file": "sources/bp3d-pituitary/audit.py",
+      "bytes": 4481,
+      "sha256": "b1b26da464071ac63ad560a47a7a9c0ec7fd994d26b76ec1c5295caae85911fe"
+    },
+    {
+      "file": "sources/bp3d-pituitary/availability.json",
+      "bytes": 2155,
+      "sha256": "30cac7e3e4d5be6b800b688043218365a14035c9a14097f7b8de4cccf05d9ae5"
+    },
+    {
+      "file": "sources/bp3d-pituitary/baseline-0.26-assets.json",
+      "bytes": 17918,
+      "sha256": "2cc42573b2bf30cf8bd187e363f1e02adb76d08907a7ee72c3368124776990b3"
+    },
+    {
+      "file": "sources/bp3d-pituitary/concept-reference-audit.md",
+      "bytes": 2663,
+      "sha256": "e95d10fe9b11209dbf6c4cb960f75673cc96b1cd671adfa55cdc9e7ab2c9a570"
+    },
+    {
+      "file": "sources/bp3d-pituitary/concept-sources.json",
+      "bytes": 2426,
+      "sha256": "a3bd58d13386f45a9a9b6016046b7a952b53a1fbadf41dc556e17c8b0068c692"
+    },
+    {
+      "file": "sources/bp3d-pituitary/CREDIT.md",
+      "bytes": 635,
+      "sha256": "f90f23ef6ec6df2e6cb95f3889e45511393f92703e8aafc9bbb72116832ad6ee"
+    },
+    {
+      "file": "sources/bp3d-pituitary/current-head.json",
+      "bytes": 5487,
+      "sha256": "32bd581e7bb2c8606630750f75c1951e6c4d1df03bb71e63de11ce898416ae7f"
+    },
+    {
+      "file": "sources/bp3d-pituitary/expanded-query.json",
+      "bytes": 2042,
+      "sha256": "9d741ca9eb9e0c70eb71f02ce0f61655a0173613124d06438606e07370b3772e"
+    },
+    {
+      "file": "sources/bp3d-pituitary/finish.py",
+      "bytes": 3912,
+      "sha256": "6f088d58ec1822463cbe4535f68d0c87cfd644ef8f00d20cee3c936bebb8a4d0"
+    },
+    {
+      "file": "sources/bp3d-pituitary/FJ1796.obj",
+      "bytes": 70119,
+      "sha256": "e79b1a41d81d066e798dcda7f73f7ffd58741adfbd709d47baacccb2fabfcce0"
+    },
+    {
+      "file": "sources/bp3d-pituitary/header-scan.json",
+      "bytes": 902,
+      "sha256": "cdce79d7aa77051d05af4d86e104ff951bb25f40aadbe5955224adb9fc4d09e6"
+    },
+    {
+      "file": "sources/bp3d-pituitary/hra-tree.json",
+      "bytes": 594715,
+      "sha256": "01365974785c6705e9d4681beb905f72572ab48abac33f7a0656bf22afa90fc2"
+    },
+    {
+      "file": "sources/bp3d-pituitary/inputs.json",
+      "bytes": 252,
+      "sha256": "f6bb1572f28a877344be558826f88a10c1846811462253506305738c6b2c8d43"
+    },
+    {
+      "file": "sources/bp3d-pituitary/isa_element_parts.txt",
+      "bytes": 1081344,
+      "sha256": "ff0df5b446ab3cf5e6f7edeff2ee6ec181bee18ec6e71c0e964c7d72681e8761"
+    },
+    {
+      "file": "sources/bp3d-pituitary/isa_parts_list_e.txt",
+      "bytes": 128086,
+      "sha256": "ab7796deedd49205e77f3609a1cb8c53e2bbee14ecb5c9a6ca05227469780513"
+    },
+    {
+      "file": "sources/bp3d-pituitary/ontology-check.json",
+      "bytes": 463,
+      "sha256": "b44e4b581540b4740e3fac54e5ed58cee920dff6c6404770083663036f5ef8a7"
+    },
+    {
+      "file": "sources/bp3d-pituitary/ontology/FMA-13889.json",
+      "bytes": 5302,
+      "sha256": "96f54a13259159cdbbf36b3ecbad81d3be5fa4919de0dba829cfeecc319ed5f7"
+    },
+    {
+      "file": "sources/bp3d-pituitary/partof_element_parts.txt",
+      "bytes": 651179,
+      "sha256": "3f5f6df1028eb122b30de77c711597b6bb8e5541658e5985859fd228adbf88ea"
+    },
+    {
+      "file": "sources/bp3d-pituitary/partof_parts_list_e.txt",
+      "bytes": 59351,
+      "sha256": "9224080557053e6f1322f1e13ab27f0ecde0db19bb3b505f0631afad230eeebd"
+    },
+    {
+      "file": "sources/bp3d-pituitary/provenance.json",
+      "bytes": 1270,
+      "sha256": "fbf78c4577d645223f2ac96c2723ef188a8e2a22693adf88c7532d6b7be5f409"
+    },
+    {
+      "file": "sources/bp3d-pituitary/publisher-description.html",
+      "bytes": 29111,
+      "sha256": "6f01708934896e7f60a9eeedd7cc626bb1c4cbfd086831546c6b94aa52ddac69"
+    },
+    {
+      "file": "sources/bp3d-pituitary/publisher-license.html",
+      "bytes": 14694,
+      "sha256": "f9403f851ffcf02ef8df6edd3685c3647ab3ca1153744aac176f9862e3af35bc"
+    },
+    {
+      "file": "sources/bp3d-pituitary/source-pins.json",
+      "bytes": 3082,
+      "sha256": "f7059013826bb21a6fa48815b86d4bb4975b036f52537ff802998fa223280f12"
+    },
+    {
+      "file": "sources/bp3d-pituitary/summary.md",
+      "bytes": 2200,
+      "sha256": "b25294199fab937d175f3f848a92028491a48322fe1adad37aba31865f3975b7"
     },
     {
       "file": "sources/bp3d-shoulder/base-0.9-payloads.json",
@@ -3955,7 +4155,7 @@
     {
       "file": "spleen.html",
       "bytes": 8033,
-      "sha256": "5da56f1dfde7670eaa7d9faf53940facdb65c2386d45e54576f6ebb01485ea1c"
+      "sha256": "0b1718bb135c8e0ffa3b3c5e512cded246e5406bff3fa007b49a21dd16d651e4"
     },
     {
       "file": "spleen.js",
@@ -3995,7 +4195,7 @@
     {
       "file": "stomach.html",
       "bytes": 8023,
-      "sha256": "8443207c6cb0edff1ce24a3ce6b76bee160039b34ef5477e79d67f46fd612842"
+      "sha256": "c7ad69aaa0be524c16642ea75a4904d826493bad12bec722d2c7556f260f118b"
     },
     {
       "file": "stomach.js",
@@ -4060,7 +4260,7 @@
     {
       "file": "thymus.html",
       "bytes": 8171,
-      "sha256": "169a38f92898294b1bc4396438b7880639c96af281954806cbb1c1cad3e111d1"
+      "sha256": "3d48c9cd9758bbd749802ac64dbd45713ba778f8936695ea569aea6267a390a6"
     },
     {
       "file": "thymus.js",
@@ -4090,7 +4290,7 @@
     {
       "file": "thyroid.html",
       "bytes": 6831,
-      "sha256": "84ecb8e3e27f5ae9c0b5116b50fb8a483c3d20f3e42e8dc9fc72338928210e1e"
+      "sha256": "f021b76dbd2777617942ca21c22928a63e551bdcf4464586af0c7e0caa147ee4"
     },
     {
       "file": "thyroid.js",

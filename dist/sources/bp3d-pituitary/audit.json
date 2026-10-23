@@ -1,0 +1,125 @@
+{
+  "dataset": "BodyParts3D 4.0 male IS-A99",
+  "archiveSHA256": "40665852c49f218326590e204db91064a1ecfc3c6f8cbd7bbbcaac62c7cd409e",
+  "metadataSHA256": "ff0df5b446ab3cf5e6f7edeff2ee6ec181bee18ec6e71c0e964c7d72681e8761",
+  "entries": [
+    {
+      "file": "FJ1796.obj",
+      "element": "FJ1796",
+      "concept": "FMA13889",
+      "sourceHeader": {
+        "Compatibility version": "4.0",
+        "File ID": "FJ1796",
+        "Representation ID": "BP4630",
+        "Build-up logic": "FMA 3.0 is_a",
+        "Concept ID": "FMA13889",
+        "English name": "Pituitary gland"
+      },
+      "bytes": 70119,
+      "sha256": "e79b1a41d81d066e798dcda7f73f7ffd58741adfbd709d47baacccb2fabfcce0",
+      "positions": 609,
+      "normals": 609,
+      "triangles": 1164,
+      "sourcePositionFloat64SHA256": "1237d777385fd319c58c977c498d55ad0cc62bf4ab4ce6861457615beecd0352",
+      "sourceNormalFloat64SHA256": "ad8be1e022a8ea0bbf811a5e24203d3c618cbcf542777711007ae7366ca00a96",
+      "convertedPositionSHA256": "c3e887dd4b08ec3f931dc6fb58274bba0c6181b231bdd1f340d0068180e5a679",
+      "convertedNormalSHA256": "b15d7a326c4f836303859b02279cf546ba6d246ee2323eee78ba5df3687ffab3",
+      "u32IndexSHA256": "c4d1202c5bb335c68ab80414ecde546f88f959b34a0bda2717ecde2b6be116a0",
+      "sourceBoundsMM": [
+        [
+          -6.7911,
+          -110.563,
+          1522.57
+        ],
+        [
+          5.51969,
+          -101.105,
+          1535.54
+        ]
+      ],
+      "convertedBoundsM": [
+        [
+          -0.006791099905967712,
+          1.522570013999939,
+          0.10110499709844589
+        ],
+        [
+          0.005519689992070198,
+          1.535539984703064,
+          0.1105630025267601
+        ]
+      ],
+      "sourceIndexBoundaryEdges": 46,
+      "sourceIndexNonManifoldEdges": 0,
+      "maximumEdgeIncidence": 2,
+      "repeatedIndexTriangles": 0,
+      "zeroAreaConvertedTriangles": 0,
+      "duplicateOrientedPositionNormalTriangles": 0,
+      "allConceptMappings": [
+        {
+          "concept id": "FMA13889",
+          "name": "pituitary gland",
+          "element file id": "FJ1796"
+        },
+        {
+          "concept id": "FMA55661",
+          "name": "parenchymatous organ",
+          "element file id": "FJ1796"
+        },
+        {
+          "concept id": "FMA55662",
+          "name": "lobular organ",
+          "element file id": "FJ1796"
+        },
+        {
+          "concept id": "FMA55670",
+          "name": "solid organ",
+          "element file id": "FJ1796"
+        },
+        {
+          "concept id": "FMA61775",
+          "name": "physical anatomical entity",
+          "element file id": "FJ1796"
+        },
+        {
+          "concept id": "FMA62955",
+          "name": "anatomical entity",
+          "element file id": "FJ1796"
+        },
+        {
+          "concept id": "FMA67135",
+          "name": "anatomical structure",
+          "element file id": "FJ1796"
+        },
+        {
+          "concept id": "FMA67165",
+          "name": "material anatomical entity",
+          "element file id": "FJ1796"
+        },
+        {
+          "concept id": "FMA67498",
+          "name": "organ",
+          "element file id": "FJ1796"
+        }
+      ]
+    }
+  ],
+  "exactTriangleOverlaps": [],
+  "totals": {
+    "objects": 1,
+    "positions": 609,
+    "normals": 609,
+    "triangles": 1164
+  },
+  "coverage": {
+    "male": 1,
+    "female": 0
+  },
+  "caveats": [
+    "Only one gross pituitary gland surface is retained; no source-resolved anterior/posterior tissue segmentation.",
+    "FMA13889 maps to one unique element FJ1796 in both IS-A and PART-OF definitions; retained once.",
+    "Exact triangle overlap test does not establish lumen patency, functional volume or absence of spatial intersection.",
+    "Source header volumes retained raw, not app measurements.",
+    "No segmented anterior/posterior tissue, stalk, hypothalamic nuclei/axons, portal vessels, cell or hormone geometry; male constructed reference only, no female substitution."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "dataset": "BodyParts3D4.0 constructed adult male reference",
+  "archive": {
+    "filename": "isa_BP3D_4.0_obj_99.zip",
+    "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_BP3D_4.0_obj_99.zip",
+    "sha256": "40665852c49f218326590e204db91064a1ecfc3c6f8cbd7bbbcaac62c7cd409e"
+  },
+  "object": "FJ1796/FMA13889/BP4630 pituitary gland",
+  "sourceAge": "Not established for app teaching; no sex-difference or population-normal inference",
+  "publisherLicenseURL": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+  "publisherCurrentLicense": "CC BY4.0 verified2026-10-23",
+  "legacyHeaderLicense": "Earlier CC BY-SA2.1Japan wording retained unchanged",
+  "transformations": [
+    "Positions (x,z,-y)/1000, then Float32.",
+    "Normals (nx,nz,-ny), then Float32 without recomputation.",
+    "All source vertices/normals/ordered triangles retained; no repair, welding, decimation, mirroring or registration."
+  ],
+  "limits": [
+    "Female geometry unavailable. No segmented anterior/posterior tissue, pars subregions, hypothalamic connections, vessels or cells.",
+    "Raw header bounds and volume are source metadata, not app measurements.",
+    "Source topology counts do not validate biological closure or functional volume."
+  ]
+}

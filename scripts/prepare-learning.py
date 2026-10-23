@@ -171,9 +171,12 @@ questions += [
 adrenal=json.loads((Path(__file__).parent/'adrenal-lesson.json').read_text())
 tours.append(adrenal['tour'])
 questions += [question(q['id'],q['prompt'],q['options'],q['correct'],q['explanation'],q['sources'],q['href']) for q in adrenal['questions']]
+pituitary=json.loads((Path(__file__).parent/'pituitary-lesson.json').read_text())
+tours.append(pituitary['tour'])
+questions += [question(q['id'],q['prompt'],q['options'],q['correct'],q['explanation'],q['sources'],q['href']) for q in pituitary['questions']]
 source_sets=[]
-for name in ['sources','urinary-sources','molecular-sources','joints-sources','heart-sources','lungs-sources','liver-sources','pancreas-sources','intestine-sources','colon-sources','stomach-sources','biliary-sources','spleen-sources','lymph-sources','thymus-sources','thyroid-sources','adrenal-sources']:source_sets+=json.loads((OUT/'data'/(name+'.json')).read_text())
+for name in ['sources','urinary-sources','molecular-sources','joints-sources','heart-sources','lungs-sources','liver-sources','pancreas-sources','intestine-sources','colon-sources','stomach-sources','biliary-sources','spleen-sources','lymph-sources','thymus-sources','thyroid-sources','adrenal-sources','pituitary-sources']:source_sets+=json.loads((OUT/'data'/(name+'.json')).read_text())
 source_map={s['id']:s for s in source_sets};source_map['atlas-joint-method']={'id':'atlas-joint-method','title':'Human Atlas · joint transformation and representation record','url':'data/joints-evidence.json','section':'Transformations and limitations · release 0.12.0','use':'App-specific reveal behaviour, not a medical reference.'}
 assert all(s in source_map for q in questions for s in q['sources'])
-write(OUT/'data/learning.json',{'version':'0.26.0','reviewStatus':'draft','medicalApproval':False,'browserTested':False,'progressPolicy':'Explicit study-step checks and practice results are stored in this browser. They are not a qualification, evidence of medical competence or a backed-up account record.','tours':tours,'questions':questions,'sources':[source_map[s] for s in dict.fromkeys(s for q in questions for s in q['sources'])]})
+write(OUT/'data/learning.json',{'version':'0.27.0','reviewStatus':'draft','medicalApproval':False,'browserTested':False,'progressPolicy':'Explicit study-step checks and practice results are stored in this browser. They are not a qualification, evidence of medical competence or a backed-up account record.','tours':tours,'questions':questions,'sources':[source_map[s] for s in dict.fromkeys(s for q in questions for s in q['sources'])]})
 print(json.dumps({'tours':len(tours),'steps':sum(len(t['steps']) for t in tours),'questions':len(questions)}))

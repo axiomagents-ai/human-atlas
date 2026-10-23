@@ -1507,14 +1507,6 @@
     "accessed": "2026-10-22"
   },
   {
-    "id": "bp3d-construction",
-    "title": "Mitsuhashi et al. — BodyParts3D construction",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2686534/",
-    "section": "Nucleic Acids Research 37, D782–D785; Construction process",
-    "use": "An MRI-based framework supplemented and edited with anatomical references. Source-derived reconstruction is distinct from a raw scan.",
-    "accessed": "2026-10-20"
-  },
-  {
     "id": "columbia-adrenal",
     "title": "Columbia University: Adrenal Gland",
     "url": "https://histologylab.ctl.columbia.edu/lab13/adrenal-gland/",
@@ -1553,5 +1545,67 @@
     "section": "Catecholamines and secretion control",
     "use": "Chromaffin catecholamines and preganglionic sympathetic stimulation.",
     "accessed": "2026-10-22"
+  },
+  {
+    "id": "bp3d-pituitary",
+    "title": "BodyParts3D 4.0 · male pituitary gland surface",
+    "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+    "section": "IS-A99 archive; FJ1796/FMA13889 pituitary gland",
+    "use": "Complete supplied reduced surfaces. Current publisher licence CC BY4.0; legacy OBJ headers retain earlier CC BY-SA2.1 Japan text. No app approval.",
+    "license": "CC BY 4.0",
+    "accessed": "2026-10-23"
+  },
+  {
+    "id": "bp3d-construction",
+    "title": "Mitsuhashi et al. — BodyParts3D construction",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2686534/",
+    "section": "Nucleic Acids Research 37, D782–D785; Construction process",
+    "use": "An MRI-based framework supplemented and edited with anatomical references. Source-derived reconstruction is distinct from a raw scan.",
+    "accessed": "2026-10-20"
+  },
+  {
+    "id": "yale-pituitary",
+    "title": "Yale Histology: Endocrine Systems Lab",
+    "url": "https://medcell.org/histology/endocrine_systems_lab.php",
+    "section": "Pituitary Gland; Pre-Lab Quiz question 4",
+    "use": "Posterior axons/terminals and selected anterior cell–hormone identities.",
+    "accessed": "2026-10-23",
+    "license": "Linked educational reference; no external text or images reproduced."
+  },
+  {
+    "id": "leeds-pituitary",
+    "title": "University of Leeds: Pituitary gland",
+    "url": "https://histology.leeds.ac.uk/home/glandular/pituitary/",
+    "section": "Anterior Pituitary; Posterior Pituitary",
+    "use": "Distinct glandular and neural tissues; somatotroph and lactotroph outputs.",
+    "accessed": "2026-10-23",
+    "license": "Linked educational reference; no external text or images reproduced."
+  },
+  {
+    "id": "basel-pituitary",
+    "title": "University of Basel: Pituitary gland",
+    "url": "https://tales.nmc.unibas.ch/en/histology-12/endokrine-organe-anatomische-mikroskopie-45/pituitary-gland-267",
+    "section": "Special Features of the Specimen",
+    "use": "Hypothalamic hormone synthesis/axonal transport, posterior storage/release and pituicytes; specimen-specific findings are not assigned to app geometry.",
+    "accessed": "2026-10-23",
+    "license": "Linked educational reference; no external text or images reproduced."
+  },
+  {
+    "id": "csu-pituitary-anatomy",
+    "title": "Colorado State University: Functional Anatomy of the Hypothalamus and Pituitary Gland",
+    "url": "https://vivo.colostate.edu/hbooks/pathphys/endocrine/hypopit/anatomy.html",
+    "section": "Vascular connections between hypothalamus and anterior pituitary",
+    "use": "Two capillary beds connected by portal veins and blood-borne hypothalamic signals.",
+    "accessed": "2026-10-23",
+    "license": "Linked educational reference; no external text or images reproduced."
+  },
+  {
+    "id": "csu-pituitary-overview",
+    "title": "Colorado State University: Overview of Hypothalamic and Pituitary Hormones",
+    "url": "https://vivo.colostate.edu/hbooks/pathphys/endocrine/hypopit/overview.html",
+    "section": "Releasing/inhibiting hormones and TSH example",
+    "use": "Qualitative anterior-pituitary regulation and thyrotroph–TSH identity.",
+    "accessed": "2026-10-23",
+    "license": "Linked educational reference; no external text or images reproduced."
   }
 ]

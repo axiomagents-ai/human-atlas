@@ -1,0 +1,312 @@
+{
+  "parts": [
+    {
+      "id": "pi-s-anterior",
+      "name": "Anterior glandular tissue",
+      "text": "The anterior pituitary contains hormone-secreting epithelial cells.",
+      "detail": "The pars distalis forms most of this glandular component; it differs from posterior neural tissue.",
+      "sources": [
+        "leeds-pituitary"
+      ],
+      "stage": "micro",
+      "step": 1,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.27.0"
+    },
+    {
+      "id": "pi-s-posterior",
+      "name": "Posterior neural tissue",
+      "text": "The posterior pituitary contains hypothalamic axons and their terminals.",
+      "detail": "The corresponding neuronal cell bodies remain in the hypothalamus.",
+      "sources": [
+        "yale-pituitary"
+      ],
+      "stage": "micro",
+      "step": 2,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.27.0"
+    },
+    {
+      "id": "pi-s-hypothalamic-neuron",
+      "name": "Hypothalamic hormone synthesis",
+      "text": "Hypothalamic neurons synthesize oxytocin and vasopressin (ADH).",
+      "detail": "Their axons transport these hormones toward posterior terminals; the cell body and release site are distinct.",
+      "sources": [
+        "basel-pituitary"
+      ],
+      "stage": "micro",
+      "step": 3,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.27.0"
+    },
+    {
+      "id": "pi-s-portal",
+      "name": "Hypophyseal portal route",
+      "text": "Portal veins connect a hypothalamic capillary bed with anterior-pituitary capillaries.",
+      "detail": "Blood carries hypothalamic signals to anterior endocrine cells; this differs from the posterior axonal route.",
+      "sources": [
+        "csu-pituitary-anatomy"
+      ],
+      "stage": "micro",
+      "step": 4,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.27.0"
+    },
+    {
+      "id": "pi-s-regulators",
+      "name": "Releasing and inhibiting signals",
+      "text": "Hypothalamic hormones can stimulate or inhibit anterior-pituitary secretion.",
+      "detail": "Their effects depend on the signal and target cell; there is no single universal activating hormone.",
+      "sources": [
+        "csu-pituitary-overview"
+      ],
+      "stage": "micro",
+      "step": 5,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.27.0"
+    },
+    {
+      "id": "pi-s-somatotroph",
+      "name": "Somatotroph and growth hormone",
+      "text": "Somatotrophs are anterior-pituitary endocrine cells that produce growth hormone (GH).",
+      "detail": "This cell\u2013output pairing does not define a measured growth response.",
+      "sources": [
+        "leeds-pituitary"
+      ],
+      "stage": "micro",
+      "step": 6,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.27.0"
+    },
+    {
+      "id": "pi-s-lactotroph",
+      "name": "Lactotroph and prolactin",
+      "text": "Lactotrophs, also called mammotrophs, produce prolactin.",
+      "detail": "They belong to anterior glandular tissue, distinct from posterior axon terminals.",
+      "sources": [
+        "leeds-pituitary"
+      ],
+      "stage": "micro",
+      "step": 7,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.27.0"
+    },
+    {
+      "id": "pi-s-corticotroph",
+      "name": "Corticotroph and ACTH",
+      "text": "Corticotrophs are anterior-pituitary endocrine cells that produce ACTH.",
+      "detail": "This identifies one cell\u2013hormone relationship, not the output of every pituitary cell.",
+      "sources": [
+        "yale-pituitary"
+      ],
+      "stage": "micro",
+      "step": 8,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.27.0"
+    },
+    {
+      "id": "pi-s-thyrotroph",
+      "name": "Thyrotroph and TSH",
+      "text": "Thyrotrophs are anterior-pituitary endocrine cells that produce thyroid-stimulating hormone (TSH).",
+      "detail": "TSH is a pituitary hormone, distinct from the thyroid hormones T3 and T4.",
+      "sources": [
+        "csu-pituitary-overview"
+      ],
+      "stage": "micro",
+      "step": 9,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.27.0"
+    },
+    {
+      "id": "pi-s-gonadotroph",
+      "name": "Gonadotroph and gonadotropins",
+      "text": "Gonadotrophs produce follicle-stimulating hormone (FSH) and luteinizing hormone (LH).",
+      "detail": "The pairing names selected anterior-pituitary outputs without assigning cell proportions.",
+      "sources": [
+        "yale-pituitary"
+      ],
+      "stage": "micro",
+      "step": 10,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.27.0"
+    },
+    {
+      "id": "pi-s-pituicyte",
+      "name": "Pituicyte",
+      "text": "Pituicytes are specialised glial cells in the posterior pituitary.",
+      "detail": "They are distinct from the hypothalamic neurons whose axons reach this tissue.",
+      "sources": [
+        "basel-pituitary"
+      ],
+      "stage": "micro",
+      "step": 11,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.27.0"
+    },
+    {
+      "id": "pi-s-release",
+      "name": "Posterior storage and release",
+      "text": "Oxytocin and vasopressin are stored and released from posterior-pituitary axons into blood.",
+      "detail": "Posterior release does not mean that posterior endocrine cells synthesize these hormones.",
+      "sources": [
+        "basel-pituitary"
+      ],
+      "stage": "micro",
+      "step": 12,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.27.0"
+    }
+  ],
+  "tour": {
+    "id": "pituitary-depth",
+    "title": "Pituitary \u2192 distinct tissues \u2192 two signalling routes",
+    "intro": "Keep supplied gross anatomy separate from original tissue and endocrine concepts.",
+    "steps": [
+      {
+        "id": "source",
+        "title": "Read actual source coverage",
+        "task": "Inspect supplied source identities and gaps before entering the separate pituitary teaching concept.",
+        "href": "pituitary.html"
+      },
+      {
+        "id": "tissues",
+        "title": "Compare two tissue components",
+        "task": "Distinguish anterior glandular endocrine cells from posterior neural tissue.",
+        "href": "pituitary.html#stage=micro&part=pi-s-anterior",
+        "sources": [
+          "leeds-pituitary"
+        ]
+      },
+      {
+        "id": "portal",
+        "title": "Trace the portal signal route",
+        "task": "Follow blood-borne hypothalamic regulators toward anterior-pituitary cells, separately from the posterior axonal route.",
+        "href": "pituitary.html#stage=micro&part=pi-s-portal",
+        "sources": [
+          "csu-pituitary-anatomy"
+        ]
+      },
+      {
+        "id": "cells",
+        "title": "Match selected cells and outputs",
+        "task": "Compare somatotroph, lactotroph, corticotroph, thyrotroph and gonadotroph examples without assigning cell proportions.",
+        "href": "pituitary.html#stage=micro&part=pi-s-thyrotroph",
+        "sources": [
+          "yale-pituitary",
+          "leeds-pituitary"
+        ]
+      },
+      {
+        "id": "posterior",
+        "title": "Separate synthesis and release sites",
+        "task": "Locate hypothalamic synthesis and posterior storage/release of oxytocin and vasopressin.",
+        "href": "pituitary.html#stage=micro&part=pi-s-release",
+        "sources": [
+          "basel-pituitary"
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "pituitary-tissues",
+      "prompt": "Which comparison fits the two pituitary components?",
+      "options": [
+        "Anterior endocrine cells; posterior hypothalamic axons",
+        "Anterior bile ducts; posterior adrenal zones",
+        "Anterior thyroid follicles; posterior gonadotrophs",
+        "Identical tissue and hormone production in both"
+      ],
+      "correct": 0,
+      "explanation": "The anterior component is glandular endocrine tissue; the posterior contains hypothalamic axons and terminals.",
+      "sources": [
+        "leeds-pituitary"
+      ],
+      "href": "pituitary.html#stage=micro&part=pi-s-anterior"
+    },
+    {
+      "id": "pituitary-portal",
+      "prompt": "How do hypothalamic regulators reach anterior-pituitary cells?",
+      "options": [
+        "Through an excretory duct",
+        "Through portal blood between capillary beds",
+        "Only through posterior-pituitary cell bodies",
+        "Through thyroid colloid"
+      ],
+      "correct": 1,
+      "explanation": "The hypophyseal portal route carries hypothalamic signals in blood to anterior-pituitary capillaries.",
+      "sources": [
+        "csu-pituitary-anatomy"
+      ],
+      "href": "pituitary.html#stage=micro&part=pi-s-portal"
+    },
+    {
+      "id": "pituitary-synthesis",
+      "prompt": "Where are oxytocin and vasopressin synthesized for posterior release?",
+      "options": [
+        "In anterior thyrotrophs",
+        "In pituicytes only",
+        "In hypothalamic neurons",
+        "In a pituitary excretory duct"
+      ],
+      "correct": 2,
+      "explanation": "Hypothalamic neurons make these hormones; their axons transport them for posterior storage and release.",
+      "sources": [
+        "basel-pituitary"
+      ],
+      "href": "pituitary.html#stage=micro&part=pi-s-hypothalamic-neuron"
+    },
+    {
+      "id": "pituitary-tsh",
+      "prompt": "Which anterior cell\u2013output pairing is correct?",
+      "options": [
+        "Lactotroph \u2192 vasopressin",
+        "Gonadotroph \u2192 oxytocin",
+        "Pituicyte \u2192 ACTH",
+        "Thyrotroph \u2192 TSH"
+      ],
+      "correct": 3,
+      "explanation": "Thyrotrophs produce TSH, a pituitary signal distinct from the thyroid hormones it helps regulate.",
+      "sources": [
+        "csu-pituitary-overview"
+      ],
+      "href": "pituitary.html#stage=micro&part=pi-s-thyrotroph"
+    }
+  ]
+}

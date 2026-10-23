@@ -1,5 +1,5 @@
 {
-  "version": "0.26.0",
+  "version": "0.27.0",
   "modules": [
     {
       "id": "body",
@@ -7156,6 +7156,91 @@
       ]
     },
     {
+      "id": "pituitary",
+      "title": "Pituitary & hypothalamic routes",
+      "href": "pituitary.html",
+      "targets": [
+        {
+          "id": "pi-male-fj1796",
+          "name": "Pituitary gland",
+          "href": "pituitary.html#stage=anatomy&reference=male&structure=pi-male-fj1796",
+          "reference": "male"
+        },
+        {
+          "id": "pi-s-anterior",
+          "name": "Anterior glandular tissue",
+          "href": "pituitary.html#stage=micro&part=pi-s-anterior",
+          "reference": null
+        },
+        {
+          "id": "pi-s-posterior",
+          "name": "Posterior neural tissue",
+          "href": "pituitary.html#stage=micro&part=pi-s-posterior",
+          "reference": null
+        },
+        {
+          "id": "pi-s-hypothalamic-neuron",
+          "name": "Hypothalamic hormone synthesis",
+          "href": "pituitary.html#stage=micro&part=pi-s-hypothalamic-neuron",
+          "reference": null
+        },
+        {
+          "id": "pi-s-portal",
+          "name": "Hypophyseal portal route",
+          "href": "pituitary.html#stage=micro&part=pi-s-portal",
+          "reference": null
+        },
+        {
+          "id": "pi-s-regulators",
+          "name": "Releasing and inhibiting signals",
+          "href": "pituitary.html#stage=micro&part=pi-s-regulators",
+          "reference": null
+        },
+        {
+          "id": "pi-s-somatotroph",
+          "name": "Somatotroph and growth hormone",
+          "href": "pituitary.html#stage=micro&part=pi-s-somatotroph",
+          "reference": null
+        },
+        {
+          "id": "pi-s-lactotroph",
+          "name": "Lactotroph and prolactin",
+          "href": "pituitary.html#stage=micro&part=pi-s-lactotroph",
+          "reference": null
+        },
+        {
+          "id": "pi-s-corticotroph",
+          "name": "Corticotroph and ACTH",
+          "href": "pituitary.html#stage=micro&part=pi-s-corticotroph",
+          "reference": null
+        },
+        {
+          "id": "pi-s-thyrotroph",
+          "name": "Thyrotroph and TSH",
+          "href": "pituitary.html#stage=micro&part=pi-s-thyrotroph",
+          "reference": null
+        },
+        {
+          "id": "pi-s-gonadotroph",
+          "name": "Gonadotroph and gonadotropins",
+          "href": "pituitary.html#stage=micro&part=pi-s-gonadotroph",
+          "reference": null
+        },
+        {
+          "id": "pi-s-pituicyte",
+          "name": "Pituicyte",
+          "href": "pituitary.html#stage=micro&part=pi-s-pituicyte",
+          "reference": null
+        },
+        {
+          "id": "pi-s-release",
+          "name": "Posterior storage and release",
+          "href": "pituitary.html#stage=micro&part=pi-s-release",
+          "reference": null
+        }
+      ]
+    },
+    {
       "id": "proteasome",
       "title": "Human 20S proteasome",
       "href": "molecular.html#entry=proteasome",
@@ -7716,6 +7801,30 @@
           "id": "adrenal-control",
           "name": "Which input–output pairing fits the medulla?",
           "href": "learn.html#mode=practice&question=adrenal-control",
+          "reference": null
+        },
+        {
+          "id": "pituitary-tissues",
+          "name": "Which comparison fits the two pituitary components?",
+          "href": "learn.html#mode=practice&question=pituitary-tissues",
+          "reference": null
+        },
+        {
+          "id": "pituitary-portal",
+          "name": "How do hypothalamic regulators reach anterior-pituitary cells?",
+          "href": "learn.html#mode=practice&question=pituitary-portal",
+          "reference": null
+        },
+        {
+          "id": "pituitary-synthesis",
+          "name": "Where are oxytocin and vasopressin synthesized for posterior release?",
+          "href": "learn.html#mode=practice&question=pituitary-synthesis",
+          "reference": null
+        },
+        {
+          "id": "pituitary-tsh",
+          "name": "Which anterior cell–output pairing is correct?",
+          "href": "learn.html#mode=practice&question=pituitary-tsh",
           "reference": null
         }
       ]

@@ -1,0 +1,84 @@
+{
+  "queries": [
+    "pituitary",
+    "hypophys",
+    "adenohyp",
+    "neurohyp",
+    "pars distalis",
+    "pars nervosa",
+    "pars tuberalis",
+    "pars intermedia",
+    "infundibul"
+  ],
+  "tables": {
+    "isa_parts_list_e.txt": {
+      "pituitary": [
+        {
+          "concept id": "FMA13889",
+          "representation id": "BP4630",
+          "en": "pituitary gland"
+        }
+      ],
+      "hypophys": [],
+      "adenohyp": [],
+      "neurohyp": [],
+      "pars distalis": [],
+      "pars nervosa": [],
+      "pars tuberalis": [],
+      "pars intermedia": [],
+      "infundibul": []
+    },
+    "partof_parts_list_e.txt": {
+      "pituitary": [
+        {
+          "concept id": "FMA13889",
+          "representation id": "BP6711",
+          "en": "pituitary gland"
+        }
+      ],
+      "hypophys": [],
+      "adenohyp": [],
+      "neurohyp": [],
+      "pars distalis": [],
+      "pars nervosa": [],
+      "pars tuberalis": [],
+      "pars intermedia": [],
+      "infundibul": []
+    },
+    "isa_element_parts.txt": {
+      "pituitary": [
+        {
+          "concept id": "FMA13889",
+          "name": "pituitary gland",
+          "element file id": "FJ1796"
+        }
+      ],
+      "hypophys": [],
+      "adenohyp": [],
+      "neurohyp": [],
+      "pars distalis": [],
+      "pars nervosa": [],
+      "pars tuberalis": [],
+      "pars intermedia": [],
+      "infundibul": []
+    },
+    "partof_element_parts.txt": {
+      "pituitary": [
+        {
+          "concept id": "FMA13889",
+          "name": "pituitary gland",
+          "element file id": "FJ1796"
+        }
+      ],
+      "hypophys": [],
+      "adenohyp": [],
+      "neurohyp": [],
+      "pars distalis": [],
+      "pars nervosa": [],
+      "pars tuberalis": [],
+      "pars intermedia": [],
+      "infundibul": []
+    }
+  },
+  "hypothalamusContext": "Separate hypothalamus and related arterial entries exist in BP3D metadata; they are outside this bounded gross pituitary import and do not establish supplied hypothalamic nuclei, axonal or portal connections."
+}

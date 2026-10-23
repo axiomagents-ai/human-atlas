@@ -1,5 +1,5 @@
 {
-  "release": "0.26.0",
+  "release": "0.27.0",
   "asOf": "2026-10-23",
   "acceptedPhases": [],
   "medicalApproval": false,
@@ -95,6 +95,7 @@
       "title": "Organ systems and expanded eye",
       "status": "partial_prototype",
       "remaining": [
+        "Pituitary source coverage remains partial: one male gland with open boundaries, no female or separately identified anterior/posterior subdivisions, stalk, hypothalamic connections, vessels or cells. No functional closure, registered microscopic tissue or measured hormone model. Independent neuroendocrine/histology/illustration and actual WebGL/device acceptance remain open.",
         "Adrenal coverage remains partial: no female source geometry, segmented capsule/cortex/medulla/zones, vessels, nerves or cells. Independent endocrine/histology/illustration and actual WebGL/device acceptance remain open.",
         "Thyroid gland geometry absent in bounded checked HRA/BP3D sources: no male/female gland, lobes/isthmus, parathyroid or source microscopic tissue. Teaching content and illustration require endocrine/histology review; no measured hormones or clinical function inference. Do not repeat the same source search without new source evidence.",
         "Thymus coverage remains partial: source age and degree of involution unspecified, male right lobe open boundaries, metadata version inconsistencies, no segmented cortex/medulla, vessels, epithelial stroma, thymocytes or Hassall corpuscles. Independent immunology/histology/illustration and actual WebGL/device interpretation remain open.",
@@ -130,7 +131,8 @@
         "Qualified HRA lymph-node catalogue models: seven objects each, 252530 exact source positions/normals and 509326 triangles preserved. Ce3D mouse-research provenance is distinct from human donor anatomy. Conflicting vascular identity is unresolved, omitted from default presets and unmatched on reference switch. Original 12-target lymph-space/immune-tissue/HEV concept remains separate from source models.",
         "Separate HRA thymus references: two lobe surfaces each, all3334 positions/normals and6594 ordered triangles preserved. Source age unspecified, female internal-version and male metadata citation/title differences retained. Original12-target thymocyte/stroma/tissue/selection concept has no age attribution, fixed selection-site pipeline or microscopic registration.",
         "Concept-only thyroid module with explicit female/male geometry gaps. Checked2292 HRA paths,4 BodyParts3D tables and2234 pinned OBJ headers contain no gland geometry; thyroid cartilage/arteries/muscles are not substituted. Original12-target follicle/polarity/thyroglobulin/T3T4/C-cell versus PTH diagram; no3D geometry or source registration.",
-        "Bounded BodyParts3D male adrenal study: two unique left/right gland surfaces retain 3149 source positions/normals and 6290 ordered triangles. Female source unavailable; generic aggregate not duplicated. Twelve separate cortical/medullary/endocrine concepts without microscopic registration or hormone dynamics."
+        "Bounded BodyParts3D male adrenal study: two unique left/right gland surfaces retain 3149 source positions/normals and 6290 ordered triangles. Female source unavailable; generic aggregate not duplicated. Twelve separate cortical/medullary/endocrine concepts without microscopic registration or hormone dynamics.",
+        "Bounded male BodyParts3D pituitary study: FJ1796/FMA13889 preserves all 609 positions/normals and 1164 ordered triangles. Female and segmented tissue geometry unavailable; 46 source-index boundary edges retained. Twelve original anterior/posterior, hypothalamic-route and selected cell/output concepts remain separate from the source gland."
       ]
     },
     {
@@ -172,8 +174,8 @@
       ],
       "acceptance": "Progressive lessons and meaningful assessments; optional tutor only with approved retrieval/citations and an authorized service.",
       "implemented": [
-        "Seventeen guided study routes with 84 explicit steps, valid source-specific study links and browser-local marks.",
-        "Sixty-four source-linked draft self-check questions with deterministic answer evaluation, explanations, related-study links and local progress invalidated on content-version change. Core learning uses no AI backend."
+        "Eighteen guided study routes with 89 explicit steps, valid source-specific study links and browser-local marks.",
+        "Sixty-eight source-linked draft self-check questions with deterministic answer evaluation, explanations, related-study links and local progress invalidated on content-version change. Core learning uses no AI backend."
       ]
     },
     {
@@ -187,7 +189,7 @@
       ],
       "acceptance": "All relevant review gates pass with evidence, accessibility/performance acceptance, corrections process and verified rollback.",
       "implemented": [
-        "Review/remaining-work page and local correction form with 1258 whitelisted contexts across 29 modules. Download/copy exports are explicitly not submitted or assigned.",
+        "Review/remaining-work page and local correction form with 1275 whitelisted contexts across 30 modules. Download/copy exports are explicitly not submitted or assigned.",
         "Dated release file inventory and local byte-integrity/per-object-size checks. Supported-helper package bytes and extraction are verified before native private deployment."
       ]
     },
@@ -206,17 +208,17 @@
   ],
   "lastImplementationMilestone": {
     "phase": 5,
-    "title": "Adrenal source glands and separate endocrine concepts",
+    "title": "Pituitary source gland and hypothalamic-route concepts",
     "status": "partial_requirement_implemented_integrity_checked",
-    "release": "0.26.0",
-    "evidence": "data/adrenal-evidence.json",
+    "release": "0.27.0",
+    "evidence": "data/pituitary-evidence.json",
     "additionalEvidence": [
-      "data/adrenal-source-check.json",
-      "data/adrenal-check.json",
-      "data/adrenal-browser-check.json",
+      "data/pituitary-source-check.json",
+      "data/pituitary-check.json",
+      "data/pituitary-browser-check.json",
       "data/learning-review-check.json"
     ],
-    "sourceGeometryImported": 2,
+    "sourceGeometryImported": 1,
     "browserTested": false,
     "browserTextSchematicSmokeTested": true,
     "webglTested": false,
@@ -224,7 +226,7 @@
   },
   "nextRunnable": {
     "phase": 5,
-    "requirement": "Audit bounded pituitary source availability, reference coverage, source identity and missing structures. Keep anterior/posterior tissue and endocrine relationships separate from gross geometry, without invented hypothalamic connections, source registration or measured hormone dynamics.",
+    "requirement": "Audit a bounded brain source module: actual male/female coverage, gross regional identities, source frames and missing structures. Establish defensible source labels before adding a separate tissue or neural-signalling concept. Do not infer hypothalamic registration, functional connections, complete neural circuits or clinical localisation from gross surfaces.",
     "earlierOpenGates": [
       "Complete female whole-body coverage and lumbar numbering",
       "Complete bone/joint inventory, source-role interpretation and regional acceptance",

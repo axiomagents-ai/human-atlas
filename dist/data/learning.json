@@ -1,5 +1,5 @@
 {
-  "version": "0.26.0",
+  "version": "0.27.0",
   "reviewStatus": "draft",
   "medicalApproval": false,
   "browserTested": false,
@@ -637,6 +637,56 @@
           "href": "adrenal.html#stage=micro&part=ad-s-sympathetic",
           "sources": [
             "csu-medulla"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pituitary-depth",
+      "title": "Pituitary \u2192 distinct tissues \u2192 two signalling routes",
+      "intro": "Keep supplied gross anatomy separate from original tissue and endocrine concepts.",
+      "steps": [
+        {
+          "id": "source",
+          "title": "Read actual source coverage",
+          "task": "Inspect supplied source identities and gaps before entering the separate pituitary teaching concept.",
+          "href": "pituitary.html"
+        },
+        {
+          "id": "tissues",
+          "title": "Compare two tissue components",
+          "task": "Distinguish anterior glandular endocrine cells from posterior neural tissue.",
+          "href": "pituitary.html#stage=micro&part=pi-s-anterior",
+          "sources": [
+            "leeds-pituitary"
+          ]
+        },
+        {
+          "id": "portal",
+          "title": "Trace the portal signal route",
+          "task": "Follow blood-borne hypothalamic regulators toward anterior-pituitary cells, separately from the posterior axonal route.",
+          "href": "pituitary.html#stage=micro&part=pi-s-portal",
+          "sources": [
+            "csu-pituitary-anatomy"
+          ]
+        },
+        {
+          "id": "cells",
+          "title": "Match selected cells and outputs",
+          "task": "Compare somatotroph, lactotroph, corticotroph, thyrotroph and gonadotroph examples without assigning cell proportions.",
+          "href": "pituitary.html#stage=micro&part=pi-s-thyrotroph",
+          "sources": [
+            "yale-pituitary",
+            "leeds-pituitary"
+          ]
+        },
+        {
+          "id": "posterior",
+          "title": "Separate synthesis and release sites",
+          "task": "Locate hypothalamic synthesis and posterior storage/release of oxytocin and vasopressin.",
+          "href": "pituitary.html#stage=micro&part=pi-s-release",
+          "sources": [
+            "basel-pituitary"
           ]
         }
       ]
@@ -2703,6 +2753,134 @@
       "expertReviewer": null,
       "expertReviewedAt": null,
       "contentVersion": "0.17.0"
+    },
+    {
+      "id": "pituitary-tissues",
+      "prompt": "Which comparison fits the two pituitary components?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Anterior endocrine cells; posterior hypothalamic axons"
+        },
+        {
+          "id": "1",
+          "text": "Anterior bile ducts; posterior adrenal zones"
+        },
+        {
+          "id": "2",
+          "text": "Anterior thyroid follicles; posterior gonadotrophs"
+        },
+        {
+          "id": "3",
+          "text": "Identical tissue and hormone production in both"
+        }
+      ],
+      "answer": "0",
+      "explanation": "The anterior component is glandular endocrine tissue; the posterior contains hypothalamic axons and terminals.",
+      "sources": [
+        "leeds-pituitary"
+      ],
+      "href": "pituitary.html#stage=micro&part=pi-s-anterior",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.17.0"
+    },
+    {
+      "id": "pituitary-portal",
+      "prompt": "How do hypothalamic regulators reach anterior-pituitary cells?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Through an excretory duct"
+        },
+        {
+          "id": "1",
+          "text": "Through portal blood between capillary beds"
+        },
+        {
+          "id": "2",
+          "text": "Only through posterior-pituitary cell bodies"
+        },
+        {
+          "id": "3",
+          "text": "Through thyroid colloid"
+        }
+      ],
+      "answer": "1",
+      "explanation": "The hypophyseal portal route carries hypothalamic signals in blood to anterior-pituitary capillaries.",
+      "sources": [
+        "csu-pituitary-anatomy"
+      ],
+      "href": "pituitary.html#stage=micro&part=pi-s-portal",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.17.0"
+    },
+    {
+      "id": "pituitary-synthesis",
+      "prompt": "Where are oxytocin and vasopressin synthesized for posterior release?",
+      "options": [
+        {
+          "id": "0",
+          "text": "In anterior thyrotrophs"
+        },
+        {
+          "id": "1",
+          "text": "In pituicytes only"
+        },
+        {
+          "id": "2",
+          "text": "In hypothalamic neurons"
+        },
+        {
+          "id": "3",
+          "text": "In a pituitary excretory duct"
+        }
+      ],
+      "answer": "2",
+      "explanation": "Hypothalamic neurons make these hormones; their axons transport them for posterior storage and release.",
+      "sources": [
+        "basel-pituitary"
+      ],
+      "href": "pituitary.html#stage=micro&part=pi-s-hypothalamic-neuron",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.17.0"
+    },
+    {
+      "id": "pituitary-tsh",
+      "prompt": "Which anterior cell\u2013output pairing is correct?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Lactotroph \u2192 vasopressin"
+        },
+        {
+          "id": "1",
+          "text": "Gonadotroph \u2192 oxytocin"
+        },
+        {
+          "id": "2",
+          "text": "Pituicyte \u2192 ACTH"
+        },
+        {
+          "id": "3",
+          "text": "Thyrotroph \u2192 TSH"
+        }
+      ],
+      "answer": "3",
+      "explanation": "Thyrotrophs produce TSH, a pituitary signal distinct from the thyroid hormones it helps regulate.",
+      "sources": [
+        "csu-pituitary-overview"
+      ],
+      "href": "pituitary.html#stage=micro&part=pi-s-thyrotroph",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.17.0"
     }
   ],
   "sources": [
@@ -3310,6 +3488,42 @@
       "section": "Catecholamines and secretion control",
       "use": "Chromaffin catecholamines and preganglionic sympathetic stimulation.",
       "accessed": "2026-10-22"
+    },
+    {
+      "id": "leeds-pituitary",
+      "title": "University of Leeds: Pituitary gland",
+      "url": "https://histology.leeds.ac.uk/home/glandular/pituitary/",
+      "section": "Anterior Pituitary; Posterior Pituitary",
+      "use": "Distinct glandular and neural tissues; somatotroph and lactotroph outputs.",
+      "accessed": "2026-10-23",
+      "license": "Linked educational reference; no external text or images reproduced."
+    },
+    {
+      "id": "csu-pituitary-anatomy",
+      "title": "Colorado State University: Functional Anatomy of the Hypothalamus and Pituitary Gland",
+      "url": "https://vivo.colostate.edu/hbooks/pathphys/endocrine/hypopit/anatomy.html",
+      "section": "Vascular connections between hypothalamus and anterior pituitary",
+      "use": "Two capillary beds connected by portal veins and blood-borne hypothalamic signals.",
+      "accessed": "2026-10-23",
+      "license": "Linked educational reference; no external text or images reproduced."
+    },
+    {
+      "id": "basel-pituitary",
+      "title": "University of Basel: Pituitary gland",
+      "url": "https://tales.nmc.unibas.ch/en/histology-12/endokrine-organe-anatomische-mikroskopie-45/pituitary-gland-267",
+      "section": "Special Features of the Specimen",
+      "use": "Hypothalamic hormone synthesis/axonal transport, posterior storage/release and pituicytes; specimen-specific findings are not assigned to app geometry.",
+      "accessed": "2026-10-23",
+      "license": "Linked educational reference; no external text or images reproduced."
+    },
+    {
+      "id": "csu-pituitary-overview",
+      "title": "Colorado State University: Overview of Hypothalamic and Pituitary Hormones",
+      "url": "https://vivo.colostate.edu/hbooks/pathphys/endocrine/hypopit/overview.html",
+      "section": "Releasing/inhibiting hormones and TSH example",
+      "use": "Qualitative anterior-pituitary regulation and thyrotroph\u2013TSH identity.",
+      "accessed": "2026-10-23",
+      "license": "Linked educational reference; no external text or images reproduced."
     }
   ]
 }

@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "version": "0.27.0",
+  "entries": 1,
+  "originalFiles": 1,
+  "verticesCompared": 609,
+  "normalsCompared": 609,
+  "orderedTrianglesCompared": 1164,
+  "topology": {
+    "pi-male-fj1796": {
+      "sourceIndexBoundaryEdges": 46,
+      "sourceIndexNonManifoldEdges": 0
+    }
+  },
+  "earlier3DAssetsPreserved": 36,
+  "assets": {
+    "assets/male-pituitary.glb": "f3014b01f21e9f6c88ebd3adc05cb44aeea33358d72e1be89aeb6ad6fe1875f1"
+  },
+  "medicalApproval": false,
+  "browserTested": false
+}

@@ -1,0 +1,72 @@
+{
+  "version": "0.27.0",
+  "reviewStatus": "draft",
+  "expertReviewer": null,
+  "expertReviewedAt": null,
+  "medicalApproval": false,
+  "browserTested": false,
+  "accessed": "2026-10-23",
+  "referenceCoverage": {
+    "male": 1,
+    "female": 0
+  },
+  "assets": [
+    {
+      "file": "assets/male-pituitary.glb",
+      "bytes": 29812,
+      "sha256": "f3014b01f21e9f6c88ebd3adc05cb44aeea33358d72e1be89aeb6ad6fe1875f1",
+      "objects": 1,
+      "triangles": 1164,
+      "source": "bp3d-pituitary",
+      "bounds": [
+        [
+          -0.006791099905967712,
+          1.522570013999939,
+          0.10110499709844589
+        ],
+        [
+          0.005519689992070198,
+          1.535539984703064,
+          0.1105630025267601
+        ]
+      ]
+    }
+  ],
+  "inputs": [
+    {
+      "file": "FJ1796.obj",
+      "sha256": "e79b1a41d81d066e798dcda7f73f7ffd58741adfbd709d47baacccb2fabfcce0",
+      "bytes": 70119,
+      "concept": "FMA13889",
+      "archiveMember": "isa_BP3D_4.0_obj_99/FJ1796.obj"
+    }
+  ],
+  "archive": {
+    "file": "isa_BP3D_4.0_obj_99.zip",
+    "sha256": "40665852c49f218326590e204db91064a1ecfc3c6f8cbd7bbbcaac62c7cd409e",
+    "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_BP3D_4.0_obj_99.zip"
+  },
+  "metadata": {
+    "file": "isa_element_parts.txt",
+    "sha256": "ff0df5b446ab3cf5e6f7edeff2ee6ec181bee18ec6e71c0e964c7d72681e8761"
+  },
+  "preservation": {
+    "baseline": "sources/bp3d-pituitary/baseline-0.26-assets.json",
+    "sha256": "2cc42573b2bf30cf8bd187e363f1e02adb76d08907a7ee72c3368124776990b3",
+    "priorAssets": 36
+  },
+  "transformations": [
+    "Exact OBJ vertex and source-normal order retained. Positions: (x,z,-y)/1000 from source millimetres to metres, then Float32. Normals: (nx,nz,-ny), then Float32; no recomputation. Every ordered triangle index retained as UInt32.",
+    "No smoothing, decimation, repair, welding, mirroring, organ clipping, registration or invented pituitary branches. Teaching material replaces source material; display root recentering does not change stored coordinates."
+  ],
+  "limitations": [
+    "Checked pinned/current HRA tree has no pituitary/hypophysis paths. BodyParts3D4.0 supplies one unique male gland object. Female geometry unavailable, not mirrored or substituted. This is bounded source coverage, not a claim that no alternatives exist elsewhere.",
+    "FJ1796/FMA13889 retains its whole-gland source identity. No anterior/posterior object, hypothalamus, stalk, portal vessel or whole-body registration is added.",
+    "Source surfaces do not segment anterior/posterior tissue, vessels, hypothalamic axons, terminals or cells. No tissue volume, measured layer thickness, receptor activity, hormone output or endocrine simulation inferred.",
+    "Original anterior/posterior and hypothalamic-route concept is separate from source geometry. Portal-blood regulators differ from the neural route. Posterior oxytocin/vasopressin synthesis in hypothalamic neurons is distinct from storage and release. Selected anterior hormones remain qualitative.",
+    "All source vertices/normals/ordered triangles retained with documented axes/units. The supplied gland has 46 source-index boundary edges; no repair or functional closure claim. Boundary counts do not validate tissue volumes or function. No repairs, smoothing, welding, decimation, source movement or anatomical registration.",
+    "Constructed male reference is not population norms or evidence of sex differences. Current publisher CC BY4.0 is linked; legacy CC BY-SA2.1 Japan OBJ header wording remains unchanged.",
+    "All36 prior GLBs unchanged. Original text/SVG with institutional primary references; no external art or passages copied. Independent anatomy/endocrine/histology/illustration, actual WebGL/device, accessibility and learner acceptance remain open."
+  ],
+  "browserInspectionRecord": "data/pituitary-browser-check.json"
+}
