@@ -1,0 +1,330 @@
+{
+  "parts": [
+    {
+      "id": "te-s-capsule",
+      "name": "Tunica albuginea",
+      "text": "The tunica albuginea is the connective-tissue capsule surrounding the testis.",
+      "detail": "It is distinct from the much smaller basal boundary around each seminiferous tubule. This concept does not reconstruct every testicular covering or a measured capsule thickness.",
+      "sources": [
+        "leeds-testis-capsule"
+      ],
+      "stage": "micro",
+      "step": 1,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.32.0"
+    },
+    {
+      "id": "te-s-tubule",
+      "name": "Seminiferous tubule",
+      "text": "A seminiferous tubule has a specialised germinal epithelium surrounding a lumen.",
+      "detail": "The profile is a generic section through a tubular structure, not a source-traced tube, a complete duct route or a measured count of tubules.",
+      "sources": [
+        "yale-testis-organisation"
+      ],
+      "stage": "micro",
+      "step": 2,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.32.0"
+    },
+    {
+      "id": "te-s-basal-lamina",
+      "name": "Tubular basal lamina",
+      "text": "The basal lamina supports the outer edge of the seminiferous epithelium.",
+      "detail": "This extracellular boundary is distinct from junctions between Sertoli cells. It must not be presented as the Sertoli junctional blood–testis barrier.",
+      "sources": [
+        "buffalo-testis-interstitium"
+      ],
+      "stage": "micro",
+      "step": 3,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.32.0"
+    },
+    {
+      "id": "te-s-myoid",
+      "name": "Peritubular myoid cell",
+      "text": "Peritubular myoid cells lie outside the seminiferous epithelial basal boundary.",
+      "detail": "They are contractile supporting cells around tubules. Their symbols are separate from Sertoli cells within the epithelium; no contraction or fluid transport is simulated.",
+      "sources": [
+        "columbia-testis-cells"
+      ],
+      "stage": "micro",
+      "step": 4,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.32.0"
+    },
+    {
+      "id": "te-s-sertoli",
+      "name": "Sertoli supporting cell",
+      "text": "A Sertoli cell extends from the basal boundary to the lumen and supports developing germ cells.",
+      "detail": "Its shaped cytoplasm surrounds germ-cell examples in pockets. The drawing represents this continuous support without assigning a fixed number of cells to each Sertoli cell.",
+      "sources": [
+        "leeds-sertoli-boundary"
+      ],
+      "stage": "micro",
+      "step": 5,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.32.0"
+    },
+    {
+      "id": "te-s-junction",
+      "name": "Sertoli–Sertoli junction",
+      "text": "Junctions between neighbouring Sertoli cells form the principal epithelial blood–testis barrier.",
+      "detail": "They separate basal and adluminal compartments within the epithelium. The illustrated contact is above, and distinct from, the tubular basal lamina; no permeability measurement is supplied.",
+      "sources": [
+        "leeds-sertoli-boundary"
+      ],
+      "stage": "micro",
+      "step": 6,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.32.0"
+    },
+    {
+      "id": "te-s-spermatogonium",
+      "name": "Spermatogonium",
+      "text": "Spermatogonia are germ cells in the basal compartment of the seminiferous epithelium.",
+      "detail": "The example lies near the basal lamina, below the Sertoli junctional boundary. It is not a source cell count, stem-cell census or complete subtype classification.",
+      "sources": [
+        "columbia-testis-cells"
+      ],
+      "stage": "micro",
+      "step": 7,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.32.0"
+    },
+    {
+      "id": "te-s-spermatocyte",
+      "name": "Primary spermatocyte concept",
+      "text": "A primary spermatocyte is a developing germ-cell type within the seminiferous epithelium.",
+      "detail": "Its illustrative position distinguishes it from basal spermatogonia and more luminal spermatid examples. No chromosome count, meiotic substage, complete developmental sequence or cycle timing is assigned.",
+      "sources": [
+        "duke-testis-relationships"
+      ],
+      "stage": "micro",
+      "step": 8,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.32.0"
+    },
+    {
+      "id": "te-s-spermatid",
+      "name": "Spermatid concept",
+      "text": "Spermatids are later germ-cell forms found toward the luminal part of the seminiferous epithelium.",
+      "detail": "A spermatid example is distinct from a released sperm cell. Cell shape and position are selected relationships, not a fixed radial conveyor or a whole-tubule stage.",
+      "sources": [
+        "columbia-testis-cells"
+      ],
+      "stage": "micro",
+      "step": 9,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.32.0"
+    },
+    {
+      "id": "te-s-lumen",
+      "name": "Seminiferous lumen",
+      "text": "The lumen is the central space bordered by the seminiferous epithelium.",
+      "detail": "It is a space rather than a supporting-cell layer. This diagram does not supply a measured fluid volume, sperm output or verified connection to the complete duct system.",
+      "sources": [
+        "yale-testis-organisation"
+      ],
+      "stage": "micro",
+      "step": 10,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.32.0"
+    },
+    {
+      "id": "te-s-interstitium",
+      "name": "Testicular interstitium",
+      "text": "Interstitial connective tissue lies between seminiferous tubules and contains Leydig cells and blood vessels.",
+      "detail": "The vascular symbols remain outside the tubular basal boundary. They do not reconstruct a vascular tree, measure perfusion or show blood entering the seminiferous lumen.",
+      "sources": [
+        "buffalo-testis-interstitium"
+      ],
+      "stage": "micro",
+      "step": 11,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.32.0"
+    },
+    {
+      "id": "te-s-leydig",
+      "name": "Leydig cell",
+      "text": "Leydig cells are interstitial endocrine cells that produce testosterone.",
+      "detail": "They lie outside the tubules, unlike the Sertoli support cells within the epithelium. No measured secretion, hormone-feedback circuit, puberty stage or fertility prediction is supplied.",
+      "sources": [
+        "duke-testis-relationships"
+      ],
+      "stage": "micro",
+      "step": 12,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.32.0"
+    }
+  ],
+  "tour": {
+    "id": "testis-depth",
+    "title": "Testis → tubule → supporting and germ cells",
+    "intro": "Keep supplied source anatomy separate from generic tissue and cell relationships.",
+    "steps": [
+      {
+        "id": "source",
+        "title": "Inspect actual testicular source coverage",
+        "task": "Check original identities, specimen context, frames and missing structures before entering the separate teaching concept.",
+        "href": "testis.html"
+      },
+      {
+        "id": "boundaries",
+        "title": "Separate organ capsule and tubular boundary",
+        "task": "Compare the whole-organ capsule with the smaller tubular basal lamina and the tissue outside each tubule.",
+        "href": "testis.html#stage=micro&part=te-s-basal-lamina",
+        "sources": [
+          "leeds-testis-capsule",
+          "buffalo-testis-interstitium"
+        ]
+      },
+      {
+        "id": "support",
+        "title": "Follow continuous Sertoli support",
+        "task": "Identify the supporting cell spanning the epithelium and distinguish it from nearby germ-cell examples.",
+        "href": "testis.html#stage=micro&part=te-s-sertoli",
+        "sources": [
+          "leeds-sertoli-boundary"
+        ]
+      },
+      {
+        "id": "barrier",
+        "title": "Locate the junctional boundary",
+        "task": "Find the contact between Sertoli cells that separates basal and adluminal compartments, distinct from basal lamina.",
+        "href": "testis.html#stage=micro&part=te-s-junction",
+        "sources": [
+          "leeds-sertoli-boundary",
+          "buffalo-testis-interstitium"
+        ]
+      },
+      {
+        "id": "outside",
+        "title": "Keep interstitium outside the tubule",
+        "task": "Compare interstitial Leydig cells and vessels with the seminiferous lining and central lumen.",
+        "href": "testis.html#stage=micro&part=te-s-leydig",
+        "sources": [
+          "duke-testis-relationships",
+          "buffalo-testis-interstitium"
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "testis-sertoli",
+      "prompt": "Which cell spans the seminiferous epithelium and supports developing germ cells?",
+      "options": [
+        "Sertoli cell",
+        "Leydig cell",
+        "Circulating erythrocyte",
+        "Peritubular myoid cell"
+      ],
+      "correct": 0,
+      "explanation": "A Sertoli cell extends from the basal boundary to the lumen, with cytoplasm supporting germ cells. Leydig and myoid cells occupy different relationships.",
+      "sources": [
+        "leeds-sertoli-boundary"
+      ],
+      "href": "testis.html#stage=micro&part=te-s-sertoli",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.32.0"
+    },
+    {
+      "id": "testis-junction",
+      "prompt": "What forms the principal epithelial blood–testis barrier in this concept?",
+      "options": [
+        "The whole-organ capsule alone",
+        "Junctions between neighbouring Sertoli cells",
+        "The central luminal space",
+        "A layer of Leydig cells inside the lumen"
+      ],
+      "correct": 1,
+      "explanation": "The relevant junctions lie between Sertoli cells and separate basal and adluminal compartments. They are distinct from the basal lamina outside the epithelium.",
+      "sources": [
+        "buffalo-testis-interstitium"
+      ],
+      "href": "testis.html#stage=micro&part=te-s-junction",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.32.0"
+    },
+    {
+      "id": "testis-lumen",
+      "prompt": "Which description fits the seminiferous lumen?",
+      "options": [
+        "The outer fibrous capsule",
+        "A Sertoli–Sertoli cell contact",
+        "The central space bordered by seminiferous epithelium",
+        "A measured sperm-production rate"
+      ],
+      "correct": 2,
+      "explanation": "The lumen is a space inside the epithelial boundary, rather than a cell or a secretion-rate measurement. No complete functional duct connection is inferred.",
+      "sources": [
+        "yale-testis-organisation"
+      ],
+      "href": "testis.html#stage=micro&part=te-s-lumen",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.32.0"
+    },
+    {
+      "id": "testis-leydig",
+      "prompt": "Where are Leydig cells located in this generic tissue concept?",
+      "options": [
+        "Inside the sperm-cell nucleus",
+        "Only in the central seminiferous lumen",
+        "As the Sertoli junctional boundary",
+        "In the interstitium between seminiferous tubules"
+      ],
+      "correct": 3,
+      "explanation": "Leydig cells are interstitial cells outside the seminiferous tubules. Their endocrine identity is distinct from Sertoli support within the tubular epithelium.",
+      "sources": [
+        "duke-testis-relationships"
+      ],
+      "href": "testis.html#stage=micro&part=te-s-leydig",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.32.0"
+    }
+  ]
+}

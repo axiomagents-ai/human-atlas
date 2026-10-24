@@ -1,0 +1,27 @@
+{
+  "query": [
+    "testis",
+    "testes",
+    "testicle",
+    "epididym",
+    "seminifer"
+  ],
+  "matchingOBJHeaders": [
+    {
+      "archiveMember": "isa_BP3D_4.0_obj_99/FJ3136.obj",
+      "header": "#\n# The license for this database is specified in the Creative Commons Attribution-Share Alike 2.1 Japan. If you use data from this database, please be sure attribute this database as follows: \"BodyParts3D, (c)  The Database Center for Life Science licensed under CC Attribution-Share Alike 2.1 Japan\".\n# http://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html\n#\n#\n# Compatibility version : 4.0\n# File ID : FJ3136\n# Representation ID : BP8772\n# Build-up logic : FMA 3.0 is_a\n# Concept ID : FMA18257\n# English name : Left epididymis\n# Bounds(mm): (12.996200,-159.580000,699.268000)-(23.883100,-139.330000,724.972000)\n# Volume(cm3): 1.178700\n#"
+    },
+    {
+      "archiveMember": "isa_BP3D_4.0_obj_99/FJ3138.obj",
+      "header": "#\n# The license for this database is specified in the Creative Commons Attribution-Share Alike 2.1 Japan. If you use data from this database, please be sure attribute this database as follows: \"BodyParts3D, (c)  The Database Center for Life Science licensed under CC Attribution-Share Alike 2.1 Japan\".\n# http://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html\n#\n#\n# Compatibility version : 4.0\n# File ID : FJ3138\n# Representation ID : BP8578\n# Build-up logic : FMA 3.0 is_a\n# Concept ID : FMA7212\n# English name : Left testis\n# Bounds(mm): (7.497500,-163.514000,689.753000)-(27.558100,-141.355000,718.683000)\n# Volume(cm3): 6.415000\n#"
+    },
+    {
+      "archiveMember": "isa_BP3D_4.0_obj_99/FJ3141.obj",
+      "header": "#\n# The license for this database is specified in the Creative Commons Attribution-Share Alike 2.1 Japan. If you use data from this database, please be sure attribute this database as follows: \"BodyParts3D, (c)  The Database Center for Life Science licensed under CC Attribution-Share Alike 2.1 Japan\".\n# http://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html\n#\n#\n# Compatibility version : 4.0\n# File ID : FJ3141\n# Representation ID : BP8141\n# Build-up logic : FMA 3.0 is_a\n# Concept ID : FMA18256\n# English name : Right epididymis\n# Bounds(mm): (-26.083400,-159.387000,700.684000)-(-16.716200,-140.176000,724.878000)\n# Volume(cm3): 1.005400\n#"
+    },
+    {
+      "archiveMember": "isa_BP3D_4.0_obj_99/FJ3142.obj",
+      "header": "#\n# The license for this database is specified in the Creative Commons Attribution-Share Alike 2.1 Japan. If you use data from this database, please be sure attribute this database as follows: \"BodyParts3D, (c)  The Database Center for Life Science licensed under CC Attribution-Share Alike 2.1 Japan\".\n# http://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html\n#\n#\n# Compatibility version : 4.0\n# File ID : FJ3142\n# Representation ID : BP9204\n# Build-up logic : FMA 3.0 is_a\n# Concept ID : FMA7211\n# English name : Right testis\n# Bounds(mm): (-30.846000,-163.355000,690.560000)-(-10.459700,-141.190000,718.988000)\n# Volume(cm3): 6.485100\n#"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "date": "2026-10-24",
+  "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_BP3D_4.0_obj_99.zip",
+  "archiveBytes": 142903898,
+  "fullArchiveSHA256": "40665852c49f218326590e204db91064a1ecfc3c6f8cbd7bbbcaac62c7cd409e",
+  "expectedArchiveSHA256": "40665852c49f218326590e204db91064a1ecfc3c6f8cbd7bbbcaac62c7cd409e",
+  "fullArchiveSHA256Verified": true,
+  "members": 2234,
+  "objMembers": 2234,
+  "selected": [
+    {
+      "file": "FJ3138.obj",
+      "archiveMember": "isa_BP3D_4.0_obj_99/FJ3138.obj",
+      "crc32": "3f7b85df",
+      "compressedBytes": 4514,
+      "bytes": 11909,
+      "sha256": "bb9e548f7059fb21370b8c9612ce10fe70aa9b96945c1faea33d7cc9ed113639",
+      "rangeExtractedRawEqualsFullArchiveMember": true
+    },
+    {
+      "file": "FJ3142.obj",
+      "archiveMember": "isa_BP3D_4.0_obj_99/FJ3142.obj",
+      "crc32": "f0cbd794",
+      "compressedBytes": 4558,
+      "bytes": 12153,
+      "sha256": "1dc84c4d16139902662f08c97bc2581cb698cf8411855bcca5474e154f4ad86e",
+      "rangeExtractedRawEqualsFullArchiveMember": true
+    }
+  ],
+  "rangeExtractionReceipt": "range-extraction-receipt.json",
+  "retention": "Full upstream ZIP is scratch-only and excluded from repository/delivery manifest. Exact selected raw OBJ bytes, table snapshots, metadata and receipts retained for offline replay."
+}

@@ -1,0 +1,14 @@
+{
+  "date": "2026-10-24",
+  "status": "passed",
+  "networkCalls": 0,
+  "layout": "dist/sources/bp3d-testis evidence + docs/source-archive/bp3d-testis raw fallback",
+  "outputsSHA256": {
+    "audit.json": "de8ab178dbb26c62cb2aac6d249ebf9695cff94c9664875ee730f7146299351e",
+    "selected.json": "7ea0f1eeab18f73231214b4eae8e5667085262a30f8a9991cfd8315a4cfa83fe",
+    "source-primitives.json": "7ea0f1eeab18f73231214b4eae8e5667085262a30f8a9991cfd8315a4cfa83fe",
+    "source-hierarchy.json": "9f3443d9859c6885454ce2a9f86b6bf9906b38c17a114ca17767e56f5fd6cad6"
+  },
+  "byteIdentical": true,
+  "upstreamFullZIPRequired": false
+}

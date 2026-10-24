@@ -1,6 +1,6 @@
 {
   "name": "human-atlas",
-  "version": "0.31.0",
+  "version": "0.32.0",
   "private": true,
   "type": "module",
   "description": "Private, source-linked anatomy research prototype",
@@ -33,6 +33,7 @@
     "check:brain": "python scripts/check-brain-source.py && node scripts/check-brain.mjs",
     "check:spinal": "python scripts/check-spinal-source.py && node scripts/check-spinal.mjs",
     "check:uterus": "python scripts/check-uterus-source.py && node scripts/check-uterus.mjs",
-    "check:ovary": "python scripts/check-ovary-source.py && node scripts/check-ovary.mjs"
+    "check:ovary": "python scripts/check-ovary-source.py && node scripts/check-ovary.mjs",
+    "check:testis": "python scripts/check-testis-source.py && node scripts/check-testis.mjs"
   }
 }

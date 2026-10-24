@@ -1,0 +1,31 @@
+{
+  "release": "0.32.0",
+  "date": "2026-10-24",
+  "status": "passed_scoped_dom_svg_fallback",
+  "browser": "Supported cloud Chrome / managed Sites preview",
+  "sourceSelections": 2,
+  "sourceIdentityAndArchive": "Actual panels show Left testis/FJ3138/FMA7212/107vertices/210triangles and Right testis/FJ3142/FMA7211/108vertices/212triangles; archive link matches verified upstream ZIP and exact member SHA256 is shown.",
+  "sourceControls": "FMA7211 search returns right testis. Left/right/both presets encode expected groups; source hide, select-to-reveal and restore pass. Actual mesh checks are separate CPU checks.",
+  "sourceTextWrapping": "Observed checksum overflow corrected with scoped overflow-wrap:anywhere; clientWidth and scrollWidth both254px after correction.",
+  "pointerConceptTargets": 12,
+  "keyboard": "List End, ArrowUp and Enter select interstitium; SVG Enter selects Sertoli-Sertoli junction.",
+  "savedReloadedState": true,
+  "clipboard": "Canonical URL read from browser clipboard matches current reference, stage, view, groups, part and explanation depth.",
+  "correctionContext": "Actual selected junction link opens testis/te-s-junction correction context with Leeds source; no report prepared/submitted.",
+  "lesson": "Five testis guided steps render with expected tasks. New junction question grades correctly, explains basal/adluminal boundary distinction and displays primary source/related study link.",
+  "atlasNavigation": "Expanded30-entry menu, verified30 actual entries, and followed actual testis entry to its heading.",
+  "visualInspection": [
+    "Upper capsule/coiled tubule/interstitial context",
+    "Enlarged Sertoli/germ-cell interface, short direct junction contact distinct from basal lamina, myoid cells outside",
+    "All12 target cards and sticky explanation panel",
+    "Four offline source projections after documented axis/unit conversion"
+  ],
+  "screenshot": "docs/qa/testis-concept-browser.jpg",
+  "webglTested": false,
+  "medicalApproval": false,
+  "browserTested": false,
+  "limitations": [
+    "WebGL2 could not initialize. Source text/list/presets and SVG are tested; actual browser3D, named-device performance, accessibility, learner and independent scientific acceptance remain open."
+  ],
+  "additionalScreenshot": "docs/qa/testis-overview-browser.jpg"
+}

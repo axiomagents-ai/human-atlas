@@ -1,0 +1,140 @@
+{
+  "version": "0.32.0",
+  "releaseDate": "2026-10-24",
+  "accessed": "2026-10-24",
+  "reviewStatus": "draft",
+  "expertReviewer": null,
+  "expertReviewedAt": null,
+  "medicalApproval": false,
+  "browserTested": false,
+  "license": "CC BY 4.0",
+  "inputs": [
+    {
+      "file": "FJ3138.obj",
+      "element": "FJ3138",
+      "concept": "FMA7212",
+      "side": "left",
+      "id": "te-male-l-0",
+      "name": "left testis",
+      "sourceId": "bp3d-testis",
+      "archiveMember": "isa_BP3D_4.0_obj_99/FJ3138.obj",
+      "bytes": 11909,
+      "sha256": "bb9e548f7059fb21370b8c9612ce10fe70aa9b96945c1faea33d7cc9ed113639",
+      "retainedRepositoryPath": "docs/source-archive/bp3d-testis/FJ3138.obj",
+      "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_BP3D_4.0_obj_99.zip",
+      "metadata": "publisher-description.html",
+      "metadataURL": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/desc.html",
+      "metadataSHA256": "c922f2016cf0f9d15ce8d8fe6b229d14a505b8844f7e957de9e73c41307226a4",
+      "sourceVersion": "BodyParts3D4.0 IS-A99 supplied reduced OBJ",
+      "license": "CC BY 4.0",
+      "accessed": "2026-10-24",
+      "archiveExpectedSHA256": "40665852c49f218326590e204db91064a1ecfc3c6f8cbd7bbbcaac62c7cd409e"
+    },
+    {
+      "file": "FJ3142.obj",
+      "element": "FJ3142",
+      "concept": "FMA7211",
+      "side": "right",
+      "id": "te-male-r-0",
+      "name": "right testis",
+      "sourceId": "bp3d-testis",
+      "archiveMember": "isa_BP3D_4.0_obj_99/FJ3142.obj",
+      "bytes": 12153,
+      "sha256": "1dc84c4d16139902662f08c97bc2581cb698cf8411855bcca5474e154f4ad86e",
+      "retainedRepositoryPath": "docs/source-archive/bp3d-testis/FJ3142.obj",
+      "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_BP3D_4.0_obj_99.zip",
+      "metadata": "publisher-description.html",
+      "metadataURL": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/desc.html",
+      "metadataSHA256": "c922f2016cf0f9d15ce8d8fe6b229d14a505b8844f7e957de9e73c41307226a4",
+      "sourceVersion": "BodyParts3D4.0 IS-A99 supplied reduced OBJ",
+      "license": "CC BY 4.0",
+      "accessed": "2026-10-24",
+      "archiveExpectedSHA256": "40665852c49f218326590e204db91064a1ecfc3c6f8cbd7bbbcaac62c7cd409e"
+    }
+  ],
+  "archive": {
+    "date": "2026-10-24",
+    "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_BP3D_4.0_obj_99.zip",
+    "archiveBytes": 142903898,
+    "fullArchiveSHA256": "40665852c49f218326590e204db91064a1ecfc3c6f8cbd7bbbcaac62c7cd409e",
+    "expectedArchiveSHA256": "40665852c49f218326590e204db91064a1ecfc3c6f8cbd7bbbcaac62c7cd409e",
+    "fullArchiveSHA256Verified": true,
+    "members": 2234,
+    "objMembers": 2234,
+    "selected": [
+      {
+        "file": "FJ3138.obj",
+        "archiveMember": "isa_BP3D_4.0_obj_99/FJ3138.obj",
+        "crc32": "3f7b85df",
+        "compressedBytes": 4514,
+        "bytes": 11909,
+        "sha256": "bb9e548f7059fb21370b8c9612ce10fe70aa9b96945c1faea33d7cc9ed113639",
+        "rangeExtractedRawEqualsFullArchiveMember": true
+      },
+      {
+        "file": "FJ3142.obj",
+        "archiveMember": "isa_BP3D_4.0_obj_99/FJ3142.obj",
+        "crc32": "f0cbd794",
+        "compressedBytes": 4558,
+        "bytes": 12153,
+        "sha256": "1dc84c4d16139902662f08c97bc2581cb698cf8411855bcca5474e154f4ad86e",
+        "rangeExtractedRawEqualsFullArchiveMember": true
+      }
+    ],
+    "rangeExtractionReceipt": "range-extraction-receipt.json",
+    "retention": "Full upstream ZIP is scratch-only and excluded from repository/delivery manifest. Exact selected raw OBJ bytes, table snapshots, metadata and receipts retained for offline replay."
+  },
+  "assets": [
+    {
+      "file": "assets/male-testis.glb",
+      "bytes": 12320,
+      "sha256": "2b5895bb713167e3150d53e14af4f11f0e1bdf4db594811c36fe777f0f078f6e",
+      "objects": 2,
+      "triangles": 422,
+      "source": "bp3d-testis",
+      "bounds": [
+        [
+          -0.030845999717712402,
+          0.689752995967865,
+          0.14119000732898712
+        ],
+        [
+          0.0275580994784832,
+          0.7189880013465881,
+          0.16351400315761566
+        ]
+      ]
+    }
+  ],
+  "counts": {
+    "male": {
+      "objects": 2,
+      "vertices": 215,
+      "normals": 215,
+      "triangles": 422
+    }
+  },
+  "referenceCoverage": {
+    "male": 2,
+    "otherReference": 0
+  },
+  "preservation": {
+    "baseline": "sources/bp3d-testis/baseline-0.31-assets.json",
+    "sha256": "5d6f203f4e50d8f8e96fe24b02fe36a7b926ca7e7acc0ab1c30fbf822030cb33",
+    "priorAssets": 43
+  },
+  "transformations": [
+    "Source OBJ vertex and normal order retained. Positions (x,z,-y)/1000 from source millimetres to metres, represented as Float32; source normals (nx,nz,-ny) as Float32 without recomputation. Every ordered triangle retained as UInt32.",
+    "No app smoothing, decimation, repair, welding, mirroring, source clipping or registration. Source materials replaced by teaching colours. Display root recentering does not alter stored geometry. Exact originals retained outside the runtime payload; upstream archive and hashes linked."
+  ],
+  "limitations": [
+    "Bounded pinned/current HRA tree and official catalogue checks supply no testis geometry. BodyParts3D supplies two unique reduced male source surfaces. This is a bounded availability finding, not a universal absence claim.",
+    "Left FJ3138/FMA7212 and right FJ3142/FMA7211 preserve exact source identities. Generic FMA7210 aggregates those elements and is not a third organ. Selected mappings remain unchanged across the earlier retained and current identity tables; global table differences are documented.",
+    "Both source surfaces have closed connected genus-zero topology, with zero boundaries, nonmanifold edges, degenerates, duplicate or shared position-only faces. Computational integrity does not prove anatomical accuracy, tissue volume or function.",
+    "No segmented capsule, seminiferous tubules, interstitium, ducts, vessels, Sertoli cells, germ cells or Leydig cells. No complete duct continuity, source histology, fixed cell ratios, sperm counts/output, puberty stage, measured hormones or fertility prediction.",
+    "Twelve original tissue/cell concepts remain separate. Sertoli-cell junctions are distinct from the basal lamina. Selected germ-cell positions do not form a uniform radial conveyor, complete stage series or cycle timeline.",
+    "BodyParts3D is a constructed male anatomical reference, not population norms or evidence of sex differences. Current publisher CC BY 4.0 and legacy OBJ CC BY-SA 2.1 Japan notices are both retained.",
+    "All43 prior runtime GLBs remain unchanged. Original university-referenced text/SVG; no external artwork or passages copied. Independent anatomy/histology/illustration, actual WebGL/device, accessibility and learner acceptance remain open."
+  ],
+  "browserInspectionRecord": "data/testis-browser-check.json"
+}

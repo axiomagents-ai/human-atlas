@@ -1,5 +1,5 @@
 {
-  "version": "0.31.0",
+  "version": "0.32.0",
   "reviewStatus": "draft",
   "medicalApproval": false,
   "browserTested": false,
@@ -894,6 +894,58 @@
           "sources": [
             "columbia-follicle-relationships",
             "duke-follicular-cells"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "testis-depth",
+      "title": "Testis \u2192 tubule \u2192 supporting and germ cells",
+      "intro": "Keep supplied source anatomy separate from generic tissue and cell relationships.",
+      "steps": [
+        {
+          "id": "source",
+          "title": "Inspect actual testicular source coverage",
+          "task": "Check original identities, specimen context, frames and missing structures before entering the separate teaching concept.",
+          "href": "testis.html"
+        },
+        {
+          "id": "boundaries",
+          "title": "Separate organ capsule and tubular boundary",
+          "task": "Compare the whole-organ capsule with the smaller tubular basal lamina and the tissue outside each tubule.",
+          "href": "testis.html#stage=micro&part=te-s-basal-lamina",
+          "sources": [
+            "leeds-testis-capsule",
+            "buffalo-testis-interstitium"
+          ]
+        },
+        {
+          "id": "support",
+          "title": "Follow continuous Sertoli support",
+          "task": "Identify the supporting cell spanning the epithelium and distinguish it from nearby germ-cell examples.",
+          "href": "testis.html#stage=micro&part=te-s-sertoli",
+          "sources": [
+            "leeds-sertoli-boundary"
+          ]
+        },
+        {
+          "id": "barrier",
+          "title": "Locate the junctional boundary",
+          "task": "Find the contact between Sertoli cells that separates basal and adluminal compartments, distinct from basal lamina.",
+          "href": "testis.html#stage=micro&part=te-s-junction",
+          "sources": [
+            "leeds-sertoli-boundary",
+            "buffalo-testis-interstitium"
+          ]
+        },
+        {
+          "id": "outside",
+          "title": "Keep interstitium outside the tubule",
+          "task": "Compare interstitial Leydig cells and vessels with the seminiferous lining and central lumen.",
+          "href": "testis.html#stage=micro&part=te-s-leydig",
+          "sources": [
+            "duke-testis-relationships",
+            "buffalo-testis-interstitium"
           ]
         }
       ]
@@ -3600,6 +3652,134 @@
       "expertReviewer": null,
       "expertReviewedAt": null,
       "contentVersion": "0.31.0"
+    },
+    {
+      "id": "testis-sertoli",
+      "prompt": "Which cell spans the seminiferous epithelium and supports developing germ cells?",
+      "explanation": "A Sertoli cell extends from the basal boundary to the lumen, with cytoplasm supporting germ cells. Leydig and myoid cells occupy different relationships.",
+      "sources": [
+        "leeds-sertoli-boundary"
+      ],
+      "href": "testis.html#stage=micro&part=te-s-sertoli",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.32.0",
+      "options": [
+        {
+          "id": "0",
+          "text": "Sertoli cell"
+        },
+        {
+          "id": "1",
+          "text": "Leydig cell"
+        },
+        {
+          "id": "2",
+          "text": "Circulating erythrocyte"
+        },
+        {
+          "id": "3",
+          "text": "Peritubular myoid cell"
+        }
+      ],
+      "answer": "0"
+    },
+    {
+      "id": "testis-junction",
+      "prompt": "What forms the principal epithelial blood\u2013testis barrier in this concept?",
+      "explanation": "The relevant junctions lie between Sertoli cells and separate basal and adluminal compartments. They are distinct from the basal lamina outside the epithelium.",
+      "sources": [
+        "buffalo-testis-interstitium"
+      ],
+      "href": "testis.html#stage=micro&part=te-s-junction",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.32.0",
+      "options": [
+        {
+          "id": "0",
+          "text": "The whole-organ capsule alone"
+        },
+        {
+          "id": "1",
+          "text": "Junctions between neighbouring Sertoli cells"
+        },
+        {
+          "id": "2",
+          "text": "The central luminal space"
+        },
+        {
+          "id": "3",
+          "text": "A layer of Leydig cells inside the lumen"
+        }
+      ],
+      "answer": "1"
+    },
+    {
+      "id": "testis-lumen",
+      "prompt": "Which description fits the seminiferous lumen?",
+      "explanation": "The lumen is a space inside the epithelial boundary, rather than a cell or a secretion-rate measurement. No complete functional duct connection is inferred.",
+      "sources": [
+        "yale-testis-organisation"
+      ],
+      "href": "testis.html#stage=micro&part=te-s-lumen",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.32.0",
+      "options": [
+        {
+          "id": "0",
+          "text": "The outer fibrous capsule"
+        },
+        {
+          "id": "1",
+          "text": "A Sertoli\u2013Sertoli cell contact"
+        },
+        {
+          "id": "2",
+          "text": "The central space bordered by seminiferous epithelium"
+        },
+        {
+          "id": "3",
+          "text": "A measured sperm-production rate"
+        }
+      ],
+      "answer": "2"
+    },
+    {
+      "id": "testis-leydig",
+      "prompt": "Where are Leydig cells located in this generic tissue concept?",
+      "explanation": "Leydig cells are interstitial cells outside the seminiferous tubules. Their endocrine identity is distinct from Sertoli support within the tubular epithelium.",
+      "sources": [
+        "duke-testis-relationships"
+      ],
+      "href": "testis.html#stage=micro&part=te-s-leydig",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.32.0",
+      "options": [
+        {
+          "id": "0",
+          "text": "Inside the sperm-cell nucleus"
+        },
+        {
+          "id": "1",
+          "text": "Only in the central seminiferous lumen"
+        },
+        {
+          "id": "2",
+          "text": "As the Sertoli junctional boundary"
+        },
+        {
+          "id": "3",
+          "text": "In the interstitium between seminiferous tubules"
+        }
+      ],
+      "answer": "3"
     }
   ],
   "sources": [
@@ -4466,6 +4646,54 @@
       "url": "https://histology.oit.duke.edu/MBS/SysSci/SS-FemaleRepro/SS-FemaleRepro.html",
       "section": "Extra slides I \u00b7 Ovary \u00b7 follicular wall, capillary supply and cumulus; human/primate teaching collection",
       "use": "Factual cross-reference for theca interna outside the granulosa basal boundary and cumulus supporting the oocyte region. The linked teaching collection includes human and primate slides; this app copies no image or specimen and supplies a generic concept.",
+      "accessed": "2026-10-24"
+    },
+    {
+      "id": "leeds-testis-capsule",
+      "title": "University of Leeds \u00b7 testis organisation",
+      "url": "https://histology.leeds.ac.uk/home/male/testis/",
+      "section": "Testis organisation \u00b7 tunica albuginea",
+      "use": "Factual check of connective-tissue capsule and seminiferous organisation. No lobule/tubule counts, lengths, copied image or passages.",
+      "accessed": "2026-10-24"
+    },
+    {
+      "id": "yale-testis-organisation",
+      "title": "Histology@Yale \u00b7 testis and germinal epithelium",
+      "url": "https://medcell.org/histology/testis_sperm_development.php",
+      "section": "Testes \u00b7 seminiferous tubules \u00b7 Sertoli cells",
+      "use": "Factual check of tubular epithelium/lumen and supporting cells. No measured sperm output, transport, donor age, stage timing or source-registered tissue.",
+      "accessed": "2026-10-24"
+    },
+    {
+      "id": "columbia-testis-cells",
+      "title": "Columbia University \u00b7 testis cell relationships",
+      "url": "https://histologylab.ctl.columbia.edu/lab14/testis-and-epididymis/",
+      "section": "Adult testis teaching section \u00b7 germinal elements, basal lamina and myoid cells",
+      "use": "Factual check of germ-cell positions and peritubular myoid cells. Adult teaching context does not establish the age or state of the app source anatomy. No images copied.",
+      "accessed": "2026-10-24"
+    },
+    {
+      "id": "leeds-sertoli-boundary",
+      "title": "University of Leeds \u00b7 Sertoli support and junctions",
+      "url": "https://histology.leeds.ac.uk/home/male/sertoli_cells/",
+      "section": "Sertoli cell extent \u00b7 basal junctions \u00b7 basal and adluminal compartments",
+      "use": "Cross-check of supporting-cell extent and the Sertoli\u2013Sertoli junctional boundary. The selected diagram distinguishes this from basal lamina; no permeability or endocrine model. Unrelated source wording is not imported.",
+      "accessed": "2026-10-24"
+    },
+    {
+      "id": "buffalo-testis-interstitium",
+      "title": "University at Buffalo \u00b7 tubular compartments and interstitium",
+      "url": "https://ubwp.buffalo.edu/histology/malereproductivehistologynotes/",
+      "section": "Testis \u00b7 Sertoli cells \u00b7 Leydig cells",
+      "use": "Factual check of basal lamina, Sertoli junctional compartments and interstitial Leydig/vessel location. Historical semen thresholds, fertility statements, timing and quantitative hormone claims on this page are not used. No textbook images copied.",
+      "accessed": "2026-10-24"
+    },
+    {
+      "id": "duke-testis-relationships",
+      "title": "Duke University \u00b7 testicular tissue relationships",
+      "url": "https://histology.oit.duke.edu/MBS/SysSci/SS-MaleRepro/SS-MaleRepro.html",
+      "section": "Human testis slides 0087_M / 0275_M; separate hamster cell example 0031_M",
+      "use": "Cross-check of capsule, tubular and interstitial organisation and selected germ-cell relationships. The collection includes human and hamster material; no source specimen, age or image is adopted by this generic diagram.",
       "accessed": "2026-10-24"
     }
   ]

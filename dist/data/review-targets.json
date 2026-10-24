@@ -1,5 +1,5 @@
 {
-  "version": "0.31.0",
+  "version": "0.32.0",
   "modules": [
     {
       "id": "body",
@@ -8951,6 +8951,121 @@
           "id": "ovary-cumulus",
           "name": "What supports the oocyte region at the wall of this generic antral example?",
           "href": "learn.html#mode=practice&question=ovary-cumulus",
+          "reference": null
+        }
+      ]
+    },
+    {
+      "id": "testis",
+      "title": "Testes & separate seminiferous/interstitial concepts",
+      "href": "testis.html",
+      "targets": [
+        {
+          "id": "te-male-l-0",
+          "name": "Left testis",
+          "href": "testis.html#structure=te-male-l-0",
+          "reference": "bp3d-testis"
+        },
+        {
+          "id": "te-male-r-0",
+          "name": "Right testis",
+          "href": "testis.html#structure=te-male-r-0",
+          "reference": "bp3d-testis"
+        },
+        {
+          "id": "te-s-capsule",
+          "name": "Tunica albuginea",
+          "href": "testis.html#stage=micro&part=te-s-capsule",
+          "reference": "leeds-testis-capsule"
+        },
+        {
+          "id": "te-s-tubule",
+          "name": "Seminiferous tubule",
+          "href": "testis.html#stage=micro&part=te-s-tubule",
+          "reference": "yale-testis-organisation"
+        },
+        {
+          "id": "te-s-basal-lamina",
+          "name": "Tubular basal lamina",
+          "href": "testis.html#stage=micro&part=te-s-basal-lamina",
+          "reference": "buffalo-testis-interstitium"
+        },
+        {
+          "id": "te-s-myoid",
+          "name": "Peritubular myoid cell",
+          "href": "testis.html#stage=micro&part=te-s-myoid",
+          "reference": "columbia-testis-cells"
+        },
+        {
+          "id": "te-s-sertoli",
+          "name": "Sertoli supporting cell",
+          "href": "testis.html#stage=micro&part=te-s-sertoli",
+          "reference": "leeds-sertoli-boundary"
+        },
+        {
+          "id": "te-s-junction",
+          "name": "Sertoli\u2013Sertoli junction",
+          "href": "testis.html#stage=micro&part=te-s-junction",
+          "reference": "leeds-sertoli-boundary"
+        },
+        {
+          "id": "te-s-spermatogonium",
+          "name": "Spermatogonium",
+          "href": "testis.html#stage=micro&part=te-s-spermatogonium",
+          "reference": "columbia-testis-cells"
+        },
+        {
+          "id": "te-s-spermatocyte",
+          "name": "Primary spermatocyte concept",
+          "href": "testis.html#stage=micro&part=te-s-spermatocyte",
+          "reference": "duke-testis-relationships"
+        },
+        {
+          "id": "te-s-spermatid",
+          "name": "Spermatid concept",
+          "href": "testis.html#stage=micro&part=te-s-spermatid",
+          "reference": "columbia-testis-cells"
+        },
+        {
+          "id": "te-s-lumen",
+          "name": "Seminiferous lumen",
+          "href": "testis.html#stage=micro&part=te-s-lumen",
+          "reference": "yale-testis-organisation"
+        },
+        {
+          "id": "te-s-interstitium",
+          "name": "Testicular interstitium",
+          "href": "testis.html#stage=micro&part=te-s-interstitium",
+          "reference": "buffalo-testis-interstitium"
+        },
+        {
+          "id": "te-s-leydig",
+          "name": "Leydig cell",
+          "href": "testis.html#stage=micro&part=te-s-leydig",
+          "reference": "duke-testis-relationships"
+        },
+        {
+          "id": "testis-sertoli",
+          "name": "Which cell spans the seminiferous epithelium and supports developing germ cells?",
+          "href": "learn.html#mode=practice&question=testis-sertoli",
+          "reference": null
+        },
+        {
+          "id": "testis-junction",
+          "name": "What forms the principal epithelial blood\u2013testis barrier in this concept?",
+          "href": "learn.html#mode=practice&question=testis-junction",
+          "reference": null
+        },
+        {
+          "id": "testis-lumen",
+          "name": "Which description fits the seminiferous lumen?",
+          "href": "learn.html#mode=practice&question=testis-lumen",
+          "reference": null
+        },
+        {
+          "id": "testis-leydig",
+          "name": "Where are Leydig cells located in this generic tissue concept?",
+          "href": "learn.html#mode=practice&question=testis-leydig",
           "reference": null
         }
       ]

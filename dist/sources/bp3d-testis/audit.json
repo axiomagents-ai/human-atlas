@@ -1,0 +1,475 @@
+{
+  "date": "2026-10-24",
+  "dataset": "BodyParts3D4.0 constructed adult male reference; supplied IS-A99 reduced meshes",
+  "archiveSHA256": "40665852c49f218326590e204db91064a1ecfc3c6f8cbd7bbbcaac62c7cd409e",
+  "entries": [
+    {
+      "id": "te-male-l-0",
+      "reference": "male",
+      "group": "left",
+      "side": "left",
+      "sourceSide": "left",
+      "role": "FMA7212",
+      "sourceId": "bp3d-testis",
+      "sourceFile": "FJ3138.obj",
+      "sourceMesh": "FJ3138",
+      "sourceNode": null,
+      "sourceParent": null,
+      "sourceName": "Left testis",
+      "sourceLabel": "Left testis",
+      "sourceConcept": "FMA7212",
+      "sourceHeader": {
+        "Compatibility version": "4.0",
+        "File ID": "FJ3138",
+        "Representation ID": "BP8578",
+        "Build-up logic": "FMA 3.0 is_a",
+        "Concept ID": "FMA7212",
+        "English name": "Left testis",
+        "Bounds(mm)": "(7.497500,-163.514000,689.753000)-(27.558100,-141.355000,718.683000)",
+        "Volume(cm3)": "6.415000"
+      },
+      "sourceHeaderComments": [
+        "#",
+        "# The license for this database is specified in the Creative Commons Attribution-Share Alike 2.1 Japan. If you use data from this database, please be sure attribute this database as follows: \"BodyParts3D, (c)  The Database Center for Life Science licensed under CC Attribution-Share Alike 2.1 Japan\".",
+        "# http://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+        "#",
+        "#",
+        "# Compatibility version : 4.0",
+        "# File ID : FJ3138",
+        "# Representation ID : BP8578",
+        "# Build-up logic : FMA 3.0 is_a",
+        "# Concept ID : FMA7212",
+        "# English name : Left testis",
+        "# Bounds(mm): (7.497500,-163.514000,689.753000)-(27.558100,-141.355000,718.683000)",
+        "# Volume(cm3): 6.415000",
+        "#"
+      ],
+      "sourceExtras": {
+        "Compatibility version": "4.0",
+        "File ID": "FJ3138",
+        "Representation ID": "BP8578",
+        "Build-up logic": "FMA 3.0 is_a",
+        "Concept ID": "FMA7212",
+        "English name": "Left testis",
+        "Bounds(mm)": "(7.497500,-163.514000,689.753000)-(27.558100,-141.355000,718.683000)",
+        "Volume(cm3)": "6.415000"
+      },
+      "sourceAttributes": {
+        "positions": "v",
+        "normals": "vn",
+        "faces": "f"
+      },
+      "sourceSHA256": "bb9e548f7059fb21370b8c9612ce10fe70aa9b96945c1faea33d7cc9ed113639",
+      "identityUncertain": false,
+      "provenanceConflict": false,
+      "bytes": 11909,
+      "vertices": 107,
+      "positions": 107,
+      "normals": 107,
+      "triangles": 210,
+      "sourcePositionFloat64SHA256": "2ecd8a69368f04788b383c93304d8fe60ccc1b86995ed7c9ae74df170439261a",
+      "sourceNormalFloat64SHA256": "56e579c302114fddfd5aa2778a17ea39fd1584fc9b5e6abc6ba96e8d8b39a259",
+      "positionSHA256": "2b9026835f9daaa09e057cf09b602915bcd3d1250f8a9e446a03a9865c9a8105",
+      "normalSHA256": "084c556afebdc1fb4c261874b599365356b72da819a87cc8f47e3af1dd940e3d",
+      "indexSHA256": "ddb813fed710ab0b6e9ed084e0fea5cf8abbdb0f04a9f49cbd979e1d332a70a3",
+      "convertedPositionSHA256": "2b9026835f9daaa09e057cf09b602915bcd3d1250f8a9e446a03a9865c9a8105",
+      "convertedNormalSHA256": "084c556afebdc1fb4c261874b599365356b72da819a87cc8f47e3af1dd940e3d",
+      "u32IndexSHA256": "ddb813fed710ab0b6e9ed084e0fea5cf8abbdb0f04a9f49cbd979e1d332a70a3",
+      "sourceBoundsMM": [
+        [
+          7.49754,
+          -163.514,
+          689.753
+        ],
+        [
+          27.5581,
+          -141.355,
+          718.683
+        ]
+      ],
+      "bounds": [
+        [
+          0.007497540209442377,
+          0.689752995967865,
+          0.1413549929857254
+        ],
+        [
+          0.0275580994784832,
+          0.7186830043792725,
+          0.16351400315761566
+        ]
+      ],
+      "convertedBoundsM": [
+        [
+          0.007497540209442377,
+          0.689752995967865,
+          0.1413549929857254
+        ],
+        [
+          0.0275580994784832,
+          0.7186830043792725,
+          0.16351400315761566
+        ]
+      ],
+      "sourceIndexTopology": {
+        "vertices": 107,
+        "usedVertices": 107,
+        "edges": 315,
+        "faces": 210,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 1,
+        "eulerCharacteristic": 2
+      },
+      "sourceCoordinateWeldedTopology": {
+        "vertices": 107,
+        "usedVertices": 107,
+        "edges": 315,
+        "faces": 210,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 1,
+        "eulerCharacteristic": 2
+      },
+      "coordinateWeldedTopology": {
+        "vertices": 107,
+        "usedVertices": 107,
+        "edges": 315,
+        "faces": 210,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 1,
+        "eulerCharacteristic": 2
+      },
+      "sourceIndexBoundaryEdges": 0,
+      "sourceIndexNonManifoldEdges": 0,
+      "coordinateWeldedBoundaryEdges": 0,
+      "coordinateWeldedNonManifoldEdges": 0,
+      "repeatedIndexTriangles": 0,
+      "zeroAreaSourceTriangles": 0,
+      "zeroAreaConvertedTriangles": 0,
+      "duplicatePositionOnlyTriangles": 0,
+      "duplicateOrientedPositionNormalTriangles": 0,
+      "duplicateUnorientedPositionNormalTriangles": 0,
+      "sourceDuplicatePositionOnlyTriangles": 0,
+      "normalLengthRange": [
+        0.9999993443489075,
+        1.0000005960464478
+      ],
+      "allConceptMappings": [
+        {
+          "concept id": "FMA7210",
+          "name": "testis",
+          "element file id": "FJ3138"
+        },
+        {
+          "concept id": "FMA7212",
+          "name": "left testis",
+          "element file id": "FJ3138"
+        },
+        {
+          "concept id": "FMA55661",
+          "name": "parenchymatous organ",
+          "element file id": "FJ3138"
+        },
+        {
+          "concept id": "FMA55662",
+          "name": "lobular organ",
+          "element file id": "FJ3138"
+        },
+        {
+          "concept id": "FMA55670",
+          "name": "solid organ",
+          "element file id": "FJ3138"
+        },
+        {
+          "concept id": "FMA61775",
+          "name": "physical anatomical entity",
+          "element file id": "FJ3138"
+        },
+        {
+          "concept id": "FMA62955",
+          "name": "anatomical entity",
+          "element file id": "FJ3138"
+        },
+        {
+          "concept id": "FMA67135",
+          "name": "anatomical structure",
+          "element file id": "FJ3138"
+        },
+        {
+          "concept id": "FMA67165",
+          "name": "material anatomical entity",
+          "element file id": "FJ3138"
+        },
+        {
+          "concept id": "FMA67498",
+          "name": "organ",
+          "element file id": "FJ3138"
+        }
+      ],
+      "sourceFrame": "BodyParts3D adult male whole-body coordinates; (x,z,-y)/1000 to metres, Float32; no app registration",
+      "ontologyLabel": "Left testis"
+    },
+    {
+      "id": "te-male-r-0",
+      "reference": "male",
+      "group": "right",
+      "side": "right",
+      "sourceSide": "right",
+      "role": "FMA7211",
+      "sourceId": "bp3d-testis",
+      "sourceFile": "FJ3142.obj",
+      "sourceMesh": "FJ3142",
+      "sourceNode": null,
+      "sourceParent": null,
+      "sourceName": "Right testis",
+      "sourceLabel": "Right testis",
+      "sourceConcept": "FMA7211",
+      "sourceHeader": {
+        "Compatibility version": "4.0",
+        "File ID": "FJ3142",
+        "Representation ID": "BP9204",
+        "Build-up logic": "FMA 3.0 is_a",
+        "Concept ID": "FMA7211",
+        "English name": "Right testis",
+        "Bounds(mm)": "(-30.846000,-163.355000,690.560000)-(-10.459700,-141.190000,718.988000)",
+        "Volume(cm3)": "6.485100"
+      },
+      "sourceHeaderComments": [
+        "#",
+        "# The license for this database is specified in the Creative Commons Attribution-Share Alike 2.1 Japan. If you use data from this database, please be sure attribute this database as follows: \"BodyParts3D, (c)  The Database Center for Life Science licensed under CC Attribution-Share Alike 2.1 Japan\".",
+        "# http://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+        "#",
+        "#",
+        "# Compatibility version : 4.0",
+        "# File ID : FJ3142",
+        "# Representation ID : BP9204",
+        "# Build-up logic : FMA 3.0 is_a",
+        "# Concept ID : FMA7211",
+        "# English name : Right testis",
+        "# Bounds(mm): (-30.846000,-163.355000,690.560000)-(-10.459700,-141.190000,718.988000)",
+        "# Volume(cm3): 6.485100",
+        "#"
+      ],
+      "sourceExtras": {
+        "Compatibility version": "4.0",
+        "File ID": "FJ3142",
+        "Representation ID": "BP9204",
+        "Build-up logic": "FMA 3.0 is_a",
+        "Concept ID": "FMA7211",
+        "English name": "Right testis",
+        "Bounds(mm)": "(-30.846000,-163.355000,690.560000)-(-10.459700,-141.190000,718.988000)",
+        "Volume(cm3)": "6.485100"
+      },
+      "sourceAttributes": {
+        "positions": "v",
+        "normals": "vn",
+        "faces": "f"
+      },
+      "sourceSHA256": "1dc84c4d16139902662f08c97bc2581cb698cf8411855bcca5474e154f4ad86e",
+      "identityUncertain": false,
+      "provenanceConflict": false,
+      "bytes": 12153,
+      "vertices": 108,
+      "positions": 108,
+      "normals": 108,
+      "triangles": 212,
+      "sourcePositionFloat64SHA256": "dc40bab9be1966eaeaaaa91e5777b6b8c281c65c0949d3117e143fc3e3411de8",
+      "sourceNormalFloat64SHA256": "1a81c620b53347ea489ae2d359b4a49390c6cc5df80dd322ddc611021ad14289",
+      "positionSHA256": "10edde67478b1629dc60d2dbd25ad8c55aea40ccfa586a0459420671d1fe4bc0",
+      "normalSHA256": "3eb73caaae213acd92f394fa63c6eaf618e18f3bf76830d1f4b5c84f6ce08098",
+      "indexSHA256": "a0cb7c83972ee6d506d0cb78e81330ab9506b21d36bc5f4c0c1b6674630679b5",
+      "convertedPositionSHA256": "10edde67478b1629dc60d2dbd25ad8c55aea40ccfa586a0459420671d1fe4bc0",
+      "convertedNormalSHA256": "3eb73caaae213acd92f394fa63c6eaf618e18f3bf76830d1f4b5c84f6ce08098",
+      "u32IndexSHA256": "a0cb7c83972ee6d506d0cb78e81330ab9506b21d36bc5f4c0c1b6674630679b5",
+      "sourceBoundsMM": [
+        [
+          -30.846,
+          -163.355,
+          690.56
+        ],
+        [
+          -10.4597,
+          -141.19,
+          718.988
+        ]
+      ],
+      "bounds": [
+        [
+          -0.030845999717712402,
+          0.690559983253479,
+          0.14119000732898712
+        ],
+        [
+          -0.010459699667990208,
+          0.7189880013465881,
+          0.1633549928665161
+        ]
+      ],
+      "convertedBoundsM": [
+        [
+          -0.030845999717712402,
+          0.690559983253479,
+          0.14119000732898712
+        ],
+        [
+          -0.010459699667990208,
+          0.7189880013465881,
+          0.1633549928665161
+        ]
+      ],
+      "sourceIndexTopology": {
+        "vertices": 108,
+        "usedVertices": 108,
+        "edges": 318,
+        "faces": 212,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 1,
+        "eulerCharacteristic": 2
+      },
+      "sourceCoordinateWeldedTopology": {
+        "vertices": 108,
+        "usedVertices": 108,
+        "edges": 318,
+        "faces": 212,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 1,
+        "eulerCharacteristic": 2
+      },
+      "coordinateWeldedTopology": {
+        "vertices": 108,
+        "usedVertices": 108,
+        "edges": 318,
+        "faces": 212,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 1,
+        "eulerCharacteristic": 2
+      },
+      "sourceIndexBoundaryEdges": 0,
+      "sourceIndexNonManifoldEdges": 0,
+      "coordinateWeldedBoundaryEdges": 0,
+      "coordinateWeldedNonManifoldEdges": 0,
+      "repeatedIndexTriangles": 0,
+      "zeroAreaSourceTriangles": 0,
+      "zeroAreaConvertedTriangles": 0,
+      "duplicatePositionOnlyTriangles": 0,
+      "duplicateOrientedPositionNormalTriangles": 0,
+      "duplicateUnorientedPositionNormalTriangles": 0,
+      "sourceDuplicatePositionOnlyTriangles": 0,
+      "normalLengthRange": [
+        0.999999463558197,
+        1.0000007152557373
+      ],
+      "allConceptMappings": [
+        {
+          "concept id": "FMA7210",
+          "name": "testis",
+          "element file id": "FJ3142"
+        },
+        {
+          "concept id": "FMA7211",
+          "name": "right testis",
+          "element file id": "FJ3142"
+        },
+        {
+          "concept id": "FMA55661",
+          "name": "parenchymatous organ",
+          "element file id": "FJ3142"
+        },
+        {
+          "concept id": "FMA55662",
+          "name": "lobular organ",
+          "element file id": "FJ3142"
+        },
+        {
+          "concept id": "FMA55670",
+          "name": "solid organ",
+          "element file id": "FJ3142"
+        },
+        {
+          "concept id": "FMA61775",
+          "name": "physical anatomical entity",
+          "element file id": "FJ3142"
+        },
+        {
+          "concept id": "FMA62955",
+          "name": "anatomical entity",
+          "element file id": "FJ3142"
+        },
+        {
+          "concept id": "FMA67135",
+          "name": "anatomical structure",
+          "element file id": "FJ3142"
+        },
+        {
+          "concept id": "FMA67165",
+          "name": "material anatomical entity",
+          "element file id": "FJ3142"
+        },
+        {
+          "concept id": "FMA67498",
+          "name": "organ",
+          "element file id": "FJ3142"
+        }
+      ],
+      "sourceFrame": "BodyParts3D adult male whole-body coordinates; (x,z,-y)/1000 to metres, Float32; no app registration",
+      "ontologyLabel": "Right testis"
+    }
+  ],
+  "totals": {
+    "objects": 2,
+    "positions": 215,
+    "normals": 215,
+    "triangles": 422
+  },
+  "coverage": {
+    "male": 2,
+    "otherReference": 0
+  },
+  "exactTrianglePairChecks": [
+    {
+      "a": "te-male-l-0",
+      "b": "te-male-r-0",
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0,
+      "exactSourceFloat64PositionOnlyTriangles": 0
+    }
+  ],
+  "exactTriangleOverlaps": [],
+  "aggregateExcluded": {
+    "concept": "FMA7210",
+    "representation": "BP8579",
+    "elements": [
+      "FJ3138",
+      "FJ3142"
+    ],
+    "reason": "Generic testis concept aggregates the exact left/right elements; not an additional independent organ."
+  },
+  "transformations": [
+    "All source Float64 OBJ positions/normals retained before documented conversion. Runtime positions=(x,z,-y)*0.001 then Float32; normals=(nx,nz,-ny) then Float32, no renormalization; unchanged ordered UInt32 indices.",
+    "No source repair, welding, smoothing, further decimation, mirroring, spatial registration or inferred internal tissue. Source reduction is inherited."
+  ],
+  "caveats": [
+    "Two supplied reduced whole-organ surfaces only. No capsule/lobule/tubule, vascular tree, duct connections or cell geometry segmented.",
+    "Adult male constructed reference, not raw scan or independent population/donor-sex comparison. No source age/puberty stage, sperm count, fertility or endocrine measurement assigned.",
+    "Computational topology and exact overlap checks do not establish anatomical accuracy, functional closure or organ transport.",
+    "Raw header volumes/bounds are retained as source metadata, not app measurements."
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "status": "passed",
+  "release": "0.32.0",
+  "entries": 2,
+  "originalFiles": 2,
+  "verticesCompared": 215,
+  "normalsCompared": 215,
+  "orderedTrianglesCompared": 422,
+  "topology": {
+    "te-male-l-0": {
+      "sourceIndexBoundaryEdges": 0,
+      "sourceIndexNonManifoldEdges": 0,
+      "positionOnlyDuplicateTrianglesEitherWinding": 0,
+      "eulerCharacteristic": 2
+    },
+    "te-male-r-0": {
+      "sourceIndexBoundaryEdges": 0,
+      "sourceIndexNonManifoldEdges": 0,
+      "positionOnlyDuplicateTrianglesEitherWinding": 0,
+      "eulerCharacteristic": 2
+    }
+  },
+  "positionOnlySharedTrianglesEitherWinding": 0,
+  "ontologyTermsVerified": 3,
+  "aggregateConceptDuplicated": false,
+  "prior3DAssetsPreserved": 43,
+  "assets": {
+    "assets/male-testis.glb": "2b5895bb713167e3150d53e14af4f11f0e1bdf4db594811c36fe777f0f078f6e"
+  },
+  "medicalApproval": false,
+  "browserTested": false,
+  "limitations": [
+    "Independent original/source conversion, metadata and CPU geometry checks only; no scientific or actual browser3D/device acceptance."
+  ]
+}

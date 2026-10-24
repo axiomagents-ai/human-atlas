@@ -1,0 +1,126 @@
+{
+  "date": "2026-10-24",
+  "upstreamCommit": "b036a91aaf7234f462b1249d4a5f4fb0e982f412",
+  "currentHead": "b036a91aaf7234f462b1249d4a5f4fb0e982f412",
+  "hra": {
+    "paths": 2292,
+    "truncated": false,
+    "matchingPaths": [],
+    "currentCatalogEntries": 88,
+    "currentCatalogMatches": [],
+    "currentCatalogReceipt": "hra-current-catalog-receipt.json"
+  },
+  "bodyParts3D": {
+    "tables": {
+      "isa_parts_list_e.txt": {
+        "bytes": 128086,
+        "sha256": "ab7796deedd49205e77f3609a1cb8c53e2bbee14ecb5c9a6ca05227469780513",
+        "rows": 2905,
+        "matches": [
+          {
+            "concept id": "FMA7210",
+            "representation id": "BP8579",
+            "en": "testis"
+          },
+          {
+            "concept id": "FMA7211",
+            "representation id": "BP9204",
+            "en": "right testis"
+          },
+          {
+            "concept id": "FMA7212",
+            "representation id": "BP8578",
+            "en": "left testis"
+          },
+          {
+            "concept id": "FMA18255",
+            "representation id": "BP8142",
+            "en": "epididymis"
+          },
+          {
+            "concept id": "FMA18256",
+            "representation id": "BP8141",
+            "en": "right epididymis"
+          },
+          {
+            "concept id": "FMA18257",
+            "representation id": "BP8772",
+            "en": "left epididymis"
+          }
+        ]
+      },
+      "isa_element_parts.txt": {
+        "bytes": 1142159,
+        "sha256": "a3de74423f943b0d724ae8f59b3a817f87c423a544f8db98113b1980817cbeaf",
+        "rows": 29549,
+        "matches": [
+          {
+            "concept id": "FMA7210",
+            "name": "testis",
+            "element file id": "FJ3138"
+          },
+          {
+            "concept id": "FMA7210",
+            "name": "testis",
+            "element file id": "FJ3142"
+          },
+          {
+            "concept id": "FMA7211",
+            "name": "right testis",
+            "element file id": "FJ3142"
+          },
+          {
+            "concept id": "FMA7212",
+            "name": "left testis",
+            "element file id": "FJ3138"
+          },
+          {
+            "concept id": "FMA18255",
+            "name": "epididymis",
+            "element file id": "FJ3136"
+          },
+          {
+            "concept id": "FMA18255",
+            "name": "epididymis",
+            "element file id": "FJ3141"
+          },
+          {
+            "concept id": "FMA18256",
+            "name": "right epididymis",
+            "element file id": "FJ3141"
+          },
+          {
+            "concept id": "FMA18257",
+            "name": "left epididymis",
+            "element file id": "FJ3136"
+          }
+        ]
+      },
+      "partof_parts_list_e.txt": {
+        "bytes": 59351,
+        "sha256": "9224080557053e6f1322f1e13ab27f0ecde0db19bb3b505f0631afad230eeebd",
+        "rows": 1368,
+        "matches": []
+      },
+      "partof_element_parts.txt": {
+        "bytes": 651179,
+        "sha256": "3f5f6df1028eb122b30de77c711597b6bb8e5541658e5985859fd228adbf88ea",
+        "rows": 17943,
+        "matches": []
+      }
+    },
+    "objects": [
+      "FJ3138.obj",
+      "FJ3142.obj"
+    ],
+    "selectedElements": 2,
+    "aggregate": "FMA7210 is not imported as a third object; it maps to the exact two side-specific elements."
+  },
+  "sourceChoice": "BodyParts3D4.0 adult male IS-A99 supplied reduced source meshes",
+  "referenceCoverage": {
+    "male": 2,
+    "otherReference": 0
+  },
+  "scopeLimit": "No matching model in bounded pinned/current ccf-releases tree and currently enumerated institutional HRA ref-organ catalogue. This is not a claim that no testis dataset exists anywhere. Other organs named in metadata/nearby anatomy are not substituted. No HRA testis, female substitution, microtissue/cell segmentation or functional joining is invented.",
+  "currentTableChange": "table-change.json"
+}

@@ -1,0 +1,81 @@
+{
+  "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_BP3D_4.0_obj_99.zip",
+  "date": "2026-10-24",
+  "archiveBytes": 142903898,
+  "requestRanges": [
+    {
+      "range": "bytes 142903876-142903897/142903898",
+      "sha256": "0f6688d48623420b5f59f5bd91304895193883f6727af9fca3dff66fec8ca99e",
+      "bytes": 22
+    },
+    {
+      "range": "bytes 142903856-142903875/142903898",
+      "sha256": "b5af3ad2277295fea9001e76bcb98e689d829a8b2e8c4f7de5e11035eb874ab4",
+      "bytes": 20
+    },
+    {
+      "range": "bytes 142733851-142903875/142903898",
+      "sha256": "edde15c7c5f34b2b9743935fb3c1873cce3a9789164427ddf8343c879bcde96b",
+      "bytes": 170025
+    },
+    {
+      "range": "bytes 121169559-121169588/142903898",
+      "sha256": "f9bc15a1fe8e30132e3f37be8fd2d38e74a07984f44bbcde08cec1988c4840ae",
+      "bytes": 30
+    },
+    {
+      "range": "bytes 121169589-121169618/142903898",
+      "sha256": "8693df1b78c4f92244b3b0222708954f1f7d99757cfbb231021095a20d0bb78f",
+      "bytes": 30
+    },
+    {
+      "range": "bytes 121169619-121174132/142903898",
+      "sha256": "aeedc26790ba3d267c288cc50ec235d7caa6f14bd7995f1793381ff4b6859bf9",
+      "bytes": 4514
+    },
+    {
+      "range": "bytes 121210342-121210371/142903898",
+      "sha256": "d9d8500c3574c954f240ee7e14d165eb4d80a31abebeaf85c82ce15f18ec3f2d",
+      "bytes": 30
+    },
+    {
+      "range": "bytes 121210372-121210401/142903898",
+      "sha256": "060c242f42a15e53f49c43e593f187b6f5a51237cb679a70e24ac9ebee3ff2f5",
+      "bytes": 30
+    },
+    {
+      "range": "bytes 121210402-121214959/142903898",
+      "sha256": "6fbd7118d1143be218c3a00b594b54723ab9545e2523a301d7fe9caef2c0912d",
+      "bytes": 4558
+    }
+  ],
+  "selected": [
+    {
+      "file": "FJ3138.obj",
+      "element": "FJ3138",
+      "concept": "FMA7212",
+      "side": "left",
+      "id": "te-male-l-0",
+      "name": "left testis",
+      "sourceId": "bp3d-testis",
+      "archiveMember": "isa_BP3D_4.0_obj_99/FJ3138.obj",
+      "bytes": 11909,
+      "sha256": "bb9e548f7059fb21370b8c9612ce10fe70aa9b96945c1faea33d7cc9ed113639",
+      "retainedRepositoryPath": "docs/source-archive/bp3d-testis/FJ3138.obj"
+    },
+    {
+      "file": "FJ3142.obj",
+      "element": "FJ3142",
+      "concept": "FMA7211",
+      "side": "right",
+      "id": "te-male-r-0",
+      "name": "right testis",
+      "sourceId": "bp3d-testis",
+      "archiveMember": "isa_BP3D_4.0_obj_99/FJ3142.obj",
+      "bytes": 12153,
+      "sha256": "1dc84c4d16139902662f08c97bc2581cb698cf8411855bcca5474e154f4ad86e",
+      "retainedRepositoryPath": "docs/source-archive/bp3d-testis/FJ3142.obj"
+    }
+  ],
+  "fullArchiveHashVerified": false
+}

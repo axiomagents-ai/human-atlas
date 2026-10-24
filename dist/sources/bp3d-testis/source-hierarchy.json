@@ -1,0 +1,44 @@
+[
+  {
+    "file": "FJ3138.obj",
+    "objectNames": [],
+    "groupNames": [
+      "grp1"
+    ],
+    "otherStatements": {
+      "usemtl": 1
+    },
+    "sourceHeader": {
+      "Compatibility version": "4.0",
+      "File ID": "FJ3138",
+      "Representation ID": "BP8578",
+      "Build-up logic": "FMA 3.0 is_a",
+      "Concept ID": "FMA7212",
+      "English name": "Left testis",
+      "Bounds(mm)": "(7.497500,-163.514000,689.753000)-(27.558100,-141.355000,718.683000)",
+      "Volume(cm3)": "6.415000"
+    },
+    "sourceTransform": "No node transform; documented unit/axis conversion only."
+  },
+  {
+    "file": "FJ3142.obj",
+    "objectNames": [],
+    "groupNames": [
+      "grp1"
+    ],
+    "otherStatements": {
+      "usemtl": 1
+    },
+    "sourceHeader": {
+      "Compatibility version": "4.0",
+      "File ID": "FJ3142",
+      "Representation ID": "BP9204",
+      "Build-up logic": "FMA 3.0 is_a",
+      "Concept ID": "FMA7211",
+      "English name": "Right testis",
+      "Bounds(mm)": "(-30.846000,-163.355000,690.560000)-(-10.459700,-141.190000,718.988000)",
+      "Volume(cm3)": "6.485100"
+    },
+    "sourceTransform": "No node transform; documented unit/axis conversion only."
+  }
+]

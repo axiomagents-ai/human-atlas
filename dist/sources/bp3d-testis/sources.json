@@ -1,0 +1,19 @@
+[
+  {
+    "id": "bp3d-testis",
+    "title": "BodyParts3D \u00b7 left and right testis",
+    "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+    "section": "BodyParts3D4.0 \u00b7 supplied IS-A99 reduced OBJ surfaces",
+    "use": "Two source surfaces FJ3138/FMA7212 and FJ3142/FMA7211. Generic FMA7210 maps to the same two elements and is excluded as a duplicate aggregate. Constructed adult male reference, with original normals and triangles retained after documented unit/axis conversion.",
+    "license": "CC BY4.0; legacy OBJ notice retained and distinguished",
+    "accessed": "2026-10-24"
+  },
+  {
+    "id": "bp3d-construction",
+    "title": "Mitsuhashi et al. \u00b7 BodyParts3D construction",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2686534/",
+    "section": "Nucleic Acids Research37,D782\u2013D785; construction process",
+    "use": "MRI-based framework supplemented and edited with anatomical references. Source-derived reconstruction is distinct from a raw scan; the earlier paper does not establish current object counts.",
+    "accessed": "2026-10-24"
+  }
+]

@@ -1,0 +1,54 @@
+{
+  "date": "2026-10-24",
+  "dataset": "BodyParts3D4.0 constructed adult male reference",
+  "publisher": "The Database Center for Life Science",
+  "creator": "Kousaku Okubo and BodyParts3D contributors",
+  "databaseDOI": "https://doi.org/10.18908/lsdba.nbdc00837-000",
+  "constructionPaper": "https://doi.org/10.1093/nar/gkn613",
+  "constructionContext": "MRI-based TARO framework supplemented and edited from anatomical references; constructed source, not a raw scan. Earlier paper describes construction and not current object counts.",
+  "archive": {
+    "filename": "isa_BP3D_4.0_obj_99.zip",
+    "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_BP3D_4.0_obj_99.zip",
+    "expectedSHA256": "40665852c49f218326590e204db91064a1ecfc3c6f8cbd7bbbcaac62c7cd409e",
+    "expectedSHAOrigin": "Earlier independently retained BodyParts3D source packets; current full-download verification recorded separately.",
+    "bytes": 142903898,
+    "receipt": "archive-receipt.json",
+    "fullArchiveSHA256": "40665852c49f218326590e204db91064a1ecfc3c6f8cbd7bbbcaac62c7cd409e",
+    "fullArchiveSHA256Verified": true
+  },
+  "selected": [
+    {
+      "id": "te-male-l-0",
+      "file": "FJ3138.obj",
+      "archiveMember": "isa_BP3D_4.0_obj_99/FJ3138.obj",
+      "sourceConcept": "FMA7212",
+      "sourceName": "left testis",
+      "sha256": "bb9e548f7059fb21370b8c9612ce10fe70aa9b96945c1faea33d7cc9ed113639",
+      "bytes": 11909
+    },
+    {
+      "id": "te-male-r-0",
+      "file": "FJ3142.obj",
+      "archiveMember": "isa_BP3D_4.0_obj_99/FJ3142.obj",
+      "sourceConcept": "FMA7211",
+      "sourceName": "right testis",
+      "sha256": "1dc84c4d16139902662f08c97bc2581cb698cf8411855bcca5474e154f4ad86e",
+      "bytes": 12153
+    }
+  ],
+  "publisherLicenseURL": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+  "publisherCurrentLicense": "CC BY4.0 verified2026-10-24; licence page dated2025-02-27",
+  "legacyHeaderLicense": "CC BY-SA2.1Japan raw notice preserved unchanged; current publisher statement distinguished explicitly.",
+  "sourceAge": "No age, puberty stage, maturity, fertility, sperm output, hormone level or population normal assigned to this source teaching module.",
+  "transformations": [
+    "Positions (x,z,-y)*0.001, then Float32.",
+    "Normals (nx,nz,-ny), then Float32, without recomputation/renormalization.",
+    "Original ordered triangle values retained; no repair, welding, smoothing, further decimation, mirroring or registration. Source reduction is inherited."
+  ],
+  "limits": [
+    "Two coarse whole-organ surfaces only. No capsule, lobule, seminiferous tubules, rete, epididymis, connected lumens, vessels, cells or endocrine secretion supplied by these selected objects.",
+    "Raw header bounds/volumes are source metadata, not app measurements; closed topology does not establish biological accuracy, functional volume or patency.",
+    "Generic aggregate excluded to prevent counting the same geometry a third time.",
+    "No HRA source exists in the bounded inventories checked; no current HRA geometry import or matched donor/reference comparison is claimed."
+  ]
+}

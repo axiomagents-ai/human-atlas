@@ -1,0 +1,83 @@
+[
+  {
+    "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_parts_list_e.txt",
+    "finalURL": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_parts_list_e.txt",
+    "file": "isa_parts_list_e.txt",
+    "bytes": 128086,
+    "sha256": "ab7796deedd49205e77f3609a1cb8c53e2bbee14ecb5c9a6ca05227469780513",
+    "httpStatus": 200,
+    "accessed": "2026-10-24"
+  },
+  {
+    "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_element_parts.txt",
+    "finalURL": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_element_parts.txt",
+    "file": "isa_element_parts.txt",
+    "bytes": 1142159,
+    "sha256": "a3de74423f943b0d724ae8f59b3a817f87c423a544f8db98113b1980817cbeaf",
+    "httpStatus": 200,
+    "accessed": "2026-10-24"
+  },
+  {
+    "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/partof_parts_list_e.txt",
+    "finalURL": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/partof_parts_list_e.txt",
+    "file": "partof_parts_list_e.txt",
+    "bytes": 59351,
+    "sha256": "9224080557053e6f1322f1e13ab27f0ecde0db19bb3b505f0631afad230eeebd",
+    "httpStatus": 200,
+    "accessed": "2026-10-24"
+  },
+  {
+    "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/partof_element_parts.txt",
+    "finalURL": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/partof_element_parts.txt",
+    "file": "partof_element_parts.txt",
+    "bytes": 651179,
+    "sha256": "3f5f6df1028eb122b30de77c711597b6bb8e5541658e5985859fd228adbf88ea",
+    "httpStatus": 200,
+    "accessed": "2026-10-24"
+  },
+  {
+    "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+    "finalURL": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+    "file": "publisher-license.html",
+    "bytes": 14694,
+    "sha256": "f4ee29df811a13bbf8c1794cf58e377ade712b32d89a313fce15cc4f36fdee4e",
+    "httpStatus": 200,
+    "accessed": "2026-10-24"
+  },
+  {
+    "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/desc.html",
+    "finalURL": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/desc.html",
+    "file": "publisher-description.html",
+    "bytes": 29111,
+    "sha256": "4995f6af764147af68e4e220fdfdc835ecdadd9a668ab55d1e06ab7c9dab5196",
+    "httpStatus": 200,
+    "accessed": "2026-10-24"
+  },
+  {
+    "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+    "finalURL": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+    "file": "publisher-download.html",
+    "bytes": 20945,
+    "sha256": "6880cb3a62707fa75aac3a2e356b3ed5ca0e3f661d8a73c0e8f48e1181d5d2c7",
+    "httpStatus": 200,
+    "accessed": "2026-10-24"
+  },
+  {
+    "url": "https://humanatlas.io/3d-reference-library",
+    "finalURL": "https://humanatlas.io/3d-reference-library",
+    "file": "hra-portal.html",
+    "bytes": 1087,
+    "sha256": "2a6149c173c161d49464a41aa3afd95d2dc4869fdbd30edd603fd59af78a6ef5",
+    "httpStatus": 200,
+    "accessed": "2026-10-24"
+  },
+  {
+    "url": "https://humanatlas.bihealth.org/mirror/",
+    "finalURL": "https://humanatlas.bihealth.org/mirror/",
+    "file": "hra-current-mirror.html",
+    "bytes": 3619,
+    "sha256": "d4dc00090b2e32ba0219189628916b2f703ed557411a1bb57d02bc60fc008d86",
+    "httpStatus": 200,
+    "accessed": "2026-10-24"
+  }
+]

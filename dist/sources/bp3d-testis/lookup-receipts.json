@@ -1,0 +1,38 @@
+[
+  {
+    "url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/commits/main",
+    "finalURL": "https://api.github.com/repos/hubmapconsortium/ccf-releases/commits/main",
+    "file": "current-head.json",
+    "bytes": 5487,
+    "sha256": "32bd581e7bb2c8606630750f75c1951e6c4d1df03bb71e63de11ce898416ae7f",
+    "accessed": "2026-10-24",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma7210",
+    "finalURL": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma7210",
+    "file": "ontology/FMA-7210.json",
+    "bytes": 4555,
+    "sha256": "78f0c6ce244e4757dd032f0000ce150df09002d5cfa2a970c2b39cf8180a5289",
+    "accessed": "2026-10-24",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma7211",
+    "finalURL": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma7211",
+    "file": "ontology/FMA-7211.json",
+    "bytes": 4985,
+    "sha256": "3118c7194cef3cd318689351ee0a7ef4df1f147f67ec5a691fb0634a6572f27d",
+    "accessed": "2026-10-24",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma7212",
+    "finalURL": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma7212",
+    "file": "ontology/FMA-7212.json",
+    "bytes": 4981,
+    "sha256": "f11da125beb0aa917681a9f44080876a5bad4f26c66787a060e1437b2a37b5ae",
+    "accessed": "2026-10-24",
+    "httpStatus": 200
+  }
+]

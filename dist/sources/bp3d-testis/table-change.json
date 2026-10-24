@@ -1,0 +1,33 @@
+{
+  "previousSourcePacket": "bp3d-pituitary",
+  "previousBytes": 1081344,
+  "previousSHA256": "ff0df5b446ab3cf5e6f7edeff2ee6ec181bee18ec6e71c0e964c7d72681e8761",
+  "currentBytes": 1142159,
+  "currentSHA256": "a3de74423f943b0d724ae8f59b3a817f87c423a544f8db98113b1980817cbeaf",
+  "previousRows": 28132,
+  "currentRows": 29549,
+  "selectedMappingsEqual": true,
+  "selectedMappings": [
+    {
+      "concept id": "FMA7210",
+      "name": "testis",
+      "element file id": "FJ3138"
+    },
+    {
+      "concept id": "FMA7210",
+      "name": "testis",
+      "element file id": "FJ3142"
+    },
+    {
+      "concept id": "FMA7211",
+      "name": "right testis",
+      "element file id": "FJ3142"
+    },
+    {
+      "concept id": "FMA7212",
+      "name": "left testis",
+      "element file id": "FJ3138"
+    }
+  ],
+  "note": "Current LATEST table changed globally; testis aggregate and laterality mappings remain identical. Earlier module packets are preserved; no automatic cross-module remapping."
+}
