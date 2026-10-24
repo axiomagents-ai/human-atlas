@@ -1,0 +1,110 @@
+[
+  {
+    "side": "left",
+    "representationOf": "UBERON:0002119",
+    "organOwnerSex": "Female",
+    "organSide": "Left",
+    "fileSubpath": "VH_F_left_ovary",
+    "localPlacement": {
+      "id": "https://purl.humanatlas.io/ref-organ/ovary-female-left/v1.3#primary_obj_placement",
+      "target": "https://purl.humanatlas.io/ref-organ/ovary-female-left/v1.3#primary",
+      "placement_date": "2024-12-15",
+      "x_scaling": 1,
+      "y_scaling": 1,
+      "z_scaling": 1,
+      "scaling_unit": "ratio",
+      "x_rotation": -90,
+      "y_rotation": 0,
+      "z_rotation": 0,
+      "rotation_unit": "degree",
+      "x_translation": -38.216304,
+      "y_translation": -48.9767827,
+      "z_translation": 50.7369228,
+      "translation_unit": "millimeter",
+      "label": "Local placement of female left ovary",
+      "source": "https://purl.humanatlas.io/ref-organ/ovary-female-left/v1.3#primary_obj",
+      "type_of": [
+        "ccf:SpatialPlacement"
+      ]
+    },
+    "globalPlacements": [
+      {
+        "id": "https://purl.humanatlas.io/ref-organ/ovary-female-left/v1.3#primary_global_placement",
+        "target": "https://purl.humanatlas.io/graph/hra-ccf-body#VHFemale",
+        "placement_date": "2024-12-15",
+        "x_scaling": 1,
+        "y_scaling": 1,
+        "z_scaling": 1,
+        "scaling_unit": "ratio",
+        "x_rotation": 0,
+        "y_rotation": 0,
+        "z_rotation": 0,
+        "rotation_unit": "degree",
+        "x_translation": 38.216304,
+        "y_translation": 48.9767827,
+        "z_translation": -50.7369228,
+        "translation_unit": "millimeter",
+        "label": "Global placement of female left ovary",
+        "source": "https://purl.humanatlas.io/ref-organ/ovary-female-left/v1.3#primary",
+        "type_of": [
+          "ccf:SpatialPlacement"
+        ]
+      }
+    ],
+    "appliedByThisAudit": false
+  },
+  {
+    "side": "right",
+    "representationOf": "UBERON:0002118",
+    "organOwnerSex": "Female",
+    "organSide": "Right",
+    "fileSubpath": "VH_F_right_ovary",
+    "localPlacement": {
+      "id": "https://purl.humanatlas.io/ref-organ/ovary-female-right/v1.3#primary_obj_placement",
+      "target": "https://purl.humanatlas.io/ref-organ/ovary-female-right/v1.3#primary",
+      "placement_date": "2024-12-15",
+      "x_scaling": 1,
+      "y_scaling": 1,
+      "z_scaling": 1,
+      "scaling_unit": "ratio",
+      "x_rotation": -90,
+      "y_rotation": 0,
+      "z_rotation": 0,
+      "rotation_unit": "degree",
+      "x_translation": 76.71706999999999,
+      "y_translation": -48.90892,
+      "z_translation": 50.8165732,
+      "translation_unit": "millimeter",
+      "label": "Local placement of female right ovary",
+      "source": "https://purl.humanatlas.io/ref-organ/ovary-female-right/v1.3#primary_obj",
+      "type_of": [
+        "ccf:SpatialPlacement"
+      ]
+    },
+    "globalPlacements": [
+      {
+        "id": "https://purl.humanatlas.io/ref-organ/ovary-female-right/v1.3#primary_global_placement",
+        "target": "https://purl.humanatlas.io/graph/hra-ccf-body#VHFemale",
+        "placement_date": "2024-12-15",
+        "x_scaling": 1,
+        "y_scaling": 1,
+        "z_scaling": 1,
+        "scaling_unit": "ratio",
+        "x_rotation": 0,
+        "y_rotation": 0,
+        "z_rotation": 0,
+        "rotation_unit": "degree",
+        "x_translation": -76.71706999999999,
+        "y_translation": 48.90892,
+        "z_translation": -50.8165732,
+        "translation_unit": "millimeter",
+        "label": "Global placement of female right ovary",
+        "source": "https://purl.humanatlas.io/ref-organ/ovary-female-right/v1.3#primary",
+        "type_of": [
+          "ccf:SpatialPlacement"
+        ]
+      }
+    ],
+    "appliedByThisAudit": false
+  }
+]

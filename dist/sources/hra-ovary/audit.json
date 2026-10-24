@@ -1,0 +1,95 @@
+{
+  "date": "2026-10-24",
+  "selectionPolicy": "All nodes and primitives audited first; both identifiable whole-organ surfaces selected. No substructures invented.",
+  "references": {
+    "VH_F_Ovary_L.glb": {
+      "reference": "female",
+      "sourceFile": "VH_F_Ovary_L.glb",
+      "bytes": 8984,
+      "sha256": "ed91414a667dec5e4e14aeaa2f8641731f06725dbc914bc0da3dd8b5d77f5062",
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 1,
+      "selected": 1,
+      "positions": 214,
+      "normals": 214,
+      "triangles": 424,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "coordinateWeldedBoundaryEdges": 0,
+      "coordinateWeldedNonManifoldEdges": 0,
+      "bounds": [
+        [
+          0.038216304033994675,
+          0.04897678270936012,
+          -0.0507369227707386
+        ],
+        [
+          0.05049369856715202,
+          0.07292377203702927,
+          -0.040202751755714417
+        ]
+      ],
+      "nodeTransforms": false,
+      "sourceAsset": {
+        "version": "2.0",
+        "generator": "babylon.js glTF exporter for Autodesk MAYA 2022.2 v20211115.1"
+      }
+    },
+    "VH_F_Ovary_R.glb": {
+      "reference": "female",
+      "sourceFile": "VH_F_Ovary_R.glb",
+      "bytes": 8744,
+      "sha256": "99cc2b91602feacaee08ec1771b993fc0f8b0e32a08bdd7fd6b990a6736aa53b",
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 1,
+      "selected": 1,
+      "positions": 207,
+      "normals": 207,
+      "triangles": 410,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "coordinateWeldedBoundaryEdges": 0,
+      "coordinateWeldedNonManifoldEdges": 0,
+      "bounds": [
+        [
+          -0.0767170712351799,
+          0.04890891909599304,
+          -0.050816573202610016
+        ],
+        [
+          -0.06440738588571548,
+          0.07289581000804901,
+          -0.04018905386328697
+        ]
+      ],
+      "nodeTransforms": false,
+      "sourceAsset": {
+        "version": "2.0",
+        "generator": "babylon.js glTF exporter for Autodesk MAYA 2022.2 v20211115.1"
+      }
+    }
+  },
+  "totals": {
+    "objects": 2,
+    "positions": 421,
+    "normals": 421,
+    "triangles": 834
+  },
+  "sourceTransformsApplied": false,
+  "exactTrianglePairChecks": [
+    {
+      "a": "ov-female-l-0",
+      "b": "ov-female-r-0",
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    }
+  ],
+  "exactTriangleOverlaps": [],
+  "unidentifiedNodes": [],
+  "provenanceConflicts": [],
+  "selected": 2,
+  "unselectedPrimitiveCount": 0
+}

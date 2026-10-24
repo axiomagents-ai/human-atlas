@@ -1,0 +1,34 @@
+[
+  {
+    "curie": "UBERON:0002119",
+    "canonicalLookupIRI": "http://purl.obolibrary.org/obo/UBERON_0002119",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0002119",
+    "finalURL": "https://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0002119",
+    "bytes": 5519,
+    "sha256": "9b8f9b4bbe3cc221730cf4392bba328dedbc348afb28e6dce78ecd8ea6152efb",
+    "accessed": "2026-10-24",
+    "terms": [
+      {
+        "label": "left ovary",
+        "iri": "http://purl.obolibrary.org/obo/UBERON_0002119",
+        "isObsolete": false
+      }
+    ]
+  },
+  {
+    "curie": "UBERON:0002118",
+    "canonicalLookupIRI": "http://purl.obolibrary.org/obo/UBERON_0002118",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0002118",
+    "finalURL": "https://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0002118",
+    "bytes": 5264,
+    "sha256": "9dc91628de96e0d16421d23a55ad26b48539b12f3a9021325378ddcbec81a8fa",
+    "accessed": "2026-10-24",
+    "terms": [
+      {
+        "label": "right ovary",
+        "iri": "http://purl.obolibrary.org/obo/UBERON_0002118",
+        "isObsolete": false
+      }
+    ]
+  }
+]

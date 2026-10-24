@@ -1,0 +1,34 @@
+[
+  {
+    "curie": "FMA:7214",
+    "canonicalLookupIRI": "http://purl.org/sig/ont/fma/fma7214",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma7214",
+    "finalURL": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma7214",
+    "bytes": 5648,
+    "sha256": "9ea95304e84d197861b40d978cd6941f694afaf09fb67acf3c5f985fc81d6863",
+    "accessed": "2026-10-24",
+    "terms": [
+      {
+        "label": "Left ovary",
+        "iri": "http://purl.org/sig/ont/fma/fma7214",
+        "isObsolete": false
+      }
+    ]
+  },
+  {
+    "curie": "FMA:7213",
+    "canonicalLookupIRI": "http://purl.org/sig/ont/fma/fma7213",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma7213",
+    "finalURL": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma7213",
+    "bytes": 5651,
+    "sha256": "1b5b142ea614ad106c79d6d3a790cf83f17324e5652b60aa6483ee59182bd3da",
+    "accessed": "2026-10-24",
+    "terms": [
+      {
+        "label": "Right ovary",
+        "iri": "http://purl.org/sig/ont/fma/fma7213",
+        "isObsolete": false
+      }
+    ]
+  }
+]

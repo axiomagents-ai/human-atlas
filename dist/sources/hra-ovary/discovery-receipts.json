@@ -1,0 +1,84 @@
+{
+  "accessed": "2026-10-24",
+  "officialPageURL": "https://apps.humanatlas.io/kg-explorer/ref-organ/ovary-female-right/v1.3",
+  "officialPageFile": "kg-current.html",
+  "officialPageSHA256": "00905e3a24c0017b473084ff938d00f2fa4c3f614c9375b460738623767acc36",
+  "loadedJavascriptURL": "https://cdn.humanatlas.io/ui/kg-explorer/wc.js",
+  "loadedJavascriptSHA256": "d0008f0eac69c13f479d16fc7e951bbf14299104ec85de5c92804a9c84a6ffb1",
+  "observedResolver": "Route /:type/:name/:version resolves `${type}/${name}/${version}/metadata.json` against mirrorUrl https://cdn.humanatlas.io/digital-objects; metadata distributions then provide exact raw asset URLs.",
+  "metadataReceipts": [
+    {
+      "side": "left",
+      "url": "https://cdn.humanatlas.io/digital-objects/ref-organ/ovary-female-left/v1.3/metadata.json",
+      "finalURL": "https://cdn.humanatlas.io/digital-objects/ref-organ/ovary-female-left/v1.3/metadata.json",
+      "bytes": 9001,
+      "sha256": "a475b525c19da168f73ab82b6f45267900e84be474614749968285635490819f"
+    },
+    {
+      "side": "right",
+      "url": "https://cdn.humanatlas.io/digital-objects/ref-organ/ovary-female-right/v1.3/metadata.json",
+      "finalURL": "https://cdn.humanatlas.io/digital-objects/ref-organ/ovary-female-right/v1.3/metadata.json",
+      "bytes": 9048,
+      "sha256": "e68dd5f9048cdb73f8a0a5ac9791d787facf7541b4be08fe9ecc30cc338eed44"
+    }
+  ],
+  "assetReceipts": [
+    {
+      "side": "left",
+      "url": "https://cdn.humanatlas.io/digital-objects/ref-organ/ovary-female-left/v1.3/assets/3d-vh-f-ovary-l.glb",
+      "finalURL": "https://cdn.humanatlas.io/digital-objects/ref-organ/ovary-female-left/v1.3/assets/3d-vh-f-ovary-l.glb",
+      "file": "official-left.glb",
+      "bytes": 9000,
+      "sha256": "defd5cdc4b053b4e92193c5864bab2abae1807864ffde8bde7a7cb57f4736609",
+      "accessed": "2026-10-24"
+    },
+    {
+      "side": "left",
+      "url": "https://cdn.humanatlas.io/digital-objects/ref-organ/ovary-female-left/v1.3/assets/crosswalk.csv",
+      "finalURL": "https://cdn.humanatlas.io/digital-objects/ref-organ/ovary-female-left/v1.3/assets/crosswalk.csv",
+      "file": "official-left-crosswalk.csv",
+      "bytes": 69,
+      "sha256": "a3487f60aa9aad8c8bf4fba037b58bebeb8c84d3ed44ecb37ae19f6c25a9b943",
+      "accessed": "2026-10-24"
+    },
+    {
+      "side": "left",
+      "url": "https://cdn.humanatlas.io/digital-objects/ref-organ/ovary-female-left/v1.3/graph.json",
+      "finalURL": "https://cdn.humanatlas.io/digital-objects/ref-organ/ovary-female-left/v1.3/graph.json",
+      "file": "official-left-graph.json",
+      "bytes": 4617,
+      "sha256": "9f7c4ddc184d45781256a2d6e5de0e7b8efcecd05c4615beb52add6bfb41270d",
+      "accessed": "2026-10-24"
+    },
+    {
+      "side": "right",
+      "url": "https://cdn.humanatlas.io/digital-objects/ref-organ/ovary-female-right/v1.3/assets/3d-vh-f-ovary-r.glb",
+      "finalURL": "https://cdn.humanatlas.io/digital-objects/ref-organ/ovary-female-right/v1.3/assets/3d-vh-f-ovary-r.glb",
+      "file": "official-right.glb",
+      "bytes": 8756,
+      "sha256": "381df741bf3d2511716e68db3ff70d94c0eda770d28a503af2d9fcb7b65113f8",
+      "accessed": "2026-10-24"
+    },
+    {
+      "side": "right",
+      "url": "https://cdn.humanatlas.io/digital-objects/ref-organ/ovary-female-right/v1.3/assets/crosswalk.csv",
+      "finalURL": "https://cdn.humanatlas.io/digital-objects/ref-organ/ovary-female-right/v1.3/assets/crosswalk.csv",
+      "file": "official-right-crosswalk.csv",
+      "bytes": 71,
+      "sha256": "40fec47dfddb4b9f91343c191fd4b9c602c971a905b4917282a32b7f34b0b518",
+      "accessed": "2026-10-24"
+    },
+    {
+      "side": "right",
+      "url": "https://cdn.humanatlas.io/digital-objects/ref-organ/ovary-female-right/v1.3/graph.json",
+      "finalURL": "https://cdn.humanatlas.io/digital-objects/ref-organ/ovary-female-right/v1.3/graph.json",
+      "file": "official-right-graph.json",
+      "bytes": 4657,
+      "sha256": "d6091d6cb8fb3b4fefb835b3fab818ca963c558d72ee545727253c7ec437c25a",
+      "accessed": "2026-10-24"
+    }
+  ],
+  "institutionalMirrorFile": "mirror-current.html",
+  "institutionalMirrorSHA256": "7a4d492e281d0c85af7d0369e40425aee08579431cfdb771742be218a2e04c8c",
+  "boundedDiscovery": "No guessed asset-name variants or unbounded endpoint probes used. Current raw asset URLs read from official metadata distributions."
+}

@@ -8,7 +8,7 @@ audience, or claim medical approval. Explain material choices and uncertainty.
 ## Resume from durable source
 
 This repository is the authoritative checkpoint. The Site is
-`appgprj_6ad6f22ed1848191a7fa4d669f5bd1d1`, currently at research edition 0.30.0.
+`appgprj_6ad6f22ed1848191a7fa4d669f5bd1d1`, currently at research edition 0.31.0.
 Use Sites `get_site` and a fresh write credential, then the supported Sites
 source helper before editing. Never rely on scratch paths from a prior run.
 Read README, CHANGELOG, the phase documents, `dist/data/phase-status.json` and
@@ -26,6 +26,20 @@ Before editing, confirm the current source head and clean working tree. If
 another session owns uncommitted changes, do not overwrite them: leave that run
 undisturbed and report deferred work. Never force-push to resolve concurrent
 changes. Re-read newer checkpoints and reconcile through the supported helper.
+
+## Ovary checkpoint · 0.31.0
+
+Checkpoint 24 October 2026. Two HRA Visible Human Female whole-ovary surfaces retain all 421 Float32 positions/normals and 834 ordered triangle values in their original coordinates. Source labels FMA:7214 left and FMA:7213 right are retained; four raw nonobsolete OLS terms independently verify those identities and current UBERON counterparts. No app registration, repair, rescaling, mirroring, smoothing, decimation or inferred internal structures. All 42 earlier runtime GLBs remain byte-identical.
+
+Immutable historical model v1.1 pins (6 May 2022, v2.0 metadata linking v1.2-container geometry, CC BY 4.0) remain the imported source. Current official v1.3 files have exactly the same positions, normals and ordered indices; only exporter and node metadata differ. Current raw files, crosswalks, graph/placement metadata, discovery and availability receipts are retained. Current placements are not applied. Both original source-index and exact-position topology checks find closed connected genus-zero surfaces, no boundaries, nonmanifold edges, degenerates, duplicate faces or shared position-only triangles. Computational integrity does not establish anatomical accuracy.
+
+Twelve original, separate concepts distinguish cortex, medulla, stroma, a follicle, oocyte, granulosa, zona pellucida, follicular basal boundary, inner/outer theca, antrum and cumulus. The regional transition is indistinct; the cortex also has blood supply. One generic antral relationship example shows a supported oocyte connected to the granulosa wall, an extracellular coat distinct from the basal boundary, and vascular symbols outside that boundary. No fixed cell ratios, measured layer widths, source follicles/counts, reserve, meiotic state, stage series, cycle calendar, hormone/ovulation model, fertility or pregnancy prediction.
+
+Adds five guided steps and four draft questions. Totals: 22 tours / 109 steps / 84 questions / 1,458 correction contexts across 34 modules. G41/A39 remain open; all 41 gates open with reviewers null, acceptedPhases empty and medicalApproval false. Phase 5 remains partial.
+
+Independent source-byte/identity and actual Three.js CPU checks pass: 87 route cases, two unavailable-reference guards, eight mesh visibility, four triangle-picking and ten frame cases. Supported Chrome verifies source identities/download links, search, hide/reveal/restore, source presets, all twelve SVG targets, list/SVG keyboard, explanation depth, saved/reloaded state, clipboard canonical URL, actual selected correction context, lesson/atlas navigation and one new question's grading/source feedback. Tissue/follicle layout and four offline source projections visually inspected. WebGL2 cannot initialize here; actual browser3D/device, accessibility, learner and reproductive anatomy/histology/illustration acceptance remain open.
+
+Next runnable milestone: bounded testis source audit, establishing geometry, specimen/reference provenance, source identities, frames, topology and missing structures before separate seminiferous/cell concepts. No invented sperm counts, fertility assessment, hormone measurements, puberty staging or microscopic registration.
 
 ## Uterus and uterine-tube checkpoint · 0.30.0
 
@@ -724,6 +738,6 @@ person, unavailable assets/capabilities or a decision, record that clearly and
 pause continuation rather than repeatedly claiming progress. The owner's
 overnight continuation schedule is bounded; do not extend it without a request.
 
-## Latest checkpoint · 0.30.0
+## Latest checkpoint · 0.31.0
 
-Uterus/uterine-tube milestone complete as a draft; see phase-5-uterus.md. Next runnable task is the bounded ovary source audit above. All acceptance gates remain open.
+Ovary milestone complete as a draft; see phase-5-ovary.md. Next runnable task is the bounded testis source audit above. All acceptance gates remain open.

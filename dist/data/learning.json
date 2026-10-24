@@ -1,5 +1,5 @@
 {
-  "version": "0.30.0",
+  "version": "0.31.0",
   "reviewStatus": "draft",
   "medicalApproval": false,
   "browserTested": false,
@@ -841,6 +841,59 @@
           "sources": [
             "leeds-uterine-tube",
             "yale-uterine-tube-cervix"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ovary-depth",
+      "title": "Ovary \u2192 tissue regions \u2192 follicular relationships",
+      "intro": "Keep supplied source anatomy separate from generic tissue and cell concepts.",
+      "steps": [
+        {
+          "id": "source",
+          "title": "Inspect actual ovarian source coverage",
+          "task": "Check source identity, laterality, specimen context and gaps before opening the separate teaching concept.",
+          "href": "ovary.html"
+        },
+        {
+          "id": "regions",
+          "title": "Compare cortical and medullary regions",
+          "task": "Distinguish follicle-bearing cortex, inner medulla and shared supporting stroma without drawing a sharp universal boundary.",
+          "href": "ovary.html#stage=micro&part=ov-s-cortex",
+          "sources": [
+            "yale-ovary-organisation",
+            "siu-ovarian-stroma"
+          ]
+        },
+        {
+          "id": "cell",
+          "title": "Separate oocyte, cells and coat",
+          "task": "Compare the oocyte with surrounding granulosa cells and its extracellular zona pellucida.",
+          "href": "ovary.html#stage=micro&part=ov-s-zona",
+          "sources": [
+            "columbia-follicle-relationships",
+            "leeds-follicle-layers"
+          ]
+        },
+        {
+          "id": "wall",
+          "title": "Read the follicular wall from inside outward",
+          "task": "Distinguish granulosa, basal boundary, inner theca and outer fibrous support without simulating endocrine function.",
+          "href": "ovary.html#stage=micro&part=ov-s-basal-lamina",
+          "sources": [
+            "leeds-follicle-layers",
+            "duke-follicular-cells"
+          ]
+        },
+        {
+          "id": "space",
+          "title": "Distinguish fluid space and cellular support",
+          "task": "Compare the antral fluid space with cumulus cells supporting the oocyte region at the follicular wall.",
+          "href": "ovary.html#stage=micro&part=ov-s-cumulus",
+          "sources": [
+            "columbia-follicle-relationships",
+            "duke-follicular-cells"
           ]
         }
       ]
@@ -3419,6 +3472,134 @@
       "expertReviewer": null,
       "expertReviewedAt": null,
       "contentVersion": "0.30.0"
+    },
+    {
+      "id": "ovary-regions",
+      "prompt": "Where are follicles typically located in this tissue-organisation concept?",
+      "explanation": "Follicles occupy the cortical region. Cortex and medulla have an indistinct boundary rather than a sharply measured shell.",
+      "sources": [
+        "yale-ovary-organisation"
+      ],
+      "href": "ovary.html#stage=micro&part=ov-s-cortex",
+      "options": [
+        {
+          "id": "0",
+          "text": "In the ovarian cortex"
+        },
+        {
+          "id": "1",
+          "text": "Only inside the largest medullary vessels"
+        },
+        {
+          "id": "2",
+          "text": "Inside the antral fluid alone"
+        },
+        {
+          "id": "3",
+          "text": "In a separate uterine muscle layer"
+        }
+      ],
+      "answer": "0",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.31.0"
+    },
+    {
+      "id": "ovary-zona",
+      "prompt": "What is the zona pellucida in the enlarged example?",
+      "explanation": "The zona pellucida is an extracellular glycoprotein coat surrounding the oocyte, distinct from granulosa cells and the follicular wall.",
+      "sources": [
+        "leeds-follicle-layers"
+      ],
+      "href": "ovary.html#stage=micro&part=ov-s-zona",
+      "options": [
+        {
+          "id": "0",
+          "text": "The entire outer ovarian cortex"
+        },
+        {
+          "id": "1",
+          "text": "A glycoprotein coat around the oocyte"
+        },
+        {
+          "id": "2",
+          "text": "The fluid space of the antrum"
+        },
+        {
+          "id": "3",
+          "text": "A capillary inside the theca"
+        }
+      ],
+      "answer": "1",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.31.0"
+    },
+    {
+      "id": "ovary-antrum",
+      "prompt": "Which description fits the follicular antrum?",
+      "explanation": "An antrum is a fluid-filled space within an antral follicle. Its symbol does not measure fluid volume or pressure.",
+      "sources": [
+        "columbia-follicle-relationships"
+      ],
+      "href": "ovary.html#stage=micro&part=ov-s-antrum",
+      "options": [
+        {
+          "id": "0",
+          "text": "A solid muscle layer"
+        },
+        {
+          "id": "1",
+          "text": "The oocyte nucleus"
+        },
+        {
+          "id": "2",
+          "text": "A fluid-filled space"
+        },
+        {
+          "id": "3",
+          "text": "The fibrous outer theca"
+        }
+      ],
+      "answer": "2",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.31.0"
+    },
+    {
+      "id": "ovary-cumulus",
+      "prompt": "What supports the oocyte region at the wall of this generic antral example?",
+      "explanation": "The cumulus oophorus is a granulosa-cell cluster connecting the oocyte region with the follicular wall; the example is not a source-registered section.",
+      "sources": [
+        "duke-follicular-cells"
+      ],
+      "href": "ovary.html#stage=micro&part=ov-s-cumulus",
+      "options": [
+        {
+          "id": "0",
+          "text": "A freely floating medullary artery"
+        },
+        {
+          "id": "1",
+          "text": "The outer ovarian surface alone"
+        },
+        {
+          "id": "2",
+          "text": "A source-measured reserve value"
+        },
+        {
+          "id": "3",
+          "text": "A cumulus cluster of granulosa cells"
+        }
+      ],
+      "answer": "3",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.31.0"
     }
   ],
   "sources": [
@@ -4246,6 +4427,46 @@
       "section": "Mucosal folds, epithelium and smooth-muscle wall",
       "use": "Factual check of folded lining and separate muscular wall. No measured fold geometry, patent lumen or motility model. No text or images reproduced.",
       "accessed": "2026-10-23"
+    },
+    {
+      "id": "yale-ovary-organisation",
+      "title": "Histology@Yale \u00b7 ovarian organisation",
+      "url": "https://medcell.org/histology/ovary_follicle.php",
+      "section": "Ovary \u00b7 cortex and medulla",
+      "use": "Factual cross-reference for outer cortical and inner medullary organisation and indistinct boundaries. No source images, cycle calendar, hormone model or meiotic-stage statements reproduced.",
+      "accessed": "2026-10-24"
+    },
+    {
+      "id": "siu-ovarian-stroma",
+      "title": "Southern Illinois University \u00b7 ovarian stroma and follicles",
+      "url": "https://histology.siu.edu/erg/ovary.htm",
+      "section": "Ovary \u00b7 stromal tissue, cortical follicles and section-plane limits",
+      "use": "Factual cross-reference for cellular stroma and follicle/oocyte relationships. No follicle totals, reserve inference, fixed recruitment sequence, physiology model or source art reproduced.",
+      "accessed": "2026-10-24"
+    },
+    {
+      "id": "columbia-follicle-relationships",
+      "title": "Columbia University \u00b7 ovarian follicle relationships",
+      "url": "https://histologylab.ctl.columbia.edu/lab15/ovary/",
+      "section": "Ovary \u00b7 follicular cells, zona pellucida and antral relationships",
+      "use": "Factual cross-reference for oocyte, granulosa and fluid-space relationships. Stage names are not used as a source-mesh classification or a cycle timeline; no images reproduced.",
+      "accessed": "2026-10-24"
+    },
+    {
+      "id": "leeds-follicle-layers",
+      "title": "University of Leeds \u00b7 follicular coats and boundaries",
+      "url": "https://histology.leeds.ac.uk/home/female/frs_ovarian_fol/",
+      "section": "Ovarian follicles \u00b7 zona pellucida; basal boundary; fibrous theca externa",
+      "use": "Factual cross-reference for structural coats and follicular-wall relationships. No calendar, cell counts, hormone pathway, chromosome state or copied illustration.",
+      "accessed": "2026-10-24"
+    },
+    {
+      "id": "duke-follicular-cells",
+      "title": "Duke University \u00b7 theca and cumulus relationships",
+      "url": "https://histology.oit.duke.edu/MBS/SysSci/SS-FemaleRepro/SS-FemaleRepro.html",
+      "section": "Extra slides I \u00b7 Ovary \u00b7 follicular wall, capillary supply and cumulus; human/primate teaching collection",
+      "use": "Factual cross-reference for theca interna outside the granulosa basal boundary and cumulus supporting the oocyte region. The linked teaching collection includes human and primate slides; this app copies no image or specimen and supplies a generic concept.",
+      "accessed": "2026-10-24"
     }
   ]
 }

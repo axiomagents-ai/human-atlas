@@ -1,0 +1,40 @@
+[
+  {
+    "reference": "female",
+    "sourceFile": "VH_F_Ovary_L.glb",
+    "node": 0,
+    "name": "VH_F_left_ovary",
+    "parent": null,
+    "children": [],
+    "mesh": 0,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFLeftOvary",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "Left ovary",
+      "ontologyid": "FMA:7214",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_7214",
+      "glb_file_of_single_organs": "VH_F_Ovary_L&lf;"
+    },
+    "transforms": {}
+  },
+  {
+    "reference": "female",
+    "sourceFile": "VH_F_Ovary_R.glb",
+    "node": 0,
+    "name": "VH_F_right_ovary",
+    "parent": null,
+    "children": [],
+    "mesh": 0,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFRightOvary",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "Right ovary",
+      "ontologyid": "FMA:7213",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_7213",
+      "glb_file_of_single_organs": "VH_F_Ovary_R&lf;"
+    },
+    "transforms": {}
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "date": "2026-10-24",
+  "command": "python dist/sources/hra-ovary/audit.py",
+  "rawOriginalsPresentInDist": false,
+  "archiveFallbackVerified": true,
+  "currentOriginalsPresentInArchive": true,
+  "networkRequests": 0,
+  "numpyVersion": "2.3.5",
+  "byteIdenticalRegeneratedOutputs": [
+    "selected.json",
+    "source-primitives.json",
+    "source-hierarchy.json",
+    "source-aliases.json",
+    "audit.json",
+    "current-comparison.json"
+  ],
+  "exitCode": 0
+}

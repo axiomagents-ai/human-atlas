@@ -1,0 +1,120 @@
+{
+  "_embedded" : {
+    "terms" : [ {
+      "iri" : "http://purl.obolibrary.org/obo/UBERON_0002119",
+      "lang" : "en",
+      "description" : [ "An ovary that is part of a left side of organism [Automatically generated definition]." ],
+      "synonyms" : [ ],
+      "annotation" : {
+        "database_cross_reference" : [ "FMA:7214", "MA:0001704", "NCIT:C32969", "SCTID:280124008", "EMAPA:37366", "UMLS:C0227874" ],
+        "depiction" : [ "https://cdn.humanatlas.io/digital-objects/ref-organ/ovary-female-left/v1.3/assets/3d-vh-f-ovary-l.glb" ],
+        "id" : [ "UBERON:0002119" ],
+        "implements_design_pattern" : [ "https://github.com/obophenotype/uberon/wiki/Modeling-paired-structures-Design-Pattern" ],
+        "taxon_notes" : [ "In some elasmobranchs, the left ovary does not mature, with only the right ovary fully developing. In the primitive jawless fish, and some teleosts, there is only one ovary, formed by the fusion of the paired organs in the embryo" ]
+      },
+      "label" : "left ovary",
+      "ontology_name" : "uberon",
+      "ontology_prefix" : "UBERON",
+      "ontology_iri" : "http://purl.obolibrary.org/obo/uberon.owl",
+      "is_obsolete" : false,
+      "term_replaced_by" : null,
+      "is_defining_ontology" : true,
+      "has_children" : true,
+      "is_root" : false,
+      "short_form" : "UBERON_0002119",
+      "obo_id" : "UBERON:0002119",
+      "in_subset" : [ "human_subset", "mouse_subset" ],
+      "obo_definition_citation" : [ {
+        "definition" : "An ovary that is part of a left side of organism [Automatically generated definition].",
+        "oboXrefs" : [ {
+          "database" : "OBOL",
+          "id" : "automatic",
+          "description" : null,
+          "url" : null
+        } ]
+      } ],
+      "obo_xref" : [ {
+        "database" : "FMA",
+        "id" : "7214",
+        "description" : null,
+        "url" : "http://purl.org/sig/ont/fma/7214"
+      }, {
+        "database" : "MA",
+        "id" : "0001704",
+        "description" : null,
+        "url" : "http://www.informatics.jax.org/searches/AMA.cgi?id=MA:0001704"
+      }, {
+        "database" : "NCIT",
+        "id" : "C32969",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/NCIT_C32969"
+      }, {
+        "database" : "SCTID",
+        "id" : "280124008",
+        "description" : null,
+        "url" : "http://purl.bioontology.org/ontology/SNOMEDCT/280124008"
+      }, {
+        "database" : "EMAPA",
+        "id" : "37366",
+        "description" : "MA:th",
+        "url" : "http://www.informatics.jax.org/vocab/gxd/anatomy/EMAPA:37366"
+      }, {
+        "database" : "UMLS",
+        "id" : "C0227874",
+        "description" : "ncithesaurus:Left_Ovary",
+        "url" : "https://uts.nlm.nih.gov/uts/umls/concept/C0227874"
+      } ],
+      "obo_synonym" : null,
+      "is_preferred_root" : false,
+      "_links" : {
+        "self" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002119?lang=en"
+        },
+        "parents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002119/parents"
+        },
+        "ancestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002119/ancestors"
+        },
+        "hierarchicalParents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002119/hierarchicalParents"
+        },
+        "hierarchicalAncestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002119/hierarchicalAncestors"
+        },
+        "jstree" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002119/jstree"
+        },
+        "children" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002119/children"
+        },
+        "descendants" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002119/descendants"
+        },
+        "hierarchicalChildren" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002119/hierarchicalChildren"
+        },
+        "hierarchicalDescendants" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002119/hierarchicalDescendants"
+        },
+        "graph" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002119/graph"
+        },
+        "in_left_side_of" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002119/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FBSPO_0000120"
+        }
+      }
+    } ]
+  },
+  "_links" : {
+    "self" : {
+      "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0002119"
+    }
+  },
+  "page" : {
+    "size" : 1,
+    "totalElements" : 1,
+    "totalPages" : 1,
+    "number" : 0
+  }
+}

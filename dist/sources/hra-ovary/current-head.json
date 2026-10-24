@@ -1,0 +1,101 @@
+{
+  "sha": "b036a91aaf7234f462b1249d4a5f4fb0e982f412",
+  "node_id": "C_kwDOFOhsZ9oAKGIwMzZhOTFhYWY3MjM0ZjQ2MmIxMjQ5ZDRhNWY0ZmIwZTk4MmY0MTI",
+  "commit": {
+    "author": {
+      "name": "Bruce W. Herr II",
+      "email": "bherr@indiana.edu",
+      "date": "2024-06-24T17:10:53Z"
+    },
+    "committer": {
+      "name": "Bruce W. Herr II",
+      "email": "bherr@indiana.edu",
+      "date": "2024-06-24T17:10:53Z"
+    },
+    "message": "Fix female larynx DOI",
+    "tree": {
+      "sha": "9df09dbf52e81c784b6f729db583e2bf7efe59f5",
+      "url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/git/trees/9df09dbf52e81c784b6f729db583e2bf7efe59f5"
+    },
+    "url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/git/commits/b036a91aaf7234f462b1249d4a5f4fb0e982f412",
+    "comment_count": 0,
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    }
+  },
+  "url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/commits/b036a91aaf7234f462b1249d4a5f4fb0e982f412",
+  "html_url": "https://github.com/hubmapconsortium/ccf-releases/commit/b036a91aaf7234f462b1249d4a5f4fb0e982f412",
+  "comments_url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/commits/b036a91aaf7234f462b1249d4a5f4fb0e982f412/comments",
+  "author": {
+    "login": "bherr2",
+    "id": 34098595,
+    "node_id": "MDQ6VXNlcjM0MDk4NTk1",
+    "avatar_url": "https://avatars.githubusercontent.com/u/34098595?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/bherr2",
+    "html_url": "https://github.com/bherr2",
+    "followers_url": "https://api.github.com/users/bherr2/followers",
+    "following_url": "https://api.github.com/users/bherr2/following{/other_user}",
+    "gists_url": "https://api.github.com/users/bherr2/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/bherr2/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/bherr2/subscriptions",
+    "organizations_url": "https://api.github.com/users/bherr2/orgs",
+    "repos_url": "https://api.github.com/users/bherr2/repos",
+    "events_url": "https://api.github.com/users/bherr2/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/bherr2/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "committer": {
+    "login": "bherr2",
+    "id": 34098595,
+    "node_id": "MDQ6VXNlcjM0MDk4NTk1",
+    "avatar_url": "https://avatars.githubusercontent.com/u/34098595?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/bherr2",
+    "html_url": "https://github.com/bherr2",
+    "followers_url": "https://api.github.com/users/bherr2/followers",
+    "following_url": "https://api.github.com/users/bherr2/following{/other_user}",
+    "gists_url": "https://api.github.com/users/bherr2/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/bherr2/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/bherr2/subscriptions",
+    "organizations_url": "https://api.github.com/users/bherr2/orgs",
+    "repos_url": "https://api.github.com/users/bherr2/repos",
+    "events_url": "https://api.github.com/users/bherr2/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/bherr2/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "parents": [
+    {
+      "sha": "449f5de97d68f358645e1c7daff545f9a0735bac",
+      "url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/commits/449f5de97d68f358645e1c7daff545f9a0735bac",
+      "html_url": "https://github.com/hubmapconsortium/ccf-releases/commit/449f5de97d68f358645e1c7daff545f9a0735bac"
+    }
+  ],
+  "stats": {
+    "total": 2,
+    "additions": 1,
+    "deletions": 1
+  },
+  "files": [
+    {
+      "sha": "745be3ce18ec543d083b2d2aa504da51deab6d16",
+      "filename": "reference-entity-ids.tsv",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2,
+      "blob_url": "https://github.com/hubmapconsortium/ccf-releases/blob/b036a91aaf7234f462b1249d4a5f4fb0e982f412/reference-entity-ids.tsv",
+      "raw_url": "https://github.com/hubmapconsortium/ccf-releases/raw/b036a91aaf7234f462b1249d4a5f4fb0e982f412/reference-entity-ids.tsv",
+      "contents_url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/contents/reference-entity-ids.tsv?ref=b036a91aaf7234f462b1249d4a5f4fb0e982f412",
+      "patch": "@@ -395,7 +395,7 @@ HBM478.ZWDH.384\thttps://entity.api.hubmapconsortium.org/redirect/HBM478.ZWDH.384\n HBM485.ZCFD.459\thttps://entity.api.hubmapconsortium.org/redirect/HBM485.ZCFD.459\thttps://purl.humanatlas.io/omap/4-skin-cell-dive/v1.3\thttps://doi.org/10.48539/HBM485.ZCFD.459\r\n HBM487.ZKSN.693\thttps://entity.api.hubmapconsortium.org/redirect/HBM487.ZKSN.693\thttps://purl.humanatlas.io/ref-organ/large-intestine-male/v1.3\thttps://doi.org/10.48539/HBM487.ZKSN.693\r\n HBM498.JZFM.488\thttps://entity.api.hubmapconsortium.org/redirect/HBM498.JZFM.488\thttps://purl.humanatlas.io/ref-organ/palatine-tonsil-male-right/v1.1\thttps://doi.org/10.48539/HBM498.JZFM.488\r\n-HBM525.FJHR.643\thttps://entity.api.hubmapconsortium.org/redirect/HBM525.FJHR.643\thttps://purl.humanatlas.io/ref-organ/larynx-female/v1.1\tv\r\n+HBM525.FJHR.643\thttps://entity.api.hubmapconsortium.org/redirect/HBM525.FJHR.643\thttps://purl.humanatlas.io/ref-organ/larynx-female/v1.1\thttps://doi.org/10.48539/HBM525.FJHR.643\r\n HBM525.TRWD.376\thttps://entity.api.hubmapconsortium.org/redirect/HBM525.TRWD.376\thttps://purl.humanatlas.io/ref-organ/eye-female-left/v1.3\thttps://doi.org/10.48539/HBM525.TRWD.376\r\n HBM527.FMBB.748\thttps://entity.api.hubmapconsortium.org/redirect/HBM527.FMBB.748\thttps://purl.humanatlas.io/ref-organ/skin-male/v1.3\thttps://doi.org/10.48539/HBM527.FMBB.748\r\n HBM529.KBQT.896\thttps://entity.api.hubmapconsortium.org/redirect/HBM529.KBQT.896\thttps://purl.humanatlas.io/ref-organ/fallopian-tube-female-left/v1.2\thttps://doi.org/10.48539/HBM529.KBQT.896\r"
+    }
+  ]
+}

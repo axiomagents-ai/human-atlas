@@ -1,0 +1,218 @@
+{
+  "date": "2026-10-24",
+  "deployEvidence": [
+    {
+      "file": "audit.py",
+      "bytes": 12259,
+      "sha256": "3ff99756f8be3187d983b1d5ea1e51e78d82357e0e19bb977bb2be016b99a7af"
+    },
+    {
+      "file": "audit.md",
+      "bytes": 8064,
+      "sha256": "b2c50a61e5b6f73d3865644b3db64e78f3ffea39499c881f9081815526f6e873"
+    },
+    {
+      "file": "inputs.json",
+      "bytes": 1958,
+      "sha256": "4ee12d9366b3e5923f462024b869ed749d710849a357a803fb819ed710547a74"
+    },
+    {
+      "file": "selected.json",
+      "bytes": 6623,
+      "sha256": "2fc3a89434b019e961600165463944b87be0b4315d4066dbd933d681537a669d"
+    },
+    {
+      "file": "source-primitives.json",
+      "bytes": 6623,
+      "sha256": "2fc3a89434b019e961600165463944b87be0b4315d4066dbd933d681537a669d"
+    },
+    {
+      "file": "source-hierarchy.json",
+      "bytes": 1074,
+      "sha256": "35bba5fc8ccaef8328d69a3c6d3f9d16bd115477d818b7d37611eabc46b751b6"
+    },
+    {
+      "file": "source-aliases.json",
+      "bytes": 881,
+      "sha256": "a74583d722ffaf2ebd7e184c4b83441186f4c54ab0df9ba46b38a5dd188f4d1c"
+    },
+    {
+      "file": "audit.json",
+      "bytes": 2561,
+      "sha256": "f65895c1bc702178d2ae6bbc4382264260a5a444b6ef1403f6e4d1c8c461db0f"
+    },
+    {
+      "file": "provenance.json",
+      "bytes": 6755,
+      "sha256": "014c975cfeed88c74d2a3a989e88dc29f1a83bae8bf611c97c250985edaa9cbd"
+    },
+    {
+      "file": "ontology-check.json",
+      "bytes": 1254,
+      "sha256": "813cafe6e64b6e29b552dc0180c8280d918795f1e1be6fd92b4adb3d4753e730"
+    },
+    {
+      "file": "current-ontology-check.json",
+      "bytes": 1342,
+      "sha256": "61de6be2f4d2dec45e4243e837023fb0b405a7851b48d6db2829cc13e506c1eb"
+    },
+    {
+      "file": "current-comparison.json",
+      "bytes": 3931,
+      "sha256": "cd2b68aa06235decf789d5323905420ecf755cc46f16f2fc0328d6f0ea782136"
+    },
+    {
+      "file": "current-placements.json",
+      "bytes": 3719,
+      "sha256": "f6e98fc1c15ba40175a407ffbcb622b8be66c4d1ea6005922fd9cfd049e43239"
+    },
+    {
+      "file": "repository-availability.json",
+      "bytes": 18383,
+      "sha256": "c662ec3762017cc4eadb4571d0bd2fe42b6e1cf9309e4693e5243a5295a10031"
+    },
+    {
+      "file": "canonical-receipts.json",
+      "bytes": 753,
+      "sha256": "60ffa8dde3fe681a8052cbb0ca975b25d672196079b55e7d794e8179c5b8f386"
+    },
+    {
+      "file": "discovery-receipts.json",
+      "bytes": 4364,
+      "sha256": "cd444a08f253492d567c55bf82036241a6e9cafd5905c3d7572e05b335c916d8"
+    },
+    {
+      "file": "current-head.json",
+      "bytes": 6087,
+      "sha256": "f1ea1095ec7c85c361e6e660befc3d681cf8e36baab21dc811f54619a0b32411"
+    },
+    {
+      "file": "3d-vh-f-ovary-l.md",
+      "bytes": 1856,
+      "sha256": "b650f59ef0b23866c07d2a4b20e799ad96ad00104ddfb5a3c77fec5ce1c19520"
+    },
+    {
+      "file": "3d-vh-f-ovary-r.md",
+      "bytes": 1860,
+      "sha256": "745633d7400478c42b91be9de3bfc0933c5038d59eb1f7d879017df34a7274f7"
+    },
+    {
+      "file": "ontology/FMA-7213.json",
+      "bytes": 5651,
+      "sha256": "1b5b142ea614ad106c79d6d3a790cf83f17324e5652b60aa6483ee59182bd3da"
+    },
+    {
+      "file": "ontology/FMA-7214.json",
+      "bytes": 5648,
+      "sha256": "9ea95304e84d197861b40d978cd6941f694afaf09fb67acf3c5f985fc81d6863"
+    },
+    {
+      "file": "ontology/UBERON-0002118.json",
+      "bytes": 5264,
+      "sha256": "9dc91628de96e0d16421d23a55ad26b48539b12f3a9021325378ddcbec81a8fa"
+    },
+    {
+      "file": "ontology/UBERON-0002119.json",
+      "bytes": 5519,
+      "sha256": "9b8f9b4bbe3cc221730cf4392bba328dedbc348afb28e6dce78ecd8ea6152efb"
+    },
+    {
+      "file": "current/left-metadata.json",
+      "bytes": 9001,
+      "sha256": "a475b525c19da168f73ab82b6f45267900e84be474614749968285635490819f"
+    },
+    {
+      "file": "current/official-asset-receipts.json",
+      "bytes": 2531,
+      "sha256": "b4057eb102f433122733d9f55b5e4f8214ca4d0c34b0ba113084267c6a876fb0"
+    },
+    {
+      "file": "current/official-left-crosswalk.csv",
+      "bytes": 69,
+      "sha256": "a3487f60aa9aad8c8bf4fba037b58bebeb8c84d3ed44ecb37ae19f6c25a9b943"
+    },
+    {
+      "file": "current/official-left-graph.json",
+      "bytes": 4617,
+      "sha256": "9f7c4ddc184d45781256a2d6e5de0e7b8efcecd05c4615beb52add6bfb41270d"
+    },
+    {
+      "file": "current/official-metadata-receipts.json",
+      "bytes": 686,
+      "sha256": "e610f186b290c1ff2b19100b01804fb897c4cc9032070f3ade50ca0182669656"
+    },
+    {
+      "file": "current/official-right-crosswalk.csv",
+      "bytes": 71,
+      "sha256": "40fec47dfddb4b9f91343c191fd4b9c602c971a905b4917282a32b7f34b0b518"
+    },
+    {
+      "file": "current/official-right-graph.json",
+      "bytes": 4657,
+      "sha256": "d6091d6cb8fb3b4fefb835b3fab818ca963c558d72ee545727253c7ec437c25a"
+    },
+    {
+      "file": "current/right-metadata.json",
+      "bytes": 9048,
+      "sha256": "e68dd5f9048cdb73f8a0a5ac9791d787facf7541b4be08fe9ecc30cc338eed44"
+    },
+    {
+      "file": "reproduction-receipt.json",
+      "bytes": 466,
+      "sha256": "e3c590b22fc299a9472f64e979cacd6d0d6a073d1bf16e8c103e8590661b7126"
+    }
+  ],
+  "deployEvidenceBytes": 143575,
+  "archiveOnly": [
+    {
+      "file": "VH_F_Ovary_L.glb",
+      "bytes": 8984,
+      "sha256": "ed91414a667dec5e4e14aeaa2f8641731f06725dbc914bc0da3dd8b5d77f5062"
+    },
+    {
+      "file": "VH_F_Ovary_R.glb",
+      "bytes": 8744,
+      "sha256": "99cc2b91602feacaee08ec1771b993fc0f8b0e32a08bdd7fd6b990a6736aa53b"
+    },
+    {
+      "file": "current/official-left.glb",
+      "bytes": 9000,
+      "sha256": "defd5cdc4b053b4e92193c5864bab2abae1807864ffde8bde7a7cb57f4736609"
+    },
+    {
+      "file": "current/official-right.glb",
+      "bytes": 8756,
+      "sha256": "381df741bf3d2511716e68db3ff70d94c0eda770d28a503af2d9fcb7b65113f8"
+    },
+    {
+      "file": "pinned-tree.json",
+      "bytes": 594715,
+      "sha256": "01365974785c6705e9d4681beb905f72572ab48abac33f7a0656bf22afa90fc2"
+    },
+    {
+      "file": "kg-current.html",
+      "bytes": 707,
+      "sha256": "00905e3a24c0017b473084ff938d00f2fa4c3f614c9375b460738623767acc36"
+    },
+    {
+      "file": "kg-explorer-wc.js",
+      "bytes": 2662461,
+      "sha256": "d0008f0eac69c13f479d16fc7e951bbf14299104ec85de5c92804a9c84a6ffb1"
+    },
+    {
+      "file": "mirror-current.html",
+      "bytes": 6854,
+      "sha256": "7a4d492e281d0c85af7d0369e40425aee08579431cfdb771742be218a2e04c8c"
+    },
+    {
+      "file": "portal.html",
+      "bytes": 1087,
+      "sha256": "2a6149c173c161d49464a41aa3afd95d2dc4869fdbd30edd603fd59af78a6ef5"
+    }
+  ],
+  "archiveTarget": "docs/source-archive/hra-ovary/",
+  "archiveBytes": 3301308,
+  "doNotDeployRawOriginals": true,
+  "duplicateHistoricalCanonicalCopies": "canonical/ originals are redundant CDN byte-identity verification downloads; receipts retained.",
+  "implementationOwnership": "Root owns repo edits, import, Sites and publication. This source audit made no repo edits."
+}

@@ -1,0 +1,122 @@
+{
+  "accessed": "2026-10-24",
+  "upstreamCommit": "b036a91aaf7234f462b1249d4a5f4fb0e982f412",
+  "modelVersion": "Modelv1.1",
+  "modelDate": "2022-05-06",
+  "metadataContainer": "v2.0",
+  "geometryContainer": "v1.2",
+  "creators": [
+    "Kristen Browne",
+    "Heidi Schlehlein"
+  ],
+  "license": "CC BY 4.0",
+  "upstreamReviewers": [
+    "Alison Pouch",
+    "Kathleen O'Neill"
+  ],
+  "appReviewer": null,
+  "appExpertApproved": false,
+  "sourceReferenceLabels": {
+    "files": "Both file/node names, titles, labels and source_spatial_entity fields identify the female reference.",
+    "descriptions": "Both retained v1.1 descriptions explicitly state Visible Human Female.",
+    "currentGraph": "Both v1.3 graphs explicitly record organ_owner_sex Female and literal organ_side Left/Right.",
+    "interpretation": "These are source-reference provenance statements. No additional donor attributes, pregnancy, cycle phase, menopausal state or ovarian reserve inferred."
+  },
+  "sourceFrames": {
+    "nodeTransforms": false,
+    "nodeCount": 2,
+    "meshCount": 2,
+    "sourceSpatialEntities": [
+      "#VHFemaleOrgans"
+    ],
+    "anatomicalStructureOf": [
+      "#VHFLeftOvary",
+      "#VHFRightOvary"
+    ],
+    "method": "Unchanged original glTF Float32 position/normal arrays and ordered source indices. No app registration, mirroring, repair, welding, smoothing, remeshing, physiological animation or inferred follicle geometry.",
+    "laterality": "Node names, labels, FMA identities and current HRA crosswalk/graph counterparts agree on left/right. Original left positive-x and right negative-x ranges retained; coordinate sign alone is not an anatomical identity rule.",
+    "unit": "glTF default length unit is metres. Current graph records source dimensions and placements in millimetres. No calibrated measurement or app-derived biological scale established.",
+    "currentGraphPlacements": "Separately retained in current-placements.json, not applied to GLB coordinates. Graph local x rotation -90 degrees and translations coexist with global placements; these are metadata, not node transforms or independent registration validation."
+  },
+  "identity": {
+    "identifiedObjects": 2,
+    "unidentifiedObjects": 0,
+    "provenanceConflicts": [],
+    "ontologyTermsNonobsolete": 2,
+    "currentCounterpartTermsNonobsolete": 2,
+    "representationOfFields": "Historical raw FMA IRIs use purl.obolibrary.org/obo/FMA_*. OLS canonical FMA lookup IRIs and current GLBs use purl.org/sig/ont/fma/fma*. Original ontologyid and literal representation_of retained.",
+    "sourceLabelPreferredLabelPairs": [
+      {
+        "sourceFile": "VH_F_Ovary_L.glb",
+        "sourceNode": 0,
+        "sourceConcept": "FMA:7214",
+        "sourceLabel": "Left ovary",
+        "ontologyLabel": "Left ovary"
+      },
+      {
+        "sourceFile": "VH_F_Ovary_R.glb",
+        "sourceNode": 0,
+        "sourceConcept": "FMA:7213",
+        "sourceLabel": "Right ovary",
+        "ontologyLabel": "Right ovary"
+      }
+    ],
+    "currentCrosswalkMappings": [
+      {
+        "sourceId": "hra-ovary-left",
+        "sourceConcept": "FMA:7214",
+        "sourceLiteralIRI": "http://purl.obolibrary.org/obo/FMA_7214",
+        "canonicalFMALookupIRI": "http://purl.org/sig/ont/fma/fma7214",
+        "currentCrosswalkConcept": "UBERON:0002119",
+        "currentCrosswalkFile": "current/official-left-crosswalk.csv",
+        "relation": "Current HRA crosswalk mapping for same source node, not an app-created ontology replacement."
+      },
+      {
+        "sourceId": "hra-ovary-right",
+        "sourceConcept": "FMA:7213",
+        "sourceLiteralIRI": "http://purl.obolibrary.org/obo/FMA_7213",
+        "canonicalFMALookupIRI": "http://purl.org/sig/ont/fma/fma7213",
+        "currentCrosswalkConcept": "UBERON:0002118",
+        "currentCrosswalkFile": "current/official-right-crosswalk.csv",
+        "relation": "Current HRA crosswalk mapping for same source node, not an app-created ontology replacement."
+      }
+    ],
+    "mappingScope": "Current HRA crosswalk and graph use UBERON counterparts; raw current GLBs still encode FMA identities. This is an explicit upstream mapping/version distinction, not a mismatch of laterality and not an app-authored equivalence assertion."
+  },
+  "topology": {
+    "sourceIndexBoundaryEdges": 0,
+    "coordinateWeldedBoundaryEdges": 0,
+    "nonManifoldEdgesBoth": 0,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaTriangles": 0,
+    "duplicatePositionOnlyTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0,
+    "exactCrossObjectPositionOnlyTriangleOverlaps": 0,
+    "exactCrossObjectOrientedPositionNormalTriangleOverlaps": 0,
+    "sourceComponents": 2,
+    "eulerCharacteristicEach": 2,
+    "note": "Both discrete surfaces are closed connected consistently wound triangulations under source-index and exact-position-welded analysis. This does not independently establish validated organ volume, physiological function or clinical accuracy."
+  },
+  "coverageGaps": [
+    "Only two coarse whole-ovary external surfaces: left 214 vertices/424 triangles, right 207 vertices/410 triangles.",
+    "No separately modelled cortex, medulla, follicles, oocytes, corpus luteum/albicans, ovarian stroma, ovarian vessels/ligaments, microscopic cells, follicle counts, hormone state or ovarian reserve supplied by these GLBs.",
+    "No registration to external modules, pregnancy/cycle state, ovarian function, fertility estimates, validated measurements or clinical use established."
+  ],
+  "currentAvailability": {
+    "ccfReleasesMainUnchanged": true,
+    "officialHistoricalCDNByteIdentical": true,
+    "officialCurrentVersion": "v1.3",
+    "officialCurrentRawSourceDate": "2024-12-15",
+    "officialCurrentDerivedGraphDate": "2026-06-08",
+    "currentGLBContainerBytesIdentical": false,
+    "currentGeometryArraysIdentical": true,
+    "currentDifferences": "Only glTF asset exporter and node metadata changed. No change to vertex positions, normals or ordered triangle indices.",
+    "recommendation": "Retain historical immutable source pins; retain current metadata, crosswalks, raw GLBs and array identity comparison as provenance evidence outside web deployment for duplicate raw GLBs.",
+    "portalURL": "https://apps.humanatlas.io/kg-explorer/ref-organ/ovary-female-right/v1.3",
+    "officialMetadataURLs": [
+      "https://cdn.humanatlas.io/digital-objects/ref-organ/ovary-female-left/v1.3/metadata.json",
+      "https://cdn.humanatlas.io/digital-objects/ref-organ/ovary-female-right/v1.3/metadata.json"
+    ]
+  },
+  "sourceValidation": "Exact source bytes, arrays, hierarchy, labels, raw OLS responses, metadata and availability receipts retained. Upstream reviewers are attributed; no app expert/scientific approval claimed."
+}

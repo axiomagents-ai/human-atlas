@@ -1,0 +1,20 @@
+[
+  {
+    "sourceId": "hra-ovary-left",
+    "sourceConcept": "FMA:7214",
+    "sourceLiteralIRI": "http://purl.obolibrary.org/obo/FMA_7214",
+    "canonicalFMALookupIRI": "http://purl.org/sig/ont/fma/fma7214",
+    "currentCrosswalkConcept": "UBERON:0002119",
+    "currentCrosswalkFile": "current/official-left-crosswalk.csv",
+    "relation": "Current HRA crosswalk mapping for same source node, not an app-created ontology replacement."
+  },
+  {
+    "sourceId": "hra-ovary-right",
+    "sourceConcept": "FMA:7213",
+    "sourceLiteralIRI": "http://purl.obolibrary.org/obo/FMA_7213",
+    "canonicalFMALookupIRI": "http://purl.org/sig/ont/fma/fma7213",
+    "currentCrosswalkConcept": "UBERON:0002118",
+    "currentCrosswalkFile": "current/official-right-crosswalk.csv",
+    "relation": "Current HRA crosswalk mapping for same source node, not an app-created ontology replacement."
+  }
+]

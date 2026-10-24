@@ -1,0 +1,109 @@
+{
+  "version": "0.31.0",
+  "releaseDate": "2026-10-24",
+  "accessed": "2026-10-24",
+  "reviewStatus": "draft",
+  "expertReviewer": null,
+  "expertReviewedAt": null,
+  "medicalApproval": false,
+  "browserTested": false,
+  "upstreamCommit": "b036a91aaf7234f462b1249d4a5f4fb0e982f412",
+  "license": "CC BY 4.0",
+  "inputs": [
+    {
+      "file": "VH_F_Ovary_L.glb",
+      "reference": "female",
+      "sourceId": "hra-ovary-left",
+      "bytes": 8984,
+      "sha256": "ed91414a667dec5e4e14aeaa2f8641731f06725dbc914bc0da3dd8b5d77f5062",
+      "sourceVersion": "Modelv1.1 (HRA v2.0 metadata, v1.2 source geometry)",
+      "date": "2022-05-06",
+      "license": "CC BY 4.0",
+      "metadata": "3d-vh-f-ovary-l.md",
+      "metadataSHA256": "b650f59ef0b23866c07d2a4b20e799ad96ad00104ddfb5a3c77fec5ce1c19520",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.2/models/VH_F_Ovary_L.glb",
+      "metadataURL": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v2.0/markdown/ref-organs/3d-vh-f-ovary-l.md",
+      "doi": "https://doi.org/10.48539/HBM499.JLMB.357",
+      "accessed": "2026-10-24",
+      "retainedRepositoryPath": "docs/source-archive/hra-ovary/VH_F_Ovary_L.glb",
+      "provenanceConflict": false
+    },
+    {
+      "file": "VH_F_Ovary_R.glb",
+      "reference": "female",
+      "sourceId": "hra-ovary-right",
+      "bytes": 8744,
+      "sha256": "99cc2b91602feacaee08ec1771b993fc0f8b0e32a08bdd7fd6b990a6736aa53b",
+      "sourceVersion": "Modelv1.1 (HRA v2.0 metadata, v1.2 source geometry)",
+      "date": "2022-05-06",
+      "license": "CC BY 4.0",
+      "metadata": "3d-vh-f-ovary-r.md",
+      "metadataSHA256": "745633d7400478c42b91be9de3bfc0933c5038d59eb1f7d879017df34a7274f7",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.2/models/VH_F_Ovary_R.glb",
+      "metadataURL": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v2.0/markdown/ref-organs/3d-vh-f-ovary-r.md",
+      "doi": "https://doi.org/10.48539/HBM453.QTZX.449",
+      "accessed": "2026-10-24",
+      "retainedRepositoryPath": "docs/source-archive/hra-ovary/VH_F_Ovary_R.glb",
+      "provenanceConflict": false
+    }
+  ],
+  "assets": [
+    {
+      "file": "assets/female-ovary.glb",
+      "bytes": 22252,
+      "sha256": "5dbfa4174df8fac13a33f9381538a41655f8e1561830ac5dd32865da605b2908",
+      "objects": 2,
+      "triangles": 834,
+      "source": "hra-ovary-assembly",
+      "bounds": [
+        [
+          -0.0767170712351799,
+          0.04890891909599304,
+          -0.050816573202610016
+        ],
+        [
+          0.05049369856715202,
+          0.07292377203702927,
+          -0.04018905386328697
+        ]
+      ]
+    }
+  ],
+  "counts": {
+    "female": {
+      "objects": 2,
+      "vertices": 421,
+      "normals": 421,
+      "triangles": 834
+    }
+  },
+  "identityCoverage": {
+    "labelled": 2,
+    "unidentified": 0,
+    "defaultVisible": 2
+  },
+  "referenceCoverage": {
+    "femaleCatalogue": 2,
+    "otherReference": 0
+  },
+  "currentComparison": "sources/hra-ovary/current-comparison.json",
+  "preservation": {
+    "baseline": "sources/hra-ovary/baseline-0.30-assets.json",
+    "sha256": "109b2e409a911dd9f27dc6fbcf048c09d4b67dbbd088955a87c7b96ac2d045c3",
+    "priorAssets": 42
+  },
+  "transformations": [
+    "Both source meshes retain exact original Float32 positions/normals and ordered triangle values, with UInt32 runtime indices. Source materials are replaced by teaching colours; no images copied.",
+    "Original source coordinates retained, without app registration, rescaling, mirroring, repair, welding, smoothing, decimation or anatomical joining. Display recentering only. Both source_spatial_entity values name #VHFemaleOrgans.",
+    "Historical model v1.1 geometry is retained at immutable repository pins. Current official v1.3 files differ in exporter/identity metadata, but all positions, normals and ordered indices are identical. Current placement metadata is retained as evidence and not applied. Full originals are outside the runtime web payload."
+  ],
+  "limitations": [
+    "Two coarse whole-organ surfaces only. Cortex, medulla, stroma, follicles, vessels, oocytes and supporting cells are not source-segmented.",
+    "Source-index and exact-position topology are closed connected genus-zero surfaces with zero boundaries, nonmanifold edges, degenerates, duplicate faces or shared position-only triangles. These computational properties do not establish anatomical accuracy.",
+    "Historical v2.0 metadata links v1.2-container geometry, model v1.1 dated 6 May 2022, CC BY 4.0. Current v1.3 comparison establishes identical geometry values, without claiming a new geometry import or improved anatomical detail.",
+    "Both historical metadata records identify Visible Human Female. No independent donor comparison, measured follicle counts/density, ovarian reserve, cycle calendar, hormone model, ovulation, fertility, pregnancy or clinical prediction is provided.",
+    "The 12 original tissue/cell concepts form a separate generic diagram with an indistinct cortex/medulla transition and one antral relationship example. It is not a stage series, registered histology, calibrated cell ratio or source tissue map.",
+    "All 42 earlier runtime GLBs remain unchanged. University references support original text/SVG; no external artwork or passages copied. Independent anatomy/histology/illustration, actual WebGL/device, accessibility and learner acceptance remain open."
+  ],
+  "browserInspectionRecord": "data/ovary-browser-check.json"
+}

@@ -1,0 +1,116 @@
+{
+  "date": "2026-10-24",
+  "recommendation": "Retain historical immutable GLB pins: current v1.3 geometry arrays are exact matches; preserve current metadata, crosswalks, raw GLBs and identity receipts separately.",
+  "references": [
+    {
+      "side": "left",
+      "historicalBytes": 8984,
+      "currentBytes": 9000,
+      "byteIdentical": false,
+      "geometryArrayEquality": {
+        "POSITION": true,
+        "NORMAL": true,
+        "indices": true
+      },
+      "geometrySHA256": {
+        "POSITION": "40ed3e7bd8167e7202a25163d4cd3cd45f2410b644f3437deee058c92cc7a297",
+        "NORMAL": "edf6fc29cdf6ef195af6e9c25c5a8638a85e1d3b2fbd7351f0a88bcae4199451",
+        "indices": "ecb656dbe72f4fc89fc0bbd84b32ff359153cca5dde9633c4ce5ef180d34000e"
+      },
+      "changedGltfKeys": [
+        "asset",
+        "nodes"
+      ],
+      "historicalNode": {
+        "mesh": 0,
+        "name": "VH_F_left_ovary",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHFLeftOvary",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "Left ovary",
+          "ontologyid": "FMA:7214",
+          "representation_of": "http://purl.obolibrary.org/obo/FMA_7214",
+          "glb_file_of_single_organs": "VH_F_Ovary_L&lf;"
+        }
+      },
+      "currentNode": {
+        "mesh": 0,
+        "name": "VH_F_left_ovary",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHFLeftOvary",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "Left ovary",
+          "ontologyid": "FMA:7214",
+          "representation_of": "http://purl.org/sig/ont/fma/fma7214",
+          "glb_file_of_single_organs": "VH_F_Ovary_L&lf;",
+          "node_type": "mesh"
+        }
+      },
+      "historicalAsset": {
+        "version": "2.0",
+        "generator": "babylon.js glTF exporter for Autodesk MAYA 2022.2 v20211115.1"
+      },
+      "currentAsset": {
+        "version": "2.0",
+        "generator": "babylon.js glTF exporter for Autodesk MAYA 2023.2 v20220923.2"
+      }
+    },
+    {
+      "side": "right",
+      "historicalBytes": 8744,
+      "currentBytes": 8756,
+      "byteIdentical": false,
+      "geometryArrayEquality": {
+        "POSITION": true,
+        "NORMAL": true,
+        "indices": true
+      },
+      "geometrySHA256": {
+        "POSITION": "7490b36d549a398ce3b8b53caf5c384ebc7d3c322bbdc72fe24253983261f80d",
+        "NORMAL": "6842b29f10cf23b0c51ebad05f4f772aa62df8322d471dd084ba6dccd6910232",
+        "indices": "054eb21f7f21eaf73d719ac8a3c2967cf44c9b5bfef2d08aba31a9e8c991b429"
+      },
+      "changedGltfKeys": [
+        "asset",
+        "nodes"
+      ],
+      "historicalNode": {
+        "mesh": 0,
+        "name": "VH_F_right_ovary",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHFRightOvary",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "Right ovary",
+          "ontologyid": "FMA:7213",
+          "representation_of": "http://purl.obolibrary.org/obo/FMA_7213",
+          "glb_file_of_single_organs": "VH_F_Ovary_R&lf;"
+        }
+      },
+      "currentNode": {
+        "mesh": 0,
+        "name": "VH_F_right_ovary",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHFRightOvary",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "Right ovary",
+          "ontologyid": "FMA:7213",
+          "representation_of": "http://purl.org/sig/ont/fma/fma7213",
+          "glb_file_of_single_organs": "VH_F_Ovary_R&lf;",
+          "node_type": "mesh"
+        }
+      },
+      "historicalAsset": {
+        "version": "2.0",
+        "generator": "babylon.js glTF exporter for Autodesk MAYA 2022.2 v20211115.1"
+      },
+      "currentAsset": {
+        "version": "2.0",
+        "generator": "babylon.js glTF exporter for Autodesk MAYA 2023.2 v20220923.2"
+      }
+    }
+  ]
+}

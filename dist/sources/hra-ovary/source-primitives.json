@@ -1,0 +1,216 @@
+[
+  {
+    "reference": "female",
+    "sourceFile": "VH_F_Ovary_L.glb",
+    "sourceNode": 0,
+    "sourceName": "VH_F_left_ovary",
+    "sourceParent": null,
+    "sourceMesh": 0,
+    "sourcePrimitive": 0,
+    "sourceLabel": "Left ovary",
+    "sourceConcept": "FMA:7214",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFLeftOvary",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "Left ovary",
+      "ontologyid": "FMA:7214",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_7214",
+      "glb_file_of_single_organs": "VH_F_Ovary_L&lf;"
+    },
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFLeftOvary",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "Left ovary",
+      "ontologyid": "FMA:7214",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_7214",
+      "glb_file_of_single_organs": "VH_F_Ovary_L&lf;"
+    },
+    "vertices": 214,
+    "triangles": 424,
+    "positionSHA256": "40ed3e7bd8167e7202a25163d4cd3cd45f2410b644f3437deee058c92cc7a297",
+    "normalSHA256": "edf6fc29cdf6ef195af6e9c25c5a8638a85e1d3b2fbd7351f0a88bcae4199451",
+    "indexSHA256": "ecb656dbe72f4fc89fc0bbd84b32ff359153cca5dde9633c4ce5ef180d34000e",
+    "sourceAttributes": {
+      "POSITION": 1,
+      "NORMAL": 2
+    },
+    "attrs": {
+      "POSITION": 1,
+      "NORMAL": 2
+    },
+    "sourceIndices": 0,
+    "sourceIndexComponentType": 5123,
+    "bounds": [
+      [
+        0.038216304033994675,
+        0.04897678270936012,
+        -0.0507369227707386
+      ],
+      [
+        0.05049369856715202,
+        0.07292377203702927,
+        -0.040202751755714417
+      ]
+    ],
+    "sourceId": "hra-ovary-left",
+    "id": "ov-female-l-0",
+    "side": "left",
+    "sourceSide": "left",
+    "role": "FMA:7214",
+    "group": "left",
+    "sourceSHA256": "ed91414a667dec5e4e14aeaa2f8641731f06725dbc914bc0da3dd8b5d77f5062",
+    "identityUncertain": false,
+    "provenanceConflict": false,
+    "sourceFrame": "#VHFemaleOrgans; raw glTF coordinates retained",
+    "sourceTransforms": {},
+    "sourceIndexTopology": {
+      "uniquePositionsOrIndices": 214,
+      "usedVertices": 214,
+      "edges": 636,
+      "faces": 424,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "maximumEdgeIncidence": 2,
+      "inconsistentWindingEdges": 0,
+      "connectedComponents": 1,
+      "eulerCharacteristic": 2
+    },
+    "coordinateWeldedTopology": {
+      "uniquePositionsOrIndices": 214,
+      "usedVertices": 214,
+      "edges": 636,
+      "faces": 424,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "maximumEdgeIncidence": 2,
+      "inconsistentWindingEdges": 0,
+      "connectedComponents": 1,
+      "eulerCharacteristic": 2
+    },
+    "coordinateWeldedBoundaryEdges": 0,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 214,
+    "sourceIndexBoundaryEdges": 0,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicatePositionOnlyTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0,
+    "duplicateUnorientedPositionNormalTriangles": 0,
+    "normalLengthRange": [
+      1.0,
+      1.0000001192092896
+    ],
+    "ontologyLabel": "Left ovary"
+  },
+  {
+    "reference": "female",
+    "sourceFile": "VH_F_Ovary_R.glb",
+    "sourceNode": 0,
+    "sourceName": "VH_F_right_ovary",
+    "sourceParent": null,
+    "sourceMesh": 0,
+    "sourcePrimitive": 0,
+    "sourceLabel": "Right ovary",
+    "sourceConcept": "FMA:7213",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFRightOvary",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "Right ovary",
+      "ontologyid": "FMA:7213",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_7213",
+      "glb_file_of_single_organs": "VH_F_Ovary_R&lf;"
+    },
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFRightOvary",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "Right ovary",
+      "ontologyid": "FMA:7213",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_7213",
+      "glb_file_of_single_organs": "VH_F_Ovary_R&lf;"
+    },
+    "vertices": 207,
+    "triangles": 410,
+    "positionSHA256": "7490b36d549a398ce3b8b53caf5c384ebc7d3c322bbdc72fe24253983261f80d",
+    "normalSHA256": "6842b29f10cf23b0c51ebad05f4f772aa62df8322d471dd084ba6dccd6910232",
+    "indexSHA256": "054eb21f7f21eaf73d719ac8a3c2967cf44c9b5bfef2d08aba31a9e8c991b429",
+    "sourceAttributes": {
+      "POSITION": 1,
+      "NORMAL": 2
+    },
+    "attrs": {
+      "POSITION": 1,
+      "NORMAL": 2
+    },
+    "sourceIndices": 0,
+    "sourceIndexComponentType": 5123,
+    "bounds": [
+      [
+        -0.0767170712351799,
+        0.04890891909599304,
+        -0.050816573202610016
+      ],
+      [
+        -0.06440738588571548,
+        0.07289581000804901,
+        -0.04018905386328697
+      ]
+    ],
+    "sourceId": "hra-ovary-right",
+    "id": "ov-female-r-0",
+    "side": "right",
+    "sourceSide": "right",
+    "role": "FMA:7213",
+    "group": "right",
+    "sourceSHA256": "99cc2b91602feacaee08ec1771b993fc0f8b0e32a08bdd7fd6b990a6736aa53b",
+    "identityUncertain": false,
+    "provenanceConflict": false,
+    "sourceFrame": "#VHFemaleOrgans; raw glTF coordinates retained",
+    "sourceTransforms": {},
+    "sourceIndexTopology": {
+      "uniquePositionsOrIndices": 207,
+      "usedVertices": 207,
+      "edges": 615,
+      "faces": 410,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "maximumEdgeIncidence": 2,
+      "inconsistentWindingEdges": 0,
+      "connectedComponents": 1,
+      "eulerCharacteristic": 2
+    },
+    "coordinateWeldedTopology": {
+      "uniquePositionsOrIndices": 207,
+      "usedVertices": 207,
+      "edges": 615,
+      "faces": 410,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "maximumEdgeIncidence": 2,
+      "inconsistentWindingEdges": 0,
+      "connectedComponents": 1,
+      "eulerCharacteristic": 2
+    },
+    "coordinateWeldedBoundaryEdges": 0,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 207,
+    "sourceIndexBoundaryEdges": 0,
+    "sourceIndexNonManifoldEdges": 0,
+    "maximumEdgeIncidence": 2,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicatePositionOnlyTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0,
+    "duplicateUnorientedPositionNormalTriangles": 0,
+    "normalLengthRange": [
+      1.0,
+      1.0000001192092896
+    ],
+    "ontologyLabel": "Right ovary"
+  }
+]

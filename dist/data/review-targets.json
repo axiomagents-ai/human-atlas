@@ -1,5 +1,5 @@
 {
-  "version": "0.30.0",
+  "version": "0.31.0",
   "modules": [
     {
       "id": "body",
@@ -8836,6 +8836,121 @@
           "id": "uterus-cervix",
           "name": "What does the separate endocervical example show?",
           "href": "learn.html#mode=practice&question=uterus-cervix",
+          "reference": null
+        }
+      ]
+    },
+    {
+      "id": "ovary",
+      "title": "Ovaries & separate tissue/cell concepts",
+      "href": "ovary.html",
+      "targets": [
+        {
+          "id": "ov-female-l-0",
+          "name": "Left ovary",
+          "href": "ovary.html#structure=ov-female-l-0",
+          "reference": "hra-ovary-left"
+        },
+        {
+          "id": "ov-female-r-0",
+          "name": "Right ovary",
+          "href": "ovary.html#structure=ov-female-r-0",
+          "reference": "hra-ovary-right"
+        },
+        {
+          "id": "ov-s-cortex",
+          "name": "Ovarian cortex",
+          "href": "ovary.html#stage=micro&part=ov-s-cortex",
+          "reference": "yale-ovary-organisation"
+        },
+        {
+          "id": "ov-s-medulla",
+          "name": "Ovarian medulla",
+          "href": "ovary.html#stage=micro&part=ov-s-medulla",
+          "reference": "yale-ovary-organisation"
+        },
+        {
+          "id": "ov-s-stroma",
+          "name": "Ovarian stroma",
+          "href": "ovary.html#stage=micro&part=ov-s-stroma",
+          "reference": "siu-ovarian-stroma"
+        },
+        {
+          "id": "ov-s-follicle",
+          "name": "Ovarian follicle concept",
+          "href": "ovary.html#stage=micro&part=ov-s-follicle",
+          "reference": "siu-ovarian-stroma"
+        },
+        {
+          "id": "ov-s-oocyte",
+          "name": "Oocyte",
+          "href": "ovary.html#stage=micro&part=ov-s-oocyte",
+          "reference": "columbia-follicle-relationships"
+        },
+        {
+          "id": "ov-s-granulosa",
+          "name": "Granulosa cells",
+          "href": "ovary.html#stage=micro&part=ov-s-granulosa",
+          "reference": "columbia-follicle-relationships"
+        },
+        {
+          "id": "ov-s-zona",
+          "name": "Zona pellucida",
+          "href": "ovary.html#stage=micro&part=ov-s-zona",
+          "reference": "leeds-follicle-layers"
+        },
+        {
+          "id": "ov-s-basal-lamina",
+          "name": "Follicular basal boundary",
+          "href": "ovary.html#stage=micro&part=ov-s-basal-lamina",
+          "reference": "leeds-follicle-layers"
+        },
+        {
+          "id": "ov-s-theca-interna",
+          "name": "Theca interna",
+          "href": "ovary.html#stage=micro&part=ov-s-theca-interna",
+          "reference": "duke-follicular-cells"
+        },
+        {
+          "id": "ov-s-theca-externa",
+          "name": "Theca externa",
+          "href": "ovary.html#stage=micro&part=ov-s-theca-externa",
+          "reference": "leeds-follicle-layers"
+        },
+        {
+          "id": "ov-s-antrum",
+          "name": "Follicular antrum",
+          "href": "ovary.html#stage=micro&part=ov-s-antrum",
+          "reference": "columbia-follicle-relationships"
+        },
+        {
+          "id": "ov-s-cumulus",
+          "name": "Cumulus oophorus",
+          "href": "ovary.html#stage=micro&part=ov-s-cumulus",
+          "reference": "duke-follicular-cells"
+        },
+        {
+          "id": "ovary-regions",
+          "name": "Where are follicles typically located in this tissue-organisation concept?",
+          "href": "learn.html#mode=practice&question=ovary-regions",
+          "reference": null
+        },
+        {
+          "id": "ovary-zona",
+          "name": "What is the zona pellucida in the enlarged example?",
+          "href": "learn.html#mode=practice&question=ovary-zona",
+          "reference": null
+        },
+        {
+          "id": "ovary-antrum",
+          "name": "Which description fits the follicular antrum?",
+          "href": "learn.html#mode=practice&question=ovary-antrum",
+          "reference": null
+        },
+        {
+          "id": "ovary-cumulus",
+          "name": "What supports the oocyte region at the wall of this generic antral example?",
+          "href": "learn.html#mode=practice&question=ovary-cumulus",
           "reference": null
         }
       ]

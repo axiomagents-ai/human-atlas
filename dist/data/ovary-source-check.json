@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "release": "0.31.0",
+  "sourceSelections": 2,
+  "identifiedSourceConcepts": 2,
+  "verticesCompared": 421,
+  "normalsCompared": 421,
+  "orderedTrianglesCompared": 834,
+  "positionOnlyDuplicatesEitherWinding": {},
+  "positionOnlyOverlapsEitherWinding": [],
+  "sourceIndexBoundaryEdges": {
+    "ov-female-l-0": 0,
+    "ov-female-r-0": 0
+  },
+  "sourceIndexNonManifoldEdges": {
+    "ov-female-l-0": 0,
+    "ov-female-r-0": 0
+  },
+  "currentGeometryComparisons": 2,
+  "ontologyTermsVerified": 4,
+  "assets": {
+    "assets/female-ovary.glb": "5dbfa4174df8fac13a33f9381538a41655f8e1561830ac5dd32865da605b2908"
+  },
+  "prior3DAssetsPreserved": 42,
+  "medicalApproval": false,
+  "browserTested": false,
+  "limitations": [
+    "Independent source-byte/identity/topology checks only. No scientific or actual browser 3D/device acceptance. Whole-organ surfaces do not supply histology or follicles."
+  ]
+}

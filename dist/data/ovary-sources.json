@@ -1,0 +1,60 @@
+[
+  {
+    "id": "hra-ovary-left",
+    "title": "HRA \u00b7 ovary left",
+    "url": "https://doi.org/10.48539/HBM499.JLMB.357",
+    "section": "Model v1.1 \u00b7 6 May 2022 \u00b7 v2.0 metadata links v1.2-container geometry",
+    "use": "CC BY 4.0 whole-organ source surface; Visible Human Female metadata, source label and original frame retained. Current v1.3 geometry values are identical; original FMA identity and current UBERON crosswalk remain distinct.",
+    "license": "CC BY 4.0",
+    "accessed": "2026-10-24"
+  },
+  {
+    "id": "hra-ovary-right",
+    "title": "HRA \u00b7 ovary right",
+    "url": "https://doi.org/10.48539/HBM453.QTZX.449",
+    "section": "Model v1.1 \u00b7 6 May 2022 \u00b7 v2.0 metadata links v1.2-container geometry",
+    "use": "CC BY 4.0 whole-organ source surface; Visible Human Female metadata, source label and original frame retained. Current v1.3 geometry values are identical; original FMA identity and current UBERON crosswalk remain distinct.",
+    "license": "CC BY 4.0",
+    "accessed": "2026-10-24"
+  },
+  {
+    "id": "yale-ovary-organisation",
+    "title": "Histology@Yale \u00b7 ovarian organisation",
+    "url": "https://medcell.org/histology/ovary_follicle.php",
+    "section": "Ovary \u00b7 cortex and medulla",
+    "use": "Factual cross-reference for outer cortical and inner medullary organisation and indistinct boundaries. No source images, cycle calendar, hormone model or meiotic-stage statements reproduced.",
+    "accessed": "2026-10-24"
+  },
+  {
+    "id": "siu-ovarian-stroma",
+    "title": "Southern Illinois University \u00b7 ovarian stroma and follicles",
+    "url": "https://histology.siu.edu/erg/ovary.htm",
+    "section": "Ovary \u00b7 stromal tissue, cortical follicles and section-plane limits",
+    "use": "Factual cross-reference for cellular stroma and follicle/oocyte relationships. No follicle totals, reserve inference, fixed recruitment sequence, physiology model or source art reproduced.",
+    "accessed": "2026-10-24"
+  },
+  {
+    "id": "columbia-follicle-relationships",
+    "title": "Columbia University \u00b7 ovarian follicle relationships",
+    "url": "https://histologylab.ctl.columbia.edu/lab15/ovary/",
+    "section": "Ovary \u00b7 follicular cells, zona pellucida and antral relationships",
+    "use": "Factual cross-reference for oocyte, granulosa and fluid-space relationships. Stage names are not used as a source-mesh classification or a cycle timeline; no images reproduced.",
+    "accessed": "2026-10-24"
+  },
+  {
+    "id": "leeds-follicle-layers",
+    "title": "University of Leeds \u00b7 follicular coats and boundaries",
+    "url": "https://histology.leeds.ac.uk/home/female/frs_ovarian_fol/",
+    "section": "Ovarian follicles \u00b7 zona pellucida; basal boundary; fibrous theca externa",
+    "use": "Factual cross-reference for structural coats and follicular-wall relationships. No calendar, cell counts, hormone pathway, chromosome state or copied illustration.",
+    "accessed": "2026-10-24"
+  },
+  {
+    "id": "duke-follicular-cells",
+    "title": "Duke University \u00b7 theca and cumulus relationships",
+    "url": "https://histology.oit.duke.edu/MBS/SysSci/SS-FemaleRepro/SS-FemaleRepro.html",
+    "section": "Extra slides I \u00b7 Ovary \u00b7 follicular wall, capillary supply and cumulus; human/primate teaching collection",
+    "use": "Factual cross-reference for theca interna outside the granulosa basal boundary and cumulus supporting the oocyte region. The linked teaching collection includes human and primate slides; this app copies no image or specimen and supplies a generic concept.",
+    "accessed": "2026-10-24"
+  }
+]
