@@ -1,5 +1,5 @@
 {
-  "version": "0.29.0",
+  "version": "0.30.0",
   "reviewStatus": "draft",
   "medicalApproval": false,
   "browserTested": false,
@@ -789,6 +789,58 @@
           "sources": [
             "uth-spinal-motor",
             "uth-spinal-synapses"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uterus-depth",
+      "title": "Uterus \u2192 lining \u2192 uterine-tube tissue",
+      "intro": "Keep source geometry separate from original wall and epithelial concepts.",
+      "steps": [
+        {
+          "id": "source",
+          "title": "Inspect actual source coverage",
+          "task": "Check original identities, reference provenance and missing structures before entering the separate tissue concept.",
+          "href": "uterus.html"
+        },
+        {
+          "id": "lining",
+          "title": "Distinguish lining, gland and stroma",
+          "task": "Compare the epithelial surface, tubular glands and the connective tissue around them.",
+          "href": "uterus.html#stage=micro&part=ut-s-gland",
+          "sources": [
+            "siu-uterine-wall",
+            "leeds-uterine-glands"
+          ]
+        },
+        {
+          "id": "wall",
+          "title": "Compare endometrium and muscle",
+          "task": "Distinguish functional and basal endometrial regions from the smooth-muscle myometrium without assigning cycle timing.",
+          "href": "uterus.html#stage=micro&part=ut-s-myometrium",
+          "sources": [
+            "siu-uterine-wall",
+            "yale-uterine-wall"
+          ]
+        },
+        {
+          "id": "cervix",
+          "title": "Keep the cervical example separate",
+          "task": "Identify mucus-producing endocervical cells without treating every genital-tract lining as the same epithelium.",
+          "href": "uterus.html#stage=micro&part=ut-s-cervical-mucus",
+          "sources": [
+            "yale-uterine-tube-cervix"
+          ]
+        },
+        {
+          "id": "tube",
+          "title": "Compare tubal cells and muscle",
+          "task": "Separate folded mucosa, ciliated and secretory cells, and the muscular wall without inferring functional transport.",
+          "href": "uterus.html#stage=micro&part=ut-s-ciliated",
+          "sources": [
+            "leeds-uterine-tube",
+            "yale-uterine-tube-cervix"
           ]
         }
       ]
@@ -3239,6 +3291,134 @@
       "expertReviewer": null,
       "expertReviewedAt": null,
       "contentVersion": "0.29.0"
+    },
+    {
+      "id": "uterus-wall",
+      "prompt": "Which tissue forms the myometrium?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Smooth muscle"
+        },
+        {
+          "id": "1",
+          "text": "Endometrial gland lumen"
+        },
+        {
+          "id": "2",
+          "text": "Tubal cilia"
+        },
+        {
+          "id": "3",
+          "text": "Cervical mucus"
+        }
+      ],
+      "explanation": "The myometrium is the smooth-muscle wall component, distinct from the endometrial lining.",
+      "sources": [
+        "yale-uterine-wall"
+      ],
+      "href": "uterus.html#stage=micro&part=ut-s-myometrium",
+      "answer": "0",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.30.0"
+    },
+    {
+      "id": "uterus-basal",
+      "prompt": "Which endometrial region remains and contributes to regrowth?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Only the cavity"
+        },
+        {
+          "id": "1",
+          "text": "The basal region"
+        },
+        {
+          "id": "2",
+          "text": "Only the shed superficial region"
+        },
+        {
+          "id": "3",
+          "text": "The tubal muscle"
+        }
+      ],
+      "explanation": "Retained basal tissue, including deep gland portions and stroma, contributes to renewal of the superficial endometrium.",
+      "sources": [
+        "siu-uterine-wall"
+      ],
+      "href": "uterus.html#stage=micro&part=ut-s-basalis",
+      "answer": "1",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.30.0"
+    },
+    {
+      "id": "uterus-cilia",
+      "prompt": "Which feature identifies the selected tubal ciliated-cell example?",
+      "options": [
+        {
+          "id": "0",
+          "text": "An entire uterine muscle bundle"
+        },
+        {
+          "id": "1",
+          "text": "A source-measured transport speed"
+        },
+        {
+          "id": "2",
+          "text": "Apical cilia"
+        },
+        {
+          "id": "3",
+          "text": "A gland lumen filled with muscle"
+        }
+      ],
+      "explanation": "Cilia are apical cell projections. The teaching symbol distinguishes a ciliated cell without measuring its activity.",
+      "sources": [
+        "leeds-uterine-tube"
+      ],
+      "href": "uterus.html#stage=micro&part=ut-s-ciliated",
+      "answer": "2",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.30.0"
+    },
+    {
+      "id": "uterus-cervix",
+      "prompt": "What does the separate endocervical example show?",
+      "options": [
+        {
+          "id": "0",
+          "text": "All genital-tract linings are identical"
+        },
+        {
+          "id": "1",
+          "text": "Tubal secretory cells are smooth muscle"
+        },
+        {
+          "id": "2",
+          "text": "A measured mucus-flow rate"
+        },
+        {
+          "id": "3",
+          "text": "Mucus-producing columnar epithelial cells"
+        }
+      ],
+      "explanation": "Endocervical columnar cells produce mucus. The separate example does not map an exact epithelial transition or flow.",
+      "sources": [
+        "yale-uterine-tube-cervix"
+      ],
+      "href": "uterus.html#stage=micro&part=ut-s-cervical-mucus",
+      "answer": "3",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.30.0"
     }
   ],
   "sources": [
@@ -3998,6 +4178,73 @@
       "section": "James Knierim \u00b7 sections2.1\u20132.3 \u00b7 reviewed7July2026",
       "use": "Excitatory/inhibitory spinal relationships and descending influence; no full motor circuit or clinical assessment.",
       "license": "Reference link only; original Human Atlas paraphrase and schematic. No source image or substantial passage reused.",
+      "accessed": "2026-10-23"
+    },
+    {
+      "id": "hra-uterus",
+      "title": "HRA \u00b7 uterus catalogue source",
+      "url": "https://doi.org/10.48539/HBM228.JBNJ.299",
+      "section": "Model v1.1 \u00b76May2022 \u00b7 v2.0 metadata links v1.2-container geometry",
+      "use": "CC BY4.0 source surfaces; labels and original frames retained. Female catalogue identity conflicts with male donor wording in description; unresolved.",
+      "license": "CC BY 4.0",
+      "accessed": "2026-10-23"
+    },
+    {
+      "id": "hra-uterine-tube-left",
+      "title": "HRA \u00b7 uterine tube left",
+      "url": "https://doi.org/10.48539/HBM887.HZKB.637",
+      "section": "Model v1.1 \u00b76May2022 \u00b7 v2.0 metadata links v1.2-container geometry",
+      "use": "CC BY4.0 source surfaces; labels and original frames retained. Tube metadata identifies the Visible Human Female reference.",
+      "license": "CC BY 4.0",
+      "accessed": "2026-10-23"
+    },
+    {
+      "id": "hra-uterine-tube-right",
+      "title": "HRA \u00b7 uterine tube right",
+      "url": "https://doi.org/10.48539/HBM875.FCDP.878",
+      "section": "Model v1.1 \u00b76May2022 \u00b7 v2.0 metadata links v1.2-container geometry",
+      "use": "CC BY4.0 source surfaces; labels and original frames retained. Tube metadata identifies the Visible Human Female reference.",
+      "license": "CC BY 4.0",
+      "accessed": "2026-10-23"
+    },
+    {
+      "id": "siu-uterine-wall",
+      "title": "Southern Illinois University \u00b7 uterus",
+      "url": "https://histology.siu.edu/erg/uterus.htm",
+      "section": "Endometrium, vascular stroma, functionalis/basalis and myometrium",
+      "use": "Factual check for lining versus muscle, gland-supporting stroma and the functional distinction between superficial and basal endometrium. No text or images reproduced.",
+      "accessed": "2026-10-23"
+    },
+    {
+      "id": "leeds-uterine-glands",
+      "title": "University of Leeds \u00b7 uterus",
+      "url": "https://histology.leeds.ac.uk/home/female/uterus/",
+      "section": "Proliferative and secretory phase \u00b7 endometrial gland relationships",
+      "use": "Tubular endometrial glands opening at the lining surface; no phase, calendar date or measured thickness assigned to the drawing. No text or images reproduced.",
+      "accessed": "2026-10-23"
+    },
+    {
+      "id": "yale-uterine-wall",
+      "title": "Histology@Yale \u00b7 female reproductive system lab",
+      "url": "https://medcell.org/histology/female_reproductive_system_lab.php",
+      "section": "The Uterus \u00b7 columnar epithelium, endometrium and myometrium",
+      "use": "Factual cross-check of epithelial lining and smooth-muscle wall. No pregnancy simulation or source-specimen state inferred. No text or images reproduced.",
+      "accessed": "2026-10-23"
+    },
+    {
+      "id": "yale-uterine-tube-cervix",
+      "title": "Histology@Yale \u00b7 female genital tract",
+      "url": "https://medcell.org/histology/female_genital_tract_uterine_cycle.php",
+      "section": "Oviduct epithelium and cervix",
+      "use": "Distinct ciliated/secretory tubal cells and mucus-producing endocervical lining, separate from ectocervical squamous tissue. No fixed cell ratio or transport simulation. No text or images reproduced.",
+      "accessed": "2026-10-23"
+    },
+    {
+      "id": "leeds-uterine-tube",
+      "title": "University of Leeds \u00b7 oviduct",
+      "url": "https://histology.leeds.ac.uk/home/female/oviduct/",
+      "section": "Mucosal folds, epithelium and smooth-muscle wall",
+      "use": "Factual check of folded lining and separate muscular wall. No measured fold geometry, patent lumen or motility model. No text or images reproduced.",
       "accessed": "2026-10-23"
     }
   ]

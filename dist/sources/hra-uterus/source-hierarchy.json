@@ -1,0 +1,378 @@
+[
+  {
+    "reference": "female",
+    "sourceFile": "VH_F_Uterus.glb",
+    "node": 0,
+    "name": "VH_F_uterus",
+    "parent": null,
+    "children": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "mesh": null,
+    "extras": {}
+  },
+  {
+    "reference": "female",
+    "sourceFile": "VH_F_Uterus.glb",
+    "node": 1,
+    "name": "VH_F_abdominal_ostium_of_uterine_tube",
+    "parent": 0,
+    "children": [],
+    "mesh": 0,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFUterus",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "Abdominal ostium of uterine tube",
+      "ontologyid": "FMA:77049",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_77049",
+      "glb_file_of_single_organs": "VH_F_Uterus&lf;"
+    }
+  },
+  {
+    "reference": "female",
+    "sourceFile": "VH_F_Uterus.glb",
+    "node": 2,
+    "name": "VH_F_body_of_uterus",
+    "parent": 0,
+    "children": [],
+    "mesh": 1,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFUterus",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "body of uterus",
+      "ontologyid": "UBERON:0009853",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0009853",
+      "glb_file_of_single_organs": "VH_F_Uterus&lf;"
+    }
+  },
+  {
+    "reference": "female",
+    "sourceFile": "VH_F_Uterus.glb",
+    "node": 3,
+    "name": "VH_F_fundus_of_uterus",
+    "parent": 0,
+    "children": [],
+    "mesh": 2,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFUterus",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "Fundus of uterus",
+      "ontologyid": "FMA:17561",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_17561",
+      "glb_file_of_single_organs": "VH_F_Uterus&lf;"
+    }
+  },
+  {
+    "reference": "female",
+    "sourceFile": "VH_F_Uterus.glb",
+    "node": 4,
+    "name": "VH_F_cornua",
+    "parent": 0,
+    "children": [],
+    "mesh": 3,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFUterus",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "-",
+      "ontologyid": "-",
+      "representation_of": "-",
+      "glb_file_of_single_organs": "VH_F_Uterus&lf;"
+    }
+  },
+  {
+    "reference": "female",
+    "sourceFile": "VH_F_Uterus.glb",
+    "node": 5,
+    "name": "VH_F_lower_uterine_segment",
+    "parent": 0,
+    "children": [],
+    "mesh": 4,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFUterus",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "Lower uterine segment",
+      "ontologyid": "FMA:17752",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_17752",
+      "glb_file_of_single_organs": "VH_F_Uterus&lf;"
+    }
+  },
+  {
+    "reference": "female",
+    "sourceFile": "VH_F_Uterus.glb",
+    "node": 6,
+    "name": "VH_F_posterior_wall_of_uterus",
+    "parent": 0,
+    "children": [],
+    "mesh": 5,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFUterus",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "Posterior wall of uterus",
+      "ontologyid": "FMA:224878",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_224878",
+      "glb_file_of_single_organs": "VH_F_Uterus&lf;"
+    }
+  },
+  {
+    "reference": "female",
+    "sourceFile": "VH_F_Uterus.glb",
+    "node": 7,
+    "name": "VH_F_anterior_wall_of_uterus",
+    "parent": 0,
+    "children": [],
+    "mesh": 6,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFUterus",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "Anterior wall of uterus",
+      "ontologyid": "FMA:224876",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_224876",
+      "glb_file_of_single_organs": "VH_F_Uterus&lf;"
+    }
+  },
+  {
+    "reference": "female",
+    "sourceFile": "VH_F_Uterus.glb",
+    "node": 8,
+    "name": "VH_F_cervix",
+    "parent": 0,
+    "children": [
+      9,
+      10
+    ],
+    "mesh": 7,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFUterus",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "uterine cervix",
+      "ontologyid": "UBERON:0000002",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0000002",
+      "glb_file_of_single_organs": "VH_F_Uterus&lf;"
+    }
+  },
+  {
+    "reference": "female",
+    "sourceFile": "VH_F_Uterus.glb",
+    "node": 9,
+    "name": "VH_F_internal_cervical_os",
+    "parent": 8,
+    "children": [],
+    "mesh": 8,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFUterus",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "internal cervical os",
+      "ontologyid": "UBERON:0013759",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0013759",
+      "glb_file_of_single_organs": "VH_F_Uterus&lf;"
+    }
+  },
+  {
+    "reference": "female",
+    "sourceFile": "VH_F_Uterus.glb",
+    "node": 10,
+    "name": "VH_F_external_cervical_os",
+    "parent": 8,
+    "children": [],
+    "mesh": 9,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFUterus",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "external cervical os",
+      "ontologyid": "UBERON:0013760",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0013760",
+      "glb_file_of_single_organs": "VH_F_Uterus&lf;"
+    }
+  },
+  {
+    "reference": "female",
+    "sourceFile": "VH_F_Fallopian_Tube_L.glb",
+    "node": 0,
+    "name": "VH_F_fallopian_tube_L",
+    "parent": null,
+    "children": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "mesh": null,
+    "extras": {}
+  },
+  {
+    "reference": "female",
+    "sourceFile": "VH_F_Fallopian_Tube_L.glb",
+    "node": 1,
+    "name": "VH_F_ampulla_of_uterine_tube_L",
+    "parent": 0,
+    "children": [],
+    "mesh": 0,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFLeftFallopianTube",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "Ampulla of left uterine tube",
+      "ontologyid": "FMA:18492",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_18492",
+      "glb_file_of_single_organs": "VH_F_Fallopian_Tube_L&lf;"
+    }
+  },
+  {
+    "reference": "female",
+    "sourceFile": "VH_F_Fallopian_Tube_L.glb",
+    "node": 2,
+    "name": "VH_F_isthmus_of_fallopian_tube_L",
+    "parent": 0,
+    "children": [],
+    "mesh": 1,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFLeftFallopianTube",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "Isthmus of left uterine tube",
+      "ontologyid": "FMA:18494",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_18494",
+      "glb_file_of_single_organs": "VH_F_Fallopian_Tube_L&lf;"
+    }
+  },
+  {
+    "reference": "female",
+    "sourceFile": "VH_F_Fallopian_Tube_L.glb",
+    "node": 3,
+    "name": "VH_F_fibria_of_uterine_tube_L",
+    "parent": 0,
+    "children": [],
+    "mesh": 2,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFLeftFallopianTube",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "Fimbria of left uterine tube",
+      "ontologyid": "FMA:18498",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_18498",
+      "glb_file_of_single_organs": "VH_F_Fallopian_Tube_L&lf;"
+    }
+  },
+  {
+    "reference": "female",
+    "sourceFile": "VH_F_Fallopian_Tube_L.glb",
+    "node": 4,
+    "name": "VH_F_uterine_tube_infundibulum_L",
+    "parent": 0,
+    "children": [],
+    "mesh": 3,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFLeftFallopianTube",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "Infundibulum of left uterine tube",
+      "ontologyid": "FMA:18490",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_18490",
+      "glb_file_of_single_organs": "VH_F_Fallopian_Tube_L&lf;"
+    }
+  },
+  {
+    "reference": "female",
+    "sourceFile": "VH_F_Fallopian_Tube_R.glb",
+    "node": 0,
+    "name": "VH_F_fallopian_tube_R",
+    "parent": null,
+    "children": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "mesh": null,
+    "extras": {}
+  },
+  {
+    "reference": "female",
+    "sourceFile": "VH_F_Fallopian_Tube_R.glb",
+    "node": 1,
+    "name": "VH_F_ampulla_of_uterine_tube_R",
+    "parent": 0,
+    "children": [],
+    "mesh": 0,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFRightFallopianTube",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "Ampulla of right uterine tube",
+      "ontologyid": "FMA:18491",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_18491",
+      "glb_file_of_single_organs": "VH_F_Fallopian_Tube_R&lf;"
+    }
+  },
+  {
+    "reference": "female",
+    "sourceFile": "VH_F_Fallopian_Tube_R.glb",
+    "node": 2,
+    "name": "VH_F_isthmus_of_fallopian_tube_R",
+    "parent": 0,
+    "children": [],
+    "mesh": 1,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFRightFallopianTube",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "Isthmus of right uterine tube",
+      "ontologyid": "FMA:18493",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_18493",
+      "glb_file_of_single_organs": "VH_F_Fallopian_Tube_R&lf;"
+    }
+  },
+  {
+    "reference": "female",
+    "sourceFile": "VH_F_Fallopian_Tube_R.glb",
+    "node": 3,
+    "name": "VH_F_fibria_of_uterine_tube_R",
+    "parent": 0,
+    "children": [],
+    "mesh": 2,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFRightFallopianTube",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "Fimbria of right uterine tube",
+      "ontologyid": "FMA:18497",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_18497",
+      "glb_file_of_single_organs": "VH_F_Fallopian_Tube_R&lf;"
+    }
+  },
+  {
+    "reference": "female",
+    "sourceFile": "VH_F_Fallopian_Tube_R.glb",
+    "node": 4,
+    "name": "VH_F_uterine_tube_infundibulum_R",
+    "parent": 0,
+    "children": [],
+    "mesh": 3,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFRightFallopianTube",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "Infundibulum of right uterine tube",
+      "ontologyid": "FMA:18489",
+      "representation_of": "http://purl.obolibrary.org/obo/FMA_18489",
+      "glb_file_of_single_organs": "VH_F_Fallopian_Tube_R&lf;"
+    }
+  }
+]

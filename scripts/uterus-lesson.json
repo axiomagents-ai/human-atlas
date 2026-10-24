@@ -1,0 +1,315 @@
+{
+  "parts": [
+    {
+      "id": "ut-s-endometrium",
+      "name": "Endometrium",
+      "text": "The endometrium is the mucosal lining of the uterine body.",
+      "detail": "It includes a surface epithelium, glands and supporting stroma; this is a tissue concept rather than a source-registered section.",
+      "sources": [
+        "siu-uterine-wall"
+      ],
+      "stage": "micro",
+      "step": 1,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.30.0"
+    },
+    {
+      "id": "ut-s-surface",
+      "name": "Uterine surface epithelium",
+      "text": "A simple columnar epithelium faces the uterine cavity.",
+      "detail": "This lining is distinct from the underlying stroma and muscle. Cell shapes and spacing are illustrative.",
+      "sources": [
+        "yale-uterine-wall"
+      ],
+      "stage": "micro",
+      "step": 2,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.30.0"
+    },
+    {
+      "id": "ut-s-gland",
+      "name": "Endometrial gland",
+      "text": "Tubular glands extend from the lining surface into the endometrium.",
+      "detail": "Their shape and secretion change with tissue state; no menstrual phase or secretory rate is assigned here.",
+      "sources": [
+        "leeds-uterine-glands"
+      ],
+      "stage": "micro",
+      "step": 3,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.30.0"
+    },
+    {
+      "id": "ut-s-stroma",
+      "name": "Endometrial stroma",
+      "text": "The stroma is vascular connective tissue supporting the endometrial glands.",
+      "detail": "It is tissue around the glands, not the empty gland lumen or a muscle layer.",
+      "sources": [
+        "siu-uterine-wall"
+      ],
+      "stage": "micro",
+      "step": 4,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.30.0"
+    },
+    {
+      "id": "ut-s-functionalis",
+      "name": "Functional endometrial region",
+      "text": "The superficial functional region is shed during menstruation.",
+      "detail": "It can regrow from retained basal tissue. A conceptual bracket does not define a sharp visible boundary in every section.",
+      "sources": [
+        "yale-uterine-wall",
+        "siu-uterine-wall"
+      ],
+      "stage": "micro",
+      "step": 5,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.30.0"
+    },
+    {
+      "id": "ut-s-basalis",
+      "name": "Basal endometrial region",
+      "text": "The basal region remains and contributes to endometrial regrowth.",
+      "detail": "It includes stroma and deep gland portions. No measured thickness or fixed cycle timing is represented.",
+      "sources": [
+        "siu-uterine-wall"
+      ],
+      "stage": "micro",
+      "step": 6,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.30.0"
+    },
+    {
+      "id": "ut-s-myometrium",
+      "name": "Myometrium",
+      "text": "The myometrium is the uterine wall’s smooth-muscle component.",
+      "detail": "Its bundles run in varying directions; the diagram does not simulate contractions or measure wall mechanics.",
+      "sources": [
+        "yale-uterine-wall"
+      ],
+      "stage": "micro",
+      "step": 7,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.30.0"
+    },
+    {
+      "id": "ut-s-cervical-mucus",
+      "name": "Endocervical mucus concept",
+      "text": "Endocervical columnar cells produce mucus.",
+      "detail": "This cervical epithelial example differs from the ectocervical stratified squamous lining; no exact transition position or mucus-flow model is supplied.",
+      "sources": [
+        "yale-uterine-tube-cervix"
+      ],
+      "stage": "micro",
+      "step": 8,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.30.0"
+    },
+    {
+      "id": "ut-s-tubal-folds",
+      "name": "Uterine-tube mucosal folds",
+      "text": "The uterine tube has a folded inner mucosa.",
+      "detail": "Folding varies along its regions. This generic fold is not a traced source lumen or proof that a tube is open.",
+      "sources": [
+        "leeds-uterine-tube"
+      ],
+      "stage": "micro",
+      "step": 9,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.30.0"
+    },
+    {
+      "id": "ut-s-ciliated",
+      "name": "Tubal ciliated cell",
+      "text": "Ciliated epithelial cells help move tubal contents toward the uterus.",
+      "detail": "The cilia symbol indicates a cell feature, without measured beating, transport speed or a guaranteed transport outcome.",
+      "sources": [
+        "leeds-uterine-tube"
+      ],
+      "stage": "micro",
+      "step": 10,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.30.0"
+    },
+    {
+      "id": "ut-s-secretory",
+      "name": "Tubal secretory cell",
+      "text": "Non-ciliated tubal epithelial cells add secretions to the luminal environment.",
+      "detail": "They differ from the adjacent ciliated-cell example; the drawing sets no cell ratio or secretion rate.",
+      "sources": [
+        "yale-uterine-tube-cervix"
+      ],
+      "stage": "micro",
+      "step": 11,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.30.0"
+    },
+    {
+      "id": "ut-s-tubal-muscle",
+      "name": "Uterine-tube smooth muscle",
+      "text": "Smooth muscle forms part of the uterine-tube wall outside its mucosa.",
+      "detail": "Muscle and cilia are distinct components. No contraction pattern, embryo movement or functional tubal patency is simulated.",
+      "sources": [
+        "leeds-uterine-tube"
+      ],
+      "stage": "micro",
+      "step": 12,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.30.0"
+    }
+  ],
+  "tour": {
+    "id": "uterus-depth",
+    "title": "Uterus → lining → uterine-tube tissue",
+    "intro": "Keep source geometry separate from original wall and epithelial concepts.",
+    "steps": [
+      {
+        "id": "source",
+        "title": "Inspect actual source coverage",
+        "task": "Check original identities, reference provenance and missing structures before entering the separate tissue concept.",
+        "href": "uterus.html"
+      },
+      {
+        "id": "lining",
+        "title": "Distinguish lining, gland and stroma",
+        "task": "Compare the epithelial surface, tubular glands and the connective tissue around them.",
+        "href": "uterus.html#stage=micro&part=ut-s-gland",
+        "sources": [
+          "siu-uterine-wall",
+          "leeds-uterine-glands"
+        ]
+      },
+      {
+        "id": "wall",
+        "title": "Compare endometrium and muscle",
+        "task": "Distinguish functional and basal endometrial regions from the smooth-muscle myometrium without assigning cycle timing.",
+        "href": "uterus.html#stage=micro&part=ut-s-myometrium",
+        "sources": [
+          "siu-uterine-wall",
+          "yale-uterine-wall"
+        ]
+      },
+      {
+        "id": "cervix",
+        "title": "Keep the cervical example separate",
+        "task": "Identify mucus-producing endocervical cells without treating every genital-tract lining as the same epithelium.",
+        "href": "uterus.html#stage=micro&part=ut-s-cervical-mucus",
+        "sources": [
+          "yale-uterine-tube-cervix"
+        ]
+      },
+      {
+        "id": "tube",
+        "title": "Compare tubal cells and muscle",
+        "task": "Separate folded mucosa, ciliated and secretory cells, and the muscular wall without inferring functional transport.",
+        "href": "uterus.html#stage=micro&part=ut-s-ciliated",
+        "sources": [
+          "leeds-uterine-tube",
+          "yale-uterine-tube-cervix"
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "uterus-wall",
+      "prompt": "Which tissue forms the myometrium?",
+      "options": [
+        "Smooth muscle",
+        "Endometrial gland lumen",
+        "Tubal cilia",
+        "Cervical mucus"
+      ],
+      "correct": 0,
+      "explanation": "The myometrium is the smooth-muscle wall component, distinct from the endometrial lining.",
+      "sources": [
+        "yale-uterine-wall"
+      ],
+      "href": "uterus.html#stage=micro&part=ut-s-myometrium"
+    },
+    {
+      "id": "uterus-basal",
+      "prompt": "Which endometrial region remains and contributes to regrowth?",
+      "options": [
+        "Only the cavity",
+        "The basal region",
+        "Only the shed superficial region",
+        "The tubal muscle"
+      ],
+      "correct": 1,
+      "explanation": "Retained basal tissue, including deep gland portions and stroma, contributes to renewal of the superficial endometrium.",
+      "sources": [
+        "siu-uterine-wall"
+      ],
+      "href": "uterus.html#stage=micro&part=ut-s-basalis"
+    },
+    {
+      "id": "uterus-cilia",
+      "prompt": "Which feature identifies the selected tubal ciliated-cell example?",
+      "options": [
+        "An entire uterine muscle bundle",
+        "A source-measured transport speed",
+        "Apical cilia",
+        "A gland lumen filled with muscle"
+      ],
+      "correct": 2,
+      "explanation": "Cilia are apical cell projections. The teaching symbol distinguishes a ciliated cell without measuring its activity.",
+      "sources": [
+        "leeds-uterine-tube"
+      ],
+      "href": "uterus.html#stage=micro&part=ut-s-ciliated"
+    },
+    {
+      "id": "uterus-cervix",
+      "prompt": "What does the separate endocervical example show?",
+      "options": [
+        "All genital-tract linings are identical",
+        "Tubal secretory cells are smooth muscle",
+        "A measured mucus-flow rate",
+        "Mucus-producing columnar epithelial cells"
+      ],
+      "correct": 3,
+      "explanation": "Endocervical columnar cells produce mucus. The separate example does not map an exact epithelial transition or flow.",
+      "sources": [
+        "yale-uterine-tube-cervix"
+      ],
+      "href": "uterus.html#stage=micro&part=ut-s-cervical-mucus"
+    }
+  ]
+}

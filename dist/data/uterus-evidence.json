@@ -1,0 +1,134 @@
+{
+  "version": "0.30.0",
+  "releaseDate": "2026-10-24",
+  "accessed": "2026-10-23",
+  "reviewStatus": "draft",
+  "expertReviewer": null,
+  "expertReviewedAt": null,
+  "medicalApproval": false,
+  "browserTested": false,
+  "upstreamCommit": "b036a91aaf7234f462b1249d4a5f4fb0e982f412",
+  "license": "CC BY 4.0",
+  "inputs": [
+    {
+      "file": "VH_F_Uterus.glb",
+      "reference": "female",
+      "sourceId": "hra-uterus",
+      "bytes": 909772,
+      "sha256": "a484956788ecc2ab05ca7720d9b33d265677e238f144cc28481aad2f7a0c9a95",
+      "sourceVersion": "Modelv1.1 (HRA v2.0 metadata, v1.2 source geometry)",
+      "date": "2022-05-06",
+      "license": "CC BY 4.0",
+      "metadata": "3d-vh-f-uterus.md",
+      "metadataSHA256": "499cc23ef770b84f0c6f0d59646724940ebe652f25920ad58e94602307549144",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.2/models/VH_F_Uterus.glb",
+      "metadataURL": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v2.0/markdown/ref-organs/3d-vh-f-uterus.md",
+      "doi": "https://doi.org/10.48539/HBM228.JBNJ.299",
+      "accessed": "2026-10-23",
+      "retainedRepositoryPath": "docs/source-archive/hra-uterus/VH_F_Uterus.glb",
+      "provenanceConflict": true
+    },
+    {
+      "file": "VH_F_Fallopian_Tube_L.glb",
+      "reference": "female",
+      "sourceId": "hra-uterine-tube-left",
+      "bytes": 336676,
+      "sha256": "5025453048a83c26393b866bc69859a255b4c38816f34ed3a196bfe7d4f33dd1",
+      "sourceVersion": "Modelv1.1 (HRA v2.0 metadata, v1.2 source geometry)",
+      "date": "2022-05-06",
+      "license": "CC BY 4.0",
+      "metadata": "3d-vh-f-fallopian-tube-l.md",
+      "metadataSHA256": "e650e3a12e64eeeb474ee7a962855a848e004633e4ebf3378859b14182a3fe4a",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.2/models/VH_F_Fallopian_Tube_L.glb",
+      "metadataURL": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v2.0/markdown/ref-organs/3d-vh-f-fallopian-tube-l.md",
+      "doi": "https://doi.org/10.48539/HBM887.HZKB.637",
+      "accessed": "2026-10-23",
+      "retainedRepositoryPath": "docs/source-archive/hra-uterus/VH_F_Fallopian_Tube_L.glb",
+      "provenanceConflict": false
+    },
+    {
+      "file": "VH_F_Fallopian_Tube_R.glb",
+      "reference": "female",
+      "sourceId": "hra-uterine-tube-right",
+      "bytes": 327448,
+      "sha256": "17aef41a430e068705dc21ac8ccf746a74f14f47ffc1a31908198b0b026849df",
+      "sourceVersion": "Modelv1.1 (HRA v2.0 metadata, v1.2 source geometry)",
+      "date": "2022-05-06",
+      "license": "CC BY 4.0",
+      "metadata": "3d-vh-f-fallopian-tube-r.md",
+      "metadataSHA256": "f9ecc89d140f6f84484598ef66ebe80c12a044fe92059274e7414c3e332cd29a",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.2/models/VH_F_Fallopian_Tube_R.glb",
+      "metadataURL": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v2.0/markdown/ref-organs/3d-vh-f-fallopian-tube-r.md",
+      "doi": "https://doi.org/10.48539/HBM875.FCDP.878",
+      "accessed": "2026-10-23",
+      "retainedRepositoryPath": "docs/source-archive/hra-uterus/VH_F_Fallopian_Tube_R.glb",
+      "provenanceConflict": false
+    }
+  ],
+  "assets": [
+    {
+      "file": "assets/female-uterus.glb",
+      "bytes": 1818732,
+      "sha256": "a9fe5b4e796f6f5462a3156ddf54525c525797ea57e8a23a989d435895d5b549",
+      "objects": 18,
+      "triangles": 73235,
+      "source": "hra-uterus-assembly",
+      "bounds": [
+        [
+          -0.07373370975255966,
+          0.0062188454903662205,
+          -0.08619216829538345
+        ],
+        [
+          0.05068828538060188,
+          0.08535903692245483,
+          -0.027496622875332832
+        ]
+      ]
+    }
+  ],
+  "counts": {
+    "female": {
+      "objects": 18,
+      "vertices": 38458,
+      "normals": 38458,
+      "triangles": 73235
+    }
+  },
+  "identityCoverage": {
+    "labelled": 17,
+    "unidentified": 1,
+    "defaultVisible": 16,
+    "alternateWallObjects": 2
+  },
+  "wallAlternatives": {
+    "default": "posterior",
+    "sharedPositionTrianglesEitherWinding": 234,
+    "anteriorWithinObjectPositionDuplicatesEitherWinding": 1,
+    "sourceCheck": "data/uterus-source-check.json"
+  },
+  "referenceCoverage": {
+    "femaleCatalogue": 18,
+    "otherReference": 0
+  },
+  "preservation": {
+    "baseline": "sources/hra-uterus/baseline-0.29-assets.json",
+    "sha256": "26ff171dfd697154b77fd7c0c40a8cbb22842da54240c68b004d4eba1e83d583",
+    "priorAssets": 41
+  },
+  "transformations": [
+    "All18 source meshes retained with original Float32 position/normal bytes and ordered triangle values; runtime indices UInt32. Materials and any source colours omitted for teaching colours. No source node transforms; all mesh source_spatial_entity fields name #VHFemaleOrgans.",
+    "Three files displayed at unchanged original coordinates as a source assembly, without app registration, rescaling, mirroring, repair, welding, smoothing, decimation or anatomical joining. Display root recentering only. Full GLBs retained outside the web payload in the versioned project; pinned upstream downloads linked.",
+    "Sixteen labelled objects form the default posterior-wall assembly. The anterior and posterior wall objects share 234 exact position triangles (either winding), so only one source wall is displayed at a time. Selecting either wall reveals that variant; both originals remain unchanged. The anterior wall also contains one position-only duplicate triangle, retained without repair. The object without source label/ontology identity stays hidden by default and has a separate unresolved-object view. It can be selected for inspection without assigning its node-name anatomy as a resolved identity."
+  ],
+  "limitations": [
+    "The catalogue contains10 uterus-file objects and four objects per left/right tube: ampulla, isthmus, fimbria and infundibulum. One uterus-file node lacks label and ontology/representation IDs. Its node name remains traceable, but no anatomical identity is invented.",
+    "Uterus metadata title/file/extras identify the female catalogue reference, while its description says Visible Human Male. The conflict remains unresolved; tube metadata identifies Visible Human Female. No resolved donor sex, pregnancy, menstrual state, independent donor comparison or population norms are claimed.",
+    "HRA v2.0 metadata explicitly links v1.2-container geometry, modelv1.1 dated6May2022, CC BY4.0. This is a pinned historical source packet rather than a claim to import the newest portal models. Model, metadata-container and source-container versions remain distinct.",
+    "Source-index boundary edges3569; exact-position welded boundaries1663, with0 nonmanifold edges in either count. Duplicate coordinate seams account for some wall boundaries, but surfaces remain open. No source repair, closed-volume, joined lumen, patency, functional ostium or transport inference. The anterior/posterior objects share 234 position-only triangles despite differing normals/winding; one position-only duplicate occurs within the anterior object. Exclusive wall views guard rendering, without repairing the originals. Zero exact oriented-PN duplicates/overlaps does not prove anatomical validity.",
+    "The generic abdominal-ostium object retains its source label without assigning a side or a functional opening; source placement/role and wall/source identities require independent anatomical interpretation. Source assembly shares original coordinates and source_spatial_entity, without registered microscopic anatomy or verified continuity between files.",
+    "No ovaries, vagina, complete pelvic surroundings, endometrial layers, glands, cell types, cilia, histology, complete serosal covering or measured physiology are segmented here. The 12 original tissue concepts are separate, generic illustrations without calibrated proportions, cycle calendar, hormone model, pregnancy simulation or clinical assessment.",
+    "All 41 earlier runtime GLBs unchanged. Text/SVG original with university primary references; no external art or passages copied. Independent reproductive anatomy/histology/illustration, actual WebGL/device, accessibility and learner acceptance remain open."
+  ],
+  "browserInspectionRecord": "data/uterus-browser-check.json"
+}

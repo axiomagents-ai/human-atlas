@@ -1,0 +1,151 @@
+{
+  "_embedded" : {
+    "terms" : [ {
+      "iri" : "http://purl.obolibrary.org/obo/UBERON_0009853",
+      "lang" : "en",
+      "description" : [ "The part of the uterus above the isthmus and below the orifices of the uterine tubes." ],
+      "synonyms" : [ "corpus uteri", "uterine body", "uterine corpus" ],
+      "annotation" : {
+        "database_cross_reference" : [ "CALOHA:TS-1265", "EFO:0000382", "FMA:17739", "NCIT:C12316", "SCTID:279878007", "UMLS:C0227813" ],
+        "depiction" : [ "https://cdn.humanatlas.io/digital-objects/ref-organ/uterus-female/v1.2/assets/3d-vh-f-uterus.glb" ],
+        "id" : [ "UBERON:0009853" ]
+      },
+      "label" : "body of uterus",
+      "ontology_name" : "uberon",
+      "ontology_prefix" : "UBERON",
+      "ontology_iri" : "http://purl.obolibrary.org/obo/uberon.owl",
+      "is_obsolete" : false,
+      "term_replaced_by" : null,
+      "is_defining_ontology" : true,
+      "has_children" : true,
+      "is_root" : false,
+      "short_form" : "UBERON_0009853",
+      "obo_id" : "UBERON:0009853",
+      "in_subset" : [ "efo_slim", "human_reference_atlas", "human_subset", "mouse_subset" ],
+      "obo_definition_citation" : [ {
+        "definition" : "The part of the uterus above the isthmus and below the orifices of the uterine tubes.",
+        "oboXrefs" : [ {
+          "database" : null,
+          "id" : "http://medical-dictionary.thefreedictionary.com/corpus+uteri",
+          "description" : null,
+          "url" : "http://medical-dictionary.thefreedictionary.com/corpus+uteri"
+        } ]
+      } ],
+      "obo_xref" : [ {
+        "database" : "CALOHA",
+        "id" : "TS-1265",
+        "description" : null,
+        "url" : "https://www.nextprot.org/term/TS-1265"
+      }, {
+        "database" : "EFO",
+        "id" : "0000382",
+        "description" : null,
+        "url" : "http://www.ebi.ac.uk/efo/EFO_0000382"
+      }, {
+        "database" : "FMA",
+        "id" : "17739",
+        "description" : null,
+        "url" : "http://purl.org/sig/ont/fma/17739"
+      }, {
+        "database" : "NCIT",
+        "id" : "C12316",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/NCIT_C12316"
+      }, {
+        "database" : "SCTID",
+        "id" : "279878007",
+        "description" : null,
+        "url" : "http://purl.bioontology.org/ontology/SNOMEDCT/279878007"
+      }, {
+        "database" : "UMLS",
+        "id" : "C0227813",
+        "description" : "ncithesaurus:Corpus_Uteri",
+        "url" : "https://uts.nlm.nih.gov/uts/umls/concept/C0227813"
+      } ],
+      "obo_synonym" : [ {
+        "name" : "corpus uteri",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : null,
+          "id" : "https://orcid.org/0000-0002-6601-2165",
+          "description" : null,
+          "url" : "https://orcid.org/0000-0002-6601-2165"
+        } ]
+      }, {
+        "name" : "uterine body",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "17739",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/17739"
+        } ]
+      }, {
+        "name" : "uterine corpus",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "17739",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/17739"
+        } ]
+      } ],
+      "is_preferred_root" : false,
+      "_links" : {
+        "self" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0009853?lang=en"
+        },
+        "parents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0009853/parents"
+        },
+        "ancestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0009853/ancestors"
+        },
+        "hierarchicalParents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0009853/hierarchicalParents"
+        },
+        "hierarchicalAncestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0009853/hierarchicalAncestors"
+        },
+        "jstree" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0009853/jstree"
+        },
+        "children" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0009853/children"
+        },
+        "descendants" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0009853/descendants"
+        },
+        "hierarchicalChildren" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0009853/hierarchicalChildren"
+        },
+        "hierarchicalDescendants" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0009853/hierarchicalDescendants"
+        },
+        "graph" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0009853/graph"
+        },
+        "part_of" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0009853/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FBFO_0000050"
+        },
+        "continuous_with" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0009853/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002150"
+        }
+      }
+    } ]
+  },
+  "_links" : {
+    "self" : {
+      "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0009853"
+    }
+  },
+  "page" : {
+    "size" : 1,
+    "totalElements" : 1,
+    "totalPages" : 1,
+    "number" : 0
+  }
+}

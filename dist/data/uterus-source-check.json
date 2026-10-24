@@ -1,0 +1,68 @@
+{
+  "status": "passed",
+  "release": "0.30.0",
+  "sourceSelections": 18,
+  "identifiedSourceConcepts": 17,
+  "verticesCompared": 38458,
+  "normalsCompared": 38458,
+  "orderedTrianglesCompared": 73235,
+  "positionOnlyDuplicatesEitherWinding": {
+    "ut-female-u-7": 1
+  },
+  "positionOnlyOverlapsEitherWinding": [
+    {
+      "a": "ut-female-u-6",
+      "b": "ut-female-u-7",
+      "sharedPositionTrianglesEitherWinding": 234
+    }
+  ],
+  "sourceIndexBoundaryEdges": {
+    "ut-female-u-1": 80,
+    "ut-female-u-2": 302,
+    "ut-female-u-3": 214,
+    "ut-female-u-4": 78,
+    "ut-female-u-5": 176,
+    "ut-female-u-6": 952,
+    "ut-female-u-7": 954,
+    "ut-female-u-8": 142,
+    "ut-female-u-9": 54,
+    "ut-female-u-10": 54,
+    "ut-female-l-1": 80,
+    "ut-female-l-2": 82,
+    "ut-female-l-3": 41,
+    "ut-female-l-4": 80,
+    "ut-female-r-1": 80,
+    "ut-female-r-2": 80,
+    "ut-female-r-3": 40,
+    "ut-female-r-4": 80
+  },
+  "sourceIndexNonManifoldEdges": {
+    "ut-female-u-1": 0,
+    "ut-female-u-2": 0,
+    "ut-female-u-3": 0,
+    "ut-female-u-4": 0,
+    "ut-female-u-5": 0,
+    "ut-female-u-6": 0,
+    "ut-female-u-7": 0,
+    "ut-female-u-8": 0,
+    "ut-female-u-9": 0,
+    "ut-female-u-10": 0,
+    "ut-female-l-1": 0,
+    "ut-female-l-2": 0,
+    "ut-female-l-3": 0,
+    "ut-female-l-4": 0,
+    "ut-female-r-1": 0,
+    "ut-female-r-2": 0,
+    "ut-female-r-3": 0,
+    "ut-female-r-4": 0
+  },
+  "assets": {
+    "assets/female-uterus.glb": "a9fe5b4e796f6f5462a3156ddf54525c525797ea57e8a23a989d435895d5b549"
+  },
+  "prior3DAssetsPreserved": 41,
+  "medicalApproval": false,
+  "browserTested": false,
+  "limitations": [
+    "Independent source-byte/identity/topology checks only. No scientific or actual browser3D/device acceptance. Unidentified source object, donor wording conflict, original assembly and open surfaces remain qualified."
+  ]
+}

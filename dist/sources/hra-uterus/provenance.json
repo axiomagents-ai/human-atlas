@@ -1,0 +1,197 @@
+{
+  "accessed": "2026-10-23",
+  "upstreamCommit": "b036a91aaf7234f462b1249d4a5f4fb0e982f412",
+  "modelVersion": "Modelv1.1",
+  "modelDate": "2022-05-06",
+  "metadataContainer": "v2.0",
+  "geometryContainer": "v1.2",
+  "creators": [
+    "Kristen Browne",
+    "Heidi Schlehlein"
+  ],
+  "license": "CC BY4.0",
+  "upstreamReviewers": [
+    "Alison Pouch",
+    "Kathleen O'Neill"
+  ],
+  "appReviewer": null,
+  "appExpertApproved": false,
+  "sourceReferenceLabels": {
+    "files": "All3 file/node names and source_spatial_entity fields use female reference labels.",
+    "tubes": "Left/right tube descriptions explicitly state Visible Human Female.",
+    "uterusConflict": "Uterus title/file/extras identify female, while v2.0 metadata description states Visible Human Male. This contradiction is retained, not silently corrected or used to establish a donor sex. No pregnancy/menopausal/cycle state is established."
+  },
+  "sourceFrames": {
+    "nodeTransforms": false,
+    "nodeCount": 21,
+    "meshCount": 18,
+    "sourceSpatialEntities": [
+      "#VHFemaleOrgans"
+    ],
+    "anatomicalStructureOf": [
+      "#VHFUterus",
+      "#VHFLeftFallopianTube",
+      "#VHFRightFallopianTube"
+    ],
+    "method": "Unchanged original glTF position/normal coordinates; all nodes have no matrix/translation/rotation/scale. Files may be displayed together as an unmodified source assembly but are not registered by this app or joined into validated anatomy/lumens. Do not align to external skeleton/urinary/brain modules.",
+    "laterality": "Tube names,sourceLabels and FMA IDs agree on left/right. Uterus sourceSide is unspecified, since no side property supplied and generic ostium/cornua objects span both sides. Left/right sign in the original source frame is retained, without app mirroring.",
+    "unit": "glTF default length unit is metres; no app rescaling/calibrated biological measurement is established."
+  },
+  "identity": {
+    "identifiedObjects": 17,
+    "unidentifiedObjects": 1,
+    "ontologyTermsNonobsolete": 17,
+    "representationOfFields": "All17 nonmissing fields encode the same FMA/UBERON ID as ontologyid. FMA raw representation URIs use purl.obolibrary.org/obo/FMA_..., while OLS canonical FMA lookup IRIs use purl.org/sig/ont/fma/fma.... Original fields retained.",
+    "missing": "VH_F_cornua node4 in uterusfile has label/ontologyid/representation_of all \"-\". Source name is retained without promoting it to an independently identified cornual structure.",
+    "sourceLabelPreferredLabelPairs": [
+      {
+        "sourceFile": "VH_F_Uterus.glb",
+        "sourceNode": 1,
+        "sourceConcept": "FMA:77049",
+        "sourceLabel": "Abdominal ostium of uterine tube",
+        "ontologyLabel": "Abdominal ostium of uterine tube"
+      },
+      {
+        "sourceFile": "VH_F_Uterus.glb",
+        "sourceNode": 2,
+        "sourceConcept": "UBERON:0009853",
+        "sourceLabel": "body of uterus",
+        "ontologyLabel": "body of uterus"
+      },
+      {
+        "sourceFile": "VH_F_Uterus.glb",
+        "sourceNode": 3,
+        "sourceConcept": "FMA:17561",
+        "sourceLabel": "Fundus of uterus",
+        "ontologyLabel": "Fundus of uterus"
+      },
+      {
+        "sourceFile": "VH_F_Uterus.glb",
+        "sourceNode": 4,
+        "sourceConcept": "-",
+        "sourceLabel": "-",
+        "ontologyLabel": null
+      },
+      {
+        "sourceFile": "VH_F_Uterus.glb",
+        "sourceNode": 5,
+        "sourceConcept": "FMA:17752",
+        "sourceLabel": "Lower uterine segment",
+        "ontologyLabel": "Lower uterine segment"
+      },
+      {
+        "sourceFile": "VH_F_Uterus.glb",
+        "sourceNode": 6,
+        "sourceConcept": "FMA:224878",
+        "sourceLabel": "Posterior wall of uterus",
+        "ontologyLabel": "Posterior wall of uterus"
+      },
+      {
+        "sourceFile": "VH_F_Uterus.glb",
+        "sourceNode": 7,
+        "sourceConcept": "FMA:224876",
+        "sourceLabel": "Anterior wall of uterus",
+        "ontologyLabel": "Anterior wall of uterus"
+      },
+      {
+        "sourceFile": "VH_F_Uterus.glb",
+        "sourceNode": 8,
+        "sourceConcept": "UBERON:0000002",
+        "sourceLabel": "uterine cervix",
+        "ontologyLabel": "uterine cervix"
+      },
+      {
+        "sourceFile": "VH_F_Uterus.glb",
+        "sourceNode": 9,
+        "sourceConcept": "UBERON:0013759",
+        "sourceLabel": "internal cervical os",
+        "ontologyLabel": "internal cervical os"
+      },
+      {
+        "sourceFile": "VH_F_Uterus.glb",
+        "sourceNode": 10,
+        "sourceConcept": "UBERON:0013760",
+        "sourceLabel": "external cervical os",
+        "ontologyLabel": "external cervical os"
+      },
+      {
+        "sourceFile": "VH_F_Fallopian_Tube_L.glb",
+        "sourceNode": 1,
+        "sourceConcept": "FMA:18492",
+        "sourceLabel": "Ampulla of left uterine tube",
+        "ontologyLabel": "Ampulla of left uterine tube"
+      },
+      {
+        "sourceFile": "VH_F_Fallopian_Tube_L.glb",
+        "sourceNode": 2,
+        "sourceConcept": "FMA:18494",
+        "sourceLabel": "Isthmus of left uterine tube",
+        "ontologyLabel": "Isthmus of left uterine tube"
+      },
+      {
+        "sourceFile": "VH_F_Fallopian_Tube_L.glb",
+        "sourceNode": 3,
+        "sourceConcept": "FMA:18498",
+        "sourceLabel": "Fimbria of left uterine tube",
+        "ontologyLabel": "Fimbria of left uterine tube"
+      },
+      {
+        "sourceFile": "VH_F_Fallopian_Tube_L.glb",
+        "sourceNode": 4,
+        "sourceConcept": "FMA:18490",
+        "sourceLabel": "Infundibulum of left uterine tube",
+        "ontologyLabel": "Infundibulum of left uterine tube"
+      },
+      {
+        "sourceFile": "VH_F_Fallopian_Tube_R.glb",
+        "sourceNode": 1,
+        "sourceConcept": "FMA:18491",
+        "sourceLabel": "Ampulla of right uterine tube",
+        "ontologyLabel": "Ampulla of right uterine tube"
+      },
+      {
+        "sourceFile": "VH_F_Fallopian_Tube_R.glb",
+        "sourceNode": 2,
+        "sourceConcept": "FMA:18493",
+        "sourceLabel": "Isthmus of right uterine tube",
+        "ontologyLabel": "Isthmus of right uterine tube"
+      },
+      {
+        "sourceFile": "VH_F_Fallopian_Tube_R.glb",
+        "sourceNode": 3,
+        "sourceConcept": "FMA:18497",
+        "sourceLabel": "Fimbria of right uterine tube",
+        "ontologyLabel": "Fimbria of right uterine tube"
+      },
+      {
+        "sourceFile": "VH_F_Fallopian_Tube_R.glb",
+        "sourceNode": 4,
+        "sourceConcept": "FMA:18489",
+        "sourceLabel": "Infundibulum of right uterine tube",
+        "ontologyLabel": "Infundibulum of right uterine tube"
+      }
+    ]
+  },
+  "topology": {
+    "sourceIndexBoundaryEdges": 3569,
+    "coordinateWeldedBoundaryEdges": 1663,
+    "nonManifoldEdgesBoth": 0,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0,
+    "exactCrossObjectOrientedPositionNormalTriangleOverlaps": 0,
+    "note": "Walls include exact-coordinate seams: anterior954/posterior952 source-index boundaries become0 each after analysis-only coordinate welding. Source geometry is not welded or repaired. Zero welded boundaries do not independently establish tissue volumes, valid solids, patency, function or anatomy."
+  },
+  "coverageGaps": [
+    "Bounded old source set:10uterus objects and4left/4right tube objects. No complete reproductive-system coverage, ovary/vagina/ligament/vessel source assembly, tube intramural segmentation, endometrium/myometrium/perimetrium tissue layers, microscopic cells or cycle/pregnancy state supplied by these selected files.",
+    "No joined lumens, cervical/tubal patency, transport, fertility, measured tissue thickness/volume, mechanical model or clinical interpretation.",
+    "The generic abdominal-ostium object has no left/right label; no named identity is invented for the cornua object. Placement and intended interpretation of every source-labelled surface, including ostium and lower uterine segment, await independent anatomical review."
+  ],
+  "currentAvailability": {
+    "ccfReleasesMainUnchanged": true,
+    "officialCDNByteIdentical": true,
+    "currentPortalScope": "The current HRA portal separately lists newer release coverage (uterus20, tubes5each). These are not imported, equated with, or substituted for the pinned10/4/4 source geometry.",
+    "portalURL": "https://humanatlas.io/3d-reference-library"
+  },
+  "sourceValidation": "No scientific approval claimed. Exact source bytes, primitive payloads, labels, hierarchy, raw OLS replies and metadata receipts retained."
+}

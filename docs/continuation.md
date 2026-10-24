@@ -8,7 +8,7 @@ audience, or claim medical approval. Explain material choices and uncertainty.
 ## Resume from durable source
 
 This repository is the authoritative checkpoint. The Site is
-`appgprj_6ad6f22ed1848191a7fa4d669f5bd1d1`, currently at research edition 0.29.0.
+`appgprj_6ad6f22ed1848191a7fa4d669f5bd1d1`, currently at research edition 0.30.0.
 Use Sites `get_site` and a fresh write credential, then the supported Sites
 source helper before editing. Never rely on scratch paths from a prior run.
 Read README, CHANGELOG, the phase documents, `dist/data/phase-status.json` and
@@ -26,6 +26,24 @@ Before editing, confirm the current source head and clean working tree. If
 another session owns uncommitted changes, do not overwrite them: leave that run
 undisturbed and report deferred work. Never force-push to resolve concurrent
 changes. Re-read newer checkpoints and reconcile through the supported helper.
+
+## Uterus and uterine-tube checkpoint · 0.30.0
+
+Checkpoint 24 October 2026; primary source packet retrieved 23 October. Eighteen HRA objects retain their original geometry: ten in the uterus file and four in each left/right tube file. Seventeen have nonobsolete source ontology identities, including source-labelled ampulla, isthmus, fimbria and infundibulum on each side. One uterus-file object has no label or ontology/representation ID. Its original node name remains traceable, but it is displayed as unidentified and excluded from the default assembly. The default shows16 labelled objects, keeping the anterior and posterior source walls as alternatives. Selecting either wall switches the displayed variant; both original geometries remain intact. A separate preset or explicit selection allows inspection without assigning an invented anatomical identity.
+
+The uterus catalogue title/file/extras identify a female reference, while its description says Visible Human Male. This conflict remains prominent and unresolved. Tube metadata identifies Visible Human Female. No donor-sex, pregnancy, menstrual-state or population comparison is claimed. The generic abdominal-ostium object retains its original source identity without a side, a functional opening or a lumen-patency claim; its anatomical role and placement require independent interpretation.
+
+All 38,458 Float32 positions/normals and 73,235 ordered triangle values are preserved in original coordinates. No source node transforms exist and all mesh source_spatial_entity fields name #VHFemaleOrgans. The assembly applies no registration, anatomical joining, rescaling, mirroring, repair, welding or decimation. Source materials/colours are replaced for teaching; display root recentering does not alter stored geometry. All 41 previous runtime GLBs remain unchanged. Source-index boundaries total3,569; exact-position welding for analysis leaves1,663, with0 nonmanifold edges, degenerates, duplicate-oriented-PN triangles or exact cross-object PN overlaps. Some wall boundaries are coordinate seams. A position-only audit, ignoring normal/winding differences, finds234 shared triangles between anterior/posterior source walls and one duplicate inside the anterior object. Exclusive wall views prevent both walls displaying together; no source triangles are removed or repaired. Remaining open surfaces do not establish closed volumes, connected lumens or functional transport.
+
+HRA v2.0 metadata links v1.2-container GLBs, modelv1.1 dated6May2022, explicitly CC BY4.0. Pinned Git/CDN byte identity, raw metadata, source hierarchy/catalogues,17 raw ontology replies, provenance and portable audit are retained. Full originals live in docs/source-archive/hra-uterus in the versioned project; the app links the correct pinned original by sourceFile. This bounded historical packet is not a claim to import the latest portal models.
+
+Twelve separate original concepts distinguish endometrium, surface epithelium, gland, stroma, functional/basal regions, myometrium, an endocervical mucus example, tubal folds, ciliated and secretory cells, and tube smooth muscle. Functional/basal regions use qualitative shading without a universal sharp boundary. The wall, cervical example and tube-lining profile remain separate. No complete serosal coat, fixed cell proportions, cycle calendar, hormone model, pregnancy simulation, measured transport, patent connected organ lumens or registered microscopy is supplied. On desktop, the explanation panel now remains visible while lower diagram targets are explored; actual device acceptance remains open.
+
+Adds five guided steps and four questions:21 tours /104 steps /80 draft questions /1,440 correction contexts across33 modules. G40/A38 open; all40 review gates open with reviewers null. acceptedPhases empty, medicalApproval false and phase5 remains partial.
+
+Independent source-byte/identity/topology and actual Three.js CPU checks pass:3,093 route cases,18 unavailable-reference guards,576 mesh-visibility cases,36 triangle-picking cases and82 frame cases. Supported Chrome checks unresolved identity/default exclusion, three source download links, ampulla search/hide/restore, cervical reveal, exclusive wall switches and saved/reloaded wall choice without a selected object, all12 SVG targets, list/SVG keyboard, explanation depth, saved/reloaded state, clipboard URL, actual selected correction context, lesson and atlas navigation. Upper/lower diagram and six offline projections visually inspected. WebGL2 cannot initialize here; actual browser3D/device, accessibility, learner and reproductive anatomy/histology/illustration acceptance remain open.
+
+Next runnable milestone: bounded ovary source audit, establishing geometry, reference/specimen provenance, laterality, source identities, frames and missing structures before separate follicular/cell concepts. No invented follicle counts, cycle staging, ovarian reserve, pregnancy model, registration or clinical interpretation.
 
 ## Spinal-cord checkpoint · 0.29.0
 
@@ -57,7 +75,7 @@ Twelve original concepts distinguish cortical/deep gray matter, white matter, ne
 
 Adds five guided steps and four questions. Totals:19 tours /94 steps /72 draft questions /1331 correction contexts in31 modules. G38/A36 open; all38 review gates open, reviewers null, acceptedPhases empty, medicalApproval false. Phase5 remains partial.
 
-Source comparison and actual Three.js CPU checks pass:606 route cases,40 reference switches,160 mesh visibility,80 triangle-picking and56 frame cases. Supported Chrome verifies two same-side source switches, reveal/search/hide/restore, all12 SVG targets, keyboard, saved/reloaded state, clipboard canonical link, selected correction context and lesson entry. Upper/middle/lower SVG and four offline projections visually inspected. WebGL cannot initialize here; actual browser3D/device, accessibility, learner and independent neuroanatomy/histology/illustration acceptance remain open.
+Source comparison and actual Three.js CPU checks pass:606 route cases,40 reference switches,160 mesh visibility,80 triangle-picking and56 frame cases. Supported Chrome verifies two same-side source switches, reveal/search/hide/restore, all12 SVG targets, keyboard, saved/reloaded state, clipboard canonical link, selected correction context and lesson entry. Upper/middle/lower SVG and six offline projections visually inspected. WebGL cannot initialize here; actual browser3D/device, accessibility, learner and independent neuroanatomy/histology/illustration acceptance remain open.
 
 Next runnable milestone: bounded spinal-cord source audit, with actual reference coverage, segment/structure identities and source frames established before separate neural tissue/route concepts. No invented reflex completeness, registration or clinical localisation.
 
@@ -706,6 +724,6 @@ person, unavailable assets/capabilities or a decision, record that clearly and
 pause continuation rather than repeatedly claiming progress. The owner's
 overnight continuation schedule is bounded; do not extend it without a request.
 
-## Latest checkpoint · 0.29.0
+## Latest checkpoint · 0.30.0
 
-Spinal-cord milestone complete as a draft; see phase-5-spinal.md. Next runnable task is the bounded reproductive/pelvic source audit above. All acceptance gates remain open.
+Uterus/uterine-tube milestone complete as a draft; see phase-5-uterus.md. Next runnable task is the bounded ovary source audit above. All acceptance gates remain open.

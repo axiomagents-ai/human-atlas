@@ -1,0 +1,33 @@
+{
+  "release": "0.30.0",
+  "date": "2026-10-24",
+  "status": "passed_scoped_dom_svg_fallback",
+  "browser": "Supported cloud Chrome / managed Sites preview",
+  "sourceSelections": 18,
+  "defaultLabelledSelections": 16,
+  "unresolvedSource": "Separate preset and selected ut-female-u-4 show absent source label/ontology IDs, original node name and unresolved donor wording without upgrading identity.",
+  "sourceDownloadLinks": "Actual source panels for uterus, left tube and right tube each link the matching pinned original GLB by sourceFile.",
+  "sourceControls": "Ampulla search returns left/right entries; hide/restore verified. Cervical preset enables only3 cervical source objects. Hidden/alternate qualifiers retained; actual mesh checks separate.",
+  "pointerConceptTargets": 12,
+  "keyboard": "List End focuses tubal muscle, ArrowUp/Enter selects secretory cell; SVG Enter selects myometrium.",
+  "savedReloadedState": true,
+  "clipboard": "Success toast and canonical URL read from browser clipboard, retaining reference, stage, part, groups and explanation depth.",
+  "correctionContext": "Actual selected myometrium link opens uterus/ut-s-myometrium; no report submitted.",
+  "lesson": "Five-step uterus/tube route opens correctly; aggregate21 routes/104steps/80draft questions checked separately.",
+  "atlasNavigation": "Expanded26-entry regional-study menu and followed actual uterus entry to its heading.",
+  "desktopExplanationPanel": "Sticky explanation stays visible beside lower tubal target; inspected after replacing clipped scroll container with overflow:clip in this module only.",
+  "visualInspection": [
+    "Uterine-wall patch and concept cards",
+    "Separate tube-fold/cell symbols and lower targets",
+    "Six offline source projections, including each wall separately"
+  ],
+  "screenshot": "docs/qa/uterus-concept-browser.jpg",
+  "additionalScreenshot": "docs/qa/uterus-overview-browser.jpg",
+  "webglTested": false,
+  "medicalApproval": false,
+  "browserTested": false,
+  "limitations": [
+    "WebGL2 could not initialize. Source list/explanations remain available, focus/isolation disabled. Actual browser3D, named-device performance, accessibility, learner and independent scientific acceptance remain open."
+  ],
+  "exclusiveWallViews": "Anterior and posterior controls select the matching source wall, mark the other as an alternate and preserve wall choice after Escape clears selection, local save and reload. Clipboard includes wall=posterior. Actual mesh non-overlap display assertions are CPU checks."
+}

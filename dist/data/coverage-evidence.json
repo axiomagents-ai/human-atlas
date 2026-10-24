@@ -186,8 +186,8 @@
       "result": "Primary provider identifies separately versioned reference objects. The current portal release is not imported or equated with the pinned v1.3 scene."
     }
   ],
-  "inputSnapshotRelease": "0.29.0",
-  "inputSnapshotsAsOf": "2026-10-23",
+  "inputSnapshotRelease": "0.30.0",
+  "inputSnapshotsAsOf": "2026-10-24",
   "inputSnapshots": [
     {
       "file": "data/structures.json",
@@ -203,11 +203,11 @@
     },
     {
       "file": "data/assets.json",
-      "sha256": "492391437b8e57fb7c2796ef3f47271b7ebf52060d15f69c906be078b1304961"
+      "sha256": "002a26602c98081255b86698cd40d0af1293c38f6bd5d6171c326a679ef8ab90"
     },
     {
       "file": "data/provenance.json",
-      "sha256": "7fbbc05628d93eb3a7f2925447896e12425a0ac0993afa69ca3bc0b0a1c40a4c"
+      "sha256": "70c51352360c96499f19c0b1e84966f5f89b6e7381ac37b2c9d216b04cab7424"
     },
     {
       "file": "sources/3d-vh-f-united.md",
@@ -215,7 +215,7 @@
     },
     {
       "file": "data/sources.json",
-      "sha256": "b11d025b17f431eeb79e3c8c39bf16dd6434845c62ba99c6a5b24c4e93055448"
+      "sha256": "04a336261eae48d1c1b060b07f398bb139f732e00efc58bf3abc3079d13e3eba"
     }
   ],
   "limitations": [

@@ -1751,5 +1751,72 @@
     "use": "Excitatory/inhibitory spinal relationships and descending influence; no full motor circuit or clinical assessment.",
     "license": "Reference link only; original Human Atlas paraphrase and schematic. No source image or substantial passage reused.",
     "accessed": "2026-10-23"
+  },
+  {
+    "id": "hra-uterus",
+    "title": "HRA · uterus catalogue source",
+    "url": "https://doi.org/10.48539/HBM228.JBNJ.299",
+    "section": "Model v1.1 ·6May2022 · v2.0 metadata links v1.2-container geometry",
+    "use": "CC BY4.0 source surfaces; labels and original frames retained. Female catalogue identity conflicts with male donor wording in description; unresolved.",
+    "license": "CC BY 4.0",
+    "accessed": "2026-10-23"
+  },
+  {
+    "id": "hra-uterine-tube-left",
+    "title": "HRA · uterine tube left",
+    "url": "https://doi.org/10.48539/HBM887.HZKB.637",
+    "section": "Model v1.1 ·6May2022 · v2.0 metadata links v1.2-container geometry",
+    "use": "CC BY4.0 source surfaces; labels and original frames retained. Tube metadata identifies the Visible Human Female reference.",
+    "license": "CC BY 4.0",
+    "accessed": "2026-10-23"
+  },
+  {
+    "id": "hra-uterine-tube-right",
+    "title": "HRA · uterine tube right",
+    "url": "https://doi.org/10.48539/HBM875.FCDP.878",
+    "section": "Model v1.1 ·6May2022 · v2.0 metadata links v1.2-container geometry",
+    "use": "CC BY4.0 source surfaces; labels and original frames retained. Tube metadata identifies the Visible Human Female reference.",
+    "license": "CC BY 4.0",
+    "accessed": "2026-10-23"
+  },
+  {
+    "id": "siu-uterine-wall",
+    "title": "Southern Illinois University · uterus",
+    "url": "https://histology.siu.edu/erg/uterus.htm",
+    "section": "Endometrium, vascular stroma, functionalis/basalis and myometrium",
+    "use": "Factual check for lining versus muscle, gland-supporting stroma and the functional distinction between superficial and basal endometrium. No text or images reproduced.",
+    "accessed": "2026-10-23"
+  },
+  {
+    "id": "leeds-uterine-glands",
+    "title": "University of Leeds · uterus",
+    "url": "https://histology.leeds.ac.uk/home/female/uterus/",
+    "section": "Proliferative and secretory phase · endometrial gland relationships",
+    "use": "Tubular endometrial glands opening at the lining surface; no phase, calendar date or measured thickness assigned to the drawing. No text or images reproduced.",
+    "accessed": "2026-10-23"
+  },
+  {
+    "id": "yale-uterine-wall",
+    "title": "Histology@Yale · female reproductive system lab",
+    "url": "https://medcell.org/histology/female_reproductive_system_lab.php",
+    "section": "The Uterus · columnar epithelium, endometrium and myometrium",
+    "use": "Factual cross-check of epithelial lining and smooth-muscle wall. No pregnancy simulation or source-specimen state inferred. No text or images reproduced.",
+    "accessed": "2026-10-23"
+  },
+  {
+    "id": "yale-uterine-tube-cervix",
+    "title": "Histology@Yale · female genital tract",
+    "url": "https://medcell.org/histology/female_genital_tract_uterine_cycle.php",
+    "section": "Oviduct epithelium and cervix",
+    "use": "Distinct ciliated/secretory tubal cells and mucus-producing endocervical lining, separate from ectocervical squamous tissue. No fixed cell ratio or transport simulation. No text or images reproduced.",
+    "accessed": "2026-10-23"
+  },
+  {
+    "id": "leeds-uterine-tube",
+    "title": "University of Leeds · oviduct",
+    "url": "https://histology.leeds.ac.uk/home/female/oviduct/",
+    "section": "Mucosal folds, epithelium and smooth-muscle wall",
+    "use": "Factual check of folded lining and separate muscular wall. No measured fold geometry, patent lumen or motility model. No text or images reproduced.",
+    "accessed": "2026-10-23"
   }
 ]

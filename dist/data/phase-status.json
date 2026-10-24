@@ -1,6 +1,6 @@
 {
-  "release": "0.29.0",
-  "asOf": "2026-10-23",
+  "release": "0.30.0",
+  "asOf": "2026-10-24",
   "acceptedPhases": [],
   "medicalApproval": false,
   "policy": "A prototype is not an accepted phase. Work in phase order on runnable tasks; record external blockers instead of inventing sign-off. Later draft engineering can proceed after documenting an earlier external blocker, but cannot imply that earlier phase is complete.",
@@ -95,6 +95,7 @@
       "title": "Organ systems and expanded eye",
       "status": "partial_prototype",
       "remaining": [
+        "Reproductive/pelvic coverage is partial: uterus donor wording conflicts with female catalogue identity; one object lacks ontology identity. Generic abdominal-ostium/source roles, open surfaces and apparent source connections require independent interpretation. Ovaries, vagina, complete pelvis, registered tissue/cells and patent connected lumens absent. No cycle/pregnancy/transport model. Independent reproductive anatomy/histology/illustration and actualWebGL/device acceptance remain open. Anterior/posterior walls share234 exact position triangles and display as exclusive alternatives; one anterior position-only duplicate remains preserved.",
         "Spinal cord is partial: femaleS5/coccygeal segments and separate gray/white tissue, roots, ganglia, spinal nerves and meninges absent. Source surfaces have5672/1624 female/male boundary edges. Cord segment labels are not vertebral levels; no registered microscopy, complete reflex or tract model. Independent neuroanatomy/histology/illustration and actualWebGL/device acceptance open.",
         "Brain study is partial:20/283 source meshes per reference, incomplete gross coverage, no neuron/cell segmentation, microscopic registration, complete neural circuits or clinical localisation. Generic source labels/atlas halves and60 nonmanifold source-index edges per reference require independent interpretation. Mirrored/resized Allen derivatives do not establish donor-sex comparisons or registration to other organs.",
         "Pituitary source coverage remains partial: one male gland with open boundaries, no female or separately identified anterior/posterior subdivisions, stalk, hypothalamic connections, vessels or cells. No functional closure, registered microscopic tissue or measured hormone model. Independent neuroendocrine/histology/illustration and actual WebGL/device acceptance remain open.",
@@ -136,7 +137,8 @@
         "Bounded BodyParts3D male adrenal study: two unique left/right gland surfaces retain 3149 source positions/normals and 6290 ordered triangles. Female source unavailable; generic aggregate not duplicated. Twelve separate cortical/medullary/endocrine concepts without microscopic registration or hormone dynamics.",
         "Bounded male BodyParts3D pituitary study: FJ1796/FMA13889 preserves all 609 positions/normals and 1164 ordered triangles. Female and segmented tissue geometry unavailable; 46 source-index boundary edges retained. Twelve original anterior/posterior, hypothalamic-route and selected cell/output concepts remain separate from the source gland.",
         "Bounded HRA/Allen brain study:20 atlas objects per body reference, all119164 positions/normals and238312 ordered triangles retained. Both derive from a mirrored/resized half-brain atlas, not independent male/female donor brains. Same-side identity switching, cortical/other-region reveal views and12 separate neural tissue/signalling concepts.",
-        "All29 female and30 male HRA modelv1.0 cord-segment surfaces;156286 exact positions/normals and305270 ordered triangles, separate source frames and explicit missingS5. Regional presets, source-identity reference switching and12 separate tissue/neural-route concepts."
+        "All29 female and30 male HRA modelv1.0 cord-segment surfaces;156286 exact positions/normals and305270 ordered triangles, separate source frames and explicit missingS5. Regional presets, source-identity reference switching and12 separate tissue/neural-route concepts.",
+        "Eighteen exact HRA uterus/uterine-tube source surfaces in an unchanged source-coordinate assembly,38458 positions/normals and73235 ordered triangles. Seventeen source identities and one separately inspectable unidentified object, prominent donor wording conflict, cervical/tube reveal views and12 separate uterine-wall/endocervical/tubal tissue concepts. Default16 labelled objects and exclusive anterior/posterior source-wall alternatives guard234 shared-position triangles without altering source geometry."
       ]
     },
     {
@@ -178,8 +180,8 @@
       ],
       "acceptance": "Progressive lessons and meaningful assessments; optional tutor only with approved retrieval/citations and an authorized service.",
       "implemented": [
-        "Twenty guided study routes with99 explicit steps, valid source-specific study links and browser-local marks.",
-        "Seventy-six source-linked draft self-check questions with deterministic answer evaluation, explanations, related-study links and content-version progress handling. Core learning uses no AI backend."
+        "Twenty-one guided study routes with104 explicit steps, valid source-specific study links and browser-local marks.",
+        "Eighty source-linked draft self-check questions with deterministic answer evaluation, explanations, related-study links and content-version progress handling. Core learning uses no AI backend."
       ]
     },
     {
@@ -193,7 +195,7 @@
       ],
       "acceptance": "All relevant review gates pass with evidence, accessibility/performance acceptance, corrections process and verified rollback.",
       "implemented": [
-        "Review/remaining-work page and local correction form with1406 whitelisted contexts across32 modules. Download/copy exports are explicitly not submitted or assigned.",
+        "Review/remaining-work page and local correction form with1440 whitelisted contexts across33 modules. Download/copy exports are explicitly not submitted or assigned.",
         "Dated release file inventory and local byte-integrity/per-object-size checks. Supported-helper package bytes and extraction are verified before native private deployment."
       ]
     },
@@ -212,17 +214,17 @@
   ],
   "lastImplementationMilestone": {
     "phase": 5,
-    "title": "Spinal cord source segments and separate tissue/neural-route concepts",
+    "title": "Uterus/uterine-tube source surfaces and separate tissue concepts",
     "status": "partial_requirement_implemented_integrity_checked",
-    "release": "0.29.0",
-    "evidence": "data/spinal-evidence.json",
+    "release": "0.30.0",
+    "evidence": "data/uterus-evidence.json",
     "additionalEvidence": [
-      "data/spinal-source-check.json",
-      "data/spinal-check.json",
-      "data/spinal-browser-check.json",
+      "data/uterus-source-check.json",
+      "data/uterus-check.json",
+      "data/uterus-browser-check.json",
       "data/learning-review-check.json"
     ],
-    "sourceGeometryImported": 59,
+    "sourceGeometryImported": 18,
     "browserTested": false,
     "browserTextSchematicSmokeTested": true,
     "webglTested": false,
@@ -230,7 +232,7 @@
   },
   "nextRunnable": {
     "phase": 5,
-    "requirement": "Audit a bounded reproductive/pelvic source module, beginning with uterus/uterine-tube coverage: actual source geometry, reference/specimen provenance, identities, frames and missing structures before separate tissue concepts. No invented paired organs, tube patency, cycles, pregnancy simulation, source registration or clinical interpretation.",
+    "requirement": "Audit a bounded ovary source module: actual geometry, reference/specimen provenance, laterality, source identities, frames and missing structures before separate follicular/cell concepts. Do not invent follicle counts, cycle staging, ovarian reserve, pregnancy simulations, source registration or clinical interpretation.",
     "earlierOpenGates": [
       "Complete female whole-body coverage and lumbar numbering",
       "Complete bone/joint inventory, source-role interpretation and regional acceptance",

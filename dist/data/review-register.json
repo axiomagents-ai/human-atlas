@@ -1,5 +1,5 @@
 {
-  "release": "0.29.0",
+  "release": "0.30.0",
   "state": "private-research-prototype",
   "medical_approval": false,
   "reviewer_appointments": [],
@@ -320,6 +320,14 @@
       "reviewer": null,
       "state": "open",
       "evidence_needed": "Review all59 supplied segment identities, female missingS5/coccygeal gaps, different reference resolution, source frame preservation, open segment topology, modelv1.0/v1.2-container provenance and distinction between cord segments and vertebral levels. Review separate gray/white tissue, horn/root distinction, ganglion soma, mixed nerve and local/long route concepts without compulsory sensory synapse, complete reflex or clinical localisation. ActualWebGL/device/accessibility/learner and scientific acceptance open."
+    },
+    {
+      "id": "G40",
+      "name": "Uterus/tube source identities, provenance and tissue concepts",
+      "owner_role": "Reproductive anatomist / histologist and medical illustrator",
+      "reviewer": null,
+      "state": "open",
+      "evidence_needed": "Resolve uterus catalogue female identity versus male donor wording; unidentified cornua-node identity remains absent. Review all18 source surfaces, generic abdominal-ostium placement/role, original source-coordinate assembly, source boundary seams versus open edges, source version/licence provenance and absence of verified anatomical joins/patent lumens. Review12 separate uterine-wall, endocervical and tube-lining concepts, variable basal/functional distinction and absence of cycle/pregnancy/transport simulations. ActualWebGL/device/accessibility/learner and scientific acceptance remain open. Review234 exact shared-position triangles across anterior/posterior wall objects and one anterior position-only duplicate; exclusive wall presentation is an engineering guard, not source acceptance."
     }
   ],
   "asset_gaps": [
@@ -576,6 +584,13 @@
       "severity": "major",
       "description": "Female S5, both coccygeal cord and separately segmented gray/white matter, roots, ganglia, spinal nerves and meninges unavailable. Open segment surfaces are not closed tissue volumes. Cord-to-vertebral alignment, source-registered microscopic tissues and complete reflex/tract geometry are not supplied.",
       "owner_role": "Neuroanatomist and medical3D artist",
+      "state": "open"
+    },
+    {
+      "id": "A38",
+      "severity": "major",
+      "description": "Uterus donor wording conflict and one missing source ontology identity unresolved. No ovaries, vagina, complete pelvic context, separately segmented endometrial tissue/glands/cells, registered histology, complete serosal coat, verified source joins or patent connected lumens. Shared-position wall triangles and duplicate anterior source surface require independent interpretation; alternate views do not resolve scientific validity.",
+      "owner_role": "Reproductive anatomist and medical3D artist",
       "state": "open"
     }
   ],
@@ -1150,6 +1165,32 @@
       "browser_text_schematic_smoke_tested": true,
       "webgl_tested": false,
       "full_system_requirement_complete": false
+    },
+    {
+      "release": "0.30.0",
+      "phase": 5,
+      "status": "partial_requirement_implemented_integrity_checked",
+      "record": "data/uterus-evidence.json",
+      "source_comparison": "data/uterus-source-check.json",
+      "checks": "data/uterus-check.json",
+      "entries": 18,
+      "female_catalogue_entries": 18,
+      "resolved_source_labels": 17,
+      "unidentified_source_objects": 1,
+      "donor_wording_conflict": true,
+      "schematic_targets": 12,
+      "prior_3d_assets_preserved": 41,
+      "vertices_compared": 38458,
+      "normals_compared": 38458,
+      "triangles_compared": 73235,
+      "medical_approval": false,
+      "browser_tested": false,
+      "browser_text_schematic_smoke_tested": true,
+      "webgl_tested": false,
+      "full_system_requirement_complete": false,
+      "exclusive_wall_variants": 2,
+      "shared_position_triangles": 234,
+      "default_visible_source_objects": 16
     }
   ]
 }

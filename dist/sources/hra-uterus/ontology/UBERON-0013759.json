@@ -1,0 +1,117 @@
+{
+  "_embedded" : {
+    "terms" : [ {
+      "iri" : "http://purl.obolibrary.org/obo/UBERON_0013759",
+      "lang" : "en",
+      "description" : [ "Opening of uterine cervix into the body of the uterus." ],
+      "synonyms" : [ "internal orifice", "internal os" ],
+      "annotation" : {
+        "database_cross_reference" : [ "FMA:17747", "SCTID:279886007", "Wikipedia:Internal_orifice_of_the_uterus" ],
+        "depiction" : [ "https://cdn.humanatlas.io/digital-objects/ref-organ/uterus-female/v1.2/assets/3d-vh-f-uterus.glb" ],
+        "external_definition" : [ "The internal orifice of the uterus (or internal orifice of the cervix uteri or internal os) is an interior narrowing of the uterine cavity. It corresponds to a slight constriction known as the isthmus that can be observed on the surface of the uterus about midway between the apex and base[Wikipedia:Internal_orifice_of_the_uterus]." ],
+        "id" : [ "UBERON:0013759" ]
+      },
+      "label" : "internal cervical os",
+      "ontology_name" : "uberon",
+      "ontology_prefix" : "UBERON",
+      "ontology_iri" : "http://purl.obolibrary.org/obo/uberon.owl",
+      "is_obsolete" : false,
+      "term_replaced_by" : null,
+      "is_defining_ontology" : true,
+      "has_children" : false,
+      "is_root" : false,
+      "short_form" : "UBERON_0013759",
+      "obo_id" : "UBERON:0013759",
+      "in_subset" : [ "human_reference_atlas", "human_subset", "mouse_subset" ],
+      "obo_definition_citation" : [ {
+        "definition" : "Opening of uterine cervix into the body of the uterus.",
+        "oboXrefs" : [ {
+          "database" : null,
+          "id" : "http://orcid.org/0000-0002-6601-2165",
+          "description" : null,
+          "url" : "http://orcid.org/0000-0002-6601-2165"
+        } ]
+      } ],
+      "obo_xref" : [ {
+        "database" : "FMA",
+        "id" : "17747",
+        "description" : null,
+        "url" : "http://purl.org/sig/ont/fma/17747"
+      }, {
+        "database" : "SCTID",
+        "id" : "279886007",
+        "description" : null,
+        "url" : "http://purl.bioontology.org/ontology/SNOMEDCT/279886007"
+      }, {
+        "database" : "Wikipedia",
+        "id" : "Internal_orifice_of_the_uterus",
+        "description" : null,
+        "url" : "http://en.wikipedia.org/wiki/Internal_orifice_of_the_uterus"
+      } ],
+      "obo_synonym" : [ {
+        "name" : "internal orifice",
+        "scope" : "hasRelatedSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "Wikipedia",
+          "id" : "Internal_orifice_of_the_uterus",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Internal_orifice_of_the_uterus"
+        } ]
+      }, {
+        "name" : "internal os",
+        "scope" : "hasRelatedSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "17747",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/17747"
+        }, {
+          "database" : "Wikipedia",
+          "id" : "Internal_orifice_of_the_uterus",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Internal_orifice_of_the_uterus"
+        } ]
+      } ],
+      "is_preferred_root" : false,
+      "_links" : {
+        "self" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0013759?lang=en"
+        },
+        "parents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0013759/parents"
+        },
+        "ancestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0013759/ancestors"
+        },
+        "hierarchicalParents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0013759/hierarchicalParents"
+        },
+        "hierarchicalAncestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0013759/hierarchicalAncestors"
+        },
+        "jstree" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0013759/jstree"
+        },
+        "graph" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0013759/graph"
+        },
+        "continuous_with" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0013759/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002150"
+        }
+      }
+    } ]
+  },
+  "_links" : {
+    "self" : {
+      "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0013759"
+    }
+  },
+  "page" : {
+    "size" : 1,
+    "totalElements" : 1,
+    "totalPages" : 1,
+    "number" : 0
+  }
+}

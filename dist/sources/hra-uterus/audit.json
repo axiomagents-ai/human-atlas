@@ -1,0 +1,96 @@
+{
+  "date": "2026-10-23",
+  "references": {
+    "VH_F_Uterus.glb": {
+      "reference": "female",
+      "sourceFile": "VH_F_Uterus.glb",
+      "bytes": 909772,
+      "sha256": "a484956788ecc2ab05ca7720d9b33d265677e238f144cc28481aad2f7a0c9a95",
+      "nodes": 11,
+      "meshes": 10,
+      "selected": 10,
+      "positions": 20151,
+      "normals": 20151,
+      "triangles": 37184,
+      "boundaryEdges": 3006,
+      "nonManifoldEdges": 0,
+      "coordinateWeldedBoundaryEdges": 1100,
+      "coordinateWeldedNonManifoldEdges": 0,
+      "bounds": [
+        [
+          -0.03974504396319389,
+          0.0062188454903662205,
+          -0.08619216829538345
+        ],
+        [
+          0.012742566876113415,
+          0.05321197211742401,
+          -0.027496622875332832
+        ]
+      ]
+    },
+    "VH_F_Fallopian_Tube_L.glb": {
+      "reference": "female",
+      "sourceFile": "VH_F_Fallopian_Tube_L.glb",
+      "bytes": 336676,
+      "sha256": "5025453048a83c26393b866bc69859a255b4c38816f34ed3a196bfe7d4f33dd1",
+      "nodes": 5,
+      "meshes": 4,
+      "selected": 4,
+      "positions": 9282,
+      "normals": 9282,
+      "triangles": 18281,
+      "boundaryEdges": 283,
+      "nonManifoldEdges": 0,
+      "coordinateWeldedBoundaryEdges": 283,
+      "coordinateWeldedNonManifoldEdges": 0,
+      "bounds": [
+        [
+          0.012065276503562927,
+          0.04088735580444336,
+          -0.0520339198410511
+        ],
+        [
+          0.05068828538060188,
+          0.08535903692245483,
+          -0.033484190702438354
+        ]
+      ]
+    },
+    "VH_F_Fallopian_Tube_R.glb": {
+      "reference": "female",
+      "sourceFile": "VH_F_Fallopian_Tube_R.glb",
+      "bytes": 327448,
+      "sha256": "17aef41a430e068705dc21ac8ccf746a74f14f47ffc1a31908198b0b026849df",
+      "nodes": 5,
+      "meshes": 4,
+      "selected": 4,
+      "positions": 9025,
+      "normals": 9025,
+      "triangles": 17770,
+      "boundaryEdges": 280,
+      "nonManifoldEdges": 0,
+      "coordinateWeldedBoundaryEdges": 280,
+      "coordinateWeldedNonManifoldEdges": 0,
+      "bounds": [
+        [
+          -0.07373370975255966,
+          0.039892785251140594,
+          -0.05797962099313736
+        ],
+        [
+          -0.03932168707251549,
+          0.08449626713991165,
+          -0.03710786625742912
+        ]
+      ]
+    }
+  },
+  "totals": {
+    "objects": 18,
+    "positions": 38458,
+    "normals": 38458,
+    "triangles": 73235
+  },
+  "exactTriangleOverlaps": []
+}

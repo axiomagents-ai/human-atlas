@@ -1,0 +1,148 @@
+{
+  "_embedded" : {
+    "terms" : [ {
+      "iri" : "http://purl.obolibrary.org/obo/UBERON_0013760",
+      "lang" : "en",
+      "description" : [ "Opening of uterine cervix into the vagina." ],
+      "synonyms" : [ "external os of uterus", "external os", "ostium of uterus", "ostium uteri" ],
+      "annotation" : {
+        "database_cross_reference" : [ "FMA:76836", "NCIT:C32491", "SCTID:362255005", "Wikipedia:External_orifice_of_the_uterus", "UMLS:C1512165" ],
+        "depiction" : [ "https://cdn.humanatlas.io/digital-objects/ref-organ/uterus-female/v1.2/assets/3d-vh-f-uterus.glb" ],
+        "external_definition" : [ "The external orifice of the uterus (or ostium of uterus, or external os) is a small, depressed, somewhat circular aperture on the rounded extremity of the vaginal portion of the cervix. Through this aperture, the cervical cavity communicates with that of the vagina. The external orifice is bounded by two lips, an anterior and a posterior. The anterior is shorter and thicker, though it projects lower than the posterior because of the slope of the cervix. Normally, both lips are in contact with the posterior vaginal wall. Prior to pregnancy, the external orifice has a rounded shape when viewed through the vaginal canal (as through a speculum). Following parturition, the orifice takes on an appearance more like a transverse slit or is 'H-shaped'[Wikipedia:External_orifice_of_the_uterus]." ],
+        "id" : [ "UBERON:0013760" ]
+      },
+      "label" : "external cervical os",
+      "ontology_name" : "uberon",
+      "ontology_prefix" : "UBERON",
+      "ontology_iri" : "http://purl.obolibrary.org/obo/uberon.owl",
+      "is_obsolete" : false,
+      "term_replaced_by" : null,
+      "is_defining_ontology" : true,
+      "has_children" : false,
+      "is_root" : false,
+      "short_form" : "UBERON_0013760",
+      "obo_id" : "UBERON:0013760",
+      "in_subset" : [ "human_reference_atlas", "human_subset", "mouse_subset" ],
+      "obo_definition_citation" : [ {
+        "definition" : "Opening of uterine cervix into the vagina.",
+        "oboXrefs" : [ {
+          "database" : null,
+          "id" : "http://orcid.org/0000-0002-6601-2165",
+          "description" : null,
+          "url" : "http://orcid.org/0000-0002-6601-2165"
+        } ]
+      } ],
+      "obo_xref" : [ {
+        "database" : "FMA",
+        "id" : "76836",
+        "description" : null,
+        "url" : "http://purl.org/sig/ont/fma/76836"
+      }, {
+        "database" : "NCIT",
+        "id" : "C32491",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/NCIT_C32491"
+      }, {
+        "database" : "SCTID",
+        "id" : "362255005",
+        "description" : null,
+        "url" : "http://purl.bioontology.org/ontology/SNOMEDCT/362255005"
+      }, {
+        "database" : "Wikipedia",
+        "id" : "External_orifice_of_the_uterus",
+        "description" : null,
+        "url" : "http://en.wikipedia.org/wiki/External_orifice_of_the_uterus"
+      }, {
+        "database" : "UMLS",
+        "id" : "C1512165",
+        "description" : "ncithesaurus:Ectocervical_Os",
+        "url" : "https://uts.nlm.nih.gov/uts/umls/concept/C1512165"
+      } ],
+      "obo_synonym" : [ {
+        "name" : "external os of uterus",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "76836",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/76836"
+        } ]
+      }, {
+        "name" : "ostium uteri",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "TA",
+          "description" : null,
+          "url" : null
+        } ]
+      }, {
+        "name" : "external os",
+        "scope" : "hasRelatedSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "Wikipedia",
+          "id" : "External_orifice_of_the_uterus",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/External_orifice_of_the_uterus"
+        } ]
+      }, {
+        "name" : "ostium of uterus",
+        "scope" : "hasRelatedSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "Wikipedia",
+          "id" : "External_orifice_of_the_uterus",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/External_orifice_of_the_uterus"
+        } ]
+      } ],
+      "is_preferred_root" : false,
+      "_links" : {
+        "self" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0013760?lang=en"
+        },
+        "parents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0013760/parents"
+        },
+        "ancestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0013760/ancestors"
+        },
+        "hierarchicalParents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0013760/hierarchicalParents"
+        },
+        "hierarchicalAncestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0013760/hierarchicalAncestors"
+        },
+        "jstree" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0013760/jstree"
+        },
+        "graph" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0013760/graph"
+        },
+        "part_of" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0013760/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FBFO_0000050"
+        },
+        "continuous_with" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0013760/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002150"
+        },
+        "connects" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0013760/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002176"
+        }
+      }
+    } ]
+  },
+  "_links" : {
+    "self" : {
+      "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0013760"
+    }
+  },
+  "page" : {
+    "size" : 1,
+    "totalElements" : 1,
+    "totalPages" : 1,
+    "number" : 0
+  }
+}
