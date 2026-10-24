@@ -1,0 +1,184 @@
+{
+  "date": "2026-10-24",
+  "deployEvidence": [
+    {
+      "file": "audit.py",
+      "bytes": 11124,
+      "sha256": "a17ffa4fc95b0fbabfedefdcfbe5aaf3bbdd220b5e24887441cbc061a1cc3e89"
+    },
+    {
+      "file": "audit.md",
+      "bytes": 3664,
+      "sha256": "02af9da6301121a8d56f1576203608b4551b5507a35a0cf0f1d2a5acf402f6cb"
+    },
+    {
+      "file": "audit.json",
+      "bytes": 16480,
+      "sha256": "964582fd55362bf9342800f030293e4ed98db688a28b77532436d1fbf083fd97"
+    },
+    {
+      "file": "selected.json",
+      "bytes": 13247,
+      "sha256": "086bd3c6add71b4209d6467f20113bee40751fbcde0d2c15216e1a77b81aee40"
+    },
+    {
+      "file": "source-primitives.json",
+      "bytes": 13247,
+      "sha256": "086bd3c6add71b4209d6467f20113bee40751fbcde0d2c15216e1a77b81aee40"
+    },
+    {
+      "file": "source-hierarchy.json",
+      "bytes": 1204,
+      "sha256": "8ffed5aecb9420729890696fd64484bba0521c210fff08f0108d8e2f18c8a5e6"
+    },
+    {
+      "file": "availability.json",
+      "bytes": 3084,
+      "sha256": "12446e6088dda53a0b95c99547d99b5f45f60dade6d5d50f66d93f7a866cc695"
+    },
+    {
+      "file": "provenance.json",
+      "bytes": 3958,
+      "sha256": "baf7398c6adb591f3bbe030ab62028add79c790d67ff52c4a0367be293713abf"
+    },
+    {
+      "file": "sources.json",
+      "bytes": 610,
+      "sha256": "caf6b520a90980bad97d24a927715efd640c3cf3f6406220c7ec709fbf8d4eae"
+    },
+    {
+      "file": "CREDIT.md",
+      "bytes": 1020,
+      "sha256": "dfb73d7592a08fbf17d24ac79562a384b2dc5da6069a0f378d4ad8a1bd00a28c"
+    },
+    {
+      "file": "inputs.json",
+      "bytes": 1476,
+      "sha256": "a51b306525a7c2ce82b2f5594af134ec784a48447daefb65d01ce350c0d94db3"
+    },
+    {
+      "file": "source-pins.json",
+      "bytes": 2853,
+      "sha256": "181e4bef1ef5780d5be3f840fa8204b5002c2caa36fbd148372f62a3604006bf"
+    },
+    {
+      "file": "ontology-check.json",
+      "bytes": 1904,
+      "sha256": "3359ca904e9739d191b75b634508189808c982f5271ba6c2580e7c374b01c2f4"
+    },
+    {
+      "file": "archive-receipt.json",
+      "bytes": 2008,
+      "sha256": "e8bf45d8a8545780a0081ab5b32e90368100ab1e6f9642f56e9ccfada97c8d8f"
+    },
+    {
+      "file": "reused-snapshot-receipts.json",
+      "bytes": 4805,
+      "sha256": "9371cb0274c5eebc5060b82d1be98406dbca0ca55f00e116c65c395077ab35a6"
+    },
+    {
+      "file": "current-head.json",
+      "bytes": 5487,
+      "sha256": "32bd581e7bb2c8606630750f75c1951e6c4d1df03bb71e63de11ce898416ae7f"
+    },
+    {
+      "file": "table-change.json",
+      "bytes": 952,
+      "sha256": "13202c9d43a39cc5271706074716333d106f237f8b6acad349de6c8c2bd52372"
+    },
+    {
+      "file": "hra-current-catalog-receipt.json",
+      "bytes": 318,
+      "sha256": "22ca0785e3220873ad81c88bb10946f8e9cab6ce007b1ef0a5d54542baee2221"
+    },
+    {
+      "file": "hra-ref-organ-catalog.json",
+      "bytes": 20333,
+      "sha256": "ce4c7bf8ba67e7bc61f51fcdbd6d238768b663ef514f4dcba00da931318404f2"
+    },
+    {
+      "file": "publisher-description.html",
+      "bytes": 29111,
+      "sha256": "c922f2016cf0f9d15ce8d8fe6b229d14a505b8844f7e957de9e73c41307226a4"
+    },
+    {
+      "file": "publisher-download.html",
+      "bytes": 20945,
+      "sha256": "3a1daf9f3515b69ef5c88e21184d5c937789cff370a4fc5daac4a8b3b917ace3"
+    },
+    {
+      "file": "publisher-license.html",
+      "bytes": 14694,
+      "sha256": "d20dda495332dd798ee1cadad201e21dfd7328a4b7bd2b6864c1b7a364314eea"
+    },
+    {
+      "file": "ontology/FMA-18255.json",
+      "bytes": 4514,
+      "sha256": "75e6e99e36022580b4b657b6b363bb5b676b16997389a0c9aab2bfed5501e425"
+    },
+    {
+      "file": "ontology/FMA-18256.json",
+      "bytes": 3406,
+      "sha256": "d57c86e615e2ce1a6a9db97c681b4980c4a301a627c6d1c8fa8afa7585f36b8b"
+    },
+    {
+      "file": "ontology/FMA-18257.json",
+      "bytes": 3404,
+      "sha256": "74afd5c61588684ad771876456213c83c3c79ca45f53a51a4b681567d081f113"
+    },
+    {
+      "file": "reproduction-receipt.json",
+      "bytes": 630,
+      "sha256": "9df966e5bff4fba1756b7dc987736365e8aa68a69e96c4b64c982f88918623da"
+    }
+  ],
+  "deployEvidenceBytes": 184478,
+  "archiveOnly": [
+    {
+      "file": "FJ3136.obj",
+      "bytes": 17391,
+      "sha256": "b593e1536bdf93f9c9115207e979d94df238d088e08509b2e2751d8d4ebcd52a"
+    },
+    {
+      "file": "FJ3141.obj",
+      "bytes": 9322,
+      "sha256": "23469ccd7ac340ef3f4184fb850c7658420e9f7f294d91331f10cb3187824bf5"
+    },
+    {
+      "file": "isa_parts_list_e.txt",
+      "bytes": 128086,
+      "sha256": "ab7796deedd49205e77f3609a1cb8c53e2bbee14ecb5c9a6ca05227469780513"
+    },
+    {
+      "file": "isa_element_parts.txt",
+      "bytes": 1142159,
+      "sha256": "a3de74423f943b0d724ae8f59b3a817f87c423a544f8db98113b1980817cbeaf"
+    },
+    {
+      "file": "partof_parts_list_e.txt",
+      "bytes": 59351,
+      "sha256": "9224080557053e6f1322f1e13ab27f0ecde0db19bb3b505f0631afad230eeebd"
+    },
+    {
+      "file": "partof_element_parts.txt",
+      "bytes": 651179,
+      "sha256": "3f5f6df1028eb122b30de77c711597b6bb8e5541658e5985859fd228adbf88ea"
+    },
+    {
+      "file": "hra-tree.json",
+      "bytes": 594715,
+      "sha256": "01365974785c6705e9d4681beb905f72572ab48abac33f7a0656bf22afa90fc2"
+    },
+    {
+      "file": "hra-ref-organ-catalog.html",
+      "bytes": 21150,
+      "sha256": "fa0192493b6b1ab3ec0b7632659a7d0f90c977c3eb331dcd49fba9302dcd49d4"
+    }
+  ],
+  "archiveTarget": "docs/source-archive/bp3d-epididymis/",
+  "archiveBytes": 2623353,
+  "excludeUpstreamZIP": "Full142903898byte official ZIP stays scratch-only; exact source/member/full-hash receipts retained.",
+  "doNotDeployRawOriginals": true,
+  "immutablePacket": true,
+  "implementationOwnership": "Root owns repository edits/import/Sites/publication; source audit made no repository edits."
+}

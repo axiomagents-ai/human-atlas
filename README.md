@@ -1,6 +1,26 @@
-# Human Atlas — private research prototype 0.32.0
+# Human Atlas — private research prototype 0.33.0
 
 
+
+## Epididymis checkpoint · 0.33.0
+
+Checkpoint 24 October 2026. Two BodyParts3D4.0 IS-A99 surfaces retain exact identities: left FJ3136/FMA18257 (184 source positions/normals, 238 triangles) and right FJ3141/FMA18256 (115 positions/normals, 76 triangles). Generic FMA18255/BP8142 aggregates those same two elements and is not duplicated. Three exact nonobsolete FMA terms, full original OBJ headers, table mappings, current publisher licence and source provenance are retained. Source header bounds/volume strings remain metadata, not app measurements.
+
+The source audit reuses the retained bounded HRA catalogue/repository availability evidence instead of repeating the same search. The retained full official IS-A99 ZIP hash40665852c49f218326590e204db91064a1ecfc3c6f8cbd7bbbcaac62c7cd409e and all2,234 member CRCs are reverified; exact selected members match retained originals. The142,903,898byte ZIP stays outside the project payload. Selected raw OBJs and large tables are versioned under docs/source-archive/bp3d-epididymis; small evidence, metadata, licence and offline audit are in dist/sources/bp3d-epididymis. Current CC BY4.0 and legacy OBJ CC BY-SA2.1 Japan notices remain explicit.
+
+All299 source positions/normals and314 ordered triangles survive documented conversion: positions=(x,z,-y)*0.001 then Float32, normals=(nx,nz,-ny) then Float32 without recomputation, ordered UInt32 indices. No runtime welding, repair, further reduction, smoothing, mirroring, clipping, source joining or app registration. All44 earlier runtime GLBs are unchanged.
+
+Source-index normal seams produce114left/112right boundary edges,11/21 components and Euler8/21, with all184/115source vertices used. Exact-coordinate welding for analysis only yields121/38 unique positions, one component each, zero boundaries/nonmanifold/winding conflicts and Euler2/0. The coarse right one-handle surface is not an identified internal epididymal duct or proof of patency. Zero degenerates, duplicate-position faces and shared cross-object faces do not establish anatomical accuracy, histology or functional connections. Original seam vertices/normals/triangles remain intact; the right feature and source interpretation require independent review.
+
+Twelve separate original concepts distinguish one coiled duct, section-plane profiles, pseudostratified epithelium, principal/basal cells, nonmotile actin stereocilia, epithelial polarity, basal lamina, external muscle/stroma, lumen and sperm symbols. Principal cells retain basal and luminal contact; short basal cells end below lumen. Different nuclear heights, separate basal-cell domes and visible principal basal feet preserve the selected relationships. Long apical microvilli have no beating arrows. Muscle and vascular/stromal symbols stay outside epithelial basal lamina. The circular section is a separate generic profile, not a traced source correspondence or a universal head/body/tail map. No fixed ratios, source sperm counts, measured maturation/transport, complete duct continuity, puberty state or fertility model.
+
+Adds five guided steps and four draft questions. Totals:24 tours /119 steps /92 questions /1,494 correction contexts across36 modules. G43/A41 open; all43 gates open with reviewers null, acceptedPhases empty and medicalApproval false. Phase5 remains partial.
+
+Independent source conversion/identity/topology and actual Three.js CPU checks pass:87 route cases, two unavailable-reference guards, eight mesh visibility, four triangle-picking and ten frame cases. Supported Chrome verifies actual source fields/archive/hash, right feature qualification, source presets/search/hide/reveal/restore, all12 SVG targets, list/SVG keyboard, explanation depth, saved/reloaded state, clipboard canonical link, actual selected correction context, five lesson tasks, atlas navigation and a new question's grading/source feedback. Diagram and four offline source projections visually inspected. WebGL2 cannot initialize here; actual browser3D/device, accessibility, learner and independent reproductive anatomy/histology/illustration acceptance remain open.
+
+The inherited initial reference value in the existing male-only testis viewer is corrected to male; its source geometry is unchanged and its existing regression checks remain required.
+
+Next runnable milestone: bounded ductus deferens availability/geometry audit using retained catalogues and identity tables first. Establish identities, laterality, frames, topology and gaps before separate epithelial/wall concepts. No invented duct joins, patency, measured transport/contractility, fertility or source histology.
 
 ## Testis checkpoint · 0.32.0
 

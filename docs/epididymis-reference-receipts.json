@@ -1,0 +1,108 @@
+{
+  "date": "2026-10-24",
+  "sources": [
+    {
+      "id": "yale-epididymal-profiles",
+      "url": "https://medcell.org/histology/male_reproductive_system_lab/epididymis.php",
+      "accessed": "2026-10-24",
+      "webSourceRef": "turn221view1",
+      "checkedFacts": [
+        "A coiled duct appears in repeated sectional profiles.",
+        "Pseudostratified columnar lining; stereocilia at luminal surface.",
+        "Sperm seen in a teaching lumen are specimen observations, not source-app counts."
+      ],
+      "reproductionPolicy": "No page images/passages copied; original selected relationships and app limitations only.",
+      "status": "raw-fetch-unavailable",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "verifiedBy": "Primary source web retrieval listed in webSourceRef"
+    },
+    {
+      "id": "columbia-epididymal-cells",
+      "url": "https://histologylab.ctl.columbia.edu/lab14/",
+      "accessed": "2026-10-24",
+      "webSourceRef": "turn221view2",
+      "checkedFacts": [
+        "Principal columnar cells and rounded basal cells near basal boundary.",
+        "Nonmotile stereocilia; smooth muscle outside duct epithelium."
+      ],
+      "reproductionPolicy": "No page images/passages copied; original selected relationships and app limitations only.",
+      "finalURL": "https://histologylab.ctl.columbia.edu/lab14/",
+      "status": 200,
+      "bytes": 10196,
+      "sha256": "8a83b18a813253b270751849139e0fc5ccfcb95e43ebaf573785a189ffa78b00"
+    },
+    {
+      "id": "duke-epididymal-relationships",
+      "url": "https://histology.oit.duke.edu/NormalBody/MaleRepro/MaleRepro.html",
+      "accessed": "2026-10-24",
+      "webSourceRef": "turn221view3",
+      "checkedFacts": [
+        "0088_M is explicitly monkey epididymis, Orange G stain.",
+        "Basal/columnar epithelium, stereocilia, some luminal sperm and surrounding smooth muscle.",
+        "Distinguishes true efferent-ductule cilia from epididymal stereocilia."
+      ],
+      "reproductionPolicy": "No page images/passages copied; original selected relationships and app limitations only.",
+      "finalURL": "https://histology.oit.duke.edu/NormalBody/MaleRepro/MaleRepro.html",
+      "status": 200,
+      "bytes": 66539,
+      "sha256": "f8ed0ea2e5a295b1f5856a1769694dc7729c6a66f89f653797210f71022589cc"
+    },
+    {
+      "id": "yale-stereocilia-actin",
+      "url": "https://medcell.org/histology/epithelia_lab/stereocilia.php",
+      "accessed": "2026-10-24",
+      "webSourceRef": "turn223view2",
+      "checkedFacts": [
+        "Stereocilia contain actin filaments.",
+        "Relative size rankings on page are not imported."
+      ],
+      "reproductionPolicy": "No page images/passages copied; original selected relationships and app limitations only.",
+      "status": "raw-fetch-unavailable",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "verifiedBy": "Primary source web retrieval listed in webSourceRef"
+    },
+    {
+      "id": "leeds-pseudostratified-contact",
+      "url": "https://histology.leeds.ac.uk/home/tissue_types/epithelia/epi_pseudo/",
+      "accessed": "2026-10-24",
+      "webSourceRef": "turn224view0",
+      "checkedFacts": [
+        "Pseudostratified appearance has nuclei at different levels.",
+        "Epithelial cells contact basal lamina.",
+        "Unrelated airway/goblet/duodenum examples are not assigned to epididymis."
+      ],
+      "reproductionPolicy": "No page images/passages copied; original selected relationships and app limitations only.",
+      "finalURL": "https://histology.leeds.ac.uk/home/tissue_types/epithelia/epi_pseudo/",
+      "status": 200,
+      "bytes": 96866,
+      "sha256": "055294a00b9e76fa64a8b79a07b818152b09bc12ab370b97d96547799c8379c4"
+    },
+    {
+      "id": "leeds-epithelial-polarity",
+      "url": "https://histology.leeds.ac.uk/home/tissue_types/epithelia/epithelia_function/",
+      "accessed": "2026-10-24",
+      "webSourceRef": "turn223view1",
+      "checkedFacts": [
+        "Epithelia attach to basal support, have apical polarity and are avascular.",
+        "Capillary symbols outside epithelial basal lamina are a general relationship, not a source vascular reconstruction."
+      ],
+      "reproductionPolicy": "No page images/passages copied; original selected relationships and app limitations only.",
+      "finalURL": "https://histology.leeds.ac.uk/home/tissue_types/epithelia/epithelia_function/",
+      "status": 200,
+      "bytes": 101007,
+      "sha256": "b11c872b9b1f106465a97cc79d142a4461a90fba86cdc7c245c431c1bebf3097"
+    }
+  ],
+  "supportingPrimaryPages": [
+    {
+      "url": "https://histology.leeds.ac.uk/home/male/epidymis/",
+      "webSourceRef": "turn221view0",
+      "use": "Corroborates nonmotile microvilli, basal cells, basement membrane and muscle; unrelated/unqualified secretion wording excluded."
+    },
+    {
+      "url": "https://histologylab.ctl.columbia.edu/lab14/testis-and-epididymis/",
+      "webSourceRef": "turn221view5",
+      "use": "Corroborates coiled epididymal duct and nonmotile stereocilia. Complete testis stages and regional storage statements not modelled."
+    }
+  ]
+}

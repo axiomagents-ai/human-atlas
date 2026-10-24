@@ -1,0 +1,50 @@
+[
+  {
+    "curie": "FMA:18255",
+    "canonicalLookupIRI": "http://purl.org/sig/ont/fma/fma18255",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma18255",
+    "finalURL": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma18255",
+    "bytes": 4514,
+    "sha256": "75e6e99e36022580b4b657b6b363bb5b676b16997389a0c9aab2bfed5501e425",
+    "accessed": "2026-10-24",
+    "terms": [
+      {
+        "label": "Epididymis",
+        "iri": "http://purl.org/sig/ont/fma/fma18255",
+        "isObsolete": false
+      }
+    ]
+  },
+  {
+    "curie": "FMA:18256",
+    "canonicalLookupIRI": "http://purl.org/sig/ont/fma/fma18256",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma18256",
+    "finalURL": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma18256",
+    "bytes": 3406,
+    "sha256": "d57c86e615e2ce1a6a9db97c681b4980c4a301a627c6d1c8fa8afa7585f36b8b",
+    "accessed": "2026-10-24",
+    "terms": [
+      {
+        "label": "Right epididymis",
+        "iri": "http://purl.org/sig/ont/fma/fma18256",
+        "isObsolete": false
+      }
+    ]
+  },
+  {
+    "curie": "FMA:18257",
+    "canonicalLookupIRI": "http://purl.org/sig/ont/fma/fma18257",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma18257",
+    "finalURL": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma18257",
+    "bytes": 3404,
+    "sha256": "74afd5c61588684ad771876456213c83c3c79ca45f53a51a4b681567d081f113",
+    "accessed": "2026-10-24",
+    "terms": [
+      {
+        "label": "Left epididymis",
+        "iri": "http://purl.org/sig/ont/fma/fma18257",
+        "isObsolete": false
+      }
+    ]
+  }
+]

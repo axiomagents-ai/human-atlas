@@ -1,0 +1,14 @@
+{
+  "date": "2026-10-24",
+  "status": "passed",
+  "networkCalls": 0,
+  "layout": "dist/sources/bp3d-epididymis evidence + docs/source-archive/bp3d-epididymis raw fallback",
+  "outputsSHA256": {
+    "audit.json": "964582fd55362bf9342800f030293e4ed98db688a28b77532436d1fbf083fd97",
+    "selected.json": "086bd3c6add71b4209d6467f20113bee40751fbcde0d2c15216e1a77b81aee40",
+    "source-primitives.json": "086bd3c6add71b4209d6467f20113bee40751fbcde0d2c15216e1a77b81aee40",
+    "source-hierarchy.json": "8ffed5aecb9420729890696fd64484bba0521c210fff08f0108d8e2f18c8a5e6"
+  },
+  "byteIdentical": true,
+  "upstreamFullZIPRequired": false
+}

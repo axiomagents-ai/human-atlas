@@ -1,5 +1,5 @@
 {
-  "version": "0.32.0",
+  "version": "0.33.0",
   "reviewStatus": "draft",
   "medicalApproval": false,
   "browserTested": false,
@@ -946,6 +946,58 @@
           "sources": [
             "duke-testis-relationships",
             "buffalo-testis-interstitium"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "epididymis-depth",
+      "title": "Epididymis \u2192 duct profiles \u2192 epithelial surfaces",
+      "intro": "Keep supplied organ anatomy separate from selected tissue and cell concepts.",
+      "steps": [
+        {
+          "id": "source",
+          "title": "Inspect actual epididymal source coverage",
+          "task": "Check source identities, reference provenance, frame and missing structures before entering the separate tissue illustration.",
+          "href": "epididymis.html"
+        },
+        {
+          "id": "profiles",
+          "title": "Distinguish coiling from a duct count",
+          "task": "Compare one coiled duct concept with repeated sectional profiles without assigning source connections or measured length.",
+          "href": "epididymis.html#stage=micro&part=ep-s-section-plane",
+          "sources": [
+            "yale-epididymal-profiles"
+          ]
+        },
+        {
+          "id": "cells",
+          "title": "Compare tall principal and short basal cells",
+          "task": "Locate their basal attachments and distinguish the selected luminal reach of the two cell examples.",
+          "href": "epididymis.html#stage=micro&part=ep-s-principal",
+          "sources": [
+            "columbia-epididymal-cells",
+            "leeds-pseudostratified-contact"
+          ]
+        },
+        {
+          "id": "surface",
+          "title": "Identify nonmotile stereocilia",
+          "task": "Separate the principal-cell surface specialisation from true motile cilia and luminal sperm symbols.",
+          "href": "epididymis.html#stage=micro&part=ep-s-stereocilia",
+          "sources": [
+            "columbia-epididymal-cells",
+            "yale-stereocilia-actin"
+          ]
+        },
+        {
+          "id": "outside",
+          "title": "Read lumen, boundary and supporting tissue",
+          "task": "Keep luminal contents, epithelial basal lamina, connective tissue and surrounding smooth muscle distinct.",
+          "href": "epididymis.html#stage=micro&part=ep-s-basal-lamina",
+          "sources": [
+            "leeds-epithelial-polarity",
+            "duke-epididymal-relationships"
           ]
         }
       ]
@@ -3780,6 +3832,137 @@
         }
       ],
       "answer": "3"
+    },
+    {
+      "id": "epididymis-profiles",
+      "prompt": "What can several epididymal duct profiles in a section represent?",
+      "explanation": "A coiled duct can intersect a section more than once. The selected profiles do not count independent ducts or reconstruct source connections.",
+      "sources": [
+        "yale-epididymal-profiles"
+      ],
+      "href": "epididymis.html#stage=micro&part=ep-s-section-plane",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.33.0",
+      "options": [
+        {
+          "id": "0",
+          "text": "Different turns of the same coiled duct"
+        },
+        {
+          "id": "1",
+          "text": "A measured number of independent organs"
+        },
+        {
+          "id": "2",
+          "text": "A complete source vascular tree"
+        },
+        {
+          "id": "3",
+          "text": "Only motor nerve branches"
+        }
+      ],
+      "answer": "0"
+    },
+    {
+      "id": "epididymis-stereocilia",
+      "prompt": "What are the long stereocilia on the principal-cell surface?",
+      "explanation": "Epididymal stereocilia are nonmotile microvilli containing actin. They are distinct from true motile cilia and sperm flagella.",
+      "sources": [
+        "columbia-epididymal-cells",
+        "yale-stereocilia-actin"
+      ],
+      "href": "epididymis.html#stage=micro&part=ep-s-stereocilia",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.33.0",
+      "options": [
+        {
+          "id": "0",
+          "text": "Motile sperm tails"
+        },
+        {
+          "id": "1",
+          "text": "Nonmotile actin-supported microvilli"
+        },
+        {
+          "id": "2",
+          "text": "A smooth-muscle layer"
+        },
+        {
+          "id": "3",
+          "text": "Capillaries inside the epithelium"
+        }
+      ],
+      "answer": "1"
+    },
+    {
+      "id": "epididymis-basal",
+      "prompt": "Which description fits the short basal-cell example?",
+      "explanation": "The selected basal cell sits at the epithelial base. It is separate from tall principal cells, luminal contents and muscle outside the basal lamina.",
+      "sources": [
+        "columbia-epididymal-cells",
+        "leeds-pseudostratified-contact"
+      ],
+      "href": "epididymis.html#stage=micro&part=ep-s-basal",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.33.0",
+      "options": [
+        {
+          "id": "0",
+          "text": "It is a sperm cell floating in the lumen"
+        },
+        {
+          "id": "1",
+          "text": "It forms the outer smooth-muscle coat"
+        },
+        {
+          "id": "2",
+          "text": "It contacts the basal boundary and ends below the lumen"
+        },
+        {
+          "id": "3",
+          "text": "It is a motile cilium"
+        }
+      ],
+      "answer": "2"
+    },
+    {
+      "id": "epididymis-lumen",
+      "prompt": "Which item is the epididymal duct lumen?",
+      "explanation": "The lumen is a space within the epithelial boundary, not a cell or supporting layer. Its symbol supplies no measured fluid volume or transport rate.",
+      "sources": [
+        "yale-epididymal-profiles",
+        "duke-epididymal-relationships"
+      ],
+      "href": "epididymis.html#stage=micro&part=ep-s-lumen",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.33.0",
+      "options": [
+        {
+          "id": "0",
+          "text": "The epithelial basal lamina"
+        },
+        {
+          "id": "1",
+          "text": "A principal-cell nucleus"
+        },
+        {
+          "id": "2",
+          "text": "The surrounding muscle coat"
+        },
+        {
+          "id": "3",
+          "text": "The space bordered by the apical epithelium"
+        }
+      ],
+      "answer": "3"
     }
   ],
   "sources": [
@@ -4694,6 +4877,54 @@
       "url": "https://histology.oit.duke.edu/MBS/SysSci/SS-MaleRepro/SS-MaleRepro.html",
       "section": "Human testis slides 0087_M / 0275_M; separate hamster cell example 0031_M",
       "use": "Cross-check of capsule, tubular and interstitial organisation and selected germ-cell relationships. The collection includes human and hamster material; no source specimen, age or image is adopted by this generic diagram.",
+      "accessed": "2026-10-24"
+    },
+    {
+      "id": "yale-epididymal-profiles",
+      "title": "Histology@Yale \u00b7 epididymal profiles",
+      "url": "https://medcell.org/histology/male_reproductive_system_lab/epididymis.php",
+      "section": "Epididymis \u00b7 coiled duct, epithelial lining and luminal contents",
+      "use": "Factual check of coiling, repeated sectional profiles, pseudostratified lining and sperm in a teaching section. No source image, tubule length, density, maturation rate or clinical inference adopted.",
+      "accessed": "2026-10-24"
+    },
+    {
+      "id": "columbia-epididymal-cells",
+      "title": "Columbia University \u00b7 epididymal epithelial cells",
+      "url": "https://histologylab.ctl.columbia.edu/lab14/",
+      "section": "Male reproductive system \u00b7 ductus epididymis entry",
+      "use": "Factual check of principal and basal cells, nonmotile stereocilia and surrounding smooth muscle. General maturation/storage roles do not become a measured app process or source-geometry claim.",
+      "accessed": "2026-10-24"
+    },
+    {
+      "id": "duke-epididymal-relationships",
+      "title": "Duke University \u00b7 epididymal tissue relationships",
+      "url": "https://histology.oit.duke.edu/NormalBody/MaleRepro/MaleRepro.html",
+      "section": "Webslide0088_M epididymis, monkey, Orange G; human teaching material discussed separately",
+      "use": "Cross-check of epithelial cells, luminal sperm, muscle and the distinction from true efferent-ductule cilia. The linked collection includes an explicitly monkey epididymis slide; no image, species, age or specimen is adopted by this generic concept.",
+      "accessed": "2026-10-24"
+    },
+    {
+      "id": "yale-stereocilia-actin",
+      "title": "Histology@Yale \u00b7 stereocilia and actin",
+      "url": "https://medcell.org/histology/epithelia_lab/stereocilia.php",
+      "section": "Stereocilia \u00b7 cytoskeletal composition",
+      "use": "Factual check that stereocilia contain actin. No universal size ranking between cilia/stereocilia, copied image, absorption rate or molecular model imported.",
+      "accessed": "2026-10-24"
+    },
+    {
+      "id": "leeds-pseudostratified-contact",
+      "title": "University of Leeds \u00b7 pseudostratified epithelial contact",
+      "url": "https://histology.leeds.ac.uk/home/tissue_types/epithelia/epi_pseudo/",
+      "section": "Pseudostratified epithelium \u00b7 nuclei at different levels, basal-lamina contact",
+      "use": "General epithelial classification check only. Airway cilia, goblet cells and unrelated specimen wording on this page are not assigned to epididymal tissue.",
+      "accessed": "2026-10-24"
+    },
+    {
+      "id": "leeds-epithelial-polarity",
+      "title": "University of Leeds \u00b7 epithelial polarity and supporting tissue",
+      "url": "https://histology.leeds.ac.uk/home/tissue_types/epithelia/epithelia_function/",
+      "section": "Epithelial characteristics \u00b7 basal attachment, apical polarity and avascularity",
+      "use": "Factual check of basal support, apical surface and vessels outside the epithelium. No measured permeability, absorption/secretion arrows, capillary reconstruction or hormone model.",
       "accessed": "2026-10-24"
     }
   ]

@@ -1,0 +1,67 @@
+[
+  {
+    "id": "bp3d-epididymis",
+    "title": "BodyParts3D 4.0 \u00b7 left and right epididymis surfaces",
+    "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+    "section": "IS-A99 source: FJ3136/FMA18257 left; FJ3141/FMA18256 right",
+    "use": "Supplied reduced male organ surfaces; indexed normal seams retained. Current publisher CC BY4.0; legacy OBJ CC BY-SA2.1 Japan header notice unchanged. Generic FMA18255 aggregate not duplicated. Coarse right surface handle is not a segmented internal duct or patency proof.",
+    "license": "CC BY 4.0",
+    "accessed": "2026-10-24"
+  },
+  {
+    "id": "bp3d-construction",
+    "title": "Mitsuhashi et al. \u2014 BodyParts3D construction",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2686534/",
+    "section": "Nucleic Acids Research 37, D782\u2013D785; Construction process",
+    "use": "An MRI-based framework supplemented and edited with anatomical references. Source-derived reconstruction is distinct from a raw scan.",
+    "accessed": "2026-10-20"
+  },
+  {
+    "id": "yale-epididymal-profiles",
+    "title": "Histology@Yale \u00b7 epididymal profiles",
+    "url": "https://medcell.org/histology/male_reproductive_system_lab/epididymis.php",
+    "section": "Epididymis \u00b7 coiled duct, epithelial lining and luminal contents",
+    "use": "Factual check of coiling, repeated sectional profiles, pseudostratified lining and sperm in a teaching section. No source image, tubule length, density, maturation rate or clinical inference adopted.",
+    "accessed": "2026-10-24"
+  },
+  {
+    "id": "columbia-epididymal-cells",
+    "title": "Columbia University \u00b7 epididymal epithelial cells",
+    "url": "https://histologylab.ctl.columbia.edu/lab14/",
+    "section": "Male reproductive system \u00b7 ductus epididymis entry",
+    "use": "Factual check of principal and basal cells, nonmotile stereocilia and surrounding smooth muscle. General maturation/storage roles do not become a measured app process or source-geometry claim.",
+    "accessed": "2026-10-24"
+  },
+  {
+    "id": "duke-epididymal-relationships",
+    "title": "Duke University \u00b7 epididymal tissue relationships",
+    "url": "https://histology.oit.duke.edu/NormalBody/MaleRepro/MaleRepro.html",
+    "section": "Webslide0088_M epididymis, monkey, Orange G; human teaching material discussed separately",
+    "use": "Cross-check of epithelial cells, luminal sperm, muscle and the distinction from true efferent-ductule cilia. The linked collection includes an explicitly monkey epididymis slide; no image, species, age or specimen is adopted by this generic concept.",
+    "accessed": "2026-10-24"
+  },
+  {
+    "id": "yale-stereocilia-actin",
+    "title": "Histology@Yale \u00b7 stereocilia and actin",
+    "url": "https://medcell.org/histology/epithelia_lab/stereocilia.php",
+    "section": "Stereocilia \u00b7 cytoskeletal composition",
+    "use": "Factual check that stereocilia contain actin. No universal size ranking between cilia/stereocilia, copied image, absorption rate or molecular model imported.",
+    "accessed": "2026-10-24"
+  },
+  {
+    "id": "leeds-pseudostratified-contact",
+    "title": "University of Leeds \u00b7 pseudostratified epithelial contact",
+    "url": "https://histology.leeds.ac.uk/home/tissue_types/epithelia/epi_pseudo/",
+    "section": "Pseudostratified epithelium \u00b7 nuclei at different levels, basal-lamina contact",
+    "use": "General epithelial classification check only. Airway cilia, goblet cells and unrelated specimen wording on this page are not assigned to epididymal tissue.",
+    "accessed": "2026-10-24"
+  },
+  {
+    "id": "leeds-epithelial-polarity",
+    "title": "University of Leeds \u00b7 epithelial polarity and supporting tissue",
+    "url": "https://histology.leeds.ac.uk/home/tissue_types/epithelia/epithelia_function/",
+    "section": "Epithelial characteristics \u00b7 basal attachment, apical polarity and avascularity",
+    "use": "Factual check of basal support, apical surface and vessels outside the epithelium. No measured permeability, absorption/secretion arrows, capillary reconstruction or hormone model.",
+    "accessed": "2026-10-24"
+  }
+]

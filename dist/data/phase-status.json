@@ -1,5 +1,5 @@
 {
-  "release": "0.32.0",
+  "release": "0.33.0",
   "asOf": "2026-10-24",
   "acceptedPhases": [],
   "medicalApproval": false,
@@ -95,6 +95,7 @@
       "title": "Organ systems and expanded eye",
       "status": "partial_prototype",
       "remaining": [
+        "Epididymis coverage remains partial: two coarse reduced surfaces with indexed seams and a qualified right topological handle. No source-segmented internal duct, epithelial cells, muscle, vessels, sperm or verified connected lumens. No source histology, regional uniformity, measured maturation/transport, sperm counts or fertility assessment. Independent scientific/illustration and actualWebGL/device acceptance remain open.",
         "Testis coverage remains partial: two coarse reduced whole-organ surfaces, without source tubules, ducts, vessels or cells. No connected duct lumen, registered histology, fixed cell ratios, sperm output, puberty state, measured hormones or fertility assessment. Independent scientific/illustration and actualWebGL/device acceptance remain open.",
         "Ovary coverage remains partial: two coarse whole-organ surfaces only; no source cortex/medulla, follicles, vessels or cells. No follicle counts, reserve, cycle timeline, hormone dynamics, fertility or pregnancy inference. Separate generic concepts and actual WebGL/device/scientific acceptance remain open.",
         "Reproductive/pelvic coverage is partial: uterus donor wording conflicts with female catalogue identity; one object lacks ontology identity. Generic abdominal-ostium/source roles, open surfaces and apparent source connections require independent interpretation. Vagina, complete pelvis, registered tissue/cells and patent connected lumens absent. No cycle/pregnancy/transport model. Independent reproductive anatomy/histology/illustration and actualWebGL/device acceptance remain open. Anterior/posterior walls share234 exact position triangles and display as exclusive alternatives; one anterior position-only duplicate remains preserved.",
@@ -142,7 +143,8 @@
         "All29 female and30 male HRA modelv1.0 cord-segment surfaces;156286 exact positions/normals and305270 ordered triangles, separate source frames and explicit missingS5. Regional presets, source-identity reference switching and12 separate tissue/neural-route concepts.",
         "Eighteen exact HRA uterus/uterine-tube source surfaces in an unchanged source-coordinate assembly,38458 positions/normals and73235 ordered triangles. Seventeen source identities and one separately inspectable unidentified object, prominent donor wording conflict, cervical/tube reveal views and12 separate uterine-wall/endocervical/tubal tissue concepts. Default16 labelled objects and exclusive anterior/posterior source-wall alternatives guard234 shared-position triangles without altering source geometry.",
         "Two HRA whole-ovary source surfaces, left and right, retain all421 positions/normals and834 ordered triangles. Historical modelv1.1 pins have identical geometry values to current officialv1.3. Source FMA identities and current UBERON counterparts remain distinct. Twelve original ovarian-region and antral follicle relationships remain separate from source anatomy.",
-        "Two BodyParts3D testis source surfaces, left and right, retain215 source positions/normals and422 ordered triangles with documented axis/unit conversion. Generic aggregate not duplicated; source labels and current table changes retained. Twelve separate seminiferous/interstitial concepts distinguish Sertoli support/junctions, basal lamina, selected germ cells and Leydig context."
+        "Two BodyParts3D testis source surfaces, left and right, retain215 source positions/normals and422 ordered triangles with documented axis/unit conversion. Generic aggregate not duplicated; source labels and current table changes retained. Twelve separate seminiferous/interstitial concepts distinguish Sertoli support/junctions, basal lamina, selected germ cells and Leydig context.",
+        "Two BodyParts3D epididymis source surfaces retain299 converted source positions/normals and314 ordered triangles. Original normal seams and right coordinate-analysis Euler0 handle remain qualified, without runtime welding or duct/patency inference. Twelve separate coiled-duct/section/epithelial concepts distinguish principal/basal cells, nonmotile stereocilia, polarity, wall support and luminal symbols."
       ]
     },
     {
@@ -184,8 +186,8 @@
       ],
       "acceptance": "Progressive lessons and meaningful assessments; optional tutor only with approved retrieval/citations and an authorized service.",
       "implemented": [
-        "Twenty-three guided study routes with114 explicit steps, valid source-specific study links and browser-local marks.",
-        "Eighty-eight source-linked draft self-check questions with deterministic answer evaluation, explanations, related-study links and content-version progress handling. Core learning uses no AI backend."
+        "Twenty-four guided study routes with119 explicit steps, valid source-specific study links and browser-local marks.",
+        "Ninety-two source-linked draft self-check questions with deterministic answer evaluation, explanations, related-study links and content-version progress handling. Core learning uses no AI backend."
       ]
     },
     {
@@ -199,7 +201,7 @@
       ],
       "acceptance": "All relevant review gates pass with evidence, accessibility/performance acceptance, corrections process and verified rollback.",
       "implemented": [
-        "Review/remaining-work page and local correction form with1476 whitelisted contexts across35 modules. Download/copy exports are explicitly not submitted or assigned.",
+        "Review/remaining-work page and local correction form with1494 whitelisted contexts across36 modules. Download/copy exports are explicitly not submitted or assigned.",
         "Dated release file inventory and local byte-integrity/per-object-size checks. Supported-helper package bytes and extraction are verified before native private deployment."
       ]
     },
@@ -218,14 +220,14 @@
   ],
   "lastImplementationMilestone": {
     "phase": 5,
-    "title": "Testis source surfaces and separate seminiferous/interstitial concepts",
+    "title": "Epididymis source surfaces and separate duct-lining concepts",
     "status": "partial_requirement_implemented_integrity_checked",
-    "release": "0.32.0",
-    "evidence": "data/testis-evidence.json",
+    "release": "0.33.0",
+    "evidence": "data/epididymis-evidence.json",
     "additionalEvidence": [
-      "data/testis-source-check.json",
-      "data/testis-check.json",
-      "data/testis-browser-check.json",
+      "data/epididymis-source-check.json",
+      "data/epididymis-check.json",
+      "data/epididymis-browser-check.json",
       "data/learning-review-check.json"
     ],
     "sourceGeometryImported": 2,
@@ -236,7 +238,7 @@
   },
   "nextRunnable": {
     "phase": 5,
-    "requirement": "Audit bounded BodyParts3D epididymis geometry, identities, specimen/reference provenance, source frames, topology and missing ducts before separate epithelial/cell concepts. Reuse retained HRA availability evidence unless new source information appears. Do not infer connected patent lumens, sperm maturation rates, measured transport, fertility, source histology or clinical interpretation.",
+    "requirement": "Audit bounded ductus deferens source availability and actual geometry using retained catalogues/tables first. Establish source identities, laterality, frames, topology and missing structures before separate wall/epithelial concepts. Do not infer connected patent lumens, measured transport/contractility, fertility, source histology or clinical interpretation.",
     "earlierOpenGates": [
       "Complete female whole-body coverage and lumbar numbering",
       "Complete bone/joint inventory, source-role interpretation and regional acceptance",

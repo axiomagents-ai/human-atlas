@@ -1,0 +1,44 @@
+[
+  {
+    "file": "FJ3136.obj",
+    "objectNames": [],
+    "groupNames": [
+      "grp1"
+    ],
+    "otherStatements": {
+      "usemtl": 1
+    },
+    "sourceHeader": {
+      "Compatibility version": "4.0",
+      "File ID": "FJ3136",
+      "Representation ID": "BP8772",
+      "Build-up logic": "FMA 3.0 is_a",
+      "Concept ID": "FMA18257",
+      "English name": "Left epididymis",
+      "Bounds(mm)": "(12.996200,-159.580000,699.268000)-(23.883100,-139.330000,724.972000)",
+      "Volume(cm3)": "1.178700"
+    },
+    "sourceTransform": "No node transform; documented unit/axis conversion only."
+  },
+  {
+    "file": "FJ3141.obj",
+    "objectNames": [],
+    "groupNames": [
+      "grp1"
+    ],
+    "otherStatements": {
+      "usemtl": 1
+    },
+    "sourceHeader": {
+      "Compatibility version": "4.0",
+      "File ID": "FJ3141",
+      "Representation ID": "BP8141",
+      "Build-up logic": "FMA 3.0 is_a",
+      "Concept ID": "FMA18256",
+      "English name": "Right epididymis",
+      "Bounds(mm)": "(-26.083400,-159.387000,700.684000)-(-16.716200,-140.176000,724.878000)",
+      "Volume(cm3)": "1.005400"
+    },
+    "sourceTransform": "No node transform; documented unit/axis conversion only."
+  }
+]

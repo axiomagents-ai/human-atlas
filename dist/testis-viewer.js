@@ -2,7 +2,7 @@ import * as THREE from 'three';
 import {AtlasViewer} from './viewer.js';
 import {COLOURS,GROUPS} from './testis-state.js';
 export class TestisViewer extends AtlasViewer{
- constructor(container,options){super(container,options);this.viewState={reference:'female',groups:GROUPS,hidden:[]};}
+ constructor(container,options){super(container,options);this.viewState={reference:'male',groups:GROUPS,hidden:[]};}
  async loadTestis(state){this.viewState=state;const loaded=await super.load({body:state.reference,layer:'testis',scene:'testis'});if(!loaded)return false;this.controls.minDistance=.003;this.setView(state);this.frameStudy();return true;}
  setView(s){this.viewState=s;this.selected=s.selected;if(!this.selected)this.isolated=false;this.applySelection();}
  applySelection(){const s=this.viewState;this.root.traverse(m=>{if(!m.isMesh)return;const selected=m.userData.atlasId===this.selected;m.visible=m.userData.reference===s.reference&&s.groups.includes(m.userData.tissue_group)&&!s.hidden.includes(m.userData.atlasId)&&(!this.isolated||selected);m.material.color.setHex(selected?0x659981:COLOURS[m.userData.tissue_group]);m.material.emissive.setHex(selected?0x193f32:0);m.material.emissiveIntensity=selected?.15:0;});this.requestRender();}

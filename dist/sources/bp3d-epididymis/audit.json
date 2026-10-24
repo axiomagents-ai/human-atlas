@@ -1,0 +1,476 @@
+{
+  "date": "2026-10-24",
+  "dataset": "BodyParts3D4.0 constructed adult male reference; supplied IS-A99 reduced meshes",
+  "archiveSHA256": "40665852c49f218326590e204db91064a1ecfc3c6f8cbd7bbbcaac62c7cd409e",
+  "entries": [
+    {
+      "id": "ep-male-l-0",
+      "reference": "male",
+      "group": "left",
+      "side": "left",
+      "sourceSide": "left",
+      "role": "FMA18257",
+      "sourceId": "bp3d-epididymis",
+      "sourceFile": "FJ3136.obj",
+      "sourceMesh": "FJ3136",
+      "sourceNode": null,
+      "sourceParent": null,
+      "sourceName": "Left epididymis",
+      "sourceLabel": "Left epididymis",
+      "sourceConcept": "FMA18257",
+      "sourceHeader": {
+        "Compatibility version": "4.0",
+        "File ID": "FJ3136",
+        "Representation ID": "BP8772",
+        "Build-up logic": "FMA 3.0 is_a",
+        "Concept ID": "FMA18257",
+        "English name": "Left epididymis",
+        "Bounds(mm)": "(12.996200,-159.580000,699.268000)-(23.883100,-139.330000,724.972000)",
+        "Volume(cm3)": "1.178700"
+      },
+      "sourceHeaderComments": [
+        "#",
+        "# The license for this database is specified in the Creative Commons Attribution-Share Alike 2.1 Japan. If you use data from this database, please be sure attribute this database as follows: \"BodyParts3D, (c)  The Database Center for Life Science licensed under CC Attribution-Share Alike 2.1 Japan\".",
+        "# http://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+        "#",
+        "#",
+        "# Compatibility version : 4.0",
+        "# File ID : FJ3136",
+        "# Representation ID : BP8772",
+        "# Build-up logic : FMA 3.0 is_a",
+        "# Concept ID : FMA18257",
+        "# English name : Left epididymis",
+        "# Bounds(mm): (12.996200,-159.580000,699.268000)-(23.883100,-139.330000,724.972000)",
+        "# Volume(cm3): 1.178700",
+        "#"
+      ],
+      "sourceExtras": {
+        "Compatibility version": "4.0",
+        "File ID": "FJ3136",
+        "Representation ID": "BP8772",
+        "Build-up logic": "FMA 3.0 is_a",
+        "Concept ID": "FMA18257",
+        "English name": "Left epididymis",
+        "Bounds(mm)": "(12.996200,-159.580000,699.268000)-(23.883100,-139.330000,724.972000)",
+        "Volume(cm3)": "1.178700"
+      },
+      "sourceAttributes": {
+        "positions": "v",
+        "normals": "vn",
+        "faces": "f"
+      },
+      "sourceSHA256": "b593e1536bdf93f9c9115207e979d94df238d088e08509b2e2751d8d4ebcd52a",
+      "identityUncertain": false,
+      "provenanceConflict": false,
+      "bytes": 17391,
+      "vertices": 184,
+      "positions": 184,
+      "normals": 184,
+      "triangles": 238,
+      "sourcePositionFloat64SHA256": "c8b6f33619577b90a27afdc0d33e813dee15de1b29c265f3ee4d57605f0003fa",
+      "sourceNormalFloat64SHA256": "329d2c20a46ec9daba5473cd8e5cce99399b10be2c11f07bc4b5d019cd1945b1",
+      "positionSHA256": "bfb5afe224ba7ef9f81c5edc2e567b2c99ecc885b48309756946f581046c8170",
+      "normalSHA256": "df24cf8e237f9f52b215dd0d692442c2c9d6c946c05edcccdd1c429bbca6b625",
+      "indexSHA256": "c9e9c5266893eb68405de7671a7cba981e8e67aca6608eba067098bb9696af18",
+      "convertedPositionSHA256": "bfb5afe224ba7ef9f81c5edc2e567b2c99ecc885b48309756946f581046c8170",
+      "convertedNormalSHA256": "df24cf8e237f9f52b215dd0d692442c2c9d6c946c05edcccdd1c429bbca6b625",
+      "u32IndexSHA256": "c9e9c5266893eb68405de7671a7cba981e8e67aca6608eba067098bb9696af18",
+      "sourceBoundsMM": [
+        [
+          12.9962,
+          -159.58,
+          699.268
+        ],
+        [
+          23.8831,
+          -139.33,
+          724.972
+        ]
+      ],
+      "bounds": [
+        [
+          0.012996199540793896,
+          0.6992679834365845,
+          0.13932999968528748
+        ],
+        [
+          0.023883100599050522,
+          0.7249720096588135,
+          0.15958000719547272
+        ]
+      ],
+      "convertedBoundsM": [
+        [
+          0.012996199540793896,
+          0.6992679834365845,
+          0.13932999968528748
+        ],
+        [
+          0.023883100599050522,
+          0.7249720096588135,
+          0.15958000719547272
+        ]
+      ],
+      "sourceIndexTopology": {
+        "vertices": 184,
+        "usedVertices": 184,
+        "edges": 414,
+        "faces": 238,
+        "boundaryEdges": 114,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 11,
+        "eulerCharacteristic": 8
+      },
+      "sourceCoordinateWeldedTopology": {
+        "vertices": 121,
+        "usedVertices": 121,
+        "edges": 357,
+        "faces": 238,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 1,
+        "eulerCharacteristic": 2
+      },
+      "coordinateWeldedTopology": {
+        "vertices": 121,
+        "usedVertices": 121,
+        "edges": 357,
+        "faces": 238,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 1,
+        "eulerCharacteristic": 2
+      },
+      "sourceIndexBoundaryEdges": 114,
+      "sourceIndexNonManifoldEdges": 0,
+      "coordinateWeldedBoundaryEdges": 0,
+      "coordinateWeldedNonManifoldEdges": 0,
+      "repeatedIndexTriangles": 0,
+      "zeroAreaSourceTriangles": 0,
+      "zeroAreaConvertedTriangles": 0,
+      "duplicatePositionOnlyTriangles": 0,
+      "duplicateOrientedPositionNormalTriangles": 0,
+      "duplicateUnorientedPositionNormalTriangles": 0,
+      "sourceDuplicatePositionOnlyTriangles": 0,
+      "normalLengthRange": [
+        0.9999992847442627,
+        1.0000007152557373
+      ],
+      "allConceptMappings": [
+        {
+          "concept id": "FMA18255",
+          "name": "epididymis",
+          "element file id": "FJ3136"
+        },
+        {
+          "concept id": "FMA18257",
+          "name": "left epididymis",
+          "element file id": "FJ3136"
+        },
+        {
+          "concept id": "FMA30320",
+          "name": "duct",
+          "element file id": "FJ3136"
+        },
+        {
+          "concept id": "FMA61775",
+          "name": "physical anatomical entity",
+          "element file id": "FJ3136"
+        },
+        {
+          "concept id": "FMA62955",
+          "name": "anatomical entity",
+          "element file id": "FJ3136"
+        },
+        {
+          "concept id": "FMA67135",
+          "name": "anatomical structure",
+          "element file id": "FJ3136"
+        },
+        {
+          "concept id": "FMA67165",
+          "name": "material anatomical entity",
+          "element file id": "FJ3136"
+        },
+        {
+          "concept id": "FMA67619",
+          "name": "organ region",
+          "element file id": "FJ3136"
+        },
+        {
+          "concept id": "FMA82472",
+          "name": "cardinal organ part",
+          "element file id": "FJ3136"
+        },
+        {
+          "concept id": "FMA86140",
+          "name": "organ segment",
+          "element file id": "FJ3136"
+        }
+      ],
+      "sourceFrame": "BodyParts3D adult male whole-body coordinates; (x,z,-y)/1000 to metres, Float32; no app registration",
+      "ontologyLabel": "Left epididymis"
+    },
+    {
+      "id": "ep-male-r-0",
+      "reference": "male",
+      "group": "right",
+      "side": "right",
+      "sourceSide": "right",
+      "role": "FMA18256",
+      "sourceId": "bp3d-epididymis",
+      "sourceFile": "FJ3141.obj",
+      "sourceMesh": "FJ3141",
+      "sourceNode": null,
+      "sourceParent": null,
+      "sourceName": "Right epididymis",
+      "sourceLabel": "Right epididymis",
+      "sourceConcept": "FMA18256",
+      "sourceHeader": {
+        "Compatibility version": "4.0",
+        "File ID": "FJ3141",
+        "Representation ID": "BP8141",
+        "Build-up logic": "FMA 3.0 is_a",
+        "Concept ID": "FMA18256",
+        "English name": "Right epididymis",
+        "Bounds(mm)": "(-26.083400,-159.387000,700.684000)-(-16.716200,-140.176000,724.878000)",
+        "Volume(cm3)": "1.005400"
+      },
+      "sourceHeaderComments": [
+        "#",
+        "# The license for this database is specified in the Creative Commons Attribution-Share Alike 2.1 Japan. If you use data from this database, please be sure attribute this database as follows: \"BodyParts3D, (c)  The Database Center for Life Science licensed under CC Attribution-Share Alike 2.1 Japan\".",
+        "# http://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+        "#",
+        "#",
+        "# Compatibility version : 4.0",
+        "# File ID : FJ3141",
+        "# Representation ID : BP8141",
+        "# Build-up logic : FMA 3.0 is_a",
+        "# Concept ID : FMA18256",
+        "# English name : Right epididymis",
+        "# Bounds(mm): (-26.083400,-159.387000,700.684000)-(-16.716200,-140.176000,724.878000)",
+        "# Volume(cm3): 1.005400",
+        "#"
+      ],
+      "sourceExtras": {
+        "Compatibility version": "4.0",
+        "File ID": "FJ3141",
+        "Representation ID": "BP8141",
+        "Build-up logic": "FMA 3.0 is_a",
+        "Concept ID": "FMA18256",
+        "English name": "Right epididymis",
+        "Bounds(mm)": "(-26.083400,-159.387000,700.684000)-(-16.716200,-140.176000,724.878000)",
+        "Volume(cm3)": "1.005400"
+      },
+      "sourceAttributes": {
+        "positions": "v",
+        "normals": "vn",
+        "faces": "f"
+      },
+      "sourceSHA256": "23469ccd7ac340ef3f4184fb850c7658420e9f7f294d91331f10cb3187824bf5",
+      "identityUncertain": false,
+      "provenanceConflict": false,
+      "bytes": 9322,
+      "vertices": 115,
+      "positions": 115,
+      "normals": 115,
+      "triangles": 76,
+      "sourcePositionFloat64SHA256": "e34d3628509b61ade624d6b3ff384d4dcf77d2ac37f5d7fc254ce4a3fd3bb1be",
+      "sourceNormalFloat64SHA256": "e85dbac4a4252f47f9ad01155a2a310c5dc8c0d0cce7fb95fdffb2b3d1c3eaec",
+      "positionSHA256": "8da878c6a6f53fc98303c4f22cf50e01649e39f2e517fd548ea5bd2a9b8408b8",
+      "normalSHA256": "179cd9ff7c53fce75eebcb73ea06f9af68e30937c540bfc423bd8a08a81a8b7b",
+      "indexSHA256": "f0d9b41b3735b9ede7e2f6f735c0658f4dd35ce43576e28acdb03cb726f434e9",
+      "convertedPositionSHA256": "8da878c6a6f53fc98303c4f22cf50e01649e39f2e517fd548ea5bd2a9b8408b8",
+      "convertedNormalSHA256": "179cd9ff7c53fce75eebcb73ea06f9af68e30937c540bfc423bd8a08a81a8b7b",
+      "u32IndexSHA256": "f0d9b41b3735b9ede7e2f6f735c0658f4dd35ce43576e28acdb03cb726f434e9",
+      "sourceBoundsMM": [
+        [
+          -26.0834,
+          -159.387,
+          700.684
+        ],
+        [
+          -16.7162,
+          -140.176,
+          724.878
+        ]
+      ],
+      "bounds": [
+        [
+          -0.02608340047299862,
+          0.7006840109825134,
+          0.14017599821090698
+        ],
+        [
+          -0.01671620085835457,
+          0.7248780131340027,
+          0.15938700735569
+        ]
+      ],
+      "convertedBoundsM": [
+        [
+          -0.02608340047299862,
+          0.7006840109825134,
+          0.14017599821090698
+        ],
+        [
+          -0.01671620085835457,
+          0.7248780131340027,
+          0.15938700735569
+        ]
+      ],
+      "sourceIndexTopology": {
+        "vertices": 115,
+        "usedVertices": 115,
+        "edges": 170,
+        "faces": 76,
+        "boundaryEdges": 112,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 21,
+        "eulerCharacteristic": 21
+      },
+      "sourceCoordinateWeldedTopology": {
+        "vertices": 38,
+        "usedVertices": 38,
+        "edges": 114,
+        "faces": 76,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 1,
+        "eulerCharacteristic": 0
+      },
+      "coordinateWeldedTopology": {
+        "vertices": 38,
+        "usedVertices": 38,
+        "edges": 114,
+        "faces": 76,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 1,
+        "eulerCharacteristic": 0
+      },
+      "sourceIndexBoundaryEdges": 112,
+      "sourceIndexNonManifoldEdges": 0,
+      "coordinateWeldedBoundaryEdges": 0,
+      "coordinateWeldedNonManifoldEdges": 0,
+      "repeatedIndexTriangles": 0,
+      "zeroAreaSourceTriangles": 0,
+      "zeroAreaConvertedTriangles": 0,
+      "duplicatePositionOnlyTriangles": 0,
+      "duplicateOrientedPositionNormalTriangles": 0,
+      "duplicateUnorientedPositionNormalTriangles": 0,
+      "sourceDuplicatePositionOnlyTriangles": 0,
+      "normalLengthRange": [
+        0.9999993443489075,
+        1.0000005960464478
+      ],
+      "allConceptMappings": [
+        {
+          "concept id": "FMA18255",
+          "name": "epididymis",
+          "element file id": "FJ3141"
+        },
+        {
+          "concept id": "FMA18256",
+          "name": "right epididymis",
+          "element file id": "FJ3141"
+        },
+        {
+          "concept id": "FMA30320",
+          "name": "duct",
+          "element file id": "FJ3141"
+        },
+        {
+          "concept id": "FMA61775",
+          "name": "physical anatomical entity",
+          "element file id": "FJ3141"
+        },
+        {
+          "concept id": "FMA62955",
+          "name": "anatomical entity",
+          "element file id": "FJ3141"
+        },
+        {
+          "concept id": "FMA67135",
+          "name": "anatomical structure",
+          "element file id": "FJ3141"
+        },
+        {
+          "concept id": "FMA67165",
+          "name": "material anatomical entity",
+          "element file id": "FJ3141"
+        },
+        {
+          "concept id": "FMA67619",
+          "name": "organ region",
+          "element file id": "FJ3141"
+        },
+        {
+          "concept id": "FMA82472",
+          "name": "cardinal organ part",
+          "element file id": "FJ3141"
+        },
+        {
+          "concept id": "FMA86140",
+          "name": "organ segment",
+          "element file id": "FJ3141"
+        }
+      ],
+      "sourceFrame": "BodyParts3D adult male whole-body coordinates; (x,z,-y)/1000 to metres, Float32; no app registration",
+      "ontologyLabel": "Right epididymis"
+    }
+  ],
+  "totals": {
+    "objects": 2,
+    "positions": 299,
+    "normals": 299,
+    "triangles": 314
+  },
+  "coverage": {
+    "male": 2,
+    "otherReference": 0
+  },
+  "exactTrianglePairChecks": [
+    {
+      "a": "ep-male-l-0",
+      "b": "ep-male-r-0",
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0,
+      "exactSourceFloat64PositionOnlyTriangles": 0
+    }
+  ],
+  "exactTriangleOverlaps": [],
+  "aggregateExcluded": {
+    "concept": "FMA18255",
+    "representation": "BP8142",
+    "elements": [
+      "FJ3136",
+      "FJ3141"
+    ],
+    "reason": "Generic epididymis concept aggregates the exact left/right elements; not an additional independent organ."
+  },
+  "transformations": [
+    "All source Float64 OBJ positions/normals retained before documented conversion. Runtime positions=(x,z,-y)*0.001 then Float32; normals=(nx,nz,-ny) then Float32, no renormalization; unchanged ordered UInt32 indices.",
+    "No source repair, welding, smoothing, further decimation, mirroring, spatial registration or inferred internal tissue. Source reduction is inherited."
+  ],
+  "caveats": [
+    "Two supplied reduced whole-organ surfaces only. No head/body/tail, coiled internal duct, vascular tree, duct connections or cell geometry segmented.",
+    "Adult male constructed reference, not raw scan or independent population/donor-sex comparison. No source age/puberty stage, sperm maturation, measured transport, fertility or endocrine measurement assigned.",
+    "Computational topology and exact overlap checks do not establish anatomical accuracy, functional closure or organ transport.",
+    "Raw header volumes/bounds are retained as source metadata, not app measurements.",
+    "Source-index meshes retain normal-seam coordinate duplicates: left114/right112 boundary edges and11/21 components. Exact-coordinate welding for analysis gives zero boundaries/nonmanifold edges, one component each; leftEuler2 and rightEuler0. Originals are not welded or repaired. The right coarse one-handle topology is not an identified internal duct or proof of luminal patency."
+  ]
+}

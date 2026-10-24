@@ -1,0 +1,79 @@
+{
+  "status": "passed",
+  "release": "0.33.0",
+  "entries": 2,
+  "originalFiles": 2,
+  "verticesCompared": 299,
+  "normalsCompared": 299,
+  "orderedTrianglesCompared": 314,
+  "topology": {
+    "ep-male-l-0": {
+      "sourceIndex": {
+        "vertices": 184,
+        "usedVertices": 184,
+        "edges": 414,
+        "faces": 238,
+        "boundaryEdges": 114,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 11,
+        "eulerCharacteristic": 8
+      },
+      "coordinateAnalysis": {
+        "vertices": 121,
+        "usedVertices": 121,
+        "edges": 357,
+        "faces": 238,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 1,
+        "eulerCharacteristic": 2
+      },
+      "positionOnlyDuplicateTrianglesEitherWinding": 0,
+      "runtimeWelded": false
+    },
+    "ep-male-r-0": {
+      "sourceIndex": {
+        "vertices": 115,
+        "usedVertices": 115,
+        "edges": 170,
+        "faces": 76,
+        "boundaryEdges": 112,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 21,
+        "eulerCharacteristic": 21
+      },
+      "coordinateAnalysis": {
+        "vertices": 38,
+        "usedVertices": 38,
+        "edges": 114,
+        "faces": 76,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 1,
+        "eulerCharacteristic": 0
+      },
+      "positionOnlyDuplicateTrianglesEitherWinding": 0,
+      "runtimeWelded": false
+    }
+  },
+  "positionOnlySharedTrianglesEitherWinding": 0,
+  "ontologyTermsVerified": 3,
+  "aggregateConceptDuplicated": false,
+  "prior3DAssetsPreserved": 44,
+  "assets": {
+    "assets/male-epididymis.glb": "e58b9f2ff5e3bd999070392f28e049abbf7238c91c244dc96ff4f8f134d144e8"
+  },
+  "medicalApproval": false,
+  "browserTested": false,
+  "limitations": [
+    "Independent original/source conversion, metadata and CPU geometry checks only; no scientific or actual browser3D/device acceptance."
+  ]
+}

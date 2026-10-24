@@ -1,0 +1,150 @@
+{
+  "version": "0.33.0",
+  "releaseDate": "2026-10-24",
+  "accessed": "2026-10-24",
+  "reviewStatus": "draft",
+  "expertReviewer": null,
+  "expertReviewedAt": null,
+  "medicalApproval": false,
+  "browserTested": false,
+  "license": "CC BY 4.0",
+  "inputs": [
+    {
+      "file": "FJ3136.obj",
+      "element": "FJ3136",
+      "concept": "FMA18257",
+      "side": "left",
+      "id": "ep-male-l-0",
+      "name": "Left epididymis",
+      "sourceId": "bp3d-epididymis",
+      "archiveMember": "isa_BP3D_4.0_obj_99/FJ3136.obj",
+      "archiveURL": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_BP3D_4.0_obj_99.zip",
+      "bytes": 17391,
+      "sha256": "b593e1536bdf93f9c9115207e979d94df238d088e08509b2e2751d8d4ebcd52a",
+      "metadata": "isa_element_parts.txt",
+      "metadataSHA256": "a3de74423f943b0d724ae8f59b3a817f87c423a544f8db98113b1980817cbeaf",
+      "sourceVersion": "BodyParts3D4.0 IS-A99 supplied reduced OBJ",
+      "retainedRepositoryPath": "docs/source-archive/bp3d-epididymis/FJ3136.obj"
+    },
+    {
+      "file": "FJ3141.obj",
+      "element": "FJ3141",
+      "concept": "FMA18256",
+      "side": "right",
+      "id": "ep-male-r-0",
+      "name": "Right epididymis",
+      "sourceId": "bp3d-epididymis",
+      "archiveMember": "isa_BP3D_4.0_obj_99/FJ3141.obj",
+      "archiveURL": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_BP3D_4.0_obj_99.zip",
+      "bytes": 9322,
+      "sha256": "23469ccd7ac340ef3f4184fb850c7658420e9f7f294d91331f10cb3187824bf5",
+      "metadata": "isa_element_parts.txt",
+      "metadataSHA256": "a3de74423f943b0d724ae8f59b3a817f87c423a544f8db98113b1980817cbeaf",
+      "sourceVersion": "BodyParts3D4.0 IS-A99 supplied reduced OBJ",
+      "retainedRepositoryPath": "docs/source-archive/bp3d-epididymis/FJ3141.obj"
+    }
+  ],
+  "archive": {
+    "date": "2026-10-24",
+    "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_BP3D_4.0_obj_99.zip",
+    "archiveBytes": 142903898,
+    "fullArchiveSHA256": "40665852c49f218326590e204db91064a1ecfc3c6f8cbd7bbbcaac62c7cd409e",
+    "expectedArchiveSHA256": "40665852c49f218326590e204db91064a1ecfc3c6f8cbd7bbbcaac62c7cd409e",
+    "fullArchiveSHA256Verified": true,
+    "verification": "Retained same-day full upstream archive rehashed and all member CRCs rechecked independently for this audit.",
+    "members": 2234,
+    "objMembers": 2234,
+    "selected": [
+      {
+        "file": "FJ3136.obj",
+        "archiveMember": "isa_BP3D_4.0_obj_99/FJ3136.obj",
+        "crc32": "5b0f1366",
+        "compressedBytes": 5923,
+        "bytes": 17391,
+        "sha256": "b593e1536bdf93f9c9115207e979d94df238d088e08509b2e2751d8d4ebcd52a",
+        "sourceHeader": {
+          "Compatibility version": "4.0",
+          "File ID": "FJ3136",
+          "Representation ID": "BP8772",
+          "Build-up logic": "FMA 3.0 is_a",
+          "Concept ID": "FMA18257",
+          "English name": "Left epididymis",
+          "Bounds(mm)": "(12.996200,-159.580000,699.268000)-(23.883100,-139.330000,724.972000)",
+          "Volume(cm3)": "1.178700"
+        }
+      },
+      {
+        "file": "FJ3141.obj",
+        "archiveMember": "isa_BP3D_4.0_obj_99/FJ3141.obj",
+        "crc32": "9535df93",
+        "compressedBytes": 2908,
+        "bytes": 9322,
+        "sha256": "23469ccd7ac340ef3f4184fb850c7658420e9f7f294d91331f10cb3187824bf5",
+        "sourceHeader": {
+          "Compatibility version": "4.0",
+          "File ID": "FJ3141",
+          "Representation ID": "BP8141",
+          "Build-up logic": "FMA 3.0 is_a",
+          "Concept ID": "FMA18256",
+          "English name": "Right epididymis",
+          "Bounds(mm)": "(-26.083400,-159.387000,700.684000)-(-16.716200,-140.176000,724.878000)",
+          "Volume(cm3)": "1.005400"
+        }
+      }
+    ],
+    "retention": "Full ZIP excluded from delivery/repository. Exact selected OBJs, table snapshots and receipts retained for offline replay."
+  },
+  "assets": [
+    {
+      "file": "assets/male-epididymis.glb",
+      "bytes": 13056,
+      "sha256": "e58b9f2ff5e3bd999070392f28e049abbf7238c91c244dc96ff4f8f134d144e8",
+      "objects": 2,
+      "triangles": 314,
+      "source": "bp3d-epididymis",
+      "bounds": [
+        [
+          -0.02608340047299862,
+          0.6992679834365845,
+          0.13932999968528748
+        ],
+        [
+          0.023883100599050522,
+          0.7249720096588135,
+          0.15958000719547272
+        ]
+      ]
+    }
+  ],
+  "counts": {
+    "male": {
+      "objects": 2,
+      "vertices": 299,
+      "normals": 299,
+      "triangles": 314
+    }
+  },
+  "referenceCoverage": {
+    "male": 2,
+    "otherReference": 0
+  },
+  "preservation": {
+    "baseline": "sources/bp3d-epididymis/baseline-0.32-assets.json",
+    "sha256": "49a2922160778e23c76ee53d43304f29c4f5bac0d1208ebadb69b0b48d1b8db2",
+    "priorAssets": 44
+  },
+  "transformations": [
+    "Source OBJ vertex/normal order retained. Positions (x,z,-y)*0.001 from source millimetres to metres then Float32; normals (nx,nz,-ny) then Float32 without recomputation. All ordered triangles preserved as UInt32.",
+    "No app smoothing, further reduction, repair, runtime welding, mirroring, clipping or registration. Exact-coordinate welding is analysis only. Source materials replaced with teaching colours; display recentering does not alter stored coordinates. Full selected raw originals are outside the runtime web payload."
+  ],
+  "limitations": [
+    "Retained bounded HRA repository/catalogue evidence has no epididymis model. BodyParts3D supplies two unique reduced surfaces. This is bounded availability, not a universal absence claim.",
+    "Left FJ3136/FMA18257 and right FJ3141/FMA18256 retain their original identities. Generic FMA18255 aggregates these two elements and is not a third object. Constructed male reference and inherited source reduction are not population norms or a raw specimen scan.",
+    "Source-index normal seams produce114 left /112 right boundary edges and11/21 components. Exact-coordinate analysis yields121/38 unique positions, one component per surface and zero boundary/nonmanifold edges. Left Euler2 and right Euler0 are computational topology; the right coarse handle is not an identified epididymal duct or proof of patency. No runtime welding, repair, joined lumen or anatomical validity is inferred.",
+    "No source-segmented internal duct, epithelial lining, stereocilia, smooth muscle, vessels, sperm or other cell geometry. Source header bounds/volume strings are retained metadata, not app measurements. No source microscopic registration, sperm count, measured maturation/transport, puberty state or fertility assessment.",
+    "Twelve separate original teaching concepts distinguish coiled-duct context, section plane, pseudostratified epithelium, principal/basal cells, nonmotile stereocilia, polarity, basal lamina, muscle/stroma, luminal space and sperm symbols. The selected profile is not a traced source section or a universal head/body/tail map.",
+    "Full upstream ZIP hash/member CRC receipts and exact raw originals/tables/licence are retained. Current publisher CC BY4.0 and historical OBJ CC BY-SA2.1 Japan notices remain distinct.",
+    "All44 prior runtime GLBs unchanged. Original university-referenced text/SVG with no copied external art or passages. Independent anatomy/histology/illustration, actual WebGL/device, accessibility and learner acceptance remain open."
+  ],
+  "browserInspectionRecord": "data/epididymis-browser-check.json"
+}

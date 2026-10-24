@@ -1,5 +1,5 @@
 {
-  "version": "0.32.0",
+  "version": "0.33.0",
   "modules": [
     {
       "id": "body",
@@ -9066,6 +9066,121 @@
           "id": "testis-leydig",
           "name": "Where are Leydig cells located in this generic tissue concept?",
           "href": "learn.html#mode=practice&question=testis-leydig",
+          "reference": null
+        }
+      ]
+    },
+    {
+      "id": "epididymis",
+      "title": "Epididymis & separate duct-lining concepts",
+      "href": "epididymis.html",
+      "targets": [
+        {
+          "id": "ep-male-l-0",
+          "name": "Left epididymis",
+          "href": "epididymis.html#structure=ep-male-l-0",
+          "reference": "bp3d-epididymis"
+        },
+        {
+          "id": "ep-male-r-0",
+          "name": "Right epididymis",
+          "href": "epididymis.html#structure=ep-male-r-0",
+          "reference": "bp3d-epididymis"
+        },
+        {
+          "id": "ep-s-duct",
+          "name": "Epididymal duct concept",
+          "href": "epididymis.html#stage=micro&part=ep-s-duct",
+          "reference": "yale-epididymal-profiles"
+        },
+        {
+          "id": "ep-s-section-plane",
+          "name": "Repeated duct profiles",
+          "href": "epididymis.html#stage=micro&part=ep-s-section-plane",
+          "reference": "yale-epididymal-profiles"
+        },
+        {
+          "id": "ep-s-epithelium",
+          "name": "Pseudostratified epithelium",
+          "href": "epididymis.html#stage=micro&part=ep-s-epithelium",
+          "reference": "columbia-epididymal-cells"
+        },
+        {
+          "id": "ep-s-principal",
+          "name": "Principal cell",
+          "href": "epididymis.html#stage=micro&part=ep-s-principal",
+          "reference": "columbia-epididymal-cells"
+        },
+        {
+          "id": "ep-s-basal",
+          "name": "Basal cell",
+          "href": "epididymis.html#stage=micro&part=ep-s-basal",
+          "reference": "columbia-epididymal-cells"
+        },
+        {
+          "id": "ep-s-stereocilia",
+          "name": "Nonmotile stereocilia",
+          "href": "epididymis.html#stage=micro&part=ep-s-stereocilia",
+          "reference": "columbia-epididymal-cells"
+        },
+        {
+          "id": "ep-s-polarity",
+          "name": "Apical and basal orientation",
+          "href": "epididymis.html#stage=micro&part=ep-s-polarity",
+          "reference": "leeds-epithelial-polarity"
+        },
+        {
+          "id": "ep-s-basal-lamina",
+          "name": "Epithelial basal lamina",
+          "href": "epididymis.html#stage=micro&part=ep-s-basal-lamina",
+          "reference": "leeds-epithelial-polarity"
+        },
+        {
+          "id": "ep-s-muscle",
+          "name": "Surrounding smooth muscle",
+          "href": "epididymis.html#stage=micro&part=ep-s-muscle",
+          "reference": "columbia-epididymal-cells"
+        },
+        {
+          "id": "ep-s-stroma",
+          "name": "Supporting connective tissue",
+          "href": "epididymis.html#stage=micro&part=ep-s-stroma",
+          "reference": "leeds-epithelial-polarity"
+        },
+        {
+          "id": "ep-s-lumen",
+          "name": "Epididymal duct lumen",
+          "href": "epididymis.html#stage=micro&part=ep-s-lumen",
+          "reference": "yale-epididymal-profiles"
+        },
+        {
+          "id": "ep-s-sperm",
+          "name": "Luminal sperm concept",
+          "href": "epididymis.html#stage=micro&part=ep-s-sperm",
+          "reference": "yale-epididymal-profiles"
+        },
+        {
+          "id": "epididymis-profiles",
+          "name": "What can several epididymal duct profiles in a section represent?",
+          "href": "learn.html#mode=practice&question=epididymis-profiles",
+          "reference": null
+        },
+        {
+          "id": "epididymis-stereocilia",
+          "name": "What are the long stereocilia on the principal-cell surface?",
+          "href": "learn.html#mode=practice&question=epididymis-stereocilia",
+          "reference": null
+        },
+        {
+          "id": "epididymis-basal",
+          "name": "Which description fits the short basal-cell example?",
+          "href": "learn.html#mode=practice&question=epididymis-basal",
+          "reference": null
+        },
+        {
+          "id": "epididymis-lumen",
+          "name": "Which item is the epididymal duct lumen?",
+          "href": "learn.html#mode=practice&question=epididymis-lumen",
           "reference": null
         }
       ]

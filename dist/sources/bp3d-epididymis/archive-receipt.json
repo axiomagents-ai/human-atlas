@@ -1,0 +1,50 @@
+{
+  "date": "2026-10-24",
+  "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_BP3D_4.0_obj_99.zip",
+  "archiveBytes": 142903898,
+  "fullArchiveSHA256": "40665852c49f218326590e204db91064a1ecfc3c6f8cbd7bbbcaac62c7cd409e",
+  "expectedArchiveSHA256": "40665852c49f218326590e204db91064a1ecfc3c6f8cbd7bbbcaac62c7cd409e",
+  "fullArchiveSHA256Verified": true,
+  "verification": "Retained same-day full upstream archive rehashed and all member CRCs rechecked independently for this audit.",
+  "members": 2234,
+  "objMembers": 2234,
+  "selected": [
+    {
+      "file": "FJ3136.obj",
+      "archiveMember": "isa_BP3D_4.0_obj_99/FJ3136.obj",
+      "crc32": "5b0f1366",
+      "compressedBytes": 5923,
+      "bytes": 17391,
+      "sha256": "b593e1536bdf93f9c9115207e979d94df238d088e08509b2e2751d8d4ebcd52a",
+      "sourceHeader": {
+        "Compatibility version": "4.0",
+        "File ID": "FJ3136",
+        "Representation ID": "BP8772",
+        "Build-up logic": "FMA 3.0 is_a",
+        "Concept ID": "FMA18257",
+        "English name": "Left epididymis",
+        "Bounds(mm)": "(12.996200,-159.580000,699.268000)-(23.883100,-139.330000,724.972000)",
+        "Volume(cm3)": "1.178700"
+      }
+    },
+    {
+      "file": "FJ3141.obj",
+      "archiveMember": "isa_BP3D_4.0_obj_99/FJ3141.obj",
+      "crc32": "9535df93",
+      "compressedBytes": 2908,
+      "bytes": 9322,
+      "sha256": "23469ccd7ac340ef3f4184fb850c7658420e9f7f294d91331f10cb3187824bf5",
+      "sourceHeader": {
+        "Compatibility version": "4.0",
+        "File ID": "FJ3141",
+        "Representation ID": "BP8141",
+        "Build-up logic": "FMA 3.0 is_a",
+        "Concept ID": "FMA18256",
+        "English name": "Right epididymis",
+        "Bounds(mm)": "(-26.083400,-159.387000,700.684000)-(-16.716200,-140.176000,724.878000)",
+        "Volume(cm3)": "1.005400"
+      }
+    }
+  ],
+  "retention": "Full ZIP excluded from delivery/repository. Exact selected OBJs, table snapshots and receipts retained for offline replay."
+}

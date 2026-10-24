@@ -1,0 +1,34 @@
+{
+  "date": "2026-10-24",
+  "earlierRepositoryPath": "dist/sources/bp3d-detail/isa_element_parts.txt",
+  "earlierSHA256": "ff0df5b446ab3cf5e6f7edeff2ee6ec181bee18ec6e71c0e964c7d72681e8761",
+  "earlierRows": 28132,
+  "retainedSameDayTable": "isa_element_parts.txt",
+  "retainedSHA256": "a3de74423f943b0d724ae8f59b3a817f87c423a544f8db98113b1980817cbeaf",
+  "retainedRows": 29549,
+  "wholeTableByteIdentical": false,
+  "selectedMappingsIdentical": true,
+  "selectedMappings": [
+    {
+      "concept id": "FMA18255",
+      "name": "epididymis",
+      "element file id": "FJ3136"
+    },
+    {
+      "concept id": "FMA18255",
+      "name": "epididymis",
+      "element file id": "FJ3141"
+    },
+    {
+      "concept id": "FMA18256",
+      "name": "right epididymis",
+      "element file id": "FJ3141"
+    },
+    {
+      "concept id": "FMA18257",
+      "name": "left epididymis",
+      "element file id": "FJ3136"
+    }
+  ],
+  "otherModulesModified": false
+}

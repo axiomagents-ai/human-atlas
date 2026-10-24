@@ -1,0 +1,72 @@
+{
+  "date": "2026-10-24",
+  "dataset": "BodyParts3D4.0 constructed adult male reference",
+  "sourceRepresentation": "Supplied reduced IS-A99 whole-organ surfaces, not raw donor scan or measured functional tissue.",
+  "publisherDownloadURL": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+  "publisherDescriptionURL": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/desc.html",
+  "publisherLicenseURL": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+  "license": "Current publisher CC BY4.0; legacy OBJ CC BY-SA2.1 Japan notice retained unchanged.",
+  "snapshots": "reused-snapshot-receipts.json",
+  "archive": "archive-receipt.json",
+  "inputs": [
+    {
+      "file": "FJ3136.obj",
+      "element": "FJ3136",
+      "concept": "FMA18257",
+      "side": "left",
+      "id": "ep-male-l-0",
+      "name": "Left epididymis",
+      "sourceId": "bp3d-epididymis",
+      "archiveMember": "isa_BP3D_4.0_obj_99/FJ3136.obj",
+      "archiveURL": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_BP3D_4.0_obj_99.zip",
+      "bytes": 17391,
+      "sha256": "b593e1536bdf93f9c9115207e979d94df238d088e08509b2e2751d8d4ebcd52a",
+      "metadata": "isa_element_parts.txt",
+      "metadataSHA256": "a3de74423f943b0d724ae8f59b3a817f87c423a544f8db98113b1980817cbeaf",
+      "sourceVersion": "BodyParts3D4.0 IS-A99 supplied reduced OBJ",
+      "retainedRepositoryPath": "docs/source-archive/bp3d-epididymis/FJ3136.obj"
+    },
+    {
+      "file": "FJ3141.obj",
+      "element": "FJ3141",
+      "concept": "FMA18256",
+      "side": "right",
+      "id": "ep-male-r-0",
+      "name": "Right epididymis",
+      "sourceId": "bp3d-epididymis",
+      "archiveMember": "isa_BP3D_4.0_obj_99/FJ3141.obj",
+      "archiveURL": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_BP3D_4.0_obj_99.zip",
+      "bytes": 9322,
+      "sha256": "23469ccd7ac340ef3f4184fb850c7658420e9f7f294d91331f10cb3187824bf5",
+      "metadata": "isa_element_parts.txt",
+      "metadataSHA256": "a3de74423f943b0d724ae8f59b3a817f87c423a544f8db98113b1980817cbeaf",
+      "sourceVersion": "BodyParts3D4.0 IS-A99 supplied reduced OBJ",
+      "retainedRepositoryPath": "docs/source-archive/bp3d-epididymis/FJ3141.obj"
+    }
+  ],
+  "selection": "LeftFMA18257/FJ3136/BP8772 and rightFMA18256/FJ3141/BP8141 only; genericFMA18255/BP8142 aggregate omitted as duplicate ownership.",
+  "ontology": "ontology-check.json",
+  "sourceGeometry": {
+    "objects": 2,
+    "positions": 299,
+    "normals": 299,
+    "triangles": 314
+  },
+  "sourceFrames": "Common BodyParts3D constructed male coordinates. Source frame is retained through documented axis/unit conversion; separate study modules are not joined or registered by the app.",
+  "transformation": [
+    "Positions=(x,z,-y)*0.001 then Float32; source normals=(nx,nz,-ny) then Float32 without recomputation; ordered triangle values unchanged as UInt32.",
+    "No further reduction, repair, smoothing, welding, mirroring, clipping, inferred ducts or app registration. Exact-coordinate welding is topology analysis only."
+  ],
+  "topologyInterpretation": "Source-index meshes retain normal-seam coordinate duplicates: left114/right112 boundary edges and11/21 components. Exact-coordinate welding for analysis gives zero boundaries/nonmanifold edges, one component each; leftEuler2 and rightEuler0. Originals are not welded or repaired. The right coarse one-handle topology is not an identified internal duct or proof of luminal patency.",
+  "missing": [
+    "Separately source-identified head/body/tail",
+    "Traced coiled internal epididymal duct or patent connected lumen",
+    "Testis/efferent-duct/vas-deferens joins",
+    "Epithelium, smooth-muscle layers, stereocilia or cell segmentation",
+    "Age/puberty/sperm maturation rates, fertility, quantitative transport or endocrine measurements"
+  ],
+  "reviewStatus": "draft",
+  "expertReviewer": null,
+  "expertReviewedAt": null,
+  "medicalApproval": false
+}
