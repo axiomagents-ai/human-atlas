@@ -1,0 +1,129 @@
+{
+  "_embedded" : {
+    "terms" : [ {
+      "iri" : "http://purl.obolibrary.org/obo/UBERON_0002485",
+      "lang" : "en",
+      "description" : [ "The minute canals that pass the prostatic secretions to the urethra." ],
+      "synonyms" : [ "duct of prostate gland", "duct of prostate", "prostate duct", "prostate gland duct", "prostatic duct" ],
+      "annotation" : {
+        "database_cross_reference" : [ "EMAPA:36568", "FMA:19580", "MA:0002785", "NCIT:C13102", "SCTID:362276000", "Wikipedia:Prostatic_ducts", "UMLS:C0227965" ],
+        "depiction" : [ "https://cdn.humanatlas.io/digital-objects/ref-organ/prostate-male/v1.2/assets/3d-vh-m-prostate.glb" ],
+        "id" : [ "UBERON:0002485" ]
+      },
+      "label" : "prostate duct",
+      "ontology_name" : "uberon",
+      "ontology_prefix" : "UBERON",
+      "ontology_iri" : "http://purl.obolibrary.org/obo/uberon.owl",
+      "is_obsolete" : false,
+      "term_replaced_by" : null,
+      "is_defining_ontology" : true,
+      "has_children" : true,
+      "is_root" : false,
+      "short_form" : "UBERON_0002485",
+      "obo_id" : "UBERON:0002485",
+      "in_subset" : [ "human_subset", "mouse_subset", "pheno_slim" ],
+      "obo_definition_citation" : [ {
+        "definition" : "The minute canals that pass the prostatic secretions to the urethra.",
+        "oboXrefs" : [ {
+          "database" : "MP",
+          "id" : "0009734",
+          "description" : null,
+          "url" : "http://purl.obolibrary.org/obo/MP_0009734"
+        } ]
+      } ],
+      "obo_xref" : [ {
+        "database" : "EMAPA",
+        "id" : "36568",
+        "description" : null,
+        "url" : "http://www.informatics.jax.org/vocab/gxd/anatomy/EMAPA:36568"
+      }, {
+        "database" : "FMA",
+        "id" : "19580",
+        "description" : null,
+        "url" : "http://purl.org/sig/ont/fma/19580"
+      }, {
+        "database" : "MA",
+        "id" : "0002785",
+        "description" : null,
+        "url" : "http://www.informatics.jax.org/searches/AMA.cgi?id=MA:0002785"
+      }, {
+        "database" : "NCIT",
+        "id" : "C13102",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/NCIT_C13102"
+      }, {
+        "database" : "SCTID",
+        "id" : "362276000",
+        "description" : null,
+        "url" : "http://purl.bioontology.org/ontology/SNOMEDCT/362276000"
+      }, {
+        "database" : "Wikipedia",
+        "id" : "Prostatic_ducts",
+        "description" : null,
+        "url" : "http://en.wikipedia.org/wiki/Prostatic_ducts"
+      }, {
+        "database" : "UMLS",
+        "id" : "C0227965",
+        "description" : "ncithesaurus:Prostatic_Duct",
+        "url" : "https://uts.nlm.nih.gov/uts/umls/concept/C0227965"
+      } ],
+      "obo_synonym" : null,
+      "is_preferred_root" : false,
+      "_links" : {
+        "self" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002485?lang=en"
+        },
+        "parents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002485/parents"
+        },
+        "ancestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002485/ancestors"
+        },
+        "hierarchicalParents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002485/hierarchicalParents"
+        },
+        "hierarchicalAncestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002485/hierarchicalAncestors"
+        },
+        "jstree" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002485/jstree"
+        },
+        "children" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002485/children"
+        },
+        "descendants" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002485/descendants"
+        },
+        "hierarchicalChildren" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002485/hierarchicalChildren"
+        },
+        "hierarchicalDescendants" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002485/hierarchicalDescendants"
+        },
+        "graph" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002485/graph"
+        },
+        "part_of" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002485/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FBFO_0000050"
+        },
+        "develops_from" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002485/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002202"
+        },
+        "contributes_to_morphology_of" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002485/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002433"
+        }
+      }
+    } ]
+  },
+  "_links" : {
+    "self" : {
+      "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?obo_id=UBERON%3A0002485"
+    }
+  },
+  "page" : {
+    "size" : 1,
+    "totalElements" : 1,
+    "totalPages" : 1,
+    "number" : 0
+  }
+}

@@ -1,0 +1,51 @@
+"""Exact current HRA prostate selection; no source repair or spatial registration."""
+from pathlib import Path
+import json,struct,hashlib,sys
+import numpy as np
+ROOT=Path(__file__).resolve().parents[1];D=ROOT/'dist';S=Path(sys.argv[1]);R=D/'sources/hra-prostate';R.mkdir(exist_ok=True);A=ROOT/'docs/source-archive/hra-prostate';A.mkdir(parents=True,exist_ok=True)
+H=lambda b:hashlib.sha256(b).hexdigest();J=lambda p:json.loads(p.read_text());W=lambda p,j:p.write_text(json.dumps(j,indent=2)+'\n');V='0.35.0'
+PIN='b456bf89571b8ad46f7c01941cdc45d6c2176c1554849755b009819231142321';NODES={8,9,11,12,13,14,16,17,19,20,22,23,25,26}
+base=R/'baseline-0.34-assets.json'
+if not base.exists():W(base,{'release':'0.34.0','assets':J(D/'data/assets.json')})
+manifest=J(S/'delivery-manifest.json')
+for section,target in [('deployEvidence',R),('archiveOnly',A)]:
+ for x in manifest[section]:
+  raw=(S/x['file']).read_bytes();assert len(raw)==x['bytes'] and H(raw)==x['sha256'];p=target/x['file'];p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes(raw)
+W(R/'delivery-manifest.json',manifest)
+selected=J(S/'selected.json');inputs=J(S/'inputs.json');assert {r['sourceNode'] for r in selected}==NODES
+raw=(A/selected[0]['sourceFile']).read_bytes();assert H(raw)==PIN;n=struct.unpack_from('<I',raw,12)[0];doc=json.loads(raw[20:20+n]);binary=raw[28+n:];parents={c:i for i,x in enumerate(doc['nodes']) for c in x.get('children',[])}
+def arr(idx):
+ a=doc['accessors'][idx];bv=doc['bufferViews'][a['bufferView']];dt=np.dtype({5121:'u1',5123:'<u2',5125:'<u4',5126:'<f4'}[a['componentType']]);w={'SCALAR':1,'VEC3':3,'VEC4':4}[a['type']];assert not a.get('sparse') and not a.get('normalized')
+ return np.ndarray((a['count'],w),dtype=dt,buffer=binary,offset=bv.get('byteOffset',0)+a.get('byteOffset',0),strides=(bv.get('byteStride',dt.itemsize*w),dt.itemsize)).copy()
+records=[];objects=[]
+for item in selected:
+ ni=item['sourceNode'];node=doc['nodes'][ni];lineage=[ni];p=parents.get(ni)
+ while p is not None:lineage.append(p);p=parents.get(p)
+ assert all(not any(k in doc['nodes'][a] for k in ['matrix','translation','rotation','scale']) for a in lineage)
+ assert node['name']==item['sourceName'] and node['extras']==item['sourceExtras'] and node['mesh']==item['sourceMesh'];pr=doc['meshes'][node['mesh']]['primitives'][0];assert pr['attributes']==item['sourceAttributes'];p=arr(pr['attributes']['POSITION']).astype('<f4');normal=arr(pr['attributes']['NORMAL']).astype('<f4');f=arr(pr['indices']).astype('<u4').reshape(-1,3)
+ for a,k in [(p,'positionSHA256'),(normal,'normalSHA256'),(f,'indexSHA256')]:assert H(a.tobytes())==item[k]
+ assert len(p)==len(normal)==item['vertices'] and len(f)==item['triangles']
+ name=item.get('name') or item['sourceLabel']
+ if item['sourceSide'] in ['left','right'] and not name.lower().startswith(item['sourceSide']):name=item['sourceSide'].title()+' source '+name
+ note='Current HRA model v1.2; original coordinates, source names and geometry retained. Regional surfaces do not supply microscopic glands or cells. '
+ if item['identityUncertain']:
+  name='Unidentified object · '+item['sourceName'];note+='This source-name-only object has no ontology identity (both ontologyid and representation_of are "-"). It is excluded from the default recognized view; its name does not resolve its anatomy. '
+ if item['sourceIndexBoundaryEdges']:note+='The supplied surface has open boundaries; no app repair or measured tissue volume. '
+ if item['sourceNode'] in [11,12]:note+='This supplied duct object has 15 disconnected surface components. It is not a verified single connected patent duct. '
+ r={**item,'name':name,'summary':'A supplied HRA source region or structure, retained separately from the original glandular/cell illustration.','labelNote':note,'synonyms':[item['sourceName'],item['sourceLabel'],item['sourceConcept'],'prostate'],'sources':['hra-prostate'],'reviewStatus':'draft','expertReviewer':None,'expertReviewedAt':None,'contentVersion':V,'license':'CC BY 4.0','representation':'source-derived anatomical reconstruction'};records.append(r);objects.append((r,p,normal,f))
+assert len(records)==14 and sum(r['vertices'] for r in records)==70351 and sum(r['triangles'] for r in records)==140231
+b=bytearray();views=[];accessors=[];meshes=[];nodes=[]
+def acc(a,comp,kind,target,bounds=False):
+ b.extend(b'\0'*(-len(b)%4));off=len(b);b.extend(a.tobytes());views.append({'buffer':0,'byteOffset':off,'byteLength':a.nbytes,'target':target});v={'bufferView':len(views)-1,'componentType':comp,'count':len(a),'type':kind}
+ if bounds:v.update(min=a.min(0).tolist(),max=a.max(0).tolist())
+ accessors.append(v);return len(accessors)-1
+for r,p,n,f in objects:
+ pa=acc(p,5126,'VEC3',34962,True);na=acc(n,5126,'VEC3',34962);ia=acc(f.reshape(-1),5125,'SCALAR',34963);meshes.append({'name':r['id'],'primitives':[{'attributes':{'POSITION':pa,'NORMAL':na},'indices':ia,'material':0}]});nodes.append({'name':r['id'],'mesh':len(meshes)-1,'extras':{'structure_id':r['id'],'tissue_group':r['group'],'reference':'male','anatomy_role':r['role'],'source_file':r['sourceFile'],'source_node':r['sourceNode'],'source_name':r['sourceName'],'source_side':r['sourceSide']}})
+out={'asset':{'version':'2.0','generator':'Human Atlas exact HRA prostate selection '+V},'scene':0,'scenes':[{'nodes':list(range(len(nodes)))}],'nodes':nodes,'meshes':meshes,'materials':[{'doubleSided':True,'pbrMetallicRoughness':{'baseColorFactor':[.65,.35,.3,1],'metallicFactor':0,'roughnessFactor':.7}}],'buffers':[{'byteLength':len(b)}],'bufferViews':views,'accessors':accessors};j=json.dumps(out,separators=(',',':')).encode();j+=b' '*(-len(j)%4);payload=struct.pack('<III',0x46546c67,2,28+len(j)+len(b))+struct.pack('<II',len(j),0x4e4f534a)+j+struct.pack('<II',len(b),0x004e4942)+b;file='assets/male-prostate.glb';(D/file).write_bytes(payload)
+a={'file':file,'bytes':len(payload),'sha256':H(payload),'objects':14,'triangles':140231,'source':'hra-prostate','bounds':[np.min([r['bounds'][0] for r in records],0).tolist(),np.max([r['bounds'][1] for r in records],0).tolist()]}
+sources=J(R/'sources.json')+J(ROOT/'scripts/prostate-concept-sources.json')
+e={'version':V,'releaseDate':'2026-10-25','accessed':'2026-10-25','reviewStatus':'draft','expertReviewer':None,'expertReviewedAt':None,'medicalApproval':False,'browserTested':False,'license':'CC BY 4.0','inputs':inputs,'assets':[a],'counts':{'male':{'objects':14,'vertices':70351,'normals':70351,'triangles':140231}},'identityCoverage':{'labelled':13,'unidentified':1,'defaultVisible':13},'referenceCoverage':{'maleCatalogue':14,'otherReference':0},'currentComparison':'sources/hra-prostate/current-comparison.json','preservation':{'baseline':'sources/hra-prostate/'+base.name,'sha256':H(base.read_bytes()),'priorAssets':47},'transformations':['All14 selected current HRA v1.2 source objects retain exact original Float32 positions/normals and ordered index values, with UInt32 runtime indices. No selected node or ancestor transforms exist. Teaching materials replace source display colours; no source textures copied.','No app registration, rescaling, mirroring, repair, welding, smoothing, decimation or anatomical joining. Display-only recentering preserves stored source coordinates. Full current and historical originals are versioned outside the runtime web payload.','Source node9 COLOR_0 display attribute is omitted from runtime geometry; the full original attribute remains in retained source. Teaching colours replace it. Source normals are not recomputed.'],'limitations':['Fourteen selected core objects from18 supplied meshes: eight bilateral zone/stroma surfaces, apex/base, one identified duct, one unidentified source-name-only object, prostatic utricle and verumontanum. Four neighboring vas-deferens/seminal-vesicle/ejaculatory-duct objects are audited and excluded. No source prostatic urethra, microscopic glands/cells, complete pelvic tract or verified patent joins.','Current official model v1.2 (15June2024) is imported. All14 selected P/N/ordered-index arrays equal historical v1.1; current labels/FMA representation URIs correct earlier metadata issues. Only excluded vas objects change arrays and carry source TRS. Historical crosswalk phantom urethra was removed in current crosswalk; neither original GLB contains a urethra mesh.','Source node12 has ontologyid and representation_of both "-". Its name remains VH_M_prostate_duct_L without assigning a resolved identity or bilateral counterpart. Hidden by default; separately inspectable. Source node11 has a generic prostate-duct identity plus right-side source name, not a complete duct tree.','Selected source-index and coordinate-analysis boundaries total423: verumontanum126, apex84, base179 and central zones16/18. The two duct-labelled/source-named objects each have15 disconnected components and Euler0. Computational topology does not establish tissue volume, connectivity, lumen patency or anatomical accuracy. No runtime weld or repair.','Twelve separate original concepts distinguish a tubuloalveolar gland, lumen, variable epithelium, luminal secretory/basal cells, polarity, extracellular basal lamina, fibromuscular stroma and its connective/muscle components, duct concept and qualitative secretion. Selected basal cells lie beneath/beside luminal cells; no universal basal coverage or mandatory luminal-cell basal contact. No microscopic zone map or source registration.','No fixed cell ratios, complete cell inventory, measured secretion or contraction, hormone/PSA interpretation, disease, fertility or clinical assessment. Current source regions are separately reconstructed surfaces, not a population norm or histological diagnosis.','All47 earlier runtime GLBs remain unchanged. Original primary-source-referenced text/SVG, without copied art or passages. Independent anatomy/histology/illustration, actual WebGL/device, accessibility and learner acceptance remain open.'],'browserInspectionRecord':'data/prostate-browser-check.json'}
+for n,x in [('prostate',records),('prostate-sources',sources),('prostate-evidence',e)]:W(D/'data'/(n+'.json'),x)
+for name,items,key in [('assets',[a],'file'),('sources',sources,'id')]:
+ p=D/'data'/(name+'.json');old=J(p);ids={x[key] for x in items};W(p,[x for x in old if x[key] not in ids]+items)
+print(json.dumps({'asset':a,'objects':len(records)}))

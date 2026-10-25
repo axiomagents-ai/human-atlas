@@ -1,0 +1,421 @@
+{
+  "date": "2026-10-25",
+  "retainedSnapshotDate": "2026-10-24",
+  "upstreamCommit": "b036a91aaf7234f462b1249d4a5f4fb0e982f412",
+  "pathsExamined": 2292,
+  "matchingPaths": [
+    {
+      "path": "v1.1/asct-b/ASCT-B_VH_Prostate.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f76b16ea08df65dedaa59ea9523cfc8ee4d7af34",
+      "size": 7920,
+      "url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/git/blobs/f76b16ea08df65dedaa59ea9523cfc8ee4d7af34"
+    },
+    {
+      "path": "v1.1/docs/asct-b/prostate.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d5eeb43e7d716bec972f695229e9a1ec39624b6e",
+      "size": 1339,
+      "url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/git/blobs/d5eeb43e7d716bec972f695229e9a1ec39624b6e"
+    },
+    {
+      "path": "v1.1/docs/ref-organs/prostate-male.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d475a1b38b01c96235e6ac5741da4f1bd08011df",
+      "size": 1307,
+      "url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/git/blobs/d475a1b38b01c96235e6ac5741da4f1bd08011df"
+    },
+    {
+      "path": "v1.1/markdown/asct-b/prostate.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e06b02098bb089b294c115ec282717dcec69badd",
+      "size": 1864,
+      "url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/git/blobs/e06b02098bb089b294c115ec282717dcec69badd"
+    },
+    {
+      "path": "v1.1/markdown/ref-organs/prostate-male.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "de1cfd87cf86118ce572fc09a4bb6a343c9040d1",
+      "size": 1682,
+      "url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/git/blobs/de1cfd87cf86118ce572fc09a4bb6a343c9040d1"
+    },
+    {
+      "path": "v1.1/models/VH_M_Prostate.glb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d74971545911241008c2b54f8a75d083d76324b9",
+      "size": 4302984,
+      "url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/git/blobs/d74971545911241008c2b54f8a75d083d76324b9"
+    },
+    {
+      "path": "v1.1/xml/3dref_prostate_m.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "11eea4e03dad7c6ee321fa0f65b7453be62e5fd4",
+      "size": 3099,
+      "url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/git/blobs/11eea4e03dad7c6ee321fa0f65b7453be62e5fd4"
+    },
+    {
+      "path": "v1.1/xml/asct_prostate.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ed385edb199997d0dca3242f864992e40b54e7b8",
+      "size": 3367,
+      "url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/git/blobs/ed385edb199997d0dca3242f864992e40b54e7b8"
+    },
+    {
+      "path": "v1.2/2d-ftu/prostate_glandular_acinus_prostate.svg",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "d27dc925c63ffecb7c607ee7f82bec9478a10000",
+      "size": 6121440,
+      "url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/git/blobs/d27dc925c63ffecb7c607ee7f82bec9478a10000"
+    },
+    {
+      "path": "v1.2/asct-b/ASCT-B_VH_Prostate.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f76b16ea08df65dedaa59ea9523cfc8ee4d7af34",
+      "size": 7920,
+      "url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/git/blobs/f76b16ea08df65dedaa59ea9523cfc8ee4d7af34"
+    },
+    {
+      "path": "v1.2/docs/2d-ftu/prostate-prostate-glandular-acinus.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cfe9d30d7b7f323e0eede31300b0c38215ba6abf",
+      "size": 1326,
+      "url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/git/blobs/cfe9d30d7b7f323e0eede31300b0c38215ba6abf"
+    },
+    {
+      "path": "v1.2/docs/asct-b/prostate.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d5eeb43e7d716bec972f695229e9a1ec39624b6e",
+      "size": 1339,
+      "url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/git/blobs/d5eeb43e7d716bec972f695229e9a1ec39624b6e"
+    },
+    {
+      "path": "v1.2/docs/ref-organs/prostate-male.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "358fdadf8568e7488a5596c29742ab17eab2054b",
+      "size": 1307,
+      "url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/git/blobs/358fdadf8568e7488a5596c29742ab17eab2054b"
+    },
+    {
+      "path": "v1.2/markdown/2d-ftu/prostate-prostate-glandular-acinus.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "31aa217bc87f684739ae8538e59b96603343ddf2",
+      "size": 2000,
+      "url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/git/blobs/31aa217bc87f684739ae8538e59b96603343ddf2"
+    },
+    {
+      "path": "v1.2/markdown/asct-b/prostate.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b59b9bbb4816e2828d1af0d2aade7ec89c4c0fcb",
+      "size": 1866,
+      "url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/git/blobs/b59b9bbb4816e2828d1af0d2aade7ec89c4c0fcb"
+    },
+    {
+      "path": "v1.2/markdown/ref-organs/prostate-male.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f200a6a116ccc07fe422729a51766ba00d50db60",
+      "size": 1757,
+      "url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/git/blobs/f200a6a116ccc07fe422729a51766ba00d50db60"
+    },
+    {
+      "path": "v1.2/models/VH_M_Prostate.glb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4b6b933ff2940e7f4008e57473a06e4f84358be1",
+      "size": 4086328,
+      "url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/git/blobs/4b6b933ff2940e7f4008e57473a06e4f84358be1"
+    },
+    {
+      "path": "v1.2/xml/2d-ftu-prostate-prostate-glandular-acinus.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0148db212cddb3a428b8eb8f4d1b9eb4a52a2386",
+      "size": 3304,
+      "url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/git/blobs/0148db212cddb3a428b8eb8f4d1b9eb4a52a2386"
+    },
+    {
+      "path": "v1.2/xml/3dref_prostate_m.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6a92182ceafa547bfa82d27465075745369a0ec5",
+      "size": 3227,
+      "url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/git/blobs/6a92182ceafa547bfa82d27465075745369a0ec5"
+    },
+    {
+      "path": "v1.3/2d-ftu/2d-ftu-prostate-prostate-glandular-acinus.ai",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1edd93666b856188deb2be89730e3017c3e89ddf",
+      "size": 5705070,
+      "url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/git/blobs/1edd93666b856188deb2be89730e3017c3e89ddf"
+    },
+    {
+      "path": "v1.3/2d-ftu/2d-ftu-prostate-prostate-glandular-acinus.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4758ec357c288dccef77941693d74b46fdaf750c",
+      "size": 285289,
+      "url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/git/blobs/4758ec357c288dccef77941693d74b46fdaf750c"
+    },
+    {
+      "path": "v1.3/2d-ftu/2d-ftu-prostate-prostate-glandular-acinus.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6713500f67309cf5d8fb57de2cb9ad7800599e09",
+      "size": 1692181,
+      "url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/git/blobs/6713500f67309cf5d8fb57de2cb9ad7800599e09"
+    },
+    {
+      "path": "v1.3/asct-b/ASCT-B_VH_Prostate.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f76b16ea08df65dedaa59ea9523cfc8ee4d7af34",
+      "size": 7920,
+      "url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/git/blobs/f76b16ea08df65dedaa59ea9523cfc8ee4d7af34"
+    },
+    {
+      "path": "v1.3/docs/2d-ftu/2d-ftu-prostate-prostate-glandular-acinus.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5f8cfb8a03f7af7b0edb80fd12c47f4601e85ccb",
+      "size": 1333,
+      "url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/git/blobs/5f8cfb8a03f7af7b0edb80fd12c47f4601e85ccb"
+    },
+    {
+      "path": "v1.3/docs/asct-b/prostate.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d5eeb43e7d716bec972f695229e9a1ec39624b6e",
+      "size": 1339,
+      "url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/git/blobs/d5eeb43e7d716bec972f695229e9a1ec39624b6e"
+    },
+    {
+      "path": "v1.3/docs/ref-organs/prostate-male.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "358fdadf8568e7488a5596c29742ab17eab2054b",
+      "size": 1307,
+      "url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/git/blobs/358fdadf8568e7488a5596c29742ab17eab2054b"
+    },
+    {
+      "path": "v1.3/markdown/2d-ftu/2d-ftu-prostate-prostate-glandular-acinus.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bbc2c776d6b86d28fcf9d6154921608ad6f1c6ab",
+      "size": 3300,
+      "url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/git/blobs/bbc2c776d6b86d28fcf9d6154921608ad6f1c6ab"
+    },
+    {
+      "path": "v1.3/markdown/asct-b/prostate.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b59b9bbb4816e2828d1af0d2aade7ec89c4c0fcb",
+      "size": 1866,
+      "url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/git/blobs/b59b9bbb4816e2828d1af0d2aade7ec89c4c0fcb"
+    },
+    {
+      "path": "v1.3/markdown/ref-organs/prostate-male.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f200a6a116ccc07fe422729a51766ba00d50db60",
+      "size": 1757,
+      "url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/git/blobs/f200a6a116ccc07fe422729a51766ba00d50db60"
+    },
+    {
+      "path": "v1.3/models/VH_M_Prostate.glb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4b6b933ff2940e7f4008e57473a06e4f84358be1",
+      "size": 4086328,
+      "url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/git/blobs/4b6b933ff2940e7f4008e57473a06e4f84358be1"
+    },
+    {
+      "path": "v1.3/xml/2d-ftu-prostate-prostate-glandular-acinus.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d894842e899abca7cfcd03fa701241cdbfa22fb6",
+      "size": 3475,
+      "url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/git/blobs/d894842e899abca7cfcd03fa701241cdbfa22fb6"
+    },
+    {
+      "path": "v1.4/docs/2d-ftu/2d-ftu-prostate-prostate-glandular-acinus.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ecc8289d711e287df07f8433417c1c127799550e",
+      "size": 1361,
+      "url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/git/blobs/ecc8289d711e287df07f8433417c1c127799550e"
+    },
+    {
+      "path": "v1.4/docs/asct-b/asct-b-vh-prostate.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8c9a0337ed21cf4f2f03bb8726e33a86b2ae8dd3",
+      "size": 1315,
+      "url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/git/blobs/8c9a0337ed21cf4f2f03bb8726e33a86b2ae8dd3"
+    },
+    {
+      "path": "v1.4/docs/ref-organs/3d-vh-m-prostate.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "32f2bd7d1f8a9451524fa61f5a2792d4ffa4f70f",
+      "size": 1315,
+      "url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/git/blobs/32f2bd7d1f8a9451524fa61f5a2792d4ffa4f70f"
+    },
+    {
+      "path": "v1.4/markdown/2d-ftu/2d-ftu-prostate-prostate-glandular-acinus.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bbc2c776d6b86d28fcf9d6154921608ad6f1c6ab",
+      "size": 3300,
+      "url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/git/blobs/bbc2c776d6b86d28fcf9d6154921608ad6f1c6ab"
+    },
+    {
+      "path": "v1.4/markdown/asct-b/asct-b-vh-prostate.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b59b9bbb4816e2828d1af0d2aade7ec89c4c0fcb",
+      "size": 1866,
+      "url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/git/blobs/b59b9bbb4816e2828d1af0d2aade7ec89c4c0fcb"
+    },
+    {
+      "path": "v1.4/markdown/ref-organs/3d-vh-m-prostate.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f200a6a116ccc07fe422729a51766ba00d50db60",
+      "size": 1757,
+      "url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/git/blobs/f200a6a116ccc07fe422729a51766ba00d50db60"
+    },
+    {
+      "path": "v2.0/2d-ftu/2d-ftu-prostate-prostate-glandular-acinus.ai",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4bf252b92cad64dba174514ad7486c34897f5528",
+      "size": 5904497,
+      "url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/git/blobs/4bf252b92cad64dba174514ad7486c34897f5528"
+    },
+    {
+      "path": "v2.0/2d-ftu/2d-ftu-prostate-prostate-glandular-acinus.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4758ec357c288dccef77941693d74b46fdaf750c",
+      "size": 285289,
+      "url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/git/blobs/4758ec357c288dccef77941693d74b46fdaf750c"
+    },
+    {
+      "path": "v2.0/2d-ftu/2d-ftu-prostate-prostate-glandular-acinus.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a36340627b82df95ef9d6adf18e9618296d6304f",
+      "size": 1829661,
+      "url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/git/blobs/a36340627b82df95ef9d6adf18e9618296d6304f"
+    },
+    {
+      "path": "v2.0/asct-b/asct-b-vh-prostate.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7a1914d082d21cd378175a9911e9af3a548ef5af",
+      "size": 8852,
+      "url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/git/blobs/7a1914d082d21cd378175a9911e9af3a548ef5af"
+    },
+    {
+      "path": "v2.0/docs/2d-ftu/2d-ftu-prostate-prostate-glandular-acinus.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ecc8289d711e287df07f8433417c1c127799550e",
+      "size": 1361,
+      "url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/git/blobs/ecc8289d711e287df07f8433417c1c127799550e"
+    },
+    {
+      "path": "v2.0/docs/asct-b/asct-b-vh-prostate.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8c9a0337ed21cf4f2f03bb8726e33a86b2ae8dd3",
+      "size": 1315,
+      "url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/git/blobs/8c9a0337ed21cf4f2f03bb8726e33a86b2ae8dd3"
+    },
+    {
+      "path": "v2.0/docs/ref-organs/3d-vh-m-prostate.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "32f2bd7d1f8a9451524fa61f5a2792d4ffa4f70f",
+      "size": 1315,
+      "url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/git/blobs/32f2bd7d1f8a9451524fa61f5a2792d4ffa4f70f"
+    },
+    {
+      "path": "v2.0/markdown/2d-ftu/2d-ftu-prostate-prostate-glandular-acinus.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "133b71c4f42abece4088f2db5ce5e0ba300f0078",
+      "size": 3312,
+      "url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/git/blobs/133b71c4f42abece4088f2db5ce5e0ba300f0078"
+    },
+    {
+      "path": "v2.0/markdown/asct-b/asct-b-vh-prostate.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "08a5c30c6367d090f36bb8374d1655ea2a30ac64",
+      "size": 2215,
+      "url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/git/blobs/08a5c30c6367d090f36bb8374d1655ea2a30ac64"
+    },
+    {
+      "path": "v2.0/markdown/ref-organs/3d-vh-m-prostate.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f200a6a116ccc07fe422729a51766ba00d50db60",
+      "size": 1757,
+      "url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/git/blobs/f200a6a116ccc07fe422729a51766ba00d50db60"
+    },
+    {
+      "path": "v2.0/xml/2d-ftu-prostate-prostate-glandular-acinus.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c87a75ddf07edc21f4422d0c1913ca6e395478c5",
+      "size": 3650,
+      "url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/git/blobs/c87a75ddf07edc21f4422d0c1913ca6e395478c5"
+    },
+    {
+      "path": "v2.0/xml/asct-b-vh-prostate.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "29b9ba0df607aea4336975d78c1f95c7a18d919b",
+      "size": 3687,
+      "url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/git/blobs/29b9ba0df607aea4336975d78c1f95c7a18d919b"
+    }
+  ],
+  "catalogueEntriesExamined": 88,
+  "matchingCatalogue": [
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/prostate-male",
+      "@type": "Catalog",
+      "title": "prostate-male",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    }
+  ],
+  "boundedDiscovery": "Retained catalogue confirms prostate male. Fresh current organ page marks v1.2 latest; currentmetadata declared exactGLB/crosswalk distributions. Currentv1.2 fetched directly fromthoseURLs. No blanketHRAabsence claim.",
+  "freshOrganPage": "current/page.html",
+  "freshMetadata": "current/latest-metadata.json",
+  "historicalMetadata": "3d-vh-m-prostate.md",
+  "historicalCandidate": "VH_M_Prostate.glb",
+  "alternativeBP3DCandidate": {
+    "concept": "FMA9600",
+    "element": "FJ3139",
+    "isaRepresentation": "BP8469",
+    "partofRepresentation": "BP9784",
+    "reasonNotChosen": "HRA authenticcurrent provides14selectedprostate-core surfaces, richer than a coarse whole-gland BP3D surface. Only retainedtablemapping checked; alternative geometry not imported."
+  }
+}

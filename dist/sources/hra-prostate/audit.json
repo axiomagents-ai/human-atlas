@@ -1,0 +1,1579 @@
+{
+  "date": "2026-10-25",
+  "dataset": "HRA Visible Human Male prostate modelv1.2; underlying creation15June2024",
+  "rawFile": "3d-vh-m-prostate.glb",
+  "rawSHA256": "b456bf89571b8ad46f7c01941cdc45d6c2176c1554849755b009819231142321",
+  "rawBytes": 4086520,
+  "sourceNodeCount": 27,
+  "sourceMeshCount": 18,
+  "allPrimitivesAudited": 18,
+  "selected": 14,
+  "identifiedSelected": 13,
+  "unidentifiedNodes": [
+    "pr-male-12"
+  ],
+  "withheldNodes": [
+    "pr-male-3",
+    "pr-male-4",
+    "pr-male-5",
+    "pr-male-6"
+  ],
+  "selectedTotals": {
+    "objects": 14,
+    "positions": 70351,
+    "normals": 70351,
+    "triangles": 140231
+  },
+  "allTotals": {
+    "objects": 18,
+    "positions": 112596,
+    "normals": 112596,
+    "triangles": 224676
+  },
+  "sourceAsset": {
+    "version": "2.0",
+    "generator": "babylon.js glTF exporter for Autodesk MAYA 2023.2 v20220923.2"
+  },
+  "selectedNodeTransforms": false,
+  "allHierarchy": "source-hierarchy.json",
+  "exactTrianglePairChecks": [
+    {
+      "a": "pr-male-3",
+      "b": "pr-male-4",
+      "selectedPair": false,
+      "coordinateFrame": "raw local attributes; incomparable for source-TRS nodes",
+      "sourceTransformPresent": true,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-3",
+      "b": "pr-male-5",
+      "selectedPair": false,
+      "coordinateFrame": "raw local attributes; incomparable for source-TRS nodes",
+      "sourceTransformPresent": true,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-3",
+      "b": "pr-male-6",
+      "selectedPair": false,
+      "coordinateFrame": "raw local attributes; incomparable for source-TRS nodes",
+      "sourceTransformPresent": true,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-3",
+      "b": "pr-male-8",
+      "selectedPair": false,
+      "coordinateFrame": "raw local attributes; incomparable for source-TRS nodes",
+      "sourceTransformPresent": true,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-3",
+      "b": "pr-male-9",
+      "selectedPair": false,
+      "coordinateFrame": "raw local attributes; incomparable for source-TRS nodes",
+      "sourceTransformPresent": true,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-3",
+      "b": "pr-male-11",
+      "selectedPair": false,
+      "coordinateFrame": "raw local attributes; incomparable for source-TRS nodes",
+      "sourceTransformPresent": true,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-3",
+      "b": "pr-male-12",
+      "selectedPair": false,
+      "coordinateFrame": "raw local attributes; incomparable for source-TRS nodes",
+      "sourceTransformPresent": true,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-3",
+      "b": "pr-male-13",
+      "selectedPair": false,
+      "coordinateFrame": "raw local attributes; incomparable for source-TRS nodes",
+      "sourceTransformPresent": true,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-3",
+      "b": "pr-male-14",
+      "selectedPair": false,
+      "coordinateFrame": "raw local attributes; incomparable for source-TRS nodes",
+      "sourceTransformPresent": true,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-3",
+      "b": "pr-male-16",
+      "selectedPair": false,
+      "coordinateFrame": "raw local attributes; incomparable for source-TRS nodes",
+      "sourceTransformPresent": true,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-3",
+      "b": "pr-male-17",
+      "selectedPair": false,
+      "coordinateFrame": "raw local attributes; incomparable for source-TRS nodes",
+      "sourceTransformPresent": true,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-3",
+      "b": "pr-male-19",
+      "selectedPair": false,
+      "coordinateFrame": "raw local attributes; incomparable for source-TRS nodes",
+      "sourceTransformPresent": true,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-3",
+      "b": "pr-male-20",
+      "selectedPair": false,
+      "coordinateFrame": "raw local attributes; incomparable for source-TRS nodes",
+      "sourceTransformPresent": true,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-3",
+      "b": "pr-male-22",
+      "selectedPair": false,
+      "coordinateFrame": "raw local attributes; incomparable for source-TRS nodes",
+      "sourceTransformPresent": true,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-3",
+      "b": "pr-male-23",
+      "selectedPair": false,
+      "coordinateFrame": "raw local attributes; incomparable for source-TRS nodes",
+      "sourceTransformPresent": true,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-3",
+      "b": "pr-male-25",
+      "selectedPair": false,
+      "coordinateFrame": "raw local attributes; incomparable for source-TRS nodes",
+      "sourceTransformPresent": true,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-3",
+      "b": "pr-male-26",
+      "selectedPair": false,
+      "coordinateFrame": "raw local attributes; incomparable for source-TRS nodes",
+      "sourceTransformPresent": true,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-4",
+      "b": "pr-male-5",
+      "selectedPair": false,
+      "coordinateFrame": "raw local attributes; incomparable for source-TRS nodes",
+      "sourceTransformPresent": true,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-4",
+      "b": "pr-male-6",
+      "selectedPair": false,
+      "coordinateFrame": "raw local attributes; incomparable for source-TRS nodes",
+      "sourceTransformPresent": true,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-4",
+      "b": "pr-male-8",
+      "selectedPair": false,
+      "coordinateFrame": "raw local attributes; incomparable for source-TRS nodes",
+      "sourceTransformPresent": true,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-4",
+      "b": "pr-male-9",
+      "selectedPair": false,
+      "coordinateFrame": "raw local attributes; incomparable for source-TRS nodes",
+      "sourceTransformPresent": true,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-4",
+      "b": "pr-male-11",
+      "selectedPair": false,
+      "coordinateFrame": "raw local attributes; incomparable for source-TRS nodes",
+      "sourceTransformPresent": true,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-4",
+      "b": "pr-male-12",
+      "selectedPair": false,
+      "coordinateFrame": "raw local attributes; incomparable for source-TRS nodes",
+      "sourceTransformPresent": true,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-4",
+      "b": "pr-male-13",
+      "selectedPair": false,
+      "coordinateFrame": "raw local attributes; incomparable for source-TRS nodes",
+      "sourceTransformPresent": true,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-4",
+      "b": "pr-male-14",
+      "selectedPair": false,
+      "coordinateFrame": "raw local attributes; incomparable for source-TRS nodes",
+      "sourceTransformPresent": true,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-4",
+      "b": "pr-male-16",
+      "selectedPair": false,
+      "coordinateFrame": "raw local attributes; incomparable for source-TRS nodes",
+      "sourceTransformPresent": true,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-4",
+      "b": "pr-male-17",
+      "selectedPair": false,
+      "coordinateFrame": "raw local attributes; incomparable for source-TRS nodes",
+      "sourceTransformPresent": true,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-4",
+      "b": "pr-male-19",
+      "selectedPair": false,
+      "coordinateFrame": "raw local attributes; incomparable for source-TRS nodes",
+      "sourceTransformPresent": true,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-4",
+      "b": "pr-male-20",
+      "selectedPair": false,
+      "coordinateFrame": "raw local attributes; incomparable for source-TRS nodes",
+      "sourceTransformPresent": true,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-4",
+      "b": "pr-male-22",
+      "selectedPair": false,
+      "coordinateFrame": "raw local attributes; incomparable for source-TRS nodes",
+      "sourceTransformPresent": true,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-4",
+      "b": "pr-male-23",
+      "selectedPair": false,
+      "coordinateFrame": "raw local attributes; incomparable for source-TRS nodes",
+      "sourceTransformPresent": true,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-4",
+      "b": "pr-male-25",
+      "selectedPair": false,
+      "coordinateFrame": "raw local attributes; incomparable for source-TRS nodes",
+      "sourceTransformPresent": true,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-4",
+      "b": "pr-male-26",
+      "selectedPair": false,
+      "coordinateFrame": "raw local attributes; incomparable for source-TRS nodes",
+      "sourceTransformPresent": true,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-5",
+      "b": "pr-male-6",
+      "selectedPair": false,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-5",
+      "b": "pr-male-8",
+      "selectedPair": false,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-5",
+      "b": "pr-male-9",
+      "selectedPair": false,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-5",
+      "b": "pr-male-11",
+      "selectedPair": false,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-5",
+      "b": "pr-male-12",
+      "selectedPair": false,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-5",
+      "b": "pr-male-13",
+      "selectedPair": false,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-5",
+      "b": "pr-male-14",
+      "selectedPair": false,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-5",
+      "b": "pr-male-16",
+      "selectedPair": false,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-5",
+      "b": "pr-male-17",
+      "selectedPair": false,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-5",
+      "b": "pr-male-19",
+      "selectedPair": false,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-5",
+      "b": "pr-male-20",
+      "selectedPair": false,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-5",
+      "b": "pr-male-22",
+      "selectedPair": false,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-5",
+      "b": "pr-male-23",
+      "selectedPair": false,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-5",
+      "b": "pr-male-25",
+      "selectedPair": false,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-5",
+      "b": "pr-male-26",
+      "selectedPair": false,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-6",
+      "b": "pr-male-8",
+      "selectedPair": false,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-6",
+      "b": "pr-male-9",
+      "selectedPair": false,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-6",
+      "b": "pr-male-11",
+      "selectedPair": false,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-6",
+      "b": "pr-male-12",
+      "selectedPair": false,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-6",
+      "b": "pr-male-13",
+      "selectedPair": false,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-6",
+      "b": "pr-male-14",
+      "selectedPair": false,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-6",
+      "b": "pr-male-16",
+      "selectedPair": false,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-6",
+      "b": "pr-male-17",
+      "selectedPair": false,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-6",
+      "b": "pr-male-19",
+      "selectedPair": false,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-6",
+      "b": "pr-male-20",
+      "selectedPair": false,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-6",
+      "b": "pr-male-22",
+      "selectedPair": false,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-6",
+      "b": "pr-male-23",
+      "selectedPair": false,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-6",
+      "b": "pr-male-25",
+      "selectedPair": false,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-6",
+      "b": "pr-male-26",
+      "selectedPair": false,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-8",
+      "b": "pr-male-9",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-8",
+      "b": "pr-male-11",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-8",
+      "b": "pr-male-12",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-8",
+      "b": "pr-male-13",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-8",
+      "b": "pr-male-14",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-8",
+      "b": "pr-male-16",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-8",
+      "b": "pr-male-17",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-8",
+      "b": "pr-male-19",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-8",
+      "b": "pr-male-20",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-8",
+      "b": "pr-male-22",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-8",
+      "b": "pr-male-23",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-8",
+      "b": "pr-male-25",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-8",
+      "b": "pr-male-26",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-9",
+      "b": "pr-male-11",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-9",
+      "b": "pr-male-12",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-9",
+      "b": "pr-male-13",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-9",
+      "b": "pr-male-14",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-9",
+      "b": "pr-male-16",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-9",
+      "b": "pr-male-17",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-9",
+      "b": "pr-male-19",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-9",
+      "b": "pr-male-20",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-9",
+      "b": "pr-male-22",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-9",
+      "b": "pr-male-23",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-9",
+      "b": "pr-male-25",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-9",
+      "b": "pr-male-26",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-11",
+      "b": "pr-male-12",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-11",
+      "b": "pr-male-13",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-11",
+      "b": "pr-male-14",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-11",
+      "b": "pr-male-16",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-11",
+      "b": "pr-male-17",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-11",
+      "b": "pr-male-19",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-11",
+      "b": "pr-male-20",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-11",
+      "b": "pr-male-22",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-11",
+      "b": "pr-male-23",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-11",
+      "b": "pr-male-25",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-11",
+      "b": "pr-male-26",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-12",
+      "b": "pr-male-13",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-12",
+      "b": "pr-male-14",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-12",
+      "b": "pr-male-16",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-12",
+      "b": "pr-male-17",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-12",
+      "b": "pr-male-19",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-12",
+      "b": "pr-male-20",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-12",
+      "b": "pr-male-22",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-12",
+      "b": "pr-male-23",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-12",
+      "b": "pr-male-25",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-12",
+      "b": "pr-male-26",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-13",
+      "b": "pr-male-14",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-13",
+      "b": "pr-male-16",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-13",
+      "b": "pr-male-17",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-13",
+      "b": "pr-male-19",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-13",
+      "b": "pr-male-20",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-13",
+      "b": "pr-male-22",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-13",
+      "b": "pr-male-23",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-13",
+      "b": "pr-male-25",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-13",
+      "b": "pr-male-26",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-14",
+      "b": "pr-male-16",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-14",
+      "b": "pr-male-17",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-14",
+      "b": "pr-male-19",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-14",
+      "b": "pr-male-20",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-14",
+      "b": "pr-male-22",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-14",
+      "b": "pr-male-23",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-14",
+      "b": "pr-male-25",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-14",
+      "b": "pr-male-26",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-16",
+      "b": "pr-male-17",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-16",
+      "b": "pr-male-19",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-16",
+      "b": "pr-male-20",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-16",
+      "b": "pr-male-22",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-16",
+      "b": "pr-male-23",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-16",
+      "b": "pr-male-25",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-16",
+      "b": "pr-male-26",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-17",
+      "b": "pr-male-19",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-17",
+      "b": "pr-male-20",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-17",
+      "b": "pr-male-22",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-17",
+      "b": "pr-male-23",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-17",
+      "b": "pr-male-25",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-17",
+      "b": "pr-male-26",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-19",
+      "b": "pr-male-20",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-19",
+      "b": "pr-male-22",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-19",
+      "b": "pr-male-23",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-19",
+      "b": "pr-male-25",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-19",
+      "b": "pr-male-26",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-20",
+      "b": "pr-male-22",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-20",
+      "b": "pr-male-23",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-20",
+      "b": "pr-male-25",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-20",
+      "b": "pr-male-26",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-22",
+      "b": "pr-male-23",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-22",
+      "b": "pr-male-25",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-22",
+      "b": "pr-male-26",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-23",
+      "b": "pr-male-25",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-23",
+      "b": "pr-male-26",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    },
+    {
+      "a": "pr-male-25",
+      "b": "pr-male-26",
+      "selectedPair": true,
+      "coordinateFrame": "shared untransformed source coordinates",
+      "sourceTransformPresent": false,
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0
+    }
+  ],
+  "exactTriangleOverlaps": [],
+  "gaps": [
+    "No urethra geometry. Historicalv1.1 crosswalk named it without geometry; currentv1.2 removes that row.",
+    "Left prostate-duct named node12 lacks ontology identity and crosswalk row; do not borrow right identity.",
+    "No source microscopic acini, basal/luminal cells, glandular ducts at histological scale, smooth-muscle cells, nerve or blood-vessel trees.",
+    "Source zones are model-labelled macroscopic surfaces, not registered histology, measured histological boundaries, disease distribution or functional lumen proof.",
+    "No same-donor/app registration to earlier modules."
+  ]
+}

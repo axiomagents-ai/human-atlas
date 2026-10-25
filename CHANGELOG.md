@@ -1,5 +1,10 @@
 # Change log
 
+## 0.35.0 · 25 October 2026
+
+Adds current HRA prostate v1.2 core14 surfaces,12 separate glandular/stromal concepts,5 guided tasks and4 draft questions. Exact source geometry/current metadata retained; one unresolved object remains explicit and hidden by default, four neighbors excluded, no urethra or inferred patent joins. All47 earlier3D assets unchanged. Independent source/CPU and scoped browser DOM/SVG checks pass; scientific/device acceptance remains open.
+
+
 ## 0.34.0 · 25 October 2026
 
 Combined the ductus deferens and seminal vesicle studies at the owner’s request:4 exact source surfaces,24 separate interactive concepts,10 guided tasks and8 draft questions. Original identities, seam topology and documented conversion retained; all45 earlier3D assets unchanged. Independent source/CPU checks and scoped browser DOM/SVG/fallback evidence pass. WebGL/device/scientific acceptance remains open; no phase or medical approval.

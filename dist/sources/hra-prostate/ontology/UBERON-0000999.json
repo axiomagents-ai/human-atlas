@@ -1,0 +1,206 @@
+{
+  "_embedded" : {
+    "terms" : [ {
+      "iri" : "http://purl.obolibrary.org/obo/UBERON_0000999",
+      "lang" : "en",
+      "description" : [ "The Ejaculatory ducts (ductus ejaculatorii) are paired structures in male anatomy, about 2 cm in length. Each ejaculatory duct is formed by the union of the vas deferens with the duct of the seminal vesicle. They pass through the prostate, and empty into the urethra at the Colliculus seminalis. During ejaculation, semen passes through the ducts and exits the body via the penis[WP,unvetted]." ],
+      "synonyms" : [ "ductus ejaculatorii", "ductus ejaculatorii", "ductus ejaculatorius" ],
+      "annotation" : {
+        "database_cross_reference" : [ "BTO:0001580", "CALOHA:TS-0211", "EFO:0000985", "EMAPA:19088", "FMA:19325", "GAID:388", "MA:0003247", "MAT:0000170", "MESH:D004543", "MIAA:0000170", "NCIT:C32493", "SCTID:279665005", "Wikipedia:Ejaculatory_duct", "UMLS:C0013747" ],
+        "depiction" : [ "https://cdn.humanatlas.io/digital-objects/ref-organ/prostate-male/v1.2/assets/3d-vh-m-prostate.glb", "https://upload.wikimedia.org/wikipedia/commons/3/35/Male_anatomy.png" ],
+        "id" : [ "UBERON:0000999" ]
+      },
+      "label" : "ejaculatory duct",
+      "ontology_name" : "uberon",
+      "ontology_prefix" : "UBERON",
+      "ontology_iri" : "http://purl.obolibrary.org/obo/uberon.owl",
+      "is_obsolete" : false,
+      "term_replaced_by" : null,
+      "is_defining_ontology" : true,
+      "has_children" : true,
+      "is_root" : false,
+      "short_form" : "UBERON_0000999",
+      "obo_id" : "UBERON:0000999",
+      "in_subset" : [ "efo_slim", "human_subset", "mouse_subset", "uberon_slim" ],
+      "obo_definition_citation" : [ {
+        "definition" : "The Ejaculatory ducts (ductus ejaculatorii) are paired structures in male anatomy, about 2 cm in length. Each ejaculatory duct is formed by the union of the vas deferens with the duct of the seminal vesicle. They pass through the prostate, and empty into the urethra at the Colliculus seminalis. During ejaculation, semen passes through the ducts and exits the body via the penis[WP,unvetted].",
+        "oboXrefs" : [ {
+          "database" : "Wikipedia",
+          "id" : "Ejaculatory_duct",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Ejaculatory_duct"
+        } ]
+      } ],
+      "obo_xref" : [ {
+        "database" : "BTO",
+        "id" : "0001580",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/BTO_0001580"
+      }, {
+        "database" : "CALOHA",
+        "id" : "TS-0211",
+        "description" : null,
+        "url" : "https://www.nextprot.org/term/TS-0211"
+      }, {
+        "database" : "EFO",
+        "id" : "0000985",
+        "description" : null,
+        "url" : "http://www.ebi.ac.uk/efo/EFO_0000985"
+      }, {
+        "database" : "EMAPA",
+        "id" : "19088",
+        "description" : null,
+        "url" : "http://www.informatics.jax.org/vocab/gxd/anatomy/EMAPA:19088"
+      }, {
+        "database" : "FMA",
+        "id" : "19325",
+        "description" : null,
+        "url" : "http://purl.org/sig/ont/fma/19325"
+      }, {
+        "database" : "GAID",
+        "id" : "388",
+        "description" : null,
+        "url" : null
+      }, {
+        "database" : "MA",
+        "id" : "0003247",
+        "description" : null,
+        "url" : "http://www.informatics.jax.org/searches/AMA.cgi?id=MA:0003247"
+      }, {
+        "database" : "MAT",
+        "id" : "0000170",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/MAT_0000170"
+      }, {
+        "database" : "MESH",
+        "id" : "D004543",
+        "description" : null,
+        "url" : "http://id.nlm.nih.gov/mesh/D004543"
+      }, {
+        "database" : "MIAA",
+        "id" : "0000170",
+        "description" : null,
+        "url" : null
+      }, {
+        "database" : "NCIT",
+        "id" : "C32493",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/NCIT_C32493"
+      }, {
+        "database" : "SCTID",
+        "id" : "279665005",
+        "description" : null,
+        "url" : "http://purl.bioontology.org/ontology/SNOMEDCT/279665005"
+      }, {
+        "database" : "Wikipedia",
+        "id" : "Ejaculatory_duct",
+        "description" : null,
+        "url" : "http://en.wikipedia.org/wiki/Ejaculatory_duct"
+      }, {
+        "database" : "UMLS",
+        "id" : "C0013747",
+        "description" : "ncithesaurus:Ejaculatory_Duct",
+        "url" : "https://uts.nlm.nih.gov/uts/umls/concept/C0013747"
+      } ],
+      "obo_synonym" : [ {
+        "name" : "ductus ejaculatorii",
+        "scope" : "hasExactSynonym",
+        "type" : "plural form",
+        "xrefs" : [ {
+          "database" : "BTO",
+          "id" : "0001580",
+          "description" : null,
+          "url" : "http://purl.obolibrary.org/obo/BTO_0001580"
+        } ]
+      }, {
+        "name" : "ductus ejaculatorius",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "BTO",
+          "id" : "0001580",
+          "description" : null,
+          "url" : "http://purl.obolibrary.org/obo/BTO_0001580"
+        } ]
+      }, {
+        "name" : "ductus ejaculatorii",
+        "scope" : "hasRelatedSynonym",
+        "type" : "latin term",
+        "xrefs" : [ {
+          "database" : "Wikipedia",
+          "id" : "Ejaculatory_duct",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Ejaculatory_duct"
+        } ]
+      } ],
+      "is_preferred_root" : false,
+      "_links" : {
+        "self" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000999?lang=en"
+        },
+        "parents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000999/parents"
+        },
+        "ancestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000999/ancestors"
+        },
+        "hierarchicalParents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000999/hierarchicalParents"
+        },
+        "hierarchicalAncestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000999/hierarchicalAncestors"
+        },
+        "jstree" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000999/jstree"
+        },
+        "children" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000999/children"
+        },
+        "descendants" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000999/descendants"
+        },
+        "hierarchicalChildren" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000999/hierarchicalChildren"
+        },
+        "hierarchicalDescendants" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000999/hierarchicalDescendants"
+        },
+        "graph" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000999/graph"
+        },
+        "part_of" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000999/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FBFO_0000050"
+        },
+        "in_lateral_side_of" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000999/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FBSPO_0000126"
+        },
+        "in_taxon" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000999/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002162"
+        },
+        "capable_of_part_of" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000999/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002216"
+        },
+        "channel_for" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000999/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252Fuberon%252Fcore%2523channel_for"
+        },
+        "channels_from" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000999/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252Fuberon%252Fcore%2523channels_from"
+        },
+        "channels_into" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000999/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252Fuberon%252Fcore%2523channels_into"
+        }
+      }
+    } ]
+  },
+  "_links" : {
+    "self" : {
+      "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?obo_id=UBERON%3A0000999"
+    }
+  },
+  "page" : {
+    "size" : 1,
+    "totalElements" : 1,
+    "totalPages" : 1,
+    "number" : 0
+  }
+}

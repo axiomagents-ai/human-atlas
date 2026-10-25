@@ -1,0 +1,520 @@
+[
+  {
+    "reference": "male",
+    "sourceFile": "3d-vh-m-prostate.glb",
+    "node": 0,
+    "name": "VH_M_male_reproductive_system",
+    "parent": null,
+    "children": [
+      1,
+      7
+    ],
+    "mesh": null,
+    "extras": {},
+    "transforms": {}
+  },
+  {
+    "reference": "male",
+    "sourceFile": "3d-vh-m-prostate.glb",
+    "node": 1,
+    "name": "VH_M_male_genital_duct",
+    "parent": 0,
+    "children": [
+      2,
+      5,
+      6
+    ],
+    "mesh": null,
+    "extras": {},
+    "transforms": {}
+  },
+  {
+    "reference": "male",
+    "sourceFile": "3d-vh-m-prostate.glb",
+    "node": 2,
+    "name": "VH_M_vas_deferens",
+    "parent": 1,
+    "children": [
+      3,
+      4
+    ],
+    "mesh": null,
+    "extras": {},
+    "transforms": {}
+  },
+  {
+    "reference": "male",
+    "sourceFile": "3d-vh-m-prostate.glb",
+    "node": 3,
+    "name": "VH_M_vas_deferens_L",
+    "parent": 2,
+    "children": [],
+    "mesh": 0,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "-",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "Left deferent duct",
+      "ontologyid": "FMA:19236",
+      "representation_of": "http://purl.org/sig/ont/fma/fma19236",
+      "glb_file_of_single_organs": "VH_M_Prostate",
+      "node_type": "mesh"
+    },
+    "transforms": {
+      "rotation": [
+        -0.7071068,
+        0.0,
+        0.0,
+        0.7071067
+      ],
+      "scale": [
+        100.0,
+        100.0,
+        100.0
+      ]
+    }
+  },
+  {
+    "reference": "male",
+    "sourceFile": "3d-vh-m-prostate.glb",
+    "node": 4,
+    "name": "VH_M_vas_deferens_R",
+    "parent": 2,
+    "children": [],
+    "mesh": 1,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "-",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "Right deferent duct",
+      "ontologyid": "FMA:19235",
+      "representation_of": "http://purl.org/sig/ont/fma/fma19235",
+      "glb_file_of_single_organs": "VH_M_Prostate",
+      "node_type": "mesh"
+    },
+    "transforms": {
+      "rotation": [
+        -0.7071068,
+        0.0,
+        0.0,
+        0.7071067
+      ],
+      "scale": [
+        100.0,
+        100.0,
+        100.0
+      ]
+    }
+  },
+  {
+    "reference": "male",
+    "sourceFile": "3d-vh-m-prostate.glb",
+    "node": 5,
+    "name": "VH_M_seminal_vesicle",
+    "parent": 1,
+    "children": [],
+    "mesh": 2,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMProstate",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "seminal vesicle",
+      "ontologyid": "UBERON:0000998",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0000998",
+      "glb_file_of_single_organs": "VH_M_Prostate&lf;",
+      "node_type": "mesh"
+    },
+    "transforms": {}
+  },
+  {
+    "reference": "male",
+    "sourceFile": "3d-vh-m-prostate.glb",
+    "node": 6,
+    "name": "VH_M_ejaculatory_duct",
+    "parent": 1,
+    "children": [],
+    "mesh": 3,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMProstate",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "ejaculatory duct",
+      "ontologyid": "UBERON:0000999",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0000999",
+      "glb_file_of_single_organs": "VH_M_Prostate&lf;",
+      "node_type": "mesh"
+    },
+    "transforms": {}
+  },
+  {
+    "reference": "male",
+    "sourceFile": "3d-vh-m-prostate.glb",
+    "node": 7,
+    "name": "VH_M_prostate_gland",
+    "parent": 0,
+    "children": [
+      8,
+      9,
+      10,
+      13,
+      14,
+      15,
+      18,
+      21,
+      24
+    ],
+    "mesh": null,
+    "extras": {},
+    "transforms": {}
+  },
+  {
+    "reference": "male",
+    "sourceFile": "3d-vh-m-prostate.glb",
+    "node": 8,
+    "name": "VH_M_prostatic_utricle",
+    "parent": 7,
+    "children": [],
+    "mesh": 4,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMProstate",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "prostatic utricle",
+      "ontologyid": "UBERON:0011199",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0011199",
+      "glb_file_of_single_organs": "VH_M_Prostate&lf;",
+      "node_type": "mesh"
+    },
+    "transforms": {}
+  },
+  {
+    "reference": "male",
+    "sourceFile": "3d-vh-m-prostate.glb",
+    "node": 9,
+    "name": "VH_M_seminal_colliculus",
+    "parent": 7,
+    "children": [],
+    "mesh": 5,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMProstate",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "Verumontanum",
+      "ontologyid": "FMA:19719",
+      "representation_of": "http://purl.org/sig/ont/fma/fma19719",
+      "glb_file_of_single_organs": "VH_M_Prostate&lf;",
+      "node_type": "surface"
+    },
+    "transforms": {}
+  },
+  {
+    "reference": "male",
+    "sourceFile": "3d-vh-m-prostate.glb",
+    "node": 10,
+    "name": "VH_M_prostate_duct",
+    "parent": 7,
+    "children": [
+      11,
+      12
+    ],
+    "mesh": null,
+    "extras": {},
+    "transforms": {}
+  },
+  {
+    "reference": "male",
+    "sourceFile": "3d-vh-m-prostate.glb",
+    "node": 11,
+    "name": "VH_M_prostate_duct_R",
+    "parent": 10,
+    "children": [],
+    "mesh": 6,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMProstate",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "prostate duct",
+      "ontologyid": "UBERON:0002485",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002485",
+      "glb_file_of_single_organs": "VH_M_Prostate&lf;",
+      "node_type": "mesh"
+    },
+    "transforms": {}
+  },
+  {
+    "reference": "male",
+    "sourceFile": "3d-vh-m-prostate.glb",
+    "node": 12,
+    "name": "VH_M_prostate_duct_L",
+    "parent": 10,
+    "children": [],
+    "mesh": 7,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMProstate",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "prostate duct",
+      "ontologyid": "-",
+      "representation_of": "-",
+      "glb_file_of_single_organs": "VH_M_Prostate&lf;",
+      "node_type": "mesh"
+    },
+    "transforms": {}
+  },
+  {
+    "reference": "male",
+    "sourceFile": "3d-vh-m-prostate.glb",
+    "node": 13,
+    "name": "VH_M_apex_of_prostate",
+    "parent": 7,
+    "children": [],
+    "mesh": 8,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMProstate",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "apex of prostate",
+      "ontologyid": "UBERON:0035441",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0035441",
+      "glb_file_of_single_organs": "VH_M_Prostate&lf;",
+      "node_type": "surface"
+    },
+    "transforms": {}
+  },
+  {
+    "reference": "male",
+    "sourceFile": "3d-vh-m-prostate.glb",
+    "node": 14,
+    "name": "VH_M_base_of_prostate",
+    "parent": 7,
+    "children": [],
+    "mesh": 9,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMProstate",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "base of prostate",
+      "ontologyid": "UBERON:0035331",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0035331",
+      "glb_file_of_single_organs": "VH_M_Prostate&lf;",
+      "node_type": "surface"
+    },
+    "transforms": {}
+  },
+  {
+    "reference": "male",
+    "sourceFile": "3d-vh-m-prostate.glb",
+    "node": 15,
+    "name": "VH_M_peripheral_zone_of_prostate",
+    "parent": 7,
+    "children": [
+      16,
+      17
+    ],
+    "mesh": null,
+    "extras": {},
+    "transforms": {}
+  },
+  {
+    "reference": "male",
+    "sourceFile": "3d-vh-m-prostate.glb",
+    "node": 16,
+    "name": "VH_M_peripheral_zone_of_prostate_R",
+    "parent": 15,
+    "children": [],
+    "mesh": 10,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMProstate",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "peripheral zone of prostate",
+      "ontologyid": "UBERON:8410026",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_8410026",
+      "glb_file_of_single_organs": "VH_M_Prostate&lf;",
+      "node_type": "mesh"
+    },
+    "transforms": {}
+  },
+  {
+    "reference": "male",
+    "sourceFile": "3d-vh-m-prostate.glb",
+    "node": 17,
+    "name": "VH_M_peripheral_zone_of_prostate_L",
+    "parent": 15,
+    "children": [],
+    "mesh": 11,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMProstate",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "peripheral zone of prostate",
+      "ontologyid": "UBERON:8410026",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_8410026",
+      "glb_file_of_single_organs": "VH_M_Prostate&lf;",
+      "node_type": "mesh"
+    },
+    "transforms": {}
+  },
+  {
+    "reference": "male",
+    "sourceFile": "3d-vh-m-prostate.glb",
+    "node": 18,
+    "name": "VH_M_transition_zone_of_prostate",
+    "parent": 7,
+    "children": [
+      19,
+      20
+    ],
+    "mesh": null,
+    "extras": {},
+    "transforms": {}
+  },
+  {
+    "reference": "male",
+    "sourceFile": "3d-vh-m-prostate.glb",
+    "node": 19,
+    "name": "VH_M_transition_zone__of_prostate_L",
+    "parent": 18,
+    "children": [],
+    "mesh": 12,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMProstate",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "transition zone of prostate",
+      "ontologyid": "UBERON:8410025",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_8410025",
+      "glb_file_of_single_organs": "VH_M_Prostate&lf;",
+      "node_type": "mesh"
+    },
+    "transforms": {}
+  },
+  {
+    "reference": "male",
+    "sourceFile": "3d-vh-m-prostate.glb",
+    "node": 20,
+    "name": "VH_M_transition_zone_of_prostate_R",
+    "parent": 18,
+    "children": [],
+    "mesh": 13,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMProstate",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "transition zone of prostate",
+      "ontologyid": "UBERON:8410025",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_8410025",
+      "glb_file_of_single_organs": "VH_M_Prostate&lf;",
+      "node_type": "mesh"
+    },
+    "transforms": {}
+  },
+  {
+    "reference": "male",
+    "sourceFile": "3d-vh-m-prostate.glb",
+    "node": 21,
+    "name": "VH_M_central_zone_of_prostate",
+    "parent": 7,
+    "children": [
+      22,
+      23
+    ],
+    "mesh": null,
+    "extras": {},
+    "transforms": {}
+  },
+  {
+    "reference": "male",
+    "sourceFile": "3d-vh-m-prostate.glb",
+    "node": 22,
+    "name": "VH_M_central_zone_of_prostate_R",
+    "parent": 21,
+    "children": [],
+    "mesh": 14,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMProstate",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "central zone of prostate",
+      "ontologyid": "UBERON:8410027",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_8410027",
+      "glb_file_of_single_organs": "VH_M_Prostate&lf;",
+      "node_type": "mesh"
+    },
+    "transforms": {}
+  },
+  {
+    "reference": "male",
+    "sourceFile": "3d-vh-m-prostate.glb",
+    "node": 23,
+    "name": "VH_M_central_zone_of_prostate_L",
+    "parent": 21,
+    "children": [],
+    "mesh": 15,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMProstate",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "central zone of prostate",
+      "ontologyid": "UBERON:8410027",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_8410027",
+      "glb_file_of_single_organs": "VH_M_Prostate&lf;",
+      "node_type": "mesh"
+    },
+    "transforms": {}
+  },
+  {
+    "reference": "male",
+    "sourceFile": "3d-vh-m-prostate.glb",
+    "node": 24,
+    "name": "VH_M_anterior_fibromuscular_stroma",
+    "parent": 7,
+    "children": [
+      25,
+      26
+    ],
+    "mesh": null,
+    "extras": {},
+    "transforms": {}
+  },
+  {
+    "reference": "male",
+    "sourceFile": "3d-vh-m-prostate.glb",
+    "node": 25,
+    "name": "VH_M_anterior_fibromuscular_stroma_L",
+    "parent": 24,
+    "children": [],
+    "mesh": 16,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMProstate",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "Anterior fibromuscular stroma of prostate",
+      "ontologyid": "FMA:74238",
+      "representation_of": "http://purl.org/sig/ont/fma/fma74238",
+      "glb_file_of_single_organs": "VH_M_Prostate&lf;",
+      "node_type": "mesh"
+    },
+    "transforms": {}
+  },
+  {
+    "reference": "male",
+    "sourceFile": "3d-vh-m-prostate.glb",
+    "node": 26,
+    "name": "VH_M_anterior_fibromuscular_stroma_R",
+    "parent": 24,
+    "children": [],
+    "mesh": 17,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMProstate",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "Anterior fibromuscular stroma of prostate",
+      "ontologyid": "FMA:74238",
+      "representation_of": "http://purl.org/sig/ont/fma/fma74238",
+      "glb_file_of_single_organs": "VH_M_Prostate&lf;",
+      "node_type": "mesh"
+    },
+    "transforms": {}
+  }
+]

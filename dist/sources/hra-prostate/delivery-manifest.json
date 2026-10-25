@@ -1,0 +1,245 @@
+{
+  "date": "2026-10-25",
+  "sourceId": "hra-prostate",
+  "deployEvidence": [
+    {
+      "file": "3d-vh-m-prostate.md",
+      "bytes": 1757,
+      "sha256": "cc789b9115f34fd3a8fb7f283c571db56387ff77c27a0eb8934cc2b70b292eba"
+    },
+    {
+      "file": "hra-ref-organ-catalog.json",
+      "bytes": 20333,
+      "sha256": "ce4c7bf8ba67e7bc61f51fcdbd6d238768b663ef514f4dcba00da931318404f2"
+    },
+    {
+      "file": "repository-availability.json",
+      "bytes": 17104,
+      "sha256": "a301dac4b65d90acc80dce82fa25f7c290c1097636bd5d427c00177126873dd8"
+    },
+    {
+      "file": "download-receipts.json",
+      "bytes": 927,
+      "sha256": "288689bb4f5be747887754d3e88aead3cf6aa05ed84e29cc73f8cf3c22aa3369"
+    },
+    {
+      "file": "source-pins.json",
+      "bytes": 1572,
+      "sha256": "b17551017d9edf0dca02fc559b7d27d7a98bf6dbc0f15f0d3be97d630b9a1164"
+    },
+    {
+      "file": "inputs.json",
+      "bytes": 931,
+      "sha256": "41aef9f16baf3309f8f0fef91c8c54ce77c6af2c2f7a6fecb91b8a787a893a49"
+    },
+    {
+      "file": "provenance.json",
+      "bytes": 3661,
+      "sha256": "6d4e2198fc497d977b805a56b8baf32d590ec9136697aba661a62062f75a4791"
+    },
+    {
+      "file": "source-hierarchy.json",
+      "bytes": 13235,
+      "sha256": "dbc174a7e6080799c340890e2932def66a4b78195f7e7db81e2dc6b1049ae7b5"
+    },
+    {
+      "file": "source-primitives.json",
+      "bytes": 67219,
+      "sha256": "edad5c58ce0703548c5f73b7d75253d9652bdfa091447fcd2c71ea8d6847fc2f"
+    },
+    {
+      "file": "selected.json",
+      "bytes": 51409,
+      "sha256": "3d94cdf46b8e9b871b10139efb47ddd46048f2e01f4bdeca597b661ab2c38f01"
+    },
+    {
+      "file": "audit.json",
+      "bytes": 53499,
+      "sha256": "e974e92f7a1227f0c242a6f738881ba5fe5201082f4c478f26b30a20eb00d40d"
+    },
+    {
+      "file": "current-comparison.json",
+      "bytes": 20394,
+      "sha256": "359db5601ee23a4d8cbe72cb4a02f3443405262637fea31887dffb3d8ee91529"
+    },
+    {
+      "file": "ontology-check.json",
+      "bytes": 7315,
+      "sha256": "1f1a011e7a833b97066212b50d40f327057a3f54b05be662c43059f0dc40fd8e"
+    },
+    {
+      "file": "ontology-initial-attempts.json",
+      "bytes": 647,
+      "sha256": "a1f5cb53c799fb1860ce49eed30adbd0a0d368fb4f89f960bcc9cc45d0e8872f"
+    },
+    {
+      "file": "audit.py",
+      "bytes": 12522,
+      "sha256": "1fb52f5e4928f42d8f916e294cb2941c60cff5c617a48a8b15318a76937eb3f3"
+    },
+    {
+      "file": "audit.md",
+      "bytes": 2964,
+      "sha256": "3228a09e580f29393db05d161b9d2a97673a43ba86c59ffdb91fb32ab1d70090"
+    },
+    {
+      "file": "CREDIT.md",
+      "bytes": 1694,
+      "sha256": "020c50ff5bce5b6c3f02ecb6c5a7ed9014de02432ec069628bd7c6ddc6ddba36"
+    },
+    {
+      "file": "reproduction-receipt.json",
+      "bytes": 1208,
+      "sha256": "ec9157c93c3572e46de68b4a3a1e6339c9c5f33bbd2f8db74037527b825f90c9"
+    },
+    {
+      "file": "sources.json",
+      "bytes": 1043,
+      "sha256": "5981b69795a303d8382f71f8c3fd97df6f422ffe9b99bb0d1a4b6d3a019feb82"
+    },
+    {
+      "file": "current/metadata.json",
+      "bytes": 7948,
+      "sha256": "3351c11078e77e1ce6a60472d1ef6fa576cfb585485878740b50bc157ff905dd"
+    },
+    {
+      "file": "current/latest-metadata.json",
+      "bytes": 8620,
+      "sha256": "61c820ecfab2983f08295749c237613c94073f8194c2fb390e2a0986dc785591"
+    },
+    {
+      "file": "current/crosswalk.csv",
+      "bytes": 1283,
+      "sha256": "c5cedd551744c4575043964ea4fdc1ddfcb1ed0f98aae07bec5a22377bcd79e8"
+    },
+    {
+      "file": "current/latest-crosswalk.csv",
+      "bytes": 1222,
+      "sha256": "373f677816cf05c783eb2dfcfadd32180e71a36153d80756317cc8a1aa0c0bdd"
+    },
+    {
+      "file": "current/graph.json",
+      "bytes": 69901,
+      "sha256": "bfb46f06bb67ca8e3b06201f00b81c10be49c538928ae897609147a51692db07"
+    },
+    {
+      "file": "current/latest-graph.json",
+      "bytes": 70093,
+      "sha256": "57a28dc1b0af6e43b05c674e8c4cb519f3a7f7620d7a3e2ada8cd0b1dc357247"
+    },
+    {
+      "file": "current/page.html",
+      "bytes": 2230,
+      "sha256": "6178b55b8f03407051de2373bb949adc42cb948a2698307d4005fd6989a6f608"
+    },
+    {
+      "file": "current/discovery-receipts.json",
+      "bytes": 468,
+      "sha256": "a7b5675654f0c6f6d218888cc5160d6cc8a71dabac705f0292491654325ab245"
+    },
+    {
+      "file": "current/asset-receipts.json",
+      "bytes": 1392,
+      "sha256": "a0cc0492ac125b9d746b9daebedb40eb316c5c3fdc458936aac0515213c71785"
+    },
+    {
+      "file": "current/latest-asset-receipts.json",
+      "bytes": 1098,
+      "sha256": "e8ee5030fd32caf91103461f4321839789a2a2032edb7365620a848a3457025f"
+    },
+    {
+      "file": "ontology/FMA-19235.json",
+      "bytes": 4477,
+      "sha256": "a71505bffb9959a284ed6141d1cd2c58a7356b74aee68611746e5702b5466a62"
+    },
+    {
+      "file": "ontology/FMA-19236.json",
+      "bytes": 4473,
+      "sha256": "ff95d96eb8464bbf305d6e196a911359f9b95b983eb57f06ac2a61e94b75936c"
+    },
+    {
+      "file": "ontology/FMA-19719.json",
+      "bytes": 3049,
+      "sha256": "3bee400a0326f21074d2c622d50daa2cdfd69d91c670a9e048e1c9e9e02897a6"
+    },
+    {
+      "file": "ontology/FMA-74238.json",
+      "bytes": 3017,
+      "sha256": "f40f0a9544fde5b3a7fbd6b64d2837e0989fdb7c7d9cb43f042fa4c5ec21277b"
+    },
+    {
+      "file": "ontology/UBERON-0000998.json",
+      "bytes": 12101,
+      "sha256": "dac9144e7b911a481b2756e488d1fd5962ef8c79866ce40048da5de581141a20"
+    },
+    {
+      "file": "ontology/UBERON-0000999.json",
+      "bytes": 9688,
+      "sha256": "4f1105cb2f147031b9d0eee61d1db529c972c78a4e618a598e6cc8ffb89e1210"
+    },
+    {
+      "file": "ontology/UBERON-0001335.json",
+      "bytes": 8766,
+      "sha256": "acf1eacbe55dcfc02521d63f1ccccb2cf71a5a00c7bd615342d096681dc2115a"
+    },
+    {
+      "file": "ontology/UBERON-0002367.json",
+      "bytes": 8560,
+      "sha256": "1ac0f01767790951073a9df115eecf6669ebcfca77712d25179e6663b1893c22"
+    },
+    {
+      "file": "ontology/UBERON-0002485.json",
+      "bytes": 5902,
+      "sha256": "586fb57175fe8e87590c95b28eeb9dd084f73564e688afbbd356b24201927c6d"
+    },
+    {
+      "file": "ontology/UBERON-0011199.json",
+      "bytes": 7626,
+      "sha256": "0ce58fbba919173c876144e2bc1df979b907bc605cc45328c6eb65357d5d95ac"
+    },
+    {
+      "file": "ontology/UBERON-0035331.json",
+      "bytes": 4492,
+      "sha256": "01353020cace0a14c5e29c3ee6784c2163538d2611b160b9df320362bd7713b9"
+    },
+    {
+      "file": "ontology/UBERON-0035441.json",
+      "bytes": 4548,
+      "sha256": "a395bbc1a62c6fc6489ac50d027b28e458ca15b2bc942cfc27e31e830c2e990b"
+    },
+    {
+      "file": "ontology/UBERON-8410025.json",
+      "bytes": 3938,
+      "sha256": "948c70cde141a24e8709357fcb76dcf1fdafafe65dfe3b8fad13afb86ea56010"
+    },
+    {
+      "file": "ontology/UBERON-8410026.json",
+      "bytes": 3840,
+      "sha256": "eff4309af6aee746d13bafc8ee5487419ec8de4dda9a48bba8aae9d8fb2ee20a"
+    },
+    {
+      "file": "ontology/UBERON-8410027.json",
+      "bytes": 3866,
+      "sha256": "1557b52d3b913f6ddbe33477b7fb2a204fbc9ef04b5de90049a05b65a8a405fe"
+    }
+  ],
+  "archiveOnly": [
+    {
+      "file": "3d-vh-m-prostate.glb",
+      "bytes": 4086520,
+      "sha256": "b456bf89571b8ad46f7c01941cdc45d6c2176c1554849755b009819231142321"
+    },
+    {
+      "file": "VH_M_Prostate.glb",
+      "bytes": 4086328,
+      "sha256": "ec1023e0a1b81f71865872bb720404abc7bb6378a54ac71fa9f24579b097f48a"
+    },
+    {
+      "file": "hra-tree.json",
+      "bytes": 594715,
+      "sha256": "01365974785c6705e9d4681beb905f72572ab48abac33f7a0656bf22afa90fc2"
+    }
+  ],
+  "sourceArchiveDestination": "docs/source-archive/hra-prostate",
+  "rawObjectPolicy": "SourcewholeGLBs outsidewebpayload; authenticcurrent14selectedderivative retainsallP/N/orderedvalues."
+}

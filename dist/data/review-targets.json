@@ -1,5 +1,5 @@
 {
-  "version": "0.34.0",
+  "version": "0.35.0",
   "modules": [
     {
       "id": "body",
@@ -9411,6 +9411,193 @@
           "id": "seminal-secretion",
           "name": "Which statement fits the seminal vesicle?",
           "href": "learn.html#mode=practice&question=seminal-secretion",
+          "reference": null
+        }
+      ]
+    },
+    {
+      "id": "prostate",
+      "title": "Prostate & separate glandular/stromal concepts",
+      "href": "prostate.html",
+      "targets": [
+        {
+          "id": "pr-male-8",
+          "name": "prostatic utricle",
+          "href": "prostate.html#structure=pr-male-8",
+          "reference": "hra-prostate"
+        },
+        {
+          "id": "pr-male-9",
+          "name": "Verumontanum",
+          "href": "prostate.html#structure=pr-male-9",
+          "reference": "hra-prostate"
+        },
+        {
+          "id": "pr-male-11",
+          "name": "Right source prostate duct",
+          "href": "prostate.html#structure=pr-male-11",
+          "reference": "hra-prostate"
+        },
+        {
+          "id": "pr-male-12",
+          "name": "Unidentified object \u00b7 VH_M_prostate_duct_L",
+          "href": "prostate.html#structure=pr-male-12",
+          "reference": "hra-prostate"
+        },
+        {
+          "id": "pr-male-13",
+          "name": "apex of prostate",
+          "href": "prostate.html#structure=pr-male-13",
+          "reference": "hra-prostate"
+        },
+        {
+          "id": "pr-male-14",
+          "name": "base of prostate",
+          "href": "prostate.html#structure=pr-male-14",
+          "reference": "hra-prostate"
+        },
+        {
+          "id": "pr-male-16",
+          "name": "Right source peripheral zone of prostate",
+          "href": "prostate.html#structure=pr-male-16",
+          "reference": "hra-prostate"
+        },
+        {
+          "id": "pr-male-17",
+          "name": "Left source peripheral zone of prostate",
+          "href": "prostate.html#structure=pr-male-17",
+          "reference": "hra-prostate"
+        },
+        {
+          "id": "pr-male-19",
+          "name": "Left source transition zone of prostate",
+          "href": "prostate.html#structure=pr-male-19",
+          "reference": "hra-prostate"
+        },
+        {
+          "id": "pr-male-20",
+          "name": "Right source transition zone of prostate",
+          "href": "prostate.html#structure=pr-male-20",
+          "reference": "hra-prostate"
+        },
+        {
+          "id": "pr-male-22",
+          "name": "Right source central zone of prostate",
+          "href": "prostate.html#structure=pr-male-22",
+          "reference": "hra-prostate"
+        },
+        {
+          "id": "pr-male-23",
+          "name": "Left source central zone of prostate",
+          "href": "prostate.html#structure=pr-male-23",
+          "reference": "hra-prostate"
+        },
+        {
+          "id": "pr-male-25",
+          "name": "Left source Anterior fibromuscular stroma of prostate",
+          "href": "prostate.html#structure=pr-male-25",
+          "reference": "hra-prostate"
+        },
+        {
+          "id": "pr-male-26",
+          "name": "Right source Anterior fibromuscular stroma of prostate",
+          "href": "prostate.html#structure=pr-male-26",
+          "reference": "hra-prostate"
+        },
+        {
+          "id": "pr-s-gland",
+          "name": "Tubuloalveolar gland concept",
+          "href": "prostate.html#stage=micro&part=pr-s-gland",
+          "reference": "pr-columbia-glands"
+        },
+        {
+          "id": "pr-s-lumen",
+          "name": "Glandular lumen",
+          "href": "prostate.html#stage=micro&part=pr-s-lumen",
+          "reference": "pr-minnesota-cells"
+        },
+        {
+          "id": "pr-s-epithelium",
+          "name": "Variable glandular epithelium",
+          "href": "prostate.html#stage=micro&part=pr-s-epithelium",
+          "reference": "pr-columbia-glands"
+        },
+        {
+          "id": "pr-s-secretory",
+          "name": "Luminal secretory cell",
+          "href": "prostate.html#stage=micro&part=pr-s-secretory",
+          "reference": "pr-leeds-secretion"
+        },
+        {
+          "id": "pr-s-basal",
+          "name": "Basal epithelial cell",
+          "href": "prostate.html#stage=micro&part=pr-s-basal",
+          "reference": "pr-minnesota-cells"
+        },
+        {
+          "id": "pr-s-polarity",
+          "name": "Apical and basal orientation",
+          "href": "prostate.html#stage=micro&part=pr-s-polarity",
+          "reference": "pr-leeds-polarity"
+        },
+        {
+          "id": "pr-s-basal-lamina",
+          "name": "Epithelial basal lamina",
+          "href": "prostate.html#stage=micro&part=pr-s-basal-lamina",
+          "reference": "pr-leeds-basal-lamina"
+        },
+        {
+          "id": "pr-s-stroma",
+          "name": "Fibromuscular stroma",
+          "href": "prostate.html#stage=micro&part=pr-s-stroma",
+          "reference": "pr-duke-stroma"
+        },
+        {
+          "id": "pr-s-connective",
+          "name": "Stromal connective tissue",
+          "href": "prostate.html#stage=micro&part=pr-s-connective",
+          "reference": "pr-columbia-glands"
+        },
+        {
+          "id": "pr-s-muscle",
+          "name": "Stromal smooth muscle",
+          "href": "prostate.html#stage=micro&part=pr-s-muscle",
+          "reference": "pr-duke-stroma"
+        },
+        {
+          "id": "pr-s-duct",
+          "name": "Glandular excretory duct concept",
+          "href": "prostate.html#stage=micro&part=pr-s-duct",
+          "reference": "pr-minnesota-cells"
+        },
+        {
+          "id": "pr-s-secretion",
+          "name": "Contribution to seminal fluid",
+          "href": "prostate.html#stage=micro&part=pr-s-secretion",
+          "reference": "pr-leeds-secretion"
+        },
+        {
+          "id": "prostate-lumen",
+          "name": "Which description fits a glandular lumen?",
+          "href": "learn.html#mode=practice&question=prostate-lumen",
+          "reference": null
+        },
+        {
+          "id": "prostate-basal",
+          "name": "Which description fits the selected basal cell?",
+          "href": "learn.html#mode=practice&question=prostate-basal",
+          "reference": null
+        },
+        {
+          "id": "prostate-stroma",
+          "name": "What makes the supporting stroma fibromuscular?",
+          "href": "learn.html#mode=practice&question=prostate-stroma",
+          "reference": null
+        },
+        {
+          "id": "prostate-duct",
+          "name": "Where do glandular prostatic secretions pass through ducts?",
+          "href": "learn.html#mode=practice&question=prostate-duct",
           "reference": null
         }
       ]

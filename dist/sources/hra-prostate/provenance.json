@@ -1,0 +1,94 @@
+{
+  "date": "2026-10-25",
+  "sourceChoice": "Authentic current HRA prostatev1.2 core14 surfaces from Visible Human Male reference",
+  "sourceVersion": "v1.2",
+  "sourceCreationDate": "2024-06-15",
+  "graphProcessingDate": "2026-06-08",
+  "doi": "https://doi.org/10.48539/HBM545.CTNV.442",
+  "creators": [
+    "Kristen Browne",
+    "Heidi Schlehlein"
+  ],
+  "publisher": "HuBMAP",
+  "upstreamReviewer": "Douglas Strand",
+  "reviewQualification": "Upstream source reviewer attribution only. No Human Atlas scientific review, engagement or approval inferred.",
+  "license": "CC BY 4.0",
+  "rawFrame": "#VHMaleOrgans; glTF positions/metre-scale coordinates; all14selected nodes and ancestors have no transforms. Source whole-body placements are not applied.",
+  "selected": 14,
+  "identified": 13,
+  "unknownIdentity": "pr-male-12 (VH_M_prostate_duct_L) retains ontologyid/representation_of \"-\" and missingcurrentcrosswalk row. No identity inferredfromrightduct.",
+  "omittedSourceObjects": [
+    {
+      "node": 3,
+      "name": "VH_M_vas_deferens_L",
+      "reason": "Neighboring duct/gland context excluded from this bounded prostate-core assembly; separate modules remain separate.",
+      "transforms": {
+        "rotation": [
+          -0.7071068,
+          0.0,
+          0.0,
+          0.7071067
+        ],
+        "scale": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      }
+    },
+    {
+      "node": 4,
+      "name": "VH_M_vas_deferens_R",
+      "reason": "Neighboring duct/gland context excluded from this bounded prostate-core assembly; separate modules remain separate.",
+      "transforms": {
+        "rotation": [
+          -0.7071068,
+          0.0,
+          0.0,
+          0.7071067
+        ],
+        "scale": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      }
+    },
+    {
+      "node": 5,
+      "name": "VH_M_seminal_vesicle",
+      "reason": "Neighboring duct/gland context excluded from this bounded prostate-core assembly; separate modules remain separate.",
+      "transforms": {}
+    },
+    {
+      "node": 6,
+      "name": "VH_M_ejaculatory_duct",
+      "reason": "Neighboring duct/gland context excluded from this bounded prostate-core assembly; separate modules remain separate.",
+      "transforms": {}
+    }
+  ],
+  "currentVsHistorical": "All14selected P/N/orderedindex arrays are exacthistoricalmatches. Current source correctsFMAIRIs and neighboringseminalvesiclelabel, addsnodetype metadata, and changes/transforms onlyexcludedvasdeferens meshes. Leftduct remainsunidentified.",
+  "urethraGap": "Neitherraw hasprostaticurethra geometry. Historicalv1.1crosswalk phantomrow removedincurrentv1.2. A sourcecrosswalkrow is not geometry.",
+  "sourceIntegrity": {
+    "positions": 70351,
+    "normals": 70351,
+    "triangles": 140231,
+    "sourceIndexBoundaryEdges": 423,
+    "sourceIndexNonManifoldEdges": 0,
+    "sourceIndexInconsistentWindingEdges": 0,
+    "exactSharedSelectedTriangles": 0,
+    "zeroAreaSelectedTriangles": 0,
+    "sourceNormalsRecomputed": false,
+    "runtimeWelding": false,
+    "sourceColorOmittedSelectedNodes": [
+      9
+    ]
+  },
+  "scientificLimits": [
+    "Source zones/stroma are labelledmacroscopic surfaces, not measuredhistologicalboundaries or diseasemaps.",
+    "ProstaticductR and unnamedleft object each15components, not a singleconnectedpatent duct.",
+    "Open verumontanum/apex/base/centralpatches retained; no repair or volumeinference.",
+    "No urethra, microscopicacini/cells, vascular/neuralnetwork, functionaljoin, secretion, fertility orclinicalmodel.",
+    "Earlier modules retain independent references; no appregistration or sourcejoining."
+  ]
+}

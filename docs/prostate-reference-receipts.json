@@ -1,0 +1,136 @@
+{
+  "date": "2026-10-25",
+  "sources": [
+    {
+      "id": "pr-columbia-glands",
+      "url": "https://histologylab.ctl.columbia.edu/lab14/prostate-gland/",
+      "accessed": "2026-10-25",
+      "webSourceRef": "turn238view0",
+      "checkedFacts": [
+        "Gland/duct epithelium can be cuboidal, columnar or pseudostratified.",
+        "Tubuloalveolar glands sit in fibroelastic tissue interlaced with smooth muscle."
+      ],
+      "reproductionPolicy": "No source image or passage copied. Original selected teaching relationships; no diagnostic or measured physiology inference.",
+      "status": 200,
+      "finalURL": "https://histologylab.ctl.columbia.edu/lab14/prostate-gland/",
+      "bytes": 8045,
+      "sha256": "4c37b0bb7a2b15a5330b5fe6f81199a72a906a722f5c2af1ae7fe9ee86d235ab",
+      "factVerification": "Successful primary-source web retrieval cited in webSourceRef; raw status/byte hash is a separate retrieval receipt."
+    },
+    {
+      "id": "pr-yale-tissue",
+      "url": "https://medcell.org/histology/male_reproductive_system_lab/prostate_gland.php",
+      "accessed": "2026-10-25",
+      "webSourceRef": "turn236view1",
+      "checkedFacts": [
+        "Tubuloalveolar gland lumina have variable-height lining.",
+        "Stroma contains connective tissue and smooth muscle.",
+        "Prostatic fluid is a secretory contribution; no clinical description adopted."
+      ],
+      "reproductionPolicy": "No source image or passage copied. Original selected teaching relationships; no diagnostic or measured physiology inference.",
+      "status": "raw-fetch-unavailable",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "verifiedBy": "Successful primary-source web retrieval in webSourceRef",
+      "factVerification": "Successful primary-source web retrieval cited in webSourceRef; raw status/byte hash is a separate retrieval receipt."
+    },
+    {
+      "id": "pr-minnesota-cells",
+      "url": "https://www.histologyguide.org/slideview/MH-183-prostate/19-slide-1.html",
+      "accessed": "2026-10-25",
+      "webSourceRef": "turn236view2",
+      "checkedFacts": [
+        "Explicit human MH183 tissue.",
+        "Variable glandular epithelium, basal cells at basement membrane.",
+        "Short ducts carry columnar-cell secretion toward urethra."
+      ],
+      "reproductionPolicy": "No source image or passage copied. Original selected teaching relationships; no diagnostic or measured physiology inference.",
+      "status": 200,
+      "finalURL": "https://www.histologyguide.org/slideview/MH-183-prostate/19-slide-1.html",
+      "bytes": 19033,
+      "sha256": "d6293aa1b4d5307b1ca790000e8c4130e5afc16e0968d121b2c05db3cd0df309",
+      "factVerification": "Successful primary-source web retrieval cited in webSourceRef; raw status/byte hash is a separate retrieval receipt."
+    },
+    {
+      "id": "pr-duke-stroma",
+      "url": "https://histology.oit.duke.edu/NormalBody/MaleRepro/MaleRepro.html",
+      "accessed": "2026-10-25",
+      "webSourceRef": "turn239view1",
+      "checkedFacts": [
+        "Explicit human UMich281/282 prostate examples.",
+        "Fibromuscular stroma and variable simple/pseudostratified epithelium."
+      ],
+      "reproductionPolicy": "No source image or passage copied. Original selected teaching relationships; no diagnostic or measured physiology inference.",
+      "status": 200,
+      "finalURL": "https://histology.oit.duke.edu/NormalBody/MaleRepro/MaleRepro.html",
+      "bytes": 66539,
+      "sha256": "f8ed0ea2e5a295b1f5856a1769694dc7729c6a66f89f653797210f71022589cc",
+      "factVerification": "Successful primary-source web retrieval cited in webSourceRef; raw status/byte hash is a separate retrieval receipt."
+    },
+    {
+      "id": "pr-leeds-secretion",
+      "url": "https://histology.leeds.ac.uk/home/male/accessory/",
+      "accessed": "2026-10-25",
+      "webSourceRef": "turn236view3",
+      "checkedFacts": [
+        "Explicit peripheral-zone teaching specimen; region excluded from app illustration.",
+        "Secretory and basal epithelial context.",
+        "Qualitative contribution to seminal fluid."
+      ],
+      "reproductionPolicy": "No source image or passage copied. Original selected teaching relationships; no diagnostic or measured physiology inference.",
+      "status": 200,
+      "finalURL": "https://histology.leeds.ac.uk/home/male/accessory/",
+      "bytes": 100067,
+      "sha256": "a3ad5c8f2ce782441cdb335fcd380808976ac70dfee98beb1ae3b447dc7de59b",
+      "factVerification": "Successful primary-source web retrieval cited in webSourceRef; raw status/byte hash is a separate retrieval receipt."
+    },
+    {
+      "id": "pr-leeds-polarity",
+      "url": "https://histology.leeds.ac.uk/home/tissue_types/epithelia/epithelia_function/",
+      "accessed": "2026-10-25",
+      "webSourceRef": "turn237view1",
+      "checkedFacts": [
+        "General apical/basal epithelial polarity.",
+        "Epithelial sheet rests on extracellular basal support and is avascular."
+      ],
+      "reproductionPolicy": "No source image or passage copied. Original selected teaching relationships; no diagnostic or measured physiology inference.",
+      "status": 200,
+      "finalURL": "https://histology.leeds.ac.uk/home/tissue_types/epithelia/epithelia_function/",
+      "bytes": 101007,
+      "sha256": "3f9b93f25a17259c2dcb6935b1f64c54d4379006360efa2eee3b60ab994fe3a4",
+      "factVerification": "Successful primary-source web retrieval cited in webSourceRef; raw status/byte hash is a separate retrieval receipt."
+    },
+    {
+      "id": "pr-leeds-basal-lamina",
+      "url": "https://histology.leeds.ac.uk/home/tissue_types/connective/con_basal_lam/",
+      "accessed": "2026-10-25",
+      "webSourceRef": "turn239view0",
+      "checkedFacts": [
+        "Basal lamina is extracellular matrix beneath epithelia.",
+        "It is between epithelial cells and underlying connective tissue."
+      ],
+      "reproductionPolicy": "No source image or passage copied. Original selected teaching relationships; no diagnostic or measured physiology inference.",
+      "status": 200,
+      "finalURL": "https://histology.leeds.ac.uk/home/tissue_types/connective/con_basal_lam/",
+      "bytes": 101049,
+      "sha256": "e5fb12af885761aae1d5b15a61cb5a9029e07c0cd76e2c79cf89cf48c71474df",
+      "factVerification": "Successful primary-source web retrieval cited in webSourceRef; raw status/byte hash is a separate retrieval receipt."
+    },
+    {
+      "id": "pr-toronto-basal",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1877651/",
+      "accessed": "2026-10-25",
+      "webSourceRef": "turn238view1",
+      "checkedFacts": [
+        "Primary human immunohistochemical and ultrastructural study from University of Toronto.",
+        "Prostatic basal epithelial cells distinct from salivary myoepithelial cells."
+      ],
+      "reproductionPolicy": "No source image or passage copied. Original selected teaching relationships; no diagnostic or measured physiology inference.",
+      "status": 203,
+      "finalURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1877651/",
+      "bytes": 5581,
+      "sha256": "c243f80141e7e3cc60f6089e8d9e20c81bc5d19513f08c1467c1fe98435d140d",
+      "factVerification": "Successful primary-source web retrieval cited in webSourceRef; raw status/byte hash is a separate retrieval receipt.",
+      "rawFetchQualification": "HTTP203 is recorded as returned; raw response bytes are not treated as independent authoritative article text. Facts use the successful primary-source web retrieval."
+    }
+  ]
+}

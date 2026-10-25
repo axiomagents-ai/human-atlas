@@ -1,0 +1,47 @@
+{
+  "date": "2026-10-25",
+  "current": {
+    "file": "3d-vh-m-prostate.glb",
+    "reference": "male",
+    "sourceId": "hra-prostate",
+    "bytes": 4086520,
+    "sha256": "b456bf89571b8ad46f7c01941cdc45d6c2176c1554849755b009819231142321",
+    "sourceVersion": "HRA prostate modelv1.2 (current official15June2024; graphprocessing metadata2026)",
+    "date": "2024-06-15",
+    "license": "CC BY 4.0",
+    "metadata": "current/latest-metadata.json",
+    "metadataSHA256": "61c820ecfab2983f08295749c237613c94073f8194c2fb390e2a0986dc785591",
+    "url": "https://cdn.humanatlas.io/digital-objects/ref-organ/prostate-male/v1.2/assets/3d-vh-m-prostate.glb",
+    "metadataURL": "https://cdn.humanatlas.io/digital-objects/ref-organ/prostate-male/v1.2/metadata.json",
+    "doi": "https://doi.org/10.48539/HBM545.CTNV.442",
+    "accessed": "2026-10-25",
+    "retainedRepositoryPath": "docs/source-archive/hra-prostate/3d-vh-m-prostate.glb",
+    "provenanceConflict": false
+  },
+  "historical": {
+    "file": "VH_M_Prostate.glb",
+    "bytes": 4086328,
+    "sha256": "ec1023e0a1b81f71865872bb720404abc7bb6378a54ac71fa9f24579b097f48a",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.2/models/VH_M_Prostate.glb",
+    "metadata": "3d-vh-m-prostate.md"
+  },
+  "canonicalHistoricalBytesMatch": true,
+  "selectedNodeIndices": [
+    8,
+    9,
+    11,
+    12,
+    13,
+    14,
+    16,
+    17,
+    19,
+    20,
+    22,
+    23,
+    25,
+    26
+  ],
+  "allCurrentRawObjects": 18,
+  "rawHistoricalAndCurrentBothRetained": true
+}

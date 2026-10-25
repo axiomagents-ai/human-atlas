@@ -1,0 +1,38 @@
+{
+  "release": "0.35.0",
+  "date": "2026-10-25",
+  "status": "passed_scoped_dom_svg_fallback",
+  "browser": "Supported cloud Chrome / managed Sites preview",
+  "sourceSelections": 14,
+  "identifiedSourceSelections": 13,
+  "unidentifiedSourceObjects": 1,
+  "sourceIdentityAndDownload": "All14 source list selections verified in actual panels. Unidentified node12 original name, blank ontologyid/representation_of, 16002vertices/32004triangles and15components shown; original v1.2 GLB link and exact SHA256 verified. Central-right open patch reports16 boundaries/2components; no source repair or patency inference.",
+  "sourceControls": "Six source presets encode expected groups, including recognized13 default and separate unidentified reveal. Hide/restore works; UBERON:8410026 search returns both peripheral-zone source sides. Actual mesh visibility and picking are checked separately on CPU.",
+  "sourceTextWrapping": {
+    "client": 254,
+    "scroll": 254
+  },
+  "pointerConceptTargets": 12,
+  "keyboard": "List End/ArrowUp/Enter selects glandular excretory duct; SVG Enter selects basal epithelial cell.",
+  "savedReloadedState": true,
+  "clipboardCanonicalMatches": true,
+  "correctionContext": "Context: Basal epithelial cell \u2197 \u00b7 pr-minnesota-cells; no report prepared or submitted.",
+  "lessonTasksVerified": 5,
+  "questionGradedCorrect": true,
+  "questionFeedback": "SELF-CHECK 102 / 104 \u00b7 SOURCE-LINKED DRAFT\nWhich description fits the selected basal cell?\n\nChoose one answer, then read its source context. These questions have no independent educational or medical approval.\n\nSelect one answer\nA stromal smooth-muscle bundle\nA small epithelial cell at the glandular base\nThe luminal secretory product\nThe extracellular basal lamina\nCheck answer\nCorrect for this source packet.\n\nAnswer: A small epithelial cell at the glandular base\n\nThe basal cell is part of the glandular epithelium. It is distinct from extracellular support and smooth muscle in the stroma.\n\nUniversity of Minnesota faculty \u00b7 human prostatic epithelium \u2197\nMH183 \u00b7 human prostate, H&E\nSrigley et al. \u00b7 human prostatic basal-cell identity \u2197\nAm J Pathol136(4),957\u2013966(1990) \u00b7 human immunohistochemical/ultrastructural comparison\nOpen the related study \u2197\nNext question \u2192",
+  "atlasNavigation": "34 declared and actual study entries, actual prostate entry and Sources & coverage card verified.",
+  "visualInspection": [
+    "Six original-coordinate source projections, including disconnected ducts and open end patches",
+    "Upper generic branching profile and separate concept-only duct connector; profile/title spacing corrected",
+    "Lower luminal/basal relationships with a luminal cell above a basal cell and selected discontinuous basal coverage",
+    "Basal epithelial cells distinct from extracellular basal lamina and outside connective/smooth-muscle support",
+    "All12 targets and sticky explanation panel"
+  ],
+  "screenshot": "docs/qa/prostate-concept-browser.jpg",
+  "webglTested": false,
+  "medicalApproval": false,
+  "browserTested": false,
+  "limitations": [
+    "WebGL2 could not initialize. Scoped DOM/SVG/fallback evidence does not provide actual browser3D, Mac/iPad, accessibility, learner or independent scientific acceptance."
+  ]
+}

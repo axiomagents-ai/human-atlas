@@ -1,0 +1,24 @@
+[
+  {
+    "file": "3d-vh-m-prostate.md",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v2.0/markdown/ref-organs/3d-vh-m-prostate.md",
+    "bytes": 1757,
+    "sha256": "cc789b9115f34fd3a8fb7f283c571db56387ff77c27a0eb8934cc2b70b292eba"
+  },
+  {
+    "file": "VH_M_Prostate.glb",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.2/models/VH_M_Prostate.glb",
+    "bytes": 4086328,
+    "sha256": "ec1023e0a1b81f71865872bb720404abc7bb6378a54ac71fa9f24579b097f48a"
+  },
+  {
+    "file": "current/catalog.json",
+    "url": "https://lod.humanatlas.io/ref-organ/prostate-male.json",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "file": "current/mirror.json",
+    "url": "https://humanatlas.bihealth.org/mirror/ref-organ/prostate-male.json",
+    "error": "HTTP Error 404: Not Found"
+  }
+]

@@ -1,0 +1,335 @@
+{
+  "parts": [
+    {
+      "id": "pr-s-gland",
+      "name": "Tubuloalveolar gland concept",
+      "text": "Prostatic glandular tissue contains branching tubular and alveolar secretory structures.",
+      "detail": "This selected relationship is separate from the gross source surfaces. Its branches and profiles do not count whole glands, trace a source section or assign a prostate zone.",
+      "sources": [
+        "pr-columbia-glands",
+        "pr-yale-tissue"
+      ],
+      "stage": "micro",
+      "step": 1,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.35.0"
+    },
+    {
+      "id": "pr-s-lumen",
+      "name": "Glandular lumen",
+      "text": "A glandular lumen is the space bordered by the apical epithelial surface.",
+      "detail": "The pale area is a space for secretory contents rather than a cell or stromal layer. Its outline supplies no source patency, fluid volume, pressure or output measurement.",
+      "sources": [
+        "pr-minnesota-cells"
+      ],
+      "stage": "micro",
+      "step": 2,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.35.0"
+    },
+    {
+      "id": "pr-s-epithelium",
+      "name": "Variable glandular epithelium",
+      "text": "Prostatic glandular lining can appear cuboidal, columnar or pseudostratified.",
+      "detail": "The enlarged strip is one selected secretory/basal-cell relationship. Epithelial height, folding and basal-cell coverage are not fixed for every gland or inferred from the source model.",
+      "sources": [
+        "pr-columbia-glands",
+        "pr-duke-stroma"
+      ],
+      "stage": "micro",
+      "step": 3,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.35.0"
+    },
+    {
+      "id": "pr-s-secretory",
+      "name": "Luminal secretory cell",
+      "text": "Luminal epithelial cells face the gland lumen and contribute prostatic secretion.",
+      "detail": "The apical face borders luminal space. Selected basal cells occupy the epithelial base beneath or beside luminal cells; the illustration does not force every luminal cell to reach the basal lamina or assign cell proportions.",
+      "sources": [
+        "pr-leeds-secretion"
+      ],
+      "stage": "micro",
+      "step": 4,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.35.0"
+    },
+    {
+      "id": "pr-s-basal",
+      "name": "Basal epithelial cell",
+      "text": "Small basal cells lie at the base of the prostatic glandular epithelium.",
+      "detail": "The selected short cell is epithelial, not an external smooth-muscle cell or a salivary-type myoepithelial cell. Its position and coverage are illustrative; no continuous basal-cell sheet, stem-cell lineage or diagnostic rule is supplied.",
+      "sources": [
+        "pr-minnesota-cells",
+        "pr-toronto-basal"
+      ],
+      "stage": "micro",
+      "step": 5,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.35.0"
+    },
+    {
+      "id": "pr-s-polarity",
+      "name": "Apical and basal orientation",
+      "text": "The apical epithelial face borders the lumen; the basal side faces underlying support.",
+      "detail": "This selected orientation separates a cell surface from the lumen and stroma. It is not a calibrated direction or rate of molecular secretion.",
+      "sources": [
+        "pr-leeds-polarity"
+      ],
+      "stage": "micro",
+      "step": 6,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.35.0"
+    },
+    {
+      "id": "pr-s-basal-lamina",
+      "name": "Epithelial basal lamina",
+      "text": "The basal lamina is extracellular support beneath the epithelial sheet.",
+      "detail": "It lies between epithelial cells and underlying connective tissue. Keep it distinct from basal cells and stromal muscle; its drawn thickness and composition are not measured.",
+      "sources": [
+        "pr-leeds-basal-lamina"
+      ],
+      "stage": "micro",
+      "step": 7,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.35.0"
+    },
+    {
+      "id": "pr-s-stroma",
+      "name": "Fibromuscular stroma",
+      "text": "The tissue between prostatic glands combines connective tissue and smooth muscle.",
+      "detail": "This supporting compartment is outside the glandular epithelial boundary. It is not a second luminal space, a complete vascular or neural map, or a source-defined anatomical zone.",
+      "sources": [
+        "pr-duke-stroma"
+      ],
+      "stage": "micro",
+      "step": 8,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.35.0"
+    },
+    {
+      "id": "pr-s-connective",
+      "name": "Stromal connective tissue",
+      "text": "Fibroelastic connective tissue supports the glandular structures.",
+      "detail": "Selected fibre and stromal symbols illustrate support outside the epithelial basal boundary. They do not count fibroblasts, measure fibre composition or reconstruct a vascular tree.",
+      "sources": [
+        "pr-columbia-glands"
+      ],
+      "stage": "micro",
+      "step": 9,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.35.0"
+    },
+    {
+      "id": "pr-s-muscle",
+      "name": "Stromal smooth muscle",
+      "text": "Smooth-muscle bundles intermingle with the connective tissue between prostatic glands.",
+      "detail": "The spindle-shaped symbols represent muscle distinct from basal epithelial cells. They are not arranged as a universal concentric three-coat duct wall, and no contraction, force or expulsion is simulated.",
+      "sources": [
+        "pr-duke-stroma",
+        "pr-toronto-basal"
+      ],
+      "stage": "micro",
+      "step": 10,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.35.0"
+    },
+    {
+      "id": "pr-s-duct",
+      "name": "Glandular excretory duct concept",
+      "text": "Prostatic glandular secretions reach the prostatic urethra through ducts.",
+      "detail": "This is a qualitative gland-to-outlet relationship. It is not the ductus deferens or an ejaculatory duct, and the schematic does not verify a connected patent route in any gross source model.",
+      "sources": [
+        "pr-minnesota-cells"
+      ],
+      "stage": "micro",
+      "step": 11,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.35.0"
+    },
+    {
+      "id": "pr-s-secretion",
+      "name": "Contribution to seminal fluid",
+      "text": "Prostatic secretory cells produce fluid that contributes to semen.",
+      "detail": "This fluid contribution is separate from sperm production. The uncounted content symbols supply no composition percentage, measured secretion rate, hormone output, fertility or clinical assessment.",
+      "sources": [
+        "pr-leeds-secretion",
+        "pr-yale-tissue"
+      ],
+      "stage": "micro",
+      "step": 12,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.35.0"
+    }
+  ],
+  "tour": {
+    "id": "prostate-depth",
+    "title": "Prostate → glandular lining → fibromuscular stroma",
+    "intro": "Keep gross source anatomy separate from selected tissue and cell relationships.",
+    "steps": [
+      {
+        "id": "source",
+        "title": "Inspect actual prostate source coverage",
+        "task": "Check source identities, reference provenance and missing structures before entering the separate tissue illustration.",
+        "href": "prostate.html"
+      },
+      {
+        "id": "gland",
+        "title": "Distinguish glands and luminal spaces",
+        "task": "Compare a branching gland concept with the space bordered by its epithelium, without counting source glands or assigning zones.",
+        "href": "prostate.html#stage=micro&part=pr-s-gland",
+        "sources": [
+          "pr-columbia-glands"
+        ]
+      },
+      {
+        "id": "cells",
+        "title": "Compare luminal and basal epithelial cells",
+        "task": "Locate a secretory cell facing the lumen and a short basal cell beneath it; keep their relationship separate from a uniform layer or cell-ratio claim.",
+        "href": "prostate.html#stage=micro&part=pr-s-basal",
+        "sources": [
+          "pr-minnesota-cells",
+          "pr-toronto-basal"
+        ]
+      },
+      {
+        "id": "support",
+        "title": "Read extracellular and stromal support",
+        "task": "Distinguish basal lamina, connective tissue and smooth muscle outside the glandular epithelial boundary.",
+        "href": "prostate.html#stage=micro&part=pr-s-stroma",
+        "sources": [
+          "pr-leeds-basal-lamina",
+          "pr-duke-stroma"
+        ]
+      },
+      {
+        "id": "outlet",
+        "title": "Read secretion and the duct outlet",
+        "task": "Follow the qualitative glandular-duct concept without confusing it with an ejaculatory duct or inferring a patent source connection.",
+        "href": "prostate.html#stage=micro&part=pr-s-duct",
+        "sources": [
+          "pr-minnesota-cells"
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "prostate-lumen",
+      "prompt": "Which description fits a glandular lumen?",
+      "options": [
+        "The space bordered by the apical epithelial surface",
+        "A basal epithelial cell",
+        "The extracellular basal lamina",
+        "A smooth-muscle bundle"
+      ],
+      "correct": 0,
+      "explanation": "The lumen is a space inside the epithelial boundary. Its symbol does not measure fluid volume or establish a patent source route.",
+      "sources": [
+        "pr-minnesota-cells"
+      ],
+      "href": "prostate.html#stage=micro&part=pr-s-lumen",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.35.0"
+    },
+    {
+      "id": "prostate-basal",
+      "prompt": "Which description fits the selected basal cell?",
+      "options": [
+        "A stromal smooth-muscle bundle",
+        "A small epithelial cell at the glandular base",
+        "The luminal secretory product",
+        "The extracellular basal lamina"
+      ],
+      "correct": 1,
+      "explanation": "The basal cell is part of the glandular epithelium. It is distinct from extracellular support and smooth muscle in the stroma.",
+      "sources": [
+        "pr-minnesota-cells",
+        "pr-toronto-basal"
+      ],
+      "href": "prostate.html#stage=micro&part=pr-s-basal",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.35.0"
+    },
+    {
+      "id": "prostate-stroma",
+      "prompt": "What makes the supporting stroma fibromuscular?",
+      "options": [
+        "Only luminal fluid",
+        "A stack of basal epithelial cells",
+        "Connective tissue mixed with smooth muscle",
+        "Three measured duct-wall coats"
+      ],
+      "correct": 2,
+      "explanation": "Fibromuscular describes the connective-tissue and smooth-muscle mixture around the glands. The conceptual symbols supply no fixed proportions or contraction measurement.",
+      "sources": [
+        "pr-duke-stroma"
+      ],
+      "href": "prostate.html#stage=micro&part=pr-s-stroma",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.35.0"
+    },
+    {
+      "id": "prostate-duct",
+      "prompt": "Where do glandular prostatic secretions pass through ducts?",
+      "options": [
+        "Into a basal-cell nucleus",
+        "Directly into a spermatogonium",
+        "Into the epithelial basal lamina",
+        "Toward the prostatic urethra"
+      ],
+      "correct": 3,
+      "explanation": "The glandular ducts carry prostatic secretion toward the prostatic urethra. This qualitative relationship does not prove source lumen patency or identify an ejaculatory duct.",
+      "sources": [
+        "pr-minnesota-cells"
+      ],
+      "href": "prostate.html#stage=micro&part=pr-s-duct",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.35.0"
+    }
+  ]
+}

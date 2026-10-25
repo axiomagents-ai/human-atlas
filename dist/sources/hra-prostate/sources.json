@@ -1,0 +1,19 @@
+[
+  {
+    "id": "hra-prostate",
+    "title": "Browne & Schlehlein \u00b7 HRA prostate male v1.2",
+    "url": "https://doi.org/10.48539/HBM545.CTNV.442",
+    "section": "3D Reference Organ for Prostate, Male v1.2 \u00b7 15 June 2024",
+    "use": "Fourteen selected core source surfaces retain raw coordinates, normals and ordered triangles. One left duct named object lacks an ontology identity; four neighboring structures are withheld. Current metadata corrections and comparison with historical data remain explicit. Upstream review does not approve this app.",
+    "license": "CC BY 4.0",
+    "accessed": "2026-10-25"
+  },
+  {
+    "id": "hra-prostate-current",
+    "title": "HRA official digital object \u00b7 prostate male v1.2",
+    "url": "https://apps.humanatlas.io/kg-explorer/ref-organ/prostate-male/v1.2",
+    "section": "Official metadata, GLB, crosswalk and graph",
+    "use": "Authenticity and discovery of current v1.2, missing identity and urethra geometry, and original source-field audit.",
+    "accessed": "2026-10-25"
+  }
+]

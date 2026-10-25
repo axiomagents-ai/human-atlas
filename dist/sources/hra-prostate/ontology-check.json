@@ -1,0 +1,224 @@
+[
+  {
+    "curie": "UBERON:0000998",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?obo_id=UBERON%3A0000998",
+    "bytes": 12101,
+    "sha256": "dac9144e7b911a481b2756e488d1fd5962ef8c79866ce40048da5de581141a20",
+    "terms": [
+      {
+        "iri": "http://purl.obolibrary.org/obo/UBERON_0000998",
+        "label": "seminal vesicle",
+        "obo_id": "UBERON:0000998",
+        "is_obsolete": false
+      }
+    ]
+  },
+  {
+    "curie": "UBERON:0000999",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?obo_id=UBERON%3A0000999",
+    "bytes": 9688,
+    "sha256": "4f1105cb2f147031b9d0eee61d1db529c972c78a4e618a598e6cc8ffb89e1210",
+    "terms": [
+      {
+        "iri": "http://purl.obolibrary.org/obo/UBERON_0000999",
+        "label": "ejaculatory duct",
+        "obo_id": "UBERON:0000999",
+        "is_obsolete": false
+      }
+    ]
+  },
+  {
+    "curie": "UBERON:0002485",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?obo_id=UBERON%3A0002485",
+    "bytes": 5902,
+    "sha256": "586fb57175fe8e87590c95b28eeb9dd084f73564e688afbbd356b24201927c6d",
+    "terms": [
+      {
+        "iri": "http://purl.obolibrary.org/obo/UBERON_0002485",
+        "label": "prostate duct",
+        "obo_id": "UBERON:0002485",
+        "is_obsolete": false
+      }
+    ]
+  },
+  {
+    "curie": "UBERON:0011199",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?obo_id=UBERON%3A0011199",
+    "bytes": 7626,
+    "sha256": "0ce58fbba919173c876144e2bc1df979b907bc605cc45328c6eb65357d5d95ac",
+    "terms": [
+      {
+        "iri": "http://purl.obolibrary.org/obo/UBERON_0011199",
+        "label": "prostatic utricle",
+        "obo_id": "UBERON:0011199",
+        "is_obsolete": false
+      }
+    ]
+  },
+  {
+    "curie": "UBERON:0035331",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?obo_id=UBERON%3A0035331",
+    "bytes": 4492,
+    "sha256": "01353020cace0a14c5e29c3ee6784c2163538d2611b160b9df320362bd7713b9",
+    "terms": [
+      {
+        "iri": "http://purl.obolibrary.org/obo/UBERON_0035331",
+        "label": "base of prostate",
+        "obo_id": "UBERON:0035331",
+        "is_obsolete": false
+      }
+    ]
+  },
+  {
+    "curie": "UBERON:0035441",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?obo_id=UBERON%3A0035441",
+    "bytes": 4548,
+    "sha256": "a395bbc1a62c6fc6489ac50d027b28e458ca15b2bc942cfc27e31e830c2e990b",
+    "terms": [
+      {
+        "iri": "http://purl.obolibrary.org/obo/UBERON_0035441",
+        "label": "apex of prostate",
+        "obo_id": "UBERON:0035441",
+        "is_obsolete": false
+      }
+    ]
+  },
+  {
+    "curie": "UBERON:8410025",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?obo_id=UBERON%3A8410025",
+    "bytes": 3938,
+    "sha256": "948c70cde141a24e8709357fcb76dcf1fdafafe65dfe3b8fad13afb86ea56010",
+    "terms": [
+      {
+        "iri": "http://purl.obolibrary.org/obo/UBERON_8410025",
+        "label": "transition zone of prostate",
+        "obo_id": "UBERON:8410025",
+        "is_obsolete": false
+      }
+    ]
+  },
+  {
+    "curie": "UBERON:8410026",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?obo_id=UBERON%3A8410026",
+    "bytes": 3840,
+    "sha256": "eff4309af6aee746d13bafc8ee5487419ec8de4dda9a48bba8aae9d8fb2ee20a",
+    "terms": [
+      {
+        "iri": "http://purl.obolibrary.org/obo/UBERON_8410026",
+        "label": "peripheral zone of prostate",
+        "obo_id": "UBERON:8410026",
+        "is_obsolete": false
+      }
+    ]
+  },
+  {
+    "curie": "UBERON:8410027",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?obo_id=UBERON%3A8410027",
+    "bytes": 3866,
+    "sha256": "1557b52d3b913f6ddbe33477b7fb2a204fbc9ef04b5de90049a05b65a8a405fe",
+    "terms": [
+      {
+        "iri": "http://purl.obolibrary.org/obo/UBERON_8410027",
+        "label": "central zone of prostate",
+        "obo_id": "UBERON:8410027",
+        "is_obsolete": false
+      }
+    ]
+  },
+  {
+    "curie": "FMA:19235",
+    "canonicalLookupIRI": "http://purl.org/sig/ont/fma/fma19235",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma19235",
+    "bytes": 4477,
+    "sha256": "a71505bffb9959a284ed6141d1cd2c58a7356b74aee68611746e5702b5466a62",
+    "accessed": "2026-10-25",
+    "terms": [
+      {
+        "iri": "http://purl.org/sig/ont/fma/fma19235",
+        "label": "Right deferent duct",
+        "obo_id": "fma19235",
+        "is_obsolete": false
+      }
+    ]
+  },
+  {
+    "curie": "FMA:19236",
+    "canonicalLookupIRI": "http://purl.org/sig/ont/fma/fma19236",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma19236",
+    "bytes": 4473,
+    "sha256": "ff95d96eb8464bbf305d6e196a911359f9b95b983eb57f06ac2a61e94b75936c",
+    "accessed": "2026-10-25",
+    "terms": [
+      {
+        "iri": "http://purl.org/sig/ont/fma/fma19236",
+        "label": "Left deferent duct",
+        "obo_id": "fma19236",
+        "is_obsolete": false
+      }
+    ]
+  },
+  {
+    "curie": "FMA:19719",
+    "canonicalLookupIRI": "http://purl.org/sig/ont/fma/fma19719",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma19719",
+    "bytes": 3049,
+    "sha256": "3bee400a0326f21074d2c622d50daa2cdfd69d91c670a9e048e1c9e9e02897a6",
+    "accessed": "2026-10-25",
+    "terms": [
+      {
+        "iri": "http://purl.org/sig/ont/fma/fma19719",
+        "label": "Seminal colliculus",
+        "obo_id": "fma19719",
+        "is_obsolete": false
+      }
+    ]
+  },
+  {
+    "curie": "FMA:74238",
+    "canonicalLookupIRI": "http://purl.org/sig/ont/fma/fma74238",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma74238",
+    "bytes": 3017,
+    "sha256": "f40f0a9544fde5b3a7fbd6b64d2837e0989fdb7c7d9cb43f042fa4c5ec21277b",
+    "accessed": "2026-10-25",
+    "terms": [
+      {
+        "iri": "http://purl.org/sig/ont/fma/fma74238",
+        "label": "Anterior fibromuscular stroma of prostate",
+        "obo_id": "fma74238",
+        "is_obsolete": false
+      }
+    ]
+  },
+  {
+    "curie": "UBERON:0002367",
+    "canonicalLookupIRI": "http://purl.obolibrary.org/obo/UBERON_0002367",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0002367",
+    "bytes": 8560,
+    "sha256": "1ac0f01767790951073a9df115eecf6669ebcfca77712d25179e6663b1893c22",
+    "accessed": "2026-10-25",
+    "terms": [
+      {
+        "iri": "http://purl.obolibrary.org/obo/UBERON_0002367",
+        "label": "prostate gland",
+        "obo_id": "UBERON:0002367",
+        "is_obsolete": false
+      }
+    ]
+  },
+  {
+    "curie": "UBERON:0001335",
+    "canonicalLookupIRI": "http://purl.obolibrary.org/obo/UBERON_0001335",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0001335",
+    "bytes": 8766,
+    "sha256": "acf1eacbe55dcfc02521d63f1ccccb2cf71a5a00c7bd615342d096681dc2115a",
+    "accessed": "2026-10-25",
+    "terms": [
+      {
+        "iri": "http://purl.obolibrary.org/obo/UBERON_0001335",
+        "label": "prostatic urethra",
+        "obo_id": "UBERON:0001335",
+        "is_obsolete": false
+      }
+    ]
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "date": "2026-10-25",
+  "status": "passed",
+  "networkRequired": false,
+  "rawArchiveRequired": false,
+  "command": "python audit.py",
+  "outputs": [
+    {
+      "file": "source-hierarchy.json",
+      "sha256": "dbc174a7e6080799c340890e2932def66a4b78195f7e7db81e2dc6b1049ae7b5",
+      "byteIdenticalAfterReproduction": true
+    },
+    {
+      "file": "source-primitives.json",
+      "sha256": "edad5c58ce0703548c5f73b7d75253d9652bdfa091447fcd2c71ea8d6847fc2f",
+      "byteIdenticalAfterReproduction": true
+    },
+    {
+      "file": "selected.json",
+      "sha256": "3d94cdf46b8e9b871b10139efb47ddd46048f2e01f4bdeca597b661ab2c38f01",
+      "byteIdenticalAfterReproduction": true
+    },
+    {
+      "file": "audit.json",
+      "sha256": "e974e92f7a1227f0c242a6f738881ba5fe5201082f4c478f26b30a20eb00d40d",
+      "byteIdenticalAfterReproduction": true
+    },
+    {
+      "file": "current-comparison.json",
+      "sha256": "359db5601ee23a4d8cbe72cb4a02f3443405262637fea31887dffb3d8ee91529",
+      "byteIdenticalAfterReproduction": true
+    }
+  ],
+  "repositoryFallback": "../../../docs/source-archive/hra-prostate/",
+  "installedLayoutFallbackVerified": true,
+  "installedLayoutOutputsByteIdentical": true
+}

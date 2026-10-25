@@ -1,0 +1,116 @@
+{
+  "_embedded" : {
+    "terms" : [ {
+      "iri" : "http://purl.obolibrary.org/obo/UBERON_0035441",
+      "lang" : "en",
+      "description" : [ "The lowest part of the prostate gland adjacent to the superior fascia of the urogenital diaphragm." ],
+      "synonyms" : [ "apex of prostate gland", "prostatic apex" ],
+      "annotation" : {
+        "database_cross_reference" : [ "FMA:19594", "NCIT:C13087", "SCTID:279703006", "UMLS:C0227959" ],
+        "depiction" : [ "https://cdn.humanatlas.io/digital-objects/ref-organ/prostate-male/v1.2/assets/3d-vh-m-prostate.glb" ],
+        "id" : [ "UBERON:0035441" ]
+      },
+      "label" : "apex of prostate",
+      "ontology_name" : "uberon",
+      "ontology_prefix" : "UBERON",
+      "ontology_iri" : "http://purl.obolibrary.org/obo/uberon.owl",
+      "is_obsolete" : false,
+      "term_replaced_by" : null,
+      "is_defining_ontology" : true,
+      "has_children" : false,
+      "is_root" : false,
+      "short_form" : "UBERON_0035441",
+      "obo_id" : "UBERON:0035441",
+      "in_subset" : [ "human_subset", "mouse_subset" ],
+      "obo_definition_citation" : [ {
+        "definition" : "The lowest part of the prostate gland adjacent to the superior fascia of the urogenital diaphragm.",
+        "oboXrefs" : [ {
+          "database" : "ncithesaurus",
+          "id" : "Apex_of_the_Prostate",
+          "description" : null,
+          "url" : null
+        } ]
+      } ],
+      "obo_xref" : [ {
+        "database" : "FMA",
+        "id" : "19594",
+        "description" : null,
+        "url" : "http://purl.org/sig/ont/fma/19594"
+      }, {
+        "database" : "NCIT",
+        "id" : "C13087",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/NCIT_C13087"
+      }, {
+        "database" : "SCTID",
+        "id" : "279703006",
+        "description" : null,
+        "url" : "http://purl.bioontology.org/ontology/SNOMEDCT/279703006"
+      }, {
+        "database" : "UMLS",
+        "id" : "C0227959",
+        "description" : null,
+        "url" : "https://uts.nlm.nih.gov/uts/umls/concept/C0227959"
+      } ],
+      "obo_synonym" : [ {
+        "name" : "apex of prostate gland",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "19594",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/19594"
+        } ]
+      }, {
+        "name" : "prostatic apex",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "19594",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/19594"
+        } ]
+      } ],
+      "is_preferred_root" : false,
+      "_links" : {
+        "self" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0035441?lang=en"
+        },
+        "parents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0035441/parents"
+        },
+        "ancestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0035441/ancestors"
+        },
+        "hierarchicalParents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0035441/hierarchicalParents"
+        },
+        "hierarchicalAncestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0035441/hierarchicalAncestors"
+        },
+        "jstree" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0035441/jstree"
+        },
+        "graph" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0035441/graph"
+        },
+        "part_of" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0035441/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FBFO_0000050"
+        }
+      }
+    } ]
+  },
+  "_links" : {
+    "self" : {
+      "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?obo_id=UBERON%3A0035441"
+    }
+  },
+  "page" : {
+    "size" : 1,
+    "totalElements" : 1,
+    "totalPages" : 1,
+    "number" : 0
+  }
+}

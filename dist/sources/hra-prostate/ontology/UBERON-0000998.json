@@ -1,0 +1,275 @@
+{
+  "_embedded" : {
+    "terms" : [ {
+      "iri" : "http://purl.obolibrary.org/obo/UBERON_0000998",
+      "lang" : "en",
+      "description" : [ "Either of a pair of glandular pouches that lie one on either side of the male reproductive tract posterolateral to the urinary bladder and in the human male secrete a sugar- and protein-containing fluid into the ejaculatory duct." ],
+      "synonyms" : [ "gonecyst", "seminal gland", "vas efferens", "glandula seminalis", "glandula vesiculosa", "vesicula seminalis", "vesiculae seminales", "vesicular gland", "vesicular glands", "vesicular seminalis", "vesiculæ seminales" ],
+      "annotation" : {
+        "database_cross_reference" : [ "AAO:0010788", "BTO:0001234", "CALOHA:TS-0919", "EFO:0000986", "EMAPA:19180", "EV:0100106", "FMA:19386", "GAID:394", "MA:0000410", "MAT:0000171", "MESH:D012669", "MIAA:0000171", "NCIT:C12787", "SCTID:181434004", "VHOG:0001379", "Wikipedia:Seminal_vesicle", "UMLS:C0036628" ],
+        "depiction" : [ "http://upload.wikimedia.org/wikipedia/commons/d/d1/Male_anatomy_en.svg", "https://cdn.humanatlas.io/digital-objects/ref-organ/prostate-male/v1.2/assets/3d-vh-m-prostate.glb" ],
+        "external_definition" : [ "Either of a pair of pouchlike glands situated on each side of the male urinary bladder that secrete seminal fluid and nourish and promote the movement of spermatozoa through the urethra. [TFD][VHOG]" ],
+        "function_notes" : [ "The seminal vesicles secrete a significant proportion of the fluid that ultimately becomes semen. Lipofuscin granules from dead epithelial cells give the secretion its yellowish color. About 50-70% of the seminal fluid in humans originates from the seminal vesicles, but is not expelled in the first ejaculate fractions which are dominated by spermatozoa and zinc-rich prostatic fluid." ],
+        "homology_notes" : [ "(In mammalian testis) Along the way (the sperm travel), three accessory sex glands, the seminal vesicle, prostate, and bulbourethral (Cowper's) gland, respectively, add their secretions as sperm move from the testes to the urethra.[well established][VHOG]" ],
+        "id" : [ "UBERON:0000998" ]
+      },
+      "label" : "seminal vesicle",
+      "ontology_name" : "uberon",
+      "ontology_prefix" : "UBERON",
+      "ontology_iri" : "http://purl.obolibrary.org/obo/uberon.owl",
+      "is_obsolete" : false,
+      "term_replaced_by" : null,
+      "is_defining_ontology" : true,
+      "has_children" : true,
+      "is_root" : false,
+      "short_form" : "UBERON_0000998",
+      "obo_id" : "UBERON:0000998",
+      "in_subset" : [ "efo_slim", "human_subset", "mouse_subset", "organ_slim", "pheno_slim", "uberon_slim" ],
+      "obo_definition_citation" : [ {
+        "definition" : "Either of a pair of glandular pouches that lie one on either side of the male reproductive tract posterolateral to the urinary bladder and in the human male secrete a sugar- and protein-containing fluid into the ejaculatory duct.",
+        "oboXrefs" : [ {
+          "database" : "BTO",
+          "id" : "0001234",
+          "description" : null,
+          "url" : "http://purl.obolibrary.org/obo/BTO_0001234"
+        }, {
+          "database" : "Wikipedia",
+          "id" : "Seminal_vesicle",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Seminal_vesicle"
+        } ]
+      } ],
+      "obo_xref" : [ {
+        "database" : "AAO",
+        "id" : "0010788",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/AAO_0010788"
+      }, {
+        "database" : "BTO",
+        "id" : "0001234",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/BTO_0001234"
+      }, {
+        "database" : "CALOHA",
+        "id" : "TS-0919",
+        "description" : null,
+        "url" : "https://www.nextprot.org/term/TS-0919"
+      }, {
+        "database" : "EFO",
+        "id" : "0000986",
+        "description" : null,
+        "url" : "http://www.ebi.ac.uk/efo/EFO_0000986"
+      }, {
+        "database" : "EMAPA",
+        "id" : "19180",
+        "description" : null,
+        "url" : "http://www.informatics.jax.org/vocab/gxd/anatomy/EMAPA:19180"
+      }, {
+        "database" : "EV",
+        "id" : "0100106",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/EV_0100106"
+      }, {
+        "database" : "FMA",
+        "id" : "19386",
+        "description" : null,
+        "url" : "http://purl.org/sig/ont/fma/19386"
+      }, {
+        "database" : "GAID",
+        "id" : "394",
+        "description" : null,
+        "url" : null
+      }, {
+        "database" : "MA",
+        "id" : "0000410",
+        "description" : null,
+        "url" : "http://www.informatics.jax.org/searches/AMA.cgi?id=MA:0000410"
+      }, {
+        "database" : "MAT",
+        "id" : "0000171",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/MAT_0000171"
+      }, {
+        "database" : "MESH",
+        "id" : "D012669",
+        "description" : null,
+        "url" : "http://id.nlm.nih.gov/mesh/D012669"
+      }, {
+        "database" : "MIAA",
+        "id" : "0000171",
+        "description" : null,
+        "url" : null
+      }, {
+        "database" : "NCIT",
+        "id" : "C12787",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/NCIT_C12787"
+      }, {
+        "database" : "SCTID",
+        "id" : "181434004",
+        "description" : null,
+        "url" : "http://purl.bioontology.org/ontology/SNOMEDCT/181434004"
+      }, {
+        "database" : "VHOG",
+        "id" : "0001379",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/VHOG_0001379"
+      }, {
+        "database" : "Wikipedia",
+        "id" : "Seminal_vesicle",
+        "description" : null,
+        "url" : "http://en.wikipedia.org/wiki/Seminal_vesicle"
+      }, {
+        "database" : "UMLS",
+        "id" : "C0036628",
+        "description" : "ncithesaurus:Seminal_Vesicle",
+        "url" : "https://uts.nlm.nih.gov/uts/umls/concept/C0036628"
+      } ],
+      "obo_synonym" : [ {
+        "name" : "glandula seminalis",
+        "scope" : "hasRelatedSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "BTO",
+          "id" : "0001234",
+          "description" : null,
+          "url" : "http://purl.obolibrary.org/obo/BTO_0001234"
+        } ]
+      }, {
+        "name" : "glandula vesiculosa",
+        "scope" : "hasRelatedSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "BTO",
+          "id" : "0001234",
+          "description" : null,
+          "url" : "http://purl.obolibrary.org/obo/BTO_0001234"
+        } ]
+      }, {
+        "name" : "vesicula seminalis",
+        "scope" : "hasRelatedSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "BTO",
+          "id" : "0001234",
+          "description" : null,
+          "url" : "http://purl.obolibrary.org/obo/BTO_0001234"
+        }, {
+          "database" : "Wikipedia",
+          "id" : "Seminal_vesicle",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Seminal_vesicle"
+        } ]
+      }, {
+        "name" : "vesiculae seminales",
+        "scope" : "hasRelatedSynonym",
+        "type" : "latin term",
+        "xrefs" : [ {
+          "database" : "Wikipedia",
+          "id" : "Seminal_vesicle",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Seminal_vesicle"
+        } ]
+      }, {
+        "name" : "vesicular gland",
+        "scope" : "hasRelatedSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "Wikipedia",
+          "id" : "Seminal_vesicle",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Seminal_vesicle"
+        } ]
+      }, {
+        "name" : "vesicular glands",
+        "scope" : "hasRelatedSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "Wikipedia",
+          "id" : "Seminal_vesicle",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Seminal_vesicle"
+        } ]
+      }, {
+        "name" : "vesicular seminalis",
+        "scope" : "hasRelatedSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "Wikipedia",
+          "id" : "Seminal_vesicle",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Seminal_vesicle"
+        } ]
+      }, {
+        "name" : "vesiculæ seminales",
+        "scope" : "hasRelatedSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "Wikipedia",
+          "id" : "Seminal_vesicle",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Seminal_vesicle"
+        } ]
+      } ],
+      "is_preferred_root" : false,
+      "_links" : {
+        "self" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000998?lang=en"
+        },
+        "parents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000998/parents"
+        },
+        "ancestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000998/ancestors"
+        },
+        "hierarchicalParents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000998/hierarchicalParents"
+        },
+        "hierarchicalAncestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000998/hierarchicalAncestors"
+        },
+        "jstree" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000998/jstree"
+        },
+        "children" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000998/children"
+        },
+        "descendants" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000998/descendants"
+        },
+        "hierarchicalChildren" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000998/hierarchicalChildren"
+        },
+        "hierarchicalDescendants" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000998/hierarchicalDescendants"
+        },
+        "graph" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000998/graph"
+        },
+        "part_of" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000998/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FBFO_0000050"
+        },
+        "develops_from" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000998/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002202"
+        },
+        "contributes_to_morphology_of" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000998/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002433"
+        },
+        "produces" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000998/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0003000"
+        }
+      }
+    } ]
+  },
+  "_links" : {
+    "self" : {
+      "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?obo_id=UBERON%3A0000998"
+    }
+  },
+  "page" : {
+    "size" : 1,
+    "totalElements" : 1,
+    "totalPages" : 1,
+    "number" : 0
+  }
+}

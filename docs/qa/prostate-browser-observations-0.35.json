@@ -1,0 +1,214 @@
+{
+  "menu": {
+    "declared": "34",
+    "actual": 34
+  },
+  "selectedSources": [
+    {
+      "id": "pr-male-8",
+      "title": "prostatic utricle",
+      "active": "true"
+    },
+    {
+      "id": "pr-male-9",
+      "title": "Verumontanum",
+      "active": "true"
+    },
+    {
+      "id": "pr-male-11",
+      "title": "Right source prostate duct",
+      "active": "true"
+    },
+    {
+      "id": "pr-male-12",
+      "title": "Unidentified object · VH_M_prostate_duct_L",
+      "active": "true"
+    },
+    {
+      "id": "pr-male-13",
+      "title": "apex of prostate",
+      "active": "true"
+    },
+    {
+      "id": "pr-male-14",
+      "title": "base of prostate",
+      "active": "true"
+    },
+    {
+      "id": "pr-male-16",
+      "title": "Right source peripheral zone of prostate",
+      "active": "true"
+    },
+    {
+      "id": "pr-male-17",
+      "title": "Left source peripheral zone of prostate",
+      "active": "true"
+    },
+    {
+      "id": "pr-male-19",
+      "title": "Left source transition zone of prostate",
+      "active": "true"
+    },
+    {
+      "id": "pr-male-20",
+      "title": "Right source transition zone of prostate",
+      "active": "true"
+    },
+    {
+      "id": "pr-male-22",
+      "title": "Right source central zone of prostate",
+      "active": "true"
+    },
+    {
+      "id": "pr-male-23",
+      "title": "Left source central zone of prostate",
+      "active": "true"
+    },
+    {
+      "id": "pr-male-25",
+      "title": "Left source Anterior fibromuscular stroma of prostate",
+      "active": "true"
+    },
+    {
+      "id": "pr-male-26",
+      "title": "Right source Anterior fibromuscular stroma of prostate",
+      "active": "true"
+    }
+  ],
+  "unidentified": "MALE HRA · UNIDENTIFIED SOURCE OBJECT\nUnidentified object · VH_M_prostate_duct_L\n\nA supplied HRA source region or structure, retained separately from the original glandular/cell illustration.\n\nCurrent HRA model v1.2; original coordinates, source names and geometry retained. Regional surfaces do not supply microscopic glands or cells. This source-name-only object has no ontology identity (both ontologyid and representation_of are \"-\"). It is excluded from the default recognized view; its name does not resolve its anatomy. This supplied duct object has 15 disconnected surface components. It is not a verified single connected patent duct.\n\nFocus\nIsolate\nHide\nContinue to the separate cell schematic →\nOriginal object\nVH_M_prostate_duct_L\nSource label / ontologyid\nprostate duct · -\nSource node / mesh\n12 / 7\nRetained geometry\n16,002 vertices · 32,004 triangles\nSources & original fields\n\nOriginal GLB node fields and current licence are retained in the source packet.\nSource-index boundaries: 0; components: 15.\nExact-coordinate analysis only: 16002 unique positions; 0 boundaries; Euler 0. No runtime welding.\n\ncurrentUVSet\nmap1\nanatomical_structure_of\n#VHMProstate\nsource_spatial_entity\n#VHMaleOrgans\nlabel\nprostate duct\nontologyid\n-\nrepresentation_of\n-\nglb_file_of_single_organs\nVH_M_Prostate&lf;\nnode_type\nmesh\nBrowne & Schlehlein · HRA prostate male v1.2 ↗\n3D Reference Organ for Prostate, Male v1.2 · 15 June 2024\n\nFourteen selected core source surfaces retain raw coordinates, normals and ordered triangles. One left duct named object lacks an ontology identity; four neighboring structures are withheld. Current metadata corrections and comparison with historical data remain explicit. Upstream review does not approve this app.\n\nOriginal source GLB ↗\n\nSource file: 3d-vh-m-prostate.glb · exact retained SHA256: b456bf89571b8ad46f7c01941cdc45d6c2176c1554849755b009819231142321\n\nDraft · report a possible correction →",
+  "sourceOverflow": {
+    "client": 254,
+    "scroll": 254
+  },
+  "hidden": "Unidentified object · VH_M_prostate_duct_L\nUnidentified · hidden; select to inspect\n›",
+  "presets": [
+    {
+      "view": "zones",
+      "active": "true",
+      "url": "http://terminal.local:4173/prostate.html#reference=male&stage=anatomy&view=zones&groups=zones&hidden=&part=pr-s-gland&level=plain"
+    },
+    {
+      "view": "ends",
+      "active": "true",
+      "url": "http://terminal.local:4173/prostate.html#reference=male&stage=anatomy&view=ends&groups=ends&hidden=&part=pr-s-gland&level=plain"
+    },
+    {
+      "view": "ducts",
+      "active": "true",
+      "url": "http://terminal.local:4173/prostate.html#reference=male&stage=anatomy&view=ducts&groups=ducts&hidden=&part=pr-s-gland&level=plain"
+    },
+    {
+      "view": "landmarks",
+      "active": "true",
+      "url": "http://terminal.local:4173/prostate.html#reference=male&stage=anatomy&view=landmarks&groups=landmarks&hidden=&part=pr-s-gland&level=plain"
+    },
+    {
+      "view": "unidentified",
+      "active": "true",
+      "url": "http://terminal.local:4173/prostate.html#reference=male&stage=anatomy&view=unidentified&groups=unidentified&hidden=&part=pr-s-gland&level=plain"
+    },
+    {
+      "view": "regions",
+      "active": "true",
+      "url": "http://terminal.local:4173/prostate.html#reference=male&stage=anatomy&view=regions&groups=zones%2Cends%2Cducts%2Clandmarks&hidden=&part=pr-s-gland&level=plain"
+    }
+  ],
+  "search": {
+    "count": 2,
+    "text": "Right source peripheral zone of prostate\nSource zones and stroma\n›\nLeft source peripheral zone of prostate\nSource zones and stroma\n›"
+  },
+  "openPatch": "MALE HRA · SOURCE ZONES AND STROMA\nRight source central zone of prostate\n\nA supplied HRA source region or structure, retained separately from the original glandular/cell illustration.\n\nCurrent HRA model v1.2; original coordinates, source names and geometry retained. Regional surfaces do not supply microscopic glands or cells. The supplied surface has open boundaries; no app repair or measured tissue volume.\n\nFocus\nIsolate\nHide\nContinue to the separate cell schematic →\nOriginal object\nVH_M_central_zone_of_prostate_R\nSource label / ontologyid\ncentral zone of prostate · UBERON:8410027\nSource node / mesh\n22 / 14\nRetained geometry\n806 vertices · 1,590 triangles\nSources & original fields\n\nOriginal GLB node fields and current licence are retained in the source packet.\nSource-index boundaries: 16; components: 2.\nExact-coordinate analysis only: 806 unique positions; 16 boundaries; Euler 3. No runtime welding.\n\ncurrentUVSet\nmap1\nanatomical_structure_of\n#VHMProstate\nsource_spatial_entity\n#VHMaleOrgans\nlabel\ncentral zone of prostate\nontologyid\nUBERON:8410027\nrepresentation_of\nhttp://purl.obolibrary.org/obo/UBERON_8410027\nglb_file_of_single_organs\nVH_M_Prostate&lf;\nnode_type\nmesh\nBrowne & Schlehlein · HRA prostate male v1.2 ↗\n3D Reference Organ for Prostate, Male v1.2 · 15 June 2024\n\nFourteen selected core source surfaces retain raw coordinates, normals and ordered triangles. One left duct named object lacks an ontology identity; four neighboring structures are withheld. Current metadata corrections and comparison with historical data remain explicit. Upstream review does not approve this app.\n\nOriginal source GLB ↗\n\nSource file: 3d-vh-m-prostate.glb · exact retained SHA256: b456bf89571b8ad46f7c01941cdc45d6c2176c1554849755b009819231142321\n\nDraft · report a possible correction →",
+  "targets": [
+    {
+      "id": "pr-s-gland",
+      "active": "true",
+      "title": "Tubuloalveolar gland concept"
+    },
+    {
+      "id": "pr-s-lumen",
+      "active": "true",
+      "title": "Glandular lumen"
+    },
+    {
+      "id": "pr-s-duct",
+      "active": "true",
+      "title": "Glandular excretory duct concept"
+    },
+    {
+      "id": "pr-s-secretion",
+      "active": "true",
+      "title": "Contribution to seminal fluid"
+    },
+    {
+      "id": "pr-s-epithelium",
+      "active": "true",
+      "title": "Variable glandular epithelium"
+    },
+    {
+      "id": "pr-s-secretory",
+      "active": "true",
+      "title": "Luminal secretory cell"
+    },
+    {
+      "id": "pr-s-basal",
+      "active": "true",
+      "title": "Basal epithelial cell"
+    },
+    {
+      "id": "pr-s-polarity",
+      "active": "true",
+      "title": "Apical and basal orientation"
+    },
+    {
+      "id": "pr-s-basal-lamina",
+      "active": "true",
+      "title": "Epithelial basal lamina"
+    },
+    {
+      "id": "pr-s-stroma",
+      "active": "true",
+      "title": "Fibromuscular stroma"
+    },
+    {
+      "id": "pr-s-connective",
+      "active": "true",
+      "title": "Stromal connective tissue"
+    },
+    {
+      "id": "pr-s-muscle",
+      "active": "true",
+      "title": "Stromal smooth muscle"
+    }
+  ],
+  "listKeyboard": "Glandular excretory duct concept",
+  "svgKeyboard": "Basal epithelial cell",
+  "canonical": "http://terminal.local:4173/prostate.html#reference=male&stage=micro&view=regions&groups=zones%2Cends%2Cducts%2Clandmarks&hidden=&part=pr-s-basal&level=detail&structure=pr-male-22",
+  "clipboard": "http://terminal.local:4173/prostate.html#reference=male&stage=micro&view=regions&groups=zones%2Cends%2Cducts%2Clandmarks&hidden=&part=pr-s-basal&level=detail&structure=pr-male-22",
+  "savedRestored": "true",
+  "correction": "Context: Basal epithelial cell ↗ · pr-minnesota-cells",
+  "tour": [
+    {
+      "title": "Inspect actual prostate source coverage",
+      "href": "prostate.html"
+    },
+    {
+      "title": "Distinguish glands and luminal spaces",
+      "href": "prostate.html#stage=micro&part=pr-s-gland"
+    },
+    {
+      "title": "Compare luminal and basal epithelial cells",
+      "href": "prostate.html#stage=micro&part=pr-s-basal"
+    },
+    {
+      "title": "Read extracellular and stromal support",
+      "href": "prostate.html#stage=micro&part=pr-s-stroma"
+    },
+    {
+      "title": "Read secretion and the duct outlet",
+      "href": "prostate.html#stage=micro&part=pr-s-duct"
+    }
+  ],
+  "question": "SELF-CHECK 102 / 104 · SOURCE-LINKED DRAFT\nWhich description fits the selected basal cell?\n\nChoose one answer, then read its source context. These questions have no independent educational or medical approval.\n\nSelect one answer\nA stromal smooth-muscle bundle\nA small epithelial cell at the glandular base\nThe luminal secretory product\nThe extracellular basal lamina\nCheck answer\nCorrect for this source packet.\n\nAnswer: A small epithelial cell at the glandular base\n\nThe basal cell is part of the glandular epithelium. It is distinct from extracellular support and smooth muscle in the stroma.\n\nUniversity of Minnesota faculty · human prostatic epithelium ↗\nMH183 · human prostate, H&E\nSrigley et al. · human prostatic basal-cell identity ↗\nAm J Pathol136(4),957–966(1990) · human immunohistochemical/ultrastructural comparison\nOpen the related study ↗\nNext question →",
+  "screenshot": "browser-screenshot-1792915515048.jpg",
+  "coverageCard": "Source regions. Separate cellular relationships."
+}

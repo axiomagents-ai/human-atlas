@@ -1,0 +1,397 @@
+{
+  "status": "passed",
+  "release": "0.35.0",
+  "sourceSelections": 14,
+  "identifiedSourceSelections": 13,
+  "identifiedSourceConcepts": 9,
+  "unidentifiedSourceObjects": 1,
+  "originalSourceObjectsAudited": 18,
+  "excludedNeighborObjects": 4,
+  "verticesCompared": 70351,
+  "normalsCompared": 70351,
+  "orderedTrianglesCompared": 140231,
+  "sourceIndexBoundaryEdges": 423,
+  "coordinateBoundaryEdges": 423,
+  "topology": {
+    "pr-male-8": {
+      "sourceIndex": {
+        "uniquePositionsOrIndices": 30091,
+        "usedVertices": 30091,
+        "edges": 90267,
+        "faces": 60178,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 1,
+        "eulerCharacteristic": 2
+      },
+      "coordinateAnalysis": {
+        "uniquePositionsOrIndices": 30091,
+        "usedVertices": 30091,
+        "edges": 90267,
+        "faces": 60178,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 1,
+        "eulerCharacteristic": 2
+      }
+    },
+    "pr-male-9": {
+      "sourceIndex": {
+        "uniquePositionsOrIndices": 180,
+        "usedVertices": 180,
+        "edges": 423,
+        "faces": 240,
+        "boundaryEdges": 126,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 1,
+        "eulerCharacteristic": -3
+      },
+      "coordinateAnalysis": {
+        "uniquePositionsOrIndices": 180,
+        "usedVertices": 180,
+        "edges": 423,
+        "faces": 240,
+        "boundaryEdges": 126,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 1,
+        "eulerCharacteristic": -3
+      }
+    },
+    "pr-male-11": {
+      "sourceIndex": {
+        "uniquePositionsOrIndices": 16002,
+        "usedVertices": 16002,
+        "edges": 48006,
+        "faces": 32004,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 15,
+        "eulerCharacteristic": 0
+      },
+      "coordinateAnalysis": {
+        "uniquePositionsOrIndices": 16002,
+        "usedVertices": 16002,
+        "edges": 48006,
+        "faces": 32004,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 15,
+        "eulerCharacteristic": 0
+      }
+    },
+    "pr-male-12": {
+      "sourceIndex": {
+        "uniquePositionsOrIndices": 16002,
+        "usedVertices": 16002,
+        "edges": 48006,
+        "faces": 32004,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 15,
+        "eulerCharacteristic": 0
+      },
+      "coordinateAnalysis": {
+        "uniquePositionsOrIndices": 16002,
+        "usedVertices": 16002,
+        "edges": 48006,
+        "faces": 32004,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 15,
+        "eulerCharacteristic": 0
+      }
+    },
+    "pr-male-13": {
+      "sourceIndex": {
+        "uniquePositionsOrIndices": 294,
+        "usedVertices": 294,
+        "edges": 792,
+        "faces": 500,
+        "boundaryEdges": 84,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 2,
+        "eulerCharacteristic": 2
+      },
+      "coordinateAnalysis": {
+        "uniquePositionsOrIndices": 294,
+        "usedVertices": 294,
+        "edges": 792,
+        "faces": 500,
+        "boundaryEdges": 84,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 2,
+        "eulerCharacteristic": 2
+      }
+    },
+    "pr-male-14": {
+      "sourceIndex": {
+        "uniquePositionsOrIndices": 1167,
+        "usedVertices": 1167,
+        "edges": 3307,
+        "faces": 2145,
+        "boundaryEdges": 179,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 5,
+        "eulerCharacteristic": 5
+      },
+      "coordinateAnalysis": {
+        "uniquePositionsOrIndices": 1167,
+        "usedVertices": 1167,
+        "edges": 3307,
+        "faces": 2145,
+        "boundaryEdges": 179,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 5,
+        "eulerCharacteristic": 5
+      }
+    },
+    "pr-male-16": {
+      "sourceIndex": {
+        "uniquePositionsOrIndices": 1508,
+        "usedVertices": 1508,
+        "edges": 4518,
+        "faces": 3012,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 1,
+        "eulerCharacteristic": 2
+      },
+      "coordinateAnalysis": {
+        "uniquePositionsOrIndices": 1508,
+        "usedVertices": 1508,
+        "edges": 4518,
+        "faces": 3012,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 1,
+        "eulerCharacteristic": 2
+      }
+    },
+    "pr-male-17": {
+      "sourceIndex": {
+        "uniquePositionsOrIndices": 1491,
+        "usedVertices": 1491,
+        "edges": 4467,
+        "faces": 2978,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 1,
+        "eulerCharacteristic": 2
+      },
+      "coordinateAnalysis": {
+        "uniquePositionsOrIndices": 1491,
+        "usedVertices": 1491,
+        "edges": 4467,
+        "faces": 2978,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 1,
+        "eulerCharacteristic": 2
+      }
+    },
+    "pr-male-19": {
+      "sourceIndex": {
+        "uniquePositionsOrIndices": 371,
+        "usedVertices": 371,
+        "edges": 1107,
+        "faces": 738,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 1,
+        "eulerCharacteristic": 2
+      },
+      "coordinateAnalysis": {
+        "uniquePositionsOrIndices": 371,
+        "usedVertices": 371,
+        "edges": 1107,
+        "faces": 738,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 1,
+        "eulerCharacteristic": 2
+      }
+    },
+    "pr-male-20": {
+      "sourceIndex": {
+        "uniquePositionsOrIndices": 419,
+        "usedVertices": 419,
+        "edges": 1251,
+        "faces": 834,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 1,
+        "eulerCharacteristic": 2
+      },
+      "coordinateAnalysis": {
+        "uniquePositionsOrIndices": 419,
+        "usedVertices": 419,
+        "edges": 1251,
+        "faces": 834,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 1,
+        "eulerCharacteristic": 2
+      }
+    },
+    "pr-male-22": {
+      "sourceIndex": {
+        "uniquePositionsOrIndices": 806,
+        "usedVertices": 806,
+        "edges": 2393,
+        "faces": 1590,
+        "boundaryEdges": 16,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 2,
+        "eulerCharacteristic": 3
+      },
+      "coordinateAnalysis": {
+        "uniquePositionsOrIndices": 806,
+        "usedVertices": 806,
+        "edges": 2393,
+        "faces": 1590,
+        "boundaryEdges": 16,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 2,
+        "eulerCharacteristic": 3
+      }
+    },
+    "pr-male-23": {
+      "sourceIndex": {
+        "uniquePositionsOrIndices": 730,
+        "usedVertices": 730,
+        "edges": 2163,
+        "faces": 1436,
+        "boundaryEdges": 18,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 2,
+        "eulerCharacteristic": 3
+      },
+      "coordinateAnalysis": {
+        "uniquePositionsOrIndices": 730,
+        "usedVertices": 730,
+        "edges": 2163,
+        "faces": 1436,
+        "boundaryEdges": 18,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 2,
+        "eulerCharacteristic": 3
+      }
+    },
+    "pr-male-25": {
+      "sourceIndex": {
+        "uniquePositionsOrIndices": 649,
+        "usedVertices": 649,
+        "edges": 1941,
+        "faces": 1294,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 1,
+        "eulerCharacteristic": 2
+      },
+      "coordinateAnalysis": {
+        "uniquePositionsOrIndices": 649,
+        "usedVertices": 649,
+        "edges": 1941,
+        "faces": 1294,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 1,
+        "eulerCharacteristic": 2
+      }
+    },
+    "pr-male-26": {
+      "sourceIndex": {
+        "uniquePositionsOrIndices": 641,
+        "usedVertices": 641,
+        "edges": 1917,
+        "faces": 1278,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 1,
+        "eulerCharacteristic": 2
+      },
+      "coordinateAnalysis": {
+        "uniquePositionsOrIndices": 641,
+        "usedVertices": 641,
+        "edges": 1917,
+        "faces": 1278,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 1,
+        "eulerCharacteristic": 2
+      }
+    }
+  },
+  "positionOnlyDuplicatesEitherWinding": 0,
+  "positionOnlySharedTrianglesEitherWinding": 0,
+  "sourceColorDisplayAttributesOmittedNodes": [
+    9
+  ],
+  "historicalGeometryComparisons": 14,
+  "ontologyTermsVerified": 15,
+  "prior3DAssetsPreserved": 47,
+  "assets": {
+    "assets/male-prostate.glb": "7d338d5821277d9c020e23717822916424156911c9b08333e20e69a1fdafd831"
+  },
+  "medicalApproval": false,
+  "browserTested": false,
+  "limitations": [
+    "Independent source-byte/identity/topology and CPU geometry only; no actual browser3D/device or independent scientific acceptance."
+  ]
+}

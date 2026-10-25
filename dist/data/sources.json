@@ -2136,5 +2136,86 @@
     "section": "Non-human teaching specimen · explicit source context",
     "use": "Repeated profiles from coiling, with species caveat. No copied image or non-human microanatomical proportions adopted.",
     "accessed": "2026-10-25"
+  },
+  {
+    "id": "hra-prostate",
+    "title": "Browne & Schlehlein · HRA prostate male v1.2",
+    "url": "https://doi.org/10.48539/HBM545.CTNV.442",
+    "section": "3D Reference Organ for Prostate, Male v1.2 · 15 June 2024",
+    "use": "Fourteen selected core source surfaces retain raw coordinates, normals and ordered triangles. One left duct named object lacks an ontology identity; four neighboring structures are withheld. Current metadata corrections and comparison with historical data remain explicit. Upstream review does not approve this app.",
+    "license": "CC BY 4.0",
+    "accessed": "2026-10-25"
+  },
+  {
+    "id": "hra-prostate-current",
+    "title": "HRA official digital object · prostate male v1.2",
+    "url": "https://apps.humanatlas.io/kg-explorer/ref-organ/prostate-male/v1.2",
+    "section": "Official metadata, GLB, crosswalk and graph",
+    "use": "Authenticity and discovery of current v1.2, missing identity and urethra geometry, and original source-field audit.",
+    "accessed": "2026-10-25"
+  },
+  {
+    "id": "pr-columbia-glands",
+    "title": "Columbia University · prostatic glands and stroma",
+    "url": "https://histologylab.ctl.columbia.edu/lab14/prostate-gland/",
+    "section": "Slide59 · adult prostate, Masson and H&E",
+    "use": "Tubuloalveolar glands, variable cuboidal/columnar/pseudostratified lining and fibroelastic stroma with smooth muscle. No source image, zone geometry, concretions or clinical interpretation adopted.",
+    "accessed": "2026-10-25"
+  },
+  {
+    "id": "pr-yale-tissue",
+    "title": "Histology@Yale · prostate tissue context",
+    "url": "https://medcell.org/histology/male_reproductive_system_lab/prostate_gland.php",
+    "section": "Prostate gland · normal tissue description only",
+    "use": "Variable-height glandular lining, connective tissue/smooth muscle and qualitative fluid contribution. Diagnostic and age-dependent concretion material is excluded.",
+    "accessed": "2026-10-25"
+  },
+  {
+    "id": "pr-minnesota-cells",
+    "title": "University of Minnesota faculty · human prostatic epithelium",
+    "url": "https://www.histologyguide.org/slideview/MH-183-prostate/19-slide-1.html",
+    "section": "MH183 · human prostate, H&E",
+    "use": "Tubuloalveolar glands, variable epithelial appearance, basal cells and short glandular ducts. No image, size, gland count, stem-cell assignment, fluid percentage or clinical inference adopted.",
+    "accessed": "2026-10-25"
+  },
+  {
+    "id": "pr-duke-stroma",
+    "title": "Duke University · human prostate glands and fibromuscular stroma",
+    "url": "https://histology.oit.duke.edu/NormalBody/MaleRepro/MaleRepro.html",
+    "section": "UMich281/282 human prostate only",
+    "use": "Simple or pseudostratified lining and connective tissue intermingled with smooth muscle. No non-human examples, source images, fixed gland numbers or zonal disease claims adopted.",
+    "accessed": "2026-10-25"
+  },
+  {
+    "id": "pr-leeds-secretion",
+    "title": "University of Leeds · prostate lining and secretion",
+    "url": "https://histology.leeds.ac.uk/home/male/accessory/",
+    "section": "Prostate gland subsection only · specimen described as peripheral zone",
+    "use": "Secretory luminal cells, basal-cell context and qualitative contribution to seminal fluid. The source section’s region is not assigned to the generic app diagram; no chemical concentrations, rate or zone model.",
+    "accessed": "2026-10-25"
+  },
+  {
+    "id": "pr-leeds-polarity",
+    "title": "University of Leeds · epithelial polarity",
+    "url": "https://histology.leeds.ac.uk/home/tissue_types/epithelia/epithelia_function/",
+    "section": "General epithelial characteristics",
+    "use": "Apical/basal orientation, supporting basement membrane and epithelial avascularity. No measured permeability or molecular transport model.",
+    "accessed": "2026-10-25"
+  },
+  {
+    "id": "pr-leeds-basal-lamina",
+    "title": "University of Leeds · extracellular basal lamina",
+    "url": "https://histology.leeds.ac.uk/home/tissue_types/connective/con_basal_lam/",
+    "section": "Basal lamina beneath epithelia",
+    "use": "Extracellular support between epithelial cells and underlying connective tissue. No source microscopy, calibrated thickness, renal filtration or diagnostic material adopted.",
+    "accessed": "2026-10-25"
+  },
+  {
+    "id": "pr-toronto-basal",
+    "title": "Srigley et al. · human prostatic basal-cell identity",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/1691595/",
+    "section": "Am J Pathol136(4),957–966(1990) · human immunohistochemical/ultrastructural comparison",
+    "use": "Primary University of Toronto research distinguishes prostatic basal epithelial cells from salivary myoepithelial cells. No image, molecular-marker panel, lineage/stem-cell claim or diagnostic rule adopted.",
+    "accessed": "2026-10-25"
   }
 ]

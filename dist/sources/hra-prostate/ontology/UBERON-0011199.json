@@ -1,0 +1,197 @@
+{
+  "_embedded" : {
+    "terms" : [ {
+      "iri" : "http://purl.obolibrary.org/obo/UBERON_0011199",
+      "lang" : "en",
+      "description" : [ "A small indentation located in the prostatic urethra, at the apex of the urethral crest, on the seminal colliculus (verumontanum), laterally flanked by openings of the ejaculatory ducts." ],
+      "synonyms" : [ "sinus pocularis", "uterus masculinus", "uterus masculinus", "utricle of prostate", "utriculus of prostate", "utriculus prostaticus", "vagina masculina", "vagina masculina", "vesicula prostatica" ],
+      "annotation" : {
+        "database_cross_reference" : [ "FMA:19702", "NCIT:C63862", "SCTID:197909004", "Wikipedia:Prostatic_utricle", "UMLS:C0227736" ],
+        "depiction" : [ "http://upload.wikimedia.org/wikipedia/commons/d/d4/Gray1153.png", "https://cdn.humanatlas.io/digital-objects/ref-organ/prostate-male/v1.2/assets/3d-vh-m-prostate.glb" ],
+        "editor note" : [ "add df relations. Check mesopnephric duct" ],
+        "id" : [ "UBERON:0011199" ]
+      },
+      "label" : "prostatic utricle",
+      "ontology_name" : "uberon",
+      "ontology_prefix" : "UBERON",
+      "ontology_iri" : "http://purl.obolibrary.org/obo/uberon.owl",
+      "is_obsolete" : false,
+      "term_replaced_by" : null,
+      "is_defining_ontology" : true,
+      "has_children" : false,
+      "is_root" : false,
+      "short_form" : "UBERON_0011199",
+      "obo_id" : "UBERON:0011199",
+      "in_subset" : [ "human_subset", "mouse_subset" ],
+      "obo_definition_citation" : [ {
+        "definition" : "A small indentation located in the prostatic urethra, at the apex of the urethral crest, on the seminal colliculus (verumontanum), laterally flanked by openings of the ejaculatory ducts.",
+        "oboXrefs" : [ {
+          "database" : "Wikipedia",
+          "id" : "Prostatic_utricle",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Prostatic_utricle"
+        } ]
+      } ],
+      "obo_xref" : [ {
+        "database" : "FMA",
+        "id" : "19702",
+        "description" : null,
+        "url" : "http://purl.org/sig/ont/fma/19702"
+      }, {
+        "database" : "NCIT",
+        "id" : "C63862",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/NCIT_C63862"
+      }, {
+        "database" : "SCTID",
+        "id" : "197909004",
+        "description" : null,
+        "url" : "http://purl.bioontology.org/ontology/SNOMEDCT/197909004"
+      }, {
+        "database" : "Wikipedia",
+        "id" : "Prostatic_utricle",
+        "description" : null,
+        "url" : "http://en.wikipedia.org/wiki/Prostatic_utricle"
+      }, {
+        "database" : "UMLS",
+        "id" : "C0227736",
+        "description" : "ncithesaurus:Prostatic_Utricle",
+        "url" : "https://uts.nlm.nih.gov/uts/umls/concept/C0227736"
+      } ],
+      "obo_synonym" : [ {
+        "name" : "sinus pocularis",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "19702",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/19702"
+        } ]
+      }, {
+        "name" : "uterus masculinus",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "19702",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/19702"
+        } ]
+      }, {
+        "name" : "utricle of prostate",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "19702",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/19702"
+        } ]
+      }, {
+        "name" : "utriculus of prostate",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "19702",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/19702"
+        } ]
+      }, {
+        "name" : "vagina masculina",
+        "scope" : "hasExactSynonym",
+        "type" : "latin term",
+        "xrefs" : [ {
+          "database" : "FMA",
+          "id" : "19702",
+          "description" : null,
+          "url" : "http://purl.org/sig/ont/fma/19702"
+        }, {
+          "database" : "Wikipedia",
+          "id" : "Prostatic",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Prostatic"
+        } ]
+      }, {
+        "name" : "uterus masculinus",
+        "scope" : "hasRelatedSynonym",
+        "type" : "latin term",
+        "xrefs" : [ {
+          "database" : "Wikipedia",
+          "id" : "Prostatic_utricle",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Prostatic_utricle"
+        } ]
+      }, {
+        "name" : "utriculus prostaticus",
+        "scope" : "hasRelatedSynonym",
+        "type" : "latin term",
+        "xrefs" : [ {
+          "database" : "Wikipedia",
+          "id" : "Prostatic_utricle",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Prostatic_utricle"
+        } ]
+      }, {
+        "name" : "vagina masculina",
+        "scope" : "hasRelatedSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "Wikipedia",
+          "id" : "Prostatic_utricle",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Prostatic_utricle"
+        } ]
+      }, {
+        "name" : "vesicula prostatica",
+        "scope" : "hasRelatedSynonym",
+        "type" : "latin term",
+        "xrefs" : [ {
+          "database" : "Wikipedia",
+          "id" : "Prostatic_utricle",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Prostatic_utricle"
+        } ]
+      } ],
+      "is_preferred_root" : false,
+      "_links" : {
+        "self" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0011199?lang=en"
+        },
+        "parents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0011199/parents"
+        },
+        "ancestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0011199/ancestors"
+        },
+        "hierarchicalParents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0011199/hierarchicalParents"
+        },
+        "hierarchicalAncestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0011199/hierarchicalAncestors"
+        },
+        "jstree" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0011199/jstree"
+        },
+        "graph" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0011199/graph"
+        },
+        "part_of" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0011199/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FBFO_0000050"
+        }
+      }
+    } ]
+  },
+  "_links" : {
+    "self" : {
+      "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?obo_id=UBERON%3A0011199"
+    }
+  },
+  "page" : {
+    "size" : 1,
+    "totalElements" : 1,
+    "totalPages" : 1,
+    "number" : 0
+  }
+}
