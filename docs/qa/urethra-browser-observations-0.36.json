@@ -1,0 +1,107 @@
+{
+  "release": "0.36.0",
+  "date": "2026-10-25",
+  "atlasMenuEntries": 35,
+  "unknown": "MALE HRA · UNIDENTIFIED SOURCE OBJECT\nUnidentified object · VH_M_other_urethra\n\nA historical source surface, separate from the original regional epithelial examples.\n\nHistorical standalone HRA release v1.2 file; original coordinates, source names, normals and triangles retained. This is not a current dedicated catalogue model or a complete labelled urethral tract. Source label, ontologyid and representation_of are all \"-\". The source name alone does not resolve its identity or regional extent. Hidden by default; separately inspectable. The supplied object has open boundaries and two disconnected components. No surface repair, lumen patency, microscopic lining or measured function is inferred.\n\nFocus\nIsolate\nHide\nContinue to the separate cell schematic →\nOriginal object\nVH_M_other_urethra\nSource label / ontologyid\n- · -\nSource node / mesh\n1 / 0\nRetained geometry\n991 vertices · 1,655 triangles\nSources & original fields\n\nOriginal GLB node fields and current licence are retained in the source packet.\nSource-index boundaries: 327; components: 2.\nExact-coordinate analysis only: 991 unique positions; 327 boundaries; Euler 0. No runtime welding.\n\ncurrentUVSet\nmap1\nanatomical_structure_of\n-\nsource_spatial_entity\n#VHMaleOrgans\nlabel\n-\nontologyid\n-\nrepresentation_of\n-\nglb_file_of_single_organs\nVH_M_Urethra&lf;\nHRA archived release v1.2 · standalone male urethra source ↗\nPinned standalone VH_M_Urethra.glb, release-container v1.2; not a dedicated current organ-model version\n\nOne resolved prostatic object and one explicitly unidentified source-name-only object. Raw positions/normals/ordered triangles retained. Global HRA CC BY4.0 and overall release citation apply; no dedicated DOI, model date, reviewer or complete urethral coverage invented.\n\nOriginal source GLB ↗\n\nSource file: VH_M_Urethra.glb · exact retained SHA256: 5cd26495cb6c674e04393ea3ed467c0ab29af870a591623f822b7e0adde4d62d\n\nDraft · report a possible correction →",
+  "sourceLink": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.2/models/VH_M_Urethra.glb",
+  "known": "MALE HRA · IDENTIFIED PROSTATIC URETHRA\nprostatic urethra\n\nA historical source surface, separate from the original regional epithelial examples.\n\nHistorical standalone HRA release v1.2 file; original coordinates, source names, normals and triangles retained. This is not a current dedicated catalogue model or a complete labelled urethral tract. The supplied object has open boundaries and two disconnected components. No surface repair, lumen patency, microscopic lining or measured function is inferred.\n\nFocus\nIsolate\nHide\nContinue to the separate cell schematic →\nOriginal object\nVH_M_prostatic_urethra\nSource label / ontologyid\nprostatic urethra · UBERON:0001335\nSource node / mesh\n2 / 1\nRetained geometry\n2,618 vertices · 3,309 triangles\nSources & original fields\n\nOriginal GLB node fields and current licence are retained in the source packet.\nSource-index boundaries: 2057; components: 2.\nExact-coordinate analysis only: 2618 unique positions; 2057 boundaries; Euler -65. No runtime welding.\n\ncurrentUVSet\nmap1\nanatomical_structure_of\n#VHMProstate\nsource_spatial_entity\n#VHMaleOrgans\nlabel\nprostatic urethra\nontologyid\nUBERON:0001335\nrepresentation_of\nhttp://purl.obolibrary.org/obo/UBERON_0001335\nglb_file_of_single_organs\nVH_M_Urethra&lf;\nHRA archived release v1.2 · standalone male urethra source ↗\nPinned standalone VH_M_Urethra.glb, release-container v1.2; not a dedicated current organ-model version\n\nOne resolved prostatic object and one explicitly unidentified source-name-only object. Raw positions/normals/ordered triangles retained. Global HRA CC BY4.0 and overall release citation apply; no dedicated DOI, model date, reviewer or complete urethral coverage invented.\n\nOriginal source GLB ↗\n\nSource file: VH_M_Urethra.glb · exact retained SHA256: 5cd26495cb6c674e04393ea3ed467c0ab29af870a591623f822b7e0adde4d62d\n\nDraft · report a possible correction →",
+  "pointerTargets": [
+    {
+      "id": "ur-s-route",
+      "heading": "Urethra versus ureter",
+      "pressed": "true"
+    },
+    {
+      "id": "ur-s-variation",
+      "heading": "Regional and reference variation",
+      "pressed": "true"
+    },
+    {
+      "id": "ur-s-urothelium",
+      "heading": "Urothelial lining example",
+      "pressed": "true"
+    },
+    {
+      "id": "ur-s-columnar",
+      "heading": "Columnar lining example",
+      "pressed": "true"
+    },
+    {
+      "id": "ur-s-squamous",
+      "heading": "Stratified squamous example",
+      "pressed": "true"
+    },
+    {
+      "id": "ur-s-lumen",
+      "heading": "Urethral luminal space",
+      "pressed": "true"
+    },
+    {
+      "id": "ur-s-polarity",
+      "heading": "Apical and basal orientation",
+      "pressed": "true"
+    },
+    {
+      "id": "ur-s-basal-lamina",
+      "heading": "Epithelial basal lamina",
+      "pressed": "true"
+    },
+    {
+      "id": "ur-s-lamina-propria",
+      "heading": "Supporting lamina propria",
+      "pressed": "true"
+    },
+    {
+      "id": "ur-s-vessels",
+      "heading": "Vessels outside the epithelium",
+      "pressed": "true"
+    },
+    {
+      "id": "ur-s-muscle",
+      "heading": "Smooth and striated muscle context",
+      "pressed": "true"
+    },
+    {
+      "id": "ur-s-glands",
+      "heading": "Mucous-gland context",
+      "pressed": "true"
+    }
+  ],
+  "keyboardList": "Smooth and striated muscle context",
+  "squamous": "ORIGINAL SCHEMATIC · URETHRA TISSUE & CELLS\nStratified squamous example\n\nStratified squamous lining has flattened superficial cells above deeper epithelial cells.\n\nThis separate urethral example is nonkeratinized. Superficial cells are not required to contact basal lamina; its drawn layers supply no fixed count or universal regional extent.\n\nThis concept is separate from the gross source regions. Cell positions and spacing are illustrative, without source registration, fixed cell ratios, measured voiding, disease or clinical interpretation.\n\nReturn to urethra source anatomy →\nSources for this concept\nBergman, Afifi & Heidger · human female urethral mucosa ↗\nAtlas of Microscopic Anatomy · plate 12.243 · human female H&E\n\nSite-dependent epithelial variation and loose connective-tissue lamina propria. No image, magnification calibration, fixed regional extent or source registration adopted.\n\nCarlile et al. · human female epithelial variation ↗\nJ Urol 138(4), 775–777 (1987) · 16 women aged 19–82\n\nPrimary histological evidence of mixed squamous, pseudostratified columnar and occasional transitional lining. No cohort percentage, age prediction or universal transition boundary adopted.\n\nIowa State University · selected nonkeratinized lining example ↗\nFundamentals of Human Anatomy Laboratory Manual · Lab 14 · Urethra\n\nSupports a selected nonkeratinized stratified squamous urethral example and broad epithelial variation. Its textbook regional sequence is not imposed as a universal boundary map or used to override primary human female variation. No copied figure or functional model.\n\nDraft · report a possible correction →",
+  "copiedLink": "http://terminal.local:4173/urethra.html#reference=male&stage=micro&view=regions&groups=region&hidden=&part=ur-s-squamous&level=detail",
+  "reload": {
+    "heading": "Stratified squamous example",
+    "saved": "true",
+    "level": "true"
+  },
+  "correctionContext": "Context: Stratified squamous example ↗ · ur-iowa-female",
+  "correctionSubmitted": false,
+  "tour": [
+    {
+      "title": "Inspect actual urethra source coverage",
+      "href": "urethra.html"
+    },
+    {
+      "title": "Distinguish urethra from ureter",
+      "href": "urethra.html#stage=micro&part=ur-s-route"
+    },
+    {
+      "title": "Compare the separate epithelial examples",
+      "href": "urethra.html#stage=micro&part=ur-s-variation"
+    },
+    {
+      "title": "Read epithelial polarity and basal support",
+      "href": "urethra.html#stage=micro&part=ur-s-basal-lamina"
+    },
+    {
+      "title": "Inspect support outside the epithelial sheet",
+      "href": "urethra.html#stage=micro&part=ur-s-muscle"
+    }
+  ],
+  "question": "SELF-CHECK 107 / 108 · SOURCE-LINKED DRAFT\nWhich statement fits the stratified squamous example?\n\nChoose one answer, then read its source context. These questions have no independent educational or medical approval.\n\nSelect one answer\nEvery superficial cell must touch the basal lamina\nThe basal lamina is a blood vessel\nSuperficial cells lie above deeper epithelial cells\nAll cells are smooth muscle\nCheck answer\nCorrect for this source packet.\n\nAnswer: Superficial cells lie above deeper epithelial cells\n\nA stratified epithelium has cells at different depths. Superficial cells are not required to touch the extracellular basal boundary.\n\nBergman, Afifi & Heidger · human female urethral mucosa ↗\nAtlas of Microscopic Anatomy · plate 12.243 · human female H&E\nUniversity of Leeds · extracellular basal lamina ↗\nBasal support beneath epithelial sheets\nOpen the related study ↗\nNext question →",
+  "screenshot": "human-atlas-urethra-1792954448128.jpg",
+  "webglTested": false,
+  "browserTested": false,
+  "liningScreenshot": "human-atlas-urethra-linings-1792954466623.jpg"
+}

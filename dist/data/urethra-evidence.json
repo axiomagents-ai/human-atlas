@@ -1,0 +1,94 @@
+{
+  "version": "0.36.0",
+  "releaseDate": "2026-10-25",
+  "accessed": "2026-10-25",
+  "reviewStatus": "draft",
+  "expertReviewer": null,
+  "expertReviewedAt": null,
+  "medicalApproval": false,
+  "browserTested": false,
+  "license": "CC BY 4.0",
+  "inputs": [
+    {
+      "file": "VH_M_Urethra.glb",
+      "reference": "male",
+      "sourceId": "hra-urethra",
+      "bytes": 176688,
+      "sha256": "5cd26495cb6c674e04393ea3ed467c0ab29af870a591623f822b7e0adde4d62d",
+      "sourceVersion": "Archived HRA release-container v1.2 standalone file; dedicated modelversion unknown",
+      "date": null,
+      "releaseCitationDate": "2022-05-06",
+      "license": "CC BY4.0",
+      "metadata": "source-metadata.json",
+      "metadataSHA256": "e6f928ed8b1ce86b2a21170438fa0931a58a46db8a63159c0093facab699a5b2",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.2/models/VH_M_Urethra.glb",
+      "metadataURL": "https://humanatlas.io/3d-reference-library",
+      "doi": null,
+      "accessed": "2026-10-25",
+      "retainedRepositoryPath": "docs/source-archive/hra-urethra/VH_M_Urethra.glb",
+      "provenanceConflict": false
+    }
+  ],
+  "assets": [
+    {
+      "file": "assets/male-urethra.glb",
+      "bytes": 148376,
+      "sha256": "3a6a0d9b6a13338142ad18fd7f136d6bffb0018c55cf07f674f5b4e3bfd78021",
+      "objects": 2,
+      "triangles": 4964,
+      "source": "hra-urethra",
+      "bounds": [
+        [
+          -0.0057225595228374004,
+          -0.10906597971916199,
+          -0.015272576361894608
+        ],
+        [
+          0.012047120369970798,
+          0.017676353454589844,
+          0.11169687658548355
+        ]
+      ]
+    }
+  ],
+  "counts": {
+    "male": {
+      "objects": 2,
+      "vertices": 3609,
+      "normals": 3609,
+      "triangles": 4964
+    }
+  },
+  "identityCoverage": {
+    "labelled": 1,
+    "unidentified": 1,
+    "defaultVisible": 1
+  },
+  "referenceCoverage": {
+    "historicalMale": 2,
+    "otherReference": 0
+  },
+  "historicalComparison": "sources/hra-urethra/historical-comparison.json",
+  "dedicatedModelMetadataAvailable": false,
+  "preservation": {
+    "baseline": "sources/hra-urethra/baseline-0.35-assets.json",
+    "sha256": "7cfa0e78ffabe2faf67da1693af2c2f4b1f5d47aba17f0d035f853dc679767c3",
+    "priorAssets": 48
+  },
+  "transformations": [
+    "Both selected historical source objects retain exact original Float32 positions/normals and ordered triangle values, with UInt32 runtime indices. No node or ancestor transforms exist.",
+    "No app registration, rescaling, mirroring, repair, welding, smoothing, decimation or source joining. Display-only recentering preserves stored coordinates. Full originals and large source evidence remain versioned outside the runtime web payload.",
+    "Original COLOR_0 on both source objects is retained in raw originals and omitted from runtime teaching colours. Normals are not recomputed."
+  ],
+  "limitations": [
+    "Two historical HRA release-v1.2 objects: one resolved prostatic urethra (UBERON:0001335) and one unidentified VH_M_other_urethra. Only the identified region is visible by default. This is not a complete labelled male tract or a female model. Current male/female bladder and pelvis crosswalk checks are metadata availability evidence, not a universal geometry-absence claim. The imported coverage is limited to this historical male file.",
+    "Source label, ontologyid and representation_of are all \"-\" on the unidentified object. Its regional extent and identity are not inferred from its name, shape or proximity. Dedicated model metadata, model-specific DOI and a model reviewer were not supplied; library-level citation/licence and exact immutable repository pins are retained.",
+    "Source-index and exact-coordinate boundaries total2384:327 on unidentified object and2057 on the prostatic source. Each has two disconnected components; Euler0/-65 respectively. No nonmanifold, winding, degenerate, duplicate-position or shared triangles. These computational checks do not establish patency, tissue thickness, a resting lumen, complete regional extents or anatomical accuracy.",
+    "Historical v1.1 differs in positions and normals on both objects; ordered indices and source colours match. The imported file is release-v1.2 at its exact pinned bytes; no identical-geometry or latest-model claim. #VHMaleOrgans raw frame is separate from previous modules, with no registration or source joins.",
+    "Twelve separate original concepts distinguish urethra versus ureter, reference/regional variation, urothelial/columnar/nonkeratinized-squamous examples, lumen, polarity, basal lamina, supporting lamina propria/vessels, muscle and mucous glands. Three separate strips are not a universal sex-independent sequence or a source-registered epithelial map. Superficial cells of stratified examples do not all reach basal lamina.",
+    "Primary female, ambiguous historical Human-or-Rabbit penile teaching specimen and human male fetal muscle sources are qualified individually. No source glands/cells, fixed layer counts, cell ratios, complete vascular/nerve inventory, functional sphincter, measured voiding/transport, disease or clinical assessment.",
+    "All48 earlier runtime GLBs remain unchanged. Source library licence CC BY4.0 and exact evidence retained. Independent anatomy/histology/illustration, actual WebGL/device, accessibility and learner acceptance remain open."
+  ],
+  "browserInspectionRecord": "data/urethra-browser-check.json",
+  "browserTextSchematicSmokeTested": true
+}

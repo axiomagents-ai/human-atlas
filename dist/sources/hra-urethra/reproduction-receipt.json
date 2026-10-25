@@ -1,0 +1,31 @@
+{
+  "date": "2026-10-25",
+  "status": "passed",
+  "command": "python audit.py",
+  "networkRequired": false,
+  "fullArchiveRequired": false,
+  "sourceAndInstalledLayoutByteIdentical": true,
+  "outputs": [
+    {
+      "file": "selected.json",
+      "sha256": "d9e58eb4df5ca724406cba2a5a94cc65bf204a801b2cd0534aed6e4a0b3eff15"
+    },
+    {
+      "file": "source-primitives.json",
+      "sha256": "d9e58eb4df5ca724406cba2a5a94cc65bf204a801b2cd0534aed6e4a0b3eff15"
+    },
+    {
+      "file": "source-hierarchy.json",
+      "sha256": "264424b3d23d57adaba1974ada4d495c63c71b14b09d744ac59d4146c9fd6ef2"
+    },
+    {
+      "file": "audit.json",
+      "sha256": "33df4aab33ff770983c7489e0bea82552b87f38ca4d69b76d0f17384115f2a3e"
+    },
+    {
+      "file": "historical-comparison.json",
+      "sha256": "9d618e81cfdb3a505ecbf59fbc111e5da429b6c39f87357deeadd8e262edcd90"
+    }
+  ],
+  "description": "Five JSON outputs reproduced byte-identically twice in packet layout and once with raw originals/snapshots located only under versioned docs/source-archive/hra-urethra fallback."
+}

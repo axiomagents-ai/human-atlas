@@ -1,5 +1,9 @@
 # Change log
 
+## 0.36.0 · 25 October 2026
+
+Adds two historical urethra source objects, twelve separate regional lining/supporting-tissue concepts, five guided tasks and four draft questions. One identified prostatic region is visible by default; the source-name-only unidentified object remains explicit. Preserves all original positions/normals/ordered triangles, both objects’ open/disconnected topology, unavailable dedicated-model metadata and all48 prior GLBs. Three distinct epithelial examples avoid a universal sex-independent lining map. Independent source/CPU and scoped DOM/SVG checks pass; actual WebGL/device and scientific acceptance remain open. See docs/phase-5-urethra.md.
+
 ## 0.35.0 · 25 October 2026
 
 Adds current HRA prostate v1.2 core14 surfaces,12 separate glandular/stromal concepts,5 guided tasks and4 draft questions. Exact source geometry/current metadata retained; one unresolved object remains explicit and hidden by default, four neighbors excluded, no urethra or inferred patent joins. All47 earlier3D assets unchanged. Independent source/CPU and scoped browser DOM/SVG checks pass; scientific/device acceptance remains open.

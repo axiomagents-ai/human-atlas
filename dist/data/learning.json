@@ -1,5 +1,5 @@
 {
-  "version": "0.35.0",
+  "version": "0.36.0",
   "reviewStatus": "draft",
   "medicalApproval": false,
   "browserTested": false,
@@ -1152,6 +1152,58 @@
           "href": "prostate.html#stage=micro&part=pr-s-duct",
           "sources": [
             "pr-minnesota-cells"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "urethra-depth",
+      "title": "Urethra \u2192 variable lining \u2192 supporting tissue",
+      "intro": "Keep source anatomy separate from selected regional and reference-dependent tissue concepts.",
+      "steps": [
+        {
+          "id": "source",
+          "title": "Inspect actual urethra source coverage",
+          "task": "Check the supplied reference, identities and missing regions before entering the separate tissue illustration.",
+          "href": "urethra.html"
+        },
+        {
+          "id": "route",
+          "title": "Distinguish urethra from ureter",
+          "task": "Identify the bladder-to-exterior route without joining the separately supplied organ models or inferring source patency.",
+          "href": "urethra.html#stage=micro&part=ur-s-route",
+          "sources": [
+            "ur-yale-route-lining"
+          ]
+        },
+        {
+          "id": "variation",
+          "title": "Compare the separate epithelial examples",
+          "task": "Compare urothelial, columnar and squamous appearances without assigning a universal transition map to both sexes.",
+          "href": "urethra.html#stage=micro&part=ur-s-variation",
+          "sources": [
+            "ur-carlile-female",
+            "ur-iowa-female"
+          ]
+        },
+        {
+          "id": "boundary",
+          "title": "Read epithelial polarity and basal support",
+          "task": "Keep luminal space, superficial cells, basal lamina and underlying connective tissue distinct; not every stratified cell touches basal lamina.",
+          "href": "urethra.html#stage=micro&part=ur-s-basal-lamina",
+          "sources": [
+            "ur-leeds-basal-lamina",
+            "ur-leeds-polarity"
+          ]
+        },
+        {
+          "id": "support",
+          "title": "Inspect support outside the epithelial sheet",
+          "task": "Distinguish supporting connective tissue, vascular symbols, muscle types and a separate mucous-gland concept without inventing measured transport or a sphincter model.",
+          "href": "urethra.html#stage=micro&part=ur-s-muscle",
+          "sources": [
+            "ur-karam-muscle",
+            "ur-columbia-penile"
           ]
         }
       ]
@@ -4504,6 +4556,136 @@
       "expertReviewedAt": null,
       "contentVersion": "0.35.0",
       "answer": "3"
+    },
+    {
+      "id": "urethra-route",
+      "prompt": "Which description identifies the urethra?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Passage from the bladder toward the exterior"
+        },
+        {
+          "id": "1",
+          "text": "Passage from a kidney to the bladder"
+        },
+        {
+          "id": "2",
+          "text": "The epithelial basal lamina"
+        },
+        {
+          "id": "3",
+          "text": "A renal collecting tubule"
+        }
+      ],
+      "explanation": "The urethra leads away from the bladder. A ureter connects a kidney and the bladder; the schematic does not establish source lumen patency.",
+      "sources": [
+        "ur-yale-route-lining"
+      ],
+      "href": "urethra.html#stage=micro&part=ur-s-route",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.36.0",
+      "answer": "0"
+    },
+    {
+      "id": "urethra-variation",
+      "prompt": "What is the safest interpretation of these three epithelial examples?",
+      "options": [
+        {
+          "id": "0",
+          "text": "They are one exact lining repeated along every urethra"
+        },
+        {
+          "id": "1",
+          "text": "They illustrate variable lining types without a universal regional map"
+        },
+        {
+          "id": "2",
+          "text": "They prove each source segment has a measured cell count"
+        },
+        {
+          "id": "3",
+          "text": "They identify the sex of every source model"
+        }
+      ],
+      "explanation": "The examples remain separate. Primary human female observations and teaching descriptions support variation; no fixed sex-independent boundaries or source histology are assigned.",
+      "sources": [
+        "ur-carlile-female",
+        "ur-iowa-female"
+      ],
+      "href": "urethra.html#stage=micro&part=ur-s-variation",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.36.0",
+      "answer": "1"
+    },
+    {
+      "id": "urethra-basal",
+      "prompt": "Which statement fits the stratified squamous example?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Every superficial cell must touch the basal lamina"
+        },
+        {
+          "id": "1",
+          "text": "The basal lamina is a blood vessel"
+        },
+        {
+          "id": "2",
+          "text": "Superficial cells lie above deeper epithelial cells"
+        },
+        {
+          "id": "3",
+          "text": "All cells are smooth muscle"
+        }
+      ],
+      "explanation": "A stratified epithelium has cells at different depths. Superficial cells are not required to touch the extracellular basal boundary.",
+      "sources": [
+        "ur-iowa-female",
+        "ur-leeds-basal-lamina"
+      ],
+      "href": "urethra.html#stage=micro&part=ur-s-squamous",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.36.0",
+      "answer": "2"
+    },
+    {
+      "id": "urethra-vessels",
+      "prompt": "Where do the supporting blood-vessel symbols belong?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Inside the urethral lumen"
+        },
+        {
+          "id": "1",
+          "text": "Within every superficial epithelial cell"
+        },
+        {
+          "id": "2",
+          "text": "Inside the basal lamina as epithelial nuclei"
+        },
+        {
+          "id": "3",
+          "text": "Outside the epithelial basal boundary"
+        }
+      ],
+      "explanation": "The epithelial sheet is avascular. The vessel symbols indicate supporting tissue outside its basal boundary, not urine in the urethral lumen or a measured vascular network.",
+      "sources": [
+        "ur-leeds-polarity"
+      ],
+      "href": "urethra.html#stage=micro&part=ur-s-vessels",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.36.0",
+      "answer": "3"
     }
   ],
   "sources": [
@@ -5701,6 +5883,87 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/1691595/",
       "section": "Am J Pathol136(4),957\u2013966(1990) \u00b7 human immunohistochemical/ultrastructural comparison",
       "use": "Primary University of Toronto research distinguishes prostatic basal epithelial cells from salivary myoepithelial cells. No image, molecular-marker panel, lineage/stem-cell claim or diagnostic rule adopted.",
+      "accessed": "2026-10-25"
+    },
+    {
+      "id": "hra-urethra",
+      "title": "HRA archived release v1.2 \u00b7 standalone male urethra source",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.2/models/VH_M_Urethra.glb",
+      "section": "Pinned standalone VH_M_Urethra.glb, release-container v1.2; not a dedicated current organ-model version",
+      "use": "One resolved prostatic object and one explicitly unidentified source-name-only object. Raw positions/normals/ordered triangles retained. Global HRA CC BY4.0 and overall release citation apply; no dedicated DOI, model date, reviewer or complete urethral coverage invented.",
+      "license": "CC BY4.0",
+      "accessed": "2026-10-25"
+    },
+    {
+      "id": "hra-urethra-license",
+      "title": "HRA portal \u00b7 global reference-object licence and archived-release citation",
+      "url": "https://humanatlas.io/3d-reference-library",
+      "section": "Licence and overall data-files v1.2 citation",
+      "use": "Official portal states all HRA3Dreference objects use CC BY4.0. Archived standalone source attributed to library/release; upstream review is not HumanAtlas approval.",
+      "accessed": "2026-10-25"
+    },
+    {
+      "id": "ur-yale-route-lining",
+      "title": "Histology@Yale \u00b7 urinary routes and urethral lining",
+      "url": "https://medcell.org/histology/urinary_system_lab.php",
+      "section": "Introduction and Urethra sections only",
+      "use": "Ureter versus urethra and selected transitional/columnar/squamous lining descriptions. No image, fixed transition location or voiding measurement adopted.",
+      "accessed": "2026-10-25"
+    },
+    {
+      "id": "ur-columbia-penile",
+      "title": "Columbia University \u00b7 penile urethral variation",
+      "url": "https://histologylab.ctl.columbia.edu/lab12/urethra/",
+      "section": "Slide 55 \u00b7 corpus spongiosum; older primary manual labels Human or Rabbit",
+      "use": "Columnar/pseudostratified appearance, mucous glands and surrounding vascular context. Mixed historical specimen label retained; no species, regional proportion or source image adopted.",
+      "accessed": "2026-10-25"
+    },
+    {
+      "id": "ur-carlile-female",
+      "title": "Carlile et al. \u00b7 human female epithelial variation",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3656531/",
+      "section": "J Urol 138(4), 775\u2013777 (1987) \u00b7 16 women aged 19\u201382",
+      "use": "Primary histological evidence of mixed squamous, pseudostratified columnar and occasional transitional lining. No cohort percentage, age prediction or universal transition boundary adopted.",
+      "accessed": "2026-10-25"
+    },
+    {
+      "id": "ur-iastate-squamous",
+      "title": "Iowa State University \u00b7 selected nonkeratinized lining example",
+      "url": "https://iastate.pressbooks.pub/humananatomylab/chapter/lab-14-urinary-system-reproductive-system/",
+      "section": "Fundamentals of Human Anatomy Laboratory Manual \u00b7 Lab 14 \u00b7 Urethra",
+      "use": "Supports a selected nonkeratinized stratified squamous urethral example and broad epithelial variation. Its textbook regional sequence is not imposed as a universal boundary map or used to override primary human female variation. No copied figure or functional model.",
+      "accessed": "2026-10-25"
+    },
+    {
+      "id": "ur-leeds-polarity",
+      "title": "University of Leeds \u00b7 epithelial polarity and avascularity",
+      "url": "https://histology.leeds.ac.uk/home/tissue_types/epithelia/epithelia_function/",
+      "section": "General epithelial characteristics",
+      "use": "Apical/basal orientation and blood supply outside the epithelial sheet. No source vascular map or measured permeability.",
+      "accessed": "2026-10-25"
+    },
+    {
+      "id": "ur-leeds-basal-lamina",
+      "title": "University of Leeds \u00b7 extracellular basal lamina",
+      "url": "https://histology.leeds.ac.uk/home/tissue_types/connective/con_basal_lam/",
+      "section": "Basal support beneath epithelial sheets",
+      "use": "Extracellular support distinct from basal cells and underlying connective tissue. No source microscopy, calibrated thickness or diagnostic material adopted.",
+      "accessed": "2026-10-25"
+    },
+    {
+      "id": "ur-karam-muscle",
+      "title": "Karam et al. \u00b7 smooth and striated muscle distinction",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15817107/",
+      "section": "J Anat 206(4), 395\u2013403 (2005) \u00b7 ten human male fetal specimens",
+      "use": "Primary fetal histology distinguishes smooth and striated muscle. Only the tissue-type distinction is used; no fetal proportions, adult layer geometry, innervation or continence mechanics adopted.",
+      "accessed": "2026-10-25"
+    },
+    {
+      "id": "ur-iowa-female",
+      "title": "Bergman, Afifi & Heidger \u00b7 human female urethral mucosa",
+      "url": "https://mail.anatomyatlases.org/MicroscopicAnatomy/Section12/Plate12243.shtml",
+      "section": "Atlas of Microscopic Anatomy \u00b7 plate 12.243 \u00b7 human female H&E",
+      "use": "Site-dependent epithelial variation and loose connective-tissue lamina propria. No image, magnification calibration, fixed regional extent or source registration adopted.",
       "accessed": "2026-10-25"
     }
   ]

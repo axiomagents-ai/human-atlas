@@ -1,5 +1,5 @@
 {
-  "version": "0.35.0",
+  "version": "0.36.0",
   "modules": [
     {
       "id": "body",
@@ -9598,6 +9598,121 @@
           "id": "prostate-duct",
           "name": "Where do glandular prostatic secretions pass through ducts?",
           "href": "learn.html#mode=practice&question=prostate-duct",
+          "reference": null
+        }
+      ]
+    },
+    {
+      "id": "urethra",
+      "title": "Urethra & separate regional epithelial concepts",
+      "href": "urethra.html",
+      "targets": [
+        {
+          "id": "ur-male-1",
+          "name": "Unidentified object \u00b7 VH_M_other_urethra",
+          "href": "urethra.html#structure=ur-male-1",
+          "reference": "hra-urethra"
+        },
+        {
+          "id": "ur-male-2",
+          "name": "prostatic urethra",
+          "href": "urethra.html#structure=ur-male-2",
+          "reference": "hra-urethra"
+        },
+        {
+          "id": "ur-s-route",
+          "name": "Urethra versus ureter",
+          "href": "urethra.html#stage=micro&part=ur-s-route",
+          "reference": "ur-yale-route-lining"
+        },
+        {
+          "id": "ur-s-variation",
+          "name": "Regional and reference variation",
+          "href": "urethra.html#stage=micro&part=ur-s-variation",
+          "reference": "ur-carlile-female"
+        },
+        {
+          "id": "ur-s-urothelium",
+          "name": "Urothelial lining example",
+          "href": "urethra.html#stage=micro&part=ur-s-urothelium",
+          "reference": "ur-yale-route-lining"
+        },
+        {
+          "id": "ur-s-columnar",
+          "name": "Columnar lining example",
+          "href": "urethra.html#stage=micro&part=ur-s-columnar",
+          "reference": "ur-columbia-penile"
+        },
+        {
+          "id": "ur-s-squamous",
+          "name": "Stratified squamous example",
+          "href": "urethra.html#stage=micro&part=ur-s-squamous",
+          "reference": "ur-iowa-female"
+        },
+        {
+          "id": "ur-s-lumen",
+          "name": "Urethral luminal space",
+          "href": "urethra.html#stage=micro&part=ur-s-lumen",
+          "reference": "ur-yale-route-lining"
+        },
+        {
+          "id": "ur-s-polarity",
+          "name": "Apical and basal orientation",
+          "href": "urethra.html#stage=micro&part=ur-s-polarity",
+          "reference": "ur-leeds-polarity"
+        },
+        {
+          "id": "ur-s-basal-lamina",
+          "name": "Epithelial basal lamina",
+          "href": "urethra.html#stage=micro&part=ur-s-basal-lamina",
+          "reference": "ur-leeds-basal-lamina"
+        },
+        {
+          "id": "ur-s-lamina-propria",
+          "name": "Supporting lamina propria",
+          "href": "urethra.html#stage=micro&part=ur-s-lamina-propria",
+          "reference": "ur-iowa-female"
+        },
+        {
+          "id": "ur-s-vessels",
+          "name": "Vessels outside the epithelium",
+          "href": "urethra.html#stage=micro&part=ur-s-vessels",
+          "reference": "ur-leeds-polarity"
+        },
+        {
+          "id": "ur-s-muscle",
+          "name": "Smooth and striated muscle context",
+          "href": "urethra.html#stage=micro&part=ur-s-muscle",
+          "reference": "ur-karam-muscle"
+        },
+        {
+          "id": "ur-s-glands",
+          "name": "Mucous-gland context",
+          "href": "urethra.html#stage=micro&part=ur-s-glands",
+          "reference": "ur-columbia-penile"
+        },
+        {
+          "id": "urethra-route",
+          "name": "Which description identifies the urethra?",
+          "href": "learn.html#mode=practice&question=urethra-route",
+          "reference": null
+        },
+        {
+          "id": "urethra-variation",
+          "name": "What is the safest interpretation of these three epithelial examples?",
+          "href": "learn.html#mode=practice&question=urethra-variation",
+          "reference": null
+        },
+        {
+          "id": "urethra-basal",
+          "name": "Which statement fits the stratified squamous example?",
+          "href": "learn.html#mode=practice&question=urethra-basal",
+          "reference": null
+        },
+        {
+          "id": "urethra-vessels",
+          "name": "Where do the supporting blood-vessel symbols belong?",
+          "href": "learn.html#mode=practice&question=urethra-vessels",
           "reference": null
         }
       ]

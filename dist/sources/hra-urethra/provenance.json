@@ -1,0 +1,26 @@
+{
+  "date": "2026-10-25",
+  "sourceChoice": "Historical HRA release-container v1.2 standalone VH_M_Urethra.glb",
+  "sourceVersionQualification": "Archive/release version only, not current catalogue modelv1.2. Dedicated model version, creation date, DOI and reviewer unavailable.",
+  "sourceCommit": "b036a91aaf7234f462b1249d4a5f4fb0e982f412",
+  "sourcePath": "v1.2/models/VH_M_Urethra.glb",
+  "sourceGitBlob": "a7ea134891dd3c09950fe4eb6c0e6d656f7aea42",
+  "licence": "CC BY4.0",
+  "licenceEvidence": "publisher-license-receipt.json",
+  "citation": "Overall HuBMAP CCF3D Reference Object Library releasev1.2 citation from officialportal; not an invented individual model citation.",
+  "referenceFrame": "#VHMaleOrgans; source files/nodes have no transforms. Original glTF metre-scale attributes retained without app registration or placement.",
+  "identityCoverage": {
+    "identified": 1,
+    "unidentified": 1,
+    "defaultVisible": 1
+  },
+  "unknown": "VH_M_other_urethra has source label, ontologyid and representation_of all \"-\". Its name is not sufficient to assign membranous/spongy/terminal anatomy.",
+  "sourceMaterialName": "ureter_mat3 retained as a source display field, not ureter identity.",
+  "historicalComparison": "Positions and normals differ fromv1.1; ordered indices/COLOR_0 identical. Maximum position change~4.36e-6 sourceunits, normal~1.19e-7. No scientific interpretation or app realignment inferred.",
+  "scientificLimits": [
+    "Both source objects have two components and open boundary edges; no repair, connected lumen/patency or volume inference.",
+    "No source-segmented epithelial cells, basal lamina, tissue layers, sphincters, glands or regional epithelial transitions.",
+    "No female geometry in chosenfile. Bounded currentcatalogue/crosswalk results are not universal absence claims.",
+    "No app joining to bladder/prostate modules, functional voiding/transport, measured wall dimensions or clinical interpretation."
+  ]
+}

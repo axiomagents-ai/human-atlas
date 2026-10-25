@@ -1,0 +1,239 @@
+{
+  "date": "2026-10-25",
+  "sourceId": "hra-urethra",
+  "deployEvidence": [
+    {
+      "file": "audit.py",
+      "bytes": 10723,
+      "sha256": "1ebe1f1d561a26d65a7d0dd4f9e61bdadffa5911a142150ba3397e5e46a0233b"
+    },
+    {
+      "file": "audit.json",
+      "bytes": 9041,
+      "sha256": "33df4aab33ff770983c7489e0bea82552b87f38ca4d69b76d0f17384115f2a3e"
+    },
+    {
+      "file": "selected.json",
+      "bytes": 6778,
+      "sha256": "d9e58eb4df5ca724406cba2a5a94cc65bf204a801b2cd0534aed6e4a0b3eff15"
+    },
+    {
+      "file": "source-primitives.json",
+      "bytes": 6778,
+      "sha256": "d9e58eb4df5ca724406cba2a5a94cc65bf204a801b2cd0534aed6e4a0b3eff15"
+    },
+    {
+      "file": "source-hierarchy.json",
+      "bytes": 1253,
+      "sha256": "264424b3d23d57adaba1974ada4d495c63c71b14b09d744ac59d4146c9fd6ef2"
+    },
+    {
+      "file": "historical-comparison.json",
+      "bytes": 2756,
+      "sha256": "9d618e81cfdb3a505ecbf59fbc111e5da429b6c39f87357deeadd8e262edcd90"
+    },
+    {
+      "file": "historical-difference-details.json",
+      "bytes": 1516,
+      "sha256": "d7d2a4639e4f53c32edb50ab32a120f33632784a274b312d7e85c5f52e7f1d31"
+    },
+    {
+      "file": "inputs.json",
+      "bytes": 901,
+      "sha256": "a393ff89854ff971f1a492cf72ccae5739ed9f2a1df0163122afeb71179e7023"
+    },
+    {
+      "file": "source-metadata.json",
+      "bytes": 846,
+      "sha256": "e6f928ed8b1ce86b2a21170438fa0931a58a46db8a63159c0093facab699a5b2"
+    },
+    {
+      "file": "source-metadata.md",
+      "bytes": 741,
+      "sha256": "2131ac4eda6450dafae4f873abf88cfc1c9347bd816244db7d5c31690db77fbd"
+    },
+    {
+      "file": "source-pins.json",
+      "bytes": 1834,
+      "sha256": "1e084f75701de0b8ea3e66462cd87127188124eb26651348ec0c2c07cf422504"
+    },
+    {
+      "file": "sources.json",
+      "bytes": 1196,
+      "sha256": "d8a3023a7912507951dd8cd13ae7333f61f54c35301fdb92bf8aa2c81d841617"
+    },
+    {
+      "file": "provenance.json",
+      "bytes": 1967,
+      "sha256": "6658c7cd32dd2d363a8eb3309bda21aba7a09ef033d6adf632283b540834f95a"
+    },
+    {
+      "file": "availability.json",
+      "bytes": 5100,
+      "sha256": "511654954e9b1f189fbeb0a1b1a964b32c94c8ac942337d7a5e585fa2bb88942"
+    },
+    {
+      "file": "alternative-audit.json",
+      "bytes": 2049,
+      "sha256": "2640e8d1d075834e8fe193c2401304eb69428515f86aeef82f892a2aac1b4892"
+    },
+    {
+      "file": "publisher-reference-library.html",
+      "bytes": 1087,
+      "sha256": "2a6149c173c161d49464a41aa3afd95d2dc4869fdbd30edd603fd59af78a6ef5"
+    },
+    {
+      "file": "publisher-license-receipt.json",
+      "bytes": 1039,
+      "sha256": "77b127c290815900cb534d7b61d21f8b9a91f179af0aadaea38893ae8591a983"
+    },
+    {
+      "file": "download-receipts.json",
+      "bytes": 1686,
+      "sha256": "479adbe9b0dc14ec25e93ba797ba6dcc3a46806b3b8726e791fffc291ef75d49"
+    },
+    {
+      "file": "authority-receipts.json",
+      "bytes": 1299,
+      "sha256": "e0bec98976205a4a3311733f98ef50561831ef61eb22cf9e6c8ef6745432577a"
+    },
+    {
+      "file": "hra-ref-organ-catalog.json",
+      "bytes": 20333,
+      "sha256": "ce4c7bf8ba67e7bc61f51fcdbd6d238768b663ef514f4dcba00da931318404f2"
+    },
+    {
+      "file": "hra-current-catalog-receipt.json",
+      "bytes": 318,
+      "sha256": "22ca0785e3220873ad81c88bb10946f8e9cab6ce007b1ef0a5d54542baee2221"
+    },
+    {
+      "file": "nested-availability.json",
+      "bytes": 3113,
+      "sha256": "1a778b0c866ead9cfb3c795be0ed00d2e51c069e8c3517767d7289918330e9b9"
+    },
+    {
+      "file": "ontology-check.json",
+      "bytes": 441,
+      "sha256": "4a5dbf1775247dbe72ee5e76b404726bdfc2b97b855aa0105c93e77a5babb71b"
+    },
+    {
+      "file": "ontology/UBERON-0001335.json",
+      "bytes": 8730,
+      "sha256": "583d6cae5a0d820057e898518771328724b75fd3cded38abce146dfc80b1755b"
+    },
+    {
+      "file": "nested/pelvis-female-crosswalk.csv",
+      "bytes": 1379,
+      "sha256": "0bfeff126f5707b6ca58160af4cf192143453380be8e528f86d20898df30c48b"
+    },
+    {
+      "file": "nested/pelvis-male-crosswalk.csv",
+      "bytes": 1379,
+      "sha256": "05f1523a4c750a2121b37f352bbeeeddbe86ffbd071ec5daedc54fdbcaf0ee2b"
+    },
+    {
+      "file": "nested/urinary-bladder-female-crosswalk.csv",
+      "bytes": 516,
+      "sha256": "7a0af24763e19d0a3ab48713087220ef5763d2fc7ddc7e553f241b55fc1caeb9"
+    },
+    {
+      "file": "nested/urinary-bladder-male-crosswalk.csv",
+      "bytes": 590,
+      "sha256": "241df5e74cb6e707aeabc06591361e19ba1cf831a3a326527c766e6900e4e2c5"
+    },
+    {
+      "file": "prostate-prior-provenance.json",
+      "bytes": 3661,
+      "sha256": "6d4e2198fc497d977b805a56b8baf32d590ec9136697aba661a62062f75a4791"
+    },
+    {
+      "file": "prostate-prior-comparison.json",
+      "bytes": 20394,
+      "sha256": "359db5601ee23a4d8cbe72cb4a02f3443405262637fea31887dffb3d8ee91529"
+    },
+    {
+      "file": "repository-README.md",
+      "bytes": 649,
+      "sha256": "5b49fa8bfd6cdeaf7bef9e175eb03359b56506f26ad574891a198393271fd575"
+    },
+    {
+      "file": "CREDIT.md",
+      "bytes": 1283,
+      "sha256": "352999f467647fc6de129ab3e8f7db4876ef642736ecbd54cccd1647329ceecc"
+    },
+    {
+      "file": "reproduction-receipt.json",
+      "bytes": 1069,
+      "sha256": "bbaf6ddb9b633add264f7e8a80cf5121ed5b96ca413c70a2b1301c78d0e90fc0"
+    },
+    {
+      "file": "audit.md",
+      "bytes": 3904,
+      "sha256": "23f46c868422f9c4def65043c9eeda70acf59ffaa13d2bc672d906e3bf44ee73"
+    }
+  ],
+  "archiveOnly": [
+    {
+      "file": "VH_M_Urethra.glb",
+      "bytes": 176688,
+      "sha256": "5cd26495cb6c674e04393ea3ed467c0ab29af870a591623f822b7e0adde4d62d"
+    },
+    {
+      "file": "historical/VH_M_Urethra-v1.1.glb",
+      "bytes": 176700,
+      "sha256": "b58ba1b626d1f18957821578931a39666aa15797da31d9d554c038395eece5d8"
+    },
+    {
+      "file": "hra-tree.json",
+      "bytes": 594715,
+      "sha256": "01365974785c6705e9d4681beb905f72572ab48abac33f7a0656bf22afa90fc2"
+    },
+    {
+      "file": "publisher-data.yaml",
+      "bytes": 327333,
+      "sha256": "eb95d19acce0b469b05ae8be9a5484583bc95e6fcea5ab2fc743dd48944eaed3"
+    },
+    {
+      "file": "isa_parts_list_e.txt",
+      "bytes": 128086,
+      "sha256": "ab7796deedd49205e77f3609a1cb8c53e2bbee14ecb5c9a6ca05227469780513"
+    },
+    {
+      "file": "isa_element_parts.txt",
+      "bytes": 1142159,
+      "sha256": "a3de74423f943b0d724ae8f59b3a817f87c423a544f8db98113b1980817cbeaf"
+    },
+    {
+      "file": "partof_parts_list_e.txt",
+      "bytes": 59351,
+      "sha256": "9224080557053e6f1322f1e13ab27f0ecde0db19bb3b505f0631afad230eeebd"
+    },
+    {
+      "file": "partof_element_parts.txt",
+      "bytes": 651179,
+      "sha256": "3f5f6df1028eb122b30de77c711597b6bb8e5541658e5985859fd228adbf88ea"
+    },
+    {
+      "file": "alternative/FJ3148.obj",
+      "bytes": 34364,
+      "sha256": "987ce1b01511f6ea323ba5a7a7438ba3df72d0cdc853985e08ca2965feb63c93"
+    },
+    {
+      "file": "alternative/publisher-license.html",
+      "bytes": 14694,
+      "sha256": "d20dda495332dd798ee1cadad201e21dfd7328a4b7bd2b6864c1b7a364314eea"
+    },
+    {
+      "file": "alternative/publisher-download.html",
+      "bytes": 20945,
+      "sha256": "3a1daf9f3515b69ef5c88e21184d5c937789cff370a4fc5daac4a8b3b917ace3"
+    },
+    {
+      "file": "alternative/publisher-description.html",
+      "bytes": 29111,
+      "sha256": "c922f2016cf0f9d15ce8d8fe6b229d14a505b8844f7e957de9e73c41307226a4"
+    }
+  ],
+  "policy": "Immutable source packet. Copy deployEvidence to dist/sources/hra-urethra and archiveOnly to docs/source-archive/hra-urethra. Do not overwrite CREDIT or other manifest files. Full originals and large snapshots remain outside runtime."
+}

@@ -1,0 +1,184 @@
+{
+  "_embedded" : {
+    "terms" : [ {
+      "iri" : "http://purl.obolibrary.org/obo/UBERON_0001335",
+      "lang" : "en",
+      "description" : [ "The widest and most dilatable part of the male urethra canal which runs almost vertically through the prostate from its base to its apex, lying nearer its anterior than its posterior surface; this portion of the urethral canal is spindle-shaped, being wider in the middle than at either extremity, and narrowest below, where it joins the membranous portion; it is lined by transitional epithelium and contains in its posterior wall, or floor, the orifices of the prostatic utricle, ejaculatory ducts, and prostatic ducts, collectively known as the seminal colliculus (aka verumontanum)." ],
+      "synonyms" : [ "prostatic part of urethra", "male prostatic urethra", "pars prostatica urethrae", "pars prostatica urethrae", "prostatic part of male urethra" ],
+      "annotation" : {
+        "database_cross_reference" : [ "BTO:0003163", "EMAPA:30942", "FMA:19673", "MA:0002646", "NCIT:C13101", "SCTID:279434009", "Wikipedia:Prostatic_urethra", "UMLS:C0458450" ],
+        "depiction" : [ "http://upload.wikimedia.org/wikipedia/commons/d/d7/Gray1142.png" ],
+        "id" : [ "UBERON:0001335" ]
+      },
+      "label" : "prostatic urethra",
+      "ontology_name" : "uberon",
+      "ontology_prefix" : "UBERON",
+      "ontology_iri" : "http://purl.obolibrary.org/obo/uberon.owl",
+      "is_obsolete" : false,
+      "term_replaced_by" : null,
+      "is_defining_ontology" : true,
+      "has_children" : true,
+      "is_root" : false,
+      "short_form" : "UBERON_0001335",
+      "obo_id" : "UBERON:0001335",
+      "in_subset" : [ "human_subset", "mouse_subset", "pheno_slim", "uberon_slim" ],
+      "obo_definition_citation" : [ {
+        "definition" : "The widest and most dilatable part of the male urethra canal which runs almost vertically through the prostate from its base to its apex, lying nearer its anterior than its posterior surface; this portion of the urethral canal is spindle-shaped, being wider in the middle than at either extremity, and narrowest below, where it joins the membranous portion; it is lined by transitional epithelium and contains in its posterior wall, or floor, the orifices of the prostatic utricle, ejaculatory ducts, and prostatic ducts, collectively known as the seminal colliculus (aka verumontanum).",
+        "oboXrefs" : [ {
+          "database" : "MGI",
+          "id" : "anna",
+          "description" : null,
+          "url" : "http://www.informatics.jax.org/accession/anna"
+        }, {
+          "database" : "MP",
+          "id" : "0011777",
+          "description" : null,
+          "url" : "http://purl.obolibrary.org/obo/MP_0011777"
+        } ]
+      } ],
+      "obo_xref" : [ {
+        "database" : "BTO",
+        "id" : "0003163",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/BTO_0003163"
+      }, {
+        "database" : "EMAPA",
+        "id" : "30942",
+        "description" : null,
+        "url" : "http://www.informatics.jax.org/vocab/gxd/anatomy/EMAPA:30942"
+      }, {
+        "database" : "FMA",
+        "id" : "19673",
+        "description" : null,
+        "url" : "http://purl.org/sig/ont/fma/19673"
+      }, {
+        "database" : "MA",
+        "id" : "0002646",
+        "description" : null,
+        "url" : "http://www.informatics.jax.org/searches/AMA.cgi?id=MA:0002646"
+      }, {
+        "database" : "NCIT",
+        "id" : "C13101",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/NCIT_C13101"
+      }, {
+        "database" : "SCTID",
+        "id" : "279434009",
+        "description" : null,
+        "url" : "http://purl.bioontology.org/ontology/SNOMEDCT/279434009"
+      }, {
+        "database" : "Wikipedia",
+        "id" : "Prostatic_urethra",
+        "description" : null,
+        "url" : "http://en.wikipedia.org/wiki/Prostatic_urethra"
+      }, {
+        "database" : "UMLS",
+        "id" : "C0458450",
+        "description" : "ncithesaurus:Prostatic_Portion_of_the_Male_Urethra",
+        "url" : "https://uts.nlm.nih.gov/uts/umls/concept/C0458450"
+      } ],
+      "obo_synonym" : [ {
+        "name" : "male prostatic urethra",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "MP",
+          "id" : "0011777",
+          "description" : null,
+          "url" : "http://purl.obolibrary.org/obo/MP_0011777"
+        } ]
+      }, {
+        "name" : "pars prostatica urethrae",
+        "scope" : "hasExactSynonym",
+        "type" : "latin term",
+        "xrefs" : [ {
+          "database" : "MP",
+          "id" : "0011777",
+          "description" : null,
+          "url" : "http://purl.obolibrary.org/obo/MP_0011777"
+        }, {
+          "database" : "Wikipedia",
+          "id" : "Prostatic_urethra",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Prostatic_urethra"
+        } ]
+      }, {
+        "name" : "prostatic part of male urethra",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "MP",
+          "id" : "0011777",
+          "description" : null,
+          "url" : "http://purl.obolibrary.org/obo/MP_0011777"
+        } ]
+      }, {
+        "name" : "pars prostatica urethrae",
+        "scope" : "hasRelatedSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "BTO",
+          "id" : "0003163",
+          "description" : null,
+          "url" : "http://purl.obolibrary.org/obo/BTO_0003163"
+        } ]
+      } ],
+      "is_preferred_root" : false,
+      "_links" : {
+        "self" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001335?lang=en"
+        },
+        "parents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001335/parents"
+        },
+        "ancestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001335/ancestors"
+        },
+        "hierarchicalParents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001335/hierarchicalParents"
+        },
+        "hierarchicalAncestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001335/hierarchicalAncestors"
+        },
+        "jstree" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001335/jstree"
+        },
+        "children" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001335/children"
+        },
+        "descendants" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001335/descendants"
+        },
+        "hierarchicalChildren" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001335/hierarchicalChildren"
+        },
+        "hierarchicalDescendants" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001335/hierarchicalDescendants"
+        },
+        "graph" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001335/graph"
+        },
+        "part_of" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001335/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FBFO_0000050"
+        },
+        "located_in" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001335/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0001025"
+        },
+        "contributes_to_morphology_of" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0001335/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002433"
+        }
+      }
+    } ]
+  },
+  "_links" : {
+    "self" : {
+      "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?obo_id=UBERON%3A0001335"
+    }
+  },
+  "page" : {
+    "size" : 1,
+    "totalElements" : 1,
+    "totalPages" : 1,
+    "number" : 0
+  }
+}

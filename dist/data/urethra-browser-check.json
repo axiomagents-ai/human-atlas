@@ -1,0 +1,39 @@
+{
+  "release": "0.36.0",
+  "date": "2026-10-25",
+  "status": "passed_scoped_dom_svg_fallback",
+  "browser": "Supported cloud Chrome / managed Sites preview",
+  "sourceSelections": 2,
+  "identifiedSourceSelections": 1,
+  "unidentifiedSourceObjects": 1,
+  "sourceIdentityAndDownload": "Both actual panels verified. Unidentified node1 retains all three label/ontology/representation placeholders, 991 vertices/1655 triangles,327 boundaries/2components/Euler0; identified node2 UBERON:0001335,2618/3309,2057 boundaries/2components/Euler-65. Original immutable source GLB link and exact SHA256 verified. Open/disconnected source surfaces remain explicit.",
+  "sourceControls": "Both source presets, UBERON:0001335 search, hide/select-to-reveal and restore verified. Actual mesh visibility and picking checked separately on CPU.",
+  "sourceTextWrapping": {
+    "client": 254,
+    "scroll": 254
+  },
+  "pointerConceptTargets": 12,
+  "keyboard": "List End/Up/Return selects muscle context; SVG Return selects squamous example.",
+  "savedReloadedState": true,
+  "clipboardCanonicalMatches": true,
+  "correctionContext": "Context: Stratified squamous example ↗ · ur-iowa-female; no report prepared or submitted.",
+  "lessonTasksVerified": 5,
+  "questionGradedCorrect": true,
+  "questionFeedback": "SELF-CHECK 107 / 108 · SOURCE-LINKED DRAFT\nWhich statement fits the stratified squamous example?\n\nChoose one answer, then read its source context. These questions have no independent educational or medical approval.\n\nSelect one answer\nEvery superficial cell must touch the basal lamina\nThe basal lamina is a blood vessel\nSuperficial cells lie above deeper epithelial cells\nAll cells are smooth muscle\nCheck answer\nCorrect for this source packet.\n\nAnswer: Superficial cells lie above deeper epithelial cells\n\nA stratified epithelium has cells at different depths. Superficial cells are not required to touch the extracellular basal boundary.\n\nBergman, Afifi & Heidger · human female urethral mucosa ↗\nAtlas of Microscopic Anatomy · plate 12.243 · human female H&E\nUniversity of Leeds · extracellular basal lamina ↗\nBasal support beneath epithelial sheets\nOpen the related study ↗\nNext question →",
+  "atlasNavigation": "35 declared/actual regional menu entries; urethra entry and Sources & coverage card verified. Stale learning summary corrected and actual28/139/108 totals rechecked.",
+  "visualInspection": [
+    "Four original-coordinate source projections; crowded X ticks corrected on narrow source object",
+    "Upper qualitative ureter/bladder/urethra context, three separate epithelial examples and lower muscle/gland context",
+    "Urothelial basal/intermediate/superficial, columnar/pseudostratified and nonkeratinized squamous examples separated",
+    "Stratified superficial cells do not reach basal lamina; vessels remain in supporting tissue outside epithelial sheet",
+    "All12 pointer targets and sticky explanation panel, no page/detail horizontal overflow"
+  ],
+  "screenshot": "docs/qa/urethra-concept-browser.jpg",
+  "additionalScreenshot": "docs/qa/urethra-page-browser.jpg",
+  "webglTested": false,
+  "medicalApproval": false,
+  "browserTested": false,
+  "limitations": [
+    "WebGL2 could not initialize. Scoped DOM/SVG/fallback evidence supplies no actual browser3D, Mac/iPad, accessibility, learner or independent scientific acceptance."
+  ]
+}

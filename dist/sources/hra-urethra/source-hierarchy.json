@@ -1,0 +1,54 @@
+[
+  {
+    "reference": "male",
+    "sourceFile": "VH_M_Urethra.glb",
+    "node": 0,
+    "name": "VH_M_urethra",
+    "parent": null,
+    "children": [
+      1,
+      2
+    ],
+    "mesh": null,
+    "extras": {},
+    "transforms": {}
+  },
+  {
+    "reference": "male",
+    "sourceFile": "VH_M_Urethra.glb",
+    "node": 1,
+    "name": "VH_M_other_urethra",
+    "parent": 0,
+    "children": [],
+    "mesh": 0,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "-",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "-",
+      "ontologyid": "-",
+      "representation_of": "-",
+      "glb_file_of_single_organs": "VH_M_Urethra&lf;"
+    },
+    "transforms": {}
+  },
+  {
+    "reference": "male",
+    "sourceFile": "VH_M_Urethra.glb",
+    "node": 2,
+    "name": "VH_M_prostatic_urethra",
+    "parent": 0,
+    "children": [],
+    "mesh": 1,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMProstate",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "prostatic urethra",
+      "ontologyid": "UBERON:0001335",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001335",
+      "glb_file_of_single_organs": "VH_M_Urethra&lf;"
+    },
+    "transforms": {}
+  }
+]

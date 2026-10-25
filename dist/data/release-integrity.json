@@ -1,5 +1,5 @@
 {
-  "release": "0.35.0",
+  "release": "0.36.0",
   "asOf": "2026-10-25",
   "files": [
     {
@@ -30,7 +30,7 @@
     {
       "file": "adrenal.html",
       "bytes": 8151,
-      "sha256": "84d60326d40e124517a06325229ab4495f40f0cff702147495b94d7367e7c1c1"
+      "sha256": "4019c822ca47990ef8721ffef2a370ac1e4b3525d9816fa9905f7380911b2f00"
     },
     {
       "file": "adrenal.js",
@@ -39,8 +39,8 @@
     },
     {
       "file": "app.js",
-      "bytes": 65543,
-      "sha256": "557b1cbbc94cb3a25f9d402a01e813068c1b49cba354c124465f651155ec3833"
+      "bytes": 66038,
+      "sha256": "1e56ad255c56c4ca94bec99e167c536118b4d6d9316684cb09c5667e88610b87"
     },
     {
       "file": "assets/bone-tissue/genthial-2017-figure8.jpg",
@@ -278,6 +278,11 @@
       "sha256": "6255ad437336e577f9a7f54d14134870c6ef38355d9b69a593aa47306dce8db9"
     },
     {
+      "file": "assets/male-urethra.glb",
+      "bytes": 148376,
+      "sha256": "3a6a0d9b6a13338142ad18fd7f136d6bffb0018c55cf07f674f5b4e3bfd78021"
+    },
+    {
       "file": "assets/male-urinary.glb",
       "bytes": 5824520,
       "sha256": "0a506d87127665bf06fe5229fa68424f91beaade4bb16acdbe9f7ef002832bf8"
@@ -375,7 +380,7 @@
     {
       "file": "biliary.html",
       "bytes": 8130,
-      "sha256": "7d5d6624090c1d2200019640288a8921f76a8969ecdb8f7366c92ef78aa1b4c8"
+      "sha256": "1d4acda3051abbb3929b0ae662e3fdf57c38e9d3a387e398f06ae8b33b7c1196"
     },
     {
       "file": "biliary.js",
@@ -435,7 +440,7 @@
     {
       "file": "brain.html",
       "bytes": 8311,
-      "sha256": "b0c70e335a43d05a816c5290addb5c67a653394b5c41487070f513b8c747a9bf"
+      "sha256": "bdc45b1605e6ca3810acdc8b9c0269556491daa18f4e9a9a182c31a4997e99bd"
     },
     {
       "file": "brain.js",
@@ -470,7 +475,7 @@
     {
       "file": "colon.html",
       "bytes": 8315,
-      "sha256": "7ffe1b474422a4cfde0c41f816ecf0a55951a4b6cd36750bd8ae71cafd4e57b5"
+      "sha256": "9c907bd3ffe3f958164886001295d561e104a3c47c9ea8920bc5b73e27ed0c0a"
     },
     {
       "file": "colon.js",
@@ -519,8 +524,8 @@
     },
     {
       "file": "data/assets.json",
-      "bytes": 21889,
-      "sha256": "62ff8b3f4b192d0b0be34d03761883fcfc7ccdc64e6f5252bdd0ec2bb32afecd"
+      "bytes": 22345,
+      "sha256": "ace6734ff91489910b3868759fe84d610079bcbc081b4b9eb47b08ec3b23c9a6"
     },
     {
       "file": "data/biliary-browser-check.json",
@@ -560,7 +565,7 @@
     {
       "file": "data/bone-tissue-check.json",
       "bytes": 831,
-      "sha256": "bb888a5f207f8861eaae9a10263df016f2646f2baafbb5f49446cf7a393ea70d"
+      "sha256": "d5e5c17710cbd46b217dcd31b5ced9a5970d67d9fb8e5c491045f8ea94a5b61c"
     },
     {
       "file": "data/bone-tissue-evidence.json",
@@ -630,7 +635,7 @@
     {
       "file": "data/coverage-evidence.json",
       "bytes": 7142,
-      "sha256": "85381800569482c16f543a6c43ae0fa8d9b4e1f7e5fcc8dff4fcbd4cfb7ef43e"
+      "sha256": "331c2a5908f5deeebf3059fe8d7b432c9c44de9d398189f0b2eafa405b49fbe9"
     },
     {
       "file": "data/deferens-browser-check.json",
@@ -795,12 +800,12 @@
     {
       "file": "data/learning-review-check.json",
       "bytes": 532,
-      "sha256": "1ce20088e60d283015ea5d3d6f03c73546a63938481c1a5f1ca577b576c43282"
+      "sha256": "e6013d65bce2b6eb9da2bc56ec481927556c700cb1b868ef78a306ab3a9ce4fe"
     },
     {
       "file": "data/learning.json",
-      "bytes": 211435,
-      "sha256": "f9731a939ade2c9d13cec0ef08630ea7acfe4c493062063f63c92190169aee2d"
+      "bytes": 223066,
+      "sha256": "d0d09baed8afe099d3a9e4129ca447a26a75b5eb40f4216b527cecd369e5dc88"
     },
     {
       "file": "data/limb-check.json",
@@ -1044,8 +1049,8 @@
     },
     {
       "file": "data/phase-status.json",
-      "bytes": 34228,
-      "sha256": "4c3dfb46c4efbc51004bf2dc00890b25169939304b57491e90cfbf94349c3c24"
+      "bytes": 35198,
+      "sha256": "898768a5a7c9bcb52a78b0a3e14950fee736833b89b6079887b5900fe1f44717"
     },
     {
       "file": "data/pituitary-browser-check.json",
@@ -1115,17 +1120,17 @@
     {
       "file": "data/provenance.json",
       "bytes": 9258,
-      "sha256": "4fccba329b256c863fae6d0d6b9621a46df44c59fc247a183e0481681c4a4fe4"
+      "sha256": "1bafd857dcab83b8be032e76499abbbdc4691d2a8e42457d231843e8abbd4725"
     },
     {
       "file": "data/review-register.json",
-      "bytes": 84220,
-      "sha256": "e1a4301270768dc398d1c301272a1733df4f27b383db79817c56f44e6eef0408"
+      "bytes": 86633,
+      "sha256": "e740e8391501e10534073835b6036a84f7161c4c56c425866cb49759ebd38c78"
     },
     {
       "file": "data/review-targets.json",
-      "bytes": 339338,
-      "sha256": "309a2925f3473010f4aa506b3d3a750644e976ad29b21e0fd30b95382d51d673"
+      "bytes": 343332,
+      "sha256": "86dbead2ded58b00702c8e5e7c209e07565c4409e4b3bf1d1e36bb836dcb78cd"
     },
     {
       "file": "data/seminal-browser-check.json",
@@ -1184,8 +1189,8 @@
     },
     {
       "file": "data/sources.json",
-      "bytes": 114359,
-      "sha256": "a071a32252ca6bbc93eb92ca30375bd29e84b88e9f0d2cab6ec450914f61e625"
+      "bytes": 119444,
+      "sha256": "0b5b7ce520f53c506ac2ee990bdf336f18cf3aacd2859f7d08ec7432b68febcb"
     },
     {
       "file": "data/spinal-browser-check.json",
@@ -1423,6 +1428,36 @@
       "sha256": "5d2e51c8ca5726b1a61c88efbbb5deb9031fd53468079ad313a852fb310dcaaf"
     },
     {
+      "file": "data/urethra-browser-check.json",
+      "bytes": 3396,
+      "sha256": "2cc6801a745700a6a1e5fda253305a169381baadb7f3069e40967d1e81e2d83f"
+    },
+    {
+      "file": "data/urethra-check.json",
+      "bytes": 805,
+      "sha256": "b5a89c21a29676d19d92b6f0117b686d7a427875271b53fa5bec89579b4a3405"
+    },
+    {
+      "file": "data/urethra-evidence.json",
+      "bytes": 5571,
+      "sha256": "3318295bc8de6f85e57465b79d2ba0b4d7bb37e36b7eab521eb576852e397975"
+    },
+    {
+      "file": "data/urethra-source-check.json",
+      "bytes": 2536,
+      "sha256": "efd6b090a2701930cd31cca976f0c1da95e509b575a7ea3932a598ec44fe412a"
+    },
+    {
+      "file": "data/urethra-sources.json",
+      "bytes": 5165,
+      "sha256": "fc3cb45d1257d723c5ecd51565d1a9536a7da11dcb2d8ea2a492a0024d84ecab"
+    },
+    {
+      "file": "data/urethra.json",
+      "bytes": 8746,
+      "sha256": "6f27bdb72e040d674733362e5f5fc9370f7187d0ebd6c741d3add0f58dd84a9a"
+    },
+    {
       "file": "data/urinary-check.json",
       "bytes": 668,
       "sha256": "467b128f32a9abaa5264e1ff15e2c0f5c31e6eb3a5e9d0e3b2376ad3b5e1acdd"
@@ -1510,7 +1545,7 @@
     {
       "file": "deferens.html",
       "bytes": 8094,
-      "sha256": "4acfa8b7f292da8ce99c2ecfb431edf47a40a50944ee73546ea6f22095f84a67"
+      "sha256": "0126e3f2fb24b2a06373cc1a9d2eee0414699635521bd43c1ce6f1902820f240"
     },
     {
       "file": "deferens.js",
@@ -1545,7 +1580,7 @@
     {
       "file": "epididymis.html",
       "bytes": 8056,
-      "sha256": "9ab9c8daa3878d1e402f1c3772e64cc5325cf35f110d6f433811f6dac680a15d"
+      "sha256": "e1dec7ca4e49df2cf7a3910f90717db450173a03758eddcd3bb311dbaed33a6d"
     },
     {
       "file": "epididymis.js",
@@ -1580,7 +1615,7 @@
     {
       "file": "heart.html",
       "bytes": 8789,
-      "sha256": "6cb3fe4eaf89265bb02a9d5088389bc3a7d70ec1a6a3460a032bac0ce08c8d0a"
+      "sha256": "c2d9ab54bcc500af553483afaf762e6ba0ece21f0f095345f143e20adc3e94cb"
     },
     {
       "file": "heart.js",
@@ -1594,8 +1629,8 @@
     },
     {
       "file": "index.html",
-      "bytes": 14789,
-      "sha256": "c95c6437e0b095b7e621b7630e61aa8660a5f38679425ef55a5696bdb764edc9"
+      "bytes": 14904,
+      "sha256": "045697175f5becbd9374b6211d5fc446fbb7e88814b28c6c588b4c4100871a71"
     },
     {
       "file": "intestine-content.js",
@@ -1625,7 +1660,7 @@
     {
       "file": "intestine.html",
       "bytes": 8252,
-      "sha256": "a8a57bdd130bc4fdf97b969942c1612d6b3f8e0e92da897cca5df7176f44d5cf"
+      "sha256": "f9e14ae63062214ae12bea8155ec01d496bda4c65ab3529249bdc762471f694c"
     },
     {
       "file": "intestine.js",
@@ -1670,7 +1705,7 @@
     {
       "file": "learn.html",
       "bytes": 2624,
-      "sha256": "98195ae4c4666266584ff42ef4a2bdd1a8c5c680babd78bc8788c59685e1064d"
+      "sha256": "6ffee2eb5306a1d7c4d998dfb6eeac18c53fe9fd7412b733b2e425f238c4c862"
     },
     {
       "file": "learning-state.js",
@@ -1735,7 +1770,7 @@
     {
       "file": "liver.html",
       "bytes": 8717,
-      "sha256": "03b65b446208c0e9850eb55204f4870e1d4ef0f5fda093561251b9f53e45cf3c"
+      "sha256": "0a3cb4547cfe3262b6bff9ac4e375b5fd344cd3b40cff0e85f49bda020b2054c"
     },
     {
       "file": "liver.js",
@@ -1775,7 +1810,7 @@
     {
       "file": "lungs.html",
       "bytes": 8916,
-      "sha256": "f66ed9db1cba99dce92c4345d9ea14939bb3330ae8488aeae23785d4c7569cfb"
+      "sha256": "3b9e9d3b46da43e9f16b16331f9b59513e644817f9c9d8cfde2e304d7ae19be6"
     },
     {
       "file": "lungs.js",
@@ -1810,7 +1845,7 @@
     {
       "file": "lymph.html",
       "bytes": 8417,
-      "sha256": "595e49daeee09827d173ddaa19124d9fca4242063900fcae0f06d716e29b4b98"
+      "sha256": "e45e1e27a2d7e906c7bcf3e93e187acfd9ff806acfa6ca65ada91f55695e26cd"
     },
     {
       "file": "lymph.js",
@@ -1890,7 +1925,7 @@
     {
       "file": "ovary.html",
       "bytes": 8147,
-      "sha256": "8264334adf7fe2bc40f606609e1780454f1e445a6d56cd8c6c34dd16f52036db"
+      "sha256": "7df3acf9ab63286ec4427b466b7f572cf4d021ca94fd9718eb1a765970ec66e6"
     },
     {
       "file": "ovary.js",
@@ -1925,7 +1960,7 @@
     {
       "file": "pancreas.html",
       "bytes": 8100,
-      "sha256": "597830845432c09698b7cf6581fd26bd67c398e2ccb082186f8777aab313d7dc"
+      "sha256": "09f6a3c7d019ac5526f15a86cf942f80894e09b46885a66be229b20b1e2b3c7c"
     },
     {
       "file": "pancreas.js",
@@ -1980,7 +2015,7 @@
     {
       "file": "pituitary.html",
       "bytes": 8190,
-      "sha256": "261755bf251cf7a130cae64184baf99a4dfc837e09c2bc73f4e528361659a50e"
+      "sha256": "3cb34e940f52076295cef25604239f09eec52770b9d7d25b700b951fd906341e"
     },
     {
       "file": "pituitary.js",
@@ -2015,7 +2050,7 @@
     {
       "file": "prostate.html",
       "bytes": 8137,
-      "sha256": "a81752612aee55aea8b76b272254142dbf8f36f7b46a402ca671421a841b961f"
+      "sha256": "e62d29524039a8c1166c85cda2617eef88ce1c52cb6eec2a0868863ec580a2cd"
     },
     {
       "file": "prostate.js",
@@ -2045,7 +2080,7 @@
     {
       "file": "review.html",
       "bytes": 4640,
-      "sha256": "bde3c3bf9f9c5e5b1d8ecdf2c52018ae83125744febbe903665a217eb56b39b5"
+      "sha256": "f7fb563616ac54be96c90d0950094d813c3d8c35f00b8c798e91232282aa4c89"
     },
     {
       "file": "review.js",
@@ -2080,7 +2115,7 @@
     {
       "file": "seminal.html",
       "bytes": 8106,
-      "sha256": "f4b9344df6638d13969e7168b04b262420995ea854cce8f162a139854bcf05b8"
+      "sha256": "46c3325965032f4c690559ebac59cc5d5d28cf09b19c35daa807518f3bdaca9a"
     },
     {
       "file": "seminal.js",
@@ -5218,6 +5253,186 @@
       "sha256": "fd048515346fce788ade60c618743c875d26dd837815ab83f555c1ee2ff0a10d"
     },
     {
+      "file": "sources/hra-urethra/alternative-audit.json",
+      "bytes": 2049,
+      "sha256": "2640e8d1d075834e8fe193c2401304eb69428515f86aeef82f892a2aac1b4892"
+    },
+    {
+      "file": "sources/hra-urethra/audit.json",
+      "bytes": 9041,
+      "sha256": "33df4aab33ff770983c7489e0bea82552b87f38ca4d69b76d0f17384115f2a3e"
+    },
+    {
+      "file": "sources/hra-urethra/audit.md",
+      "bytes": 3904,
+      "sha256": "23f46c868422f9c4def65043c9eeda70acf59ffaa13d2bc672d906e3bf44ee73"
+    },
+    {
+      "file": "sources/hra-urethra/audit.py",
+      "bytes": 10723,
+      "sha256": "1ebe1f1d561a26d65a7d0dd4f9e61bdadffa5911a142150ba3397e5e46a0233b"
+    },
+    {
+      "file": "sources/hra-urethra/authority-receipts.json",
+      "bytes": 1299,
+      "sha256": "e0bec98976205a4a3311733f98ef50561831ef61eb22cf9e6c8ef6745432577a"
+    },
+    {
+      "file": "sources/hra-urethra/availability.json",
+      "bytes": 5100,
+      "sha256": "511654954e9b1f189fbeb0a1b1a964b32c94c8ac942337d7a5e585fa2bb88942"
+    },
+    {
+      "file": "sources/hra-urethra/baseline-0.35-assets.json",
+      "bytes": 23850,
+      "sha256": "7cfa0e78ffabe2faf67da1693af2c2f4b1f5d47aba17f0d035f853dc679767c3"
+    },
+    {
+      "file": "sources/hra-urethra/CREDIT.md",
+      "bytes": 1283,
+      "sha256": "352999f467647fc6de129ab3e8f7db4876ef642736ecbd54cccd1647329ceecc"
+    },
+    {
+      "file": "sources/hra-urethra/delivery-manifest.json",
+      "bytes": 7648,
+      "sha256": "1fb39a0461e75288b5c728df8deebaca59d50a3e99dca58b51be8d665100a099"
+    },
+    {
+      "file": "sources/hra-urethra/download-receipts.json",
+      "bytes": 1686,
+      "sha256": "479adbe9b0dc14ec25e93ba797ba6dcc3a46806b3b8726e791fffc291ef75d49"
+    },
+    {
+      "file": "sources/hra-urethra/historical-comparison.json",
+      "bytes": 2756,
+      "sha256": "9d618e81cfdb3a505ecbf59fbc111e5da429b6c39f87357deeadd8e262edcd90"
+    },
+    {
+      "file": "sources/hra-urethra/historical-difference-details.json",
+      "bytes": 1516,
+      "sha256": "d7d2a4639e4f53c32edb50ab32a120f33632784a274b312d7e85c5f52e7f1d31"
+    },
+    {
+      "file": "sources/hra-urethra/hra-current-catalog-receipt.json",
+      "bytes": 318,
+      "sha256": "22ca0785e3220873ad81c88bb10946f8e9cab6ce007b1ef0a5d54542baee2221"
+    },
+    {
+      "file": "sources/hra-urethra/hra-ref-organ-catalog.json",
+      "bytes": 20333,
+      "sha256": "ce4c7bf8ba67e7bc61f51fcdbd6d238768b663ef514f4dcba00da931318404f2"
+    },
+    {
+      "file": "sources/hra-urethra/inputs.json",
+      "bytes": 901,
+      "sha256": "a393ff89854ff971f1a492cf72ccae5739ed9f2a1df0163122afeb71179e7023"
+    },
+    {
+      "file": "sources/hra-urethra/nested-availability.json",
+      "bytes": 3113,
+      "sha256": "1a778b0c866ead9cfb3c795be0ed00d2e51c069e8c3517767d7289918330e9b9"
+    },
+    {
+      "file": "sources/hra-urethra/nested/pelvis-female-crosswalk.csv",
+      "bytes": 1379,
+      "sha256": "0bfeff126f5707b6ca58160af4cf192143453380be8e528f86d20898df30c48b"
+    },
+    {
+      "file": "sources/hra-urethra/nested/pelvis-male-crosswalk.csv",
+      "bytes": 1379,
+      "sha256": "05f1523a4c750a2121b37f352bbeeeddbe86ffbd071ec5daedc54fdbcaf0ee2b"
+    },
+    {
+      "file": "sources/hra-urethra/nested/urinary-bladder-female-crosswalk.csv",
+      "bytes": 516,
+      "sha256": "7a0af24763e19d0a3ab48713087220ef5763d2fc7ddc7e553f241b55fc1caeb9"
+    },
+    {
+      "file": "sources/hra-urethra/nested/urinary-bladder-male-crosswalk.csv",
+      "bytes": 590,
+      "sha256": "241df5e74cb6e707aeabc06591361e19ba1cf831a3a326527c766e6900e4e2c5"
+    },
+    {
+      "file": "sources/hra-urethra/ontology-check.json",
+      "bytes": 441,
+      "sha256": "4a5dbf1775247dbe72ee5e76b404726bdfc2b97b855aa0105c93e77a5babb71b"
+    },
+    {
+      "file": "sources/hra-urethra/ontology/UBERON-0001335.json",
+      "bytes": 8730,
+      "sha256": "583d6cae5a0d820057e898518771328724b75fd3cded38abce146dfc80b1755b"
+    },
+    {
+      "file": "sources/hra-urethra/prostate-prior-comparison.json",
+      "bytes": 20394,
+      "sha256": "359db5601ee23a4d8cbe72cb4a02f3443405262637fea31887dffb3d8ee91529"
+    },
+    {
+      "file": "sources/hra-urethra/prostate-prior-provenance.json",
+      "bytes": 3661,
+      "sha256": "6d4e2198fc497d977b805a56b8baf32d590ec9136697aba661a62062f75a4791"
+    },
+    {
+      "file": "sources/hra-urethra/provenance.json",
+      "bytes": 1967,
+      "sha256": "6658c7cd32dd2d363a8eb3309bda21aba7a09ef033d6adf632283b540834f95a"
+    },
+    {
+      "file": "sources/hra-urethra/publisher-license-receipt.json",
+      "bytes": 1039,
+      "sha256": "77b127c290815900cb534d7b61d21f8b9a91f179af0aadaea38893ae8591a983"
+    },
+    {
+      "file": "sources/hra-urethra/publisher-reference-library.html",
+      "bytes": 1087,
+      "sha256": "2a6149c173c161d49464a41aa3afd95d2dc4869fdbd30edd603fd59af78a6ef5"
+    },
+    {
+      "file": "sources/hra-urethra/repository-README.md",
+      "bytes": 649,
+      "sha256": "5b49fa8bfd6cdeaf7bef9e175eb03359b56506f26ad574891a198393271fd575"
+    },
+    {
+      "file": "sources/hra-urethra/reproduction-receipt.json",
+      "bytes": 1069,
+      "sha256": "bbaf6ddb9b633add264f7e8a80cf5121ed5b96ca413c70a2b1301c78d0e90fc0"
+    },
+    {
+      "file": "sources/hra-urethra/selected.json",
+      "bytes": 6778,
+      "sha256": "d9e58eb4df5ca724406cba2a5a94cc65bf204a801b2cd0534aed6e4a0b3eff15"
+    },
+    {
+      "file": "sources/hra-urethra/source-hierarchy.json",
+      "bytes": 1253,
+      "sha256": "264424b3d23d57adaba1974ada4d495c63c71b14b09d744ac59d4146c9fd6ef2"
+    },
+    {
+      "file": "sources/hra-urethra/source-metadata.json",
+      "bytes": 846,
+      "sha256": "e6f928ed8b1ce86b2a21170438fa0931a58a46db8a63159c0093facab699a5b2"
+    },
+    {
+      "file": "sources/hra-urethra/source-metadata.md",
+      "bytes": 741,
+      "sha256": "2131ac4eda6450dafae4f873abf88cfc1c9347bd816244db7d5c31690db77fbd"
+    },
+    {
+      "file": "sources/hra-urethra/source-pins.json",
+      "bytes": 1834,
+      "sha256": "1e084f75701de0b8ea3e66462cd87127188124eb26651348ec0c2c07cf422504"
+    },
+    {
+      "file": "sources/hra-urethra/source-primitives.json",
+      "bytes": 6778,
+      "sha256": "d9e58eb4df5ca724406cba2a5a94cc65bf204a801b2cd0534aed6e4a0b3eff15"
+    },
+    {
+      "file": "sources/hra-urethra/sources.json",
+      "bytes": 1196,
+      "sha256": "d8a3023a7912507951dd8cd13ae7333f61f54c35301fdb92bf8aa2c81d841617"
+    },
+    {
       "file": "sources/hra-urinary/baseline-0.12-assets.json",
       "bytes": 6520,
       "sha256": "a94ed23b1b9e68fcb04bb44c1d33a7a1464ae6aabfceb01ced7e9c660600252f"
@@ -6275,7 +6490,7 @@
     {
       "file": "spinal.html",
       "bytes": 8402,
-      "sha256": "a7933a42120a672742d1b4030d5ff5783966130ac80780c0b545bf84af113cd9"
+      "sha256": "751d8d7c16ed43e3847703dc6111c672a8ac76c782d569376e0b769feaf79a98"
     },
     {
       "file": "spinal.js",
@@ -6310,7 +6525,7 @@
     {
       "file": "spleen.html",
       "bytes": 8033,
-      "sha256": "49b4f45efb7294a4f273a6b853e2f390a477ac62c4992e19db1e3eb775f5c5ae"
+      "sha256": "638a996585f2360faac8ae4b0380f791df3a63dfdbb3761ce822d1e345d570a8"
     },
     {
       "file": "spleen.js",
@@ -6350,7 +6565,7 @@
     {
       "file": "stomach.html",
       "bytes": 8023,
-      "sha256": "c85c7d5c05d45964f288d1b38aad3de12bb3672f6af703f2b955308eb28680bb"
+      "sha256": "da4fdfd9fc6128fc92adef69e218cd4c040e6804c185cff3c4ea750a0f05f952"
     },
     {
       "file": "stomach.js",
@@ -6390,7 +6605,7 @@
     {
       "file": "testis.html",
       "bytes": 7911,
-      "sha256": "188d2f902acbd657353f404225298e80c814c5db44e64928af7d4737b3877bc2"
+      "sha256": "434d59eb1ca1e8fc315177aebbecc0c40ff4f1446b914a3523385c9fbca9f148"
     },
     {
       "file": "testis.js",
@@ -6450,7 +6665,7 @@
     {
       "file": "thymus.html",
       "bytes": 8171,
-      "sha256": "9011b7bcd4b37b77e021721e3a0182df916c9f324276ed37604c6256eafd62da"
+      "sha256": "9377d7135dde4166cc4a4a9d7c3e92dc5d43bfdf471daa76dc68c662cceaba46"
     },
     {
       "file": "thymus.js",
@@ -6480,7 +6695,7 @@
     {
       "file": "thyroid.html",
       "bytes": 6831,
-      "sha256": "da7f1906a6e766fa4431e6e44ac4f5263d32ed96f52e56a81a84739ade32ee53"
+      "sha256": "60ef7343af0630ba7f89efc00d9c069fde01046cae28393320927afdb682f020"
     },
     {
       "file": "thyroid.js",
@@ -6511,6 +6726,41 @@
       "file": "upper.js",
       "bytes": 15474,
       "sha256": "52676888da4c211faba807d85dd139c33e74b4285ef39138407bbb52a1244bd0"
+    },
+    {
+      "file": "urethra-content.js",
+      "bytes": 8429,
+      "sha256": "fbbe969f4d461225609b4be26f2e5673064cfb55b926dd62d267b0d3fd54cfcc"
+    },
+    {
+      "file": "urethra-map.js",
+      "bytes": 9071,
+      "sha256": "208cc8aa1a56c578ea97ae2da5ddb600a1172ab691b66bdec78b8944be934b37"
+    },
+    {
+      "file": "urethra-state.js",
+      "bytes": 3605,
+      "sha256": "17228bc66a65b4573c65ef958705b1678a8f72a7115cf70441f5a25c8dad9038"
+    },
+    {
+      "file": "urethra-viewer.js",
+      "bytes": 1985,
+      "sha256": "aa91b80524ace56b00558e4f62d9b834fd6c51943b703e3fd7c72a77c7fc7d8e"
+    },
+    {
+      "file": "urethra.css",
+      "bytes": 1934,
+      "sha256": "ca446de08e690af332e75ba17e83d16d0b5fe454ebb070a0c158548463b4a203"
+    },
+    {
+      "file": "urethra.html",
+      "bytes": 7955,
+      "sha256": "3902b28d133dd02ba0f536af156b74381de836f7d2fc9fdade08902a437da15d"
+    },
+    {
+      "file": "urethra.js",
+      "bytes": 17449,
+      "sha256": "5a4a7c48d584b8eb419110bbf4c8ac978c7e51db1ecd5bc033063dd36f2a049f"
     },
     {
       "file": "urinary-content.js",
@@ -6570,7 +6820,7 @@
     {
       "file": "uterus.html",
       "bytes": 8900,
-      "sha256": "6e693cc8d4f4a5d3534f990697022e7e7884c044eff8c843ce4f30fdd7f32dec"
+      "sha256": "b125cb9088f5c3387d16eafeb5bfcdd2821942243b964111e2d11976b23ad3ca"
     },
     {
       "file": "uterus.js",

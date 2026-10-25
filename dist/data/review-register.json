@@ -1,5 +1,5 @@
 {
-  "release": "0.35.0",
+  "release": "0.36.0",
   "state": "private-research-prototype",
   "medical_approval": false,
   "reviewer_appointments": [],
@@ -376,6 +376,14 @@
       "reviewer": null,
       "state": "open",
       "evidence_needed": "Review current HRA v1.2 source roles, original-frame assembly and same-array historical comparison; missing identity for node12, excluded neighbors, 423 open boundaries and 15-component duct objects without connected lumen/patency inference. Review twelve separate normal-tissue concepts, variable luminal/basal epithelial relationships, extracellular basal lamina and connective versus smooth-muscle stroma. No registered microscopic zone map, fixed cell ratios, measured secretion/contraction, disease or clinical model. Actual WebGL/device, accessibility, learner and independent scientific acceptance remain open."
+    },
+    {
+      "id": "G47",
+      "name": "Historical urethra identity/coverage and separate epithelial variation concepts",
+      "owner_role": "Reproductive/urinary anatomist, histologist and medical illustrator",
+      "reviewer": null,
+      "state": "open",
+      "evidence_needed": "Review two historical HRA standalone objects, resolved prostatic identity versus unidentified source-name-only object, library-level licence/citation and unavailable dedicated model metadata. Original frame and2384 boundary edges/two components per object retained without patency or complete tract inference. Review three separate urothelial/columnar/nonkeratinized-squamous examples, sex/specimen variation, stratified-cell basal relationships and separate supporting vessels/muscle/glands. No universal lining map, source registration, working sphincter, measured voiding or clinical interpretation. Actual WebGL/device, accessibility, learner and independent scientific acceptance remain open."
     }
   ],
   "asset_gaps": [
@@ -682,6 +690,13 @@
       "description": "Prostate model has 14 selected core surfaces from18 source meshes; one lacks ontology identity and source prostatic urethra is absent. Open patches and disconnected duct surfaces remain unchanged. No source acini/cells, complete pelvic tract, patent joins, measured secretion or clinical interpretation. Separate tissue concepts and independent source/scientific/device acceptance remain unfinished.",
       "owner_role": "Reproductive anatomist and medical3D artist",
       "state": "open"
+    },
+    {
+      "id": "A45",
+      "severity": "major",
+      "description": "Urethra packet has one identified prostatic source surface and one unidentified source-name-only object; no complete labelled tract or female geometry. Dedicated model metadata/DOI/date/reviewer unavailable. Both objects remain open/disconnected. No source lining cells, glands, sphincters, patent joins, measured voiding/transport or clinical interpretation.",
+      "owner_role": "Urinary/reproductive anatomist and medical3D artist",
+      "state": "open"
     }
   ],
   "next_actions": [
@@ -692,7 +707,7 @@
     "Use supported browser QA when available, then test the actual Mac and iPad."
   ],
   "verification": {
-    "automated": "Version0.35.0: independent current/historical source arrays, identities/topology and actual Three.js CPU checks; full release regression required before packaging. Scoped DOM/SVG evidence remains separate from actual3D/device and scientific acceptance.",
+    "automated": "Version0.36.0: independent original source arrays, identities, historical comparison/topology and actual Three.js CPU checks; full release regression required before packaging. Scoped DOM/SVG evidence remains separate from actual3D/device/scientific acceptance.",
     "visual": "CPU render inspection of the two SVG schematics; original research figures visually inspected. This is not a browser render test. CPU mesh projections of the lower body, right femur and foot inspected; marker positions checked against source vertices. In 0.4.0, CPU projections of the male skeleton, 24 vertebrae, left hand and right foot were inspected. No browser or expert approval is inferred. In 0.4.1, CPU projections of full supplied knee geometry, knee close-up and bones-hidden tissues/patches were inspected. Sparse source detail and missing ligament bodies remain explicit; no medical/rendered-browser acceptance is inferred. In 0.5.0, four CPU projections of the selected right thigh, deep anterior, medial/proximal and posterior source groups were inspected. These do not replace browser rendering or scientific review. In 0.6.0, CPU projections of arterial/venous source objects, muscle context and the full great-saphenous source extent were inspected as internal geometry evidence; browser and expert acceptance remain open. In 0.7.0, CPU projections of nerves, same-source skeletal/vessel context, selected knee ligament bodies and cartilage/meniscal objects were inspected as source-geometry projections. Browser and expert review remain open. In 0.8.0, all three original bone schematic SVG rasters and both complete human research figures were inspected offline. This does not provide final browser-layout, device or independent scientific acceptance. In 0.9.0, four offline source projections were inspected: muscle overview, posterior cuff, deep anterior arm and deep posterior arm. These are not browser/WebGL or expert acceptance. In 0.10.0, offline muscle/deep and arterial/venous/full-extent source projections were inspected. These do not provide final browser/WebGL, Mac/iPad or independent scientific acceptance. In 0.11.0, four offline source projections were inspected for plexus/clavicle visibility, five major routes, deep-arm context and all selected neural objects from behind. This is source-geometry inspection, not browser/WebGL or expert acceptance. In 0.12.0, six offline source projections were inspected: glenohumeral overview/socket, acromioclavicular overview/disc and sternoclavicular overview/disc. Sparse web-export contact detail remains a source limit. These do not provide browser/WebGL, Mac/iPad or independent scientific acceptance. In 0.13.0, six offline urinary source projections (female/male surfaces, left kidney layers and collecting surfaces), both original schematic rasters and both complete human research figures were inspected. Diagram arrow size/placement and adjacent filtration-interface layers were corrected from the rasters. This is offline geometry/vector/image inspection, not browser/Mol*/WebGL or expert acceptance. In 0.14.0, eight offline heart source projections and the original adult circulation SVG raster were inspected. These preserve source placement; papillary grouping/placement remains unapproved. No browser or expert acceptance. In 0.15.0, six offline respiratory source projections and the alveolar SVG raster were inspected. Chrome local-preview text/SVG/fallback inspection found and corrected inherited SVG text strokes and arrow/film hit-target overlaps. Actual WebGL could not start in this cloud browser; no 3D/device acceptance is inferred. In 0.16.0, eight offline liver source projections were inspected. Region presets were narrowed to patches alone after observing competing lobe/region surfaces. The original 13-target SVG was visually inspected in the supported Chrome preview with source limits visible. In 0.17.0, four offline pancreas source projections and the supported-preview original relationship map were inspected. In 0.18.0, four offline intestinal source projections and the original mucosal concept SVG were inspected. A villus/core hit-area overlap was corrected and all twelve pointer targets verified. In 0.19.0, four offline source overview/flexure projections and the original colon concept map were visually inspected. In 0.20.0, two offline upper-GI source projections and the original gastric SVG were inspected; adjacent captions were separated and final placement verified after browser reload. In 0.22.0, four offline spleen surface projections and supported-preview SVG were inspected; source patches and separate tissue concepts remain unapproved. In 0.23.0, six qualified Ce3D model projections and the separate lymph-node SVG were visually inspected; no human specimen or expert approval inferred. In0.24.0, four thymus lobe projections and the separate tissue/selection SVG were visually inspected; no source age or scientific acceptance inferred.",
     "browser": "Scoped prostate Chrome DOM/SVG/fallback evidence: data/prostate-browser-check.json. WebGL2 unavailable; actual3D/device, accessibility, learner and independent scientific acceptance remain open.",
     "scientific": "No independent expert sign-off."
@@ -1420,6 +1435,31 @@
       "normals_compared": 70351,
       "triangles_compared": 140231,
       "source_index_boundary_edges": 423,
+      "runtime_welded": false,
+      "medical_approval": false,
+      "browser_tested": false,
+      "browser_text_schematic_smoke_tested": true,
+      "webgl_tested": false,
+      "full_system_requirement_complete": false
+    },
+    {
+      "release": "0.36.0",
+      "phase": 5,
+      "module": "urethra",
+      "status": "partial_requirement_implemented_integrity_checked",
+      "record": "data/urethra-evidence.json",
+      "source_comparison": "data/urethra-source-check.json",
+      "checks": "data/urethra-check.json",
+      "entries": 2,
+      "identified_source_entries": 1,
+      "unidentified_source_entries": 1,
+      "source_objects_audited": 2,
+      "schematic_targets": 12,
+      "prior_3d_assets_preserved": 48,
+      "vertices_compared": 3609,
+      "normals_compared": 3609,
+      "triangles_compared": 4964,
+      "source_index_boundary_edges": 2384,
       "runtime_welded": false,
       "medical_approval": false,
       "browser_tested": false,

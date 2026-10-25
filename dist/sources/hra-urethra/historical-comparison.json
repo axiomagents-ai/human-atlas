@@ -1,0 +1,75 @@
+{
+  "date": "2026-10-25",
+  "historicalRelease": "v1.1",
+  "importedRelease": "v1.2",
+  "historicalFile": "historical/VH_M_Urethra-v1.1.glb",
+  "historicalSHA256": "b58ba1b626d1f18957821578931a39666aa15797da31d9d554c038395eece5d8",
+  "historicalBytes": 176700,
+  "importedFile": "VH_M_Urethra.glb",
+  "importedSHA256": "5cd26495cb6c674e04393ea3ed467c0ab29af870a591623f822b7e0adde4d62d",
+  "importedBytes": 176688,
+  "allGeometryArraysEqual": false,
+  "objects": [
+    {
+      "positionsMaximumAbsoluteDifference": 4.3585896492004395e-06,
+      "normalsMaximumAbsoluteDifference": 1.1920928955078125e-07,
+      "node": 1,
+      "sourceName": "VH_M_other_urethra",
+      "arrayEquality": {
+        "POSITION": false,
+        "NORMAL": false,
+        "COLOR_0": true,
+        "orderedIndices": true
+      },
+      "sourceExtras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "-",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "-",
+        "ontologyid": "-",
+        "representation_of": "-",
+        "glb_file_of_single_organs": "VH_M_Urethra&lf;"
+      },
+      "historicalExtras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "-",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "-",
+        "ontologyid": "-",
+        "representation_of": "-",
+        "glb_file_of_single_organs": "VH_M_Urethra&lf;"
+      }
+    },
+    {
+      "positionsMaximumAbsoluteDifference": 4.358356818556786e-06,
+      "normalsMaximumAbsoluteDifference": 1.1920928955078125e-07,
+      "node": 2,
+      "sourceName": "VH_M_prostatic_urethra",
+      "arrayEquality": {
+        "POSITION": false,
+        "NORMAL": false,
+        "COLOR_0": true,
+        "orderedIndices": true
+      },
+      "sourceExtras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMProstate",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "prostatic urethra",
+        "ontologyid": "UBERON:0001335",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001335",
+        "glb_file_of_single_organs": "VH_M_Urethra&lf;"
+      },
+      "historicalExtras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMProstate",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "prostatic urethra",
+        "ontologyid": "UBERON:0001335",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001335",
+        "glb_file_of_single_organs": "VH_M_Urethra; VH_M_Prostate&lf;"
+      }
+    }
+  ],
+  "metadataChanges": "v1.2 prostatic urethra glb_file_of_single_organs no longer names the separate prostate GLB; material name changes ureter_mat6 to ureter_mat3. No anatomical identity is inferred from material naming."
+}

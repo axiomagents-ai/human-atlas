@@ -1,0 +1,60 @@
+{
+  "date": "2026-10-25",
+  "files": [
+    {
+      "file": "VH_M_Urethra.glb",
+      "bytes": 176688,
+      "sha256": "5cd26495cb6c674e04393ea3ed467c0ab29af870a591623f822b7e0adde4d62d"
+    },
+    {
+      "file": "historical/VH_M_Urethra-v1.1.glb",
+      "bytes": 176700,
+      "sha256": "b58ba1b626d1f18957821578931a39666aa15797da31d9d554c038395eece5d8"
+    },
+    {
+      "file": "source-metadata.json",
+      "bytes": 846,
+      "sha256": "e6f928ed8b1ce86b2a21170438fa0931a58a46db8a63159c0093facab699a5b2"
+    },
+    {
+      "file": "publisher-data.yaml",
+      "bytes": 327333,
+      "sha256": "eb95d19acce0b469b05ae8be9a5484583bc95e6fcea5ab2fc743dd48944eaed3"
+    },
+    {
+      "file": "hra-tree.json",
+      "bytes": 594715,
+      "sha256": "01365974785c6705e9d4681beb905f72572ab48abac33f7a0656bf22afa90fc2"
+    },
+    {
+      "file": "hra-ref-organ-catalog.json",
+      "bytes": 20333,
+      "sha256": "ce4c7bf8ba67e7bc61f51fcdbd6d238768b663ef514f4dcba00da931318404f2"
+    },
+    {
+      "file": "alternative/FJ3148.obj",
+      "bytes": 34364,
+      "sha256": "987ce1b01511f6ea323ba5a7a7438ba3df72d0cdc853985e08ca2965feb63c93"
+    },
+    {
+      "file": "nested/urinary-bladder-male-crosswalk.csv",
+      "bytes": 590,
+      "sha256": "241df5e74cb6e707aeabc06591361e19ba1cf831a3a326527c766e6900e4e2c5"
+    },
+    {
+      "file": "nested/pelvis-male-crosswalk.csv",
+      "bytes": 1379,
+      "sha256": "05f1523a4c750a2121b37f352bbeeeddbe86ffbd071ec5daedc54fdbcaf0ee2b"
+    },
+    {
+      "file": "nested/urinary-bladder-female-crosswalk.csv",
+      "bytes": 516,
+      "sha256": "7a0af24763e19d0a3ab48713087220ef5763d2fc7ddc7e553f241b55fc1caeb9"
+    },
+    {
+      "file": "nested/pelvis-female-crosswalk.csv",
+      "bytes": 1379,
+      "sha256": "0bfeff126f5707b6ca58160af4cf192143453380be8e528f86d20898df30c48b"
+    }
+  ]
+}

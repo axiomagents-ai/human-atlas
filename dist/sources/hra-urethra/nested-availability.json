@@ -1,0 +1,70 @@
+[
+  {
+    "file": "nested/pelvis-female-crosswalk.csv",
+    "url": "https://cdn.humanatlas.io/digital-objects/ref-organ/pelvis-female/v1.3/assets/crosswalk.csv",
+    "sourceCard": {
+      "label": "Female",
+      "alt": "Pelvis, Female",
+      "fileUrl": "https://cdn.humanatlas.io/digital-objects/ref-organ/pelvis-female/v1.3/assets/3d-vh-f-pelvis.glb",
+      "sourceDataUrl": "https://purl.humanatlas.io/ref-organ/pelvis-female/v1.3",
+      "crosswalkUrl": "https://cdn.humanatlas.io/digital-objects/ref-organ/pelvis-female/v1.3/assets/crosswalk.csv",
+      "files": []
+    },
+    "bytes": 1379,
+    "sha256": "0bfeff126f5707b6ca58160af4cf192143453380be8e528f86d20898df30c48b",
+    "rows": 24,
+    "urethraMatches": [],
+    "accessed": "2026-10-25"
+  },
+  {
+    "file": "nested/pelvis-male-crosswalk.csv",
+    "url": "https://cdn.humanatlas.io/digital-objects/ref-organ/pelvis-male/v1.3/assets/crosswalk.csv",
+    "sourceCard": {
+      "label": "Male",
+      "alt": "Pelvis, Male",
+      "fileUrl": "https://cdn.humanatlas.io/digital-objects/ref-organ/pelvis-male/v1.3/assets/3d-vh-m-pelvis.glb",
+      "sourceDataUrl": "https://purl.humanatlas.io/ref-organ/pelvis-male/v1.3",
+      "crosswalkUrl": "https://cdn.humanatlas.io/digital-objects/ref-organ/pelvis-male/v1.3/assets/crosswalk.csv",
+      "files": []
+    },
+    "bytes": 1379,
+    "sha256": "05f1523a4c750a2121b37f352bbeeeddbe86ffbd071ec5daedc54fdbcaf0ee2b",
+    "rows": 24,
+    "urethraMatches": [],
+    "accessed": "2026-10-25"
+  },
+  {
+    "file": "nested/urinary-bladder-female-crosswalk.csv",
+    "url": "https://cdn.humanatlas.io/digital-objects/ref-organ/urinary-bladder-female/v1.2/assets/crosswalk.csv",
+    "sourceCard": {
+      "label": "Female",
+      "alt": "Urinary Bladder, Female",
+      "fileUrl": "https://cdn.humanatlas.io/digital-objects/ref-organ/urinary-bladder-female/v1.2/assets/3d-vh-f-urinary-bladder.glb",
+      "sourceDataUrl": "https://purl.humanatlas.io/ref-organ/urinary-bladder-female/v1.2",
+      "crosswalkUrl": "https://cdn.humanatlas.io/digital-objects/ref-organ/urinary-bladder-female/v1.2/assets/crosswalk.csv",
+      "files": []
+    },
+    "bytes": 516,
+    "sha256": "7a0af24763e19d0a3ab48713087220ef5763d2fc7ddc7e553f241b55fc1caeb9",
+    "rows": 7,
+    "urethraMatches": [],
+    "accessed": "2026-10-25"
+  },
+  {
+    "file": "nested/urinary-bladder-male-crosswalk.csv",
+    "url": "https://cdn.humanatlas.io/digital-objects/ref-organ/urinary-bladder-male/v1.2/assets/crosswalk.csv",
+    "sourceCard": {
+      "label": "Male",
+      "alt": "Urinary Bladder, Male",
+      "fileUrl": "https://cdn.humanatlas.io/digital-objects/ref-organ/urinary-bladder-male/v1.2/assets/3d-vh-m-urinary-bladder.glb",
+      "sourceDataUrl": "https://purl.humanatlas.io/ref-organ/urinary-bladder-male/v1.2",
+      "crosswalkUrl": "https://cdn.humanatlas.io/digital-objects/ref-organ/urinary-bladder-male/v1.2/assets/crosswalk.csv",
+      "files": []
+    },
+    "bytes": 590,
+    "sha256": "241df5e74cb6e707aeabc06591361e19ba1cf831a3a326527c766e6900e4e2c5",
+    "rows": 8,
+    "urethraMatches": [],
+    "accessed": "2026-10-25"
+  }
+]

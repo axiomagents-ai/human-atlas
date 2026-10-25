@@ -1,0 +1,149 @@
+{
+  "date": "2026-10-25",
+  "sources": [
+    {
+      "id": "ur-yale-route-lining",
+      "url": "https://medcell.org/histology/urinary_system_lab.php",
+      "accessed": "2026-10-25",
+      "webSourceRef": "turn250search1",
+      "checkedFacts": [
+        "The ureter links kidney and bladder; the urethra leads away from bladder.",
+        "Selected urethral descriptions include transitional, columnar/pseudostratified and distal squamous linings."
+      ],
+      "reproductionPolicy": "No source image or passage copied. Original selected teaching relationships; no diagnostic or measured physiology inference.",
+      "status": "raw-fetch-unavailable",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "verifiedBy": "Successful primary-source web retrieval in webSourceRef",
+      "factVerification": "Successful primary-source web retrieval cited in webSourceRef; raw status/byte hash is a separate retrieval receipt."
+    },
+    {
+      "id": "ur-columbia-penile",
+      "url": "https://histologylab.ctl.columbia.edu/lab12/urethra/",
+      "accessed": "2026-10-25",
+      "webSourceRef": "turn246view1",
+      "checkedFacts": [
+        "Selected penile tissue includes columnar/pseudostratified lining, local mucous glands and surrounding vascular tissue.",
+        "Historical primary teaching manual calls slide 55 Human or Rabbit; specimen ambiguity is retained."
+      ],
+      "reproductionPolicy": "No source image or passage copied. Original selected teaching relationships; no diagnostic or measured physiology inference.",
+      "supplementaryPrimaryVerification": {
+        "url": "https://www.columbia.edu/itc/hs/medical/sbpm_histology_2009/lab/lab12_urethra.html",
+        "webSourceRef": "turn244search4",
+        "fact": "Historical source labels corpus spongiosum slide 55 Human or Rabbit; modern page does not resolve the specimen."
+      },
+      "status": 200,
+      "finalURL": "https://histologylab.ctl.columbia.edu/lab12/urethra/",
+      "bytes": 7850,
+      "sha256": "89cf67b4217736585fe65b93545951478aea58f025740d679cda97408f3f6467",
+      "rawContentQualification": "Expected source terms detected; HTTP status and hash alone do not establish fact verification.",
+      "factVerification": "Successful primary-source web retrieval cited in webSourceRef; raw status/byte hash is a separate retrieval receipt."
+    },
+    {
+      "id": "ur-carlile-female",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3656531/",
+      "accessed": "2026-10-25",
+      "webSourceRef": "turn249search0",
+      "checkedFacts": [
+        "Primary human female study: 16 women aged 19–82; mixed stratified squamous, pseudostratified columnar and occasional transitional lining.",
+        "Only variable epithelial types are adopted; no cohort proportion or age prediction is imported."
+      ],
+      "reproductionPolicy": "No source image or passage copied. Original selected teaching relationships; no diagnostic or measured physiology inference.",
+      "status": 203,
+      "finalURL": "https://pubmed.ncbi.nlm.nih.gov/3656531/",
+      "bytes": 5590,
+      "sha256": "ffc0109ae1f186b318c1e29afde7cf82e556b08efc220e8e88717ee938529124",
+      "rawContentQualification": "Expected source terms missing; raw response may be incomplete, a footer or challenge. Facts verified separately by primary-source web retrieval.",
+      "factVerification": "Successful primary-source web retrieval cited in webSourceRef; raw status/byte hash is a separate retrieval receipt.",
+      "webRetrievalQualification": "Full primary abstract retrieved through primary-source web search; direct web open returned only an HHS footer and was not treated as abstract verification."
+    },
+    {
+      "id": "ur-iastate-squamous",
+      "url": "https://iastate.pressbooks.pub/humananatomylab/chapter/lab-14-urinary-system-reproductive-system/",
+      "accessed": "2026-10-25",
+      "webSourceRef": "turn253search11",
+      "checkedFacts": [
+        "Primary university laboratory manual supports a selected nonkeratinized stratified squamous urethral example.",
+        "Its simplified regional sequence is not imposed as a universal map; primary human female variation is retained."
+      ],
+      "reproductionPolicy": "No source image or passage copied. Original selected teaching relationships; no diagnostic or measured physiology inference.",
+      "supplementaryPrimaryVerification": {
+        "webSourceRef": "turn256search0",
+        "fact": "Independent primary-domain search confirmed nonkeratinized stratified squamous wording; direct web open returned403."
+      },
+      "status": 200,
+      "finalURL": "https://iastate.pressbooks.pub/humananatomylab/chapter/lab-14-urinary-system-reproductive-system/",
+      "bytes": 128747,
+      "sha256": "7e6e9186587bcf7ee170d0b23f32aeba7e0034995b8e7ca9e4b995426552898d",
+      "rawContentQualification": "Expected source terms detected; HTTP status and hash alone do not establish fact verification.",
+      "factVerification": "Successful primary-source web retrieval cited in webSourceRef; raw status/byte hash is a separate retrieval receipt."
+    },
+    {
+      "id": "ur-leeds-polarity",
+      "url": "https://histology.leeds.ac.uk/home/tissue_types/epithelia/epithelia_function/",
+      "accessed": "2026-10-25",
+      "webSourceRef": "turn250view1",
+      "checkedFacts": [
+        "Epithelia have apical and basal orientation and a supporting basal boundary.",
+        "Epithelial tissue is avascular; in stratified sheets not every cell contacts basement membrane."
+      ],
+      "reproductionPolicy": "No source image or passage copied. Original selected teaching relationships; no diagnostic or measured physiology inference.",
+      "status": 200,
+      "finalURL": "https://histology.leeds.ac.uk/home/tissue_types/epithelia/epithelia_function/",
+      "bytes": 101007,
+      "sha256": "b3546e7d3dda45d0630eb616867b32d4a09934c48e0b3cf04d28215a693c8fd2",
+      "rawContentQualification": "Expected source terms detected; HTTP status and hash alone do not establish fact verification.",
+      "factVerification": "Successful primary-source web retrieval cited in webSourceRef; raw status/byte hash is a separate retrieval receipt."
+    },
+    {
+      "id": "ur-leeds-basal-lamina",
+      "url": "https://histology.leeds.ac.uk/home/tissue_types/connective/con_basal_lam/",
+      "accessed": "2026-10-25",
+      "webSourceRef": "turn250view2",
+      "checkedFacts": [
+        "Basal lamina is extracellular matrix beneath epithelia between the epithelial cells and connective tissue."
+      ],
+      "reproductionPolicy": "No source image or passage copied. Original selected teaching relationships; no diagnostic or measured physiology inference.",
+      "status": 200,
+      "finalURL": "https://histology.leeds.ac.uk/home/tissue_types/connective/con_basal_lam/",
+      "bytes": 101049,
+      "sha256": "2e123914bf7986c3c0c087f15b7c7e188ce507d9ef4109fe334d296dd97d8f2b",
+      "rawContentQualification": "Expected source terms detected; HTTP status and hash alone do not establish fact verification.",
+      "factVerification": "Successful primary-source web retrieval cited in webSourceRef; raw status/byte hash is a separate retrieval receipt."
+    },
+    {
+      "id": "ur-karam-muscle",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15817107/",
+      "accessed": "2026-10-25",
+      "webSourceRef": "turn249search1",
+      "checkedFacts": [
+        "Primary study examined ten HUMAN MALE FETAL specimens and distinguishes smooth from striated muscle.",
+        "Only muscle-type distinction adopted; no adult anatomy or function inferred from fetal material."
+      ],
+      "reproductionPolicy": "No source image or passage copied. Original selected teaching relationships; no diagnostic or measured physiology inference.",
+      "status": 203,
+      "finalURL": "https://pubmed.ncbi.nlm.nih.gov/15817107/",
+      "bytes": 5590,
+      "sha256": "2ba05cba61ec237d110a9a439b924fac128f3641eafcb47da6a3d4327f6a8462",
+      "rawContentQualification": "Expected source terms missing; raw response may be incomplete, a footer or challenge. Facts verified separately by primary-source web retrieval.",
+      "factVerification": "Successful primary-source web retrieval cited in webSourceRef; raw status/byte hash is a separate retrieval receipt.",
+      "webRetrievalQualification": "Full primary abstract retrieved through primary-source web search; direct web open returned only an HHS footer and was not treated as abstract verification."
+    },
+    {
+      "id": "ur-iowa-female",
+      "url": "https://mail.anatomyatlases.org/MicroscopicAnatomy/Section12/Plate12243.shtml",
+      "accessed": "2026-10-25",
+      "webSourceRef": "turn251view0",
+      "checkedFacts": [
+        "Plate12.243 is explicitly human female H&E.",
+        "Urethral lining varies by site; connective lamina propria lies beneath it."
+      ],
+      "reproductionPolicy": "No source image or passage copied. Original selected teaching relationships; no diagnostic or measured physiology inference.",
+      "status": 200,
+      "finalURL": "https://mail.anatomyatlases.org/MicroscopicAnatomy/Section12/Plate12243.shtml",
+      "bytes": 4803,
+      "sha256": "ec0657d817c73b2bdab17a492c8cd469b0cfc06cac310098c777355cff91aaa3",
+      "rawContentQualification": "Expected source terms detected; HTTP status and hash alone do not establish fact verification.",
+      "factVerification": "Successful primary-source web retrieval cited in webSourceRef; raw status/byte hash is a separate retrieval receipt."
+    }
+  ]
+}

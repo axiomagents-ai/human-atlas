@@ -1,0 +1,87 @@
+{
+  "status": "passed",
+  "release": "0.36.0",
+  "sourceSelections": 2,
+  "identifiedSourceSelections": 1,
+  "identifiedSourceConcepts": 1,
+  "unidentifiedSourceObjects": 1,
+  "originalSourceObjectsAudited": 2,
+  "excludedNeighborObjects": 0,
+  "verticesCompared": 3609,
+  "normalsCompared": 3609,
+  "orderedTrianglesCompared": 4964,
+  "sourceIndexBoundaryEdges": 2384,
+  "coordinateBoundaryEdges": 2384,
+  "topology": {
+    "ur-male-1": {
+      "sourceIndex": {
+        "uniquePositionsOrIndices": 991,
+        "usedVertices": 991,
+        "edges": 2646,
+        "faces": 1655,
+        "boundaryEdges": 327,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 2,
+        "eulerCharacteristic": 0
+      },
+      "coordinateAnalysis": {
+        "uniquePositionsOrIndices": 991,
+        "usedVertices": 991,
+        "edges": 2646,
+        "faces": 1655,
+        "boundaryEdges": 327,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 2,
+        "eulerCharacteristic": 0
+      }
+    },
+    "ur-male-2": {
+      "sourceIndex": {
+        "uniquePositionsOrIndices": 2618,
+        "usedVertices": 2618,
+        "edges": 5992,
+        "faces": 3309,
+        "boundaryEdges": 2057,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 2,
+        "eulerCharacteristic": -65
+      },
+      "coordinateAnalysis": {
+        "uniquePositionsOrIndices": 2618,
+        "usedVertices": 2618,
+        "edges": 5992,
+        "faces": 3309,
+        "boundaryEdges": 2057,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 2,
+        "eulerCharacteristic": -65
+      }
+    }
+  },
+  "positionOnlyDuplicatesEitherWinding": 0,
+  "positionOnlySharedTrianglesEitherWinding": 0,
+  "sourceColorDisplayAttributesOmittedNodes": [
+    1,
+    2
+  ],
+  "historicalGeometryComparisons": 2,
+  "historicalGeometryArraysIdentical": false,
+  "ontologyTermsVerified": 1,
+  "prior3DAssetsPreserved": 48,
+  "assets": {
+    "assets/male-urethra.glb": "3a6a0d9b6a13338142ad18fd7f136d6bffb0018c55cf07f674f5b4e3bfd78021"
+  },
+  "medicalApproval": false,
+  "browserTested": false,
+  "limitations": [
+    "Independent source-byte/identity/topology and CPU geometry only; no actual browser3D/device or independent scientific acceptance."
+  ]
+}

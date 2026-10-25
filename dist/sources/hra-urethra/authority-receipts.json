@@ -1,0 +1,35 @@
+[
+  {
+    "file": "publisher-reference-library.html",
+    "url": "https://humanatlas.io/3d-reference-library",
+    "finalURL": "https://humanatlas.io/3d-reference-library",
+    "status": 200,
+    "bytes": 1087,
+    "sha256": "2a6149c173c161d49464a41aa3afd95d2dc4869fdbd30edd603fd59af78a6ef5",
+    "accessed": "2026-10-25"
+  },
+  {
+    "file": "publisher-data.yaml",
+    "url": "https://humanatlas.io/assets/content/3d-reference-library-page/data.yaml",
+    "finalURL": "https://humanatlas.io/assets/content/3d-reference-library-page/data.yaml",
+    "status": 200,
+    "bytes": 327333,
+    "sha256": "eb95d19acce0b469b05ae8be9a5484583bc95e6fcea5ab2fc743dd48944eaed3",
+    "accessed": "2026-10-25"
+  },
+  {
+    "file": "ontology/UBERON-0001335.json",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?obo_id=UBERON%3A0001335",
+    "finalURL": "https://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?obo_id=UBERON%3A0001335",
+    "status": 200,
+    "bytes": 8730,
+    "sha256": "583d6cae5a0d820057e898518771328724b75fd3cded38abce146dfc80b1755b",
+    "accessed": "2026-10-25"
+  },
+  {
+    "file": "ontology/FMA-19667.json",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?obo_id=FMA%3A19667",
+    "error": "HTTP Error 404: Not Found",
+    "accessed": "2026-10-25"
+  }
+]

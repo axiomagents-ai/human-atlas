@@ -1,0 +1,102 @@
+{
+  "date": "2026-10-25",
+  "retainedSnapshotDate": "2026-10-24",
+  "retainedHraCommit": "b036a91aaf7234f462b1249d4a5f4fb0e982f412",
+  "retainedHraPaths": 2292,
+  "retainedPathMatches": [
+    {
+      "path": "v1.1/models/VH_M_Urethra.glb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d8bed0b501d0c12dc4815af9e8aacf120ed2b2d0",
+      "size": 176700,
+      "url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/git/blobs/d8bed0b501d0c12dc4815af9e8aacf120ed2b2d0"
+    },
+    {
+      "path": "v1.2/models/VH_M_Urethra.glb",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "a7ea134891dd3c09950fe4eb6c0e6d656f7aea42",
+      "size": 176688,
+      "url": "https://api.github.com/repos/hubmapconsortium/ccf-releases/git/blobs/a7ea134891dd3c09950fe4eb6c0e6d656f7aea42"
+    }
+  ],
+  "retainedCatalogEntries": 88,
+  "retainedCatalogMatches": [],
+  "freshPortalData": "publisher-data.yaml",
+  "freshPortalStandaloneUrethraEntry": false,
+  "freshNestedCrosswalks": [
+    {
+      "file": "nested/pelvis-female-crosswalk.csv",
+      "url": "https://cdn.humanatlas.io/digital-objects/ref-organ/pelvis-female/v1.3/assets/crosswalk.csv",
+      "sourceCard": {
+        "label": "Female",
+        "alt": "Pelvis, Female",
+        "fileUrl": "https://cdn.humanatlas.io/digital-objects/ref-organ/pelvis-female/v1.3/assets/3d-vh-f-pelvis.glb",
+        "sourceDataUrl": "https://purl.humanatlas.io/ref-organ/pelvis-female/v1.3",
+        "crosswalkUrl": "https://cdn.humanatlas.io/digital-objects/ref-organ/pelvis-female/v1.3/assets/crosswalk.csv",
+        "files": []
+      },
+      "bytes": 1379,
+      "sha256": "0bfeff126f5707b6ca58160af4cf192143453380be8e528f86d20898df30c48b",
+      "rows": 24,
+      "urethraMatches": [],
+      "accessed": "2026-10-25"
+    },
+    {
+      "file": "nested/pelvis-male-crosswalk.csv",
+      "url": "https://cdn.humanatlas.io/digital-objects/ref-organ/pelvis-male/v1.3/assets/crosswalk.csv",
+      "sourceCard": {
+        "label": "Male",
+        "alt": "Pelvis, Male",
+        "fileUrl": "https://cdn.humanatlas.io/digital-objects/ref-organ/pelvis-male/v1.3/assets/3d-vh-m-pelvis.glb",
+        "sourceDataUrl": "https://purl.humanatlas.io/ref-organ/pelvis-male/v1.3",
+        "crosswalkUrl": "https://cdn.humanatlas.io/digital-objects/ref-organ/pelvis-male/v1.3/assets/crosswalk.csv",
+        "files": []
+      },
+      "bytes": 1379,
+      "sha256": "05f1523a4c750a2121b37f352bbeeeddbe86ffbd071ec5daedc54fdbcaf0ee2b",
+      "rows": 24,
+      "urethraMatches": [],
+      "accessed": "2026-10-25"
+    },
+    {
+      "file": "nested/urinary-bladder-female-crosswalk.csv",
+      "url": "https://cdn.humanatlas.io/digital-objects/ref-organ/urinary-bladder-female/v1.2/assets/crosswalk.csv",
+      "sourceCard": {
+        "label": "Female",
+        "alt": "Urinary Bladder, Female",
+        "fileUrl": "https://cdn.humanatlas.io/digital-objects/ref-organ/urinary-bladder-female/v1.2/assets/3d-vh-f-urinary-bladder.glb",
+        "sourceDataUrl": "https://purl.humanatlas.io/ref-organ/urinary-bladder-female/v1.2",
+        "crosswalkUrl": "https://cdn.humanatlas.io/digital-objects/ref-organ/urinary-bladder-female/v1.2/assets/crosswalk.csv",
+        "files": []
+      },
+      "bytes": 516,
+      "sha256": "7a0af24763e19d0a3ab48713087220ef5763d2fc7ddc7e553f241b55fc1caeb9",
+      "rows": 7,
+      "urethraMatches": [],
+      "accessed": "2026-10-25"
+    },
+    {
+      "file": "nested/urinary-bladder-male-crosswalk.csv",
+      "url": "https://cdn.humanatlas.io/digital-objects/ref-organ/urinary-bladder-male/v1.2/assets/crosswalk.csv",
+      "sourceCard": {
+        "label": "Male",
+        "alt": "Urinary Bladder, Male",
+        "fileUrl": "https://cdn.humanatlas.io/digital-objects/ref-organ/urinary-bladder-male/v1.2/assets/3d-vh-m-urinary-bladder.glb",
+        "sourceDataUrl": "https://purl.humanatlas.io/ref-organ/urinary-bladder-male/v1.2",
+        "crosswalkUrl": "https://cdn.humanatlas.io/digital-objects/ref-organ/urinary-bladder-male/v1.2/assets/crosswalk.csv",
+        "files": []
+      },
+      "bytes": 590,
+      "sha256": "241df5e74cb6e707aeabc06591361e19ba1cf831a3a326527c766e6900e4e2c5",
+      "rows": 8,
+      "urethraMatches": [],
+      "accessed": "2026-10-25"
+    }
+  ],
+  "boundedCoverage": "Chosen historicalHRA file supplies two male-reference objects, one resolved prostatic part and one unidentified source-name-only object. No female object is supplied by this file. Retained paths/catalogue and fresh currentpelvis/bladder crosswalks contain no female urethra-identified entry; this is not universal proof of female geometry absence or a search of all unidentified currentmodels.",
+  "bp3dAlternative": "alternative-audit.json",
+  "priorProstateEvidence": "prostate-prior-provenance.json; neither current nor historical prostate rawGLB contains urethra geometry; historical phantomcrosswalk row was removed in current. That gap does not erase the separate archived urethra GLB.",
+  "choice": "Historical HRA release-container v1.2 standalone urethraGLB; not a currentdedicated cataloguemodel or a completeurethra map."
+}

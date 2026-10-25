@@ -1,0 +1,236 @@
+[
+  {
+    "id": "ur-male-1",
+    "reference": "male",
+    "group": "unidentified",
+    "side": "unspecified",
+    "sourceSide": "unspecified",
+    "role": "unidentified-source-object",
+    "sourceId": "hra-urethra",
+    "sourceFile": "VH_M_Urethra.glb",
+    "sourceSHA256": "5cd26495cb6c674e04393ea3ed467c0ab29af870a591623f822b7e0adde4d62d",
+    "sourceNode": 1,
+    "sourceParent": 0,
+    "sourceMesh": 0,
+    "sourcePrimitive": 0,
+    "sourceName": "VH_M_other_urethra",
+    "sourceLabel": "-",
+    "sourceConcept": "-",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "-",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "-",
+      "ontologyid": "-",
+      "representation_of": "-",
+      "glb_file_of_single_organs": "VH_M_Urethra&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 1,
+      "NORMAL": 2,
+      "COLOR_0": 3
+    },
+    "sourceIndices": 0,
+    "sourceIndexComponentType": 5123,
+    "sourceTransforms": {},
+    "sourceFrame": "#VHMaleOrgans; raw glTF coordinates/metre-scale values retained; no source node or ancestor transforms. No app placement or registration applied.",
+    "vertices": 991,
+    "triangles": 1655,
+    "positionSHA256": "4f025486794c61a6a2626b14ce662cd30a9767ff53d94364a03329c3544d760f",
+    "normalSHA256": "7801128517b63b9724f0c3d0ef40607396d799d6bee28da3bb4adff84d924d2e",
+    "indexSHA256": "77ee396c8bfba36c60c287241cdc707255ed4475d74cd8f097aaa462209c39ac",
+    "sourceIndexSHA256": "ad7ac0cd0109b3d977cacd2c650df9e8fe718df949d215a28f2e5a5eb979ae29",
+    "sourceColorSHA256": "f66ba08bd3f286917c152d63898509203715f7bb5efa3c747f25f206b534ab37",
+    "sourceColorCount": 991,
+    "runtimeColorPolicy": "Original COLOR_0 remains in raw GLB; omitted from runtime derivative and replaced with teaching colours.",
+    "bounds": [
+      [
+        -0.0021130763925611973,
+        -0.10906597971916199,
+        -0.01481674425303936
+      ],
+      [
+        0.012047120369970798,
+        -0.002980334684252739,
+        0.11169687658548355
+      ]
+    ],
+    "sourceIndexTopology": {
+      "uniquePositionsOrIndices": 991,
+      "usedVertices": 991,
+      "edges": 2646,
+      "faces": 1655,
+      "boundaryEdges": 327,
+      "nonManifoldEdges": 0,
+      "maximumEdgeIncidence": 2,
+      "inconsistentWindingEdges": 0,
+      "connectedComponents": 2,
+      "eulerCharacteristic": 0
+    },
+    "coordinateWeldedTopology": {
+      "uniquePositionsOrIndices": 991,
+      "usedVertices": 991,
+      "edges": 2646,
+      "faces": 1655,
+      "boundaryEdges": 327,
+      "nonManifoldEdges": 0,
+      "maximumEdgeIncidence": 2,
+      "inconsistentWindingEdges": 0,
+      "connectedComponents": 2,
+      "eulerCharacteristic": 0
+    },
+    "sourceIndexBoundaryEdges": 327,
+    "sourceIndexNonManifoldEdges": 0,
+    "coordinateWeldedBoundaryEdges": 327,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 991,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicatePositionOnlyTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0,
+    "duplicateUnorientedPositionNormalTriangles": 0,
+    "normalLengthRange": [
+      0.9999999403953552,
+      1.0
+    ],
+    "identityUncertain": true,
+    "ontologyLabel": null,
+    "provenanceConflict": false,
+    "selected": true,
+    "name": "Unidentified object \u00b7 VH_M_other_urethra",
+    "summary": "A historical source surface, separate from the original regional epithelial examples.",
+    "labelNote": "Historical standalone HRA release v1.2 file; original coordinates, source names, normals and triangles retained. This is not a current dedicated catalogue model or a complete labelled urethral tract. Source label, ontologyid and representation_of are all \"-\". The source name alone does not resolve its identity or regional extent. Hidden by default; separately inspectable. The supplied object has open boundaries and two disconnected components. No surface repair, lumen patency, microscopic lining or measured function is inferred.",
+    "synonyms": [
+      "VH_M_other_urethra",
+      "-",
+      "-",
+      "urethra"
+    ],
+    "sources": [
+      "hra-urethra"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.36.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction"
+  },
+  {
+    "id": "ur-male-2",
+    "reference": "male",
+    "group": "region",
+    "side": "unspecified",
+    "sourceSide": "unspecified",
+    "role": "UBERON:0001335",
+    "sourceId": "hra-urethra",
+    "sourceFile": "VH_M_Urethra.glb",
+    "sourceSHA256": "5cd26495cb6c674e04393ea3ed467c0ab29af870a591623f822b7e0adde4d62d",
+    "sourceNode": 2,
+    "sourceParent": 0,
+    "sourceMesh": 1,
+    "sourcePrimitive": 0,
+    "sourceName": "VH_M_prostatic_urethra",
+    "sourceLabel": "prostatic urethra",
+    "sourceConcept": "UBERON:0001335",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHMProstate",
+      "source_spatial_entity": "#VHMaleOrgans",
+      "label": "prostatic urethra",
+      "ontologyid": "UBERON:0001335",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001335",
+      "glb_file_of_single_organs": "VH_M_Urethra&lf;"
+    },
+    "sourceAttributes": {
+      "POSITION": 5,
+      "NORMAL": 6,
+      "COLOR_0": 7
+    },
+    "sourceIndices": 4,
+    "sourceIndexComponentType": 5123,
+    "sourceTransforms": {},
+    "sourceFrame": "#VHMaleOrgans; raw glTF coordinates/metre-scale values retained; no source node or ancestor transforms. No app placement or registration applied.",
+    "vertices": 2618,
+    "triangles": 3309,
+    "positionSHA256": "6eb810ca5abe5ca1b35f388ea3f290e85c8c7e919da3e397e95ca78f704f6bce",
+    "normalSHA256": "e5f76ed6937d79438ea46c45a1cf42b0b467d4c70256d24f7094c8fb8ce11016",
+    "indexSHA256": "d8415a88a9a5e3a204a5527291f8e38cb275e7c0264b9cba072c4203df3d5846",
+    "sourceIndexSHA256": "12698699468294f2e4477c71331e2fdb03a188e25f2a564c49568fd48b77574f",
+    "sourceColorSHA256": "1599703279619a99bfcc7b089fd9f67b71c8f3d2f3b3fb5dcb2bf552106e56fd",
+    "sourceColorCount": 2618,
+    "runtimeColorPolicy": "Original COLOR_0 remains in raw GLB; omitted from runtime derivative and replaced with teaching colours.",
+    "bounds": [
+      [
+        -0.0057225595228374004,
+        -0.003594014560803771,
+        -0.015272576361894608
+      ],
+      [
+        0.005546031519770622,
+        0.017676353454589844,
+        -0.00026052474277094007
+      ]
+    ],
+    "sourceIndexTopology": {
+      "uniquePositionsOrIndices": 2618,
+      "usedVertices": 2618,
+      "edges": 5992,
+      "faces": 3309,
+      "boundaryEdges": 2057,
+      "nonManifoldEdges": 0,
+      "maximumEdgeIncidence": 2,
+      "inconsistentWindingEdges": 0,
+      "connectedComponents": 2,
+      "eulerCharacteristic": -65
+    },
+    "coordinateWeldedTopology": {
+      "uniquePositionsOrIndices": 2618,
+      "usedVertices": 2618,
+      "edges": 5992,
+      "faces": 3309,
+      "boundaryEdges": 2057,
+      "nonManifoldEdges": 0,
+      "maximumEdgeIncidence": 2,
+      "inconsistentWindingEdges": 0,
+      "connectedComponents": 2,
+      "eulerCharacteristic": -65
+    },
+    "sourceIndexBoundaryEdges": 2057,
+    "sourceIndexNonManifoldEdges": 0,
+    "coordinateWeldedBoundaryEdges": 2057,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 2618,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicatePositionOnlyTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0,
+    "duplicateUnorientedPositionNormalTriangles": 0,
+    "normalLengthRange": [
+      0.9999999403953552,
+      1.0
+    ],
+    "identityUncertain": false,
+    "ontologyLabel": "prostatic urethra",
+    "provenanceConflict": false,
+    "selected": true,
+    "name": "prostatic urethra",
+    "summary": "A historical source surface, separate from the original regional epithelial examples.",
+    "labelNote": "Historical standalone HRA release v1.2 file; original coordinates, source names, normals and triangles retained. This is not a current dedicated catalogue model or a complete labelled urethral tract. The supplied object has open boundaries and two disconnected components. No surface repair, lumen patency, microscopic lining or measured function is inferred.",
+    "synonyms": [
+      "VH_M_prostatic_urethra",
+      "prostatic urethra",
+      "UBERON:0001335",
+      "urethra"
+    ],
+    "sources": [
+      "hra-urethra"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.36.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction"
+  }
+]
