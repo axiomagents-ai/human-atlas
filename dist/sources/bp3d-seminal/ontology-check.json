@@ -1,0 +1,50 @@
+[
+  {
+    "curie": "FMA:19386",
+    "canonicalLookupIRI": "http://purl.org/sig/ont/fma/fma19386",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma19386",
+    "finalURL": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma19386",
+    "bytes": 5088,
+    "sha256": "0b62ce6e0f02641a0067b184df3166527bc2f534fa61392b326da7b01840df96",
+    "accessed": "2026-10-25",
+    "terms": [
+      {
+        "label": "Seminal vesicle",
+        "iri": "http://purl.org/sig/ont/fma/fma19386",
+        "isObsolete": false
+      }
+    ]
+  },
+  {
+    "curie": "FMA:19388",
+    "canonicalLookupIRI": "http://purl.org/sig/ont/fma/fma19388",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma19388",
+    "finalURL": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma19388",
+    "bytes": 5150,
+    "sha256": "7b0224af9798c5af5c4214a1069fc624ea58bc2785ab9581fe44276970e74943",
+    "accessed": "2026-10-25",
+    "terms": [
+      {
+        "label": "Left seminal vesicle",
+        "iri": "http://purl.org/sig/ont/fma/fma19388",
+        "isObsolete": false
+      }
+    ]
+  },
+  {
+    "curie": "FMA:19387",
+    "canonicalLookupIRI": "http://purl.org/sig/ont/fma/fma19387",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma19387",
+    "finalURL": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma19387",
+    "bytes": 5150,
+    "sha256": "265c63ec6994c05ec1d8cf9e771f8133d6fe682dc7cb440609c843b9a88defd9",
+    "accessed": "2026-10-25",
+    "terms": [
+      {
+        "label": "Right seminal vesicle",
+        "iri": "http://purl.org/sig/ont/fma/fma19387",
+        "isObsolete": false
+      }
+    ]
+  }
+]

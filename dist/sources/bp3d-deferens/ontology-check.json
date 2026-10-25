@@ -1,0 +1,50 @@
+[
+  {
+    "curie": "FMA:19234",
+    "canonicalLookupIRI": "http://purl.org/sig/ont/fma/fma19234",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma19234",
+    "finalURL": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma19234",
+    "bytes": 5029,
+    "sha256": "0bd3ae99b3b04509a9570eba8cd6ab3a1ae346de84062922243cf4201c45e0e6",
+    "accessed": "2026-10-25",
+    "terms": [
+      {
+        "label": "Deferent duct",
+        "iri": "http://purl.org/sig/ont/fma/fma19234",
+        "isObsolete": false
+      }
+    ]
+  },
+  {
+    "curie": "FMA:19236",
+    "canonicalLookupIRI": "http://purl.org/sig/ont/fma/fma19236",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma19236",
+    "finalURL": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma19236",
+    "bytes": 4473,
+    "sha256": "ff95d96eb8464bbf305d6e196a911359f9b95b983eb57f06ac2a61e94b75936c",
+    "accessed": "2026-10-25",
+    "terms": [
+      {
+        "label": "Left deferent duct",
+        "iri": "http://purl.org/sig/ont/fma/fma19236",
+        "isObsolete": false
+      }
+    ]
+  },
+  {
+    "curie": "FMA:19235",
+    "canonicalLookupIRI": "http://purl.org/sig/ont/fma/fma19235",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma19235",
+    "finalURL": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma19235",
+    "bytes": 4477,
+    "sha256": "a71505bffb9959a284ed6141d1cd2c58a7356b74aee68611746e5702b5466a62",
+    "accessed": "2026-10-25",
+    "terms": [
+      {
+        "label": "Right deferent duct",
+        "iri": "http://purl.org/sig/ont/fma/fma19235",
+        "isObsolete": false
+      }
+    ]
+  }
+]

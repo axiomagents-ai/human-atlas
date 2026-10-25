@@ -1,0 +1,152 @@
+{
+  "version": "0.34.0",
+  "releaseDate": "2026-10-25",
+  "accessed": "2026-10-25",
+  "reviewStatus": "draft",
+  "expertReviewer": null,
+  "expertReviewedAt": null,
+  "medicalApproval": false,
+  "browserTested": false,
+  "license": "CC BY 4.0",
+  "inputs": [
+    {
+      "file": "FJ3135.obj",
+      "element": "FJ3135",
+      "concept": "FMA19236",
+      "side": "left",
+      "id": "dd-male-l-0",
+      "name": "Left deferent duct",
+      "sourceId": "bp3d-deferens",
+      "archiveMember": "isa_BP3D_4.0_obj_99/FJ3135.obj",
+      "archiveURL": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_BP3D_4.0_obj_99.zip",
+      "bytes": 83086,
+      "sha256": "75091a49ea2b9d0074eab9564d9d484094c82006a2e10bcb7d4f5f1c4e2b5648",
+      "metadata": "isa_element_parts.txt",
+      "metadataSHA256": "a3de74423f943b0d724ae8f59b3a817f87c423a544f8db98113b1980817cbeaf",
+      "sourceVersion": "BodyParts3D4.0 IS-A99 supplied reduced OBJ",
+      "retainedRepositoryPath": "docs/source-archive/bp3d-deferens/FJ3135.obj"
+    },
+    {
+      "file": "FJ3140.obj",
+      "element": "FJ3140",
+      "concept": "FMA19235",
+      "side": "right",
+      "id": "dd-male-r-0",
+      "name": "Right deferent duct",
+      "sourceId": "bp3d-deferens",
+      "archiveMember": "isa_BP3D_4.0_obj_99/FJ3140.obj",
+      "archiveURL": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_BP3D_4.0_obj_99.zip",
+      "bytes": 74666,
+      "sha256": "f5fa6eca33541ceffdd87a910e4fb2e804f3bcd4418ee06555dcbb0b60aa581d",
+      "metadata": "isa_element_parts.txt",
+      "metadataSHA256": "a3de74423f943b0d724ae8f59b3a817f87c423a544f8db98113b1980817cbeaf",
+      "sourceVersion": "BodyParts3D4.0 IS-A99 supplied reduced OBJ",
+      "retainedRepositoryPath": "docs/source-archive/bp3d-deferens/FJ3140.obj"
+    }
+  ],
+  "archive": {
+    "date": "2026-10-25",
+    "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_BP3D_4.0_obj_99.zip",
+    "archiveBytes": 142903898,
+    "fullArchiveSHA256": "40665852c49f218326590e204db91064a1ecfc3c6f8cbd7bbbcaac62c7cd409e",
+    "expectedArchiveSHA256": "40665852c49f218326590e204db91064a1ecfc3c6f8cbd7bbbcaac62c7cd409e",
+    "fullArchiveSHA256Verified": true,
+    "verification": "Retained full official archive independently rehashed and all member CRCs rechecked on 25 October 2026.",
+    "members": 2234,
+    "objMembers": 2234,
+    "selected": [
+      {
+        "file": "FJ3135.obj",
+        "archiveMember": "isa_BP3D_4.0_obj_99/FJ3135.obj",
+        "crc32": "2916fe30",
+        "compressedBytes": 27234,
+        "bytes": 83086,
+        "sha256": "75091a49ea2b9d0074eab9564d9d484094c82006a2e10bcb7d4f5f1c4e2b5648",
+        "sourceHeader": {
+          "Compatibility version": "4.0",
+          "File ID": "FJ3135",
+          "Representation ID": "BP8796",
+          "Build-up logic": "FMA 3.0 is_a",
+          "Concept ID": "FMA19236",
+          "English name": "Left deferent duct",
+          "Bounds(mm)": "(2.551700,-154.805000,694.599000)-(102.625000,-52.562500,857.811000)",
+          "Volume(cm3)": "4.874000"
+        }
+      },
+      {
+        "file": "FJ3140.obj",
+        "archiveMember": "isa_BP3D_4.0_obj_99/FJ3140.obj",
+        "crc32": "708ed94e",
+        "compressedBytes": 23945,
+        "bytes": 74666,
+        "sha256": "f5fa6eca33541ceffdd87a910e4fb2e804f3bcd4418ee06555dcbb0b60aa581d",
+        "sourceHeader": {
+          "Compatibility version": "4.0",
+          "File ID": "FJ3140",
+          "Representation ID": "BP9116",
+          "Build-up logic": "FMA 3.0 is_a",
+          "Concept ID": "FMA19235",
+          "English name": "Right deferent duct",
+          "Bounds(mm)": "(-84.084300,-154.479000,694.590000)-(-3.898100,-52.963600,860.940000)",
+          "Volume(cm3)": "3.845200"
+        }
+      }
+    ],
+    "retention": "Full ZIP excluded from delivery/repository; exact selected raw OBJs and source receipts retained."
+  },
+  "assets": [
+    {
+      "file": "assets/male-deferens.glb",
+      "bytes": 66376,
+      "sha256": "e94098feab4f3e2c37e8f7647633730d0bdb0a8ab28fb5cace2e33c4d6eb1158",
+      "objects": 2,
+      "triangles": 2054,
+      "source": "bp3d-deferens",
+      "bounds": [
+        [
+          -0.08408430218696594,
+          0.6945899724960327,
+          0.05256250128149986
+        ],
+        [
+          0.10262499749660492,
+          0.8609399795532227,
+          0.1548050045967102
+        ]
+      ]
+    }
+  ],
+  "counts": {
+    "male": {
+      "objects": 2,
+      "vertices": 1650,
+      "normals": 1650,
+      "triangles": 2054
+    }
+  },
+  "referenceCoverage": {
+    "male": 2,
+    "otherReference": 0
+  },
+  "preservation": {
+    "baseline": "sources/bp3d-deferens/baseline-0.33-assets.json",
+    "sha256": "9a3661e3098bce442aacbf594d1a0893b2877915da3330ec7ad82d9984124a33",
+    "priorAssets": 45
+  },
+  "transformations": [
+    "Source OBJ vertex/normal order retained. Positions (x,z,-y)*0.001 then Float32; normals (nx,nz,-ny) then Float32 without recomputation. Ordered UInt32 triangles preserved.",
+    "No runtime welding, smoothing, repair, further reduction, mirroring, clipping, source joining or app registration. Coordinate welding is analysis only. Teaching colours and display recentering do not alter stored coordinates."
+  ],
+  "limitations": [
+    "Bounded retained HRA evidence covers2292 repository paths and88 official catalogue entries from24October2026 without a matching model. It is a retained availability result, not a fresh remote search or universal absence claim.",
+    "Two side-specific BodyParts3D4.0 IS-A99 supplied reduced surfaces; their generic concept aggregates the same elements and is not duplicated. Constructed adult male reference, not raw scan or population comparison. Original identities, complete OBJ headers and three nonobsolete FMA terms retained.",
+    "Original indexed normal seams are retained. Exact-coordinate analysis is computational only; no runtime welding. Both coarse one-handle surfaces do not identify an internal lumen or establish a patent connected route.",
+    "No source-segmented wall, epithelial cells, vessels, functional lumen or verified joins to adjacent organs. Header bounds and volume strings are source metadata, not app measurements. No microscopic registration, measured secretion, transport/contractility, fertility or clinical interpretation.",
+    "Twelve separate original concepts distinguish mucosal folds, a section-plane-dependent lumen, pseudostratified lining, principal/basal cells, nonmotile stereocilia, basal lamina, lamina propria, selected inner longitudinal/middle circular/outer longitudinal muscle and adventitia. The selected shaft wall plan is not universal along the duct.",
+    "Exact selected original OBJ files and large identity tables are versioned outside the runtime web payload. Full official archive SHA and all2234 member CRCs reverified25October. Current publisher CC BY4.0 and original legacy CC BY-SA2.1 Japan notices remain explicit.",
+    "All45 earlier runtime GLBs remain byte-identical. Original university-referenced text/SVG with no copied external artwork or passages. Independent anatomy/histology/illustration, actual WebGL/device, accessibility and learner acceptance remain open."
+  ],
+  "browserInspectionRecord": "data/deferens-browser-check.json",
+  "browserTextSchematicSmokeTested": true,
+  "webglTested": false
+}

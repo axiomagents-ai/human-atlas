@@ -1,0 +1,44 @@
+[
+  {
+    "file": "FJ3137.obj",
+    "objectNames": [],
+    "groupNames": [
+      "grp1"
+    ],
+    "otherStatements": {
+      "usemtl": 1
+    },
+    "sourceHeader": {
+      "Compatibility version": "4.0",
+      "File ID": "FJ3137",
+      "Representation ID": "BP9064",
+      "Build-up logic": "FMA 3.0 is_a",
+      "Concept ID": "FMA19388",
+      "English name": "Left seminal vesicle",
+      "Bounds(mm)": "(2.358500,-74.958300,788.843000)-(34.014000,-55.222800,818.317000)",
+      "Volume(cm3)": "1.882500"
+    },
+    "sourceTransform": "No node transform; documented unit/axis conversion only."
+  },
+  {
+    "file": "FJ3143.obj",
+    "objectNames": [],
+    "groupNames": [
+      "grp1"
+    ],
+    "otherStatements": {
+      "usemtl": 1
+    },
+    "sourceHeader": {
+      "Compatibility version": "4.0",
+      "File ID": "FJ3143",
+      "Representation ID": "BP8530",
+      "Build-up logic": "FMA 3.0 is_a",
+      "Concept ID": "FMA19387",
+      "English name": "Right seminal vesicle",
+      "Bounds(mm)": "(-35.323800,-75.052100,788.881000)-(-3.631500,-54.870600,818.284000)",
+      "Volume(cm3)": "1.942500"
+    },
+    "sourceTransform": "No node transform; documented unit/axis conversion only."
+  }
+]

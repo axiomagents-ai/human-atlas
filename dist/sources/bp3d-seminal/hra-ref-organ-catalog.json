@@ -1,0 +1,549 @@
+{
+  "@context": {
+    "@vocab": "http://www.w3.org/ns/dcat#",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/",
+    "title": {
+      "@id": "dct:title",
+      "@language": "en"
+    },
+    "latest": {
+      "@type": "@id",
+      "@reverse": "dcat:hasCurrentVersion"
+    },
+    "parent": {
+      "@type": "@id",
+      "@reverse": "dcat:dataset"
+    }
+  },
+  "@graph": [
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/adipose-female",
+      "@type": "Catalog",
+      "title": "adipose-female",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/adipose-male",
+      "@type": "Catalog",
+      "title": "adipose-male",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/asct-b-3d-models-crosswalk",
+      "@type": "Catalog",
+      "title": "asct-b-3d-models-crosswalk",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/blood-vasculature-female",
+      "@type": "Catalog",
+      "title": "blood-vasculature-female",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/blood-vasculature-male",
+      "@type": "Catalog",
+      "title": "blood-vasculature-male",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/brain-female",
+      "@type": "Catalog",
+      "title": "brain-female",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/brain-male",
+      "@type": "Catalog",
+      "title": "brain-male",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/epiploic-appendage-of-transverse-colon-female",
+      "@type": "Catalog",
+      "title": "epiploic-appendage-of-transverse-colon-female",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/epiploic-appendage-of-transverse-colon-male",
+      "@type": "Catalog",
+      "title": "epiploic-appendage-of-transverse-colon-male",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/eye-female-left",
+      "@type": "Catalog",
+      "title": "eye-female-left",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/eye-female-right",
+      "@type": "Catalog",
+      "title": "eye-female-right",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/eye-male-left",
+      "@type": "Catalog",
+      "title": "eye-male-left",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/eye-male-right",
+      "@type": "Catalog",
+      "title": "eye-male-right",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/fallopian-tube-female-left",
+      "@type": "Catalog",
+      "title": "fallopian-tube-female-left",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/fallopian-tube-female-right",
+      "@type": "Catalog",
+      "title": "fallopian-tube-female-right",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/heart-female",
+      "@type": "Catalog",
+      "title": "heart-female",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/heart-male",
+      "@type": "Catalog",
+      "title": "heart-male",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/intervertebral-disk-female",
+      "@type": "Catalog",
+      "title": "intervertebral-disk-female",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/intervertebral-disk-male",
+      "@type": "Catalog",
+      "title": "intervertebral-disk-male",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/kidney-female-left",
+      "@type": "Catalog",
+      "title": "kidney-female-left",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/kidney-female-right",
+      "@type": "Catalog",
+      "title": "kidney-female-right",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/kidney-male-left",
+      "@type": "Catalog",
+      "title": "kidney-male-left",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/kidney-male-right",
+      "@type": "Catalog",
+      "title": "kidney-male-right",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/knee-female-left",
+      "@type": "Catalog",
+      "title": "knee-female-left",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/knee-female-right",
+      "@type": "Catalog",
+      "title": "knee-female-right",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/knee-male-left",
+      "@type": "Catalog",
+      "title": "knee-male-left",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/knee-male-right",
+      "@type": "Catalog",
+      "title": "knee-male-right",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/large-intestine-female",
+      "@type": "Catalog",
+      "title": "large-intestine-female",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/large-intestine-male",
+      "@type": "Catalog",
+      "title": "large-intestine-male",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/larynx-female",
+      "@type": "Catalog",
+      "title": "larynx-female",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/larynx-male",
+      "@type": "Catalog",
+      "title": "larynx-male",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/liver-female",
+      "@type": "Catalog",
+      "title": "liver-female",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/liver-male",
+      "@type": "Catalog",
+      "title": "liver-male",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/lung-female",
+      "@type": "Catalog",
+      "title": "lung-female",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/lung-male",
+      "@type": "Catalog",
+      "title": "lung-male",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/lymph-node-female",
+      "@type": "Catalog",
+      "title": "lymph-node-female",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/lymph-node-female-left",
+      "@type": "Catalog",
+      "title": "lymph-node-female-left",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/lymph-node-female-right",
+      "@type": "Catalog",
+      "title": "lymph-node-female-right",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/lymph-node-male",
+      "@type": "Catalog",
+      "title": "lymph-node-male",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/lymph-node-male-left",
+      "@type": "Catalog",
+      "title": "lymph-node-male-left",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/lymph-node-male-right",
+      "@type": "Catalog",
+      "title": "lymph-node-male-right",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/main-bronchus-female",
+      "@type": "Catalog",
+      "title": "main-bronchus-female",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/main-bronchus-male",
+      "@type": "Catalog",
+      "title": "main-bronchus-male",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/mammary-gland-female-left",
+      "@type": "Catalog",
+      "title": "mammary-gland-female-left",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/mammary-gland-female-right",
+      "@type": "Catalog",
+      "title": "mammary-gland-female-right",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/manubrium-female",
+      "@type": "Catalog",
+      "title": "manubrium-female",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/mouth-female",
+      "@type": "Catalog",
+      "title": "mouth-female",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/mouth-male",
+      "@type": "Catalog",
+      "title": "mouth-male",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/omentum-female",
+      "@type": "Catalog",
+      "title": "omentum-female",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/omentum-male",
+      "@type": "Catalog",
+      "title": "omentum-male",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/ovary-female-left",
+      "@type": "Catalog",
+      "title": "ovary-female-left",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/ovary-female-right",
+      "@type": "Catalog",
+      "title": "ovary-female-right",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/palatine-tonsil-female-left",
+      "@type": "Catalog",
+      "title": "palatine-tonsil-female-left",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/palatine-tonsil-female-right",
+      "@type": "Catalog",
+      "title": "palatine-tonsil-female-right",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/palatine-tonsil-male-left",
+      "@type": "Catalog",
+      "title": "palatine-tonsil-male-left",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/palatine-tonsil-male-right",
+      "@type": "Catalog",
+      "title": "palatine-tonsil-male-right",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/pancreas-female",
+      "@type": "Catalog",
+      "title": "pancreas-female",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/pancreas-male",
+      "@type": "Catalog",
+      "title": "pancreas-male",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/pelvis-female",
+      "@type": "Catalog",
+      "title": "pelvis-female",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/pelvis-male",
+      "@type": "Catalog",
+      "title": "pelvis-male",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/placenta-full-term-female",
+      "@type": "Catalog",
+      "title": "placenta-full-term-female",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/prostate-male",
+      "@type": "Catalog",
+      "title": "prostate-male",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/renal-pelvis-female-left",
+      "@type": "Catalog",
+      "title": "renal-pelvis-female-left",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/renal-pelvis-female-right",
+      "@type": "Catalog",
+      "title": "renal-pelvis-female-right",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/renal-pelvis-male-left",
+      "@type": "Catalog",
+      "title": "renal-pelvis-male-left",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/renal-pelvis-male-right",
+      "@type": "Catalog",
+      "title": "renal-pelvis-male-right",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/skin-female",
+      "@type": "Catalog",
+      "title": "skin-female",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/skin-male",
+      "@type": "Catalog",
+      "title": "skin-male",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/small-intestine-female",
+      "@type": "Catalog",
+      "title": "small-intestine-female",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/small-intestine-male",
+      "@type": "Catalog",
+      "title": "small-intestine-male",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/spinal-cord-female",
+      "@type": "Catalog",
+      "title": "spinal-cord-female",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/spinal-cord-male",
+      "@type": "Catalog",
+      "title": "spinal-cord-male",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/spleen-female",
+      "@type": "Catalog",
+      "title": "spleen-female",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/spleen-male",
+      "@type": "Catalog",
+      "title": "spleen-male",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/sternum-female",
+      "@type": "Catalog",
+      "title": "sternum-female",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/thymus-female",
+      "@type": "Catalog",
+      "title": "thymus-female",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/thymus-male",
+      "@type": "Catalog",
+      "title": "thymus-male",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/trachea-female",
+      "@type": "Catalog",
+      "title": "trachea-female",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/trachea-male",
+      "@type": "Catalog",
+      "title": "trachea-male",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/united-female",
+      "@type": "Catalog",
+      "title": "united-female",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/united-male",
+      "@type": "Catalog",
+      "title": "united-male",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/ureter-female-left",
+      "@type": "Catalog",
+      "title": "ureter-female-left",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/ureter-female-right",
+      "@type": "Catalog",
+      "title": "ureter-female-right",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/ureter-male-left",
+      "@type": "Catalog",
+      "title": "ureter-male-left",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/ureter-male-right",
+      "@type": "Catalog",
+      "title": "ureter-male-right",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/urinary-bladder-female",
+      "@type": "Catalog",
+      "title": "urinary-bladder-female",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/urinary-bladder-male",
+      "@type": "Catalog",
+      "title": "urinary-bladder-male",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    },
+    {
+      "@id": "https://humanatlas.bihealth.org/mirror/ref-organ/uterus-female",
+      "@type": "Catalog",
+      "title": "uterus-female",
+      "parent": "https://humanatlas.bihealth.org/mirror/ref-organ"
+    }
+  ]
+}

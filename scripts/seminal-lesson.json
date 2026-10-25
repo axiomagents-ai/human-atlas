@@ -1,0 +1,336 @@
+{
+  "parts": [
+    {
+      "id": "sv-s-folds",
+      "name": "Highly folded mucosa",
+      "text": "The seminal vesicle lining forms elaborate folds into its lumen.",
+      "detail": "A fold contains supporting tissue covered by epithelium. The simplified branches are unscaled and do not trace a source lumen or reconstruct every diverticulum.",
+      "sources": [
+        "sv-yale-spaces"
+      ],
+      "stage": "micro",
+      "step": 1,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.34.0"
+    },
+    {
+      "id": "sv-s-profiles",
+      "name": "Apparent separate cavities",
+      "text": "A section through a folded, coiled seminal gland can show several apparent spaces or profiles.",
+      "detail": "These are not automatically independent glands or discrete secretory alveoli. The diagram is a section-plane concept, without verified source joins.",
+      "sources": [
+        "sv-columbia-folds",
+        "sv-siu-profiles"
+      ],
+      "stage": "micro",
+      "step": 2,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.34.0"
+    },
+    {
+      "id": "sv-s-epithelium",
+      "name": "Variable columnar lining",
+      "text": "Seminal vesicle epithelium can appear simple columnar or pseudostratified.",
+      "detail": "The enlarged strip shows one selected pseudostratified relationship. It does not assign one epithelial appearance, cell height or fold shape to the whole organ.",
+      "sources": [
+        "sv-duke-variation",
+        "sv-columbia-folds"
+      ],
+      "stage": "micro",
+      "step": 3,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.34.0"
+    },
+    {
+      "id": "sv-s-secretory",
+      "name": "Columnar secretory cell",
+      "text": "Columnar epithelial cells contribute seminal vesicle secretion.",
+      "detail": "This selected cell reaches the luminal face. Its generic cytoplasm supplies no measured organelles, secretion rate, cell ratio or source microscopic counterpart.",
+      "sources": [
+        "sv-minnesota-cells"
+      ],
+      "stage": "micro",
+      "step": 4,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.34.0"
+    },
+    {
+      "id": "sv-s-basal",
+      "name": "Basal cell",
+      "text": "Small basal cells lie at the epithelial base.",
+      "detail": "The short-cell symbol ends below the luminal surface. It is a cell, distinct from extracellular basal support and surrounding stromal tissue.",
+      "sources": [
+        "sv-minnesota-cells"
+      ],
+      "stage": "micro",
+      "step": 5,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.34.0"
+    },
+    {
+      "id": "sv-s-polarity",
+      "name": "Apical and basal faces",
+      "text": "The epithelial apical face borders the lumen; the basal face attaches to underlying support.",
+      "detail": "This orientation separates a cell surface from the luminal space. It does not supply a molecular secretion pathway or measured transport across the cell.",
+      "sources": [
+        "sv-leeds-polarity"
+      ],
+      "stage": "micro",
+      "step": 6,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.34.0"
+    },
+    {
+      "id": "sv-s-basal-lamina",
+      "name": "Epithelial basal lamina",
+      "text": "Extracellular basal support lies outside the epithelial cells.",
+      "detail": "The boundary beneath the enlarged strip is conceptual. It has no measured thickness and does not place blood vessels within the epithelial sheet.",
+      "sources": [
+        "sv-leeds-polarity"
+      ],
+      "stage": "micro",
+      "step": 7,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.34.0"
+    },
+    {
+      "id": "sv-s-lamina-propria",
+      "name": "Supporting lamina propria",
+      "text": "Connective tissue beneath the lining supports the mucosal folds.",
+      "detail": "The supporting core and epithelial cover remain separate. Selected stroma is not a complete vascular, neural or connective-cell inventory.",
+      "sources": [
+        "sv-duke-variation",
+        "sv-minnesota-cells"
+      ],
+      "stage": "micro",
+      "step": 8,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.34.0"
+    },
+    {
+      "id": "sv-s-muscle",
+      "name": "Smooth-muscle wall",
+      "text": "Smooth muscle surrounds the gland; a selected plan distinguishes circular and longitudinal orientations.",
+      "detail": "This external coat is separate from epithelial cells and fold cores. Its drawn width is not a fixed ratio, and no contraction or expulsion is animated.",
+      "sources": [
+        "sv-leeds-muscle"
+      ],
+      "stage": "micro",
+      "step": 9,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.34.0"
+    },
+    {
+      "id": "sv-s-adventitia",
+      "name": "Outer adventitia",
+      "text": "An adventitia forms connective-tissue support outside the muscular wall.",
+      "detail": "It is distinct from the lamina propria beneath the epithelial lining. Its border does not register the gland to the bladder, prostate or surrounding pelvic organs.",
+      "sources": [
+        "sv-minnesota-cells"
+      ],
+      "stage": "micro",
+      "step": 10,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.34.0"
+    },
+    {
+      "id": "sv-s-lumen",
+      "name": "Luminal space",
+      "text": "Irregular spaces bordered by the folded lining communicate within the gland.",
+      "detail": "The light area denotes space for secretory contents. The generic profile does not prove source lumen patency or measure stored fluid, pressure or capacity.",
+      "sources": [
+        "sv-yale-spaces"
+      ],
+      "stage": "micro",
+      "step": 11,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.34.0"
+    },
+    {
+      "id": "sv-s-secretion",
+      "name": "Contribution to seminal fluid",
+      "text": "The gland produces secretion that contributes to seminal fluid, including fructose.",
+      "detail": "It does not produce sperm and is not a sperm storage organ. Uncounted luminal symbols indicate secretion only; no composition percentage, output rate or fertility model is supplied.",
+      "sources": [
+        "sv-siu-gland",
+        "sv-leeds-muscle",
+        "sv-columbia-folds"
+      ],
+      "stage": "micro",
+      "step": 12,
+      "representation": "original schematic",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.34.0"
+    }
+  ],
+  "tour": {
+    "id": "seminal-depth",
+    "title": "Seminal vesicle → folded gland → secretion",
+    "intro": "Separate source anatomy from selected lining and supporting-wall concepts.",
+    "steps": [
+      {
+        "id": "source",
+        "title": "Inspect actual gland source coverage",
+        "task": "Check source identities and gaps before entering the separate tissue illustration.",
+        "href": "seminal.html"
+      },
+      {
+        "id": "profiles",
+        "title": "Read apparent cavities carefully",
+        "task": "Compare folds and section-plane profiles without counting independent glands.",
+        "href": "seminal.html#stage=micro&part=sv-s-profiles",
+        "sources": [
+          "sv-columbia-folds",
+          "sv-siu-profiles"
+        ]
+      },
+      {
+        "id": "cells",
+        "title": "Compare secretory and basal cells",
+        "task": "Locate the selected epithelial cells and their luminal or basal relationships.",
+        "href": "seminal.html#stage=micro&part=sv-s-secretory",
+        "sources": [
+          "sv-minnesota-cells"
+        ]
+      },
+      {
+        "id": "support",
+        "title": "Read the tissue outside the lining",
+        "task": "Separate basal support, lamina propria, muscle and adventitia.",
+        "href": "seminal.html#stage=micro&part=sv-s-muscle",
+        "sources": [
+          "sv-leeds-muscle",
+          "sv-minnesota-cells"
+        ]
+      },
+      {
+        "id": "secretion",
+        "title": "Distinguish fluid contribution from sperm production",
+        "task": "Read the secretion concept without an output percentage or fertility model.",
+        "href": "seminal.html#stage=micro&part=sv-s-secretion",
+        "sources": [
+          "sv-siu-gland",
+          "sv-columbia-folds"
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "seminal-profiles",
+      "prompt": "What can apparent separate seminal cavities in a section represent?",
+      "options": [
+        "Spaces formed by a highly folded lining",
+        "A count of independent glands",
+        "Source blood vessels only",
+        "A measured sperm count"
+      ],
+      "correct": 0,
+      "explanation": "Sectional cavities need not be independent glands; this concept establishes no source joins.",
+      "sources": [
+        "sv-columbia-folds"
+      ],
+      "href": "seminal.html#stage=micro&part=sv-s-profiles",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.34.0"
+    },
+    {
+      "id": "seminal-epithelium",
+      "prompt": "Which description allows observed epithelial variation?",
+      "options": [
+        "Always stratified squamous",
+        "Simple columnar or pseudostratified",
+        "Always transitional",
+        "Always one fixed cell height"
+      ],
+      "correct": 1,
+      "explanation": "Columnar lining can have simple or pseudostratified appearances; one drawing is not a universal map.",
+      "sources": [
+        "sv-duke-variation"
+      ],
+      "href": "seminal.html#stage=micro&part=sv-s-epithelium",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.34.0"
+    },
+    {
+      "id": "seminal-basal",
+      "prompt": "Which item is a basal cell?",
+      "options": [
+        "The pale luminal space",
+        "The outer muscular wall",
+        "A small epithelial cell near the basal boundary",
+        "Extracellular connective tissue"
+      ],
+      "correct": 2,
+      "explanation": "The small basal-cell example is distinct from supporting extracellular tissue and luminal contents.",
+      "sources": [
+        "sv-minnesota-cells"
+      ],
+      "href": "seminal.html#stage=micro&part=sv-s-basal",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.34.0"
+    },
+    {
+      "id": "seminal-secretion",
+      "prompt": "Which statement fits the seminal vesicle?",
+      "options": [
+        "It makes spermatozoa",
+        "It is the principal sperm storage organ",
+        "It measures fertility",
+        "It contributes secretion to seminal fluid"
+      ],
+      "correct": 3,
+      "explanation": "Secretory epithelium contributes fluid. The gland is not a sperm storage organ.",
+      "sources": [
+        "sv-siu-gland",
+        "sv-columbia-folds"
+      ],
+      "href": "seminal.html#stage=micro&part=sv-s-secretion",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.34.0"
+    }
+  ]
+}

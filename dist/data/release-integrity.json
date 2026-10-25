@@ -1,6 +1,6 @@
 {
-  "release": "0.33.0",
-  "asOf": "2026-10-24",
+  "release": "0.34.0",
+  "asOf": "2026-10-25",
   "files": [
     {
       "file": "adrenal-content.js",
@@ -30,7 +30,7 @@
     {
       "file": "adrenal.html",
       "bytes": 8151,
-      "sha256": "a02d6bb0260ea41a928ecd57976c4c273205f8e73c8aba898401aafbd7d1ec5a"
+      "sha256": "1e1b45f7fa14f570c8ffab16172707b13aef9032d7e13f1db2046468070a0194"
     },
     {
       "file": "adrenal.js",
@@ -39,8 +39,8 @@
     },
     {
       "file": "app.js",
-      "bytes": 64511,
-      "sha256": "6cd1f8742f9e45bdde2c861daeb7f2e4fca30766b4e419da1231e979db97fb87"
+      "bytes": 65067,
+      "sha256": "bfdb0272ff3e11eb423007952cb2d04762d0068bd7057e424a1d5fea828ec06b"
     },
     {
       "file": "assets/bone-tissue/genthial-2017-figure8.jpg",
@@ -178,6 +178,11 @@
       "sha256": "5598e81f1179b73a41a8ecd4fd516685ac1d95c28622ddceca203a14b10a2b39"
     },
     {
+      "file": "assets/male-deferens.glb",
+      "bytes": 66376,
+      "sha256": "e94098feab4f3e2c37e8f7647633730d0bdb0a8ab28fb5cace2e33c4d6eb1158"
+    },
+    {
       "file": "assets/male-epididymis.glb",
       "bytes": 13056,
       "sha256": "e58b9f2ff5e3bd999070392f28e049abbf7238c91c244dc96ff4f8f134d144e8"
@@ -216,6 +221,11 @@
       "file": "assets/male-pituitary.glb",
       "bytes": 29812,
       "sha256": "f3014b01f21e9f6c88ebd3adc05cb44aeea33358d72e1be89aeb6ad6fe1875f1"
+    },
+    {
+      "file": "assets/male-seminal.glb",
+      "bytes": 22380,
+      "sha256": "b42015ce27f724f7222d20c36acc22ab6b43db4759dad6d9d72afb8ae005fbdd"
     },
     {
       "file": "assets/male-shoulder.glb",
@@ -360,7 +370,7 @@
     {
       "file": "biliary.html",
       "bytes": 8130,
-      "sha256": "5b59c73b11d6895090141d6332dae0fd5c160eec40721a66ab6336262f29d960"
+      "sha256": "af10db699c5039063223bc8f2738b7b020a68d2ca49c50466789f387c6ccc2eb"
     },
     {
       "file": "biliary.js",
@@ -420,7 +430,7 @@
     {
       "file": "brain.html",
       "bytes": 8311,
-      "sha256": "1cdcb89d41b23b1d83883210ea2dc505eab5fe16232004f4304bbae1fc2fcd7f"
+      "sha256": "cbf3f3bc8e3635cbb8cf3a86e6940a873a352a373f62fe9b0ad71e32088f9849"
     },
     {
       "file": "brain.js",
@@ -455,7 +465,7 @@
     {
       "file": "colon.html",
       "bytes": 8315,
-      "sha256": "d2da9b6a5fe51058edc6ad0099ebee0f7a726ba8d8d405869e06f8cd92ec7176"
+      "sha256": "201d778af0d0b8b44405474615373eafc51f2776e33776d03224876c5f3567d5"
     },
     {
       "file": "colon.js",
@@ -504,8 +514,8 @@
     },
     {
       "file": "data/assets.json",
-      "bytes": 20533,
-      "sha256": "7c9430f9599327dbe2054a2bf22b9667a80f8a5f6a0af247e96d07a301c2a4db"
+      "bytes": 21426,
+      "sha256": "7ee4c4d4646477e074abb13af8da30f051592acfc01b2cb166499ae6abd4b1e9"
     },
     {
       "file": "data/biliary-browser-check.json",
@@ -545,7 +555,7 @@
     {
       "file": "data/bone-tissue-check.json",
       "bytes": 831,
-      "sha256": "a9a28d1810000f6c26225878302ca4ebf5523338ba0714b7ef58196552f24fb7"
+      "sha256": "9cf81049c43741659782f29287b628de7179981577cd60255b1a7c123d5da6f9"
     },
     {
       "file": "data/bone-tissue-evidence.json",
@@ -615,7 +625,37 @@
     {
       "file": "data/coverage-evidence.json",
       "bytes": 7142,
-      "sha256": "0d326d03ad510735313447e454c2ebf99612f23763451ffe07cd87be60879ead"
+      "sha256": "e74d23a71ba0b38c98e17dd5d3d91e0198a6a696c9638731fd74e46290a170d3"
+    },
+    {
+      "file": "data/deferens-browser-check.json",
+      "bytes": 2881,
+      "sha256": "a6e98ed9404cdeb2c99875b3135f8204313764e7c05a09c5fd6e7e03ba2f0365"
+    },
+    {
+      "file": "data/deferens-check.json",
+      "bytes": 770,
+      "sha256": "c86261e75779a6f16150fc3a9b3eef2d5def9180ab04393f3ca4cd5572c4051f"
+    },
+    {
+      "file": "data/deferens-evidence.json",
+      "bytes": 7344,
+      "sha256": "ddc3ca31593362c2ad4f9f4900c0c69f4306885b738158424da7402ece97908d"
+    },
+    {
+      "file": "data/deferens-source-check.json",
+      "bytes": 2255,
+      "sha256": "c59dfd91668f7f55e60119c9cbdf7c2c6b5b8ac9637098e0ebbf0d63c3562d09"
+    },
+    {
+      "file": "data/deferens-sources.json",
+      "bytes": 4176,
+      "sha256": "8666d2c7ea5fce10515ddbfb407e3c8c740b512cdee0e3a666d345fd8a153d4a"
+    },
+    {
+      "file": "data/deferens.json",
+      "bytes": 15436,
+      "sha256": "06c3c0c5c56bc9f5c52ac27a613edb48123b0ee9041fd901874c9b4d6b7ef4f0"
     },
     {
       "file": "data/epididymis-browser-check.json",
@@ -749,13 +789,13 @@
     },
     {
       "file": "data/learning-review-check.json",
-      "bytes": 531,
-      "sha256": "938f5a334e25fc7b0e8ca09ea534a41807fae501857b23de081a473f581df30a"
+      "bytes": 532,
+      "sha256": "f98466d212ce2f29a37bc8ae51ced5fe9e8c8f2307e32719c3d790bbff229e1f"
     },
     {
       "file": "data/learning.json",
-      "bytes": 181142,
-      "sha256": "9f0e3d738c31aceb956da8b334e3a9b91074b4bd6962ab76b2e52b8c87d21fb2"
+      "bytes": 200354,
+      "sha256": "3749dba2914393ccd8b0eb0e69c53678c2e00a0a08fe24dc7ae99f16d4b90e9b"
     },
     {
       "file": "data/limb-check.json",
@@ -999,8 +1039,8 @@
     },
     {
       "file": "data/phase-status.json",
-      "bytes": 31081,
-      "sha256": "869ddf3850331cea117b17f3b672d1d7160a982203a7388f9aa7cb0db03df19c"
+      "bytes": 33474,
+      "sha256": "591a01227bd2883a4869774f2b25197a39614df6e2c25b19d77c54878d18dc98"
     },
     {
       "file": "data/pituitary-browser-check.json",
@@ -1040,17 +1080,47 @@
     {
       "file": "data/provenance.json",
       "bytes": 9258,
-      "sha256": "77c293ab80dbe3c551bf9108d9e2dcab246d1795c5ce2c99970b413c66348b25"
+      "sha256": "00fc8cf832f396d3873e33804f328864bdd7a6fd73a27b86bf98947d95827d61"
     },
     {
       "file": "data/review-register.json",
-      "bytes": 86904,
-      "sha256": "9ff5db72ec41488c9f2632e4f58ecc40df039d7f3b6d15bed910a619ae586c5d"
+      "bytes": 81815,
+      "sha256": "73f7565e5ffc165613c7066db7df4313588040794290c797b9ddd91985ed2047"
     },
     {
       "file": "data/review-targets.json",
-      "bytes": 325152,
-      "sha256": "b36a72792dff747d8572a9a4c9a51a5de380d87fb62d32eb5a0fa34848e99ca8"
+      "bytes": 332974,
+      "sha256": "1384d4664baeee104e43a3f6c3059ed9e02945115d02e608378ae37afc5cca19"
+    },
+    {
+      "file": "data/seminal-browser-check.json",
+      "bytes": 3011,
+      "sha256": "8a7b56c644ad8127ebfb5fdbac02e703b702a2bc5ba887113f2180ec75cfb19d"
+    },
+    {
+      "file": "data/seminal-check.json",
+      "bytes": 767,
+      "sha256": "f9e53ba7cca51b10589a4ed051ed9983e45c70db026d16e89df1b7fcf17e2fb1"
+    },
+    {
+      "file": "data/seminal-evidence.json",
+      "bytes": 7396,
+      "sha256": "99716335fd61bcae9560b508055e4b0c64e27fd2bed76ecc5f236e546670ad89"
+    },
+    {
+      "file": "data/seminal-source-check.json",
+      "bytes": 2244,
+      "sha256": "83177d2272af2a93c6fc55e81ad6b2d26285f4210a999f14b83cfded3d1fd2df"
+    },
+    {
+      "file": "data/seminal-sources.json",
+      "bytes": 4393,
+      "sha256": "ca47620ab64eca07c1d74d0622f579a4d421f58972d4aaaae17e127e19871812"
+    },
+    {
+      "file": "data/seminal.json",
+      "bytes": 15295,
+      "sha256": "a820bd8fa7ac9fefd8c09087dacf1fda5c5467030a205013edbed9f01a0554ba"
     },
     {
       "file": "data/shoulder-check.json",
@@ -1079,8 +1149,8 @@
     },
     {
       "file": "data/sources.json",
-      "bytes": 101882,
-      "sha256": "895ffb97a26203a958655380b2f80fcca0b4c4988af8534fb4bb8503d07df904"
+      "bytes": 109491,
+      "sha256": "6e032e4368119c9dafb06cefe93a0bce4ab37e9d45b4ecb442dae1af0245222f"
     },
     {
       "file": "data/spinal-browser-check.json",
@@ -1378,6 +1448,41 @@
       "sha256": "f02c03cb58728dd7e02be6117dba2a8adef71b1fbd17eee928260e3c71f0aaab"
     },
     {
+      "file": "deferens-content.js",
+      "bytes": 7857,
+      "sha256": "256cddbdbce1c90a559532dc12ffe8f6e1aa05cc4c76b3ec905bfba302b4f4a1"
+    },
+    {
+      "file": "deferens-map.js",
+      "bytes": 6905,
+      "sha256": "69626ba7a7ef6636ddec06f5d9b3105e1c501b99e8e942543c28515f4d6e73c2"
+    },
+    {
+      "file": "deferens-state.js",
+      "bytes": 3593,
+      "sha256": "29452764bdcf84587094a22dc7174c9acfa10a99a210b45612e272cada1a841a"
+    },
+    {
+      "file": "deferens-viewer.js",
+      "bytes": 1990,
+      "sha256": "15b7e716d64f568a98c29309622d452f22906d8bd69a7bb6797960efc0528481"
+    },
+    {
+      "file": "deferens.css",
+      "bytes": 1945,
+      "sha256": "3686860a204dea026b4681ecfbea57dc25c849515e63d76c18b18d7f0b5c0cc1"
+    },
+    {
+      "file": "deferens.html",
+      "bytes": 8107,
+      "sha256": "5e2af07b7c2e71fcf6c794840bd576620a32ba73441b7ce1868974482beed651"
+    },
+    {
+      "file": "deferens.js",
+      "bytes": 17289,
+      "sha256": "0c774749d2e637e2627bbe0d5f4f43f53b9e84aca7a2ddcb3ff561a2a2927622"
+    },
+    {
       "file": "epididymis-content.js",
       "bytes": 8803,
       "sha256": "95824528070d21acfae069776cced799874f05bc83874e3c919aabeae91603c3"
@@ -1405,7 +1510,7 @@
     {
       "file": "epididymis.html",
       "bytes": 8056,
-      "sha256": "506028f266dae8364b74f56e748f8e89f15899bec9776d3b29813c5814b9d93d"
+      "sha256": "8943858f19fc88861bb3eb071629b2a13fe4caeedd49686040a1181930cf57a3"
     },
     {
       "file": "epididymis.js",
@@ -1440,7 +1545,7 @@
     {
       "file": "heart.html",
       "bytes": 8789,
-      "sha256": "b912786ceed03ad9f7d8b5d4deb3b9973712678831eca27285d1ebc8c88d3e16"
+      "sha256": "374aafd927885759ff72334fcae3dc6c79a3ba9c25a0d81c0cb2ea58d1699125"
     },
     {
       "file": "heart.js",
@@ -1454,8 +1559,8 @@
     },
     {
       "file": "index.html",
-      "bytes": 14444,
-      "sha256": "032766c9d071bae939cdd9f87a1449214d13d8ddf79f881ceffd2face029d19d"
+      "bytes": 14682,
+      "sha256": "cbf57656cd28ff00f18eb90938db41d064b3ab8089daf0c3291fbedebcd34c28"
     },
     {
       "file": "intestine-content.js",
@@ -1485,7 +1590,7 @@
     {
       "file": "intestine.html",
       "bytes": 8252,
-      "sha256": "a64e6e1c0c02566fdc2a735b85b4d4a3a720b7bd04b3a513c1daf278fbc678c9"
+      "sha256": "ad63a95630f01c959d924e9c9787dbac498a1a02cb6c9a1bc297f1287d978385"
     },
     {
       "file": "intestine.js",
@@ -1530,7 +1635,7 @@
     {
       "file": "learn.html",
       "bytes": 2624,
-      "sha256": "a790f98ec958534e94879aa8532289c3386fb657e3a7ef973e891bbda01fd1f1"
+      "sha256": "a3d856ee4bf5479f57a12a90902be6f7e033114121f3c8ee4b348a012c05fb27"
     },
     {
       "file": "learning-state.js",
@@ -1595,7 +1700,7 @@
     {
       "file": "liver.html",
       "bytes": 8717,
-      "sha256": "654cfaeff92eab21f4359080849cb9ca0fdd20b70f93c7be7b0b3bc725640b40"
+      "sha256": "27c66c052fc7b238791bdd9c64d4bc7208ff550a3be40416d5f619eb604f1a4b"
     },
     {
       "file": "liver.js",
@@ -1635,7 +1740,7 @@
     {
       "file": "lungs.html",
       "bytes": 8916,
-      "sha256": "9c687ecf1771b6b4cbd9a23fe9d841274001224f6087e0ebdf26026e15feae36"
+      "sha256": "8cdd1940231bf238853ec68ccd67757a3b7ad1293103691c214eb2dfd9437a5d"
     },
     {
       "file": "lungs.js",
@@ -1670,7 +1775,7 @@
     {
       "file": "lymph.html",
       "bytes": 8417,
-      "sha256": "fbceee07c2b65b80e0312f533293a3d9d02741068bf196b98b5365ae89c23c58"
+      "sha256": "72d1721554d07b16e3738f71eb8b6885c0fbe76496810ad30faf12961a7c9f4a"
     },
     {
       "file": "lymph.js",
@@ -1750,7 +1855,7 @@
     {
       "file": "ovary.html",
       "bytes": 8147,
-      "sha256": "c5ee361caa76849548ae5d4bc3a3a31a71046f5f1d7dbbc740f776ae28719049"
+      "sha256": "fe705c3f4ca9d4b3ed857615d6467e88498ea87bec21735c227a421632593e3d"
     },
     {
       "file": "ovary.js",
@@ -1785,7 +1890,7 @@
     {
       "file": "pancreas.html",
       "bytes": 8100,
-      "sha256": "2f1a47a596327297316d28c26ab64e9a8f4e782faeb3c73850a4c6f5f85b8c01"
+      "sha256": "6b00ec379bb802f22ed2ddc39a96a7dbcab85ea6e9f7967139ef5306c80ceaa8"
     },
     {
       "file": "pancreas.js",
@@ -1840,7 +1945,7 @@
     {
       "file": "pituitary.html",
       "bytes": 8190,
-      "sha256": "75433f8995c28b217c6fdcf898931d59724d78e916c2d50b00d9e4da4f4e02b0"
+      "sha256": "7276e10387ed60996a5f600d65cd273296afb17c6d9cfe005d7a91a8a70b2c66"
     },
     {
       "file": "pituitary.js",
@@ -1870,12 +1975,47 @@
     {
       "file": "review.html",
       "bytes": 4640,
-      "sha256": "2ddac4f1662f35ecb72aa45b69a5b4ba08b406d01e465ded2ada699cacefadfd"
+      "sha256": "547126da91a4d3b807c1a8ad0cc43da702a54432f6dff5017b56b1669fdf9389"
     },
     {
       "file": "review.js",
       "bytes": 5322,
       "sha256": "a8d48ffb44a8b9de4b188d22ccdfff78b58ceeaefd169595e30ba31a029a04d4"
+    },
+    {
+      "file": "seminal-content.js",
+      "bytes": 7956,
+      "sha256": "d5b7daf6e5e9647c86b15dcd0a7bda2197415b0e6366b5ce3397e1011d4b5eac"
+    },
+    {
+      "file": "seminal-map.js",
+      "bytes": 7013,
+      "sha256": "43d43fa063fd83ddbc16cb36dc81dd4cff3b94b737e0710077ca2fa17a566282"
+    },
+    {
+      "file": "seminal-state.js",
+      "bytes": 3575,
+      "sha256": "b99e44ffb28268ad927e4f6f89427844fa8c0442a2b0cfae94bbd0437f8759c0"
+    },
+    {
+      "file": "seminal-viewer.js",
+      "bytes": 1985,
+      "sha256": "c8f9bbb75615b21f5ce78398135a9c570c06f19afcfa45a40b892e7f0c6fe5bf"
+    },
+    {
+      "file": "seminal.css",
+      "bytes": 1934,
+      "sha256": "1655483cd9cc785839dd7900c540ae678678240bad60953ccda6ece5abd695d4"
+    },
+    {
+      "file": "seminal.html",
+      "bytes": 8119,
+      "sha256": "be04f409e0908d6e7ac8988afed7a90a4506828eec30043ddc63db010f2aba62"
+    },
+    {
+      "file": "seminal.js",
+      "bytes": 17234,
+      "sha256": "a3f0dc36743db98e4b1b35351b436a136ed5282b9a13c9681e3890c7d1f416c0"
     },
     {
       "file": "shoulder-state.js",
@@ -2126,6 +2266,146 @@
       "file": "sources/bp3d-biliary/ontology/FMA7202.json",
       "bytes": 6886,
       "sha256": "b028f810f0df5f074c879693b2dcb85f59649f969639657c8bd48185ccd3c87c"
+    },
+    {
+      "file": "sources/bp3d-deferens/archive-receipt.json",
+      "bytes": 1984,
+      "sha256": "cd80df7ae484c9c4c161dafd89efc2bc462c0ce77fc1129397675f39d89a5ab8"
+    },
+    {
+      "file": "sources/bp3d-deferens/audit.json",
+      "bytes": 16523,
+      "sha256": "57c95db24d0aae0b1593f0d30d26efafa02e1cdcf0646020ee1e8c72c47d7678"
+    },
+    {
+      "file": "sources/bp3d-deferens/audit.md",
+      "bytes": 4790,
+      "sha256": "b32968d11b25e00893a9210c355eb3b0007c233c08d250521bb4f327f42185a1"
+    },
+    {
+      "file": "sources/bp3d-deferens/audit.py",
+      "bytes": 11091,
+      "sha256": "efcbf2be55cae776562e6c9bb822189426dcb186b787f3553d45aad20091ed23"
+    },
+    {
+      "file": "sources/bp3d-deferens/availability.json",
+      "bytes": 3082,
+      "sha256": "ad208abe3171b0befbbc96a73b196571a54d54fbcd05d9711d48139f52a081dd"
+    },
+    {
+      "file": "sources/bp3d-deferens/baseline-0.33-assets.json",
+      "bytes": 22374,
+      "sha256": "9a3661e3098bce442aacbf594d1a0893b2877915da3330ec7ad82d9984124a33"
+    },
+    {
+      "file": "sources/bp3d-deferens/CREDIT.md",
+      "bytes": 900,
+      "sha256": "eea8a670ef687de80b1aab57b45c6c82f4da68a5ac1c22de67de8a9ed068617b"
+    },
+    {
+      "file": "sources/bp3d-deferens/current-head.json",
+      "bytes": 5487,
+      "sha256": "32bd581e7bb2c8606630750f75c1951e6c4d1df03bb71e63de11ce898416ae7f"
+    },
+    {
+      "file": "sources/bp3d-deferens/delivery-manifest.json",
+      "bytes": 5740,
+      "sha256": "9bcae3bfaf00b85900e2f5d3847d9f5efe6f767884e7f810686c94e726444d79"
+    },
+    {
+      "file": "sources/bp3d-deferens/hra-current-catalog-receipt.json",
+      "bytes": 318,
+      "sha256": "22ca0785e3220873ad81c88bb10946f8e9cab6ce007b1ef0a5d54542baee2221"
+    },
+    {
+      "file": "sources/bp3d-deferens/hra-ref-organ-catalog.json",
+      "bytes": 20333,
+      "sha256": "ce4c7bf8ba67e7bc61f51fcdbd6d238768b663ef514f4dcba00da931318404f2"
+    },
+    {
+      "file": "sources/bp3d-deferens/inputs.json",
+      "bytes": 1475,
+      "sha256": "e4538cca7da281b1c18be72c7fe29e9e29a93d4f1bcf586c95fbb505d7dbb1d2"
+    },
+    {
+      "file": "sources/bp3d-deferens/ontology-check.json",
+      "bytes": 1913,
+      "sha256": "2f30f0188c3cfbc298f045e191405d387ddfb80a907852006c3785ccbea2b34d"
+    },
+    {
+      "file": "sources/bp3d-deferens/ontology/FMA-19234.json",
+      "bytes": 5029,
+      "sha256": "0bd3ae99b3b04509a9570eba8cd6ab3a1ae346de84062922243cf4201c45e0e6"
+    },
+    {
+      "file": "sources/bp3d-deferens/ontology/FMA-19235.json",
+      "bytes": 4477,
+      "sha256": "a71505bffb9959a284ed6141d1cd2c58a7356b74aee68611746e5702b5466a62"
+    },
+    {
+      "file": "sources/bp3d-deferens/ontology/FMA-19236.json",
+      "bytes": 4473,
+      "sha256": "ff95d96eb8464bbf305d6e196a911359f9b95b983eb57f06ac2a61e94b75936c"
+    },
+    {
+      "file": "sources/bp3d-deferens/provenance.json",
+      "bytes": 3763,
+      "sha256": "f4b67888d10db282688cef69112838e676ce427ac535167b44ac111da00e2507"
+    },
+    {
+      "file": "sources/bp3d-deferens/publisher-description.html",
+      "bytes": 29111,
+      "sha256": "c922f2016cf0f9d15ce8d8fe6b229d14a505b8844f7e957de9e73c41307226a4"
+    },
+    {
+      "file": "sources/bp3d-deferens/publisher-download.html",
+      "bytes": 20945,
+      "sha256": "3a1daf9f3515b69ef5c88e21184d5c937789cff370a4fc5daac4a8b3b917ace3"
+    },
+    {
+      "file": "sources/bp3d-deferens/publisher-license.html",
+      "bytes": 14694,
+      "sha256": "d20dda495332dd798ee1cadad201e21dfd7328a4b7bd2b6864c1b7a364314eea"
+    },
+    {
+      "file": "sources/bp3d-deferens/reproduction-receipt.json",
+      "bytes": 626,
+      "sha256": "18f3a9320c79ce9f0cbfae9bbf58c112e945b59b0f24e4187f56aaa23bd0e45a"
+    },
+    {
+      "file": "sources/bp3d-deferens/reused-snapshot-receipts.json",
+      "bytes": 5897,
+      "sha256": "64c4961863915dfd85425e16c7ca14052518491e8c9188f5b0a24c2860575bab"
+    },
+    {
+      "file": "sources/bp3d-deferens/selected.json",
+      "bytes": 13308,
+      "sha256": "cb090066d6b8c5a25797b40bc13fbee6cc7a6aca3fd20494a4aa82ad482ea526"
+    },
+    {
+      "file": "sources/bp3d-deferens/source-hierarchy.json",
+      "bytes": 1207,
+      "sha256": "38d01a58a829c7af3eeae9f185c5e666c813c989f3d5b86e73c4f53116412a07"
+    },
+    {
+      "file": "sources/bp3d-deferens/source-pins.json",
+      "bytes": 2854,
+      "sha256": "b99eb4a0935a153e4f1c049de889ad437018589a39eb4d50fadebd306dd09829"
+    },
+    {
+      "file": "sources/bp3d-deferens/source-primitives.json",
+      "bytes": 13308,
+      "sha256": "cb090066d6b8c5a25797b40bc13fbee6cc7a6aca3fd20494a4aa82ad482ea526"
+    },
+    {
+      "file": "sources/bp3d-deferens/sources.json",
+      "bytes": 652,
+      "sha256": "0411e6de5a2185db5274c5cbad5251d90f4822f143592de866884e04afceeba5"
+    },
+    {
+      "file": "sources/bp3d-deferens/table-change.json",
+      "bytes": 997,
+      "sha256": "c4a947cd31d136c5fc648c9022a270775c9cc939c6477c4afe602f75786ff46f"
     },
     {
       "file": "sources/bp3d-detail/isa_element_parts.txt",
@@ -2416,6 +2696,146 @@
       "file": "sources/bp3d-pituitary/summary.md",
       "bytes": 2200,
       "sha256": "b25294199fab937d175f3f848a92028491a48322fe1adad37aba31865f3975b7"
+    },
+    {
+      "file": "sources/bp3d-seminal/archive-receipt.json",
+      "bytes": 1983,
+      "sha256": "d61157354e4e287a7fc66cbc6a00309590eb5202982dc90bf1cbf47e01d4f9e2"
+    },
+    {
+      "file": "sources/bp3d-seminal/audit.json",
+      "bytes": 16295,
+      "sha256": "f4aec5819a99ee0f7fd7e9fbed0fdecf734fc2d025bc7cab0cf94d091975c07c"
+    },
+    {
+      "file": "sources/bp3d-seminal/audit.md",
+      "bytes": 4758,
+      "sha256": "2d451f1f4c5c4af127a4d47ffbdaee38cb29569cd98f45a40865eed53ca7a56a"
+    },
+    {
+      "file": "sources/bp3d-seminal/audit.py",
+      "bytes": 11075,
+      "sha256": "5e4744aa3cabc8d27aa5d0b7fa33b37fbcf87c4ce2b0b2889ef67947b6766aad"
+    },
+    {
+      "file": "sources/bp3d-seminal/availability.json",
+      "bytes": 3087,
+      "sha256": "36f401936e30e03989f12861c4aa76f2dd5fe9ad746b0416d87cd95798c8a3e1"
+    },
+    {
+      "file": "sources/bp3d-seminal/baseline-0.33-assets.json",
+      "bytes": 22374,
+      "sha256": "9a3661e3098bce442aacbf594d1a0893b2877915da3330ec7ad82d9984124a33"
+    },
+    {
+      "file": "sources/bp3d-seminal/CREDIT.md",
+      "bytes": 903,
+      "sha256": "cc0bdb881e8d1a2e55eaeab91a6dbb151a4a8083d0cdaddc11f00194d7e1ab2b"
+    },
+    {
+      "file": "sources/bp3d-seminal/current-head.json",
+      "bytes": 5487,
+      "sha256": "32bd581e7bb2c8606630750f75c1951e6c4d1df03bb71e63de11ce898416ae7f"
+    },
+    {
+      "file": "sources/bp3d-seminal/delivery-manifest.json",
+      "bytes": 5740,
+      "sha256": "700fde1517e21dbc67fe4e90105f3f311ff6e34811e46ca1a96d4702acf4cf29"
+    },
+    {
+      "file": "sources/bp3d-seminal/hra-current-catalog-receipt.json",
+      "bytes": 318,
+      "sha256": "22ca0785e3220873ad81c88bb10946f8e9cab6ce007b1ef0a5d54542baee2221"
+    },
+    {
+      "file": "sources/bp3d-seminal/hra-ref-organ-catalog.json",
+      "bytes": 20333,
+      "sha256": "ce4c7bf8ba67e7bc61f51fcdbd6d238768b663ef514f4dcba00da931318404f2"
+    },
+    {
+      "file": "sources/bp3d-seminal/inputs.json",
+      "bytes": 1475,
+      "sha256": "e451de57ea7db02e358a4f99b6053b38a8c81c2347558114201766678295754e"
+    },
+    {
+      "file": "sources/bp3d-seminal/ontology-check.json",
+      "bytes": 1919,
+      "sha256": "5bac0f3719062f22602867bf740ff345bda9fe272cce38f4995810f606f00ff5"
+    },
+    {
+      "file": "sources/bp3d-seminal/ontology/FMA-19386.json",
+      "bytes": 5088,
+      "sha256": "0b62ce6e0f02641a0067b184df3166527bc2f534fa61392b326da7b01840df96"
+    },
+    {
+      "file": "sources/bp3d-seminal/ontology/FMA-19387.json",
+      "bytes": 5150,
+      "sha256": "265c63ec6994c05ec1d8cf9e771f8133d6fe682dc7cb440609c843b9a88defd9"
+    },
+    {
+      "file": "sources/bp3d-seminal/ontology/FMA-19388.json",
+      "bytes": 5150,
+      "sha256": "7b0224af9798c5af5c4214a1069fc624ea58bc2785ab9581fe44276970e74943"
+    },
+    {
+      "file": "sources/bp3d-seminal/provenance.json",
+      "bytes": 3752,
+      "sha256": "2523358cdd5d6380adbb0b7c5aac119126322880298debabe135134725d7df4a"
+    },
+    {
+      "file": "sources/bp3d-seminal/publisher-description.html",
+      "bytes": 29111,
+      "sha256": "c922f2016cf0f9d15ce8d8fe6b229d14a505b8844f7e957de9e73c41307226a4"
+    },
+    {
+      "file": "sources/bp3d-seminal/publisher-download.html",
+      "bytes": 20945,
+      "sha256": "3a1daf9f3515b69ef5c88e21184d5c937789cff370a4fc5daac4a8b3b917ace3"
+    },
+    {
+      "file": "sources/bp3d-seminal/publisher-license.html",
+      "bytes": 14694,
+      "sha256": "d20dda495332dd798ee1cadad201e21dfd7328a4b7bd2b6864c1b7a364314eea"
+    },
+    {
+      "file": "sources/bp3d-seminal/reproduction-receipt.json",
+      "bytes": 624,
+      "sha256": "c5325bfddda6c8e5d8e486e1254e130fbf3b0aae59b12013d3bbe7035c8df43d"
+    },
+    {
+      "file": "sources/bp3d-seminal/reused-snapshot-receipts.json",
+      "bytes": 5897,
+      "sha256": "64c4961863915dfd85425e16c7ca14052518491e8c9188f5b0a24c2860575bab"
+    },
+    {
+      "file": "sources/bp3d-seminal/selected.json",
+      "bytes": 13115,
+      "sha256": "7837b6de4bd9ddadea6a48ab50f986ae3e2d022e67331b6615367c644d8e0a56"
+    },
+    {
+      "file": "sources/bp3d-seminal/source-hierarchy.json",
+      "bytes": 1208,
+      "sha256": "15ea23a33c11a82256727830eceb8c3a6b43c47f95706bb1636915f2090aecf6"
+    },
+    {
+      "file": "sources/bp3d-seminal/source-pins.json",
+      "bytes": 2854,
+      "sha256": "20008950e01161ad4a4e3eab2b23157cce8885cc16b021323389542f36423db1"
+    },
+    {
+      "file": "sources/bp3d-seminal/source-primitives.json",
+      "bytes": 13115,
+      "sha256": "7837b6de4bd9ddadea6a48ab50f986ae3e2d022e67331b6615367c644d8e0a56"
+    },
+    {
+      "file": "sources/bp3d-seminal/sources.json",
+      "bytes": 655,
+      "sha256": "7da4783be1c6899654bdda3639c1fa5c2c7ed82d62475279577621798940313c"
+    },
+    {
+      "file": "sources/bp3d-seminal/table-change.json",
+      "bytes": 1005,
+      "sha256": "c7ecc6db51d451f03d7a1a3efca23dd76e7dc7beb6af246d8f301e2d14f18fd2"
     },
     {
       "file": "sources/bp3d-shoulder/base-0.9-payloads.json",
@@ -5555,7 +5975,7 @@
     {
       "file": "spinal.html",
       "bytes": 8402,
-      "sha256": "c5de339f1b3ef256093f50726b7afe169e238fba66dbad5787207a3db8e11fc1"
+      "sha256": "b59ecb08a67502493d2a5c00f246d79f927c468b9425bbd815f034f67f55b454"
     },
     {
       "file": "spinal.js",
@@ -5590,7 +6010,7 @@
     {
       "file": "spleen.html",
       "bytes": 8033,
-      "sha256": "287425dd07ca2ab477bcb930653c3e68c74bdf0de54d19fd9aa10cb7d1ae33c2"
+      "sha256": "7ad63b350447b306bbef710a26388783af46f32dc2f48e40c0ad7ecdeb570b39"
     },
     {
       "file": "spleen.js",
@@ -5630,7 +6050,7 @@
     {
       "file": "stomach.html",
       "bytes": 8023,
-      "sha256": "c669b3eaab0651743ddb306a99746ed36d442f1cb042e9e25dd3fa659c04a246"
+      "sha256": "cce8c89396eb379a6ca499b12696e9aa9152be935d4526fb1df2f56868c80147"
     },
     {
       "file": "stomach.js",
@@ -5670,7 +6090,7 @@
     {
       "file": "testis.html",
       "bytes": 7911,
-      "sha256": "fb5efdb28899c6b565f4ffa465101a8abe7097f50fb8a2633b089c5337b7cc14"
+      "sha256": "1a8f3d0abed957ebcc8ae82c751508d4eea7851a5f5392c704d068cd2351ff21"
     },
     {
       "file": "testis.js",
@@ -5730,7 +6150,7 @@
     {
       "file": "thymus.html",
       "bytes": 8171,
-      "sha256": "90e08b1cfe71deb040b8c63711a661c715cdb1db4d2c160aba3694d4d5fb2a73"
+      "sha256": "c4bae99bf6469d0f9a71f8180aafbd5cf2311e1ee52387823784d3f6a45c7d2f"
     },
     {
       "file": "thymus.js",
@@ -5760,7 +6180,7 @@
     {
       "file": "thyroid.html",
       "bytes": 6831,
-      "sha256": "09c33b3680efb10c7ece8516704bfcc8ac83ef4b5eb3d5364b5ebe4e86c5ba5f"
+      "sha256": "88a8973c4cad8d9f5cbe06693309e88b9f195342cc583037f1cc1e9f25283094"
     },
     {
       "file": "thyroid.js",
@@ -5850,7 +6270,7 @@
     {
       "file": "uterus.html",
       "bytes": 8900,
-      "sha256": "5647c2b0044774bee4bac42bf6c6f7955f0337749f0c7a3bc25d72798e5ca486"
+      "sha256": "58e5c967c20c8cbd4d0eefe6aaa96ffcdf3a12c0e606efed6b35d6a45cba8f05"
     },
     {
       "file": "uterus.js",

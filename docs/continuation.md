@@ -8,7 +8,7 @@ audience, or claim medical approval. Explain material choices and uncertainty.
 ## Resume from durable source
 
 This repository is the authoritative checkpoint. The Site is
-`appgprj_6ad6f22ed1848191a7fa4d669f5bd1d1`, currently at research edition 0.33.0.
+`appgprj_6ad6f22ed1848191a7fa4d669f5bd1d1`, currently at research edition 0.34.0.
 Use Sites `get_site` and a fresh write credential, then the supported Sites
 source helper before editing. Never rely on scratch paths from a prior run.
 Read README, CHANGELOG, the phase documents, `dist/data/phase-status.json` and
@@ -26,6 +26,26 @@ Before editing, confirm the current source head and clean working tree. If
 another session owns uncommitted changes, do not overwrite them: leave that run
 undisturbed and report deferred work. Never force-push to resolve concurrent
 changes. Re-read newer checkpoints and reconcile through the supported helper.
+
+## Paired ductus deferens and seminal vesicle checkpoint · 0.34.0
+
+25 October 2026. Pascal explicitly asked to combine the next two milestones. The next planned ductus deferens study is paired with the closely related seminal vesicle study in one private release. Future “continue” requests default to one bounded milestone unless the user specifies otherwise.
+
+Four exact BodyParts3D4.0 IS-A99 side-specific surfaces: deferens left FJ3135/FMA19236 (863 positions/normals,1110 triangles), right FJ3140/FMA19235 (787/944); seminal left FJ3137/FMA19388 (244/370), right FJ3143/FMA19387 (235/360). Total2129 positions/normals and2784 ordered triangles. Generic FMA19234 and FMA19386 aggregates are excluded; six exact nonobsolete FMA terms verified. Original full headers, licence, identity tables and raw files retained. Header volume/bounds are metadata, not app measurements.
+
+Positions=(x,z,-y)*0.001 then Float32; normals=(nx,nz,-ny) then Float32 without recomputation; original ordered UInt32 faces. No runtime weld, repair, smoothing, further reduction, mirroring, source joins or app registration. Both modules pin the same45-asset0.33 baseline; all45 earlier GLBs remain unchanged. There are47 registered runtime3D assets.
+
+Deferens indexed boundaries624/592, components32/48, Euler−4/19. Exact-coordinate analysis only:555/472 unique vertices, one component each, zero boundary/nonmanifold/winding edges, Euler0 each. Coarse one-handle surfaces do not identify internal lumens or prove patency. Seminal indexed boundaries126/132, components3/1, Euler−4/−11; coordinate analysis187/182 unique vertices, one component, zero boundaries/nonmanifold/winding, Euler2 each. Zero degenerate/duplicate-position/shared cross-side triangles; no anatomical accuracy inferred. Runtime seam vertices/normals remain untouched.
+
+Retained HRA2292-path/88-catalogue evidence is dated24October, searched locally for each new organ without repeating remote searches or claiming25October freshness. Full retained142903898-byte official ZIP SHA40665852c49f218326590e204db91064a1ecfc3c6f8cbd7bbbcaac62c7cd409e and2234 member CRCs reverified25October. Full ZIP excluded from project payload. Raw originals/large tables under docs/source-archive/bp3d-deferens and bp3d-seminal; small immutable source evidence and portable audit under dist/sources. Offline audit reproduction passes byte-identically after import. Current CC BY4.0 and original legacy CC BY-SA2.1 Japan notices explicit. Do not overwrite packet CREDIT.md or any immutable manifest item.
+
+Ductus12 concepts distinguish folded mucosa, lumen, pseudostratified principal/basal cells, nonmotile actin stereocilia, basal lamina, lamina propria, selected shaft inner-longitudinal/middle-circular/outer-longitudinal muscle plan and adventitia. Regional variation remains explicit. Seminal12 concepts distinguish complex folds/apparent profiles, variable simple/pseudostratified columnar lining, secretory/basal cells, polarity, basal lamina, lamina propria, muscle/adventitia, lumen and qualitative fluid contribution. Apparent cavities are not independent glands/alveoli; seminal vesicle is not sperm-production/storage tissue. Generic diagrams have no source registration, fixed cell ratios, measured secretion/transport/contraction, verified joins/patency or fertility/clinical model. Duke/SIU non-human specimens remain qualified. Yale raw-fetch failures are distinct from successful primary web retrieval.
+
+Adds10 guided steps and8 draft questions. Totals26 tours /129 steps /100 questions /1530 correction contexts across38 modules. Atlas navigation has33 actual entries. G44/G45 and A42/A43 open; all45 gates open, reviewers null, acceptedPhases empty, medicalApproval false, phase5 partial.
+
+Independent source parser/GLB decoder and actual Three.js CPU checks pass per module:87 routes,2 unavailable-reference guards,8 mesh-visibility,4 triangle-picking and10 frame cases. Supported Chrome verifies both identities/raw hashes/archive links, source presets/search/hide/restore,24 total pointer targets, list/SVG keyboard, detail depth, saved/reloaded state, actual clipboard canonical URLs, selected correction contexts without submission,10 guided tasks and one new question’s grading/source feedback per module. Eight offline projections and upper/lower SVG views inspected; caption/label/subplot-title issues corrected. Actual WebGL2 cannot initialize. No actual browser3D/Mac/iPad, accessibility, learner or independent scientific acceptance.
+
+Next runnable milestone: bounded prostate availability/geometry audit using retained catalogues/tables first. Establish source identities, reference provenance, frames, topology and gaps before separate glandular/stromal concepts. Do not infer source histology, zonal boundaries, patent joined ducts, measured secretion, disease or clinical interpretation.
 
 ## Epididymis checkpoint · 0.33.0
 
@@ -777,3 +797,5 @@ overnight continuation schedule is bounded; do not extend it without a request.
 ## Latest checkpoint · 0.33.0
 
 Epididymis milestone complete as a draft; see phase-5-epididymis.md. Next runnable task is the bounded ductus deferens source audit above. All acceptance gates remain open.
+
+Current0.34 paired milestone complete as drafts; see phase-5-deferens.md and phase-5-seminal.md. Next runnable audit: prostate. All acceptance gates remain open.

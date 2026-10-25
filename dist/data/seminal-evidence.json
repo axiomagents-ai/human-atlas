@@ -1,0 +1,152 @@
+{
+  "version": "0.34.0",
+  "releaseDate": "2026-10-25",
+  "accessed": "2026-10-25",
+  "reviewStatus": "draft",
+  "expertReviewer": null,
+  "expertReviewedAt": null,
+  "medicalApproval": false,
+  "browserTested": false,
+  "license": "CC BY 4.0",
+  "inputs": [
+    {
+      "file": "FJ3137.obj",
+      "element": "FJ3137",
+      "concept": "FMA19388",
+      "side": "left",
+      "id": "sv-male-l-0",
+      "name": "Left seminal vesicle",
+      "sourceId": "bp3d-seminal",
+      "archiveMember": "isa_BP3D_4.0_obj_99/FJ3137.obj",
+      "archiveURL": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_BP3D_4.0_obj_99.zip",
+      "bytes": 24912,
+      "sha256": "e14aff1615aec623f98d769cb60894fb0e859ae0a0e0967a7b5757909afc50eb",
+      "metadata": "isa_element_parts.txt",
+      "metadataSHA256": "a3de74423f943b0d724ae8f59b3a817f87c423a544f8db98113b1980817cbeaf",
+      "sourceVersion": "BodyParts3D4.0 IS-A99 supplied reduced OBJ",
+      "retainedRepositoryPath": "docs/source-archive/bp3d-seminal/FJ3137.obj"
+    },
+    {
+      "file": "FJ3143.obj",
+      "element": "FJ3143",
+      "concept": "FMA19387",
+      "side": "right",
+      "id": "sv-male-r-0",
+      "name": "Right seminal vesicle",
+      "sourceId": "bp3d-seminal",
+      "archiveMember": "isa_BP3D_4.0_obj_99/FJ3143.obj",
+      "archiveURL": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_BP3D_4.0_obj_99.zip",
+      "bytes": 24339,
+      "sha256": "183e4a11e0a75a76dcdaf33f46afb7f5f30430c5e0b1ff19237be1ebef7e72ba",
+      "metadata": "isa_element_parts.txt",
+      "metadataSHA256": "a3de74423f943b0d724ae8f59b3a817f87c423a544f8db98113b1980817cbeaf",
+      "sourceVersion": "BodyParts3D4.0 IS-A99 supplied reduced OBJ",
+      "retainedRepositoryPath": "docs/source-archive/bp3d-seminal/FJ3143.obj"
+    }
+  ],
+  "archive": {
+    "date": "2026-10-25",
+    "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_BP3D_4.0_obj_99.zip",
+    "archiveBytes": 142903898,
+    "fullArchiveSHA256": "40665852c49f218326590e204db91064a1ecfc3c6f8cbd7bbbcaac62c7cd409e",
+    "expectedArchiveSHA256": "40665852c49f218326590e204db91064a1ecfc3c6f8cbd7bbbcaac62c7cd409e",
+    "fullArchiveSHA256Verified": true,
+    "verification": "Retained full official archive independently rehashed and all member CRCs rechecked on 25 October 2026.",
+    "members": 2234,
+    "objMembers": 2234,
+    "selected": [
+      {
+        "file": "FJ3137.obj",
+        "archiveMember": "isa_BP3D_4.0_obj_99/FJ3137.obj",
+        "crc32": "19d2bfe0",
+        "compressedBytes": 8768,
+        "bytes": 24912,
+        "sha256": "e14aff1615aec623f98d769cb60894fb0e859ae0a0e0967a7b5757909afc50eb",
+        "sourceHeader": {
+          "Compatibility version": "4.0",
+          "File ID": "FJ3137",
+          "Representation ID": "BP9064",
+          "Build-up logic": "FMA 3.0 is_a",
+          "Concept ID": "FMA19388",
+          "English name": "Left seminal vesicle",
+          "Bounds(mm)": "(2.358500,-74.958300,788.843000)-(34.014000,-55.222800,818.317000)",
+          "Volume(cm3)": "1.882500"
+        }
+      },
+      {
+        "file": "FJ3143.obj",
+        "archiveMember": "isa_BP3D_4.0_obj_99/FJ3143.obj",
+        "crc32": "745f20f0",
+        "compressedBytes": 8551,
+        "bytes": 24339,
+        "sha256": "183e4a11e0a75a76dcdaf33f46afb7f5f30430c5e0b1ff19237be1ebef7e72ba",
+        "sourceHeader": {
+          "Compatibility version": "4.0",
+          "File ID": "FJ3143",
+          "Representation ID": "BP8530",
+          "Build-up logic": "FMA 3.0 is_a",
+          "Concept ID": "FMA19387",
+          "English name": "Right seminal vesicle",
+          "Bounds(mm)": "(-35.323800,-75.052100,788.881000)-(-3.631500,-54.870600,818.284000)",
+          "Volume(cm3)": "1.942500"
+        }
+      }
+    ],
+    "retention": "Full ZIP excluded from delivery/repository; exact selected raw OBJs and source receipts retained."
+  },
+  "assets": [
+    {
+      "file": "assets/male-seminal.glb",
+      "bytes": 22380,
+      "sha256": "b42015ce27f724f7222d20c36acc22ab6b43db4759dad6d9d72afb8ae005fbdd",
+      "objects": 2,
+      "triangles": 730,
+      "source": "bp3d-seminal",
+      "bounds": [
+        [
+          -0.03532379865646362,
+          0.7888429760932922,
+          0.0548706017434597
+        ],
+        [
+          0.03401400148868561,
+          0.8183169960975647,
+          0.07505209743976593
+        ]
+      ]
+    }
+  ],
+  "counts": {
+    "male": {
+      "objects": 2,
+      "vertices": 479,
+      "normals": 479,
+      "triangles": 730
+    }
+  },
+  "referenceCoverage": {
+    "male": 2,
+    "otherReference": 0
+  },
+  "preservation": {
+    "baseline": "sources/bp3d-seminal/baseline-0.33-assets.json",
+    "sha256": "9a3661e3098bce442aacbf594d1a0893b2877915da3330ec7ad82d9984124a33",
+    "priorAssets": 45
+  },
+  "transformations": [
+    "Source OBJ vertex/normal order retained. Positions (x,z,-y)*0.001 then Float32; normals (nx,nz,-ny) then Float32 without recomputation. Ordered UInt32 triangles preserved.",
+    "No runtime welding, smoothing, repair, further reduction, mirroring, clipping, source joining or app registration. Coordinate welding is analysis only. Teaching colours and display recentering do not alter stored coordinates."
+  ],
+  "limitations": [
+    "Bounded retained HRA evidence covers2292 repository paths and88 official catalogue entries from24October2026 without a matching model. It is a retained availability result, not a fresh remote search or universal absence claim.",
+    "Two side-specific BodyParts3D4.0 IS-A99 supplied reduced surfaces; their generic concept aggregates the same elements and is not duplicated. Constructed adult male reference, not raw scan or population comparison. Original identities, complete OBJ headers and three nonobsolete FMA terms retained.",
+    "Original indexed normal seams are retained. Exact-coordinate analysis is computational only; no runtime welding. Closed coordinate-analysis surfaces do not establish internal folds, glandular spaces, patency or function.",
+    "No source-segmented wall, epithelial cells, vessels, functional lumen or verified joins to adjacent organs. Header bounds and volume strings are source metadata, not app measurements. No microscopic registration, measured secretion, transport/contractility, fertility or clinical interpretation.",
+    "Twelve separate original concepts distinguish complex mucosal folds and apparent profiles, columnar secretory lining and selected basal cells, polarity, basal lamina, lamina propria, muscle, adventitia, lumen and qualitative secretion. Simple or pseudostratified appearance varies; no fixed cell ratios. The gland contributes fluid to semen; it does not produce sperm or serve as a sperm-storage sac.",
+    "Exact selected original OBJ files and large identity tables are versioned outside the runtime web payload. Full official archive SHA and all2234 member CRCs reverified25October. Current publisher CC BY4.0 and original legacy CC BY-SA2.1 Japan notices remain explicit.",
+    "All45 earlier runtime GLBs remain byte-identical. Original university-referenced text/SVG with no copied external artwork or passages. Independent anatomy/histology/illustration, actual WebGL/device, accessibility and learner acceptance remain open."
+  ],
+  "browserInspectionRecord": "data/seminal-browser-check.json",
+  "browserTextSchematicSmokeTested": true,
+  "webglTested": false
+}

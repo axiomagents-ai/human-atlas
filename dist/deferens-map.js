@@ -1,0 +1,34 @@
+import {deferensParts} from './deferens-content.js';
+export function deferensMap(){
+ const card=(id,x,y,w,lines,fill='#d9c4b7')=>{const p=deferensParts.find(p=>p.id==='dd-s-'+id);return `<g data-part="${p.id}" role="button" tabindex="0" aria-label="${p.name}" aria-pressed="false"><rect class="focus" x="${x}" y="${y}" width="${w}" height="84" rx="12" fill="${fill}" stroke="#b8ad9a"/>${lines.map((t,i)=>`<text x="${x+15}" y="${y+28+i*22}" font-size="14">${t}</text>`).join('')}</g>`;};
+
+ const folded=(r,a)=>Array.from({length:181},(_,i)=>{const t=i/180*Math.PI*2,rad=r+a*Math.cos(6*t);return (i?'L':'M')+(270+rad*Math.cos(t)).toFixed(2)+' '+(310+rad*Math.sin(t)).toFixed(2);}).join('')+'Z';
+ const dots=(r)=>Array.from({length:16},(_,i)=>{const t=i/16*Math.PI*2;return `<circle cx="${270+r*Math.cos(t)}" cy="${310+r*Math.sin(t)}" r="4" fill="#a39577"/>`;}).join('');
+ const microvilli=[245,267,289,311,333,355,395,417,439,461,483,505,547,569,591,613,635,657].map((x,i)=>`<path d="M${x} 893q-7 -25 3 -${48+i%3*5}"/>`).join('');
+ return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1810" role="group" aria-labelledby="dd-title dd-desc"><title id="dd-title">Ductus deferens folded lining, selected wall plan and epithelial cells</title><desc id="dd-desc">Original unscaled relationships separate from source surfaces. A selected shaft cross-section shows folded mucosa around a lumen, lamina propria and three illustrative smooth-muscle orientations, inner longitudinal, middle circular and outer longitudinal, with adventitia outside. This wall plan is not universal along the duct. A separate epithelial strip has tall principal cells with nonmotile stereocilia and short basal cells. Both contact basal lamina; short cells do not reach the lumen. Supporting tissue and muscle remain outside. No source section, patent connection, contraction, measured transport or fertility assessment.</desc><rect width="900" height="1810" fill="#f6f5eb"/><g fill="#4b5344" font-family="Arial,sans-serif">
+ <text x="35" y="35" font-size="14" letter-spacing="2">DUCTUS DEFERENS · FOLDS, WALL AND LINING CELLS</text><text x="35" y="62" font-size="12">Original concepts · shapes, thicknesses and cell proportions are not measured</text>
+ <text x="35" y="111" font-size="14" letter-spacing="1.2">SELECTED SHAFT WALL PLAN · TRANSVERSE SECTION CONCEPT</text>
+ <circle cx="270" cy="310" r="170" fill="#e2d8bd"/><circle cx="270" cy="310" r="153" fill="#c6b99b"/><circle cx="270" cy="310" r="132" fill="#d9c4a7"/><circle cx="270" cy="310" r="111" fill="#c6b99b"/><circle cx="270" cy="310" r="91" fill="#e6dcc7"/>${dots(143)}${dots(101)}
+ <g stroke="#ae997c" stroke-width="3" fill="none"><path d="M191 218A122 122 0 0 1 349 218M150 299A122 122 0 0 1 181 227M178 391A122 122 0 0 0 363 389M389 285A122 122 0 0 1 391 336"/></g>
+ <path d="${folded(75,10)}" fill="#cbd5be" stroke="#a3977d" stroke-width="2"/><path d="${folded(61,10)}" fill="#faf8ed"/>
+ <g stroke="#a99d86" stroke-width="1.5" fill="none"><path d="M403 242L495 216M389 290L495 276M365 340L495 336M438 350L495 396"/></g>
+ <text x="510" y="211" font-size="14">Outer longitudinal muscle</text><text x="510" y="271" font-size="14">Middle circular muscle</text><text x="510" y="331" font-size="14">Inner longitudinal muscle</text><text x="510" y="391" font-size="14">Adventitia outside the wall</text>
+ <text x="510" y="434" font-size="12">Dots: longitudinal fibres in cross-section</text><text x="510" y="455" font-size="12">Arcs: selected circular orientation</text>
+ <text x="80" y="510" font-size="12">Folded mucosa borders a plane-dependent lumen; a star shape is not a patency test.</text>
+ ${card('folds',35,540,395,['Folded mucosa','Illustrative section profile'])}${card('lumen',470,540,395,['Lumen','Space inside the apical lining'],'#e6dfcc')}
+ ${card('inner-longitudinal',35,645,260,['Inner longitudinal muscle','Selected shaft wall plan'],'#c6b99b')}${card('middle-circular',320,645,260,['Middle circular muscle','Orientation around the lumen'],'#d9c4a7')}${card('outer-longitudinal',605,645,260,['Outer longitudinal muscle','Regional variation applies'],'#c6b99b')}
+ <text x="35" y="791" font-size="14" letter-spacing="1.2">SEPARATE EPITHELIAL STRIP · SELECTED CELL RELATIONSHIPS</text>
+ <text x="35" y="822" font-size="12">Pseudostratified appearance: nuclei at varied heights, with cells sharing the basal boundary.</text>
+ <rect x="220" y="849" width="460" height="400" fill="#f2eadd"/><text x="35" y="878" font-size="13">Luminal space</text>
+ <path d="M220 1195V895Q295 881 373 893V1195Z" fill="#c7d1bd" stroke="#96a18b" stroke-width="2"/><path d="M373 1195V893Q455 880 526 895V1195Z" fill="#dce1cb" stroke="#a7af97" stroke-width="2"/><path d="M526 1195V895Q605 880 680 892V1195Z" fill="#c7d1bd" stroke="#96a18b" stroke-width="2"/>
+ <g stroke="#84967a" stroke-width="3" stroke-linecap="round" fill="none">${microvilli}</g>
+ <ellipse cx="290" cy="1070" rx="19" ry="30" fill="#a9b59a"/><ellipse cx="455" cy="1100" rx="19" ry="30" fill="#b6c0a3"/><ellipse cx="608" cy="1045" rx="19" ry="30" fill="#a9b59a"/>
+ <path d="M335 1195Q332 1135 373 1131Q416 1135 411 1195Z" fill="#d4b7a6" stroke="#af9788" stroke-width="2"/><path d="M488 1195Q485 1135 526 1131Q569 1135 564 1195Z" fill="#d4b7a6" stroke="#af9788" stroke-width="2"/><ellipse cx="373" cy="1169" rx="17" ry="12" fill="#b59886"/><ellipse cx="526" cy="1169" rx="17" ry="12" fill="#b59886"/>
+ <path d="M218 1198H682" stroke="#92826b" stroke-width="5"/>
+ <g stroke="#b4aa8e" stroke-width="2"><path d="M245 1231l25 -9M440 1228l24 10M570 1235l25 -8"/></g><path d="M322 1234q21-22 45-5t29-6" stroke="#ae8f84" stroke-width="4" fill="none"/>
+ <text x="35" y="1275" font-size="12">Basal lamina below cells · lamina propria outside · smooth muscle farther out</text>
+ ${card('epithelium',35,1310,260,['Pseudostratified lining','Appearance of layering'])}${card('principal',320,1310,260,['Principal cell','Tall cell with apical surface'],'#c7d1bd')}${card('basal',605,1310,260,['Basal cell','Short basal example'])}
+ ${card('stereocilia',35,1415,260,['Nonmotile stereocilia','Long microvilli'],'#d3d9bf')}${card('basal-lamina',320,1415,260,['Basal lamina','Extracellular basal support'],'#d7c8b0')}${card('lamina-propria',605,1415,260,['Lamina propria','Connective tissue of mucosa'],'#e6dcc7')}
+ ${card('adventitia',35,1520,395,['Adventitia','Outer connective-tissue context'],'#e2d8bd')}
+ <text x="35" y="1655" font-size="12">The wall plan is a selected example; the ampulla and other regions differ.</text><text x="35" y="1685" font-size="12">No source microscopic registration, joined patent lumen, measured contraction or transport.</text><text x="35" y="1715" font-size="12">Separate from the epididymis and seminal vesicle studies; no assembled reproductive tract.</text><text x="35" y="1745" font-size="12">No cell ratios, clinical inference or fertility assessment.</text></g></svg>`;
+}

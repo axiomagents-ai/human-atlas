@@ -1,0 +1,36 @@
+[
+  {
+    "file": "FJ3137.obj",
+    "element": "FJ3137",
+    "concept": "FMA19388",
+    "side": "left",
+    "id": "sv-male-l-0",
+    "name": "Left seminal vesicle",
+    "sourceId": "bp3d-seminal",
+    "archiveMember": "isa_BP3D_4.0_obj_99/FJ3137.obj",
+    "archiveURL": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_BP3D_4.0_obj_99.zip",
+    "bytes": 24912,
+    "sha256": "e14aff1615aec623f98d769cb60894fb0e859ae0a0e0967a7b5757909afc50eb",
+    "metadata": "isa_element_parts.txt",
+    "metadataSHA256": "a3de74423f943b0d724ae8f59b3a817f87c423a544f8db98113b1980817cbeaf",
+    "sourceVersion": "BodyParts3D4.0 IS-A99 supplied reduced OBJ",
+    "retainedRepositoryPath": "docs/source-archive/bp3d-seminal/FJ3137.obj"
+  },
+  {
+    "file": "FJ3143.obj",
+    "element": "FJ3143",
+    "concept": "FMA19387",
+    "side": "right",
+    "id": "sv-male-r-0",
+    "name": "Right seminal vesicle",
+    "sourceId": "bp3d-seminal",
+    "archiveMember": "isa_BP3D_4.0_obj_99/FJ3143.obj",
+    "archiveURL": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_BP3D_4.0_obj_99.zip",
+    "bytes": 24339,
+    "sha256": "183e4a11e0a75a76dcdaf33f46afb7f5f30430c5e0b1ff19237be1ebef7e72ba",
+    "metadata": "isa_element_parts.txt",
+    "metadataSHA256": "a3de74423f943b0d724ae8f59b3a817f87c423a544f8db98113b1980817cbeaf",
+    "sourceVersion": "BodyParts3D4.0 IS-A99 supplied reduced OBJ",
+    "retainedRepositoryPath": "docs/source-archive/bp3d-seminal/FJ3143.obj"
+  }
+]

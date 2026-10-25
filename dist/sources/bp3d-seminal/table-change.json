@@ -1,0 +1,35 @@
+{
+  "date": "2026-10-25",
+  "earlierRepositoryPath": "dist/sources/bp3d-detail/isa_element_parts.txt",
+  "earlierSHA256": "ff0df5b446ab3cf5e6f7edeff2ee6ec181bee18ec6e71c0e964c7d72681e8761",
+  "earlierRows": 28132,
+  "retainedTable": "isa_element_parts.txt",
+  "retainedSnapshotDate": "2026-10-24",
+  "retainedSHA256": "a3de74423f943b0d724ae8f59b3a817f87c423a544f8db98113b1980817cbeaf",
+  "retainedRows": 29549,
+  "wholeTableByteIdentical": false,
+  "selectedMappingsIdentical": true,
+  "selectedMappings": [
+    {
+      "concept id": "FMA19386",
+      "name": "seminal vesicle",
+      "element file id": "FJ3137"
+    },
+    {
+      "concept id": "FMA19386",
+      "name": "seminal vesicle",
+      "element file id": "FJ3143"
+    },
+    {
+      "concept id": "FMA19387",
+      "name": "right seminal vesicle",
+      "element file id": "FJ3143"
+    },
+    {
+      "concept id": "FMA19388",
+      "name": "left seminal vesicle",
+      "element file id": "FJ3137"
+    }
+  ],
+  "otherModulesModified": false
+}

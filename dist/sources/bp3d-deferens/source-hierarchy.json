@@ -1,0 +1,44 @@
+[
+  {
+    "file": "FJ3135.obj",
+    "objectNames": [],
+    "groupNames": [
+      "grp1"
+    ],
+    "otherStatements": {
+      "usemtl": 1
+    },
+    "sourceHeader": {
+      "Compatibility version": "4.0",
+      "File ID": "FJ3135",
+      "Representation ID": "BP8796",
+      "Build-up logic": "FMA 3.0 is_a",
+      "Concept ID": "FMA19236",
+      "English name": "Left deferent duct",
+      "Bounds(mm)": "(2.551700,-154.805000,694.599000)-(102.625000,-52.562500,857.811000)",
+      "Volume(cm3)": "4.874000"
+    },
+    "sourceTransform": "No node transform; documented unit/axis conversion only."
+  },
+  {
+    "file": "FJ3140.obj",
+    "objectNames": [],
+    "groupNames": [
+      "grp1"
+    ],
+    "otherStatements": {
+      "usemtl": 1
+    },
+    "sourceHeader": {
+      "Compatibility version": "4.0",
+      "File ID": "FJ3140",
+      "Representation ID": "BP9116",
+      "Build-up logic": "FMA 3.0 is_a",
+      "Concept ID": "FMA19235",
+      "English name": "Right deferent duct",
+      "Bounds(mm)": "(-84.084300,-154.479000,694.590000)-(-3.898100,-52.963600,860.940000)",
+      "Volume(cm3)": "3.845200"
+    },
+    "sourceTransform": "No node transform; documented unit/axis conversion only."
+  }
+]

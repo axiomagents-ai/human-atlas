@@ -1,0 +1,430 @@
+[
+  {
+    "id": "dd-male-l-0",
+    "reference": "male",
+    "group": "left",
+    "side": "left",
+    "sourceSide": "left",
+    "role": "FMA19236",
+    "sourceId": "bp3d-deferens",
+    "sourceFile": "FJ3135.obj",
+    "sourceMesh": "FJ3135",
+    "sourceNode": null,
+    "sourceParent": null,
+    "sourceName": "Left deferent duct",
+    "sourceLabel": "Left deferent duct",
+    "sourceConcept": "FMA19236",
+    "sourceHeader": {
+      "Compatibility version": "4.0",
+      "File ID": "FJ3135",
+      "Representation ID": "BP8796",
+      "Build-up logic": "FMA 3.0 is_a",
+      "Concept ID": "FMA19236",
+      "English name": "Left deferent duct",
+      "Bounds(mm)": "(2.551700,-154.805000,694.599000)-(102.625000,-52.562500,857.811000)",
+      "Volume(cm3)": "4.874000"
+    },
+    "sourceHeaderComments": [
+      "#",
+      "# The license for this database is specified in the Creative Commons Attribution-Share Alike 2.1 Japan. If you use data from this database, please be sure attribute this database as follows: \"BodyParts3D, (c)  The Database Center for Life Science licensed under CC Attribution-Share Alike 2.1 Japan\".",
+      "# http://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+      "#",
+      "#",
+      "# Compatibility version : 4.0",
+      "# File ID : FJ3135",
+      "# Representation ID : BP8796",
+      "# Build-up logic : FMA 3.0 is_a",
+      "# Concept ID : FMA19236",
+      "# English name : Left deferent duct",
+      "# Bounds(mm): (2.551700,-154.805000,694.599000)-(102.625000,-52.562500,857.811000)",
+      "# Volume(cm3): 4.874000",
+      "#"
+    ],
+    "sourceExtras": {
+      "Compatibility version": "4.0",
+      "File ID": "FJ3135",
+      "Representation ID": "BP8796",
+      "Build-up logic": "FMA 3.0 is_a",
+      "Concept ID": "FMA19236",
+      "English name": "Left deferent duct",
+      "Bounds(mm)": "(2.551700,-154.805000,694.599000)-(102.625000,-52.562500,857.811000)",
+      "Volume(cm3)": "4.874000"
+    },
+    "sourceAttributes": {
+      "positions": "v",
+      "normals": "vn",
+      "faces": "f"
+    },
+    "sourceSHA256": "75091a49ea2b9d0074eab9564d9d484094c82006a2e10bcb7d4f5f1c4e2b5648",
+    "identityUncertain": false,
+    "provenanceConflict": false,
+    "bytes": 83086,
+    "vertices": 863,
+    "positions": 863,
+    "normals": 863,
+    "triangles": 1110,
+    "sourcePositionFloat64SHA256": "7093e59f3fd9e4c47bc27b555da58b1f2e7b54e71dc8c1b878a3ca2d10465aab",
+    "sourceNormalFloat64SHA256": "28991a0387e160fbbd8a1ec576ac726fe169a44e96f5c9d073a3b3e24c2be134",
+    "positionSHA256": "99a86be9e0b7595b06b5036a48ec026c3665d01941fd609f5a28445630af34b9",
+    "normalSHA256": "6b3d0b58c4e70272ee73737307d94a408db8d52bd2dc02a1707523a69c4db718",
+    "indexSHA256": "142764d7a8f877c6c0c8a84f4dd7166689a593d1ab3a43fb657c0d319d28a04b",
+    "convertedPositionSHA256": "99a86be9e0b7595b06b5036a48ec026c3665d01941fd609f5a28445630af34b9",
+    "convertedNormalSHA256": "6b3d0b58c4e70272ee73737307d94a408db8d52bd2dc02a1707523a69c4db718",
+    "u32IndexSHA256": "142764d7a8f877c6c0c8a84f4dd7166689a593d1ab3a43fb657c0d319d28a04b",
+    "sourceBoundsMM": [
+      [
+        2.55171,
+        -154.805,
+        694.599
+      ],
+      [
+        102.625,
+        -52.5625,
+        857.811
+      ]
+    ],
+    "bounds": [
+      [
+        0.0025517100002616644,
+        0.6945989727973938,
+        0.05256250128149986
+      ],
+      [
+        0.10262499749660492,
+        0.8578109741210938,
+        0.1548050045967102
+      ]
+    ],
+    "convertedBoundsM": [
+      [
+        0.0025517100002616644,
+        0.6945989727973938,
+        0.05256250128149986
+      ],
+      [
+        0.10262499749660492,
+        0.8578109741210938,
+        0.1548050045967102
+      ]
+    ],
+    "sourceIndexTopology": {
+      "vertices": 863,
+      "usedVertices": 863,
+      "edges": 1977,
+      "faces": 1110,
+      "boundaryEdges": 624,
+      "nonManifoldEdges": 0,
+      "maximumEdgeIncidence": 2,
+      "inconsistentWindingEdges": 0,
+      "connectedComponents": 32,
+      "eulerCharacteristic": -4
+    },
+    "sourceCoordinateWeldedTopology": {
+      "vertices": 555,
+      "usedVertices": 555,
+      "edges": 1665,
+      "faces": 1110,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "maximumEdgeIncidence": 2,
+      "inconsistentWindingEdges": 0,
+      "connectedComponents": 1,
+      "eulerCharacteristic": 0
+    },
+    "coordinateWeldedTopology": {
+      "vertices": 555,
+      "usedVertices": 555,
+      "edges": 1665,
+      "faces": 1110,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "maximumEdgeIncidence": 2,
+      "inconsistentWindingEdges": 0,
+      "connectedComponents": 1,
+      "eulerCharacteristic": 0
+    },
+    "sourceIndexBoundaryEdges": 624,
+    "sourceIndexNonManifoldEdges": 0,
+    "coordinateWeldedBoundaryEdges": 0,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaSourceTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicatePositionOnlyTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0,
+    "duplicateUnorientedPositionNormalTriangles": 0,
+    "sourceDuplicatePositionOnlyTriangles": 0,
+    "normalLengthRange": [
+      0.9999992847442627,
+      1.0000007152557373
+    ],
+    "allConceptMappings": [
+      {
+        "concept id": "FMA19234",
+        "name": "deferent duct",
+        "element file id": "FJ3135"
+      },
+      {
+        "concept id": "FMA19236",
+        "name": "left deferent duct",
+        "element file id": "FJ3135"
+      },
+      {
+        "concept id": "FMA30320",
+        "name": "duct",
+        "element file id": "FJ3135"
+      },
+      {
+        "concept id": "FMA61775",
+        "name": "physical anatomical entity",
+        "element file id": "FJ3135"
+      },
+      {
+        "concept id": "FMA62955",
+        "name": "anatomical entity",
+        "element file id": "FJ3135"
+      },
+      {
+        "concept id": "FMA67135",
+        "name": "anatomical structure",
+        "element file id": "FJ3135"
+      },
+      {
+        "concept id": "FMA67165",
+        "name": "material anatomical entity",
+        "element file id": "FJ3135"
+      },
+      {
+        "concept id": "FMA67619",
+        "name": "organ region",
+        "element file id": "FJ3135"
+      },
+      {
+        "concept id": "FMA82472",
+        "name": "cardinal organ part",
+        "element file id": "FJ3135"
+      },
+      {
+        "concept id": "FMA86140",
+        "name": "organ segment",
+        "element file id": "FJ3135"
+      }
+    ],
+    "sourceFrame": "BodyParts3D adult male whole-body coordinates; (x,z,-y)/1000 to metres, Float32; no app registration",
+    "ontologyLabel": "Left deferent duct"
+  },
+  {
+    "id": "dd-male-r-0",
+    "reference": "male",
+    "group": "right",
+    "side": "right",
+    "sourceSide": "right",
+    "role": "FMA19235",
+    "sourceId": "bp3d-deferens",
+    "sourceFile": "FJ3140.obj",
+    "sourceMesh": "FJ3140",
+    "sourceNode": null,
+    "sourceParent": null,
+    "sourceName": "Right deferent duct",
+    "sourceLabel": "Right deferent duct",
+    "sourceConcept": "FMA19235",
+    "sourceHeader": {
+      "Compatibility version": "4.0",
+      "File ID": "FJ3140",
+      "Representation ID": "BP9116",
+      "Build-up logic": "FMA 3.0 is_a",
+      "Concept ID": "FMA19235",
+      "English name": "Right deferent duct",
+      "Bounds(mm)": "(-84.084300,-154.479000,694.590000)-(-3.898100,-52.963600,860.940000)",
+      "Volume(cm3)": "3.845200"
+    },
+    "sourceHeaderComments": [
+      "#",
+      "# The license for this database is specified in the Creative Commons Attribution-Share Alike 2.1 Japan. If you use data from this database, please be sure attribute this database as follows: \"BodyParts3D, (c)  The Database Center for Life Science licensed under CC Attribution-Share Alike 2.1 Japan\".",
+      "# http://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+      "#",
+      "#",
+      "# Compatibility version : 4.0",
+      "# File ID : FJ3140",
+      "# Representation ID : BP9116",
+      "# Build-up logic : FMA 3.0 is_a",
+      "# Concept ID : FMA19235",
+      "# English name : Right deferent duct",
+      "# Bounds(mm): (-84.084300,-154.479000,694.590000)-(-3.898100,-52.963600,860.940000)",
+      "# Volume(cm3): 3.845200",
+      "#"
+    ],
+    "sourceExtras": {
+      "Compatibility version": "4.0",
+      "File ID": "FJ3140",
+      "Representation ID": "BP9116",
+      "Build-up logic": "FMA 3.0 is_a",
+      "Concept ID": "FMA19235",
+      "English name": "Right deferent duct",
+      "Bounds(mm)": "(-84.084300,-154.479000,694.590000)-(-3.898100,-52.963600,860.940000)",
+      "Volume(cm3)": "3.845200"
+    },
+    "sourceAttributes": {
+      "positions": "v",
+      "normals": "vn",
+      "faces": "f"
+    },
+    "sourceSHA256": "f5fa6eca33541ceffdd87a910e4fb2e804f3bcd4418ee06555dcbb0b60aa581d",
+    "identityUncertain": false,
+    "provenanceConflict": false,
+    "bytes": 74666,
+    "vertices": 787,
+    "positions": 787,
+    "normals": 787,
+    "triangles": 944,
+    "sourcePositionFloat64SHA256": "e074e924e40264ebd8b1d91e73ece88cc08269b33acb9a040b48c6abe7ae1879",
+    "sourceNormalFloat64SHA256": "d4919ddf4ef5df126af88db0e4de5e29669f6fb5200918c1a40b5eafc8671296",
+    "positionSHA256": "f6236758a5088bc5b7c299a5a90d2d536edc3b3e1c27b56ffdd2a42422a2ce6a",
+    "normalSHA256": "faf8efccfa00309b74b3499227e3d7459b66a17e252d1aa1cedf741ea75ec1e7",
+    "indexSHA256": "b864e09fbf434de87230e11673f6d7690979ada35c6c8070c8bcab84d0b5b7f7",
+    "convertedPositionSHA256": "f6236758a5088bc5b7c299a5a90d2d536edc3b3e1c27b56ffdd2a42422a2ce6a",
+    "convertedNormalSHA256": "faf8efccfa00309b74b3499227e3d7459b66a17e252d1aa1cedf741ea75ec1e7",
+    "u32IndexSHA256": "b864e09fbf434de87230e11673f6d7690979ada35c6c8070c8bcab84d0b5b7f7",
+    "sourceBoundsMM": [
+      [
+        -84.0843,
+        -154.479,
+        694.59
+      ],
+      [
+        -3.89807,
+        -52.9636,
+        860.94
+      ]
+    ],
+    "bounds": [
+      [
+        -0.08408430218696594,
+        0.6945899724960327,
+        0.05296359956264496
+      ],
+      [
+        -0.0038980699609965086,
+        0.8609399795532227,
+        0.1544789969921112
+      ]
+    ],
+    "convertedBoundsM": [
+      [
+        -0.08408430218696594,
+        0.6945899724960327,
+        0.05296359956264496
+      ],
+      [
+        -0.0038980699609965086,
+        0.8609399795532227,
+        0.1544789969921112
+      ]
+    ],
+    "sourceIndexTopology": {
+      "vertices": 787,
+      "usedVertices": 787,
+      "edges": 1712,
+      "faces": 944,
+      "boundaryEdges": 592,
+      "nonManifoldEdges": 0,
+      "maximumEdgeIncidence": 2,
+      "inconsistentWindingEdges": 0,
+      "connectedComponents": 48,
+      "eulerCharacteristic": 19
+    },
+    "sourceCoordinateWeldedTopology": {
+      "vertices": 472,
+      "usedVertices": 472,
+      "edges": 1416,
+      "faces": 944,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "maximumEdgeIncidence": 2,
+      "inconsistentWindingEdges": 0,
+      "connectedComponents": 1,
+      "eulerCharacteristic": 0
+    },
+    "coordinateWeldedTopology": {
+      "vertices": 472,
+      "usedVertices": 472,
+      "edges": 1416,
+      "faces": 944,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "maximumEdgeIncidence": 2,
+      "inconsistentWindingEdges": 0,
+      "connectedComponents": 1,
+      "eulerCharacteristic": 0
+    },
+    "sourceIndexBoundaryEdges": 592,
+    "sourceIndexNonManifoldEdges": 0,
+    "coordinateWeldedBoundaryEdges": 0,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaSourceTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicatePositionOnlyTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0,
+    "duplicateUnorientedPositionNormalTriangles": 0,
+    "sourceDuplicatePositionOnlyTriangles": 0,
+    "normalLengthRange": [
+      0.9999992251396179,
+      1.0000005960464478
+    ],
+    "allConceptMappings": [
+      {
+        "concept id": "FMA19234",
+        "name": "deferent duct",
+        "element file id": "FJ3140"
+      },
+      {
+        "concept id": "FMA19235",
+        "name": "right deferent duct",
+        "element file id": "FJ3140"
+      },
+      {
+        "concept id": "FMA30320",
+        "name": "duct",
+        "element file id": "FJ3140"
+      },
+      {
+        "concept id": "FMA61775",
+        "name": "physical anatomical entity",
+        "element file id": "FJ3140"
+      },
+      {
+        "concept id": "FMA62955",
+        "name": "anatomical entity",
+        "element file id": "FJ3140"
+      },
+      {
+        "concept id": "FMA67135",
+        "name": "anatomical structure",
+        "element file id": "FJ3140"
+      },
+      {
+        "concept id": "FMA67165",
+        "name": "material anatomical entity",
+        "element file id": "FJ3140"
+      },
+      {
+        "concept id": "FMA67619",
+        "name": "organ region",
+        "element file id": "FJ3140"
+      },
+      {
+        "concept id": "FMA82472",
+        "name": "cardinal organ part",
+        "element file id": "FJ3140"
+      },
+      {
+        "concept id": "FMA86140",
+        "name": "organ segment",
+        "element file id": "FJ3140"
+      }
+    ],
+    "sourceFrame": "BodyParts3D adult male whole-body coordinates; (x,z,-y)/1000 to metres, Float32; no app registration",
+    "ontologyLabel": "Right deferent duct"
+  }
+]

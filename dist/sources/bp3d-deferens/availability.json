@@ -1,0 +1,93 @@
+{
+  "date": "2026-10-25",
+  "snapshotDate": "2026-10-24",
+  "reusePolicy": "Retained bounded HRA/catalogue and publisher snapshots; no repeated remote search and no claim of remote freshness today.",
+  "upstreamCommit": "b036a91aaf7234f462b1249d4a5f4fb0e982f412",
+  "retainedHead": "b036a91aaf7234f462b1249d4a5f4fb0e982f412",
+  "hra": {
+    "paths": 2292,
+    "truncated": false,
+    "matchingPaths": [],
+    "retainedCatalogEntries": 88,
+    "retainedCatalogMatches": [],
+    "catalogReceipt": "hra-current-catalog-receipt.json",
+    "namePattern": "deferen|deferent|ductus[ _-]?defer|vas[ _-]?defer"
+  },
+  "bodyParts3D": {
+    "tables": {
+      "isa_parts_list_e.txt": {
+        "bytes": 128086,
+        "sha256": "ab7796deedd49205e77f3609a1cb8c53e2bbee14ecb5c9a6ca05227469780513",
+        "rows": 2905,
+        "matches": [
+          {
+            "concept id": "FMA19234",
+            "representation id": "BP8797",
+            "en": "deferent duct"
+          },
+          {
+            "concept id": "FMA19235",
+            "representation id": "BP9116",
+            "en": "right deferent duct"
+          },
+          {
+            "concept id": "FMA19236",
+            "representation id": "BP8796",
+            "en": "left deferent duct"
+          }
+        ]
+      },
+      "isa_element_parts.txt": {
+        "bytes": 1142159,
+        "sha256": "a3de74423f943b0d724ae8f59b3a817f87c423a544f8db98113b1980817cbeaf",
+        "rows": 29549,
+        "matches": [
+          {
+            "concept id": "FMA19234",
+            "name": "deferent duct",
+            "element file id": "FJ3135"
+          },
+          {
+            "concept id": "FMA19234",
+            "name": "deferent duct",
+            "element file id": "FJ3140"
+          },
+          {
+            "concept id": "FMA19235",
+            "name": "right deferent duct",
+            "element file id": "FJ3140"
+          },
+          {
+            "concept id": "FMA19236",
+            "name": "left deferent duct",
+            "element file id": "FJ3135"
+          }
+        ]
+      },
+      "partof_parts_list_e.txt": {
+        "bytes": 59351,
+        "sha256": "9224080557053e6f1322f1e13ab27f0ecde0db19bb3b505f0631afad230eeebd",
+        "rows": 1368,
+        "matches": []
+      },
+      "partof_element_parts.txt": {
+        "bytes": 651179,
+        "sha256": "3f5f6df1028eb122b30de77c711597b6bb8e5541658e5985859fd228adbf88ea",
+        "rows": 17943,
+        "matches": []
+      }
+    },
+    "objects": [
+      "FJ3135.obj",
+      "FJ3140.obj"
+    ],
+    "selectedElements": 2,
+    "aggregate": "FMA19234/BP8797 maps to the exact two side-specific elements and is excluded as duplicate ownership."
+  },
+  "sourceChoice": "BodyParts3D4.0 constructed adult male IS-A99 supplied reduced source meshes",
+  "referenceCoverage": {
+    "male": 2,
+    "otherReference": 0
+  },
+  "scopeLimit": "No ductus deferens geometry in these bounded retained HRA path/catalogue snapshots. Not a universal absence claim. No functional duct joins, patent source lumen, microscopic structure or clinical interpretation inferred."
+}

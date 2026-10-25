@@ -1,0 +1,50 @@
+{
+  "date": "2026-10-25",
+  "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_BP3D_4.0_obj_99.zip",
+  "archiveBytes": 142903898,
+  "fullArchiveSHA256": "40665852c49f218326590e204db91064a1ecfc3c6f8cbd7bbbcaac62c7cd409e",
+  "expectedArchiveSHA256": "40665852c49f218326590e204db91064a1ecfc3c6f8cbd7bbbcaac62c7cd409e",
+  "fullArchiveSHA256Verified": true,
+  "verification": "Retained full official archive independently rehashed and all member CRCs rechecked on 25 October 2026.",
+  "members": 2234,
+  "objMembers": 2234,
+  "selected": [
+    {
+      "file": "FJ3137.obj",
+      "archiveMember": "isa_BP3D_4.0_obj_99/FJ3137.obj",
+      "crc32": "19d2bfe0",
+      "compressedBytes": 8768,
+      "bytes": 24912,
+      "sha256": "e14aff1615aec623f98d769cb60894fb0e859ae0a0e0967a7b5757909afc50eb",
+      "sourceHeader": {
+        "Compatibility version": "4.0",
+        "File ID": "FJ3137",
+        "Representation ID": "BP9064",
+        "Build-up logic": "FMA 3.0 is_a",
+        "Concept ID": "FMA19388",
+        "English name": "Left seminal vesicle",
+        "Bounds(mm)": "(2.358500,-74.958300,788.843000)-(34.014000,-55.222800,818.317000)",
+        "Volume(cm3)": "1.882500"
+      }
+    },
+    {
+      "file": "FJ3143.obj",
+      "archiveMember": "isa_BP3D_4.0_obj_99/FJ3143.obj",
+      "crc32": "745f20f0",
+      "compressedBytes": 8551,
+      "bytes": 24339,
+      "sha256": "183e4a11e0a75a76dcdaf33f46afb7f5f30430c5e0b1ff19237be1ebef7e72ba",
+      "sourceHeader": {
+        "Compatibility version": "4.0",
+        "File ID": "FJ3143",
+        "Representation ID": "BP8530",
+        "Build-up logic": "FMA 3.0 is_a",
+        "Concept ID": "FMA19387",
+        "English name": "Right seminal vesicle",
+        "Bounds(mm)": "(-35.323800,-75.052100,788.881000)-(-3.631500,-54.870600,818.284000)",
+        "Volume(cm3)": "1.942500"
+      }
+    }
+  ],
+  "retention": "Full ZIP excluded from delivery/repository; exact selected raw OBJs and source receipts retained."
+}

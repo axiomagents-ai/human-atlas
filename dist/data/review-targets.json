@@ -1,5 +1,5 @@
 {
-  "version": "0.33.0",
+  "version": "0.34.0",
   "modules": [
     {
       "id": "body",
@@ -9181,6 +9181,236 @@
           "id": "epididymis-lumen",
           "name": "Which item is the epididymal duct lumen?",
           "href": "learn.html#mode=practice&question=epididymis-lumen",
+          "reference": null
+        }
+      ]
+    },
+    {
+      "id": "deferens",
+      "title": "Ductus deferens & separate tissue concepts",
+      "href": "deferens.html",
+      "targets": [
+        {
+          "id": "dd-male-l-0",
+          "name": "Left deferent duct",
+          "href": "deferens.html#structure=dd-male-l-0",
+          "reference": "bp3d-deferens"
+        },
+        {
+          "id": "dd-male-r-0",
+          "name": "Right deferent duct",
+          "href": "deferens.html#structure=dd-male-r-0",
+          "reference": "bp3d-deferens"
+        },
+        {
+          "id": "dd-s-folds",
+          "name": "Folded mucosa",
+          "href": "deferens.html#stage=micro&part=dd-s-folds",
+          "reference": "dd-leeds-wall"
+        },
+        {
+          "id": "dd-s-lumen",
+          "name": "Duct lumen",
+          "href": "deferens.html#stage=micro&part=dd-s-lumen",
+          "reference": "dd-columbia-lumen"
+        },
+        {
+          "id": "dd-s-epithelium",
+          "name": "Pseudostratified columnar lining",
+          "href": "deferens.html#stage=micro&part=dd-s-epithelium",
+          "reference": "dd-yale-wall"
+        },
+        {
+          "id": "dd-s-principal",
+          "name": "Principal cell",
+          "href": "deferens.html#stage=micro&part=dd-s-principal",
+          "reference": "dd-minnesota-cells"
+        },
+        {
+          "id": "dd-s-basal",
+          "name": "Basal cell",
+          "href": "deferens.html#stage=micro&part=dd-s-basal",
+          "reference": "dd-minnesota-cells"
+        },
+        {
+          "id": "dd-s-stereocilia",
+          "name": "Stereocilia",
+          "href": "deferens.html#stage=micro&part=dd-s-stereocilia",
+          "reference": "dd-minnesota-cells"
+        },
+        {
+          "id": "dd-s-basal-lamina",
+          "name": "Epithelial basal lamina",
+          "href": "deferens.html#stage=micro&part=dd-s-basal-lamina",
+          "reference": "dd-leeds-polarity"
+        },
+        {
+          "id": "dd-s-lamina-propria",
+          "name": "Lamina propria",
+          "href": "deferens.html#stage=micro&part=dd-s-lamina-propria",
+          "reference": "dd-leeds-wall"
+        },
+        {
+          "id": "dd-s-inner-longitudinal",
+          "name": "Inner longitudinal muscle",
+          "href": "deferens.html#stage=micro&part=dd-s-inner-longitudinal",
+          "reference": "dd-columbia-lumen"
+        },
+        {
+          "id": "dd-s-middle-circular",
+          "name": "Middle circular muscle",
+          "href": "deferens.html#stage=micro&part=dd-s-middle-circular",
+          "reference": "dd-leeds-wall"
+        },
+        {
+          "id": "dd-s-outer-longitudinal",
+          "name": "Outer longitudinal muscle",
+          "href": "deferens.html#stage=micro&part=dd-s-outer-longitudinal",
+          "reference": "dd-yale-wall"
+        },
+        {
+          "id": "dd-s-adventitia",
+          "name": "Connective-tissue adventitia",
+          "href": "deferens.html#stage=micro&part=dd-s-adventitia",
+          "reference": "dd-yale-wall"
+        },
+        {
+          "id": "deferens-folds",
+          "name": "What can produce the star-like lumen in a ductus section?",
+          "href": "learn.html#mode=practice&question=deferens-folds",
+          "reference": null
+        },
+        {
+          "id": "deferens-stereocilia",
+          "name": "What are ductus stereocilia?",
+          "href": "learn.html#mode=practice&question=deferens-stereocilia",
+          "reference": null
+        },
+        {
+          "id": "deferens-muscle",
+          "name": "Which orientation occupies the middle coat in the selected wall plan?",
+          "href": "learn.html#mode=practice&question=deferens-muscle",
+          "reference": null
+        },
+        {
+          "id": "deferens-adventitia",
+          "name": "Where is the adventitia?",
+          "href": "learn.html#mode=practice&question=deferens-adventitia",
+          "reference": null
+        }
+      ]
+    },
+    {
+      "id": "seminal",
+      "title": "Seminal vesicle & separate tissue concepts",
+      "href": "seminal.html",
+      "targets": [
+        {
+          "id": "sv-male-l-0",
+          "name": "Left seminal vesicle",
+          "href": "seminal.html#structure=sv-male-l-0",
+          "reference": "bp3d-seminal"
+        },
+        {
+          "id": "sv-male-r-0",
+          "name": "Right seminal vesicle",
+          "href": "seminal.html#structure=sv-male-r-0",
+          "reference": "bp3d-seminal"
+        },
+        {
+          "id": "sv-s-folds",
+          "name": "Highly folded mucosa",
+          "href": "seminal.html#stage=micro&part=sv-s-folds",
+          "reference": "sv-yale-spaces"
+        },
+        {
+          "id": "sv-s-profiles",
+          "name": "Apparent separate cavities",
+          "href": "seminal.html#stage=micro&part=sv-s-profiles",
+          "reference": "sv-columbia-folds"
+        },
+        {
+          "id": "sv-s-epithelium",
+          "name": "Variable columnar lining",
+          "href": "seminal.html#stage=micro&part=sv-s-epithelium",
+          "reference": "sv-duke-variation"
+        },
+        {
+          "id": "sv-s-secretory",
+          "name": "Columnar secretory cell",
+          "href": "seminal.html#stage=micro&part=sv-s-secretory",
+          "reference": "sv-minnesota-cells"
+        },
+        {
+          "id": "sv-s-basal",
+          "name": "Basal cell",
+          "href": "seminal.html#stage=micro&part=sv-s-basal",
+          "reference": "sv-minnesota-cells"
+        },
+        {
+          "id": "sv-s-polarity",
+          "name": "Apical and basal faces",
+          "href": "seminal.html#stage=micro&part=sv-s-polarity",
+          "reference": "sv-leeds-polarity"
+        },
+        {
+          "id": "sv-s-basal-lamina",
+          "name": "Epithelial basal lamina",
+          "href": "seminal.html#stage=micro&part=sv-s-basal-lamina",
+          "reference": "sv-leeds-polarity"
+        },
+        {
+          "id": "sv-s-lamina-propria",
+          "name": "Supporting lamina propria",
+          "href": "seminal.html#stage=micro&part=sv-s-lamina-propria",
+          "reference": "sv-duke-variation"
+        },
+        {
+          "id": "sv-s-muscle",
+          "name": "Smooth-muscle wall",
+          "href": "seminal.html#stage=micro&part=sv-s-muscle",
+          "reference": "sv-leeds-muscle"
+        },
+        {
+          "id": "sv-s-adventitia",
+          "name": "Outer adventitia",
+          "href": "seminal.html#stage=micro&part=sv-s-adventitia",
+          "reference": "sv-minnesota-cells"
+        },
+        {
+          "id": "sv-s-lumen",
+          "name": "Luminal space",
+          "href": "seminal.html#stage=micro&part=sv-s-lumen",
+          "reference": "sv-yale-spaces"
+        },
+        {
+          "id": "sv-s-secretion",
+          "name": "Contribution to seminal fluid",
+          "href": "seminal.html#stage=micro&part=sv-s-secretion",
+          "reference": "sv-siu-gland"
+        },
+        {
+          "id": "seminal-profiles",
+          "name": "What can apparent separate seminal cavities in a section represent?",
+          "href": "learn.html#mode=practice&question=seminal-profiles",
+          "reference": null
+        },
+        {
+          "id": "seminal-epithelium",
+          "name": "Which description allows observed epithelial variation?",
+          "href": "learn.html#mode=practice&question=seminal-epithelium",
+          "reference": null
+        },
+        {
+          "id": "seminal-basal",
+          "name": "Which item is a basal cell?",
+          "href": "learn.html#mode=practice&question=seminal-basal",
+          "reference": null
+        },
+        {
+          "id": "seminal-secretion",
+          "name": "Which statement fits the seminal vesicle?",
+          "href": "learn.html#mode=practice&question=seminal-secretion",
           "reference": null
         }
       ]

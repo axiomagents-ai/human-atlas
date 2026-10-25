@@ -1,0 +1,470 @@
+{
+  "date": "2026-10-25",
+  "dataset": "BodyParts3D4.0 constructed adult male reference; supplied IS-A99 reduced meshes",
+  "archiveSHA256": "40665852c49f218326590e204db91064a1ecfc3c6f8cbd7bbbcaac62c7cd409e",
+  "entries": [
+    {
+      "id": "sv-male-l-0",
+      "reference": "male",
+      "group": "left",
+      "side": "left",
+      "sourceSide": "left",
+      "role": "FMA19388",
+      "sourceId": "bp3d-seminal",
+      "sourceFile": "FJ3137.obj",
+      "sourceMesh": "FJ3137",
+      "sourceNode": null,
+      "sourceParent": null,
+      "sourceName": "Left seminal vesicle",
+      "sourceLabel": "Left seminal vesicle",
+      "sourceConcept": "FMA19388",
+      "sourceHeader": {
+        "Compatibility version": "4.0",
+        "File ID": "FJ3137",
+        "Representation ID": "BP9064",
+        "Build-up logic": "FMA 3.0 is_a",
+        "Concept ID": "FMA19388",
+        "English name": "Left seminal vesicle",
+        "Bounds(mm)": "(2.358500,-74.958300,788.843000)-(34.014000,-55.222800,818.317000)",
+        "Volume(cm3)": "1.882500"
+      },
+      "sourceHeaderComments": [
+        "#",
+        "# The license for this database is specified in the Creative Commons Attribution-Share Alike 2.1 Japan. If you use data from this database, please be sure attribute this database as follows: \"BodyParts3D, (c)  The Database Center for Life Science licensed under CC Attribution-Share Alike 2.1 Japan\".",
+        "# http://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+        "#",
+        "#",
+        "# Compatibility version : 4.0",
+        "# File ID : FJ3137",
+        "# Representation ID : BP9064",
+        "# Build-up logic : FMA 3.0 is_a",
+        "# Concept ID : FMA19388",
+        "# English name : Left seminal vesicle",
+        "# Bounds(mm): (2.358500,-74.958300,788.843000)-(34.014000,-55.222800,818.317000)",
+        "# Volume(cm3): 1.882500",
+        "#"
+      ],
+      "sourceExtras": {
+        "Compatibility version": "4.0",
+        "File ID": "FJ3137",
+        "Representation ID": "BP9064",
+        "Build-up logic": "FMA 3.0 is_a",
+        "Concept ID": "FMA19388",
+        "English name": "Left seminal vesicle",
+        "Bounds(mm)": "(2.358500,-74.958300,788.843000)-(34.014000,-55.222800,818.317000)",
+        "Volume(cm3)": "1.882500"
+      },
+      "sourceAttributes": {
+        "positions": "v",
+        "normals": "vn",
+        "faces": "f"
+      },
+      "sourceSHA256": "e14aff1615aec623f98d769cb60894fb0e859ae0a0e0967a7b5757909afc50eb",
+      "identityUncertain": false,
+      "provenanceConflict": false,
+      "bytes": 24912,
+      "vertices": 244,
+      "positions": 244,
+      "normals": 244,
+      "triangles": 370,
+      "sourcePositionFloat64SHA256": "23553598e33525f6d6dbba24d7ff411ead7807551f12b3229a1d33aad397bd3c",
+      "sourceNormalFloat64SHA256": "3c99b6799d5748bad10bb267bed70d0313d6ec084219108c53b80d1c1b4bffdc",
+      "positionSHA256": "b1cf034fe7d8e17ab9f9a0e19d4b2e3fcc8965df0d22637753e1a413a1591291",
+      "normalSHA256": "c33f8c7589c29318e0a2ef4745da23644c124d5886202f6a17d477b2175b949e",
+      "indexSHA256": "33742ea1ae08d8de27d568695f997ec4b5d13bbd2fb0ab56eea417782f3a9433",
+      "convertedPositionSHA256": "b1cf034fe7d8e17ab9f9a0e19d4b2e3fcc8965df0d22637753e1a413a1591291",
+      "convertedNormalSHA256": "c33f8c7589c29318e0a2ef4745da23644c124d5886202f6a17d477b2175b949e",
+      "u32IndexSHA256": "33742ea1ae08d8de27d568695f997ec4b5d13bbd2fb0ab56eea417782f3a9433",
+      "sourceBoundsMM": [
+        [
+          2.35848,
+          -74.9583,
+          788.843
+        ],
+        [
+          34.014,
+          -55.2228,
+          818.317
+        ]
+      ],
+      "bounds": [
+        [
+          0.002358479890972376,
+          0.7888429760932922,
+          0.05522279813885689
+        ],
+        [
+          0.03401400148868561,
+          0.8183169960975647,
+          0.07495830208063126
+        ]
+      ],
+      "convertedBoundsM": [
+        [
+          0.002358479890972376,
+          0.7888429760932922,
+          0.05522279813885689
+        ],
+        [
+          0.03401400148868561,
+          0.8183169960975647,
+          0.07495830208063126
+        ]
+      ],
+      "sourceIndexTopology": {
+        "vertices": 244,
+        "usedVertices": 244,
+        "edges": 618,
+        "faces": 370,
+        "boundaryEdges": 126,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 3,
+        "eulerCharacteristic": -4
+      },
+      "sourceCoordinateWeldedTopology": {
+        "vertices": 187,
+        "usedVertices": 187,
+        "edges": 555,
+        "faces": 370,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 1,
+        "eulerCharacteristic": 2
+      },
+      "coordinateWeldedTopology": {
+        "vertices": 187,
+        "usedVertices": 187,
+        "edges": 555,
+        "faces": 370,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 1,
+        "eulerCharacteristic": 2
+      },
+      "sourceIndexBoundaryEdges": 126,
+      "sourceIndexNonManifoldEdges": 0,
+      "coordinateWeldedBoundaryEdges": 0,
+      "coordinateWeldedNonManifoldEdges": 0,
+      "repeatedIndexTriangles": 0,
+      "zeroAreaSourceTriangles": 0,
+      "zeroAreaConvertedTriangles": 0,
+      "duplicatePositionOnlyTriangles": 0,
+      "duplicateOrientedPositionNormalTriangles": 0,
+      "duplicateUnorientedPositionNormalTriangles": 0,
+      "sourceDuplicatePositionOnlyTriangles": 0,
+      "normalLengthRange": [
+        0.9999994039535522,
+        1.0000005960464478
+      ],
+      "allConceptMappings": [
+        {
+          "concept id": "FMA7146",
+          "name": "organ component gland",
+          "element file id": "FJ3137"
+        },
+        {
+          "concept id": "FMA14065",
+          "name": "organ component",
+          "element file id": "FJ3137"
+        },
+        {
+          "concept id": "FMA19386",
+          "name": "seminal vesicle",
+          "element file id": "FJ3137"
+        },
+        {
+          "concept id": "FMA19388",
+          "name": "left seminal vesicle",
+          "element file id": "FJ3137"
+        },
+        {
+          "concept id": "FMA61775",
+          "name": "physical anatomical entity",
+          "element file id": "FJ3137"
+        },
+        {
+          "concept id": "FMA62955",
+          "name": "anatomical entity",
+          "element file id": "FJ3137"
+        },
+        {
+          "concept id": "FMA67135",
+          "name": "anatomical structure",
+          "element file id": "FJ3137"
+        },
+        {
+          "concept id": "FMA67165",
+          "name": "material anatomical entity",
+          "element file id": "FJ3137"
+        },
+        {
+          "concept id": "FMA82472",
+          "name": "cardinal organ part",
+          "element file id": "FJ3137"
+        }
+      ],
+      "sourceFrame": "BodyParts3D adult male whole-body coordinates; (x,z,-y)/1000 to metres, Float32; no app registration",
+      "ontologyLabel": "Left seminal vesicle"
+    },
+    {
+      "id": "sv-male-r-0",
+      "reference": "male",
+      "group": "right",
+      "side": "right",
+      "sourceSide": "right",
+      "role": "FMA19387",
+      "sourceId": "bp3d-seminal",
+      "sourceFile": "FJ3143.obj",
+      "sourceMesh": "FJ3143",
+      "sourceNode": null,
+      "sourceParent": null,
+      "sourceName": "Right seminal vesicle",
+      "sourceLabel": "Right seminal vesicle",
+      "sourceConcept": "FMA19387",
+      "sourceHeader": {
+        "Compatibility version": "4.0",
+        "File ID": "FJ3143",
+        "Representation ID": "BP8530",
+        "Build-up logic": "FMA 3.0 is_a",
+        "Concept ID": "FMA19387",
+        "English name": "Right seminal vesicle",
+        "Bounds(mm)": "(-35.323800,-75.052100,788.881000)-(-3.631500,-54.870600,818.284000)",
+        "Volume(cm3)": "1.942500"
+      },
+      "sourceHeaderComments": [
+        "#",
+        "# The license for this database is specified in the Creative Commons Attribution-Share Alike 2.1 Japan. If you use data from this database, please be sure attribute this database as follows: \"BodyParts3D, (c)  The Database Center for Life Science licensed under CC Attribution-Share Alike 2.1 Japan\".",
+        "# http://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+        "#",
+        "#",
+        "# Compatibility version : 4.0",
+        "# File ID : FJ3143",
+        "# Representation ID : BP8530",
+        "# Build-up logic : FMA 3.0 is_a",
+        "# Concept ID : FMA19387",
+        "# English name : Right seminal vesicle",
+        "# Bounds(mm): (-35.323800,-75.052100,788.881000)-(-3.631500,-54.870600,818.284000)",
+        "# Volume(cm3): 1.942500",
+        "#"
+      ],
+      "sourceExtras": {
+        "Compatibility version": "4.0",
+        "File ID": "FJ3143",
+        "Representation ID": "BP8530",
+        "Build-up logic": "FMA 3.0 is_a",
+        "Concept ID": "FMA19387",
+        "English name": "Right seminal vesicle",
+        "Bounds(mm)": "(-35.323800,-75.052100,788.881000)-(-3.631500,-54.870600,818.284000)",
+        "Volume(cm3)": "1.942500"
+      },
+      "sourceAttributes": {
+        "positions": "v",
+        "normals": "vn",
+        "faces": "f"
+      },
+      "sourceSHA256": "183e4a11e0a75a76dcdaf33f46afb7f5f30430c5e0b1ff19237be1ebef7e72ba",
+      "identityUncertain": false,
+      "provenanceConflict": false,
+      "bytes": 24339,
+      "vertices": 235,
+      "positions": 235,
+      "normals": 235,
+      "triangles": 360,
+      "sourcePositionFloat64SHA256": "d11951a8f4cf495f2deed806192c55323f14f3b9a9f7aa63162ccdc01c982c91",
+      "sourceNormalFloat64SHA256": "cfc4ed5f3ae1f43d3ef0b95d9b5621ef02864700fe7b435ac80f67b47156b0ee",
+      "positionSHA256": "91e46ff21c6740be5eacac4fd35a18988c39a715f47d2d0e3b75f372ea4d1bf0",
+      "normalSHA256": "a58dd760a00e16dd1cce2484ffa3f4c3f60e8bf890023977a123729ded2d2728",
+      "indexSHA256": "49474efe942f357d095e20e1bd32fc020271d27d3b41a4237b9bcb3d15cf9d8b",
+      "convertedPositionSHA256": "91e46ff21c6740be5eacac4fd35a18988c39a715f47d2d0e3b75f372ea4d1bf0",
+      "convertedNormalSHA256": "a58dd760a00e16dd1cce2484ffa3f4c3f60e8bf890023977a123729ded2d2728",
+      "u32IndexSHA256": "49474efe942f357d095e20e1bd32fc020271d27d3b41a4237b9bcb3d15cf9d8b",
+      "sourceBoundsMM": [
+        [
+          -35.3238,
+          -75.0521,
+          788.881
+        ],
+        [
+          -3.63146,
+          -54.8706,
+          818.284
+        ]
+      ],
+      "bounds": [
+        [
+          -0.03532379865646362,
+          0.7888810038566589,
+          0.0548706017434597
+        ],
+        [
+          -0.003631460014730692,
+          0.8182839751243591,
+          0.07505209743976593
+        ]
+      ],
+      "convertedBoundsM": [
+        [
+          -0.03532379865646362,
+          0.7888810038566589,
+          0.0548706017434597
+        ],
+        [
+          -0.003631460014730692,
+          0.8182839751243591,
+          0.07505209743976593
+        ]
+      ],
+      "sourceIndexTopology": {
+        "vertices": 235,
+        "usedVertices": 235,
+        "edges": 606,
+        "faces": 360,
+        "boundaryEdges": 132,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 1,
+        "eulerCharacteristic": -11
+      },
+      "sourceCoordinateWeldedTopology": {
+        "vertices": 182,
+        "usedVertices": 182,
+        "edges": 540,
+        "faces": 360,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 1,
+        "eulerCharacteristic": 2
+      },
+      "coordinateWeldedTopology": {
+        "vertices": 182,
+        "usedVertices": 182,
+        "edges": 540,
+        "faces": 360,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 1,
+        "eulerCharacteristic": 2
+      },
+      "sourceIndexBoundaryEdges": 132,
+      "sourceIndexNonManifoldEdges": 0,
+      "coordinateWeldedBoundaryEdges": 0,
+      "coordinateWeldedNonManifoldEdges": 0,
+      "repeatedIndexTriangles": 0,
+      "zeroAreaSourceTriangles": 0,
+      "zeroAreaConvertedTriangles": 0,
+      "duplicatePositionOnlyTriangles": 0,
+      "duplicateOrientedPositionNormalTriangles": 0,
+      "duplicateUnorientedPositionNormalTriangles": 0,
+      "sourceDuplicatePositionOnlyTriangles": 0,
+      "normalLengthRange": [
+        0.9999993443489075,
+        1.0000007152557373
+      ],
+      "allConceptMappings": [
+        {
+          "concept id": "FMA7146",
+          "name": "organ component gland",
+          "element file id": "FJ3143"
+        },
+        {
+          "concept id": "FMA14065",
+          "name": "organ component",
+          "element file id": "FJ3143"
+        },
+        {
+          "concept id": "FMA19386",
+          "name": "seminal vesicle",
+          "element file id": "FJ3143"
+        },
+        {
+          "concept id": "FMA19387",
+          "name": "right seminal vesicle",
+          "element file id": "FJ3143"
+        },
+        {
+          "concept id": "FMA61775",
+          "name": "physical anatomical entity",
+          "element file id": "FJ3143"
+        },
+        {
+          "concept id": "FMA62955",
+          "name": "anatomical entity",
+          "element file id": "FJ3143"
+        },
+        {
+          "concept id": "FMA67135",
+          "name": "anatomical structure",
+          "element file id": "FJ3143"
+        },
+        {
+          "concept id": "FMA67165",
+          "name": "material anatomical entity",
+          "element file id": "FJ3143"
+        },
+        {
+          "concept id": "FMA82472",
+          "name": "cardinal organ part",
+          "element file id": "FJ3143"
+        }
+      ],
+      "sourceFrame": "BodyParts3D adult male whole-body coordinates; (x,z,-y)/1000 to metres, Float32; no app registration",
+      "ontologyLabel": "Right seminal vesicle"
+    }
+  ],
+  "totals": {
+    "objects": 2,
+    "positions": 479,
+    "normals": 479,
+    "triangles": 730
+  },
+  "coverage": {
+    "male": 2,
+    "otherReference": 0
+  },
+  "exactTrianglePairChecks": [
+    {
+      "a": "sv-male-l-0",
+      "b": "sv-male-r-0",
+      "exactPositionOnlyTriangles": 0,
+      "exactOrientedPositionNormalTriangles": 0,
+      "exactUnorientedPositionNormalTriangles": 0,
+      "exactSourceFloat64PositionOnlyTriangles": 0
+    }
+  ],
+  "exactTriangleOverlaps": [],
+  "aggregateExcluded": {
+    "concept": "FMA19386",
+    "representation": "BP8531",
+    "elements": [
+      "FJ3137",
+      "FJ3143"
+    ],
+    "reason": "Generic seminal vesicle concept aggregates the exact left/right elements; not an additional independent organ."
+  },
+  "transformations": [
+    "All source Float64 OBJ positions/normals retained before documented conversion. Runtime positions=(x,z,-y)*0.001 then Float32; normals=(nx,nz,-ny) then Float32, no renormalization; unchanged ordered UInt32 indices.",
+    "No source repair, welding, smoothing, further decimation, mirroring, spatial registration or inferred internal tissue. Source reduction is inherited."
+  ],
+  "caveats": [
+    "Two supplied reduced whole-organ surfaces only. Internal tissue and cell structures are not segmented.",
+    "Adult male constructed reference, not raw scan or independent population/donor-sex comparison. No source age or functional measurements assigned.",
+    "Computational topology and exact overlap checks do not establish anatomical accuracy, patent connected lumens, organ function or source microscopic registration.",
+    "Raw header volumes/bounds are retained as source metadata, not app measurements.",
+    "Both source-index and exact-coordinate topology are reported separately; coordinate welding is analysis only, with no runtime welding or repair.",
+    "Segmented folded mucosa, lumen, epithelium, wall layers or cells",
+    "Source-identified duct or patent lumen",
+    "Ductus-deferens, ejaculatory-duct or urethral joins",
+    "Measured secretion/composition, sperm storage, fertility or clinical interpretation"
+  ]
+}

@@ -1,5 +1,10 @@
 # Change log
 
+## 0.34.0 · 25 October 2026
+
+Combined the ductus deferens and seminal vesicle studies at the owner’s request:4 exact source surfaces,24 separate interactive concepts,10 guided tasks and8 draft questions. Original identities, seam topology and documented conversion retained; all45 earlier3D assets unchanged. Independent source/CPU checks and scoped browser DOM/SVG/fallback evidence pass. WebGL/device/scientific acceptance remains open; no phase or medical approval.
+
+
 ## Epididymis checkpoint · 0.33.0
 
 Checkpoint 24 October 2026. Two BodyParts3D4.0 IS-A99 surfaces retain exact identities: left FJ3136/FMA18257 (184 source positions/normals, 238 triangles) and right FJ3141/FMA18256 (115 positions/normals, 76 triangles). Generic FMA18255/BP8142 aggregates those same two elements and is not duplicated. Three exact nonobsolete FMA terms, full original OBJ headers, table mappings, current publisher licence and source provenance are retained. Source header bounds/volume strings remain metadata, not app measurements.

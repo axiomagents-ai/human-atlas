@@ -1,5 +1,5 @@
 {
-  "version": "0.33.0",
+  "version": "0.34.0",
   "reviewStatus": "draft",
   "medicalApproval": false,
   "browserTested": false,
@@ -998,6 +998,109 @@
           "sources": [
             "leeds-epithelial-polarity",
             "duke-epididymal-relationships"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deferens-depth",
+      "title": "Ductus deferens \u2192 folded lining \u2192 muscular wall",
+      "intro": "Separate source surfaces from a selected duct-wall concept.",
+      "steps": [
+        {
+          "id": "source",
+          "title": "Inspect actual source coverage",
+          "task": "Check identities and missing structures before entering the separate wall illustration.",
+          "href": "deferens.html"
+        },
+        {
+          "id": "folds",
+          "title": "Read a folded sectional profile",
+          "task": "Locate mucosal folds and the luminal space without inferring patency.",
+          "href": "deferens.html#stage=micro&part=dd-s-folds",
+          "sources": [
+            "dd-columbia-lumen"
+          ]
+        },
+        {
+          "id": "cells",
+          "title": "Compare epithelial cells",
+          "task": "Distinguish tall principal cells, short basal cells and apical specialisations.",
+          "href": "deferens.html#stage=micro&part=dd-s-principal",
+          "sources": [
+            "dd-minnesota-cells"
+          ]
+        },
+        {
+          "id": "muscle",
+          "title": "Compare muscle orientations",
+          "task": "Find the circular coat between the selected longitudinal coats. Regional variation remains explicit.",
+          "href": "deferens.html#stage=micro&part=dd-s-middle-circular",
+          "sources": [
+            "dd-leeds-wall",
+            "dd-duke-variation"
+          ]
+        },
+        {
+          "id": "support",
+          "title": "Separate supporting tissues",
+          "task": "Compare basal support, lamina propria and outer adventitia.",
+          "href": "deferens.html#stage=micro&part=dd-s-adventitia",
+          "sources": [
+            "dd-yale-wall",
+            "dd-leeds-polarity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seminal-depth",
+      "title": "Seminal vesicle \u2192 folded gland \u2192 secretion",
+      "intro": "Separate source anatomy from selected lining and supporting-wall concepts.",
+      "steps": [
+        {
+          "id": "source",
+          "title": "Inspect actual gland source coverage",
+          "task": "Check source identities and gaps before entering the separate tissue illustration.",
+          "href": "seminal.html"
+        },
+        {
+          "id": "profiles",
+          "title": "Read apparent cavities carefully",
+          "task": "Compare folds and section-plane profiles without counting independent glands.",
+          "href": "seminal.html#stage=micro&part=sv-s-profiles",
+          "sources": [
+            "sv-columbia-folds",
+            "sv-siu-profiles"
+          ]
+        },
+        {
+          "id": "cells",
+          "title": "Compare secretory and basal cells",
+          "task": "Locate the selected epithelial cells and their luminal or basal relationships.",
+          "href": "seminal.html#stage=micro&part=sv-s-secretory",
+          "sources": [
+            "sv-minnesota-cells"
+          ]
+        },
+        {
+          "id": "support",
+          "title": "Read the tissue outside the lining",
+          "task": "Separate basal support, lamina propria, muscle and adventitia.",
+          "href": "seminal.html#stage=micro&part=sv-s-muscle",
+          "sources": [
+            "sv-leeds-muscle",
+            "sv-minnesota-cells"
+          ]
+        },
+        {
+          "id": "secretion",
+          "title": "Distinguish fluid contribution from sperm production",
+          "task": "Read the secretion concept without an output percentage or fertility model.",
+          "href": "seminal.html#stage=micro&part=sv-s-secretion",
+          "sources": [
+            "sv-siu-gland",
+            "sv-columbia-folds"
           ]
         }
       ]
@@ -3963,6 +4066,264 @@
         }
       ],
       "answer": "3"
+    },
+    {
+      "id": "deferens-folds",
+      "prompt": "What can produce the star-like lumen in a ductus section?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Folded mucosa"
+        },
+        {
+          "id": "1",
+          "text": "Three separate gland lumens"
+        },
+        {
+          "id": "2",
+          "text": "A principal-cell nucleus"
+        },
+        {
+          "id": "3",
+          "text": "An external nerve bundle"
+        }
+      ],
+      "explanation": "Folded mucosa produces the selected profile; its shape proves no source passage is open.",
+      "sources": [
+        "dd-columbia-lumen"
+      ],
+      "href": "deferens.html#stage=micro&part=dd-s-folds",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.34.0",
+      "answer": "0"
+    },
+    {
+      "id": "deferens-stereocilia",
+      "prompt": "What are ductus stereocilia?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Beating sperm flagella"
+        },
+        {
+          "id": "1",
+          "text": "Long actin-supported microvilli"
+        },
+        {
+          "id": "2",
+          "text": "The circular muscle coat"
+        },
+        {
+          "id": "3",
+          "text": "Extracellular basal support"
+        }
+      ],
+      "explanation": "Stereocilia are apical microvilli. The symbols do not beat or simulate transport.",
+      "sources": [
+        "dd-minnesota-cells",
+        "dd-yale-actin"
+      ],
+      "href": "deferens.html#stage=micro&part=dd-s-stereocilia",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.34.0",
+      "answer": "1"
+    },
+    {
+      "id": "deferens-muscle",
+      "prompt": "Which orientation occupies the middle coat in the selected wall plan?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Outer longitudinal"
+        },
+        {
+          "id": "1",
+          "text": "Inner longitudinal"
+        },
+        {
+          "id": "2",
+          "text": "Circular"
+        },
+        {
+          "id": "3",
+          "text": "Pseudostratified"
+        }
+      ],
+      "explanation": "Circular muscle lies between the two longitudinal coats in this selected regional plan.",
+      "sources": [
+        "dd-leeds-wall"
+      ],
+      "href": "deferens.html#stage=micro&part=dd-s-middle-circular",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.34.0",
+      "answer": "2"
+    },
+    {
+      "id": "deferens-adventitia",
+      "prompt": "Where is the adventitia?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Inside a basal cell"
+        },
+        {
+          "id": "1",
+          "text": "Within the lumen"
+        },
+        {
+          "id": "2",
+          "text": "On the principal-cell apical surface"
+        },
+        {
+          "id": "3",
+          "text": "Outside the muscular wall"
+        }
+      ],
+      "explanation": "The adventitia is external connective tissue, separate from the inner lamina propria.",
+      "sources": [
+        "dd-yale-wall"
+      ],
+      "href": "deferens.html#stage=micro&part=dd-s-adventitia",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.34.0",
+      "answer": "3"
+    },
+    {
+      "id": "seminal-profiles",
+      "prompt": "What can apparent separate seminal cavities in a section represent?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Spaces formed by a highly folded lining"
+        },
+        {
+          "id": "1",
+          "text": "A count of independent glands"
+        },
+        {
+          "id": "2",
+          "text": "Source blood vessels only"
+        },
+        {
+          "id": "3",
+          "text": "A measured sperm count"
+        }
+      ],
+      "explanation": "Sectional cavities need not be independent glands; this concept establishes no source joins.",
+      "sources": [
+        "sv-columbia-folds"
+      ],
+      "href": "seminal.html#stage=micro&part=sv-s-profiles",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.34.0",
+      "answer": "0"
+    },
+    {
+      "id": "seminal-epithelium",
+      "prompt": "Which description allows observed epithelial variation?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Always stratified squamous"
+        },
+        {
+          "id": "1",
+          "text": "Simple columnar or pseudostratified"
+        },
+        {
+          "id": "2",
+          "text": "Always transitional"
+        },
+        {
+          "id": "3",
+          "text": "Always one fixed cell height"
+        }
+      ],
+      "explanation": "Columnar lining can have simple or pseudostratified appearances; one drawing is not a universal map.",
+      "sources": [
+        "sv-duke-variation"
+      ],
+      "href": "seminal.html#stage=micro&part=sv-s-epithelium",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.34.0",
+      "answer": "1"
+    },
+    {
+      "id": "seminal-basal",
+      "prompt": "Which item is a basal cell?",
+      "options": [
+        {
+          "id": "0",
+          "text": "The pale luminal space"
+        },
+        {
+          "id": "1",
+          "text": "The outer muscular wall"
+        },
+        {
+          "id": "2",
+          "text": "A small epithelial cell near the basal boundary"
+        },
+        {
+          "id": "3",
+          "text": "Extracellular connective tissue"
+        }
+      ],
+      "explanation": "The small basal-cell example is distinct from supporting extracellular tissue and luminal contents.",
+      "sources": [
+        "sv-minnesota-cells"
+      ],
+      "href": "seminal.html#stage=micro&part=sv-s-basal",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.34.0",
+      "answer": "2"
+    },
+    {
+      "id": "seminal-secretion",
+      "prompt": "Which statement fits the seminal vesicle?",
+      "options": [
+        {
+          "id": "0",
+          "text": "It makes spermatozoa"
+        },
+        {
+          "id": "1",
+          "text": "It is the principal sperm storage organ"
+        },
+        {
+          "id": "2",
+          "text": "It measures fertility"
+        },
+        {
+          "id": "3",
+          "text": "It contributes secretion to seminal fluid"
+        }
+      ],
+      "explanation": "Secretory epithelium contributes fluid. The gland is not a sperm storage organ.",
+      "sources": [
+        "sv-siu-gland",
+        "sv-columbia-folds"
+      ],
+      "href": "seminal.html#stage=micro&part=sv-s-secretion",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.34.0",
+      "answer": "3"
     }
   ],
   "sources": [
@@ -4926,6 +5287,160 @@
       "section": "Epithelial characteristics \u00b7 basal attachment, apical polarity and avascularity",
       "use": "Factual check of basal support, apical surface and vessels outside the epithelium. No measured permeability, absorption/secretion arrows, capillary reconstruction or hormone model.",
       "accessed": "2026-10-24"
+    },
+    {
+      "id": "bp3d-deferens",
+      "title": "BodyParts3D4.0 \u00b7 Ductus deferens source surfaces",
+      "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+      "section": "FJ3135/FMA19236 left; FJ3140/FMA19235 right",
+      "use": "Original indexed normal seams are retained. Exact-coordinate analysis is computational only; no runtime welding. Both coarse one-handle surfaces do not identify an internal lumen or establish a patent connected route. Current publisher CC BY4.0; legacy CC BY-SA2.1 Japan notices retained.",
+      "license": "CC BY 4.0",
+      "accessed": "2026-10-25"
+    },
+    {
+      "id": "dd-leeds-wall",
+      "title": "University of Leeds \u00b7 ductus deferens wall",
+      "url": "https://histology.leeds.ac.uk/home/male/epidymis/",
+      "section": "Vas (ductus) deferens section",
+      "use": "Folded lamina propria, pseudostratified lining and selected muscular organisation; no fixed dimensions or physiological simulation.",
+      "accessed": "2026-10-25"
+    },
+    {
+      "id": "dd-columbia-lumen",
+      "title": "Columbia University \u00b7 ductus deferens profile",
+      "url": "https://histologylab.ctl.columbia.edu/lab14/ductus-deferens/",
+      "section": "Slide58 ductus deferens",
+      "use": "Stellate lumen and muscularis organisation; no source section, organ dimensions or clinical interpretation adopted.",
+      "accessed": "2026-10-25"
+    },
+    {
+      "id": "dd-yale-wall",
+      "title": "Histology@Yale \u00b7 ductus deferens layers",
+      "url": "https://medcell.org/histology/male_reproductive_system_lab/ductus_deferens.php",
+      "section": "Ductus deferens",
+      "use": "Lining, muscle and external connective-tissue adventitia; gross source geometry remains separate.",
+      "accessed": "2026-10-25"
+    },
+    {
+      "id": "dd-minnesota-cells",
+      "title": "University of Minnesota faculty \u00b7 ductus epithelial cells",
+      "url": "https://histologyguide.com/slideview/MH-181-ductus-deferens/19-slide-1.html",
+      "section": "MH181 \u00b7 human ductus deferens",
+      "use": "Principal cells, basal cells and apical long microvilli; source images, cell lengths and specimen measurements are not imported.",
+      "accessed": "2026-10-25"
+    },
+    {
+      "id": "dd-yale-actin",
+      "title": "Histology@Yale \u00b7 stereocilia composition",
+      "url": "https://medcell.org/histology/epithelia_lab/stereocilia.php",
+      "section": "Stereocilia",
+      "use": "Actin-supported microvilli; no motion or molecular mesh. Relative size rankings on page are not adopted.",
+      "accessed": "2026-10-25"
+    },
+    {
+      "id": "dd-duke-variation",
+      "title": "Duke University \u00b7 regional ductus examples",
+      "url": "https://histology.oit.duke.edu/NormalBody/MaleRepro/MaleRepro.html",
+      "section": "0089A_M and0089B_M \u00b7 human vas deferens",
+      "use": "Regional variation guard: three robust layers at the start, folded lining with stereocilia. No proximal/distal specimen assignment or trace adopted.",
+      "accessed": "2026-10-25"
+    },
+    {
+      "id": "dd-leeds-polarity",
+      "title": "University of Leeds \u00b7 epithelial support",
+      "url": "https://histology.leeds.ac.uk/home/tissue_types/epithelia/epithelia_function/",
+      "section": "Epithelial characteristics",
+      "use": "Basal attachment, polarity and vessels outside epithelial cells; no measured permeability or vascular reconstruction.",
+      "accessed": "2026-10-25"
+    },
+    {
+      "id": "dd-leeds-pseudostratified",
+      "title": "University of Leeds \u00b7 pseudostratified appearance",
+      "url": "https://histology.leeds.ac.uk/home/tissue_types/epithelia/epi_pseudo/",
+      "section": "Pseudostratified epithelium",
+      "use": "General epithelial classification only; unrelated airway/goblet examples are excluded.",
+      "accessed": "2026-10-25"
+    },
+    {
+      "id": "bp3d-seminal",
+      "title": "BodyParts3D4.0 \u00b7 Seminal vesicle source surfaces",
+      "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+      "section": "FJ3137/FMA19388 left; FJ3143/FMA19387 right",
+      "use": "Original indexed normal seams are retained. Exact-coordinate analysis is computational only; no runtime welding. Closed coordinate-analysis surfaces do not establish internal folds, glandular spaces, patency or function. Current publisher CC BY4.0; legacy CC BY-SA2.1 Japan notices retained.",
+      "license": "CC BY 4.0",
+      "accessed": "2026-10-25"
+    },
+    {
+      "id": "bp3d-construction",
+      "title": "Mitsuhashi et al. \u2014 BodyParts3D construction",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2686534/",
+      "section": "Nucleic Acids Research 37, D782\u2013D785; Construction process",
+      "use": "An MRI-based framework supplemented and edited with anatomical references. Source-derived reconstruction is distinct from a raw scan.",
+      "accessed": "2026-10-20"
+    },
+    {
+      "id": "sv-columbia-folds",
+      "title": "Columbia University \u00b7 seminal vesicle folds",
+      "url": "https://histologylab.ctl.columbia.edu/lab14/seminal-vesicle/",
+      "section": "Slide60 \u00b7 adult seminal vesicle",
+      "use": "Folded lining, variable epithelial appearance and absence of discrete secretory alveoli; not a sperm storage site. No source image or specimen details adopted.",
+      "accessed": "2026-10-25"
+    },
+    {
+      "id": "sv-yale-spaces",
+      "title": "Histology@Yale \u00b7 seminal spaces",
+      "url": "https://medcell.org/histology/male_reproductive_system_lab/seminal_vesicle.php",
+      "section": "Seminal vesicle",
+      "use": "Branched mucosal folds and irregular luminal spaces; no measured connectivity or stored-fluid quantity.",
+      "accessed": "2026-10-25"
+    },
+    {
+      "id": "sv-leeds-muscle",
+      "title": "University of Leeds \u00b7 seminal wall and secretion",
+      "url": "https://histology.leeds.ac.uk/home/male/accessory/",
+      "section": "Accessory sex glands \u00b7 seminal vesicle only",
+      "use": "Qualitative secretion and selected circular/longitudinal muscle orientations. Percentage output, chemical concentrations and prostate content are excluded.",
+      "accessed": "2026-10-25"
+    },
+    {
+      "id": "sv-minnesota-cells",
+      "title": "University of Minnesota faculty \u00b7 seminal tissue",
+      "url": "https://www.histologyguide.org/slideview/MH-182-seminal-vesicle-and-ductus-deferens/19-slide-2.html",
+      "section": "MH182 \u00b7 human seminal vesicle",
+      "use": "Columnar secretory cells, basal cells, lamina propria and adventitia; source images, output percentages and dimensions not imported.",
+      "accessed": "2026-10-25"
+    },
+    {
+      "id": "sv-duke-variation",
+      "title": "Duke University \u00b7 seminal epithelial variation",
+      "url": "https://histology.oit.duke.edu/NormalBody/MaleRepro/MaleRepro.html",
+      "section": "0090_M monkey and0054_M human seminal vesicle",
+      "use": "Simple or pseudostratified columnar variation, connective tissue and muscle. Species are explicit in source; no source image or specimen identity adopted by generic app.",
+      "accessed": "2026-10-25"
+    },
+    {
+      "id": "sv-leeds-polarity",
+      "title": "University of Leeds \u00b7 epithelial polarity",
+      "url": "https://histology.leeds.ac.uk/home/tissue_types/epithelia/epithelia_function/",
+      "section": "Epithelial characteristics",
+      "use": "General apical/basal orientation and extracellular basal support; no measured secretion or molecular permeability.",
+      "accessed": "2026-10-25"
+    },
+    {
+      "id": "sv-siu-gland",
+      "title": "Southern Illinois University \u00b7 coiled secretory gland",
+      "url": "https://histology.siu.edu/erg/semves.htm",
+      "section": "Seminal vesicle",
+      "use": "Coiled gland, folded secretory lining and ejaculatory duct outlet. No rate, quantity, source connection or complete reproductive tract simulated.",
+      "accessed": "2026-10-25"
+    },
+    {
+      "id": "sv-siu-profiles",
+      "title": "Southern Illinois University \u00b7 section-plane example",
+      "url": "https://histology.siu.edu/erg/RE035b.htm",
+      "section": "Non-human teaching specimen \u00b7 explicit source context",
+      "use": "Repeated profiles from coiling, with species caveat. No copied image or non-human microanatomical proportions adopted.",
+      "accessed": "2026-10-25"
     }
   ]
 }

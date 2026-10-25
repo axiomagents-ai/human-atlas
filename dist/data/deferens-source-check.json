@@ -1,0 +1,79 @@
+{
+  "status": "passed",
+  "release": "0.34.0",
+  "entries": 2,
+  "originalFiles": 2,
+  "verticesCompared": 1650,
+  "normalsCompared": 1650,
+  "orderedTrianglesCompared": 2054,
+  "topology": {
+    "dd-male-l-0": {
+      "sourceIndex": {
+        "vertices": 863,
+        "usedVertices": 863,
+        "edges": 1977,
+        "faces": 1110,
+        "boundaryEdges": 624,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 32,
+        "eulerCharacteristic": -4
+      },
+      "coordinateAnalysis": {
+        "vertices": 555,
+        "usedVertices": 555,
+        "edges": 1665,
+        "faces": 1110,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 1,
+        "eulerCharacteristic": 0
+      },
+      "positionOnlyDuplicateTrianglesEitherWinding": 0,
+      "runtimeWelded": false
+    },
+    "dd-male-r-0": {
+      "sourceIndex": {
+        "vertices": 787,
+        "usedVertices": 787,
+        "edges": 1712,
+        "faces": 944,
+        "boundaryEdges": 592,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 48,
+        "eulerCharacteristic": 19
+      },
+      "coordinateAnalysis": {
+        "vertices": 472,
+        "usedVertices": 472,
+        "edges": 1416,
+        "faces": 944,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 1,
+        "eulerCharacteristic": 0
+      },
+      "positionOnlyDuplicateTrianglesEitherWinding": 0,
+      "runtimeWelded": false
+    }
+  },
+  "positionOnlySharedTrianglesEitherWinding": 0,
+  "ontologyTermsVerified": 3,
+  "aggregateConceptDuplicated": false,
+  "prior3DAssetsPreserved": 45,
+  "assets": {
+    "assets/male-deferens.glb": "e94098feab4f3e2c37e8f7647633730d0bdb0a8ab28fb5cace2e33c4d6eb1158"
+  },
+  "medicalApproval": false,
+  "browserTested": false,
+  "limitations": [
+    "Independent original/source conversion, metadata and CPU geometry checks only; no scientific or actual browser3D/device acceptance."
+  ]
+}

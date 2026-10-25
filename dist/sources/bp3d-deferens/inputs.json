@@ -1,0 +1,36 @@
+[
+  {
+    "file": "FJ3135.obj",
+    "element": "FJ3135",
+    "concept": "FMA19236",
+    "side": "left",
+    "id": "dd-male-l-0",
+    "name": "Left deferent duct",
+    "sourceId": "bp3d-deferens",
+    "archiveMember": "isa_BP3D_4.0_obj_99/FJ3135.obj",
+    "archiveURL": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_BP3D_4.0_obj_99.zip",
+    "bytes": 83086,
+    "sha256": "75091a49ea2b9d0074eab9564d9d484094c82006a2e10bcb7d4f5f1c4e2b5648",
+    "metadata": "isa_element_parts.txt",
+    "metadataSHA256": "a3de74423f943b0d724ae8f59b3a817f87c423a544f8db98113b1980817cbeaf",
+    "sourceVersion": "BodyParts3D4.0 IS-A99 supplied reduced OBJ",
+    "retainedRepositoryPath": "docs/source-archive/bp3d-deferens/FJ3135.obj"
+  },
+  {
+    "file": "FJ3140.obj",
+    "element": "FJ3140",
+    "concept": "FMA19235",
+    "side": "right",
+    "id": "dd-male-r-0",
+    "name": "Right deferent duct",
+    "sourceId": "bp3d-deferens",
+    "archiveMember": "isa_BP3D_4.0_obj_99/FJ3140.obj",
+    "archiveURL": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_BP3D_4.0_obj_99.zip",
+    "bytes": 74666,
+    "sha256": "f5fa6eca33541ceffdd87a910e4fb2e804f3bcd4418ee06555dcbb0b60aa581d",
+    "metadata": "isa_element_parts.txt",
+    "metadataSHA256": "a3de74423f943b0d724ae8f59b3a817f87c423a544f8db98113b1980817cbeaf",
+    "sourceVersion": "BodyParts3D4.0 IS-A99 supplied reduced OBJ",
+    "retainedRepositoryPath": "docs/source-archive/bp3d-deferens/FJ3140.obj"
+  }
+]

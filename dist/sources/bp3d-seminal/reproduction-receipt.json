@@ -1,0 +1,14 @@
+{
+  "date": "2026-10-25",
+  "status": "passed",
+  "networkCalls": 0,
+  "layout": "dist/sources/bp3d-seminal evidence + docs/source-archive/bp3d-seminal raw fallback",
+  "outputsSHA256": {
+    "audit.json": "f4aec5819a99ee0f7fd7e9fbed0fdecf734fc2d025bc7cab0cf94d091975c07c",
+    "selected.json": "7837b6de4bd9ddadea6a48ab50f986ae3e2d022e67331b6615367c644d8e0a56",
+    "source-primitives.json": "7837b6de4bd9ddadea6a48ab50f986ae3e2d022e67331b6615367c644d8e0a56",
+    "source-hierarchy.json": "15ea23a33c11a82256727830eceb8c3a6b43c47f95706bb1636915f2090aecf6"
+  },
+  "byteIdentical": true,
+  "upstreamFullZIPRequired": false
+}

@@ -1,0 +1,121 @@
+{
+  "date": "2026-10-25",
+  "sources": [
+    {
+      "id": "dd-leeds-wall",
+      "url": "https://histology.leeds.ac.uk/home/male/epidymis/",
+      "accessed": "2026-10-25",
+      "webSourceRef": "turn226view2",
+      "checkedFacts": [
+        "Folded support beneath lining.",
+        "Selected wall has longitudinal/circular/longitudinal muscle."
+      ],
+      "reproductionPolicy": "No page images or passages copied; selected original teaching relationships and app limitations only.",
+      "status": 200,
+      "finalURL": "https://histology.leeds.ac.uk/home/male/epidymis/",
+      "bytes": 100482,
+      "sha256": "905bec097b863f9010e7d700c0413a6be020e077683be517ea8114c27fe39a4c"
+    },
+    {
+      "id": "dd-columbia-lumen",
+      "url": "https://histologylab.ctl.columbia.edu/lab14/ductus-deferens/",
+      "accessed": "2026-10-25",
+      "webSourceRef": "turn226view0",
+      "checkedFacts": [
+        "Stellate sectional lumen.",
+        "Three smooth-muscle orientations."
+      ],
+      "reproductionPolicy": "No page images or passages copied; selected original teaching relationships and app limitations only.",
+      "status": 200,
+      "finalURL": "https://histologylab.ctl.columbia.edu/lab14/ductus-deferens/",
+      "bytes": 7490,
+      "sha256": "a948021dfb15c41a976bafaea4eea60bc07a86b621cdc9df02ce8dbc4b000324"
+    },
+    {
+      "id": "dd-yale-wall",
+      "url": "https://medcell.org/histology/male_reproductive_system_lab/ductus_deferens.php",
+      "accessed": "2026-10-25",
+      "webSourceRef": "turn226view5",
+      "checkedFacts": [
+        "Pseudostratified lining.",
+        "Muscle with connective-tissue adventitia outside."
+      ],
+      "reproductionPolicy": "No page images or passages copied; selected original teaching relationships and app limitations only.",
+      "status": "raw-fetch-unavailable",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "verifiedBy": "Primary-source web retrieval in webSourceRef"
+    },
+    {
+      "id": "dd-minnesota-cells",
+      "url": "https://histologyguide.com/slideview/MH-181-ductus-deferens/19-slide-1.html",
+      "accessed": "2026-10-25",
+      "webSourceRef": "turn230view2",
+      "checkedFacts": [
+        "Principal cells have apical long microvilli.",
+        "Small basal cells rest at basal boundary."
+      ],
+      "reproductionPolicy": "No page images or passages copied; selected original teaching relationships and app limitations only.",
+      "status": 200,
+      "finalURL": "https://histologyguide.com/slideview/MH-181-ductus-deferens/19-slide-1.html",
+      "bytes": 18563,
+      "sha256": "2975f381aa58ed8eaa842bebfaba983bc8c3af22b8676c62540fa92145473947"
+    },
+    {
+      "id": "dd-yale-actin",
+      "url": "https://medcell.org/histology/epithelia_lab/stereocilia.php",
+      "accessed": "2026-10-25",
+      "webSourceRef": "turn229view7",
+      "checkedFacts": [
+        "Stereocilia contain actin."
+      ],
+      "reproductionPolicy": "No page images or passages copied; selected original teaching relationships and app limitations only.",
+      "status": "raw-fetch-unavailable",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "verifiedBy": "Primary-source web retrieval in webSourceRef"
+    },
+    {
+      "id": "dd-duke-variation",
+      "url": "https://histology.oit.duke.edu/NormalBody/MaleRepro/MaleRepro.html",
+      "accessed": "2026-10-25",
+      "webSourceRef": "turn226view4",
+      "checkedFacts": [
+        "Human proximal/distal teaching examples differ.",
+        "Stereocilia preservation varies."
+      ],
+      "reproductionPolicy": "No page images or passages copied; selected original teaching relationships and app limitations only.",
+      "status": 200,
+      "finalURL": "https://histology.oit.duke.edu/NormalBody/MaleRepro/MaleRepro.html",
+      "bytes": 66539,
+      "sha256": "f8ed0ea2e5a295b1f5856a1769694dc7729c6a66f89f653797210f71022589cc"
+    },
+    {
+      "id": "dd-leeds-polarity",
+      "url": "https://histology.leeds.ac.uk/home/tissue_types/epithelia/epithelia_function/",
+      "accessed": "2026-10-25",
+      "webSourceRef": "turn230view1",
+      "checkedFacts": [
+        "Basal support differs from cells.",
+        "Epithelium is avascular."
+      ],
+      "reproductionPolicy": "No page images or passages copied; selected original teaching relationships and app limitations only.",
+      "status": 200,
+      "finalURL": "https://histology.leeds.ac.uk/home/tissue_types/epithelia/epithelia_function/",
+      "bytes": 101007,
+      "sha256": "3f9b93f25a17259c2dcb6935b1f64c54d4379006360efa2eee3b60ab994fe3a4"
+    },
+    {
+      "id": "dd-leeds-pseudostratified",
+      "url": "https://histology.leeds.ac.uk/home/tissue_types/epithelia/epi_pseudo/",
+      "accessed": "2026-10-25",
+      "webSourceRef": "turn229view5",
+      "checkedFacts": [
+        "Apparent layering differs from true stratification."
+      ],
+      "reproductionPolicy": "No page images or passages copied; selected original teaching relationships and app limitations only.",
+      "status": 200,
+      "finalURL": "https://histology.leeds.ac.uk/home/tissue_types/epithelia/epi_pseudo/",
+      "bytes": 96866,
+      "sha256": "11cb68e1eceadd2f2256451eae24900ca04e667a5f23c318609da98b061462bc"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "name": "human-atlas",
-  "version": "0.33.0",
+  "version": "0.34.0",
   "private": true,
   "type": "module",
   "description": "Private, source-linked anatomy research prototype",
@@ -35,6 +35,8 @@
     "check:uterus": "python scripts/check-uterus-source.py && node scripts/check-uterus.mjs",
     "check:ovary": "python scripts/check-ovary-source.py && node scripts/check-ovary.mjs",
     "check:testis": "python scripts/check-testis-source.py && node scripts/check-testis.mjs",
-    "check:epididymis": "python scripts/check-epididymis-source.py && node scripts/check-epididymis.mjs"
+    "check:epididymis": "python scripts/check-epididymis-source.py && node scripts/check-epididymis.mjs",
+    "check:deferens": "python scripts/check-deferens-source.py && node scripts/check-deferens.mjs",
+    "check:seminal": "python scripts/check-seminal-source.py && node scripts/check-seminal.mjs"
   }
 }

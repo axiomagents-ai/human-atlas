@@ -1,0 +1,14 @@
+{
+  "date": "2026-10-25",
+  "status": "passed",
+  "networkCalls": 0,
+  "layout": "dist/sources/bp3d-deferens evidence + docs/source-archive/bp3d-deferens raw fallback",
+  "outputsSHA256": {
+    "audit.json": "57c95db24d0aae0b1593f0d30d26efafa02e1cdcf0646020ee1e8c72c47d7678",
+    "selected.json": "cb090066d6b8c5a25797b40bc13fbee6cc7a6aca3fd20494a4aa82ad482ea526",
+    "source-primitives.json": "cb090066d6b8c5a25797b40bc13fbee6cc7a6aca3fd20494a4aa82ad482ea526",
+    "source-hierarchy.json": "38d01a58a829c7af3eeae9f185c5e666c813c989f3d5b86e73c4f53116412a07"
+  },
+  "byteIdentical": true,
+  "upstreamFullZIPRequired": false
+}

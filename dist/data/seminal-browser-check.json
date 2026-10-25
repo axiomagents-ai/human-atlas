@@ -1,0 +1,37 @@
+{
+  "release": "0.34.0",
+  "date": "2026-10-25",
+  "status": "passed_scoped_dom_svg_fallback",
+  "browser": "Supported cloud Chrome / managed Sites preview",
+  "sourceSelections": 2,
+  "sourceIdentityAndArchive": "Actual source panels verified both labels, FMA/element IDs, vertex/triangle counts, upstream archive and exact original SHA256. Full observations retained in docs/qa/paired-browser-observations-0.34.json.",
+  "topologyQualification": "Original indexed normal seams retained; closed coordinate-analysis surfaces do not establish folds, glandular spaces, patent joins or function.",
+  "sourceControls": "FMA search yields the correct side; left/right/both presets, hide and restore pass. Actual mesh visibility and triangle picking are separate CPU checks.",
+  "sourceTextWrapping": {
+    "client": 254,
+    "scroll": 254
+  },
+  "pointerConceptTargets": 12,
+  "keyboard": "List End, ArrowUp and Enter select Luminal space; SVG Enter selects Columnar secretory cell.",
+  "savedReloadedState": true,
+  "clipboardCanonicalMatches": true,
+  "correctionContext": "Context: Columnar secretory cell \u2197 \u00b7 sv-minnesota-cells; no report prepared or submitted.",
+  "lessonTasksVerified": 5,
+  "questionGradedCorrect": true,
+  "questionFeedback": "SELF-CHECK 100 / 100 \u00b7 SOURCE-LINKED DRAFT\nWhich statement fits the seminal vesicle?\n\nChoose one answer, then read its source context. These questions have no independent educational or medical approval.\n\nSelect one answer\nIt makes spermatozoa\nIt is the principal sperm storage organ\nIt measures fertility\nIt contributes secretion to seminal fluid\nCheck answer\nCorrect for this source packet.\n\nAnswer: It contributes secretion to seminal fluid\n\nSecretory epithelium contributes fluid. The gland is not a sperm storage organ.\n\nSouthern Illinois University \u00b7 coiled secretory gland \u2197\nSeminal vesicle\nColumbia University \u00b7 seminal vesicle folds \u2197\nSlide60 \u00b7 adult seminal vesicle\nOpen the related study \u2197\nReturn to first question",
+  "atlasNavigation": "33 declared and actual study entries; both new navigation entries and paired Sources & coverage card verified.",
+  "visualInspection": [
+    "Upper selected wall/fold diagram and lower epithelial strip inspected in supported preview",
+    "Tall cells retain basal and luminal contact; short basal cells remain separate and end below lumen",
+    "Extracellular basal boundary, supporting tissue and vessels kept outside epithelial sheet",
+    "All12 selectable targets, explanation depth and sticky explanation panel",
+    "Four offline source projections per module inspected; subplot title overlap corrected"
+  ],
+  "screenshot": "docs/qa/seminal-concept-browser.jpg",
+  "webglTested": false,
+  "medicalApproval": false,
+  "browserTested": false,
+  "limitations": [
+    "WebGL2 could not initialize. Scoped DOM/SVG/fallback evidence does not provide actual browser3D, Mac/iPad, accessibility, learner or independent scientific acceptance."
+  ]
+}

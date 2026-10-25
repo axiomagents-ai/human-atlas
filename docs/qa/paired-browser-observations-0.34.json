@@ -1,0 +1,188 @@
+{
+  "deferens": {
+    "leftSource": "MALE BODYPARTS3D · LEFT SOURCE DUCTUS DEFERENS\nLeft deferent duct\n\nA supplied reduced deferent-duct-labelled surface. Lumen, wall layers and lining cells are not separately segmented.\n\nConstructed adult male BodyParts3D reference with inherited source reduction. Source identities, normals and ordered triangles are retained through documented coordinate conversion. Original indexed normal seams are retained. Exact-coordinate analysis is computational only; no runtime welding. Both coarse one-handle surfaces do not identify an internal lumen or establish a patent connected route. No measured transport, contractility, secretion or fertility assessment.\n\nFocus\nIsolate\nHide\nContinue to the separate cell schematic →\nOriginal object\nLeft deferent duct\nSource label / ontologyid\nLeft deferent duct · FMA19236\nSource element\nFJ3135\nRetained geometry\n863 vertices · 1,110 triangles\nSources & original fields\n\nOriginal OBJ header and current licence are retained in the source packet.\nSource-index boundaries: 624; components: 32.\nExact-coordinate analysis only: 555 unique positions; 0 boundaries; Euler 0. No runtime welding.\n\nBodyParts3D4.0 · Ductus deferens source surfaces ↗\nFJ3135/FMA19236 left; FJ3140/FMA19235 right\n\nOriginal indexed normal seams are retained. Exact-coordinate analysis is computational only; no runtime welding. Both coarse one-handle surfaces do not identify an internal lumen or establish a patent connected route. Current publisher CC BY4.0; legacy CC BY-SA2.1 Japan notices retained.\n\nMitsuhashi et al. — BodyParts3D construction ↗\nNucleic Acids Research 37, D782–D785; Construction process\n\nAn MRI-based framework supplemented and edited with anatomical references. Source-derived reconstruction is distinct from a raw scan.\n\nUpstream OBJ archive ↗\n\nSource member: FJ3135.obj · exact retained SHA256: 75091a49ea2b9d0074eab9564d9d484094c82006a2e10bcb7d4f5f1c4e2b5648\n\nDraft · report a possible correction →",
+    "rightSource": "MALE BODYPARTS3D · RIGHT SOURCE DUCTUS DEFERENS\nRight deferent duct\n\nA supplied reduced deferent-duct-labelled surface. Lumen, wall layers and lining cells are not separately segmented.\n\nConstructed adult male BodyParts3D reference with inherited source reduction. Source identities, normals and ordered triangles are retained through documented coordinate conversion. Original indexed normal seams are retained. Exact-coordinate analysis is computational only; no runtime welding. Both coarse one-handle surfaces do not identify an internal lumen or establish a patent connected route. No measured transport, contractility, secretion or fertility assessment.\n\nFocus\nIsolate\nHide\nContinue to the separate cell schematic →\n\nAll source positions, normals and ordered triangles are retained through the documented axis/unit conversion and Float32 representation. No extra reduction, repair, tissue thickness, measured volume, luminal patency, functional transport or fertility is inferred.\n\nOriginal object\nRight deferent duct\nSource label / ontologyid\nRight deferent duct · FMA19235\nSource element\nFJ3140\nRetained geometry\n787 vertices · 944 triangles\nSources & original fields\n\nOriginal OBJ header and current licence are retained in the source packet.\nSource-index boundaries: 592; components: 48.\nExact-coordinate analysis only: 472 unique positions; 0 boundaries; Euler 0. No runtime welding.\n\nBodyParts3D4.0 · Ductus deferens source surfaces ↗\nFJ3135/FMA19236 left; FJ3140/FMA19235 right\n\nOriginal indexed normal seams are retained. Exact-coordinate analysis is computational only; no runtime welding. Both coarse one-handle surfaces do not identify an internal lumen or establish a patent connected route. Current publisher CC BY4.0; legacy CC BY-SA2.1 Japan notices retained.\n\nMitsuhashi et al. — BodyParts3D construction ↗\nNucleic Acids Research 37, D782–D785; Construction process\n\nAn MRI-based framework supplemented and edited with anatomical references. Source-derived reconstruction is distinct from a raw scan.\n\nUpstream OBJ archive ↗\n\nSource member: FJ3140.obj · exact retained SHA256: f5fa6eca33541ceffdd87a910e4fb2e804f3bcd4418ee06555dcbb0b60aa581d\n\nDraft · report a possible correction →",
+    "sourceOverflow": {
+      "client": 254,
+      "scroll": 254
+    },
+    "targets": [
+      {
+        "id": "folds",
+        "pressed": "true"
+      },
+      {
+        "id": "lumen",
+        "pressed": "true"
+      },
+      {
+        "id": "inner-longitudinal",
+        "pressed": "true"
+      },
+      {
+        "id": "middle-circular",
+        "pressed": "true"
+      },
+      {
+        "id": "outer-longitudinal",
+        "pressed": "true"
+      },
+      {
+        "id": "epithelium",
+        "pressed": "true"
+      },
+      {
+        "id": "principal",
+        "pressed": "true"
+      },
+      {
+        "id": "basal",
+        "pressed": "true"
+      },
+      {
+        "id": "stereocilia",
+        "pressed": "true"
+      },
+      {
+        "id": "basal-lamina",
+        "pressed": "true"
+      },
+      {
+        "id": "lamina-propria",
+        "pressed": "true"
+      },
+      {
+        "id": "adventitia",
+        "pressed": "true"
+      }
+    ],
+    "listKeyboard": "Outer longitudinal muscle",
+    "svgKeyboard": "Stereocilia",
+    "copied": "http://terminal.local:4173/deferens.html#reference=male&stage=micro&view=regions&groups=left%2Cright&hidden=&part=dd-s-stereocilia&level=detail",
+    "canonical": "http://terminal.local:4173/deferens.html#reference=male&stage=micro&view=regions&groups=left%2Cright&hidden=&part=dd-s-stereocilia&level=detail",
+    "savedRestored": "true",
+    "correctionContext": "Context: Stereocilia ↗ · dd-minnesota-cells",
+    "tour": [
+      {
+        "title": "Inspect actual source coverage",
+        "href": "deferens.html"
+      },
+      {
+        "title": "Read a folded sectional profile",
+        "href": "deferens.html#stage=micro&part=dd-s-folds"
+      },
+      {
+        "title": "Compare epithelial cells",
+        "href": "deferens.html#stage=micro&part=dd-s-principal"
+      },
+      {
+        "title": "Compare muscle orientations",
+        "href": "deferens.html#stage=micro&part=dd-s-middle-circular"
+      },
+      {
+        "title": "Separate supporting tissues",
+        "href": "deferens.html#stage=micro&part=dd-s-adventitia"
+      }
+    ],
+    "question": "SELF-CHECK 95 / 100 · SOURCE-LINKED DRAFT\nWhich orientation occupies the middle coat in the selected wall plan?\n\nChoose one answer, then read its source context. These questions have no independent educational or medical approval.\n\nSelect one answer\nOuter longitudinal\nInner longitudinal\nCircular\nPseudostratified\nCheck answer\nCorrect for this source packet.\n\nAnswer: Circular\n\nCircular muscle lies between the two longitudinal coats in this selected regional plan.\n\nUniversity of Leeds · ductus deferens wall ↗\nVas (ductus) deferens section\nOpen the related study ↗\nNext question →",
+    "screenshot": "browser-screenshot-1792912839695.jpg"
+  },
+  "seminal": {
+    "leftSource": "MALE BODYPARTS3D · LEFT SOURCE SEMINAL VESICLE\nLeft seminal vesicle\n\nA supplied reduced seminal-vesicle-labelled surface. Internal folds, secretory epithelium and wall layers are not separately segmented.\n\nConstructed adult male BodyParts3D reference with inherited source reduction. Source identities, normals and ordered triangles are retained through documented coordinate conversion. Original indexed normal seams are retained. Exact-coordinate analysis is computational only; no runtime welding. Closed coordinate-analysis surfaces do not establish internal folds, glandular spaces, patency or function. No measured transport, contractility, secretion or fertility assessment.\n\nFocus\nIsolate\nHide\nContinue to the separate cell schematic →\nOriginal object\nLeft seminal vesicle\nSource label / ontologyid\nLeft seminal vesicle · FMA19388\nSource element\nFJ3137\nRetained geometry\n244 vertices · 370 triangles\nSources & original fields\n\nOriginal OBJ header and current licence are retained in the source packet.\nSource-index boundaries: 126; components: 3.\nExact-coordinate analysis only: 187 unique positions; 0 boundaries; Euler 2. No runtime welding.\n\nBodyParts3D4.0 · Seminal vesicle source surfaces ↗\nFJ3137/FMA19388 left; FJ3143/FMA19387 right\n\nOriginal indexed normal seams are retained. Exact-coordinate analysis is computational only; no runtime welding. Closed coordinate-analysis surfaces do not establish internal folds, glandular spaces, patency or function. Current publisher CC BY4.0; legacy CC BY-SA2.1 Japan notices retained.\n\nMitsuhashi et al. — BodyParts3D construction ↗\nNucleic Acids Research 37, D782–D785; Construction process\n\nAn MRI-based framework supplemented and edited with anatomical references. Source-derived reconstruction is distinct from a raw scan.\n\nUpstream OBJ archive ↗\n\nSource member: FJ3137.obj · exact retained SHA256: e14aff1615aec623f98d769cb60894fb0e859ae0a0e0967a7b5757909afc50eb\n\nDraft · report a possible correction →",
+    "sourceOverflow": {
+      "client": 254,
+      "scroll": 254
+    },
+    "hidden": "Left seminal vesicle\nHidden · select to reveal\n›",
+    "search": {
+      "count": 1,
+      "result": "Right seminal vesicle\nRight source seminal vesicle\n›"
+    },
+    "rightSource": "MALE BODYPARTS3D · RIGHT SOURCE SEMINAL VESICLE\nRight seminal vesicle\n\nA supplied reduced seminal-vesicle-labelled surface. Internal folds, secretory epithelium and wall layers are not separately segmented.\n\nConstructed adult male BodyParts3D reference with inherited source reduction. Source identities, normals and ordered triangles are retained through documented coordinate conversion. Original indexed normal seams are retained. Exact-coordinate analysis is computational only; no runtime welding. Closed coordinate-analysis surfaces do not establish internal folds, glandular spaces, patency or function. No measured transport, contractility, secretion or fertility assessment.\n\nFocus\nIsolate\nHide\nContinue to the separate cell schematic →\nOriginal object\nRight seminal vesicle\nSource label / ontologyid\nRight seminal vesicle · FMA19387\nSource element\nFJ3143\nRetained geometry\n235 vertices · 360 triangles\nSources & original fields\n\nOriginal OBJ header and current licence are retained in the source packet.\nSource-index boundaries: 132; components: 1.\nExact-coordinate analysis only: 182 unique positions; 0 boundaries; Euler 2. No runtime welding.\n\nBodyParts3D4.0 · Seminal vesicle source surfaces ↗\nFJ3137/FMA19388 left; FJ3143/FMA19387 right\n\nOriginal indexed normal seams are retained. Exact-coordinate analysis is computational only; no runtime welding. Closed coordinate-analysis surfaces do not establish internal folds, glandular spaces, patency or function. Current publisher CC BY4.0; legacy CC BY-SA2.1 Japan notices retained.\n\nMitsuhashi et al. — BodyParts3D construction ↗\nNucleic Acids Research 37, D782–D785; Construction process\n\nAn MRI-based framework supplemented and edited with anatomical references. Source-derived reconstruction is distinct from a raw scan.\n\nUpstream OBJ archive ↗\n\nSource member: FJ3143.obj · exact retained SHA256: 183e4a11e0a75a76dcdaf33f46afb7f5f30430c5e0b1ff19237be1ebef7e72ba\n\nDraft · report a possible correction →",
+    "targets": [
+      {
+        "id": "folds",
+        "pressed": "true"
+      },
+      {
+        "id": "profiles",
+        "pressed": "true"
+      },
+      {
+        "id": "lumen",
+        "pressed": "true"
+      },
+      {
+        "id": "secretion",
+        "pressed": "true"
+      },
+      {
+        "id": "epithelium",
+        "pressed": "true"
+      },
+      {
+        "id": "secretory",
+        "pressed": "true"
+      },
+      {
+        "id": "basal",
+        "pressed": "true"
+      },
+      {
+        "id": "polarity",
+        "pressed": "true"
+      },
+      {
+        "id": "basal-lamina",
+        "pressed": "true"
+      },
+      {
+        "id": "lamina-propria",
+        "pressed": "true"
+      },
+      {
+        "id": "muscle",
+        "pressed": "true"
+      },
+      {
+        "id": "adventitia",
+        "pressed": "true"
+      }
+    ],
+    "listKeyboard": "Luminal space",
+    "svgKeyboard": "Columnar secretory cell",
+    "copied": "http://terminal.local:4173/seminal.html#reference=male&stage=micro&view=regions&groups=left%2Cright&hidden=&part=sv-s-secretory&level=detail",
+    "canonical": "http://terminal.local:4173/seminal.html#reference=male&stage=micro&view=regions&groups=left%2Cright&hidden=&part=sv-s-secretory&level=detail",
+    "savedRestored": "true",
+    "correctionContext": "Context: Columnar secretory cell ↗ · sv-minnesota-cells",
+    "tour": [
+      {
+        "title": "Inspect actual gland source coverage",
+        "href": "seminal.html"
+      },
+      {
+        "title": "Read apparent cavities carefully",
+        "href": "seminal.html#stage=micro&part=sv-s-profiles"
+      },
+      {
+        "title": "Compare secretory and basal cells",
+        "href": "seminal.html#stage=micro&part=sv-s-secretory"
+      },
+      {
+        "title": "Read the tissue outside the lining",
+        "href": "seminal.html#stage=micro&part=sv-s-muscle"
+      },
+      {
+        "title": "Distinguish fluid contribution from sperm production",
+        "href": "seminal.html#stage=micro&part=sv-s-secretion"
+      }
+    ],
+    "question": "SELF-CHECK 100 / 100 · SOURCE-LINKED DRAFT\nWhich statement fits the seminal vesicle?\n\nChoose one answer, then read its source context. These questions have no independent educational or medical approval.\n\nSelect one answer\nIt makes spermatozoa\nIt is the principal sperm storage organ\nIt measures fertility\nIt contributes secretion to seminal fluid\nCheck answer\nCorrect for this source packet.\n\nAnswer: It contributes secretion to seminal fluid\n\nSecretory epithelium contributes fluid. The gland is not a sperm storage organ.\n\nSouthern Illinois University · coiled secretory gland ↗\nSeminal vesicle\nColumbia University · seminal vesicle folds ↗\nSlide60 · adult seminal vesicle\nOpen the related study ↗\nReturn to first question",
+    "screenshot": "browser-screenshot-1792912830263.jpg",
+    "atlasEntry": "Seminal vesicle. A folded secretory lining."
+  },
+  "atlasMenu": {
+    "declared": "33",
+    "actual": 33
+  }
+}

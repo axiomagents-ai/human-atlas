@@ -1,0 +1,125 @@
+{
+  "date": "2026-10-25",
+  "sources": [
+    {
+      "id": "sv-columbia-folds",
+      "url": "https://histologylab.ctl.columbia.edu/lab14/seminal-vesicle/",
+      "accessed": "2026-10-25",
+      "webSourceRef": "turn226view1",
+      "checkedFacts": [
+        "Folded lumen can appear as separate cavities.",
+        "Simple columnar or pseudostratified lining; basal cells.",
+        "Not a site of spermatozoa storage."
+      ],
+      "reproductionPolicy": "No page images or passages copied; selected original teaching relationships and app limitations only.",
+      "status": 200,
+      "finalURL": "https://histologylab.ctl.columbia.edu/lab14/seminal-vesicle/",
+      "bytes": 8081,
+      "sha256": "ffa460380f62d9569063c13bd3fdeb52b11f7129cb388b3cdaa0a770bbc0a469"
+    },
+    {
+      "id": "sv-yale-spaces",
+      "url": "https://medcell.org/histology/male_reproductive_system_lab/seminal_vesicle.php",
+      "accessed": "2026-10-25",
+      "webSourceRef": "turn229view0",
+      "checkedFacts": [
+        "Branched folds bound irregular communicating spaces.",
+        "Secretory material lies in lumen."
+      ],
+      "reproductionPolicy": "No page images or passages copied; selected original teaching relationships and app limitations only.",
+      "status": "raw-fetch-unavailable",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "verifiedBy": "Primary-source web retrieval in webSourceRef"
+    },
+    {
+      "id": "sv-leeds-muscle",
+      "url": "https://histology.leeds.ac.uk/home/male/accessory/",
+      "accessed": "2026-10-25",
+      "webSourceRef": "turn226view3",
+      "checkedFacts": [
+        "Inner circular and outer longitudinal muscle.",
+        "Secretions include fructose."
+      ],
+      "reproductionPolicy": "No page images or passages copied; selected original teaching relationships and app limitations only.",
+      "status": 200,
+      "finalURL": "https://histology.leeds.ac.uk/home/male/accessory/",
+      "bytes": 100067,
+      "sha256": "a3ad5c8f2ce782441cdb335fcd380808976ac70dfee98beb1ae3b447dc7de59b"
+    },
+    {
+      "id": "sv-minnesota-cells",
+      "url": "https://www.histologyguide.org/slideview/MH-182-seminal-vesicle-and-ductus-deferens/19-slide-2.html",
+      "accessed": "2026-10-25",
+      "webSourceRef": "turn230view3",
+      "checkedFacts": [
+        "Columnar secretory cells and small basal cells.",
+        "Lamina propria, muscle and adventitia."
+      ],
+      "reproductionPolicy": "No page images or passages copied; selected original teaching relationships and app limitations only.",
+      "status": 200,
+      "finalURL": "https://www.histologyguide.org/slideview/MH-182-seminal-vesicle-and-ductus-deferens/19-slide-2.html",
+      "bytes": 19568,
+      "sha256": "23c669837bcefb045119e8fba4af60ee2aca8a510eb0b36d98265c7695a9d3c5"
+    },
+    {
+      "id": "sv-duke-variation",
+      "url": "https://histology.oit.duke.edu/NormalBody/MaleRepro/MaleRepro.html",
+      "accessed": "2026-10-25",
+      "webSourceRef": "turn226view4",
+      "checkedFacts": [
+        "Simple or pseudostratified columnar sites.",
+        "Connective-tissue stroma and muscle."
+      ],
+      "reproductionPolicy": "No page images or passages copied; selected original teaching relationships and app limitations only.",
+      "status": 200,
+      "finalURL": "https://histology.oit.duke.edu/NormalBody/MaleRepro/MaleRepro.html",
+      "bytes": 66539,
+      "sha256": "f8ed0ea2e5a295b1f5856a1769694dc7729c6a66f89f653797210f71022589cc"
+    },
+    {
+      "id": "sv-leeds-polarity",
+      "url": "https://histology.leeds.ac.uk/home/tissue_types/epithelia/epithelia_function/",
+      "accessed": "2026-10-25",
+      "webSourceRef": "turn230view1",
+      "checkedFacts": [
+        "Apical/basal polarity.",
+        "Extracellular basal attachment."
+      ],
+      "reproductionPolicy": "No page images or passages copied; selected original teaching relationships and app limitations only.",
+      "status": 200,
+      "finalURL": "https://histology.leeds.ac.uk/home/tissue_types/epithelia/epithelia_function/",
+      "bytes": 101007,
+      "sha256": "3f9b93f25a17259c2dcb6935b1f64c54d4379006360efa2eee3b60ab994fe3a4"
+    },
+    {
+      "id": "sv-siu-gland",
+      "url": "https://histology.siu.edu/erg/semves.htm",
+      "accessed": "2026-10-25",
+      "webSourceRef": "turn229view1",
+      "checkedFacts": [
+        "Coiled tube with muscular wall.",
+        "Secretory epithelium contributes ejaculate fluid."
+      ],
+      "reproductionPolicy": "No page images or passages copied; selected original teaching relationships and app limitations only.",
+      "status": 200,
+      "finalURL": "https://histology.siu.edu/erg/semves.htm",
+      "bytes": 5756,
+      "sha256": "a2842d5e1e8e8cd6126dffa9df99758005ef553af169bb246689f705ef64e3bf"
+    },
+    {
+      "id": "sv-siu-profiles",
+      "url": "https://histology.siu.edu/erg/RE035b.htm",
+      "accessed": "2026-10-25",
+      "webSourceRef": "turn229view2",
+      "checkedFacts": [
+        "Coiled tube can give repeated profiles.",
+        "Illustrated specimen is explicitly non-human."
+      ],
+      "reproductionPolicy": "No page images or passages copied; selected original teaching relationships and app limitations only.",
+      "status": 200,
+      "finalURL": "https://histology.siu.edu/erg/RE035b.htm",
+      "bytes": 6093,
+      "sha256": "1969f61f36072930779b50b346db73c61321595c0208ca44541ae458d5301bdb"
+    }
+  ]
+}
