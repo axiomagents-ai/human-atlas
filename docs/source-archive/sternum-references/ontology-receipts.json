@@ -1,0 +1,200 @@
+[
+  {
+    "id": "UBERON:0000975",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?obo_id=UBERON%3A0000975",
+    "status": 200,
+    "bytes": 10268,
+    "sha256": "ee3c4256ac352ebbdf5c487044a4e05890ae10dd26eab422cd8bb23d2b5ab770",
+    "file": "raw/UBERON-0000975.json",
+    "retrievedAt": "2026-10-26T07:50:36.350927+00:00",
+    "terms": [
+      {
+        "id": "UBERON:0000975",
+        "iri": "http://purl.obolibrary.org/obo/UBERON_0000975",
+        "label": "sternum",
+        "description": [
+          "A midventral endochondral skeletal element which represents the origin site of the pectoral muscles[PHENOSCAPE:ad]."
+        ],
+        "is_obsolete": false,
+        "annotation": {
+          "Contributor": [
+            "https://orcid.org/0000-0001-7972-3866",
+            "https://orcid.org/0000-0002-6601-2165"
+          ],
+          "axiom_lost_from_external_ontology": [
+            "relationship loss: part_of postzonal element (AAO:0000938)[AAO]"
+          ],
+          "database_cross_reference": [
+            "AAO:0000765",
+            "BTO:0001302",
+            "CALOHA:TS-0972",
+            "EHDAA2:0001914",
+            "EHDAA:9561",
+            "EMAPA:18344",
+            "FMA:7485",
+            "GAID:246",
+            "MA:0001331",
+            "MESH:D013249",
+            "NCIT:C12793",
+            "SCTID:302522007",
+            "VHOG:0000856",
+            "Wikipedia:Sternum",
+            "galen:Sternum",
+            "UMLS:C0038293"
+          ],
+          "depiction": [
+            "http://upload.wikimedia.org/wikipedia/commons/1/12/Illu_thoracic_cage.jpg"
+          ],
+          "development_notes": [
+            "While its developmental origins are similar to the ribs (from the myospetum and septum of the trunk region), it is often associated with the pectoral skeleton, due to both function and physical connections (i.e. the coracoid of archosaurs). It may be a single element or a series of smaller structure (sternebrae). Based on Kardong 2012. [PHENOSCAPE:ad]."
+          ],
+          "editor note": [
+            "in EMAPA and EHDAA2 this is part of the skeleton of pectoral girdle; the classic def of pectoral girdle (see WP) excludes the rib cage and sternum"
+          ],
+          "external_definition": [
+            "Single element that constitutes the postzonal area of the pectoral girdle.[AAO]"
+          ],
+          "has_relational_adjective": [
+            "sternal"
+          ],
+          "homology_notes": [
+            "Fishes lack a sternum. (...) A sternum is absent in the first fossil tetrapods, but it is present in modern amphibians. (...) Thus, a sternum occurs in some modern amphibians, birds, mammals and archosaurs. However, its absence in the common ancestors to these groups means that it has arisen independently several times within the field of the midventral connective tissue.[well established][VHOG]"
+          ],
+          "id": [
+            "UBERON:0000975"
+          ],
+          "never in taxon": [
+            "http://purl.obolibrary.org/obo/NCBITaxon_8570"
+          ],
+          "taxon_notes": [
+            "It probably first evolved in early tetrapods as an extension of the pectoral girdle; it is not found in fish. In amphibians and reptiles it is typically a shield-shaped structure, often composed entirely of cartilage. It is absent in both turtles and snakes. In birds it is a relatively large bone and typically bears an enormous projecting keel to which the flight muscles are attached. Only in mammals does the sternum take on the elongated, segmented form seen in humans. In some mammals, such as opossums, the individual segments never fuse and remain separated by cartilagenous plates throughout life",
+            "in birds, either ratite (no keel or carina) or carinate (keel and carina present)"
+          ]
+        },
+        "links": {
+          "self": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000975?lang=en"
+          },
+          "parents": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000975/parents"
+          },
+          "ancestors": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000975/ancestors"
+          },
+          "hierarchicalParents": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000975/hierarchicalParents"
+          },
+          "hierarchicalAncestors": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000975/hierarchicalAncestors"
+          },
+          "jstree": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000975/jstree"
+          },
+          "children": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000975/children"
+          },
+          "descendants": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000975/descendants"
+          },
+          "hierarchicalChildren": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000975/hierarchicalChildren"
+          },
+          "hierarchicalDescendants": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000975/hierarchicalDescendants"
+          },
+          "graph": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000975/graph"
+          },
+          "part_of": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000975/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FBFO_0000050"
+          },
+          "in_taxon": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000975/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002162"
+          },
+          "connected_to": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000975/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002170"
+          },
+          "contributes_to_morphology_of": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000975/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002433"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "UBERON:2001553",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?obo_id=UBERON%3A2001553",
+    "status": 200,
+    "bytes": 4138,
+    "sha256": "4a1217bb47367b447d9dbb3e141d878fead467fed846d270c02086aacefa7e56",
+    "file": "raw/UBERON-2001553.json",
+    "retrievedAt": "2026-10-26T07:50:35.886933+00:00",
+    "terms": [
+      {
+        "id": "UBERON:2001553",
+        "iri": "http://purl.obolibrary.org/obo/UBERON_2001553",
+        "label": "manubrium",
+        "description": [],
+        "is_obsolete": false,
+        "annotation": {
+          "database_cross_reference": [
+            "ZFA:0001601",
+            "MESH:D008371"
+          ],
+          "id": [
+            "UBERON:2001553"
+          ],
+          "provenance_notes": [
+            "This class was sourced from an external ontology (teleost_anatomy). Its definitions, naming conventions and relationships may need to be checked for compatibility with uberon"
+          ]
+        },
+        "links": {
+          "self": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_2001553?lang=en"
+          },
+          "parents": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_2001553/parents"
+          },
+          "ancestors": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_2001553/ancestors"
+          },
+          "hierarchicalParents": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_2001553/hierarchicalParents"
+          },
+          "hierarchicalAncestors": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_2001553/hierarchicalAncestors"
+          },
+          "jstree": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_2001553/jstree"
+          },
+          "graph": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_2001553/graph"
+          },
+          "part_of": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_2001553/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FBFO_0000050"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "FMA:7485",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?obo_id=FMA%3A7485",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "id": "FMA:7486",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?obo_id=FMA%3A7486",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "id": "FMA:7487",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?obo_id=FMA%3A7487",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "id": "FMA:7488",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?obo_id=FMA%3A7488",
+    "error": "HTTP Error 404: Not Found"
+  }
+]

@@ -2371,5 +2371,151 @@
     "section": "Human Structure Module · greater vestibular gland and vestibule rows only",
     "use": "Greater vestibular glands lie in superficial perineal tissue and open into the vestibule. They are not intrinsic vaginal mucosal glands; no table, gland image, connected duct or secretion rate adopted.",
     "accessed": "2026-10-26"
+  },
+  {
+    "id": "hra-sternum",
+    "title": "HRA united-female v1.10 · selected sternum audit objects",
+    "url": "https://doi.org/10.48539/HBM637.DWBM.744",
+    "section": "Whole-body assembly v1.10 · 15 June2026 · source nodes1004/1005",
+    "use": "Browne & Schlehlein source assembly and CC BY4.0. Original source labels, coordinates, normals and ordered triangles retained. The source-labelled sternum has unestablished whole-bone completeness; source manubrium has a conflicting fish-linked ontology term. The intersecting objects are separate alternatives, not a validated joined whole sternum or extra whole-bone count.",
+    "license": "CC BY 4.0",
+    "accessed": "2026-10-26"
+  },
+  {
+    "id": "hra-sternum-identity",
+    "title": "EMBL-EBI OLS · original manubrium term and separate sternal reference",
+    "url": "https://www.ebi.ac.uk/ols4/ontologies/uberon/classes/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_2001553",
+    "section": "UBERON:2001553 original term; separate UBERON:0002205/FMA:7486 reference",
+    "use": "Original term2001553 has Weberian-ossicle/intercalarium relations and zebrafish cross-reference. This conflicts with assuming human sternal-manubrium scope. No replacement source identity is assigned. Fresh exact OLS replies and relations retained in archive.",
+    "accessed": "2026-10-26"
+  },
+  {
+    "id": "sternum-human-parts",
+    "title": "The Thoracic Cage — Anatomy and Physiology 2e, section 7.4",
+    "publisher": "OpenStax, Rice University",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
+    "kind": "primary teaching textbook",
+    "verifiedOn": "2026-10-26",
+    "verification": "HTTP 200 raw HTML retained; relevant section also readable through web retrieval.",
+    "evidenceFiles": [
+      "raw/openstax-thoracic-cage.html"
+    ],
+    "originalSummary": "The human sternum has three named portions: superior manubrium, central body, and inferior xiphoid process.",
+    "supports": [
+      "Human part names and relative positions"
+    ],
+    "doesNotEstablish": [
+      "Any mesh completeness, specimen identity, female specificity, or project review approval"
+    ],
+    "reuse": "Original factual paraphrase and link only. No illustrations or source passages copied into teaching content. Current page footer reports CC BY-NC-SA; do not assume an older blanket CC BY license.",
+    "section": "primary teaching textbook",
+    "use": "The human sternum has three named portions: superior manubrium, central body, and inferior xiphoid process."
+  },
+  {
+    "id": "sternum-source-ontology",
+    "title": "UBERON:0000975 — sternum",
+    "publisher": "Uberon via EMBL-EBI Ontology Lookup Service",
+    "url": "https://www.ebi.ac.uk/ols4/ontologies/uberon/classes?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0000975",
+    "apiUrl": "https://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?obo_id=UBERON%3A0000975",
+    "kind": "primary ontology record",
+    "verifiedOn": "2026-10-26",
+    "verification": "HTTP 200 JSON retained; nonobsolete term, FMA:7485 cross-reference.",
+    "evidenceFiles": [
+      "raw/UBERON-0000975.json"
+    ],
+    "originalSummary": "The supplied sternum identifier resolves to a broad, cross-species anatomical concept with a human FMA cross-reference. It describes a concept rather than certifying a particular mesh.",
+    "supports": [
+      "Source identifier resolves to sternum",
+      "FMA:7485 contextual alignment"
+    ],
+    "doesNotEstablish": [
+      "Whether source node 1004 contains every human sternal portion"
+    ],
+    "section": "primary ontology record",
+    "use": "The supplied sternum identifier resolves to a broad, cross-species anatomical concept with a human FMA cross-reference. It describes a concept rather than certifying a particular mesh."
+  },
+  {
+    "id": "manubrium-source-conflict",
+    "title": "UBERON:2001553 — manubrium (supplied source identifier)",
+    "publisher": "Uberon via EMBL-EBI Ontology Lookup Service",
+    "url": "https://www.ebi.ac.uk/ols4/ontologies/uberon/classes?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_2001553",
+    "apiUrl": "https://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?obo_id=UBERON%3A2001553",
+    "kind": "primary ontology record and graph",
+    "verifiedOn": "2026-10-26",
+    "verification": "HTTP 200 term and graph JSON retained; nonobsolete, empty definition list, teleost_anatomy provenance, ZFA:0001601 cross-reference.",
+    "evidenceFiles": [
+      "raw/UBERON-2001553.json",
+      "raw/UBERON-2001553-graph.json"
+    ],
+    "originalSummary": "This record has a teleost provenance note. Its graph places it under Weberian ossicle and endochondral bone, and part of intercalarium. That context conflicts with interpreting this supplied identifier as human sternal manubrium.",
+    "supports": [
+      "Explicit source ontology conflict requiring qualification"
+    ],
+    "doesNotEstablish": [
+      "The actual anatomy of node 1005",
+      "A corrected source identifier"
+    ],
+    "handling": "Preserve UBERON:2001553 as supplied; set identity uncertainty and an ontology-conflict note. Never silently remap it to UBERON:0002205.",
+    "section": "primary ontology record and graph",
+    "use": "This record has a teleost provenance note. Its graph places it under Weberian ossicle and endochondral bone, and part of intercalarium. That context conflicts with interpreting this supplied identifier as human sternal manubrium."
+  },
+  {
+    "id": "sternum-contextual-part-terms",
+    "title": "Contextual sternal part terms and FMA identifiers",
+    "publisher": "Uberon and Foundational Model of Anatomy via EMBL-EBI OLS",
+    "url": "https://www.ebi.ac.uk/ols4/ontologies/uberon/classes?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0002205",
+    "additionalUrls": [
+      "https://www.ebi.ac.uk/ols4/ontologies/uberon/classes?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0006820",
+      "https://www.ebi.ac.uk/ols4/ontologies/fma/classes?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma7488"
+    ],
+    "kind": "primary ontology records and graph",
+    "verifiedOn": "2026-10-26",
+    "verification": "HTTP 200 raw JSON retained for both Uberon terms and FMA 7485–7488; all checked terms nonobsolete.",
+    "evidenceFiles": [
+      "raw/UBERON-0002205.json",
+      "raw/UBERON-0002205-graph.json",
+      "raw/UBERON-0006820.json",
+      "raw/FMA-7485-iri.json",
+      "raw/FMA-7486-iri.json",
+      "raw/FMA-7487-iri.json",
+      "raw/FMA-7488-iri.json"
+    ],
+    "originalSummary": "UBERON:0002205 names manubrium of sternum and cross-references FMA:7486. UBERON:0006820 names body of sternum and cross-references FMA:7487. FMA:7488 names xiphoid process. These clarify terminology without changing any mesh identity.",
+    "supports": [
+      "Distinction between whole sternum and named portions",
+      "Context for existing male FMA part records"
+    ],
+    "doesNotEstablish": [
+      "A replacement identifier for either female source mesh"
+    ],
+    "section": "primary ontology records and graph",
+    "use": "UBERON:0002205 names manubrium of sternum and cross-references FMA:7486. UBERON:0006820 names body of sternum and cross-references FMA:7487. FMA:7488 names xiphoid process. These clarify terminology without changing any mesh identity."
+  },
+  {
+    "id": "uberon-label-scope",
+    "title": "Unification of multi-species vertebrate anatomy ontologies for comparative biology in Uberon",
+    "authors": "Haendel MA et al.",
+    "publisher": "Journal of Biomedical Semantics / Springer Nature",
+    "published": "2014-05-19",
+    "doi": "10.1186/2041-1480-5-21",
+    "url": "https://link.springer.com/article/10.1186/2041-1480-5-21",
+    "kind": "primary ontology authors research article",
+    "verifiedOn": "2026-10-26",
+    "verification": "Publisher full article retrieved successfully through web retrieval and raw HTTP 200 HTML, including Challenges / Class labels. The raw publisher response redirected to a cookie-not-supported URL but contains the article. The separate PMC raw attempt was a challenge page.",
+    "evidenceFiles": [
+      "web-verification.json",
+      "publisher-receipt.json",
+      "raw/uberon-label-collisions-publisher.html"
+    ],
+    "originalSummary": "The ontology authors describe label collisions when ontologies are merged. Their manubrium example distinguishes an amphibian cranial structure from sternal manubrium. This explains why names alone cannot establish anatomical equivalence.",
+    "supports": [
+      "General need to inspect identifiers and relations as well as labels"
+    ],
+    "doesNotEstablish": [
+      "The specific UBERON:2001553 conflict, which is supported by the current OLS record and graph",
+      "Any geometry assessment"
+    ],
+    "section": "primary ontology authors research article",
+    "use": "The ontology authors describe label collisions when ontologies are merged. Their manubrium example distinguishes an amphibian cranial structure from sternal manubrium. This explains why names alone cannot establish anatomical equivalence."
   }
 ]

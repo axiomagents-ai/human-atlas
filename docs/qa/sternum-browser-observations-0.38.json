@@ -1,0 +1,24 @@
+{
+  "release": "0.38.0",
+  "date": "2026-10-26",
+  "status": "scoped_dom_and_static_fallback_passed",
+  "browser": "Supported cloud Chrome preview",
+  "browserTested": false,
+  "browserTextFallbackSmokeTested": true,
+  "webglTested": false,
+  "medicalApproval": false,
+  "observations": [
+    "Atlas37-entry menu and Sources & coverage card reach the new audit. Female whole-body sternum remains a gap and links to the standalone audit.",
+    "Default view shows source1004; qualified1005 hidden. All3 presets switch fallbacksource image correctly. Hide/restore, all-hiddenimage suppression, search and selection/reveal pass.",
+    "Bothsourceobject identities, originalcuries/extras, sourceSHA/download link and topology inspected. UBERON:2001553 remains preserved, with separate0002205 contextualterm and no automatic replacement.",
+    "Arrow/Home/End list navigation and Enter selection pass. Plain/more-detail, saved/reloaded view and actual clipboard canonicalURL pass.",
+    "Selected fs-female-1004 correction context verified; form left blank, no preparation/export/submission.",
+    "WebGL cannot initialize; focus/isolate/camera controls disabled. Static projectionimages load650pixels wide, retain identicalbounds and match sourcevisibility.",
+    "Visualinspection found zeroheight viewer causing clipped fallbackimage. Corrected positioning; finalfallback570pxhigh/image420pxhigh, both projections visibly rendered. Repetitive conflictparagraph removed from detail.",
+    "Three original source projections visually inspected; main comparison/sourcefield layout inspected and screenshot retained."
+  ],
+  "screenshot": "docs/qa/sternum-page-browser.jpg",
+  "limitations": [
+    "Scoped DOM and staticprojections only; no actual WebGL3D, Mac/iPad, accessibility, learner or independent scientific acceptance. No sourcecorrected identity, whole-bone completeness or overviewregistration."
+  ]
+}

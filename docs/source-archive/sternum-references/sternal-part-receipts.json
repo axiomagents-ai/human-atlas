@@ -1,0 +1,141 @@
+[
+  {
+    "id": "UBERON:0002205",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?obo_id=UBERON%3A0002205",
+    "status": 200,
+    "bytes": 6732,
+    "sha256": "819663cad2c19ef373b8b4ff49fc56cc860be1f789eb04efb1b8fb8f768b1402",
+    "file": "raw/UBERON-0002205.json",
+    "retrievedAt": "2026-10-26T07:51:47.050146+00:00",
+    "terms": [
+      {
+        "id": "UBERON:0002205",
+        "iri": "http://purl.obolibrary.org/obo/UBERON_0002205",
+        "label": "manubrium of sternum",
+        "description": [
+          "May be cartilage in some species.",
+          "The cranial most segment of the sternum. Located ventrally with a quadrangular shape, wider superiorly and narrower inferiorly, it articulates with the clavicles and the first two ribs[MP,WP]."
+        ],
+        "annotation": {
+          "database_cross_reference": [
+            "EMAPA:18723",
+            "FMA:7486",
+            "GAID:247",
+            "MA:0001332",
+            "MESH:D008371",
+            "NCIT:C52730",
+            "SCTID:182014008",
+            "Wikipedia:Manubrium",
+            "UMLS:C1710195"
+          ],
+          "depiction": [
+            "http://upload.wikimedia.org/wikipedia/commons/2/23/Gray116.png"
+          ],
+          "id": [
+            "UBERON:0002205"
+          ]
+        },
+        "is_obsolete": false,
+        "links": {
+          "self": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002205?lang=en"
+          },
+          "parents": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002205/parents"
+          },
+          "ancestors": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002205/ancestors"
+          },
+          "hierarchicalParents": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002205/hierarchicalParents"
+          },
+          "hierarchicalAncestors": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002205/hierarchicalAncestors"
+          },
+          "jstree": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002205/jstree"
+          },
+          "graph": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002205/graph"
+          },
+          "part_of": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002205/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FBFO_0000050"
+          },
+          "serially_homologous_to": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002205/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002159"
+          },
+          "develops_from": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002205/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002202"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "UBERON:0006820",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?obo_id=UBERON%3A0006820",
+    "status": 200,
+    "bytes": 6508,
+    "sha256": "c3822bea6e1c1d9153e69680ee36f16f9091b31cfdfbf1c771484314bb8ac7a3",
+    "file": "raw/UBERON-0006820.json",
+    "retrievedAt": "2026-10-26T07:51:54.068142+00:00",
+    "terms": [
+      {
+        "id": "UBERON:0006820",
+        "iri": "http://purl.obolibrary.org/obo/UBERON_0006820",
+        "label": "body of sternum",
+        "description": [
+          "The middle and longest portion of the sternum, lying between the manubrium superiorly and the xiphoid process inferiorly; it considerably lengthier, narrower, and thinner than the manubrium, attains its greatest breadth close to the lower end."
+        ],
+        "annotation": {
+          "database_cross_reference": [
+            "AAO:0000939",
+            "FMA:7487",
+            "SCTID:361743001",
+            "Wikipedia:Body_of_sternum",
+            "EMAPA:37443"
+          ],
+          "depiction": [
+            "http://upload.wikimedia.org/wikipedia/commons/2/23/Gray116.png"
+          ],
+          "external_definition": [
+            "Proximal portion of the sternum, usually elaborated into a stylum that may be ossified.[AAO]"
+          ],
+          "external_ontology_notes": [
+            "AAO defines as 'Proximal portion of the sternum, usually elaborated into a stylum that may be ossified' [AAO:0000939]"
+          ],
+          "id": [
+            "UBERON:0006820"
+          ]
+        },
+        "is_obsolete": false,
+        "links": {
+          "self": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0006820?lang=en"
+          },
+          "parents": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0006820/parents"
+          },
+          "ancestors": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0006820/ancestors"
+          },
+          "hierarchicalParents": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0006820/hierarchicalParents"
+          },
+          "hierarchicalAncestors": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0006820/hierarchicalAncestors"
+          },
+          "jstree": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0006820/jstree"
+          },
+          "graph": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0006820/graph"
+          },
+          "part_of": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0006820/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FBFO_0000050"
+          }
+        }
+      }
+    ]
+  }
+]

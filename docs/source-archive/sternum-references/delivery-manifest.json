@@ -1,0 +1,195 @@
+{
+  "schemaVersion": 1,
+  "packet": "sternum-references",
+  "scope": "bounded primary-source terminology audit; no repository edits",
+  "createdDate": "2026-10-26",
+  "status": "sealed",
+  "files": [
+    {
+      "path": "build-packet.py",
+      "bytes": 18011,
+      "sha256": "90a2d3247fe9b56a9fb9bea1165f3d641dbc7be42b2c6325429cd52526a6e7cb",
+      "role": "packet document / receipt / reproducible script"
+    },
+    {
+      "path": "evidence-receipts.json",
+      "bytes": 13188,
+      "sha256": "2b06cbe18dce67d70d793144c6b9ee7f5333e009e7ea2206cf7400eafd2c8f2f",
+      "role": "packet document / receipt / reproducible script"
+    },
+    {
+      "path": "extra-receipts.json",
+      "bytes": 2979,
+      "sha256": "754c12491119e9bc69adb817b682660afa42d5946be4c31c70141274049e4d54",
+      "role": "packet document / receipt / reproducible script"
+    },
+    {
+      "path": "fetch-extra.py",
+      "bytes": 1697,
+      "sha256": "c4177ca5eedf97a4549b72009d8be64de7793cb83bed63b51d734f1a264e7d31",
+      "role": "packet document / receipt / reproducible script"
+    },
+    {
+      "path": "ontology-receipts.json",
+      "bytes": 10273,
+      "sha256": "c982df9b71f2c578b70e9a411c637de214d9d35828787e44875247040645e20a",
+      "role": "packet document / receipt / reproducible script"
+    },
+    {
+      "path": "original-teaching.json",
+      "bytes": 2807,
+      "sha256": "ee59d8328b6a9d8a1c4005a8be3ba1a7a383350a8c54a819003638aa42c0fbd8",
+      "role": "packet document / receipt / reproducible script"
+    },
+    {
+      "path": "publisher-receipt.json",
+      "bytes": 583,
+      "sha256": "cec03336e1cab949f91e39c17a6135c1765e6ad5dec98b90e5178104a0aa903a",
+      "role": "packet document / receipt / reproducible script"
+    },
+    {
+      "path": "raw/FMA-7485-iri.json",
+      "bytes": 3763,
+      "sha256": "9ad1ae07e43e04f0ed1d273afbf2092b45200000734a08d243f8b2edc2f57254",
+      "role": "raw evidence archive"
+    },
+    {
+      "path": "raw/FMA-7486-iri.json",
+      "bytes": 3169,
+      "sha256": "d3baf65186731b312593b9ce98b66eff888c8fd71deed61a895cd2ecf9adbce7",
+      "role": "raw evidence archive"
+    },
+    {
+      "path": "raw/FMA-7487-iri.json",
+      "bytes": 3029,
+      "sha256": "0ff1e34c421fe8f1b2519b2b968b053d765b568339ed7148784d541ad10963aa",
+      "role": "raw evidence archive"
+    },
+    {
+      "path": "raw/FMA-7488-iri.json",
+      "bytes": 3034,
+      "sha256": "7035eba4af56861d0f4159c7777a81126dd7e6b72a88ea5c75cad20c095d2e8a",
+      "role": "raw evidence archive"
+    },
+    {
+      "path": "raw/UBERON-0000975-parents.json",
+      "bytes": 9793,
+      "sha256": "d9ea270322dc837618ef555394c0d4b5bbfde6b26d3e5b1fd7e77d62e5d5840b",
+      "role": "raw evidence archive"
+    },
+    {
+      "path": "raw/UBERON-0000975-part_of.json",
+      "bytes": 38453,
+      "sha256": "d0bcca68ca2b66376ad30b566e064adb2331357b130b053f934f55f030dfff77",
+      "role": "raw evidence archive"
+    },
+    {
+      "path": "raw/UBERON-0000975.json",
+      "bytes": 10268,
+      "sha256": "ee3c4256ac352ebbdf5c487044a4e05890ae10dd26eab422cd8bb23d2b5ab770",
+      "role": "raw evidence archive"
+    },
+    {
+      "path": "raw/UBERON-0002205-graph.json",
+      "bytes": 3099,
+      "sha256": "3b831ff467c0504a5cbb6ec7680529a85e9d3fe828e36880ef6e2b094dbe37e4",
+      "role": "raw evidence archive"
+    },
+    {
+      "path": "raw/UBERON-0002205.json",
+      "bytes": 6732,
+      "sha256": "819663cad2c19ef373b8b4ff49fc56cc860be1f789eb04efb1b8fb8f768b1402",
+      "role": "raw evidence archive"
+    },
+    {
+      "path": "raw/UBERON-0006820.json",
+      "bytes": 6508,
+      "sha256": "c3822bea6e1c1d9153e69680ee36f16f9091b31cfdfbf1c771484314bb8ac7a3",
+      "role": "raw evidence archive"
+    },
+    {
+      "path": "raw/UBERON-2001553-graph.json",
+      "bytes": 1096,
+      "sha256": "795fe963052fb0916a7cb2c62601072aad581d2e863852b28fc6778b78f4fd1f",
+      "role": "raw evidence archive"
+    },
+    {
+      "path": "raw/UBERON-2001553-parents.json",
+      "bytes": 12381,
+      "sha256": "c478d22a8d0c9e6d09dc1b8bc284b32a75d7bfccd2620fdb3f7814424e9851b3",
+      "role": "raw evidence archive"
+    },
+    {
+      "path": "raw/UBERON-2001553-part_of.json",
+      "bytes": 5366,
+      "sha256": "8c9b42f006c1a74c7c555500b856a329118d229afd8ccbcbc3024ee39ae2a836",
+      "role": "raw evidence archive"
+    },
+    {
+      "path": "raw/UBERON-2001553.json",
+      "bytes": 4138,
+      "sha256": "4a1217bb47367b447d9dbb3e141d878fead467fed846d270c02086aacefa7e56",
+      "role": "raw evidence archive"
+    },
+    {
+      "path": "raw/hra-reference-listing.html",
+      "bytes": 1087,
+      "sha256": "2a6149c173c161d49464a41aa3afd95d2dc4869fdbd30edd603fd59af78a6ef5",
+      "role": "raw evidence archive"
+    },
+    {
+      "path": "raw/openstax-thoracic-cage.html",
+      "bytes": 341421,
+      "sha256": "becd308633b51fb1ac53ebac516d3e04c1899c45860301f04c6dceb1570b1a2e",
+      "role": "raw evidence archive"
+    },
+    {
+      "path": "raw/uberon-label-collisions-publisher.html",
+      "bytes": 482493,
+      "sha256": "67654537fc6cd11be5abf5be9da44c0028077e18e65bd6d9b2d5dfc73ce902f7",
+      "role": "raw evidence archive"
+    },
+    {
+      "path": "raw/uberon-label-collisions.html",
+      "bytes": 5581,
+      "sha256": "22400c469f8c598f6c25e30c097031a082653cefe0f18da191ea00ad73c25250",
+      "role": "raw evidence archive"
+    },
+    {
+      "path": "reference-audit.md",
+      "bytes": 4103,
+      "sha256": "5596abed724ca7c2a393598877f47c31a5e0b8b511ba0fbe627b85e412e42ba3",
+      "role": "packet document / receipt / reproducible script"
+    },
+    {
+      "path": "relationship-receipts.json",
+      "bytes": 53356,
+      "sha256": "2e1c6db764a5460d7a7408e9d4505130eb4f258b1ecce491a64714cb6a78fb99",
+      "role": "packet document / receipt / reproducible script"
+    },
+    {
+      "path": "sourcecards.json",
+      "bytes": 6786,
+      "sha256": "9858748334e05e69f6113b9720b9dde7a17894f2fdeebd26ae7102f9886aca78",
+      "role": "packet document / receipt / reproducible script"
+    },
+    {
+      "path": "sternal-part-receipts.json",
+      "bytes": 6673,
+      "sha256": "cd99b58b547c909f13c794aea3a9094c415e75330d141edc95c736b645e711a0",
+      "role": "packet document / receipt / reproducible script"
+    },
+    {
+      "path": "verified-terms.json",
+      "bytes": 2406,
+      "sha256": "3f9d3fc596bf1696f42a534c23febf1306f6c9e9c834f4337beef2cfb71e66ae",
+      "role": "packet document / receipt / reproducible script"
+    },
+    {
+      "path": "web-verification.json",
+      "bytes": 1450,
+      "sha256": "f200b85cfab39e22e4111a15f0e45e001a94414444881770e6ece3f78a6d05ce",
+      "role": "packet document / receipt / reproducible script"
+    }
+  ]
+}

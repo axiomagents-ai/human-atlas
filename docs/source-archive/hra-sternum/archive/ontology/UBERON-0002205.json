@@ -1,0 +1,162 @@
+{
+  "_embedded" : {
+    "terms" : [ {
+      "iri" : "http://purl.obolibrary.org/obo/UBERON_0002205",
+      "lang" : "en",
+      "description" : [ "May be cartilage in some species.", "The cranial most segment of the sternum. Located ventrally with a quadrangular shape, wider superiorly and narrower inferiorly, it articulates with the clavicles and the first two ribs[MP,WP]." ],
+      "synonyms" : [ "manubrium of sternum", "manubrium", "sternal rostrum", "manubrium sterni", "sternal manubrium", "sternum rostrum" ],
+      "annotation" : {
+        "database_cross_reference" : [ "EMAPA:18723", "FMA:7486", "GAID:247", "MA:0001332", "MESH:D008371", "NCIT:C52730", "SCTID:182014008", "Wikipedia:Manubrium", "UMLS:C1710195" ],
+        "depiction" : [ "http://upload.wikimedia.org/wikipedia/commons/2/23/Gray116.png" ],
+        "id" : [ "UBERON:0002205" ]
+      },
+      "label" : "manubrium of sternum",
+      "ontology_name" : "uberon",
+      "ontology_prefix" : "UBERON",
+      "ontology_iri" : "http://purl.obolibrary.org/obo/uberon.owl",
+      "is_obsolete" : false,
+      "term_replaced_by" : null,
+      "is_defining_ontology" : true,
+      "has_children" : false,
+      "is_root" : false,
+      "short_form" : "UBERON_0002205",
+      "obo_id" : "UBERON:0002205",
+      "in_subset" : [ "human_reference_atlas", "human_subset", "mouse_subset", "pheno_slim", "uberon_slim" ],
+      "obo_definition_citation" : [ {
+        "definition" : "The cranial most segment of the sternum. Located ventrally with a quadrangular shape, wider superiorly and narrower inferiorly, it articulates with the clavicles and the first two ribs[MP,WP].",
+        "oboXrefs" : [ {
+          "database" : "MP",
+          "id" : "0012668",
+          "description" : null,
+          "url" : "http://purl.obolibrary.org/obo/MP_0012668"
+        }, {
+          "database" : "Wikipedia",
+          "id" : "Manubrium",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Manubrium"
+        } ]
+      } ],
+      "obo_xref" : [ {
+        "database" : "EMAPA",
+        "id" : "18723",
+        "description" : null,
+        "url" : "http://www.informatics.jax.org/vocab/gxd/anatomy/EMAPA:18723"
+      }, {
+        "database" : "FMA",
+        "id" : "7486",
+        "description" : null,
+        "url" : "http://purl.org/sig/ont/fma/7486"
+      }, {
+        "database" : "GAID",
+        "id" : "247",
+        "description" : null,
+        "url" : null
+      }, {
+        "database" : "MA",
+        "id" : "0001332",
+        "description" : null,
+        "url" : "http://www.informatics.jax.org/searches/AMA.cgi?id=MA:0001332"
+      }, {
+        "database" : "MESH",
+        "id" : "D008371",
+        "description" : null,
+        "url" : "http://id.nlm.nih.gov/mesh/D008371"
+      }, {
+        "database" : "NCIT",
+        "id" : "C52730",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/NCIT_C52730"
+      }, {
+        "database" : "SCTID",
+        "id" : "182014008",
+        "description" : null,
+        "url" : "http://purl.bioontology.org/ontology/SNOMEDCT/182014008"
+      }, {
+        "database" : "Wikipedia",
+        "id" : "Manubrium",
+        "description" : null,
+        "url" : "http://en.wikipedia.org/wiki/Manubrium"
+      }, {
+        "database" : "UMLS",
+        "id" : "C1710195",
+        "description" : "ncithesaurus:Sternal_Manubrium",
+        "url" : "https://uts.nlm.nih.gov/uts/umls/concept/C1710195"
+      } ],
+      "obo_synonym" : [ {
+        "name" : "manubrium sterni",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "EMAPA",
+          "id" : "18723",
+          "description" : null,
+          "url" : "http://www.informatics.jax.org/vocab/gxd/anatomy/EMAPA:18723"
+        } ]
+      }, {
+        "name" : "sternal manubrium",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "MA",
+          "id" : "0001332",
+          "description" : null,
+          "url" : "http://www.informatics.jax.org/searches/AMA.cgi?id=MA:0001332"
+        } ]
+      }, {
+        "name" : "sternum rostrum",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "PHENOSCAPE",
+          "id" : "ad",
+          "description" : null,
+          "url" : null
+        } ]
+      } ],
+      "is_preferred_root" : false,
+      "_links" : {
+        "self" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002205?lang=en"
+        },
+        "parents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002205/parents"
+        },
+        "ancestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002205/ancestors"
+        },
+        "hierarchicalParents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002205/hierarchicalParents"
+        },
+        "hierarchicalAncestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002205/hierarchicalAncestors"
+        },
+        "jstree" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002205/jstree"
+        },
+        "graph" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002205/graph"
+        },
+        "part_of" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002205/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FBFO_0000050"
+        },
+        "serially_homologous_to" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002205/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002159"
+        },
+        "develops_from" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002205/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002202"
+        }
+      }
+    } ]
+  },
+  "_links" : {
+    "self" : {
+      "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?obo_id=UBERON%3A0002205"
+    }
+  },
+  "page" : {
+    "size" : 1,
+    "totalElements" : 1,
+    "totalPages" : 1,
+    "number" : 0
+  }
+}

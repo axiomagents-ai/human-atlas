@@ -1,0 +1,79 @@
+{
+  "nodes" : [ {
+    "iri" : "http://purl.obolibrary.org/obo/UBERON_0002205",
+    "label" : "manubrium of sternum"
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/UBERON_0005181",
+    "label" : "thoracic segment organ"
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/UBERON_0010363",
+    "label" : "endochondral element"
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/UBERON_0000975",
+    "label" : "sternum"
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/UBERON_0002208",
+    "label" : "sternebra"
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/UBERON_0011301",
+    "label" : "manubrium sternum pre-cartilage condensation"
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/UBERON_0001107",
+    "label" : "sternohyoid muscle"
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/UBERON_0001109",
+    "label" : "sternothyroid muscle"
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/UBERON_0001128",
+    "label" : "sternocleidomastoid"
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/UBERON_0011966",
+    "label" : "manubriosternal joint"
+  } ],
+  "edges" : [ {
+    "source" : "http://purl.obolibrary.org/obo/UBERON_0002205",
+    "target" : "http://purl.obolibrary.org/obo/UBERON_0005181",
+    "uri" : "http://www.w3.org/2000/01/rdf-schema#subClassOf",
+    "label" : "subClassOf"
+  }, {
+    "source" : "http://purl.obolibrary.org/obo/UBERON_0002205",
+    "target" : "http://purl.obolibrary.org/obo/UBERON_0010363",
+    "uri" : "http://www.w3.org/2000/01/rdf-schema#subClassOf",
+    "label" : "subClassOf"
+  }, {
+    "source" : "http://purl.obolibrary.org/obo/UBERON_0002205",
+    "target" : "http://purl.obolibrary.org/obo/UBERON_0000975",
+    "uri" : "http://purl.obolibrary.org/obo/BFO_0000050",
+    "label" : "part of"
+  }, {
+    "source" : "http://purl.obolibrary.org/obo/UBERON_0002205",
+    "target" : "http://purl.obolibrary.org/obo/UBERON_0002208",
+    "uri" : "http://purl.obolibrary.org/obo/RO_0002159",
+    "label" : "serially homologous to"
+  }, {
+    "source" : "http://purl.obolibrary.org/obo/UBERON_0002205",
+    "target" : "http://purl.obolibrary.org/obo/UBERON_0011301",
+    "uri" : "http://purl.obolibrary.org/obo/RO_0002202",
+    "label" : "develops from"
+  }, {
+    "source" : "http://purl.obolibrary.org/obo/UBERON_0001107",
+    "target" : "http://purl.obolibrary.org/obo/UBERON_0002205",
+    "uri" : "http://purl.obolibrary.org/obo/RO_0002372",
+    "label" : "has muscle origin"
+  }, {
+    "source" : "http://purl.obolibrary.org/obo/UBERON_0001109",
+    "target" : "http://purl.obolibrary.org/obo/UBERON_0002205",
+    "uri" : "http://purl.obolibrary.org/obo/RO_0002372",
+    "label" : "has muscle origin"
+  }, {
+    "source" : "http://purl.obolibrary.org/obo/UBERON_0001128",
+    "target" : "http://purl.obolibrary.org/obo/UBERON_0002205",
+    "uri" : "http://purl.obolibrary.org/obo/RO_0002372",
+    "label" : "has muscle origin"
+  }, {
+    "source" : "http://purl.obolibrary.org/obo/UBERON_0011966",
+    "target" : "http://purl.obolibrary.org/obo/UBERON_0002205",
+    "uri" : "http://purl.obolibrary.org/obo/RO_0002176",
+    "label" : "connects"
+  } ]
+}

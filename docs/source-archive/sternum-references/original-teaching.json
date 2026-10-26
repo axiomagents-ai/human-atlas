@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "authorship": "Original explanatory text prepared for Human Atlas source audit",
+  "paragraphs": [
+    {
+      "id": "whole-and-portions",
+      "title": "One sternum, named portions",
+      "text": "The sternum is described through three named portions: manubrium above, body centrally, and xiphoid process below. A separately selectable portion should be presented as a part of the sternum. Counting the whole and its component again would count the same anatomical scope twice.",
+      "sourceIds": [
+        "sternum-human-parts",
+        "sternum-contextual-part-terms"
+      ],
+      "qualification": "The counting rule is this audit’s application of the anatomical part–whole distinction."
+    },
+    {
+      "id": "label-and-completeness",
+      "title": "A label does not certify coverage",
+      "text": "A source-labelled sternum object may carry a whole-structure term while its reconstructed geometry covers only a portion. Retain the supplied label and identifier, then assess visible extent and component overlap separately. A term match alone does not establish complete human sternum coverage.",
+      "sourceIds": [
+        "sternum-source-ontology",
+        "sternum-human-parts"
+      ],
+      "qualification": "This is an audit rule; no claim about node 1004 completeness follows from these references."
+    },
+    {
+      "id": "identifier-conflict",
+      "title": "Preserve the source conflict",
+      "text": "The source label is manubrium, but its supplied UBERON:2001553 belongs to a Weberian-ossicle/intercalarium context. This conflicts with human sternal manubrium terminology; source identity remains unresolved for this app. The separate UBERON:0002205 manubrium of sternum term is contextual reference only, not a replacement mesh identity.",
+      "sourceIds": [
+        "manubrium-source-conflict",
+        "sternum-contextual-part-terms",
+        "uberon-label-scope"
+      ],
+      "qualification": "The conflict concerns the supplied ontology identity; it does not demonstrate what the mesh depicts."
+    },
+    {
+      "id": "source-specific-coverage",
+      "title": "Keep specimen coverage explicit",
+      "text": "Each source object records one source reconstruction and its metadata. Separate meshes or complementary extents do not by themselves prove independent bones, duplicate anatomy, or complete coverage. A geometry comparison can document source overlap; anatomical approval and whole-body counting require an explicit review decision.",
+      "sourceIds": [
+        "sternum-human-parts",
+        "sternum-source-ontology",
+        "manubrium-source-conflict"
+      ],
+      "qualification": "Project audit guidance. No clinical advice, sex-wide shape generalization, or anatomical mesh validation is supplied."
+    }
+  ]
+}

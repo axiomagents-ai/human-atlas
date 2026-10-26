@@ -1,0 +1,259 @@
+[
+  {
+    "id": "fs-female-1004",
+    "reference": "female",
+    "group": "sternum",
+    "name": "Source-labelled sternum",
+    "summary": "A source-labelled sternal surface whose whole-bone completeness is not established.",
+    "labelNote": "The source label and UBERON:0000975 refer to sternum, but neither the label nor closed topology establishes a complete human sternum. No separately identified xiphoid occurs in the bounded assembly search. The two source objects overlap geometrically without exact duplicate faces; they are displayed as alternatives, not added as independent whole bones.",
+    "sourceId": "hra-sternum",
+    "sourceFile": "3d-vh-f-united.glb",
+    "sourceSHA256": "95f0c3d2f918582608692ca1139e8bdb18c147a16470e9ee9af8b276bd77c422",
+    "sourceNode": 1004,
+    "sourceMesh": 823,
+    "sourceParent": 1003,
+    "sourceName": "VH_F_sternum",
+    "sourceLabel": "sternum",
+    "sourceConcept": "UBERON:0000975",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFSternum",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "sternum",
+      "ontologyid": "UBERON:0000975",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0000975",
+      "glb_file_of_single_organs": "VH_F_Sternum",
+      "node_type": "mesh"
+    },
+    "sourceSide": "unspecified",
+    "side": "unspecified",
+    "role": "source-labelled-sternal-surface",
+    "sourceAttributes": {
+      "POSITION": 2602,
+      "NORMAL": 2603,
+      "COLOR_0": 2604
+    },
+    "sourceIndices": 2601,
+    "sourceIndexComponentType": 5123,
+    "sourceAncestorChain": [
+      1004,
+      1003,
+      0
+    ],
+    "sourceTransforms": {},
+    "sourceFrame": "#VHFemaleOrgans; unchanged source coordinates, no selected node or ancestor transforms, no registration to earlier overview.",
+    "vertices": 4265,
+    "triangles": 8526,
+    "bounds": [
+      [
+        -0.019452188163995743,
+        0.4046044945716858,
+        -0.01236739568412304
+      ],
+      [
+        0.017245564609766006,
+        0.51028972864151,
+        0.012804207392036915
+      ]
+    ],
+    "positionSHA256": "dd942097ed79f518266bb1bf25a5081a8357d02cddc15e48cacb5f97a9b51bed",
+    "normalSHA256": "a9bb1512bc964adc458836a76d05cce7db15a1a2b420b6dbcc95ae243f1e671f",
+    "indexSHA256": "465757b7f2d47d8e5b89ce378234c992be3e476dc02dbeb42462f3b6b558f556",
+    "sourceIndexSHA256": "a7588ade718240cbd5403574f80f33820da30cfd4ff813460e7b3b988fa5562d",
+    "sourceIndexTopology": {
+      "components": [
+        {
+          "vertices": 4265,
+          "edges": 12789,
+          "faces": 8526,
+          "boundaryEdges": 0,
+          "eulerCharacteristic": 2
+        }
+      ],
+      "uniquePositionsOrIndices": 4265,
+      "usedVertices": 4265,
+      "edges": 12789,
+      "faces": 8526,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "maximumEdgeIncidence": 2,
+      "inconsistentWindingEdges": 0,
+      "connectedComponents": 1,
+      "eulerCharacteristic": 2
+    },
+    "coordinateWeldedTopology": {
+      "components": [
+        {
+          "vertices": 4265,
+          "edges": 12789,
+          "faces": 8526,
+          "boundaryEdges": 0,
+          "eulerCharacteristic": 2
+        }
+      ],
+      "uniquePositionsOrIndices": 4265,
+      "usedVertices": 4265,
+      "edges": 12789,
+      "faces": 8526,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "maximumEdgeIncidence": 2,
+      "inconsistentWindingEdges": 0,
+      "connectedComponents": 1,
+      "eulerCharacteristic": 2
+    },
+    "sourceIndexBoundaryEdges": 0,
+    "coordinateWeldedBoundaryEdges": 0,
+    "identityUncertain": false,
+    "ontologyConflict": false,
+    "ontologyLabel": "sternum",
+    "separateHumanPartReference": null,
+    "wholeBoneCompletenessEstablished": false,
+    "sources": [
+      "hra-sternum"
+    ],
+    "synonyms": [
+      "VH_F_sternum",
+      "sternum",
+      "UBERON:0000975"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.38.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "sourceColorSHA256": "7bc7f4f6f471d4743e7b58d693964c2faf471d1594cfbf791f1646c288c40480",
+    "sourceColorAccessor": 2604,
+    "sourceColorComponentType": 5126
+  },
+  {
+    "id": "fs-female-1005",
+    "reference": "female",
+    "group": "qualified",
+    "name": "Qualified source object \u00b7 VH_F_manubrium",
+    "summary": "An independently inspectable source object with an unresolved ontology mapping; hidden by default.",
+    "labelNote": "Source label manubrium and original UBERON:2001553 are retained. Fresh OLS places this term under Weberian ossicle and part of intercalarium, with zebrafish cross-reference ZFA:0001601. The separate human-sternal reference UBERON:0002205 (FMA:7486 cross-reference) is not substituted into the source. Human anatomical identity remains qualified; no whole-bone coverage is counted.",
+    "sourceId": "hra-sternum",
+    "sourceFile": "3d-vh-f-united.glb",
+    "sourceSHA256": "95f0c3d2f918582608692ca1139e8bdb18c147a16470e9ee9af8b276bd77c422",
+    "sourceNode": 1005,
+    "sourceMesh": 824,
+    "sourceParent": 1003,
+    "sourceName": "VH_F_manubrium",
+    "sourceLabel": "manubrium",
+    "sourceConcept": "UBERON:2001553",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFManubrium",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "manubrium",
+      "ontologyid": "UBERON:2001553",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_2001553",
+      "glb_file_of_single_organs": "VH_F_Manubrium",
+      "node_type": "mesh"
+    },
+    "sourceSide": "unspecified",
+    "side": "unspecified",
+    "role": "qualified-source-mapping",
+    "sourceAttributes": {
+      "POSITION": 2606,
+      "NORMAL": 2607,
+      "COLOR_0": 2608
+    },
+    "sourceIndices": 2605,
+    "sourceIndexComponentType": 5123,
+    "sourceAncestorChain": [
+      1005,
+      1003,
+      0
+    ],
+    "sourceTransforms": {},
+    "sourceFrame": "#VHFemaleOrgans; unchanged source coordinates, no selected node or ancestor transforms, no registration to earlier overview.",
+    "vertices": 2520,
+    "triangles": 5036,
+    "bounds": [
+      [
+        -0.045714639127254486,
+        0.5047246217727661,
+        -0.04297667369246483
+      ],
+      [
+        0.02636381797492504,
+        0.5570592880249023,
+        -0.0026283198967576027
+      ]
+    ],
+    "positionSHA256": "1d4c6f531447d7879a23322198a7df685b8926486086a0b90bf459730a7285cd",
+    "normalSHA256": "e2c8a526df5c50dca1126be388fe41968b79c0bae5d3cbc6243c3ba33b244e9e",
+    "indexSHA256": "0e8e64ee6a8a57cdf6abdb666ab863d9c58ad6bec2e2c243dddd003603038817",
+    "sourceIndexSHA256": "6f469836ebbb0f863de610f0ee68184af497a82a77d7e3d8864c380e9c668620",
+    "sourceIndexTopology": {
+      "components": [
+        {
+          "vertices": 2520,
+          "edges": 7554,
+          "faces": 5036,
+          "boundaryEdges": 0,
+          "eulerCharacteristic": 2
+        }
+      ],
+      "uniquePositionsOrIndices": 2520,
+      "usedVertices": 2520,
+      "edges": 7554,
+      "faces": 5036,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "maximumEdgeIncidence": 2,
+      "inconsistentWindingEdges": 0,
+      "connectedComponents": 1,
+      "eulerCharacteristic": 2
+    },
+    "coordinateWeldedTopology": {
+      "components": [
+        {
+          "vertices": 2520,
+          "edges": 7554,
+          "faces": 5036,
+          "boundaryEdges": 0,
+          "eulerCharacteristic": 2
+        }
+      ],
+      "uniquePositionsOrIndices": 2520,
+      "usedVertices": 2520,
+      "edges": 7554,
+      "faces": 5036,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "maximumEdgeIncidence": 2,
+      "inconsistentWindingEdges": 0,
+      "connectedComponents": 1,
+      "eulerCharacteristic": 2
+    },
+    "sourceIndexBoundaryEdges": 0,
+    "coordinateWeldedBoundaryEdges": 0,
+    "identityUncertain": true,
+    "ontologyConflict": true,
+    "ontologyLabel": "manubrium",
+    "separateHumanPartReference": "UBERON:0002205",
+    "wholeBoneCompletenessEstablished": false,
+    "sources": [
+      "hra-sternum",
+      "hra-sternum-identity"
+    ],
+    "synonyms": [
+      "VH_F_manubrium",
+      "manubrium",
+      "UBERON:2001553"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.38.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "sourceColorSHA256": "aaa2df8694b7f5e7b720bf3a18366a37b735f6e07c9c1974b92e977717b7d96b",
+    "sourceColorAccessor": 2608,
+    "sourceColorComponentType": 5126
+  }
+]

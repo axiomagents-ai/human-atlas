@@ -1,6 +1,24 @@
-# Human Atlas — private research prototype 0.37.0
+# Human Atlas — research prototype 0.38.0
 
 
+
+## Sternum source-audit checkpoint · 0.38.0
+
+26 October 2026. Two qualified objects from the retained HRA united-female v1.10 assembly are inspectable in a separate source audit. Source-labelled sternum node1004/mesh823 retains4265 positions/normals and8526 triangles; source-labelled manubrium1005/824 retains2520 and5036. All6785 Float32 positions/normals and13562 ordered triangles preserved, source UInt16 values widened to UInt32. Original COLOR_0 bytes remain in archive evidence and are omitted only from teaching display. No repair, welding, smoothing, decimation, mirroring, joining or registration into the older overview. New GLB327816bytes SHA7425872c458b33ef5b52a5c9bcfb4026ed8caaa878a25aa38db798d74e47bad1; all50 prior GLBs byte-identical,51 runtimeassets.
+
+Both source surfaces are closed, connected, Euler2, with no nonmanifold/winding/degenerate/duplicate triangles. They share no exact positions/triangles, but132 trianglepairs intersect. Independently reproduced by a separating-axis algorithm distinct from the packet segment-triangle method. These are computational findings, not completeness, anatomical correctness, fusion or valid independentwholebone counts. No separately xiphoid-labelled object found in the bounded assembly search. Whole-sternum completeness remains unresolved; female overview stays11/50.
+
+Original source1005 UBERON:2001553 resolves to a teleost/Weberian-ossicle/intercalarium context. It is preserved with identityUncertain/ontologyConflict and hidden by default. UBERON:0002205 manubrium of sternum/FMA7486 and0006820 body of sternum/FMA7487 are separate contextual terms, never silent mesh remaps. Five primary references and original wording retained; no copied artwork or textbook passages. Exact reference packet31member hashes verified, manifestc7b8b65a25882ff0c5555c52fcdb479b2d14939ac06957df77b05b772c38c0fb.
+
+Source packet manifestc7be6c9bbf6f335c2f1fee6059192709d2a6d88f4a511163f6ec9222c0ae7974;95400bytes deploy evidence plus manifest,1343469bytes archive-only. Full374505632-byte originalSHA95f0c3d2f918582608692ca1139e8bdb18c147a16470e9ee9af8b276bd77c422 reused from prior vagina sixgzipchunks, without another fullsource copy. Independent full-original decoder checks exact arrays, sourcefields/hierarchy/transforms, all raw accessor ranges including colors, topology, bounded discovery and source overlap. Portable packet and installed-layout audits regenerate byte-identically. Never overwrite immutable packet members.
+
+Actual Three.js CPU checks:39 canonical routecases,3restorecases,2unavailable-referenceguards,2select/reveal,8meshvisibility,4trianglepicking and10framing cases. Supported browser verifies navigation, source fields, all3presets, search/hide/restore/allhidden, keyboard, detaildepth, saved/reloaded view, actual clipboard and selected correction context without preparing/submitting. Three samebounds orthographic fallbackimages keep evidence visible when WebGL fails; a clipped-container defect was found and fixed visually. Actual WebGL/Mac/iPad, accessibility, learner and independent scientific acceptance stay open. Browserproof: docs/qa/sternum-page-browser.jpg.
+
+No new quiz or tissue lesson. Totals29tours/144steps/112questions,1597correctioncontexts across42modules,37actual atlasmenuentries. G49/A47open; all49gatesopen, reviewersnull, acceptedPhases empty, medicalApprovalfalse. This returns to Phase1 without accepting it or changing earlier phase blockers.
+
+Current access observed public at policyrevision4, updated2026-10-26T07:46:40.969235+00:00 after the previous private publication. Preserve that existing audience; visible labels now say Research prototype. The app did not change access policy. Historical private-release notes remain history.
+
+Next bounded milestone: inventory current-assembly female skeletal source availability against all50 overview entries and older pinned source, emphasizing part/tissue objects and unresolved lumbar6 metadata. Establish source evidence and external blockers before more geometry; keep51runtimeassets intact and respect the expanded256MiB hosting limit with1MiB reserve.
 
 ## Vagina checkpoint · 0.37.0
 

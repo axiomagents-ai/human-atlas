@@ -1,0 +1,1024 @@
+[
+  {
+    "id": "UBERON:0000975-parents",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000975/parents",
+    "status": 200,
+    "bytes": 9793,
+    "sha256": "d9ea270322dc837618ef555394c0d4b5bbfde6b26d3e5b1fd7e77d62e5d5840b",
+    "file": "raw/UBERON-0000975-parents.json",
+    "retrievedAt": "2026-10-26T07:51:27.015092+00:00",
+    "terms": [
+      {
+        "id": "UBERON:0005181",
+        "iri": "http://purl.obolibrary.org/obo/UBERON_0005181",
+        "label": "thoracic segment organ",
+        "description": [
+          "An organ that part of the thoracic segment region. This region can be further subdividied chest and thoracic cavity regions."
+        ],
+        "is_obsolete": false,
+        "annotation": {
+          "database_cross_reference": [
+            "MA:0000563",
+            "EMAPA:37271"
+          ],
+          "id": [
+            "UBERON:0005181"
+          ]
+        },
+        "links": {
+          "self": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0005181?lang=en"
+          },
+          "parents": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0005181/parents"
+          },
+          "ancestors": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0005181/ancestors"
+          },
+          "hierarchicalParents": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0005181/hierarchicalParents"
+          },
+          "hierarchicalAncestors": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0005181/hierarchicalAncestors"
+          },
+          "jstree": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0005181/jstree"
+          },
+          "children": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0005181/children"
+          },
+          "descendants": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0005181/descendants"
+          },
+          "hierarchicalChildren": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0005181/hierarchicalChildren"
+          },
+          "hierarchicalDescendants": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0005181/hierarchicalDescendants"
+          },
+          "graph": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0005181/graph"
+          },
+          "part_of": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0005181/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FBFO_0000050"
+          }
+        }
+      },
+      {
+        "id": "UBERON:0010363",
+        "iri": "http://purl.obolibrary.org/obo/UBERON_0010363",
+        "label": "endochondral element",
+        "description": [
+          "A skeletal element that has the potential to participate in endochondral ossification, and may participate in intramembranous ossification."
+        ],
+        "is_obsolete": false,
+        "annotation": {
+          "database_cross_reference": [
+            "VSAO:0000139",
+            "XAO:0004017",
+            "ZFA:0005620"
+          ],
+          "id": [
+            "UBERON:0010363"
+          ],
+          "seeAlso": [
+            "https://github.com/obophenotype/uberon/wiki/Modeling-endochondral-elements-Design-Pattern"
+          ]
+        },
+        "links": {
+          "self": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0010363?lang=en"
+          },
+          "parents": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0010363/parents"
+          },
+          "ancestors": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0010363/ancestors"
+          },
+          "hierarchicalParents": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0010363/hierarchicalParents"
+          },
+          "hierarchicalAncestors": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0010363/hierarchicalAncestors"
+          },
+          "jstree": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0010363/jstree"
+          },
+          "children": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0010363/children"
+          },
+          "descendants": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0010363/descendants"
+          },
+          "hierarchicalChildren": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0010363/hierarchicalChildren"
+          },
+          "hierarchicalDescendants": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0010363/hierarchicalDescendants"
+          },
+          "graph": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0010363/graph"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "UBERON:0000975-part_of",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000975/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FBFO_0000050",
+    "status": 200,
+    "bytes": 38453,
+    "sha256": "d0bcca68ca2b66376ad30b566e064adb2331357b130b053f934f55f030dfff77",
+    "file": "raw/UBERON-0000975-part_of.json",
+    "retrievedAt": "2026-10-26T07:51:27.144437+00:00",
+    "terms": [
+      {
+        "id": "NCBITaxon:32523",
+        "iri": "http://purl.obolibrary.org/obo/NCBITaxon_32523",
+        "label": "Tetrapoda",
+        "description": [],
+        "is_obsolete": false,
+        "annotation": {
+          "database_cross_reference": [
+            "GC_ID:1"
+          ],
+          "id": [
+            "NCBITaxon:32523"
+          ]
+        },
+        "links": {
+          "self": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCBITaxon_32523?lang=en"
+          },
+          "parents": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCBITaxon_32523/parents"
+          },
+          "ancestors": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCBITaxon_32523/ancestors"
+          },
+          "hierarchicalParents": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCBITaxon_32523/hierarchicalParents"
+          },
+          "hierarchicalAncestors": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCBITaxon_32523/hierarchicalAncestors"
+          },
+          "jstree": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCBITaxon_32523/jstree"
+          },
+          "children": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCBITaxon_32523/children"
+          },
+          "descendants": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCBITaxon_32523/descendants"
+          },
+          "hierarchicalChildren": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCBITaxon_32523/hierarchicalChildren"
+          },
+          "hierarchicalDescendants": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCBITaxon_32523/hierarchicalDescendants"
+          },
+          "graph": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCBITaxon_32523/graph"
+          }
+        }
+      },
+      {
+        "id": "RO:0002577",
+        "iri": "http://purl.obolibrary.org/obo/RO_0002577",
+        "label": "system",
+        "description": [
+          "A material entity consisting of multiple components that are causally integrated."
+        ],
+        "is_obsolete": false,
+        "annotation": {
+          "editor note": [
+            "May be replaced by a BFO class, as discussed in http://www.jbiomedsem.com/content/4/1/43"
+          ]
+        },
+        "links": {
+          "self": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002577?lang=en"
+          },
+          "parents": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002577/parents"
+          },
+          "ancestors": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002577/ancestors"
+          },
+          "hierarchicalParents": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002577/hierarchicalParents"
+          },
+          "hierarchicalAncestors": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002577/hierarchicalAncestors"
+          },
+          "jstree": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002577/jstree"
+          },
+          "children": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002577/children"
+          },
+          "descendants": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002577/descendants"
+          },
+          "hierarchicalChildren": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002577/hierarchicalChildren"
+          },
+          "hierarchicalDescendants": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002577/hierarchicalDescendants"
+          },
+          "graph": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002577/graph"
+          }
+        }
+      },
+      {
+        "id": "UBERON:0000915",
+        "iri": "http://purl.obolibrary.org/obo/UBERON_0000915",
+        "label": "thoracic segment of trunk",
+        "description": [
+          "Subdivision of trunk that lies between the head and the abdomen."
+        ],
+        "is_obsolete": false,
+        "annotation": {
+          "curator note": [
+            "note that we use the slightly verbose term 'thoracic segment of trunk' to avoid confusuon with insect thorax. todo - taxonomic constraints. Also, in FMA 'thorax' is a synonym for chest"
+          ],
+          "database_cross_reference": [
+            "EMAPA:35862",
+            "FMA:259209",
+            "MA:0000022",
+            "SCTID:302551006",
+            "Wikipedia:Thorax"
+          ],
+          "id": [
+            "UBERON:0000915"
+          ],
+          "mutually spatially disjoint with": [
+            "http://purl.obolibrary.org/obo/UBERON_0000026",
+            "http://purl.obolibrary.org/obo/UBERON_0000033",
+            "http://purl.obolibrary.org/obo/UBERON_0002417"
+          ]
+        },
+        "links": {
+          "self": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000915?lang=en"
+          },
+          "parents": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000915/parents"
+          },
+          "ancestors": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000915/ancestors"
+          },
+          "hierarchicalParents": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000915/hierarchicalParents"
+          },
+          "hierarchicalAncestors": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000915/hierarchicalAncestors"
+          },
+          "jstree": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000915/jstree"
+          },
+          "children": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000915/children"
+          },
+          "descendants": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000915/descendants"
+          },
+          "hierarchicalChildren": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000915/hierarchicalChildren"
+          },
+          "hierarchicalDescendants": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000915/hierarchicalDescendants"
+          },
+          "graph": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000915/graph"
+          },
+          "has_skeleton": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000915/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002551"
+          }
+        }
+      },
+      {
+        "id": "UBERON:0002228",
+        "iri": "http://purl.obolibrary.org/obo/UBERON_0002228",
+        "label": "rib",
+        "description": [
+          "An intersegmental rod-shaped bone that forms in the peritoneal membrane and attach to the vertebral parapophyses."
+        ],
+        "is_obsolete": false,
+        "annotation": {
+          "database_cross_reference": [
+            "AAO:0000545",
+            "CALOHA:TS-2209",
+            "EFO:0003066",
+            "EMAPA:18010",
+            "FMA:7574",
+            "GAID:245",
+            "MA:0000315",
+            "MESH:D012272",
+            "NCIT:C12782",
+            "SCTID:302523002",
+            "TAO:0000538",
+            "VHOG:0001154",
+            "Wikipedia:Rib",
+            "ZFA:0000538",
+            "galen:Rib",
+            "UMLS:C0035561",
+            "VO:0012403"
+          ],
+          "external_definition": [
+            "Endochondral bone that is intersegmental and rod-shaped, forming in the peritoneal membrane and attached to the vertebral parapophyses. Ribs protect and support internal organs.[TAO]",
+            "Endochondral, rodlike element that articulates with the transverse process and parapophysis (double-headed rib), or with the transverse process only (single-headed rib); it extends into the body wall and provides a site for muscle attachment.[AAO]"
+          ],
+          "function_notes": [
+            "They protect and support internal organs and enable lungs to expand by expanding the chest."
+          ],
+          "has_relational_adjective": [
+            "costal"
+          ],
+          "id": [
+            "UBERON:0002228"
+          ],
+          "taxon_notes": [
+            "In most vertebrates, ribs surround the chest. In some species, especially snakes, ribs may provide support and protection for the entire body"
+          ]
+        },
+        "links": {
+          "self": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002228?lang=en"
+          },
+          "parents": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002228/parents"
+          },
+          "ancestors": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002228/ancestors"
+          },
+          "hierarchicalParents": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002228/hierarchicalParents"
+          },
+          "hierarchicalAncestors": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002228/hierarchicalAncestors"
+          },
+          "jstree": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002228/jstree"
+          },
+          "children": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002228/children"
+          },
+          "descendants": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002228/descendants"
+          },
+          "hierarchicalChildren": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002228/hierarchicalChildren"
+          },
+          "hierarchicalDescendants": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002228/hierarchicalDescendants"
+          },
+          "graph": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002228/graph"
+          },
+          "develops_from": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002228/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002202"
+          },
+          "composed_primarily_of": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002228/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002473"
+          }
+        }
+      },
+      {
+        "id": "UBERON:0003252",
+        "iri": "http://purl.obolibrary.org/obo/UBERON_0003252",
+        "label": "thoracic rib cage",
+        "description": [
+          "Subdivision of skeletal system that consists of all ribs in an organism connected to the sternum and the vertebrae. Some vertebrates have abdominal ribs (gastrialia), not connected to the vertebrate - these are not considered part of the rib case."
+        ],
+        "is_obsolete": false,
+        "annotation": {
+          "database_cross_reference": [
+            "FMA:7480",
+            "SCTID:361741004",
+            "Wikipedia:Human_rib_cage",
+            "Wikipedia:Rib_cage",
+            "galen:RibCage"
+          ],
+          "depiction": [
+            "http://upload.wikimedia.org/wikipedia/commons/8/88/Gray112.png"
+          ],
+          "external_definition": [
+            "Anatomical cluster that consists of more than one rib in an individual.[TAO]"
+          ],
+          "id": [
+            "UBERON:0003252"
+          ]
+        },
+        "links": {
+          "self": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0003252?lang=en"
+          },
+          "parents": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0003252/parents"
+          },
+          "ancestors": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0003252/ancestors"
+          },
+          "hierarchicalParents": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0003252/hierarchicalParents"
+          },
+          "hierarchicalAncestors": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0003252/hierarchicalAncestors"
+          },
+          "jstree": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0003252/jstree"
+          },
+          "children": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0003252/children"
+          },
+          "descendants": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0003252/descendants"
+          },
+          "hierarchicalChildren": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0003252/hierarchicalChildren"
+          },
+          "hierarchicalDescendants": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0003252/hierarchicalDescendants"
+          },
+          "graph": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0003252/graph"
+          },
+          "part_of": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0003252/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FBFO_0000050"
+          },
+          "contributes_to_morphology_of": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0003252/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002433"
+          }
+        }
+      },
+      {
+        "id": "UBERON:0007831",
+        "iri": "http://purl.obolibrary.org/obo/UBERON_0007831",
+        "label": "pectoral girdle skeleton",
+        "description": [
+          "A subdivision of a limb or fin skeleton consisting of bones which connects the upper limb or fin to the axial skeleton on each side. It consists of the clavicle and scapula in humans and, in those species with three bones in the pectoral girdle, the coracoid. Some mammalian species (e.g. the dog and the horse) have only the scapula. In humans, the only joints between the shoulder girdle and axial skeleton are the sternoclavicular joints on each side. No joint exists between each scapula and the rib cage; instead the muscular connection between the two permits relatively great mobility of the shoulder girdle in relation to the pelvic girdle. In those species having only the scapula, no joint exists between the forelimb and the thorax, the only attachment being muscular[WP]. Examples: There are only two instances, right and left pectoral girdle skeletons."
+        ],
+        "is_obsolete": false,
+        "annotation": {
+          "database_cross_reference": [
+            "AAO:0000422",
+            "AAO:0000754",
+            "EFO:0000946",
+            "EHDAA2:0001420",
+            "FMA:24141",
+            "MAT:0000181",
+            "MIAA:0000181",
+            "NCIT:C33547",
+            "TAO:0000407",
+            "VHOG:0001156",
+            "VSAO:0000156",
+            "Wikipedia:Pectoral_girdle",
+            "XAO:0003063",
+            "ZFA:0000407",
+            "UMLS:C0427245"
+          ],
+          "depiction": [
+            "http://upload.wikimedia.org/wikipedia/commons/2/22/Pectoral_girdle_front_diagram.svg"
+          ],
+          "external_definition": [
+            "Anatomical cluster of paired dermal and endochondral bones that attaches to the dorso-posterior part of the cranium, and support the radials and pectoral fin. It consists of two components: the primary pectoral girdle consisting of the endochondral coracoid, scapula and mesocoracoid bones, and the secondary pectoral girdle consisting of the dermal posttemporal, supracleithrum, cleithrum and poscleithrum(thra) bones.[TAO]",
+            "Girdle skeleton consisting of a set of bones linking the axial series to the forelimb/fin skeleton and offering anchoring areas for forelimb/fin and caudal musculature.[VSAO]",
+            "Skeletal structure immediately behind the head attached to the vertebral column by muscles and supporting the forelimbs.[AAO]"
+          ],
+          "external_ontology_notes": [
+            "Note that the VSAO and many ontologies use the label 'pectoral girdle' to denote the skeletal region specifically."
+          ],
+          "homology_notes": [
+            "The pectoral girdle is clearly of dual origin, composed of dermal as well as endochondral bones. The endochondral component, the scapulocoracoid, evolved by fusion or enlargment of several basal fin elements. (...) The dermal component of the shoulder girdle evolved from dermal bones of the body's surface. (...) Like endochondral bones, these dermal bones were passed along to tetrapods (...).[well established][VHOG]"
+          ],
+          "id": [
+            "UBERON:0007831"
+          ]
+        },
+        "links": {
+          "self": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0007831?lang=en"
+          },
+          "parents": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0007831/parents"
+          },
+          "ancestors": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0007831/ancestors"
+          },
+          "hierarchicalParents": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0007831/hierarchicalParents"
+          },
+          "hierarchicalAncestors": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0007831/hierarchicalAncestors"
+          },
+          "jstree": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0007831/jstree"
+          },
+          "children": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0007831/children"
+          },
+          "descendants": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0007831/descendants"
+          },
+          "hierarchicalChildren": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0007831/hierarchicalChildren"
+          },
+          "hierarchicalDescendants": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0007831/hierarchicalDescendants"
+          },
+          "graph": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0007831/graph"
+          },
+          "part_of": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0007831/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FBFO_0000050"
+          },
+          "skeleton_of": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0007831/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002576"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "UBERON:2001553-parents",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_2001553/parents",
+    "status": 200,
+    "bytes": 12381,
+    "sha256": "c478d22a8d0c9e6d09dc1b8bc284b32a75d7bfccd2620fdb3f7814424e9851b3",
+    "file": "raw/UBERON-2001553-parents.json",
+    "retrievedAt": "2026-10-26T07:51:27.174665+00:00",
+    "terms": [
+      {
+        "id": "UBERON:0002513",
+        "iri": "http://purl.obolibrary.org/obo/UBERON_0002513",
+        "label": "endochondral bone",
+        "description": [
+          "Replacement bone that forms within cartilage."
+        ],
+        "is_obsolete": false,
+        "annotation": {
+          "Contributor": [
+            "https://orcid.org/0000-0001-9114-8737",
+            "https://orcid.org/0000-0002-6601-2165",
+            "https://orcid.org/0000-0003-3162-7490"
+          ],
+          "database_cross_reference": [
+            "AAO:0010776",
+            "AEO:0000083",
+            "BTO:0002157",
+            "EHDAA2:0003083",
+            "FMA:24321",
+            "TAO:0001591",
+            "VSAO:0000145",
+            "XAO:0004018",
+            "ZFA:0001591"
+          ],
+          "depiction": [
+            "http://upload.wikimedia.org/wikipedia/commons/e/ee/Hypertrophic_Zone_of_Epiphyseal_Plate.jpg"
+          ],
+          "editor note": [
+            "placement in this class to be inferred"
+          ],
+          "external_definition": [
+            "Replacement bone that forms within cartilage.[VSAO]"
+          ],
+          "external_ontology_notes": [
+            "some structures, e.g. in ZFA are both intramembrane and endochondral"
+          ],
+          "id": [
+            "UBERON:0002513"
+          ],
+          "seeAlso": [
+            "https://github.com/obophenotype/uberon/wiki/Modeling-endochondral-elements-Design-Pattern"
+          ]
+        },
+        "links": {
+          "self": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002513?lang=en"
+          },
+          "parents": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002513/parents"
+          },
+          "ancestors": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002513/ancestors"
+          },
+          "hierarchicalParents": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002513/hierarchicalParents"
+          },
+          "hierarchicalAncestors": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002513/hierarchicalAncestors"
+          },
+          "jstree": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002513/jstree"
+          },
+          "children": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002513/children"
+          },
+          "descendants": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002513/descendants"
+          },
+          "hierarchicalChildren": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002513/hierarchicalChildren"
+          },
+          "hierarchicalDescendants": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002513/hierarchicalDescendants"
+          },
+          "graph": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002513/graph"
+          },
+          "develops_from": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002513/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002202"
+          },
+          "developmentally_replaces": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002513/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002285"
+          }
+        }
+      },
+      {
+        "id": "UBERON:2000461",
+        "iri": "http://purl.obolibrary.org/obo/UBERON_2000461",
+        "label": "Weberian ossicle",
+        "description": [
+          "Bone that is an element associated with a Weberian vertebra."
+        ],
+        "is_obsolete": false,
+        "annotation": {
+          "database_cross_reference": [
+            "ZFA:0000461"
+          ],
+          "id": [
+            "UBERON:2000461"
+          ],
+          "provenance_notes": [
+            "This class was sourced from an external ontology (teleost_anatomy). Its definitions, naming conventions and relationships may need to be checked for compatibility with uberon"
+          ]
+        },
+        "links": {
+          "self": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_2000461?lang=en"
+          },
+          "parents": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_2000461/parents"
+          },
+          "ancestors": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_2000461/ancestors"
+          },
+          "hierarchicalParents": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_2000461/hierarchicalParents"
+          },
+          "hierarchicalAncestors": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_2000461/hierarchicalAncestors"
+          },
+          "jstree": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_2000461/jstree"
+          },
+          "children": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_2000461/children"
+          },
+          "descendants": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_2000461/descendants"
+          },
+          "hierarchicalChildren": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_2000461/hierarchicalChildren"
+          },
+          "hierarchicalDescendants": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_2000461/hierarchicalDescendants"
+          },
+          "graph": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_2000461/graph"
+          },
+          "part_of": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_2000461/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FBFO_0000050"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "UBERON:2001553-part_of",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_2001553/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FBFO_0000050",
+    "status": 200,
+    "bytes": 5366,
+    "sha256": "8c9b42f006c1a74c7c555500b856a329118d229afd8ccbcbc3024ee39ae2a836",
+    "file": "raw/UBERON-2001553-part_of.json",
+    "retrievedAt": "2026-10-26T07:51:27.088198+00:00",
+    "terms": [
+      {
+        "id": "UBERON:2000525",
+        "iri": "http://purl.obolibrary.org/obo/UBERON_2000525",
+        "label": "intercalarium",
+        "description": [
+          "Neural arch and Weberian ossicle that has been modified in shape relative to other neural arches. Intercalarium includes three parts: an anterolateral process (the manubrium) which is embedded in the interossicular ligament and the ascending and articulating processes."
+        ],
+        "is_obsolete": false,
+        "annotation": {
+          "database_cross_reference": [
+            "ZFA:0000525"
+          ],
+          "id": [
+            "UBERON:2000525"
+          ],
+          "provenance_notes": [
+            "This class was sourced from an external ontology (teleost_anatomy). Its definitions, naming conventions and relationships may need to be checked for compatibility with uberon"
+          ]
+        },
+        "links": {
+          "self": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_2000525?lang=en"
+          },
+          "parents": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_2000525/parents"
+          },
+          "ancestors": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_2000525/ancestors"
+          },
+          "hierarchicalParents": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_2000525/hierarchicalParents"
+          },
+          "hierarchicalAncestors": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_2000525/hierarchicalAncestors"
+          },
+          "jstree": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_2000525/jstree"
+          },
+          "children": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_2000525/children"
+          },
+          "descendants": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_2000525/descendants"
+          },
+          "hierarchicalChildren": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_2000525/hierarchicalChildren"
+          },
+          "hierarchicalDescendants": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_2000525/hierarchicalDescendants"
+          },
+          "graph": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_2000525/graph"
+          },
+          "part_of": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_2000525/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FBFO_0000050"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "FMA-7485-iri",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma7485",
+    "status": 200,
+    "bytes": 3763,
+    "sha256": "9ad1ae07e43e04f0ed1d273afbf2092b45200000734a08d243f8b2edc2f57254",
+    "file": "raw/FMA-7485-iri.json",
+    "retrievedAt": "2026-10-26T07:51:33.323761+00:00",
+    "terms": [
+      {
+        "id": "fma7485",
+        "iri": "http://purl.org/sig/ont/fma/fma7485",
+        "label": "Sternum",
+        "description": [],
+        "is_obsolete": false,
+        "annotation": {
+          "FMAID": [
+            7485.0
+          ],
+          "definition": [
+            "Flat bone, each instance of which is some flat bone forming the middle of the anterior part of some rib cage."
+          ],
+          "preferred name": [
+            "Sternum"
+          ]
+        },
+        "links": {
+          "self": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma7485?lang=en"
+          },
+          "parents": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma7485/parents"
+          },
+          "ancestors": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma7485/ancestors"
+          },
+          "hierarchicalParents": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma7485/hierarchicalParents"
+          },
+          "hierarchicalAncestors": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma7485/hierarchicalAncestors"
+          },
+          "jstree": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma7485/jstree"
+          },
+          "graph": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma7485/graph"
+          },
+          "articulates_with": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma7485/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Farticulates_with"
+          },
+          "constitutional_part": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma7485/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Fconstitutional_part"
+          },
+          "constitutional_part_of": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma7485/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Fconstitutional_part_of"
+          },
+          "member_of": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma7485/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Fmember_of"
+          },
+          "regional_part": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma7485/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Fregional_part"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "FMA-7486-iri",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma7486",
+    "status": 200,
+    "bytes": 3169,
+    "sha256": "d3baf65186731b312593b9ce98b66eff888c8fd71deed61a895cd2ecf9adbce7",
+    "file": "raw/FMA-7486-iri.json",
+    "retrievedAt": "2026-10-26T07:51:33.334202+00:00",
+    "terms": [
+      {
+        "id": "fma7486",
+        "iri": "http://purl.org/sig/ont/fma/fma7486",
+        "label": "Manubrium",
+        "description": [],
+        "is_obsolete": false,
+        "annotation": {
+          "FMAID": [
+            7486.0
+          ],
+          "definition": [
+            "Zone of sternum, each instance of which is the cranial or superior end of some sternum which articulates with some clavicles and some first two ribs."
+          ],
+          "non-English equivalent": [
+            "Manubrium sterni"
+          ],
+          "preferred name": [
+            "Manubrium"
+          ],
+          "synonym": [
+            "Manubrium of sternum"
+          ]
+        },
+        "links": {
+          "self": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma7486?lang=en"
+          },
+          "parents": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma7486/parents"
+          },
+          "ancestors": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma7486/ancestors"
+          },
+          "hierarchicalParents": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma7486/hierarchicalParents"
+          },
+          "hierarchicalAncestors": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma7486/hierarchicalAncestors"
+          },
+          "jstree": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma7486/jstree"
+          },
+          "graph": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma7486/graph"
+          },
+          "constitutional_part": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma7486/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Fconstitutional_part"
+          },
+          "regional_part_of": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma7486/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Fregional_part_of"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "FMA-7487-iri",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma7487",
+    "status": 200,
+    "bytes": 3029,
+    "sha256": "0ff1e34c421fe8f1b2519b2b968b053d765b568339ed7148784d541ad10963aa",
+    "file": "raw/FMA-7487-iri.json",
+    "retrievedAt": "2026-10-26T07:51:33.341217+00:00",
+    "terms": [
+      {
+        "id": "fma7487",
+        "iri": "http://purl.org/sig/ont/fma/fma7487",
+        "label": "Body of sternum",
+        "description": [],
+        "is_obsolete": false,
+        "annotation": {
+          "FMAID": [
+            7487.0
+          ],
+          "non-English equivalent": [
+            "Corpus sterni"
+          ],
+          "preferred name": [
+            "Body of sternum"
+          ],
+          "synonym": [
+            "Gladiolus of sternum",
+            "Mesosternum",
+            "Sternal body"
+          ]
+        },
+        "links": {
+          "self": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma7487?lang=en"
+          },
+          "parents": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma7487/parents"
+          },
+          "ancestors": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma7487/ancestors"
+          },
+          "hierarchicalParents": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma7487/hierarchicalParents"
+          },
+          "hierarchicalAncestors": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma7487/hierarchicalAncestors"
+          },
+          "jstree": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma7487/jstree"
+          },
+          "graph": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma7487/graph"
+          },
+          "constitutional_part": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma7487/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Fconstitutional_part"
+          },
+          "regional_part_of": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma7487/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Fregional_part_of"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "FMA-7488-iri",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma7488",
+    "status": 200,
+    "bytes": 3034,
+    "sha256": "7035eba4af56861d0f4159c7777a81126dd7e6b72a88ea5c75cad20c095d2e8a",
+    "file": "raw/FMA-7488-iri.json",
+    "retrievedAt": "2026-10-26T07:51:33.323999+00:00",
+    "terms": [
+      {
+        "id": "fma7488",
+        "iri": "http://purl.org/sig/ont/fma/fma7488",
+        "label": "Xiphoid process",
+        "description": [],
+        "is_obsolete": false,
+        "annotation": {
+          "FMAID": [
+            7488.0
+          ],
+          "non-English equivalent": [
+            "Processus xiphoideus",
+            "Processus xipho\u00efde"
+          ],
+          "preferred name": [
+            "Xiphoid process"
+          ],
+          "synonym": [
+            "Xiphoid process of sternum"
+          ]
+        },
+        "links": {
+          "self": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma7488?lang=en"
+          },
+          "parents": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma7488/parents"
+          },
+          "ancestors": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma7488/ancestors"
+          },
+          "hierarchicalParents": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma7488/hierarchicalParents"
+          },
+          "hierarchicalAncestors": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma7488/hierarchicalAncestors"
+          },
+          "jstree": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma7488/jstree"
+          },
+          "graph": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma7488/graph"
+          },
+          "constitutional_part": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma7488/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Fconstitutional_part"
+          },
+          "regional_part_of": {
+            "href": "http://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma7488/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Fregional_part_of"
+          }
+        }
+      }
+    ]
+  }
+]

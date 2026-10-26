@@ -1,0 +1,74 @@
+{
+  "status": "passed",
+  "release": "0.38.0",
+  "sourceSelections": 2,
+  "qualifiedSourceObjects": 2,
+  "ontologyConflicts": 1,
+  "verticesCompared": 6785,
+  "normalsCompared": 6785,
+  "orderedTrianglesCompared": 13562,
+  "sourceIndexBoundaryEdges": 0,
+  "coordinateBoundaryEdges": 0,
+  "topology": {
+    "fs-female-1004": {
+      "components": [
+        {
+          "vertices": 4265,
+          "edges": 12789,
+          "faces": 8526,
+          "boundaryEdges": 0,
+          "eulerCharacteristic": 2
+        }
+      ],
+      "uniquePositionsOrIndices": 4265,
+      "usedVertices": 4265,
+      "edges": 12789,
+      "faces": 8526,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "maximumEdgeIncidence": 2,
+      "inconsistentWindingEdges": 0,
+      "connectedComponents": 1,
+      "eulerCharacteristic": 2
+    },
+    "fs-female-1005": {
+      "components": [
+        {
+          "vertices": 2520,
+          "edges": 7554,
+          "faces": 5036,
+          "boundaryEdges": 0,
+          "eulerCharacteristic": 2
+        }
+      ],
+      "uniquePositionsOrIndices": 2520,
+      "usedVertices": 2520,
+      "edges": 7554,
+      "faces": 5036,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "maximumEdgeIncidence": 2,
+      "inconsistentWindingEdges": 0,
+      "connectedComponents": 1,
+      "eulerCharacteristic": 2
+    }
+  },
+  "sourceOriginalBytesVerified": 374505632,
+  "sourceOriginalSHA256": "95f0c3d2f918582608692ca1139e8bdb18c147a16470e9ee9af8b276bd77c422",
+  "selectedNodeAncestorTransformsAbsent": true,
+  "sharedPositions": 0,
+  "sharedTriangles": 0,
+  "triangleAabbCandidatePairs": 705,
+  "independentSatIntersectingTrianglePairs": 132,
+  "wholeBodyFemaleCoverage": "11/50 unchanged",
+  "runtimeWelded": false,
+  "prior3DAssetsPreserved": 50,
+  "assets": {
+    "assets/female-sternum.glb": "7425872c458b33ef5b52a5c9bcfb4026ed8caaa878a25aa38db798d74e47bad1"
+  },
+  "medicalApproval": false,
+  "browserTested": false,
+  "limitations": [
+    "Independent full-original GLB arrays, identity fields, topology, bounded discovery and separating-axis triangle overlap checks. No anatomical completeness, corrected identity, whole-body registration or browser3D/device/scientific acceptance."
+  ]
+}

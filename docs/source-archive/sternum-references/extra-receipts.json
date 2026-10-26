@@ -1,0 +1,92 @@
+[
+  {
+    "id": "openstax-thoracic-cage",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
+    "file": "raw/openstax-thoracic-cage.html",
+    "status": 200,
+    "bytes": 341421,
+    "sha256": "becd308633b51fb1ac53ebac516d3e04c1899c45860301f04c6dceb1570b1a2e",
+    "retrievedAt": "2026-10-26T07:52:47.086069+00:00",
+    "selectedTermsPresent": {
+      "sternum": true,
+      "manubrium": true,
+      "xiphoid": true,
+      "UBERON:0002205": false,
+      "UBERON_2001553": false,
+      "intercalarium": false,
+      "Weberian": false
+    }
+  },
+  {
+    "id": "uberon-label-collisions",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4089931/",
+    "file": "raw/uberon-label-collisions.html",
+    "status": 203,
+    "bytes": 5581,
+    "sha256": "22400c469f8c598f6c25e30c097031a082653cefe0f18da191ea00ad73c25250",
+    "retrievedAt": "2026-10-26T07:52:47.086843+00:00",
+    "selectedTermsPresent": {
+      "sternum": false,
+      "manubrium": false,
+      "xiphoid": false,
+      "UBERON:0002205": false,
+      "UBERON_2001553": false,
+      "intercalarium": false,
+      "Weberian": false
+    }
+  },
+  {
+    "id": "hra-reference-listing",
+    "url": "https://humanatlas.io/3d-reference-library?organ=All+Organs&version=10",
+    "file": "raw/hra-reference-listing.html",
+    "status": 200,
+    "bytes": 1087,
+    "sha256": "2a6149c173c161d49464a41aa3afd95d2dc4869fdbd30edd603fd59af78a6ef5",
+    "retrievedAt": "2026-10-26T07:52:47.089339+00:00",
+    "selectedTermsPresent": {
+      "sternum": false,
+      "manubrium": false,
+      "xiphoid": false,
+      "UBERON:0002205": false,
+      "UBERON_2001553": false,
+      "intercalarium": false,
+      "Weberian": false
+    }
+  },
+  {
+    "id": "UBERON-0002205-graph",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002205/graph",
+    "file": "raw/UBERON-0002205-graph.json",
+    "status": 200,
+    "bytes": 3099,
+    "sha256": "3b831ff467c0504a5cbb6ec7680529a85e9d3fe828e36880ef6e2b094dbe37e4",
+    "retrievedAt": "2026-10-26T07:52:47.089843+00:00",
+    "selectedTermsPresent": {
+      "sternum": true,
+      "manubrium": true,
+      "xiphoid": false,
+      "UBERON:0002205": false,
+      "UBERON_2001553": false,
+      "intercalarium": false,
+      "Weberian": false
+    }
+  },
+  {
+    "id": "UBERON-2001553-graph",
+    "url": "https://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_2001553/graph",
+    "file": "raw/UBERON-2001553-graph.json",
+    "status": 200,
+    "bytes": 1096,
+    "sha256": "795fe963052fb0916a7cb2c62601072aad581d2e863852b28fc6778b78f4fd1f",
+    "retrievedAt": "2026-10-26T07:52:49.935212+00:00",
+    "selectedTermsPresent": {
+      "sternum": false,
+      "manubrium": true,
+      "xiphoid": false,
+      "UBERON:0002205": false,
+      "UBERON_2001553": true,
+      "intercalarium": true,
+      "Weberian": true
+    }
+  }
+]

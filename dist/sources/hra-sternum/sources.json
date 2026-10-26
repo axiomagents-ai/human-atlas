@@ -1,0 +1,19 @@
+[
+  {
+    "id": "hra-sternum",
+    "title": "HRA united-female v1.10 \u00b7 selected sternum audit objects",
+    "url": "https://doi.org/10.48539/HBM637.DWBM.744",
+    "section": "Whole-body assembly v1.10 \u00b7 15 June2026 \u00b7 source nodes1004/1005",
+    "use": "Browne & Schlehlein source assembly and CC BY4.0. Original source labels, coordinates, normals and ordered triangles retained. The source-labelled sternum has unestablished whole-bone completeness; source manubrium has a conflicting fish-linked ontology term. The intersecting objects are separate alternatives, not a validated joined whole sternum or extra whole-bone count.",
+    "license": "CC BY 4.0",
+    "accessed": "2026-10-26"
+  },
+  {
+    "id": "hra-sternum-identity",
+    "title": "EMBL-EBI OLS \u00b7 original manubrium term and separate sternal reference",
+    "url": "https://www.ebi.ac.uk/ols4/ontologies/uberon/classes/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_2001553",
+    "section": "UBERON:2001553 original term; separate UBERON:0002205/FMA:7486 reference",
+    "use": "Original term2001553 has Weberian-ossicle/intercalarium relations and zebrafish cross-reference. This conflicts with assuming human sternal-manubrium scope. No replacement source identity is assigned. Fresh exact OLS replies and relations retained in archive.",
+    "accessed": "2026-10-26"
+  }
+]

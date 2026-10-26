@@ -1,0 +1,310 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-10-26",
+  "rawFetches": [
+    {
+      "id": "UBERON:0000975",
+      "url": "https://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?obo_id=UBERON%3A0000975",
+      "status": 200,
+      "bytes": 10268,
+      "sha256": "ee3c4256ac352ebbdf5c487044a4e05890ae10dd26eab422cd8bb23d2b5ab770",
+      "file": "raw/UBERON-0000975.json",
+      "retrievedAt": "2026-10-26T07:50:36.350927+00:00",
+      "originalReceiptFile": "ontology-receipts.json",
+      "retainedBytesVerified": true
+    },
+    {
+      "id": "UBERON:2001553",
+      "url": "https://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?obo_id=UBERON%3A2001553",
+      "status": 200,
+      "bytes": 4138,
+      "sha256": "4a1217bb47367b447d9dbb3e141d878fead467fed846d270c02086aacefa7e56",
+      "file": "raw/UBERON-2001553.json",
+      "retrievedAt": "2026-10-26T07:50:35.886933+00:00",
+      "originalReceiptFile": "ontology-receipts.json",
+      "retainedBytesVerified": true
+    },
+    {
+      "id": "FMA:7485",
+      "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?obo_id=FMA%3A7485",
+      "error": "HTTP Error 404: Not Found",
+      "originalReceiptFile": "ontology-receipts.json"
+    },
+    {
+      "id": "FMA:7486",
+      "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?obo_id=FMA%3A7486",
+      "error": "HTTP Error 404: Not Found",
+      "originalReceiptFile": "ontology-receipts.json"
+    },
+    {
+      "id": "FMA:7487",
+      "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?obo_id=FMA%3A7487",
+      "error": "HTTP Error 404: Not Found",
+      "originalReceiptFile": "ontology-receipts.json"
+    },
+    {
+      "id": "FMA:7488",
+      "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?obo_id=FMA%3A7488",
+      "error": "HTTP Error 404: Not Found",
+      "originalReceiptFile": "ontology-receipts.json"
+    },
+    {
+      "id": "UBERON:0000975-parents",
+      "url": "https://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000975/parents",
+      "status": 200,
+      "bytes": 9793,
+      "sha256": "d9ea270322dc837618ef555394c0d4b5bbfde6b26d3e5b1fd7e77d62e5d5840b",
+      "file": "raw/UBERON-0000975-parents.json",
+      "retrievedAt": "2026-10-26T07:51:27.015092+00:00",
+      "originalReceiptFile": "relationship-receipts.json",
+      "retainedBytesVerified": true
+    },
+    {
+      "id": "UBERON:0000975-part_of",
+      "url": "https://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000975/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FBFO_0000050",
+      "status": 200,
+      "bytes": 38453,
+      "sha256": "d0bcca68ca2b66376ad30b566e064adb2331357b130b053f934f55f030dfff77",
+      "file": "raw/UBERON-0000975-part_of.json",
+      "retrievedAt": "2026-10-26T07:51:27.144437+00:00",
+      "originalReceiptFile": "relationship-receipts.json",
+      "retainedBytesVerified": true
+    },
+    {
+      "id": "UBERON:2001553-parents",
+      "url": "https://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_2001553/parents",
+      "status": 200,
+      "bytes": 12381,
+      "sha256": "c478d22a8d0c9e6d09dc1b8bc284b32a75d7bfccd2620fdb3f7814424e9851b3",
+      "file": "raw/UBERON-2001553-parents.json",
+      "retrievedAt": "2026-10-26T07:51:27.174665+00:00",
+      "originalReceiptFile": "relationship-receipts.json",
+      "retainedBytesVerified": true
+    },
+    {
+      "id": "UBERON:2001553-part_of",
+      "url": "https://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_2001553/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FBFO_0000050",
+      "status": 200,
+      "bytes": 5366,
+      "sha256": "8c9b42f006c1a74c7c555500b856a329118d229afd8ccbcbc3024ee39ae2a836",
+      "file": "raw/UBERON-2001553-part_of.json",
+      "retrievedAt": "2026-10-26T07:51:27.088198+00:00",
+      "originalReceiptFile": "relationship-receipts.json",
+      "retainedBytesVerified": true
+    },
+    {
+      "id": "FMA-7485-iri",
+      "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma7485",
+      "status": 200,
+      "bytes": 3763,
+      "sha256": "9ad1ae07e43e04f0ed1d273afbf2092b45200000734a08d243f8b2edc2f57254",
+      "file": "raw/FMA-7485-iri.json",
+      "retrievedAt": "2026-10-26T07:51:33.323761+00:00",
+      "originalReceiptFile": "relationship-receipts.json",
+      "retainedBytesVerified": true
+    },
+    {
+      "id": "FMA-7486-iri",
+      "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma7486",
+      "status": 200,
+      "bytes": 3169,
+      "sha256": "d3baf65186731b312593b9ce98b66eff888c8fd71deed61a895cd2ecf9adbce7",
+      "file": "raw/FMA-7486-iri.json",
+      "retrievedAt": "2026-10-26T07:51:33.334202+00:00",
+      "originalReceiptFile": "relationship-receipts.json",
+      "retainedBytesVerified": true
+    },
+    {
+      "id": "FMA-7487-iri",
+      "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma7487",
+      "status": 200,
+      "bytes": 3029,
+      "sha256": "0ff1e34c421fe8f1b2519b2b968b053d765b568339ed7148784d541ad10963aa",
+      "file": "raw/FMA-7487-iri.json",
+      "retrievedAt": "2026-10-26T07:51:33.341217+00:00",
+      "originalReceiptFile": "relationship-receipts.json",
+      "retainedBytesVerified": true
+    },
+    {
+      "id": "FMA-7488-iri",
+      "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma7488",
+      "status": 200,
+      "bytes": 3034,
+      "sha256": "7035eba4af56861d0f4159c7777a81126dd7e6b72a88ea5c75cad20c095d2e8a",
+      "file": "raw/FMA-7488-iri.json",
+      "retrievedAt": "2026-10-26T07:51:33.323999+00:00",
+      "originalReceiptFile": "relationship-receipts.json",
+      "retainedBytesVerified": true
+    },
+    {
+      "id": "UBERON:0002205",
+      "url": "https://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?obo_id=UBERON%3A0002205",
+      "status": 200,
+      "bytes": 6732,
+      "sha256": "819663cad2c19ef373b8b4ff49fc56cc860be1f789eb04efb1b8fb8f768b1402",
+      "file": "raw/UBERON-0002205.json",
+      "retrievedAt": "2026-10-26T07:51:47.050146+00:00",
+      "originalReceiptFile": "sternal-part-receipts.json",
+      "retainedBytesVerified": true
+    },
+    {
+      "id": "UBERON:0006820",
+      "url": "https://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?obo_id=UBERON%3A0006820",
+      "status": 200,
+      "bytes": 6508,
+      "sha256": "c3822bea6e1c1d9153e69680ee36f16f9091b31cfdfbf1c771484314bb8ac7a3",
+      "file": "raw/UBERON-0006820.json",
+      "retrievedAt": "2026-10-26T07:51:54.068142+00:00",
+      "originalReceiptFile": "sternal-part-receipts.json",
+      "retainedBytesVerified": true
+    },
+    {
+      "id": "openstax-thoracic-cage",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
+      "file": "raw/openstax-thoracic-cage.html",
+      "status": 200,
+      "bytes": 341421,
+      "sha256": "becd308633b51fb1ac53ebac516d3e04c1899c45860301f04c6dceb1570b1a2e",
+      "retrievedAt": "2026-10-26T07:52:47.086069+00:00",
+      "selectedTermsPresent": {
+        "sternum": true,
+        "manubrium": true,
+        "xiphoid": true,
+        "UBERON:0002205": false,
+        "UBERON_2001553": false,
+        "intercalarium": false,
+        "Weberian": false
+      },
+      "originalReceiptFile": "extra-receipts.json",
+      "retainedBytesVerified": true
+    },
+    {
+      "id": "uberon-label-collisions",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4089931/",
+      "file": "raw/uberon-label-collisions.html",
+      "status": 203,
+      "bytes": 5581,
+      "sha256": "22400c469f8c598f6c25e30c097031a082653cefe0f18da191ea00ad73c25250",
+      "retrievedAt": "2026-10-26T07:52:47.086843+00:00",
+      "selectedTermsPresent": {
+        "sternum": false,
+        "manubrium": false,
+        "xiphoid": false,
+        "UBERON:0002205": false,
+        "UBERON_2001553": false,
+        "intercalarium": false,
+        "Weberian": false
+      },
+      "originalReceiptFile": "extra-receipts.json",
+      "retainedBytesVerified": true
+    },
+    {
+      "id": "hra-reference-listing",
+      "url": "https://humanatlas.io/3d-reference-library?organ=All+Organs&version=10",
+      "file": "raw/hra-reference-listing.html",
+      "status": 200,
+      "bytes": 1087,
+      "sha256": "2a6149c173c161d49464a41aa3afd95d2dc4869fdbd30edd603fd59af78a6ef5",
+      "retrievedAt": "2026-10-26T07:52:47.089339+00:00",
+      "selectedTermsPresent": {
+        "sternum": false,
+        "manubrium": false,
+        "xiphoid": false,
+        "UBERON:0002205": false,
+        "UBERON_2001553": false,
+        "intercalarium": false,
+        "Weberian": false
+      },
+      "originalReceiptFile": "extra-receipts.json",
+      "retainedBytesVerified": true
+    },
+    {
+      "id": "UBERON-0002205-graph",
+      "url": "https://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0002205/graph",
+      "file": "raw/UBERON-0002205-graph.json",
+      "status": 200,
+      "bytes": 3099,
+      "sha256": "3b831ff467c0504a5cbb6ec7680529a85e9d3fe828e36880ef6e2b094dbe37e4",
+      "retrievedAt": "2026-10-26T07:52:47.089843+00:00",
+      "selectedTermsPresent": {
+        "sternum": true,
+        "manubrium": true,
+        "xiphoid": false,
+        "UBERON:0002205": false,
+        "UBERON_2001553": false,
+        "intercalarium": false,
+        "Weberian": false
+      },
+      "originalReceiptFile": "extra-receipts.json",
+      "retainedBytesVerified": true
+    },
+    {
+      "id": "UBERON-2001553-graph",
+      "url": "https://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_2001553/graph",
+      "file": "raw/UBERON-2001553-graph.json",
+      "status": 200,
+      "bytes": 1096,
+      "sha256": "795fe963052fb0916a7cb2c62601072aad581d2e863852b28fc6778b78f4fd1f",
+      "retrievedAt": "2026-10-26T07:52:49.935212+00:00",
+      "selectedTermsPresent": {
+        "sternum": false,
+        "manubrium": true,
+        "xiphoid": false,
+        "UBERON:0002205": false,
+        "UBERON_2001553": true,
+        "intercalarium": true,
+        "Weberian": true
+      },
+      "originalReceiptFile": "extra-receipts.json",
+      "retainedBytesVerified": true
+    },
+    {
+      "id": "uberon-label-collisions-publisher",
+      "url": "https://link.springer.com/article/10.1186/2041-1480-5-21",
+      "retrievedAt": "2026-10-26T08:04:41.160361+00:00",
+      "status": 200,
+      "finalUrl": "https://link.springer.com/article/10.1186/2041-1480-5-21?error=cookies_not_supported&code=ca8dee95-436d-4239-b006-a0ef58bf0356",
+      "file": "raw/uberon-label-collisions-publisher.html",
+      "bytes": 482493,
+      "sha256": "67654537fc6cd11be5abf5be9da44c0028077e18e65bd6d9b2d5dfc73ce902f7",
+      "selectedTermsPresent": {
+        "manubrium": true,
+        "0002205": true,
+        "Haendel": true
+      },
+      "retainedBytesVerified": true
+    }
+  ],
+  "webRetrieval": {
+    "verifiedOn": "2026-10-26",
+    "article": {
+      "url": "https://link.springer.com/article/10.1186/2041-1480-5-21",
+      "status": "Publisher full text successfully retrieved through web retrieval and independently as retained HTTP 200 HTML",
+      "toolReference": "turn279view0",
+      "section": "Challenges / Class labels",
+      "publicationDate": "2014-05-19",
+      "verifiedClaim": "The paper distinguishes AAO:0000680 cranial manubrium (renamed manubrium of hyale, UBERON:3000680) from manubrium of sternum, UBERON:0002205.",
+      "limitation": "The web retrieval tool reports crawl date today but no HTTP status or downloadable byte digest; the separate raw-fetch receipt supplies its own status, timestamp, redirect URL, and digest."
+    },
+    "otherWebChecks": [
+      {
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
+        "status": "Readable full text through web retrieval as well as independently retained HTTP 200 raw HTML."
+      },
+      {
+        "url": "https://humanatlas.io/3d-reference-library?organ=All+Organs&version=10",
+        "status": "Search retrieval listed source terms; retained raw HTTP 200 HTML is only a JavaScript shell, not complete catalogue evidence."
+      },
+      {
+        "url": "https://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?obo_id=UBERON%3A2001553",
+        "status": "Web retrieval did not open API; independent raw HTTP 200 JSON succeeded and is retained."
+      }
+    ]
+  },
+  "limitations": [
+    "Initial FMA obo_id requests returned 404; subsequent full-IRI requests returned 200. Both outcomes are preserved.",
+    "HTTP success does not guarantee usable content: PMC 203 is a challenge and HRA 200 is a JavaScript shell.",
+    "Current API record verification is not an assertion about the ontology release embedded in the original HRA asset.",
+    "No copied images, no anatomical mesh validation, no geometry completeness claim, no clinical advice."
+  ]
+}

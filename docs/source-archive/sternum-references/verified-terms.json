@@ -1,0 +1,102 @@
+[
+  {
+    "rawFile": "raw/UBERON-0000975.json",
+    "iri": "http://purl.obolibrary.org/obo/UBERON_0000975",
+    "id": "UBERON:0000975",
+    "label": "sternum",
+    "isObsolete": false,
+    "crossReferences": [
+      "AAO:0000765",
+      "BTO:0001302",
+      "CALOHA:TS-0972",
+      "EHDAA2:0001914",
+      "EHDAA:9561",
+      "EMAPA:18344",
+      "FMA:7485",
+      "GAID:246",
+      "MA:0001331",
+      "MESH:D013249",
+      "NCIT:C12793",
+      "SCTID:302522007",
+      "VHOG:0000856",
+      "Wikipedia:Sternum",
+      "galen:Sternum",
+      "UMLS:C0038293"
+    ]
+  },
+  {
+    "rawFile": "raw/UBERON-2001553.json",
+    "iri": "http://purl.obolibrary.org/obo/UBERON_2001553",
+    "id": "UBERON:2001553",
+    "label": "manubrium",
+    "isObsolete": false,
+    "crossReferences": [
+      "ZFA:0001601",
+      "MESH:D008371"
+    ]
+  },
+  {
+    "rawFile": "raw/UBERON-0002205.json",
+    "iri": "http://purl.obolibrary.org/obo/UBERON_0002205",
+    "id": "UBERON:0002205",
+    "label": "manubrium of sternum",
+    "isObsolete": false,
+    "crossReferences": [
+      "EMAPA:18723",
+      "FMA:7486",
+      "GAID:247",
+      "MA:0001332",
+      "MESH:D008371",
+      "NCIT:C52730",
+      "SCTID:182014008",
+      "Wikipedia:Manubrium",
+      "UMLS:C1710195"
+    ]
+  },
+  {
+    "rawFile": "raw/UBERON-0006820.json",
+    "iri": "http://purl.obolibrary.org/obo/UBERON_0006820",
+    "id": "UBERON:0006820",
+    "label": "body of sternum",
+    "isObsolete": false,
+    "crossReferences": [
+      "AAO:0000939",
+      "FMA:7487",
+      "SCTID:361743001",
+      "Wikipedia:Body_of_sternum",
+      "EMAPA:37443"
+    ]
+  },
+  {
+    "rawFile": "raw/FMA-7485-iri.json",
+    "iri": "http://purl.org/sig/ont/fma/fma7485",
+    "id": "fma7485",
+    "label": "Sternum",
+    "isObsolete": false,
+    "crossReferences": []
+  },
+  {
+    "rawFile": "raw/FMA-7486-iri.json",
+    "iri": "http://purl.org/sig/ont/fma/fma7486",
+    "id": "fma7486",
+    "label": "Manubrium",
+    "isObsolete": false,
+    "crossReferences": []
+  },
+  {
+    "rawFile": "raw/FMA-7487-iri.json",
+    "iri": "http://purl.org/sig/ont/fma/fma7487",
+    "id": "fma7487",
+    "label": "Body of sternum",
+    "isObsolete": false,
+    "crossReferences": []
+  },
+  {
+    "rawFile": "raw/FMA-7488-iri.json",
+    "iri": "http://purl.org/sig/ont/fma/fma7488",
+    "id": "fma7488",
+    "label": "Xiphoid process",
+    "isObsolete": false,
+    "crossReferences": []
+  }
+]

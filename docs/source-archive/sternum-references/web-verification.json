@@ -1,0 +1,26 @@
+{
+  "verifiedOn": "2026-10-26",
+  "article": {
+    "url": "https://link.springer.com/article/10.1186/2041-1480-5-21",
+    "status": "Publisher full text successfully retrieved through web retrieval and independently as retained HTTP 200 HTML",
+    "toolReference": "turn279view0",
+    "section": "Challenges / Class labels",
+    "publicationDate": "2014-05-19",
+    "verifiedClaim": "The paper distinguishes AAO:0000680 cranial manubrium (renamed manubrium of hyale, UBERON:3000680) from manubrium of sternum, UBERON:0002205.",
+    "limitation": "The web retrieval tool reports crawl date today but no HTTP status or downloadable byte digest; the separate raw-fetch receipt supplies its own status, timestamp, redirect URL, and digest."
+  },
+  "otherWebChecks": [
+    {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
+      "status": "Readable full text through web retrieval as well as independently retained HTTP 200 raw HTML."
+    },
+    {
+      "url": "https://humanatlas.io/3d-reference-library?organ=All+Organs&version=10",
+      "status": "Search retrieval listed source terms; retained raw HTTP 200 HTML is only a JavaScript shell, not complete catalogue evidence."
+    },
+    {
+      "url": "https://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?obo_id=UBERON%3A2001553",
+      "status": "Web retrieval did not open API; independent raw HTTP 200 JSON succeeded and is retained."
+    }
+  ]
+}

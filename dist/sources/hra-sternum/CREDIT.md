@@ -1,0 +1,7 @@
+# Female sternum source audit · Human Atlas0.38
+
+Browne, Kristen, and Heidi Schlehlein.2026. *3D Reference Organ Set for Female,v1.10*. https://doi.org/10.48539/HBM637.DWBM.744. Source assembly CC BY4.0: https://creativecommons.org/licenses/by/4.0/. Published15June2026; graph processing9June2026. Accessed26October2026. Upstream assembly reviewers have not approved Human Atlas.
+
+Selected nodes1004(VH_F_sternum) and1005(VH_F_manubrium) preserve all original Float32 positions/normals and ordered triangle values, source indices widened UInt16→UInt32. Original COLOR_0 on both objects is retained in source extracts and omitted only from runtime teaching colours. Materials, IDs, packaging and selection differ; no repair, welding, smoothing, reduction, mirroring, joined geometry or overview registration. The complete original is reused from the existing lossless archive in docs/source-archive/hra-vagina; no second original copy is deployed.
+
+Source-labelled sternum completeness is not established. Node1005 keeps original UBERON2001553 and its conflict with human-sternal manubrium context; no silent remapping to0002205. The surfaces intersect without exact duplicate triangles and are separate display alternatives. Closed computational topology is not anatomical approval. Whole-body female coverage remains11/50. Dedicated sternum-model metadata/reviewer and app acceptance remain unavailable.

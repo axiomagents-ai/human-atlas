@@ -1,5 +1,5 @@
 {
-  "release": "0.37.0",
+  "release": "0.38.0",
   "asOf": "2026-10-26",
   "acceptedPhases": [],
   "medicalApproval": false,
@@ -29,7 +29,8 @@
         "All 50 entries searchable with explicit source availability and gap pages.",
         "Whole-body reference switches preserve the selected entry and layer.",
         "Unavailable geometry cannot select substitute meshes.",
-        "Same-side BMFToolkit alternatives remain separately identified and symmetrized."
+        "Same-side BMFToolkit alternatives remain separately identified and symmetrized.",
+        "Two current-assembly sternum candidates inspectable in a separate qualified audit, with ontology conflict/overlap explicit; original whole-body coverage stays11/50."
       ]
     },
     {
@@ -211,8 +212,8 @@
       ],
       "acceptance": "All relevant review gates pass with evidence, accessibility/performance acceptance, corrections process and verified rollback.",
       "implemented": [
-        "Review/remaining-work page and local correction form with1595 whitelisted contexts across41 modules. Download/copy exports are explicitly not submitted or assigned.",
-        "Dated release file inventory and local byte-integrity/per-object-size checks. Supported-helper package bytes and extraction are verified before native private deployment."
+        "Review/remaining-work page and local correction form with1597 whitelisted contexts across42 modules. Download/copy exports are explicitly not submitted or assigned.",
+        "Dated release file inventory and local byte-integrity/per-object-size checks. Supported-helper package bytes and extraction are verified before native deployment preserving current audience."
       ]
     },
     {
@@ -229,26 +230,27 @@
     }
   ],
   "lastImplementationMilestone": {
-    "phase": 5,
-    "title": "Vaginal source surface and separate mucosal/epithelial concepts",
-    "status": "partial_requirement_implemented_integrity_checked",
-    "release": "0.37.0",
-    "evidence": "data/vagina-evidence.json",
+    "phase": 1,
+    "title": "Qualified female sternum/manubrium source audit",
+    "status": "qualified_source_audit_implemented_integrity_checked",
+    "release": "0.38.0",
+    "evidence": "data/sternum-evidence.json",
     "additionalEvidence": [
-      "data/vagina-source-check.json",
-      "data/vagina-check.json",
-      "data/vagina-browser-check.json",
+      "data/sternum-source-check.json",
+      "data/sternum-check.json",
+      "data/sternum-browser-check.json",
       "data/learning-review-check.json"
     ],
-    "sourceGeometryImported": 1,
+    "sourceGeometryImported": 2,
+    "wholeBodyCoverageChanged": false,
     "browserTested": false,
-    "browserTextSchematicSmokeTested": true,
+    "browserTextFallbackSmokeTested": true,
     "webglTested": false,
     "expertApproved": false
   },
   "nextRunnable": {
     "phase": 1,
-    "requirement": "Audit bounded female sternum and manubrium candidates in the retained HRA united-femalev1.10 assembly. Establish exact identities, hierarchy, whole-bone completeness versus part scope, source topology, overlap/duplication and frame before improving female whole-body coverage. Do not duplicate an aggregate sternum and its manubrium, treat knee fragments as whole long bones, merge reference frames or claim resolved lumbar numbering/complete female skeleton. Recheck hosting budget before import; all49 earlier assets remain preserved in0.36 and50 in0.37.",
+    "requirement": "Audit the retained current HRA united-femalev1.10 skeletal hierarchy against all50 overview entries and the older pinned female source. Produce a bounded availability/identity inventory, emphasizing absent named candidates, source-only tissue/part objects and unresolved lumbar6 metadata. Determine what can be assessed offline and what requires source clarification or expert review before importing more geometry. Do not silently map ambiguous objects, fill whole-bone gaps with fragments, duplicate aggregates/parts, merge reference frames or claim a complete female skeleton. Preserve all51 runtimeassets and the256MiB hosting reserve.",
     "earlierOpenGates": [
       "Complete female whole-body coverage and lumbar numbering",
       "Complete bone/joint inventory, source-role interpretation and regional acceptance",

@@ -1,5 +1,5 @@
 {
-  "version": "0.37.0",
+  "version": "0.38.0",
   "modules": [
     {
       "id": "body",
@@ -9823,6 +9823,25 @@
           "name": "Which statement fits the vaginal mucosa in this concept?",
           "href": "learn.html#mode=practice&question=vagina-glands",
           "reference": null
+        }
+      ]
+    },
+    {
+      "id": "sternum",
+      "title": "Qualified female sternum source audit",
+      "href": "sternum.html",
+      "targets": [
+        {
+          "id": "fs-female-1004",
+          "name": "Source-labelled sternum",
+          "href": "sternum.html#reference=female&structure=fs-female-1004",
+          "reference": "female"
+        },
+        {
+          "id": "fs-female-1005",
+          "name": "Source-labelled manubrium · identifier conflict",
+          "href": "sternum.html#reference=female&structure=fs-female-1005",
+          "reference": "female"
         }
       ]
     }

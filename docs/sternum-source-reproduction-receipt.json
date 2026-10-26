@@ -1,0 +1,15 @@
+{
+  "date": "2026-10-26",
+  "status": "passed",
+  "manifestSHA256": "c7be6c9bbf6f335c2f1fee6059192709d2a6d88f4a511163f6ec9222c0ae7974",
+  "packetAuditPassed": true,
+  "installedLayoutAuditPassed": true,
+  "regeneratedOutputsByteIdentical": [
+    "audit.json",
+    "geometry-findings.json"
+  ],
+  "allManifestMembersUnchanged": true,
+  "fullOriginalBytesReverified": 374505632,
+  "medicalApproval": false,
+  "browserTested": false
+}
