@@ -1,0 +1,51 @@
+{
+  "date": "2026-10-26",
+  "source": "HRA united-female assemblyv1.10",
+  "sourceSHA256": "95f0c3d2f918582608692ca1139e8bdb18c147a16470e9ee9af8b276bd77c422",
+  "scope": "Read-only source JSON candidate discovery from the already retained assembly. Not a completeness, topology, overlap or identity-mapping acceptance. Existing whole-body female coverage remains11/50.",
+  "candidates": [
+    {
+      "node": 1004,
+      "mesh": 823,
+      "parent": 1003,
+      "children": [],
+      "sourceName": "VH_F_sternum",
+      "sourceExtras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFSternum",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "sternum",
+        "ontologyid": "UBERON:0000975",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0000975",
+        "glb_file_of_single_organs": "VH_F_Sternum",
+        "node_type": "mesh"
+      },
+      "sourceVertices": 4265,
+      "sourceTriangles": 8526
+    },
+    {
+      "node": 1005,
+      "mesh": 824,
+      "parent": 1003,
+      "children": [],
+      "sourceName": "VH_F_manubrium",
+      "sourceExtras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFManubrium",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "manubrium",
+        "ontologyid": "UBERON:2001553",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_2001553",
+        "glb_file_of_single_organs": "VH_F_Manubrium",
+        "node_type": "mesh"
+      },
+      "sourceVertices": 2520,
+      "sourceTriangles": 5036
+    }
+  ],
+  "caveats": [
+    "Audit whole-bone versus part scope and actual geometric overlaps before import. Do not count duplicate aggregate/part meshes as separate whole bones.",
+    "Source-name search did not establish new skull/rib/shoulder/upper-limb whole-bone candidates. Regional knee femur/tibia/fibula labels do not establish whole long bones.",
+    "Lumbar6 node1037 remains source-name-only with missing identities; five identified lumbar1\u20135 objects remain, without resolving numbering."
+  ]
+}

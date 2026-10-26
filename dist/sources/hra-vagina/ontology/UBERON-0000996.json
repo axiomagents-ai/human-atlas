@@ -1,0 +1,193 @@
+{
+  "_embedded" : {
+    "terms" : [ {
+      "iri" : "http://purl.obolibrary.org/obo/UBERON_0000996",
+      "lang" : "en",
+      "description" : [ "A fibromuscular tubular tract leading from the uterus to the exterior of the body in female placental mammals and marsupials, or to the cloaca in female birds, monotremes, and some reptiles[WP]." ],
+      "synonyms" : [ "distal oviductal region", "distal portion of oviduct", "vaginae" ],
+      "annotation" : {
+        "database_cross_reference" : [ "BTO:0000243", "CALOHA:TS-1103", "EFO:0000976", "EMAPA:18986", "EV:0100117", "FMA:19949", "GAID:381", "MA:0000394", "MAT:0000128", "MESH:D014621", "MIAA:0000128", "NCIT:C12407", "SCTID:181441005", "VHOG:0001138", "Wikipedia:Vagina", "galen:Vagina", "UMLS:C0042232" ],
+        "depiction" : [ "http://upload.wikimedia.org/wikipedia/commons/1/1b/Illu_repdt_female.jpg", "http://upload.wikimedia.org/wikipedia/commons/a/a4/Vaginal_opening_-_english_description.jpg" ],
+        "development_notes" : [ "'The distal end of the oviducts differentiates as a vagina in Metatheria and Eutheria.' Liem KF, Bemis WE, Walker WF, Grande L, Functional Anatomy of the Vertebrates: An Evolutionary Perspective, Third Edition (2001) Orlando Fla.: Harcourt College Publishers, p.688" ],
+        "external_definition" : [ "Organ with organ cavity which connects the cervical canal of uterus to the vestibule of vagina.[FMA]", "The genital canal in the female, leading from the opening of the vulva to the cervix of the uterus. [TFD][VHOG]" ],
+        "has_relational_adjective" : [ "vaginal" ],
+        "homology_notes" : [ "The distal end of the oviducts differentiates as a vagina in Metatheria and Eutheria.[well established][VHOG]" ],
+        "id" : [ "UBERON:0000996" ]
+      },
+      "label" : "vagina",
+      "ontology_name" : "uberon",
+      "ontology_prefix" : "UBERON",
+      "ontology_iri" : "http://purl.obolibrary.org/obo/uberon.owl",
+      "is_obsolete" : false,
+      "term_replaced_by" : null,
+      "is_defining_ontology" : true,
+      "has_children" : true,
+      "is_root" : false,
+      "short_form" : "UBERON_0000996",
+      "obo_id" : "UBERON:0000996",
+      "in_subset" : [ "efo_slim", "human_subset", "mouse_subset", "pheno_slim", "uberon_slim" ],
+      "obo_definition_citation" : [ {
+        "definition" : "A fibromuscular tubular tract leading from the uterus to the exterior of the body in female placental mammals and marsupials, or to the cloaca in female birds, monotremes, and some reptiles[WP].",
+        "oboXrefs" : [ {
+          "database" : "Wikipedia",
+          "id" : "Vagina",
+          "description" : null,
+          "url" : "http://en.wikipedia.org/wiki/Vagina"
+        }, {
+          "database" : null,
+          "id" : "http://orcid.org/0000-0002-6601-2165",
+          "description" : null,
+          "url" : "http://orcid.org/0000-0002-6601-2165"
+        } ]
+      } ],
+      "obo_xref" : [ {
+        "database" : "BTO",
+        "id" : "0000243",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/BTO_0000243"
+      }, {
+        "database" : "CALOHA",
+        "id" : "TS-1103",
+        "description" : null,
+        "url" : "https://www.nextprot.org/term/TS-1103"
+      }, {
+        "database" : "EFO",
+        "id" : "0000976",
+        "description" : null,
+        "url" : "http://www.ebi.ac.uk/efo/EFO_0000976"
+      }, {
+        "database" : "EMAPA",
+        "id" : "18986",
+        "description" : null,
+        "url" : "http://www.informatics.jax.org/vocab/gxd/anatomy/EMAPA:18986"
+      }, {
+        "database" : "EV",
+        "id" : "0100117",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/EV_0100117"
+      }, {
+        "database" : "FMA",
+        "id" : "19949",
+        "description" : null,
+        "url" : "http://purl.org/sig/ont/fma/19949"
+      }, {
+        "database" : "GAID",
+        "id" : "381",
+        "description" : null,
+        "url" : null
+      }, {
+        "database" : "MA",
+        "id" : "0000394",
+        "description" : null,
+        "url" : "http://www.informatics.jax.org/searches/AMA.cgi?id=MA:0000394"
+      }, {
+        "database" : "MAT",
+        "id" : "0000128",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/MAT_0000128"
+      }, {
+        "database" : "MESH",
+        "id" : "D014621",
+        "description" : null,
+        "url" : "http://id.nlm.nih.gov/mesh/D014621"
+      }, {
+        "database" : "MIAA",
+        "id" : "0000128",
+        "description" : null,
+        "url" : null
+      }, {
+        "database" : "NCIT",
+        "id" : "C12407",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/NCIT_C12407"
+      }, {
+        "database" : "SCTID",
+        "id" : "181441005",
+        "description" : null,
+        "url" : "http://purl.bioontology.org/ontology/SNOMEDCT/181441005"
+      }, {
+        "database" : "VHOG",
+        "id" : "0001138",
+        "description" : null,
+        "url" : "http://purl.obolibrary.org/obo/VHOG_0001138"
+      }, {
+        "database" : "Wikipedia",
+        "id" : "Vagina",
+        "description" : null,
+        "url" : "http://en.wikipedia.org/wiki/Vagina"
+      }, {
+        "database" : "galen",
+        "id" : "Vagina",
+        "description" : null,
+        "url" : null
+      }, {
+        "database" : "UMLS",
+        "id" : "C0042232",
+        "description" : "ncithesaurus:Vagina",
+        "url" : "https://uts.nlm.nih.gov/uts/umls/concept/C0042232"
+      } ],
+      "obo_synonym" : [ {
+        "name" : "vaginae",
+        "scope" : "hasRelatedSynonym",
+        "type" : "plural form",
+        "xrefs" : [ ]
+      } ],
+      "is_preferred_root" : false,
+      "_links" : {
+        "self" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000996?lang=en"
+        },
+        "parents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000996/parents"
+        },
+        "ancestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000996/ancestors"
+        },
+        "hierarchicalParents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000996/hierarchicalParents"
+        },
+        "hierarchicalAncestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000996/hierarchicalAncestors"
+        },
+        "jstree" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000996/jstree"
+        },
+        "children" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000996/children"
+        },
+        "descendants" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000996/descendants"
+        },
+        "hierarchicalChildren" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000996/hierarchicalChildren"
+        },
+        "hierarchicalDescendants" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000996/hierarchicalDescendants"
+        },
+        "graph" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000996/graph"
+        },
+        "part_of" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000996/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FBFO_0000050"
+        },
+        "develops_from" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000996/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002202"
+        },
+        "contributes_to_morphology_of" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_0000996/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002433"
+        }
+      }
+    } ]
+  },
+  "_links" : {
+    "self" : {
+      "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms?obo_id=UBERON%3A0000996"
+    }
+  },
+  "page" : {
+    "size" : 1,
+    "totalElements" : 1,
+    "totalPages" : 1,
+    "number" : 0
+  }
+}

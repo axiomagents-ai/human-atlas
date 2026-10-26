@@ -1,0 +1,32 @@
+{
+  "date": "2026-10-26",
+  "choice": "Identified vagina node437 only, from current HRA united-female assembly v1.10",
+  "sourceURL": "https://cdn.humanatlas.io/digital-objects/ref-organ/united-female/v1.10/assets/3d-vh-f-united.glb",
+  "metadataURL": "https://cdn.humanatlas.io/digital-objects/ref-organ/united-female/v1.10/metadata.json",
+  "sourceAssemblyVersion": "v1.10",
+  "sourceCreationDate": "2026-06-15",
+  "graphProcessingDate": "2026-06-09",
+  "doi": "https://doi.org/10.48539/HBM637.DWBM.744",
+  "sourceCreators": [
+    "Kristen Browne",
+    "Heidi Schlehlein"
+  ],
+  "sourceReviewers": [
+    "Bruce W. Herr II",
+    "Ellen M. Quardokus"
+  ],
+  "licence": "CC BY4.0",
+  "sourceFrame": "#VHFemaleOrgans",
+  "selectedNodes": [
+    437
+  ],
+  "excludedNodes": [
+    438
+  ],
+  "excludedReason": "Child438 anatomical label,ontologyid,representation_of all unresolved; anatomical_structure_of #VHFUterus. Source-name-only cervicovaginal_junction is not an approved anatomical identity or inferred patent join.",
+  "selectedNodeAndAncestorTransforms": false,
+  "transformPolicy": "Preserve original Float32 positions/normals and ordered triangle values. Runtime may widen UInt16 source indices to UInt32 without reordering. No rescale, mirroring, registration, repair, welding, smoothing or source joining.",
+  "sourceArchive": "archive-manifest.json",
+  "medicalApproval": false,
+  "scope": "Assembly metadata applies at whole-body set level. Dedicated vagina model metadata unavailable; no current standalone vaginal catalogue model claimed. Prior uterus donor wording conflict is not transferred to this independently audited current source."
+}

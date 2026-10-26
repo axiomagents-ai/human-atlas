@@ -1,0 +1,231 @@
+{
+  "date": "2026-10-26",
+  "sourceId": "hra-vagina",
+  "deployEvidence": [
+    {
+      "file": "audit.py",
+      "bytes": 16086,
+      "sha256": "68de5592cff1d2e3ad68edf834b6cbc3cb81b6d04d1d2fb8683a723d63e21e33"
+    },
+    {
+      "file": "audit.json",
+      "bytes": 19339,
+      "sha256": "2aeff78cc97102515432ad03e4961af04fde7fc4866c3ba13538e14dbc7fa6ca"
+    },
+    {
+      "file": "audit.md",
+      "bytes": 4342,
+      "sha256": "991ccf3a714f7d7cd4d3dfcd604a12c6c9495e8194fa49900a1cc8ef26dbcf46"
+    },
+    {
+      "file": "selected.json",
+      "bytes": 4003,
+      "sha256": "3dd1b333d7b694cde9870aafade8b8abb58a9718b5a05c54a9a2e621dc0119a7"
+    },
+    {
+      "file": "excluded.json",
+      "bytes": 3783,
+      "sha256": "66597ac541f7c1f984677bdf1cf0fa3ac813bbbec88669f3878d5530934f4c43"
+    },
+    {
+      "file": "source-primitives.json",
+      "bytes": 7783,
+      "sha256": "bd0477bce81a502613b483e8e18e0b7828bce837df553c3d08d408f47f7ba1f8"
+    },
+    {
+      "file": "source-hierarchy.json",
+      "bytes": 1734,
+      "sha256": "124c655a19461e172191d74ac253a3b9ac38860bf6eb1f8e2c7cf94a47cee838"
+    },
+    {
+      "file": "availability.json",
+      "bytes": 2212,
+      "sha256": "14e23450e0a6d44a04cb0b1b03715b9ea9f1574e91b6d492d796c47d31f4970b"
+    },
+    {
+      "file": "inputs.json",
+      "bytes": 1124,
+      "sha256": "7bd92adb949ea5f1040fc64bdfbb12f1bb6eba47bd22905c6a471a863ca9471d"
+    },
+    {
+      "file": "sources.json",
+      "bytes": 759,
+      "sha256": "aba34fbbdb9b3a575542f9fe14a27d60666e148c786e3f147aa14f22b88220d5"
+    },
+    {
+      "file": "source-metadata.json",
+      "bytes": 1365,
+      "sha256": "09ee07c8b47e7ee2169533d9f90a10e15b97c3695297c5c3dffd943351edbe89"
+    },
+    {
+      "file": "source-metadata.md",
+      "bytes": 531,
+      "sha256": "e4930e8b68f49457d93fa6f312aac91655a6a4e4dc7f7a4143df5f71e9d750a3"
+    },
+    {
+      "file": "source-pins.json",
+      "bytes": 4051,
+      "sha256": "91d602e71be4170dc26392197761a41a8a33c9f790a4cb299a9a4182e1dcff76"
+    },
+    {
+      "file": "archive-manifest.json",
+      "bytes": 1466,
+      "sha256": "60c6c4bf1c0e840ea8bec43e990dacc4b3a9b0268a05642268170e3cc92e51f9"
+    },
+    {
+      "file": "source-accessor-ranges.json",
+      "bytes": 2687,
+      "sha256": "8e2807f91a959580a5a699aec0cd7b69eaa298f082f482476f0e520950bb7726"
+    },
+    {
+      "file": "provenance.json",
+      "bytes": 1655,
+      "sha256": "4514f485f980a6bb02f857a4e3a5ec4e5b6373796ee6b21c839a7dee03564786"
+    },
+    {
+      "file": "CREDIT.md",
+      "bytes": 1463,
+      "sha256": "d7374b3841214d6550090767b432a42dfce2f9d4133b8a5d9cff055966cdb6d7"
+    },
+    {
+      "file": "baseline-0.36-assets.json",
+      "bytes": 24346,
+      "sha256": "15fb5ce28a50f497967e942ad9f0f7ff96aebb7bc40f2df7605e6d66f260ca6a"
+    },
+    {
+      "file": "download-receipts.json",
+      "bytes": 1083,
+      "sha256": "595863fbc9dbdd9e851aebc67bd8806d8eac74e974e54f0ae7d2a6128eef806e"
+    },
+    {
+      "file": "authority-receipts.json",
+      "bytes": 1021,
+      "sha256": "691887c96fd66141a9a88a21167224b4a11dcce4f1a80f66c3bdd429fcb868ff"
+    },
+    {
+      "file": "ontology-check.json",
+      "bytes": 479,
+      "sha256": "be28eee07498a34fffb4bd313cbcbca16092486934d91608d6b2a3209b906907"
+    },
+    {
+      "file": "ontology/UBERON-0000996.json",
+      "bytes": 8821,
+      "sha256": "58b2525b5e5eb9e0a8b8167f53487bbb19dc1bdb45e1f789ae8871a92d65900b"
+    },
+    {
+      "file": "current/metadata.json",
+      "bytes": 8855,
+      "sha256": "b9f137b1176c31419c68b78ac87f0926f874dad22f56d4dde7df3e2f15bab501"
+    },
+    {
+      "file": "united-female-v1.10-crosswalk.csv",
+      "bytes": 58346,
+      "sha256": "2a367d3ad8c1cf1b083c884aed7d99fb3b504d482e1e49570ecdb4f03c84d55f"
+    },
+    {
+      "file": "retained-hra-ref-organ-catalog.json",
+      "bytes": 20333,
+      "sha256": "ce4c7bf8ba67e7bc61f51fcdbd6d238768b663ef514f4dcba00da931318404f2"
+    },
+    {
+      "file": "retained-hra-catalog-receipt.json",
+      "bytes": 318,
+      "sha256": "22ca0785e3220873ad81c88bb10946f8e9cab6ce007b1ef0a5d54542baee2221"
+    },
+    {
+      "file": "retained-pelvis-female-crosswalk.csv",
+      "bytes": 1379,
+      "sha256": "0bfeff126f5707b6ca58160af4cf192143453380be8e528f86d20898df30c48b"
+    }
+  ],
+  "archiveOnly": [
+    {
+      "file": "archive/.3d-vh-f-united.glb.gz.part06.cggckt",
+      "bytes": 7340032,
+      "sha256": "6758f7dd9a392b8479e40cd8329690adb6c0f3d8e279abced8db9bedf714286b"
+    },
+    {
+      "file": "archive/3d-vh-f-united.glb.gz.part01",
+      "bytes": 33554432,
+      "sha256": "48268d81c162a029f3eda9ea0913edb54c19842501b71367a0b2b8403094bcf5"
+    },
+    {
+      "file": "archive/3d-vh-f-united.glb.gz.part02",
+      "bytes": 33554432,
+      "sha256": "8d0b7752f802bd11d8a970b9b29e4ebe40958bbed1a7b563ec94747ef76c7617"
+    },
+    {
+      "file": "archive/3d-vh-f-united.glb.gz.part03",
+      "bytes": 33554432,
+      "sha256": "252fd9b78697eb909ace9208a57fbfcc6777744c06732608acd57554dee15846"
+    },
+    {
+      "file": "archive/3d-vh-f-united.glb.gz.part04",
+      "bytes": 33554432,
+      "sha256": "3a9e21b8bb1042f2c48c068bd5372c8e4bb68a35346eb316cd97ef38bb8900a5"
+    },
+    {
+      "file": "archive/3d-vh-f-united.glb.gz.part05",
+      "bytes": 33554432,
+      "sha256": "6547f3dd921ee75aa79234f1e61afbf40479046cc8afe83840ca9183a8dc34b7"
+    },
+    {
+      "file": "archive/3d-vh-f-united.glb.gz.part06",
+      "bytes": 13650701,
+      "sha256": "32d0b579749fc83e911cebf19feceaf9dfe5304027513dc00c023ce80c921764"
+    },
+    {
+      "file": "archive/full-source-catalogue.json",
+      "bytes": 260506,
+      "sha256": "4a987d32a202caec91f86850b76986441a97fef62d36c0e130bead118a983a5a"
+    },
+    {
+      "file": "archive/hra-tree.json",
+      "bytes": 594715,
+      "sha256": "01365974785c6705e9d4681beb905f72572ab48abac33f7a0656bf22afa90fc2"
+    },
+    {
+      "file": "archive/isa_element_parts.txt",
+      "bytes": 1142159,
+      "sha256": "a3de74423f943b0d724ae8f59b3a817f87c423a544f8db98113b1980817cbeaf"
+    },
+    {
+      "file": "archive/isa_parts_list_e.txt",
+      "bytes": 128086,
+      "sha256": "ab7796deedd49205e77f3609a1cb8c53e2bbee14ecb5c9a6ca05227469780513"
+    },
+    {
+      "file": "archive/partof_element_parts.txt",
+      "bytes": 651179,
+      "sha256": "3f5f6df1028eb122b30de77c711597b6bb8e5541658e5985859fd228adbf88ea"
+    },
+    {
+      "file": "archive/partof_parts_list_e.txt",
+      "bytes": 59351,
+      "sha256": "9224080557053e6f1322f1e13ab27f0ecde0db19bb3b505f0631afad230eeebd"
+    },
+    {
+      "file": "archive/retained-publisher-data.yaml",
+      "bytes": 327333,
+      "sha256": "eb95d19acce0b469b05ae8be9a5484583bc95e6fcea5ab2fc743dd48944eaed3"
+    },
+    {
+      "file": "archive/source-accessor-ranges.bin",
+      "bytes": 229188,
+      "sha256": "6c179b8a245b34046b73a596a04de63796412527d0fffe89934d2fef944a9d7d"
+    },
+    {
+      "file": "archive/source-glb-json.bin",
+      "bytes": 939508,
+      "sha256": "452bfabd8a5b3481b792fc3d3e07f4ab6ab1fd315f5cbb9d2368e8b5c46c3d08"
+    }
+  ],
+  "archivePolicy": "Copy archiveOnly paths under docs/source-archive/hra-vagina preservingrelative archive/ prefix; none deployed. Original 374505632byte GLB is exactly reconstructed streaming orderedparts -> gzipdecompression. No raw source, gzip monolith, source-json.json or build scripts outside manifest should be copied.",
+  "selectedNodes": [
+    437
+  ],
+  "excludedNodes": [
+    438
+  ],
+  "medicalApproval": false
+}

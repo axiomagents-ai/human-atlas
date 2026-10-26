@@ -1,0 +1,60 @@
+{
+  "status": "passed",
+  "release": "0.37.0",
+  "sourceSelections": 1,
+  "identifiedSourceSelections": 1,
+  "identifiedSourceConcepts": 1,
+  "unidentifiedSourceObjectsImported": 0,
+  "excludedNeighborObjects": 1,
+  "verticesCompared": 4461,
+  "normalsCompared": 4461,
+  "orderedTrianglesCompared": 8780,
+  "sourceIndexBoundaryEdges": 138,
+  "coordinateBoundaryEdges": 138,
+  "topology": {
+    "vg-female-437": {
+      "components": [
+        {
+          "vertices": 2353,
+          "edges": 6986,
+          "faces": 4634,
+          "boundaryEdges": 70,
+          "eulerCharacteristic": 1
+        },
+        {
+          "vertices": 2108,
+          "edges": 6253,
+          "faces": 4146,
+          "boundaryEdges": 68,
+          "eulerCharacteristic": 1
+        }
+      ],
+      "uniquePositionsOrIndices": 4461,
+      "usedVertices": 4461,
+      "edges": 13239,
+      "faces": 8780,
+      "boundaryEdges": 138,
+      "nonManifoldEdges": 0,
+      "maximumEdgeIncidence": 2,
+      "inconsistentWindingEdges": 0,
+      "connectedComponents": 2,
+      "eulerCharacteristic": 2
+    }
+  },
+  "sourceOriginalBytesVerified": 374505632,
+  "sourceOriginalSHA256": "95f0c3d2f918582608692ca1139e8bdb18c147a16470e9ee9af8b276bd77c422",
+  "selectedNodeAncestorTransformsAbsent": true,
+  "sharedExcludedBoundaryEdges": 138,
+  "sharedExcludedPositions": 138,
+  "sharedExcludedTriangles": 0,
+  "runtimeWelded": false,
+  "prior3DAssetsPreserved": 49,
+  "assets": {
+    "assets/female-vagina.glb": "728f59e24d793cbb31c74966965d25eb2485c76bda449439c3927708b8919d92"
+  },
+  "medicalApproval": false,
+  "browserTested": false,
+  "limitations": [
+    "Independent complete original-byte, identity, topology and CPU geometry evidence. No actual browser3D/device or independent scientific acceptance; shared boundaries do not resolve the excluded child or establish patency."
+  ]
+}

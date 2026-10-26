@@ -1,0 +1,77 @@
+{
+  "date": "2026-10-26",
+  "retainedDiscoverySnapshotDate": "2026-10-24",
+  "retainedHraCommit": "b036a91aaf7234f462b1249d4a5f4fb0e982f412",
+  "retainedHraPaths": 2292,
+  "retainedHraTruncated": false,
+  "retainedVaginaPathMatches": [],
+  "retainedCatalogEntries": 88,
+  "retainedDedicatedVaginaCatalogMatches": [],
+  "retainedPelvisCrosswalkDate": "2026-10-25",
+  "retainedPelvisCrosswalkRows": 24,
+  "retainedPelvisVaginaMatches": [],
+  "bodyParts3dTables": [
+    {
+      "file": "archive/isa_parts_list_e.txt",
+      "dataRows": 2905,
+      "matches": []
+    },
+    {
+      "file": "archive/partof_parts_list_e.txt",
+      "dataRows": 1368,
+      "matches": []
+    },
+    {
+      "file": "archive/isa_element_parts.txt",
+      "dataRows": 29549,
+      "matches": []
+    },
+    {
+      "file": "archive/partof_element_parts.txt",
+      "dataRows": 17943,
+      "matches": []
+    }
+  ],
+  "freshEvidence": "Official HRA united-female v1.10 whole-body assembly metadata, fullGLB and crosswalk fetched26October2026. Dedicatedorgan catalog/path absence does not exclude nested whole-assembly anatomy.",
+  "currentAssemblyNodes": 1160,
+  "currentAssemblyMeshes": 956,
+  "currentCrosswalkRows": 875,
+  "currentCrosswalkVaginaMatches": [
+    {
+      "node_name": "VH_F_vagina",
+      "OntologyID": "UBERON:0000996",
+      "label": "vagina"
+    }
+  ],
+  "actualAssemblySourceMatches": [
+    {
+      "node": 437,
+      "mesh": 406,
+      "name": "VH_F_vagina",
+      "parent": 426,
+      "label": "vagina",
+      "ontologyid": "UBERON:0000996",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0000996"
+    },
+    {
+      "node": 438,
+      "mesh": 407,
+      "name": "VH_F_cervicovaginal_junction",
+      "parent": 437,
+      "label": "-",
+      "ontologyid": "-",
+      "representation_of": "-"
+    }
+  ],
+  "chosenNodes": [
+    437
+  ],
+  "auditedExcludedNodes": [
+    438
+  ],
+  "referenceCoverage": {
+    "female": 1,
+    "male": 0
+  },
+  "scopeLimit": "Bounded source availability result. No universal absence or standalone vagina model/version claim. Current whole-body assembly explicitly supplies an identified vagina object; no neighboring source organs or unresolved child are imported."
+}

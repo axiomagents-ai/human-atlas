@@ -1,5 +1,9 @@
 # Change log
 
+## 0.37.0 · 26 October 2026
+
+Adds one exact vaginal object from HRA united-female assemblyv1.10,12 separate mucosal/epithelial concepts,5 guidedtasks and4 draftquestions. Preserves all4461 original positions/normals and8780 orderedtriangles,138 openboundaries/twocomponents and all49 earlier GLBs. Unidentified cervicovaginal child excluded; coincident boundaries do not prove identity or patency. Fulloriginal assembly retained losslessly outside runtime. Independent original-byte/CPU and scoped DOM/SVG/fallback checks pass; actual WebGL/device/scientific acceptance remain open. Fresh female sternum/manubrium candidates allow the next bounded audit to revisit Phase1 coverage. See docs/phase-5-vagina.md.
+
 ## 0.36.0 · 25 October 2026
 
 Adds two historical urethra source objects, twelve separate regional lining/supporting-tissue concepts, five guided tasks and four draft questions. One identified prostatic region is visible by default; the source-name-only unidentified object remains explicit. Preserves all original positions/normals/ordered triangles, both objects’ open/disconnected topology, unavailable dedicated-model metadata and all48 prior GLBs. Three distinct epithelial examples avoid a universal sex-independent lining map. Independent source/CPU and scoped DOM/SVG checks pass; actual WebGL/device and scientific acceptance remain open. See docs/phase-5-urethra.md.

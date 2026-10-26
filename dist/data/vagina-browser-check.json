@@ -1,0 +1,38 @@
+{
+  "release": "0.37.0",
+  "date": "2026-10-26",
+  "status": "passed_scoped_dom_svg_fallback",
+  "browser": "Supported cloud Chrome / managed Sites preview",
+  "sourceSelections": 1,
+  "identifiedSourceSelections": 1,
+  "unidentifiedSourceObjectsImported": 0,
+  "sourceIdentityAndDownload": "Actual selected vagina panel shows node437/mesh406, VH_F_vagina, UBERON:0000996,4461vertices/8780triangles,138boundaryedges/2components/Euler2. Original wholeassemblyv1.10 URL and fullSHA256 verified; dedicatedmodel metadata remains unavailable, excludedchild and no-patency qualification explicit.",
+  "sourceControls": "UBERON:0000996 search returns1; Hide and Restore hidden sourceobjects verified. Actual mesh visibility/picking is checked separately on CPU.",
+  "sourceTextWrapping": {
+    "client": 254,
+    "scroll": 254
+  },
+  "pointerConceptTargets": 12,
+  "keyboard": "List End/Up/Return selects smooth-muscle context; SVG Return selects superficial squamous cells.",
+  "savedReloadedState": true,
+  "clipboardCanonicalMatches": true,
+  "correctionContext": "Context: Supporting lamina propria ↗ · vg-duke-vagina; no report prepared or submitted.",
+  "lessonTasksVerified": 5,
+  "questionGradedCorrect": true,
+  "questionFeedback": "SELF-CHECK 112 / 112 · SOURCE-LINKED DRAFT\nWhich statement fits the vaginal mucosa in this concept?\n\nChoose one answer, then read its source context. These questions have no independent educational or medical approval.\n\nSelect one answer\nIt contains a gland in every epithelial fold\nIts basal cells are mucus glands\nIts lumen is a cervical gland\nIt has no intrinsic glands; nearby glands are separate\nCheck answer\nCorrect for this source packet.\n\nAnswer: It has no intrinsic glands; nearby glands are separate\n\nVaginal mucosa lacks intrinsic glands. Cervical and vestibular glands are separate contexts, without invented gland units or connected source ducts.\n\nDuke University · human vaginal mucosa and supporting wall ↗\nHuman slides250-1 H&E and250-2 trichrome; human cervix249 provides separate gland context\nUAMS · greater vestibular glands are a separate context ↗\nHuman Structure Module · greater vestibular gland and vestibule rows only\nOpen the related study ↗\nReturn to first question",
+  "atlasNavigation": "36 actual menuentries; new vaginal entry and coveragecard, actual29/144/112 learningtotals verified.",
+  "visualInspection": [
+    "Two exact original-coordinate source projections; title clipping corrected",
+    "Upper folded mucosa/supporting wall; corrected unintended filled outer-connective-fibre paths",
+    "Separate stratified epithelial enlargement, visible nuclei in flattened superficial cells, basal cells beside extracellular basal lamina",
+    "Vascular symbols outside epithelial sheet; no intrinsic mucosal glands or fixed cell-layer count",
+    "All12 targets and sticky explanation panel; sourceSHA/URI wraps without overflow"
+  ],
+  "screenshot": "docs/qa/vagina-concept-browser.jpg",
+  "webglTested": false,
+  "medicalApproval": false,
+  "browserTested": false,
+  "limitations": [
+    "WebGL2 could not initialize. Scoped DOM/SVG/fallback evidence does not supply actual browser3D, Mac/iPad, accessibility, learner or independent scientific acceptance."
+  ]
+}

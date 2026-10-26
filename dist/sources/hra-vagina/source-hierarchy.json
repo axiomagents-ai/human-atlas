@@ -1,0 +1,85 @@
+[
+  {
+    "reference": "female",
+    "sourceFile": "3d-vh-f-united.glb",
+    "node": 0,
+    "name": "VH_F",
+    "parent": null,
+    "children": [
+      1,
+      26,
+      403,
+      426,
+      488,
+      603,
+      714,
+      890,
+      985,
+      1003,
+      1099
+    ],
+    "mesh": null,
+    "extras": {},
+    "transforms": {}
+  },
+  {
+    "reference": "female",
+    "sourceFile": "3d-vh-f-united.glb",
+    "node": 426,
+    "name": "VH_F_reproductive_system",
+    "parent": 0,
+    "children": [
+      427,
+      437,
+      439,
+      450,
+      474,
+      477
+    ],
+    "mesh": null,
+    "extras": {},
+    "transforms": {}
+  },
+  {
+    "reference": "female",
+    "sourceFile": "3d-vh-f-united.glb",
+    "node": 437,
+    "name": "VH_F_vagina",
+    "parent": 426,
+    "children": [
+      438
+    ],
+    "mesh": 406,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFVagina",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "vagina",
+      "ontologyid": "UBERON:0000996",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0000996",
+      "glb_file_of_single_organs": "VH_F_Vagina&lf;",
+      "node_type": "mesh"
+    },
+    "transforms": {}
+  },
+  {
+    "reference": "female",
+    "sourceFile": "3d-vh-f-united.glb",
+    "node": 438,
+    "name": "VH_F_cervicovaginal_junction",
+    "parent": 437,
+    "children": [],
+    "mesh": 407,
+    "extras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFUterus",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "-",
+      "ontologyid": "-",
+      "representation_of": "-",
+      "glb_file_of_single_organs": "VH_F_Uterus&lf;",
+      "node_type": "mesh"
+    },
+    "transforms": {}
+  }
+]

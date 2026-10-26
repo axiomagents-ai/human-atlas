@@ -1,6 +1,6 @@
 {
-  "release": "0.36.0",
-  "asOf": "2026-10-25",
+  "release": "0.37.0",
+  "asOf": "2026-10-26",
   "acceptedPhases": [],
   "medicalApproval": false,
   "policy": "A prototype is not an accepted phase. Work in phase order on runnable tasks; record external blockers instead of inventing sign-off. Later draft engineering can proceed after documenting an earlier external blocker, but cannot imply that earlier phase is complete.",
@@ -95,6 +95,7 @@
       "title": "Organ systems and expanded eye",
       "status": "partial_prototype",
       "remaining": [
+        "Vaginal source coverage is partial: one selected surface with138 open boundaries/two components, excluded unidentified cervicovaginal child and no microscopic wall/cell/vessel segmentation. No source joins/patency, measured thickness, hormonal response, pH/microbiome, disease or clinical model. Independent source/scientific/illustration, actual WebGL/device, accessibility and learner acceptance remain open.",
         "Urethra coverage is partial: one identified prostatic object and one unidentified source object, without complete labelled regional coverage or female geometry. Historical file has open/disconnected surfaces; no source tissue layers/cells, glands, sphincters, joins/patency, measured voiding/transport or clinical interpretation. Independent source/scientific/illustration and actual WebGL/device, accessibility and learner acceptance remain open.",
         "Prostate coverage remains partial: missing identity for source node12, no source urethra or microscopic glands/cells, open patches and disconnected source ducts. No verified patent joins, measured secretion/contraction, microscopic zone map, disease or clinical interpretation. Independent source/scientific/illustration and actual WebGL/device, accessibility and learner acceptance remain open.",
         "Seminal vesicle coverage remains partial: no source-segmented microscopic wall/cells, verified patent joins, measured transport, contractility or secretion. Source topology and independent anatomy/histology/illustration, actual WebGL/device, accessibility and learner acceptance remain open.",
@@ -102,7 +103,7 @@
         "Epididymis coverage remains partial: two coarse reduced surfaces with indexed seams and a qualified right topological handle. No source-segmented internal duct, epithelial cells, muscle, vessels, sperm or verified connected lumens. No source histology, regional uniformity, measured maturation/transport, sperm counts or fertility assessment. Independent scientific/illustration and actualWebGL/device acceptance remain open.",
         "Testis coverage remains partial: two coarse reduced whole-organ surfaces, without source tubules, ducts, vessels or cells. No connected duct lumen, registered histology, fixed cell ratios, sperm output, puberty state, measured hormones or fertility assessment. Independent scientific/illustration and actualWebGL/device acceptance remain open.",
         "Ovary coverage remains partial: two coarse whole-organ surfaces only; no source cortex/medulla, follicles, vessels or cells. No follicle counts, reserve, cycle timeline, hormone dynamics, fertility or pregnancy inference. Separate generic concepts and actual WebGL/device/scientific acceptance remain open.",
-        "Reproductive/pelvic coverage is partial: uterus donor wording conflicts with female catalogue identity; one object lacks ontology identity. Generic abdominal-ostium/source roles, open surfaces and apparent source connections require independent interpretation. Vagina, complete pelvis, registered tissue/cells and patent connected lumens absent. No cycle/pregnancy/transport model. Independent reproductive anatomy/histology/illustration and actualWebGL/device acceptance remain open. Anterior/posterior walls share234 exact position triangles and display as exclusive alternatives; one anterior position-only duplicate remains preserved.",
+        "Reproductive/pelvic coverage is partial: uterus donor wording conflicts with female catalogue identity; one object lacks ontology identity. Generic abdominal-ostium/source roles, open surfaces and apparent source connections require independent interpretation. Complete pelvis, registered tissue/cells and patent connected lumens absent. A separate bounded vaginal surface does not establish joins to this module. No cycle/pregnancy/transport model. Independent reproductive anatomy/histology/illustration and actualWebGL/device acceptance remain open. Anterior/posterior walls share234 exact position triangles and display as exclusive alternatives; one anterior position-only duplicate remains preserved.",
         "Spinal cord is partial: femaleS5/coccygeal segments and separate gray/white tissue, roots, ganglia, spinal nerves and meninges absent. Source surfaces have5672/1624 female/male boundary edges. Cord segment labels are not vertebral levels; no registered microscopy, complete reflex or tract model. Independent neuroanatomy/histology/illustration and actualWebGL/device acceptance open.",
         "Brain study is partial:20/283 source meshes per reference, incomplete gross coverage, no neuron/cell segmentation, microscopic registration, complete neural circuits or clinical localisation. Generic source labels/atlas halves and60 nonmanifold source-index edges per reference require independent interpretation. Mirrored/resized Allen derivatives do not establish donor-sex comparisons or registration to other organs.",
         "Pituitary source coverage remains partial: one male gland with open boundaries, no female or separately identified anterior/posterior subdivisions, stalk, hypothalamic connections, vessels or cells. No functional closure, registered microscopic tissue or measured hormone model. Independent neuroendocrine/histology/illustration and actual WebGL/device acceptance remain open.",
@@ -152,7 +153,8 @@
         "Bounded male BodyParts3D Ductus deferens study: two side-specific source surfaces retain1650 source positions/normals and2054 ordered triangles through documented axis/unit conversion. Original indexed normal seams are retained. Exact-coordinate analysis is computational only; no runtime welding. Both coarse one-handle surfaces do not identify an internal lumen or establish a patent connected route. Twelve separate original concepts distinguish mucosal folds, a section-plane-dependent lumen, pseudostratified lining, principal/basal cells, nonmotile stereocilia, basal lamina, lamina propria, selected inner longitudinal/middle circular/outer longitudinal muscle and adventitia. The selected shaft wall plan is not universal along the duct.",
         "Bounded male BodyParts3D Seminal vesicle study: two side-specific source surfaces retain479 source positions/normals and730 ordered triangles through documented axis/unit conversion. Original indexed normal seams are retained. Exact-coordinate analysis is computational only; no runtime welding. Closed coordinate-analysis surfaces do not establish internal folds, glandular spaces, patency or function. Twelve separate original concepts distinguish complex mucosal folds and apparent profiles, columnar secretory lining and selected basal cells, polarity, basal lamina, lamina propria, muscle, adventitia, lumen and qualitative secretion. Simple or pseudostratified appearance varies; no fixed cell ratios. The gland contributes fluid to semen; it does not produce sperm or serve as a sperm-storage sac.",
         "Current HRA prostatev1.2 core14 surfaces retain70351 exact source positions/normals and140231 ordered triangles in original coordinates. One unidentified source object is excluded from default13-identified view; four neighboring source objects are audited and withheld. Current metadata corrections, historical array equality, 423 open boundaries and disconnected duct topology remain explicit. Twelve separate glandular/epithelial/stromal concepts supply no microscopic zone registration or function.",
-        "Historical HRA standalone urethra release-v1.2: two source objects retain3609 original Float32 positions/normals and4964 ordered triangles. Identified prostatic surface defaultvisible; source-name-only object explicitly unidentified and separately inspectable. Library-level licence/citation, missing dedicated metadata and2384 open boundary edges remain qualified. Twelve separate route/epithelial-variation/supporting-tissue concepts are not a source-registered regional map."
+        "Historical HRA standalone urethra release-v1.2: two source objects retain3609 original Float32 positions/normals and4964 ordered triangles. Identified prostatic surface defaultvisible; source-name-only object explicitly unidentified and separately inspectable. Library-level licence/citation, missing dedicated metadata and2384 open boundary edges remain qualified. Twelve separate route/epithelial-variation/supporting-tissue concepts are not a source-registered regional map.",
+        "One identified vaginal source surface selected from current HRA united-femalev1.10 retains4461 exact positions/normals and8780 ordered triangles. Its138 open boundaries/two components and excluded unidentified child with coincident boundaries stay explicit. Twelve separate folded-mucosa, epithelial and supporting-wall concepts supply no registered microscopy or function."
       ]
     },
     {
@@ -194,8 +196,8 @@
       ],
       "acceptance": "Progressive lessons and meaningful assessments; optional tutor only with approved retrieval/citations and an authorized service.",
       "implemented": [
-        "Twenty-eight guided study routes with139 explicit steps, valid source-specific study links and browser-local marks.",
-        "One hundred eight source-linked draft self-check questions with deterministic answer evaluation, explanations, related-study links and content-version progress handling. Core learning uses no AI backend."
+        "Twenty-nine guided study routes with144 explicit steps, valid source-specific study links and browser-local marks.",
+        "One hundred twelve source-linked draft self-check questions with deterministic answer evaluation, explanations, related-study links and content-version progress handling. Core learning uses no AI backend."
       ]
     },
     {
@@ -209,7 +211,7 @@
       ],
       "acceptance": "All relevant review gates pass with evidence, accessibility/performance acceptance, corrections process and verified rollback.",
       "implemented": [
-        "Review/remaining-work page and local correction form with1578 whitelisted contexts across40 modules. Download/copy exports are explicitly not submitted or assigned.",
+        "Review/remaining-work page and local correction form with1595 whitelisted contexts across41 modules. Download/copy exports are explicitly not submitted or assigned.",
         "Dated release file inventory and local byte-integrity/per-object-size checks. Supported-helper package bytes and extraction are verified before native private deployment."
       ]
     },
@@ -228,25 +230,25 @@
   ],
   "lastImplementationMilestone": {
     "phase": 5,
-    "title": "Historical urethra source coverage and separate epithelial variation concepts",
+    "title": "Vaginal source surface and separate mucosal/epithelial concepts",
     "status": "partial_requirement_implemented_integrity_checked",
-    "release": "0.36.0",
-    "evidence": "data/urethra-evidence.json",
+    "release": "0.37.0",
+    "evidence": "data/vagina-evidence.json",
     "additionalEvidence": [
-      "data/urethra-source-check.json",
-      "data/urethra-check.json",
-      "data/urethra-browser-check.json",
+      "data/vagina-source-check.json",
+      "data/vagina-check.json",
+      "data/vagina-browser-check.json",
       "data/learning-review-check.json"
     ],
-    "sourceGeometryImported": 2,
+    "sourceGeometryImported": 1,
     "browserTested": false,
     "browserTextSchematicSmokeTested": true,
     "webglTested": false,
     "expertApproved": false
   },
   "nextRunnable": {
-    "phase": 5,
-    "requirement": "Audit bounded vagina source availability and actual geometry using retained catalogues/tables first. Establish actual reference coverage, identities, provenance, frames, topology and missing structures before separate mucosal/epithelial concepts. Do not infer source continuity with uterus or other modules, patent joined lumens, uniform epithelial thickness, measured hormonal response, disease or clinical interpretation.",
+    "phase": 1,
+    "requirement": "Audit bounded female sternum and manubrium candidates in the retained HRA united-femalev1.10 assembly. Establish exact identities, hierarchy, whole-bone completeness versus part scope, source topology, overlap/duplication and frame before improving female whole-body coverage. Do not duplicate an aggregate sternum and its manubrium, treat knee fragments as whole long bones, merge reference frames or claim resolved lumbar numbering/complete female skeleton. Recheck hosting budget before import; all49 earlier assets remain preserved in0.36 and50 in0.37.",
     "earlierOpenGates": [
       "Complete female whole-body coverage and lumbar numbering",
       "Complete bone/joint inventory, source-role interpretation and regional acceptance",

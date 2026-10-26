@@ -1,0 +1,41 @@
+{
+  "format": "Concatenated ordered gzip byte chunks, standard gzip decompression; no GLB changes",
+  "originalFile": "3d-vh-f-united.glb",
+  "originalBytes": 374505632,
+  "originalSHA256": "95f0c3d2f918582608692ca1139e8bdb18c147a16470e9ee9af8b276bd77c422",
+  "compressedBytes": 181422861,
+  "compressedSHA256": "03a8153e0b193cd9bb37276c23356d2c7bbb5a7dc8f9cba930d39d19402f29d7",
+  "gzipMtime": 0,
+  "parts": [
+    {
+      "file": "archive/3d-vh-f-united.glb.gz.part01",
+      "bytes": 33554432,
+      "sha256": "48268d81c162a029f3eda9ea0913edb54c19842501b71367a0b2b8403094bcf5"
+    },
+    {
+      "file": "archive/3d-vh-f-united.glb.gz.part02",
+      "bytes": 33554432,
+      "sha256": "8d0b7752f802bd11d8a970b9b29e4ebe40958bbed1a7b563ec94747ef76c7617"
+    },
+    {
+      "file": "archive/3d-vh-f-united.glb.gz.part03",
+      "bytes": 33554432,
+      "sha256": "252fd9b78697eb909ace9208a57fbfcc6777744c06732608acd57554dee15846"
+    },
+    {
+      "file": "archive/3d-vh-f-united.glb.gz.part04",
+      "bytes": 33554432,
+      "sha256": "3a9e21b8bb1042f2c48c068bd5372c8e4bb68a35346eb316cd97ef38bb8900a5"
+    },
+    {
+      "file": "archive/3d-vh-f-united.glb.gz.part05",
+      "bytes": 33554432,
+      "sha256": "6547f3dd921ee75aa79234f1e61afbf40479046cc8afe83840ca9183a8dc34b7"
+    },
+    {
+      "file": "archive/3d-vh-f-united.glb.gz.part06",
+      "bytes": 13650701,
+      "sha256": "32d0b579749fc83e911cebf19feceaf9dfe5304027513dc00c023ce80c921764"
+    }
+  ]
+}

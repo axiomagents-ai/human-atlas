@@ -1,0 +1,25 @@
+{
+  "date": "2026-10-26",
+  "primaryRawDownloads": "download-receipts.json",
+  "ontologyResponse": "ontology-check.json",
+  "primaryWebSearch": [
+    {
+      "url": "https://apps.humanatlas.io/kg-explorer/ref-organ/united-female/v1.10",
+      "result": "Official primary result identifies United Femalev1.10; openedpage haszero textlines, not a fullmetadata retrieval."
+    },
+    {
+      "url": "https://lod.humanatlas.io/ref-organ/united-female/v1.10",
+      "result": "Web open inaccessible; not used as successfulretrieval."
+    },
+    {
+      "url": "https://cdn.humanatlas.io/digital-objects/ref-organ/united-female/v1.10/metadata.json",
+      "result": "Web open inaccessible; actual rawurllib download200/8855bytes retained separately."
+    }
+  ],
+  "secondaryDiscoveryLead": {
+    "url": "https://ana3d.app/en/vagina/",
+    "use": "Discoverylead identifying HRAunited-femalev1.10. Not sourcegeometry, anatomicalfact or licenceauthority."
+  },
+  "noCopiedThirdPartyImages": true,
+  "noAppMedicalApproval": true
+}

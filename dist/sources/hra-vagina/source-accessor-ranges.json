@@ -1,0 +1,91 @@
+{
+  "sourceFile": "3d-vh-f-united.glb",
+  "sourceSHA256": "95f0c3d2f918582608692ca1139e8bdb18c147a16470e9ee9af8b276bd77c422",
+  "sourceBytes": 374505632,
+  "sourceJSONFile": "archive/source-glb-json.bin",
+  "sourceJSONBytes": 939508,
+  "sourceJSONSHA256": "452bfabd8a5b3481b792fc3d3e07f4ab6ab1fd315f5cbb9d2368e8b5c46c3d08",
+  "extractFile": "archive/source-accessor-ranges.bin",
+  "extractBytes": 229188,
+  "extractSHA256": "6c179b8a245b34046b73a596a04de63796412527d0fffe89934d2fef944a9d7d",
+  "ranges": [
+    {
+      "node": 437,
+      "mesh": 406,
+      "semantic": "POSITION",
+      "sourceAccessor": 1290,
+      "componentType": 5126,
+      "count": 4461,
+      "type": "VEC3",
+      "sourceFileByteOffset": 160987864,
+      "bytes": 53532,
+      "extractByteOffset": 0,
+      "sha256": "d5b595ef0b8652c9b189265b54fe40070481718ade78f680b5f54d5bad550b23"
+    },
+    {
+      "node": 437,
+      "mesh": 406,
+      "semantic": "NORMAL",
+      "sourceAccessor": 1291,
+      "componentType": 5126,
+      "count": 4461,
+      "type": "VEC3",
+      "sourceFileByteOffset": 161041396,
+      "bytes": 53532,
+      "extractByteOffset": 53532,
+      "sha256": "5d465db9c738d3927ac6291ad2a0e9e8ade718283b819e8de5ccadf751f967e8"
+    },
+    {
+      "node": 437,
+      "mesh": 406,
+      "semantic": "INDICES",
+      "sourceAccessor": 1289,
+      "componentType": 5123,
+      "count": 26340,
+      "type": "SCALAR",
+      "sourceFileByteOffset": 27277568,
+      "bytes": 52680,
+      "extractByteOffset": 107064,
+      "sha256": "19eb89146988d7630b01069a02a9aca5f790ca2742afe9ab9abdfbc7a8490db1"
+    },
+    {
+      "node": 438,
+      "mesh": 407,
+      "semantic": "POSITION",
+      "sourceAccessor": 1293,
+      "componentType": 5126,
+      "count": 1952,
+      "type": "VEC3",
+      "sourceFileByteOffset": 161094928,
+      "bytes": 23424,
+      "extractByteOffset": 159744,
+      "sha256": "a1c74b0937bc0bfdb5bb6d70be2df7c6acadeabc7a22abbc39ce08363425d960"
+    },
+    {
+      "node": 438,
+      "mesh": 407,
+      "semantic": "NORMAL",
+      "sourceAccessor": 1294,
+      "componentType": 5126,
+      "count": 1952,
+      "type": "VEC3",
+      "sourceFileByteOffset": 161118352,
+      "bytes": 23424,
+      "extractByteOffset": 183168,
+      "sha256": "64397d495b75377024985d762124cbc5c54d337f82f7d1d756ed5b4d069b5a7b"
+    },
+    {
+      "node": 438,
+      "mesh": 407,
+      "semantic": "INDICES",
+      "sourceAccessor": 1292,
+      "componentType": 5123,
+      "count": 11298,
+      "type": "SCALAR",
+      "sourceFileByteOffset": 27330248,
+      "bytes": 22596,
+      "extractByteOffset": 206592,
+      "sha256": "df9116665e1db61480bb3d9cdcde47da109befd70c032a0b9955c88f7d75af44"
+    }
+  ]
+}

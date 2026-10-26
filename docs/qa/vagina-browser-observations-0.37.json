@@ -1,0 +1,112 @@
+{
+  "release": "0.37.0",
+  "date": "2026-10-26",
+  "atlasMenuEntries": 36,
+  "source": "FEMALE HRA · VAGINAL SOURCE SURFACE\nvagina\n\nAn identified vaginal source surface, separate from the original mucosal and epithelial concepts.\n\nSelected from HRA united-female v1.10 assembly; this is not a dedicated vagina-model version. Original source coordinates, normals and ordered triangles retained. The selected surface has 138 boundary edges and two disconnected components; these are not assigned microscopic wall-layer identities. Its unidentified cervicovaginal child is excluded. Shared source boundary positions and hierarchy do not establish a patent joined lumen. No repair, microscopic lining or measured function is inferred.\n\nFocus\nIsolate\nHide\nContinue to the separate cell schematic →\nOriginal object\nVH_F_vagina\nSource label / ontologyid\nvagina · UBERON:0000996\nSource node / mesh\n437 / 406\nRetained geometry\n4,461 vertices · 8,780 triangles\nSources & original fields\n\nOriginal GLB node fields and current licence are retained in the source packet.\nSource-index boundaries: 138; components: 2.\nExact-coordinate analysis only: 4461 unique positions; 138 boundaries; Euler 2. No runtime welding.\n\ncurrentUVSet\nmap1\nanatomical_structure_of\n#VHFVagina\nsource_spatial_entity\n#VHFemaleOrgans\nlabel\nvagina\nontologyid\nUBERON:0000996\nrepresentation_of\nhttp://purl.obolibrary.org/obo/UBERON_0000996\nglb_file_of_single_organs\nVH_F_Vagina&lf;\nnode_type\nmesh\nHRA united-female v1.10 · selected vagina source surface ↗\nWhole-body reference assembly v1.10 · 15 June2026 · selected node437\n\nBrowne & Schlehlein, whole-body assembly source and licence. One identified vagina object retains all original source positions, normals and triangles; unresolved child438 is audited/excluded. Open source patches and exact boundary coincidence do not prove luminal patency, source histology or a registered join. No standalone vagina version/date/DOI/reviewer invented; upstream assembly review is separate from this app.\n\nOriginal source GLB ↗\n\nSource file: 3d-vh-f-united.glb · exact retained SHA256: 95f0c3d2f918582608692ca1139e8bdb18c147a16470e9ee9af8b276bd77c422\n\nDraft · report a possible correction →",
+  "sourceLink": "https://cdn.humanatlas.io/digital-objects/ref-organ/united-female/v1.10/assets/3d-vh-f-united.glb",
+  "sourceWrapping": {
+    "client": 254,
+    "scroll": 254
+  },
+  "pointerTargets": [
+    {
+      "id": "vg-s-folds",
+      "heading": "Mucosal folds",
+      "pressed": "true"
+    },
+    {
+      "id": "vg-s-lumen",
+      "heading": "Vaginal luminal space",
+      "pressed": "true"
+    },
+    {
+      "id": "vg-s-epithelium",
+      "heading": "Nonkeratinized squamous lining",
+      "pressed": "true"
+    },
+    {
+      "id": "vg-s-basal-cells",
+      "heading": "Basal epithelial cells",
+      "pressed": "true"
+    },
+    {
+      "id": "vg-s-intermediate-cells",
+      "heading": "Intermediate epithelial cells",
+      "pressed": "true"
+    },
+    {
+      "id": "vg-s-superficial-cells",
+      "heading": "Superficial squamous cells",
+      "pressed": "true"
+    },
+    {
+      "id": "vg-s-polarity",
+      "heading": "Apical and basal orientation",
+      "pressed": "true"
+    },
+    {
+      "id": "vg-s-basal-lamina",
+      "heading": "Epithelial basal lamina",
+      "pressed": "true"
+    },
+    {
+      "id": "vg-s-lamina-propria",
+      "heading": "Supporting lamina propria",
+      "pressed": "true"
+    },
+    {
+      "id": "vg-s-vessels",
+      "heading": "Vessels outside the epithelium",
+      "pressed": "true"
+    },
+    {
+      "id": "vg-s-muscle",
+      "heading": "Smooth-muscle wall context",
+      "pressed": "true"
+    },
+    {
+      "id": "vg-s-adventitia",
+      "heading": "Outer connective-tissue context",
+      "pressed": "true"
+    }
+  ],
+  "keyboardList": "Smooth-muscle wall context",
+  "superficial": "ORIGINAL SCHEMATIC · VAGINAL TISSUE & CELLS\nSuperficial squamous cells\n\nFlattened superficial cells face the luminal side of the lining.\n\nIn this nonkeratinized example they retain nuclei. They sit above deeper epithelial cells rather than all extending to the basal lamina. No keratinized surface coat or fixed maturation timeline is shown.\n\nThis concept is separate from the gross source regions. Cell positions and spacing are illustrative, without source registration, fixed layer counts, measured hormonal response, disease or clinical interpretation.\n\nReturn to vaginal source anatomy →\nSources for this concept\nUniversity of Basel · human vaginal lining and wall ↗\n10.1 Vagina · human H&E section; donor age and hormonal context unspecified\n\nSelected basal, intermediate and nucleated superficial epithelial relationships; variable appearance, vascular support and wall tissues. No fixed strata count, thickness, cycle stage, pH or function adopted.\n\nUNSW · selected vaginal epithelial and wall relationships ↗\nVagina only · general teaching descriptions; virtual-slide donor context unspecified\n\nDeep basal, intermediate and flattened superficial regions, supporting lamina propria, smooth muscle and adventitia. No fixed layer count, animal-cycle transfer, hormonal state or physiological rate adopted.\n\nDraft · report a possible correction →",
+  "copiedLink": "http://terminal.local:4173/vagina.html#reference=female&stage=micro&view=regions&groups=organ&hidden=&part=vg-s-superficial-cells&level=detail&structure=vg-female-437",
+  "reload": {
+    "heading": "Superficial squamous cells",
+    "saved": "true",
+    "level": "true"
+  },
+  "laminaPropria": "ORIGINAL SCHEMATIC · VAGINAL TISSUE & CELLS\nSupporting lamina propria\n\nLamina propria is connective tissue beneath the epithelial basal boundary.\n\nVaginal mucosa has no intrinsic glands. Nearby cervical and vestibular glands remain separate anatomical contexts, not gland units inserted into this illustration.\n\nThis concept is separate from the gross source regions. Cell positions and spacing are illustrative, without source registration, fixed layer counts, measured hormonal response, disease or clinical interpretation.\n\nReturn to vaginal source anatomy →\nSources for this concept\nDuke University · human vaginal mucosa and supporting wall ↗\nHuman slides250-1 H&E and250-2 trichrome; human cervix249 provides separate gland context\n\nConnective lamina propria, small veins, indistinct smooth-muscle bundles and adventitia. Vaginal mucosa lacks intrinsic glands; nearby cervical glands are separate. No image, age, measured function or gland connection adopted.\n\nUAMS · greater vestibular glands are a separate context ↗\nHuman Structure Module · greater vestibular gland and vestibule rows only\n\nGreater vestibular glands lie in superficial perineal tissue and open into the vestibule. They are not intrinsic vaginal mucosal glands; no table, gland image, connected duct or secretion rate adopted.\n\nDraft · report a possible correction →",
+  "correctionContext": "Context: Supporting lamina propria ↗ · vg-duke-vagina",
+  "correctionSubmitted": false,
+  "tour": [
+    {
+      "title": "Inspect actual vaginal source coverage",
+      "href": "vagina.html"
+    },
+    {
+      "title": "Distinguish a mucosal fold from a cell layer",
+      "href": "vagina.html#stage=micro&part=vg-s-folds"
+    },
+    {
+      "title": "Compare deeper and superficial epithelial cells",
+      "href": "vagina.html#stage=micro&part=vg-s-superficial-cells"
+    },
+    {
+      "title": "Separate basal cells from basal lamina",
+      "href": "vagina.html#stage=micro&part=vg-s-basal-lamina"
+    },
+    {
+      "title": "Inspect supporting wall tissues",
+      "href": "vagina.html#stage=micro&part=vg-s-lamina-propria"
+    }
+  ],
+  "question": "SELF-CHECK 112 / 112 · SOURCE-LINKED DRAFT\nWhich statement fits the vaginal mucosa in this concept?\n\nChoose one answer, then read its source context. These questions have no independent educational or medical approval.\n\nSelect one answer\nIt contains a gland in every epithelial fold\nIts basal cells are mucus glands\nIts lumen is a cervical gland\nIt has no intrinsic glands; nearby glands are separate\nCheck answer\nCorrect for this source packet.\n\nAnswer: It has no intrinsic glands; nearby glands are separate\n\nVaginal mucosa lacks intrinsic glands. Cervical and vestibular glands are separate contexts, without invented gland units or connected source ducts.\n\nDuke University · human vaginal mucosa and supporting wall ↗\nHuman slides250-1 H&E and250-2 trichrome; human cervix249 provides separate gland context\nUAMS · greater vestibular glands are a separate context ↗\nHuman Structure Module · greater vestibular gland and vestibule rows only\nOpen the related study ↗\nReturn to first question",
+  "coverageCard": "Folded mucosa. Layered lining.",
+  "coverageTotals": "Twenty-nine guided routes with 144 steps, 112 draft self-checks, browser-local progress and local correction exports. Independent beta, device/operations acceptance and production release remain open.",
+  "screenshot": "human-atlas-vagina-1792976668547.jpg",
+  "browserTested": false,
+  "webglTested": false
+}

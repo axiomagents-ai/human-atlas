@@ -1,0 +1,96 @@
+{
+  "version": "0.37.0",
+  "releaseDate": "2026-10-26",
+  "accessed": "2026-10-26",
+  "reviewStatus": "draft",
+  "expertReviewer": null,
+  "expertReviewedAt": null,
+  "medicalApproval": false,
+  "browserTested": false,
+  "license": "CC BY 4.0",
+  "inputs": [
+    {
+      "file": "3d-vh-f-united.glb",
+      "reference": "female",
+      "sourceId": "hra-vagina",
+      "bytes": 374505632,
+      "sha256": "95f0c3d2f918582608692ca1139e8bdb18c147a16470e9ee9af8b276bd77c422",
+      "sourceVersion": "HRA united-female whole-body assembly v1.10; selected vagina node437, not a dedicated vagina model version",
+      "date": "2026-06-15",
+      "graphDate": "2026-06-09",
+      "license": "CC BY 4.0",
+      "metadata": "current/metadata.json",
+      "metadataSHA256": "b9f137b1176c31419c68b78ac87f0926f874dad22f56d4dde7df3e2f15bab501",
+      "url": "https://cdn.humanatlas.io/digital-objects/ref-organ/united-female/v1.10/assets/3d-vh-f-united.glb",
+      "metadataURL": "https://cdn.humanatlas.io/digital-objects/ref-organ/united-female/v1.10/metadata.json",
+      "doi": "https://doi.org/10.48539/HBM637.DWBM.744",
+      "accessed": "2026-10-26",
+      "retainedRepositoryPath": "docs/source-archive/hra-vagina/archive/3d-vh-f-united.glb.gz.part01 through part06; concatenate ordered gzip chunks and decompress",
+      "archiveManifest": "sources/hra-vagina/archive-manifest.json",
+      "provenanceConflict": false
+    }
+  ],
+  "assets": [
+    {
+      "file": "assets/female-vagina.glb",
+      "bytes": 213700,
+      "sha256": "728f59e24d793cbb31c74966965d25eb2485c76bda449439c3927708b8919d92",
+      "objects": 1,
+      "triangles": 8780,
+      "source": "hra-vagina",
+      "bounds": [
+        [
+          -0.0345090851187706,
+          -0.05208705738186836,
+          -0.0828528180718422
+        ],
+        [
+          0.010017966851592064,
+          0.006452033296227455,
+          -0.05912921950221062
+        ]
+      ]
+    }
+  ],
+  "counts": {
+    "female": {
+      "objects": 1,
+      "vertices": 4461,
+      "normals": 4461,
+      "triangles": 8780
+    }
+  },
+  "identityCoverage": {
+    "labelled": 1,
+    "unidentifiedImported": 0,
+    "defaultVisible": 1,
+    "unidentifiedNeighborExcluded": 1
+  },
+  "referenceCoverage": {
+    "femaleAssembly": 1,
+    "male": 0
+  },
+  "dedicatedModelMetadataAvailable": false,
+  "preservation": {
+    "baseline": "sources/hra-vagina/baseline-0.36-assets.json",
+    "sha256": "15fb5ce28a50f497967e942ad9f0f7ff96aebb7bc40f2df7605e6d66f260ca6a",
+    "priorAssets": 49
+  },
+  "transformations": [
+    "Original Float32 positions/normals retained in #VHFemaleOrgans frame; original UInt16 triangle values retained in order as runtime UInt32. No selected node or ancestor transforms.",
+    "No app registration, rescaling, mirroring, repair, welding, smoothing, decimation or source joining. Normals are not recomputed; display recentering changes no stored coordinate.",
+    "Full original374505632-byte assembly retained losslessly in six gzip chunks outside runtime, with full compressed/uncompressed hash and original accessor-range proof. Only one identified object is deployed."
+  ],
+  "limitations": [
+    "Selected from HRA united-female v1.10 assembly; this is not a dedicated vagina-model version. Original source coordinates, normals and ordered triangles retained. The selected surface has 138 boundary edges and two disconnected components; these are not assigned microscopic wall-layer identities. Its unidentified cervicovaginal child is excluded. Shared source boundary positions and hierarchy do not establish a patent joined lumen. No repair, microscopic lining or measured function is inferred.",
+    "Source assembly versionv1.10, assembly citation/date and graph-processing date are distinguished. No dedicated vaginal model version, date, DOI or app reviewer is invented. Whole-body metadata does not independently approve this selection.",
+    "The excluded source-name cervicovaginal_junction object has label/ontologyid/representation_of all \"-\". It shares138 exact positions/boundary edges with the selected object and no exact triangles. This computational coincidence does not resolve identity or establish a patent anatomical join. No neighboring assembly structures are imported.",
+    "Source-index and exact-coordinate topology agree:138 boundaries,2components,Euler2; all4461 positions unique. Component counts2353/2108vertices and4634/4146faces with70/68boundaries supply no inner/outer layer identities. No nonmanifold/winding/degenerate/duplicate triangles; computational integrity is not anatomical accuracy.",
+    "Twelve separate original concepts show folded mucosa and a separate epithelial enlargement. Basal, intermediate and flattened nucleated superficial examples are selected cell groups, not exactly three strata or a fixed cell-layer count. Superficial cells do not all contact basal lamina; vessels remain outside the epithelial sheet.",
+    "Vaginal mucosa lacks intrinsic glands; nearby cervical/vestibular glands remain different structures. No intrinsic gland symbol, source-registered cells, uniform thickness, measured hormonal response, pH/microbiome, contraction, pregnancy, disease or clinical model.",
+    "Academic source specimens and qualifications remain explicit. MH173 does not include adventitia; other human teaching sources support the outer connective-tissue context. No microscopy or third-party illustrations copied.",
+    "All49 prior runtime GLBs remain unchanged. Independent anatomy/histology/illustration, actual WebGL/device, accessibility and learner acceptance remain open."
+  ],
+  "browserInspectionRecord": "data/vagina-browser-check.json",
+  "browserTextSchematicSmokeTested": true
+}

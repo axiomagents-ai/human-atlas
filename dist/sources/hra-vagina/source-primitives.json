@@ -1,0 +1,257 @@
+[
+  {
+    "id": "vg-female-437",
+    "reference": "female",
+    "group": "organ",
+    "side": "unspecified",
+    "sourceSide": "unspecified",
+    "role": "UBERON:0000996",
+    "sourceId": "hra-vagina",
+    "sourceFile": "3d-vh-f-united.glb",
+    "sourceSHA256": "95f0c3d2f918582608692ca1139e8bdb18c147a16470e9ee9af8b276bd77c422",
+    "sourceNode": 437,
+    "sourceParent": 426,
+    "sourceMesh": 406,
+    "sourcePrimitive": 0,
+    "sourceName": "VH_F_vagina",
+    "sourceLabel": "vagina",
+    "sourceConcept": "UBERON:0000996",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFVagina",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "vagina",
+      "ontologyid": "UBERON:0000996",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0000996",
+      "glb_file_of_single_organs": "VH_F_Vagina&lf;",
+      "node_type": "mesh"
+    },
+    "sourceAttributes": {
+      "POSITION": 1290,
+      "NORMAL": 1291
+    },
+    "sourceIndices": 1289,
+    "sourceIndexComponentType": 5123,
+    "sourceTransforms": {},
+    "sourceAncestorChain": [
+      437,
+      426,
+      0
+    ],
+    "sourceFrame": "#VHFemaleOrgans; exact original glTF coordinates retained, no selected node or ancestor transforms, no app registration or spatial placement applied.",
+    "vertices": 4461,
+    "triangles": 8780,
+    "positionSHA256": "d5b595ef0b8652c9b189265b54fe40070481718ade78f680b5f54d5bad550b23",
+    "normalSHA256": "5d465db9c738d3927ac6291ad2a0e9e8ade718283b819e8de5ccadf751f967e8",
+    "indexSHA256": "53b5236d510f6ed86ddb91fa77640af089eccd96f1314e1c34e898da63dd4d15",
+    "sourceIndexSHA256": "19eb89146988d7630b01069a02a9aca5f790ca2742afe9ab9abdfbc7a8490db1",
+    "bounds": [
+      [
+        -0.0345090851187706,
+        -0.05208705738186836,
+        -0.0828528180718422
+      ],
+      [
+        0.010017966851592064,
+        0.006452033296227455,
+        -0.05912921950221062
+      ]
+    ],
+    "sourceIndexTopology": {
+      "components": [
+        {
+          "vertices": 2353,
+          "edges": 6986,
+          "faces": 4634,
+          "boundaryEdges": 70,
+          "eulerCharacteristic": 1
+        },
+        {
+          "vertices": 2108,
+          "edges": 6253,
+          "faces": 4146,
+          "boundaryEdges": 68,
+          "eulerCharacteristic": 1
+        }
+      ],
+      "uniquePositionsOrIndices": 4461,
+      "usedVertices": 4461,
+      "edges": 13239,
+      "faces": 8780,
+      "boundaryEdges": 138,
+      "nonManifoldEdges": 0,
+      "maximumEdgeIncidence": 2,
+      "inconsistentWindingEdges": 0,
+      "connectedComponents": 2,
+      "eulerCharacteristic": 2
+    },
+    "coordinateWeldedTopology": {
+      "components": [
+        {
+          "vertices": 2353,
+          "edges": 6986,
+          "faces": 4634,
+          "boundaryEdges": 70,
+          "eulerCharacteristic": 1
+        },
+        {
+          "vertices": 2108,
+          "edges": 6253,
+          "faces": 4146,
+          "boundaryEdges": 68,
+          "eulerCharacteristic": 1
+        }
+      ],
+      "uniquePositionsOrIndices": 4461,
+      "usedVertices": 4461,
+      "edges": 13239,
+      "faces": 8780,
+      "boundaryEdges": 138,
+      "nonManifoldEdges": 0,
+      "maximumEdgeIncidence": 2,
+      "inconsistentWindingEdges": 0,
+      "connectedComponents": 2,
+      "eulerCharacteristic": 2
+    },
+    "sourceIndexBoundaryEdges": 138,
+    "sourceIndexNonManifoldEdges": 0,
+    "coordinateWeldedBoundaryEdges": 138,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 4461,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicatePositionOnlyTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0,
+    "duplicateUnorientedPositionNormalTriangles": 0,
+    "normalLengthRange": [
+      0.9999998807907104,
+      1.0000001192092896
+    ],
+    "identityUncertain": false,
+    "ontologyLabel": "vagina",
+    "provenanceConflict": false,
+    "selected": true,
+    "exclusionReason": null
+  },
+  {
+    "id": "vg-female-438",
+    "reference": "female",
+    "group": "excluded",
+    "side": "unspecified",
+    "sourceSide": "unspecified",
+    "role": "unidentified-excluded-source-child",
+    "sourceId": "hra-vagina",
+    "sourceFile": "3d-vh-f-united.glb",
+    "sourceSHA256": "95f0c3d2f918582608692ca1139e8bdb18c147a16470e9ee9af8b276bd77c422",
+    "sourceNode": 438,
+    "sourceParent": 437,
+    "sourceMesh": 407,
+    "sourcePrimitive": 0,
+    "sourceName": "VH_F_cervicovaginal_junction",
+    "sourceLabel": "-",
+    "sourceConcept": "-",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFUterus",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "-",
+      "ontologyid": "-",
+      "representation_of": "-",
+      "glb_file_of_single_organs": "VH_F_Uterus&lf;",
+      "node_type": "mesh"
+    },
+    "sourceAttributes": {
+      "POSITION": 1293,
+      "NORMAL": 1294
+    },
+    "sourceIndices": 1292,
+    "sourceIndexComponentType": 5123,
+    "sourceTransforms": {},
+    "sourceAncestorChain": [
+      438,
+      437,
+      426,
+      0
+    ],
+    "sourceFrame": "#VHFemaleOrgans; exact original glTF coordinates retained, no selected node or ancestor transforms, no app registration or spatial placement applied.",
+    "vertices": 1952,
+    "triangles": 3766,
+    "positionSHA256": "a1c74b0937bc0bfdb5bb6d70be2df7c6acadeabc7a22abbc39ce08363425d960",
+    "normalSHA256": "64397d495b75377024985d762124cbc5c54d337f82f7d1d756ed5b4d069b5a7b",
+    "indexSHA256": "2bd537b2497faf284e7adc3ab5565c0a2201b8a8e6a86a30ecabcb973b49e5fc",
+    "sourceIndexSHA256": "df9116665e1db61480bb3d9cdcde47da109befd70c032a0b9955c88f7d75af44",
+    "bounds": [
+      [
+        -0.03143985569477081,
+        0.0024023675359785557,
+        -0.09038802981376648
+      ],
+      [
+        0.006820926442742348,
+        0.025683078914880753,
+        -0.06505817174911499
+      ]
+    ],
+    "sourceIndexTopology": {
+      "components": [
+        {
+          "vertices": 1952,
+          "edges": 5718,
+          "faces": 3766,
+          "boundaryEdges": 138,
+          "eulerCharacteristic": 0
+        }
+      ],
+      "uniquePositionsOrIndices": 1952,
+      "usedVertices": 1952,
+      "edges": 5718,
+      "faces": 3766,
+      "boundaryEdges": 138,
+      "nonManifoldEdges": 0,
+      "maximumEdgeIncidence": 2,
+      "inconsistentWindingEdges": 0,
+      "connectedComponents": 1,
+      "eulerCharacteristic": 0
+    },
+    "coordinateWeldedTopology": {
+      "components": [
+        {
+          "vertices": 1952,
+          "edges": 5718,
+          "faces": 3766,
+          "boundaryEdges": 138,
+          "eulerCharacteristic": 0
+        }
+      ],
+      "uniquePositionsOrIndices": 1952,
+      "usedVertices": 1952,
+      "edges": 5718,
+      "faces": 3766,
+      "boundaryEdges": 138,
+      "nonManifoldEdges": 0,
+      "maximumEdgeIncidence": 2,
+      "inconsistentWindingEdges": 0,
+      "connectedComponents": 1,
+      "eulerCharacteristic": 0
+    },
+    "sourceIndexBoundaryEdges": 138,
+    "sourceIndexNonManifoldEdges": 0,
+    "coordinateWeldedBoundaryEdges": 138,
+    "coordinateWeldedNonManifoldEdges": 0,
+    "coordinateWeldedUniquePositions": 1952,
+    "repeatedIndexTriangles": 0,
+    "zeroAreaConvertedTriangles": 0,
+    "duplicatePositionOnlyTriangles": 0,
+    "duplicateOrientedPositionNormalTriangles": 0,
+    "duplicateUnorientedPositionNormalTriangles": 0,
+    "normalLengthRange": [
+      0.9999999403953552,
+      1.0000001192092896
+    ],
+    "identityUncertain": true,
+    "ontologyLabel": null,
+    "provenanceConflict": false,
+    "selected": false,
+    "exclusionReason": "Source child has unresolved anatomical identity and source anatomical_structure_of points to uterus; not imported or relabelled from its name."
+  }
+]

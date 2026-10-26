@@ -1,0 +1,84 @@
+{
+  "release": "0.37.0",
+  "date": "2026-10-26",
+  "members": [
+    {
+      "path": "build-packet.py",
+      "bytes": 23023,
+      "sha256": "73880a36af655cca89acaf4e2f7456648be8f146d1197c9747ca216a917161be"
+    },
+    {
+      "path": "content.js",
+      "bytes": 8179,
+      "sha256": "50fd96bd0b7e4e7e69a9fc6ec43c77e36eef7b6140ce16b266feeadc60c80886"
+    },
+    {
+      "path": "lesson.json",
+      "bytes": 12934,
+      "sha256": "3c723ec47fbaa51b4825a8e5ea60dcd54385babb303fa155b17b9088432fca30"
+    },
+    {
+      "path": "parts.json",
+      "bytes": 7416,
+      "sha256": "deb7ce78189da4066dbba90ce5bf2f284a2ab7477c440b67d3049a7865c72b8a"
+    },
+    {
+      "path": "raw/vg-basel-vagina.html",
+      "bytes": 483361,
+      "sha256": "7caf6310e03173b26d4e2a1d594eeb5613f3b3bbc3d40951fd391d7c07fd318a"
+    },
+    {
+      "path": "raw/vg-duke-vagina.html",
+      "bytes": 101528,
+      "sha256": "e85a3fdc3a3983fd686fc34dd04360042b4b07b63e1fdcfefe77dc0cf0674564"
+    },
+    {
+      "path": "raw/vg-leeds-basal-lamina.html",
+      "bytes": 101049,
+      "sha256": "2e123914bf7986c3c0c087f15b7c7e188ce507d9ef4109fe334d296dd97d8f2b"
+    },
+    {
+      "path": "raw/vg-leeds-polarity.html",
+      "bytes": 101007,
+      "sha256": "3a82283a46e0dd84ffb6323f1b13bcbcce0ec56d24f9f46ea0825d545bd24552"
+    },
+    {
+      "path": "raw/vg-leeds-vagina.html",
+      "bytes": 97630,
+      "sha256": "0ba0d6e7906e3b47d89247e46fcf117957cc00079b10a712badef30a9fec8f78"
+    },
+    {
+      "path": "raw/vg-minnesota-folds.html",
+      "bytes": 18929,
+      "sha256": "894dbf98d36c6b736ee2791974d4afc20036297fda0088093c321a5658b6f1d2"
+    },
+    {
+      "path": "raw/vg-uams-vestibular.html",
+      "bytes": 70660,
+      "sha256": "3ad599b8e670e8a7bf6e759f709f82c942706e7ec1db7e4099525ed881678c0c"
+    },
+    {
+      "path": "raw/vg-unsw-vagina.html",
+      "bytes": 117695,
+      "sha256": "5351c802c82eab7295167526a080343b3fae9f5987d709a80f57790a26e31a22"
+    },
+    {
+      "path": "receipts.json",
+      "bytes": 11689,
+      "sha256": "462c416ccaf7e61ab89da6b3a65a94e2cae116748cf462bb76d0fd6e3e043a9b"
+    },
+    {
+      "path": "reference-audit.md",
+      "bytes": 6901,
+      "sha256": "46b496f3081a291cc6eb85762e863cf9c5709640d72c5e532e30e00d61821942"
+    },
+    {
+      "path": "sources.json",
+      "bytes": 4277,
+      "sha256": "35aeaa92af76bd02563a20f661c2f0373afd9727b246a05a8e3f0c0cce5809c5"
+    }
+  ],
+  "medicalApproval": false,
+  "allReviewerFieldsNull": true,
+  "immutable": true
+}

@@ -1,5 +1,5 @@
 {
-  "release": "0.36.0",
+  "release": "0.37.0",
   "state": "private-research-prototype",
   "medical_approval": false,
   "reviewer_appointments": [],
@@ -384,6 +384,14 @@
       "reviewer": null,
       "state": "open",
       "evidence_needed": "Review two historical HRA standalone objects, resolved prostatic identity versus unidentified source-name-only object, library-level licence/citation and unavailable dedicated model metadata. Original frame and2384 boundary edges/two components per object retained without patency or complete tract inference. Review three separate urothelial/columnar/nonkeratinized-squamous examples, sex/specimen variation, stratified-cell basal relationships and separate supporting vessels/muscle/glands. No universal lining map, source registration, working sphincter, measured voiding or clinical interpretation. Actual WebGL/device, accessibility, learner and independent scientific acceptance remain open."
+    },
+    {
+      "id": "G48",
+      "name": "Vaginal assembly selection, excluded child and mucosal/epithelial concepts",
+      "owner_role": "Reproductive anatomist, histologist and medical illustrator",
+      "reviewer": null,
+      "state": "open",
+      "evidence_needed": "Review the selected HRA united-femalev1.10 vaginal object, exact sourceframe/arrays, two open components and excluded unidentified cervicovaginal child. Shared138 boundaryedges/positions and sourcehierarchy do not establish identity or patency. Review folded mucosa, selected basal/intermediate/nucleated superficial cells, extracellular basal lamina, gland-free vaginal mucosa, vascular support, smoothmuscle and adventitia without fixed layercounts/sourcehistology/function. Actual WebGL/device, accessibility, learner and independent scientific acceptance remain open."
     }
   ],
   "asset_gaps": [
@@ -696,6 +704,13 @@
       "severity": "major",
       "description": "Urethra packet has one identified prostatic source surface and one unidentified source-name-only object; no complete labelled tract or female geometry. Dedicated model metadata/DOI/date/reviewer unavailable. Both objects remain open/disconnected. No source lining cells, glands, sphincters, patent joins, measured voiding/transport or clinical interpretation.",
       "owner_role": "Urinary/reproductive anatomist and medical3D artist",
+      "state": "open"
+    },
+    {
+      "id": "A46",
+      "severity": "major",
+      "description": "Vagina is one selected source surface with138 boundaryedges/two components; its unidentified cervicovaginal child is excluded. No dedicated vagina-model metadata, source tissue/cells, measured thickness, patent joins, hormonal response or clinical interpretation.",
+      "owner_role": "Reproductive anatomist and medical3D artist",
       "state": "open"
     }
   ],
@@ -1460,6 +1475,31 @@
       "normals_compared": 3609,
       "triangles_compared": 4964,
       "source_index_boundary_edges": 2384,
+      "runtime_welded": false,
+      "medical_approval": false,
+      "browser_tested": false,
+      "browser_text_schematic_smoke_tested": true,
+      "webgl_tested": false,
+      "full_system_requirement_complete": false
+    },
+    {
+      "release": "0.37.0",
+      "phase": 5,
+      "module": "vagina",
+      "status": "partial_requirement_implemented_integrity_checked",
+      "record": "data/vagina-evidence.json",
+      "source_comparison": "data/vagina-source-check.json",
+      "checks": "data/vagina-check.json",
+      "entries": 1,
+      "identified_source_entries": 1,
+      "unidentified_source_entries": 0,
+      "excluded_neighbor_objects": 1,
+      "schematic_targets": 12,
+      "prior_3d_assets_preserved": 49,
+      "vertices_compared": 4461,
+      "normals_compared": 4461,
+      "triangles_compared": 8780,
+      "source_index_boundary_edges": 138,
       "runtime_welded": false,
       "medical_approval": false,
       "browser_tested": false,

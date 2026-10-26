@@ -2298,5 +2298,78 @@
     "section": "Atlas of Microscopic Anatomy · plate 12.243 · human female H&E",
     "use": "Site-dependent epithelial variation and loose connective-tissue lamina propria. No image, magnification calibration, fixed regional extent or source registration adopted.",
     "accessed": "2026-10-25"
+  },
+  {
+    "id": "hra-vagina",
+    "title": "HRA united-female v1.10 · selected vagina source surface",
+    "url": "https://doi.org/10.48539/HBM637.DWBM.744",
+    "section": "Whole-body reference assembly v1.10 · 15 June2026 · selected node437",
+    "use": "Browne & Schlehlein, whole-body assembly source and licence. One identified vagina object retains all original source positions, normals and triangles; unresolved child438 is audited/excluded. Open source patches and exact boundary coincidence do not prove luminal patency, source histology or a registered join. No standalone vagina version/date/DOI/reviewer invented; upstream assembly review is separate from this app.",
+    "license": "CC BY 4.0",
+    "accessed": "2026-10-26"
+  },
+  {
+    "id": "vg-basel-vagina",
+    "title": "University of Basel · human vaginal lining and wall",
+    "url": "https://tales.nmc.unibas.ch/en/histology-12/fortpflanzungsorgane-weiblich-anatomische-mikroskopie-46/vagina-274",
+    "section": "10.1 Vagina · human H&E section; donor age and hormonal context unspecified",
+    "use": "Selected basal, intermediate and nucleated superficial epithelial relationships; variable appearance, vascular support and wall tissues. No fixed strata count, thickness, cycle stage, pH or function adopted.",
+    "accessed": "2026-10-26"
+  },
+  {
+    "id": "vg-duke-vagina",
+    "title": "Duke University · human vaginal mucosa and supporting wall",
+    "url": "https://histology.oit.duke.edu/NormalBody/FemaleRepro/FemaleRepro.html",
+    "section": "Human slides250-1 H&E and250-2 trichrome; human cervix249 provides separate gland context",
+    "use": "Connective lamina propria, small veins, indistinct smooth-muscle bundles and adventitia. Vaginal mucosa lacks intrinsic glands; nearby cervical glands are separate. No image, age, measured function or gland connection adopted.",
+    "accessed": "2026-10-26"
+  },
+  {
+    "id": "vg-minnesota-folds",
+    "title": "Minnesota faculty · vaginal folds and mucosa",
+    "url": "https://www.histologyguide.org/slideview/MH-173-vagina/18-slide-1.html",
+    "section": "Brelje & Sorenson · MH173 · human vagina, H&E",
+    "use": "Mucosal rugae and nonkeratinized stratified squamous lining. Adventitia is explicitly absent from this specimen; outer-wall context uses other sources. No slide pixels or calibration copied.",
+    "accessed": "2026-10-26"
+  },
+  {
+    "id": "vg-leeds-polarity",
+    "title": "University of Leeds · epithelial polarity and avascularity",
+    "url": "https://histology.leeds.ac.uk/home/tissue_types/epithelia/epithelia_function/",
+    "section": "General epithelial characteristics",
+    "use": "Luminal/apical versus basal orientation and blood supply outside the epithelial sheet. No registered vessels, diffusion rate or permeability model adopted.",
+    "accessed": "2026-10-26"
+  },
+  {
+    "id": "vg-leeds-basal-lamina",
+    "title": "University of Leeds · extracellular basal lamina",
+    "url": "https://histology.leeds.ac.uk/home/tissue_types/connective/con_basal_lam/",
+    "section": "Basal support beneath epithelial sheets",
+    "use": "Extracellular support between epithelial cells and underlying connective tissue; distinct from basal cells. No measured thickness, molecular filtering model or microscopy copied.",
+    "accessed": "2026-10-26"
+  },
+  {
+    "id": "vg-unsw-vagina",
+    "title": "UNSW · selected vaginal epithelial and wall relationships",
+    "url": "https://embryology.med.unsw.edu.au/embryology/index.php/BGDA_Practical_-_Female_Reproductive_Tract_Histology",
+    "section": "Vagina only · general teaching descriptions; virtual-slide donor context unspecified",
+    "use": "Deep basal, intermediate and flattened superficial regions, supporting lamina propria, smooth muscle and adventitia. No fixed layer count, animal-cycle transfer, hormonal state or physiological rate adopted.",
+    "accessed": "2026-10-26"
+  },
+  {
+    "id": "vg-leeds-vagina",
+    "title": "University of Leeds · vaginal supporting tissues",
+    "url": "https://histology.leeds.ac.uk/home/female/vagina/",
+    "section": "Vagina · general wall descriptions",
+    "use": "Squamous lining, gland-free lamina propria, smooth muscle and outer connective tissue. No image or measured function copied; ambiguous lubrication wording and contraction assertions are not adopted.",
+    "accessed": "2026-10-26"
+  },
+  {
+    "id": "vg-uams-vestibular",
+    "title": "UAMS · greater vestibular glands are a separate context",
+    "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/viscera-tables/visceral-structures-of-the-pelvis-and-perineum/",
+    "section": "Human Structure Module · greater vestibular gland and vestibule rows only",
+    "use": "Greater vestibular glands lie in superficial perineal tissue and open into the vestibule. They are not intrinsic vaginal mucosal glands; no table, gland image, connected duct or secretion rate adopted.",
+    "accessed": "2026-10-26"
   }
 ]

@@ -1,0 +1,17 @@
+{
+  "date": "2026-10-26",
+  "status": "passed",
+  "packetAndInstalledOutputsEqual": true,
+  "manifestSHA256": "cb549a5e4e2ad8270e8a025885b4528a8f88c8dd2df16df5bfb58c97c61041ae",
+  "outputs": {
+    "selected.json": "3dd1b333d7b694cde9870aafade8b8abb58a9718b5a05c54a9a2e621dc0119a7",
+    "excluded.json": "66597ac541f7c1f984677bdf1cf0fa3ac813bbbec88669f3878d5530934f4c43",
+    "source-primitives.json": "bd0477bce81a502613b483e8e18e0b7828bce837df553c3d08d408f47f7ba1f8",
+    "source-hierarchy.json": "124c655a19461e172191d74ac253a3b9ac38860bf6eb1f8e2c7cf94a47cee838",
+    "audit.json": "2aeff78cc97102515432ad03e4961af04fde7fc4866c3ba13538e14dbc7fa6ca",
+    "availability.json": "14e23450e0a6d44a04cb0b1b03715b9ea9f1574e91b6d492d796c47d31f4970b"
+  },
+  "fullRawAndCompressedSourceReverified": true,
+  "allInstalledManifestMembersMatch": true,
+  "noAppMedicalApproval": true
+}

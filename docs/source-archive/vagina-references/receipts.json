@@ -1,0 +1,195 @@
+{
+  "date": "2026-10-26",
+  "release": "0.37.0",
+  "medicalApproval": false,
+  "sources": [
+    {
+      "id": "vg-basel-vagina",
+      "url": "https://tales.nmc.unibas.ch/en/histology-12/fortpflanzungsorgane-weiblich-anatomische-mikroskopie-46/vagina-274",
+      "accessed": "2026-10-26",
+      "webSourceRef": "turn259view0",
+      "checkedFacts": [
+        "Human H&E vaginal section; donor age/hormonal status not supplied.",
+        "Nonkeratinized stratified squamous lining, deeper basal/parabasal, intermediate and nucleated superficial regions.",
+        "Vascular lamina propria, variably oriented smooth-muscle bundles and adventitia are described."
+      ],
+      "factVerification": "Successful primary academic web retrieval in webSourceRef; raw HTTP and byte hashes are distinct receipts.",
+      "reproductionPolicy": "Original concise teaching statements only. No source image, diagram, slide pixel or passage reproduced.",
+      "status": 200,
+      "finalURL": "https://tales.nmc.unibas.ch/en/histology-12/fortpflanzungsorgane-weiblich-anatomische-mikroskopie-46/vagina-274",
+      "bytes": 483361,
+      "sha256": "7caf6310e03173b26d4e2a1d594eeb5613f3b3bbc3d40951fd391d7c07fd318a",
+      "rawFile": "raw/vg-basel-vagina.html",
+      "expectedTermsDetected": {
+        "superficial": true,
+        "Human": true
+      },
+      "rawContentQualification": "Expected selected terms detected; HTTP status/hash alone do not establish fact verification.",
+      "rawTermCheckMethod": "HTML tags removed and whitespace collapsed; no term presence is treated as scientific approval."
+    },
+    {
+      "id": "vg-duke-vagina",
+      "url": "https://histology.oit.duke.edu/NormalBody/FemaleRepro/FemaleRepro.html",
+      "accessed": "2026-10-26",
+      "webSourceRef": "turn264view3",
+      "checkedFacts": [
+        "Slides250-1/250-2 explicitly human vagina H&E/trichrome; nearby cervix249 is a separate human slide.",
+        "Vascular connective lamina propria, indistinct smooth muscle and adventitia; no intrinsic glands in vaginal mucosa.",
+        "Separate cervical glands produce mucus; no cervical-to-vaginal source connection is adopted."
+      ],
+      "factVerification": "Successful primary academic web retrieval in webSourceRef; raw HTTP and byte hashes are distinct receipts.",
+      "reproductionPolicy": "Original concise teaching statements only. No source image, diagram, slide pixel or passage reproduced.",
+      "status": 200,
+      "finalURL": "https://histology.oit.duke.edu/NormalBody/FemaleRepro/FemaleRepro.html",
+      "bytes": 101528,
+      "sha256": "e85a3fdc3a3983fd686fc34dd04360042b4b07b63e1fdcfefe77dc0cf0674564",
+      "rawFile": "raw/vg-duke-vagina.html",
+      "expectedTermsDetected": {
+        "Human vagina": true,
+        "contains no glands": true
+      },
+      "rawContentQualification": "Expected selected terms detected; HTTP status/hash alone do not establish fact verification.",
+      "rawTermCheckMethod": "HTML tags removed and whitespace collapsed; no term presence is treated as scientific approval."
+    },
+    {
+      "id": "vg-minnesota-folds",
+      "url": "https://www.histologyguide.org/slideview/MH-173-vagina/18-slide-1.html",
+      "accessed": "2026-10-26",
+      "webSourceRef": "turn259view2",
+      "checkedFacts": [
+        "MH173 explicitly human H&E from University Minnesota collection; original faculty teaching description.",
+        "Rugae, nonkeratinized squamous mucosa and absence of intrinsic glands.",
+        "Adventitia is explicitly absent from this specimen and cannot be claimed observed here."
+      ],
+      "factVerification": "Successful primary academic web retrieval in webSourceRef; raw HTTP and byte hashes are distinct receipts.",
+      "reproductionPolicy": "Original concise teaching statements only. No source image, diagram, slide pixel or passage reproduced.",
+      "status": 200,
+      "finalURL": "https://www.histologyguide.org/slideview/MH-173-vagina/18-slide-1.html",
+      "bytes": 18929,
+      "sha256": "894dbf98d36c6b736ee2791974d4afc20036297fda0088093c321a5658b6f1d2",
+      "rawFile": "raw/vg-minnesota-folds.html",
+      "expectedTermsDetected": {
+        "rugae": true,
+        "(human)": true
+      },
+      "rawContentQualification": "Expected selected terms detected; HTTP status/hash alone do not establish fact verification.",
+      "rawTermCheckMethod": "HTML tags removed and whitespace collapsed; no term presence is treated as scientific approval."
+    },
+    {
+      "id": "vg-leeds-polarity",
+      "url": "https://histology.leeds.ac.uk/home/tissue_types/epithelia/epithelia_function/",
+      "accessed": "2026-10-26",
+      "webSourceRef": "turn265view0",
+      "checkedFacts": [
+        "General epithelial sheet has free/apical polarity and rests on basal support.",
+        "Epithelium is avascular; vessels belong to underlying tissue."
+      ],
+      "factVerification": "Successful primary academic web retrieval in webSourceRef; raw HTTP and byte hashes are distinct receipts.",
+      "reproductionPolicy": "Original concise teaching statements only. No source image, diagram, slide pixel or passage reproduced.",
+      "status": 200,
+      "finalURL": "https://histology.leeds.ac.uk/home/tissue_types/epithelia/epithelia_function/",
+      "bytes": 101007,
+      "sha256": "3a82283a46e0dd84ffb6323f1b13bcbcce0ec56d24f9f46ea0825d545bd24552",
+      "rawFile": "raw/vg-leeds-polarity.html",
+      "expectedTermsDetected": {
+        "avascular": true,
+        "apical": true
+      },
+      "rawContentQualification": "Expected selected terms detected; HTTP status/hash alone do not establish fact verification.",
+      "rawTermCheckMethod": "HTML tags removed and whitespace collapsed; no term presence is treated as scientific approval."
+    },
+    {
+      "id": "vg-leeds-basal-lamina",
+      "url": "https://histology.leeds.ac.uk/home/tissue_types/connective/con_basal_lam/",
+      "accessed": "2026-10-26",
+      "webSourceRef": "turn265view2",
+      "checkedFacts": [
+        "Basal lamina is extracellular support beneath epithelial sheets and between epithelium and connective tissue.",
+        "This is distinct from basal epithelial cells; no measured thickness or filtering parameters adopted."
+      ],
+      "factVerification": "Successful primary academic web retrieval in webSourceRef; raw HTTP and byte hashes are distinct receipts.",
+      "reproductionPolicy": "Original concise teaching statements only. No source image, diagram, slide pixel or passage reproduced.",
+      "status": 200,
+      "finalURL": "https://histology.leeds.ac.uk/home/tissue_types/connective/con_basal_lam/",
+      "bytes": 101049,
+      "sha256": "2e123914bf7986c3c0c087f15b7c7e188ce507d9ef4109fe334d296dd97d8f2b",
+      "rawFile": "raw/vg-leeds-basal-lamina.html",
+      "expectedTermsDetected": {
+        "extracellular matrix": true,
+        "underlying connective tissue": true
+      },
+      "rawContentQualification": "Expected selected terms detected; HTTP status/hash alone do not establish fact verification.",
+      "rawTermCheckMethod": "HTML tags removed and whitespace collapsed; no term presence is treated as scientific approval."
+    },
+    {
+      "id": "vg-unsw-vagina",
+      "url": "https://embryology.med.unsw.edu.au/embryology/index.php/BGDA_Practical_-_Female_Reproductive_Tract_Histology",
+      "accessed": "2026-10-26",
+      "webSourceRef": "turn257search6",
+      "checkedFacts": [
+        "General teaching page describes basal, intermediate and flattened superficial epithelial regions.",
+        "Lamina propria, smooth muscle and adventitia are separate wall tissues; source slide donor context not supplied."
+      ],
+      "factVerification": "Successful primary academic web retrieval in webSourceRef; raw HTTP and byte hashes are distinct receipts.",
+      "reproductionPolicy": "Original concise teaching statements only. No source image, diagram, slide pixel or passage reproduced.",
+      "status": 200,
+      "finalURL": "https://embryology.med.unsw.edu.au/embryology/index.php/BGDA_Practical_-_Female_Reproductive_Tract_Histology",
+      "bytes": 117695,
+      "sha256": "5351c802c82eab7295167526a080343b3fae9f5987d709a80f57790a26e31a22",
+      "rawFile": "raw/vg-unsw-vagina.html",
+      "expectedTermsDetected": {
+        "stratum basalis": true,
+        "Vagina": true
+      },
+      "rawContentQualification": "Expected selected terms detected; HTTP status/hash alone do not establish fact verification.",
+      "webRetrievalQualification": "Direct web open returned403; successful primary-domain web search retrieved the selected vagina section. No raw403/challenge is treated as a successful full-page retrieval.",
+      "rawTermCheckMethod": "HTML tags removed and whitespace collapsed; no term presence is treated as scientific approval."
+    },
+    {
+      "id": "vg-leeds-vagina",
+      "url": "https://histology.leeds.ac.uk/home/female/vagina/",
+      "accessed": "2026-10-26",
+      "webSourceRef": "turn259search0",
+      "checkedFacts": [
+        "Squamous lining, gland-free lamina propria, underlying smooth muscle and adventitia.",
+        "Only tissue relationships adopted; ambiguous lubrication sentence and functional contraction statements excluded."
+      ],
+      "factVerification": "Successful primary academic web retrieval in webSourceRef; raw HTTP and byte hashes are distinct receipts.",
+      "reproductionPolicy": "Original concise teaching statements only. No source image, diagram, slide pixel or passage reproduced.",
+      "status": 200,
+      "finalURL": "https://histology.leeds.ac.uk/home/female/vagina/",
+      "bytes": 97630,
+      "sha256": "0ba0d6e7906e3b47d89247e46fcf117957cc00079b10a712badef30a9fec8f78",
+      "rawFile": "raw/vg-leeds-vagina.html",
+      "expectedTermsDetected": {
+        "lamina propria": true,
+        "glands": true
+      },
+      "rawContentQualification": "Expected selected terms detected; HTTP status/hash alone do not establish fact verification.",
+      "rawTermCheckMethod": "HTML tags removed and whitespace collapsed; no term presence is treated as scientific approval."
+    },
+    {
+      "id": "vg-uams-vestibular",
+      "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/viscera-tables/visceral-structures-of-the-pelvis-and-perineum/",
+      "accessed": "2026-10-26",
+      "webSourceRef": "turn270view1",
+      "checkedFacts": [
+        "Greater vestibular gland is in superficial perineal space, with a duct opening into vestibule.",
+        "Separate anatomical context only; no gland unit is inserted into vaginal mucosa."
+      ],
+      "factVerification": "Successful primary academic web retrieval in webSourceRef; raw HTTP and byte hashes are distinct receipts.",
+      "reproductionPolicy": "Original concise teaching statements only. No source image, diagram, slide pixel or passage reproduced.",
+      "status": 200,
+      "finalURL": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/viscera-tables/visceral-structures-of-the-pelvis-and-perineum/",
+      "bytes": 70660,
+      "sha256": "3ad599b8e670e8a7bf6e759f709f82c942706e7ec1db7e4099525ed881678c0c",
+      "rawFile": "raw/vg-uams-vestibular.html",
+      "expectedTermsDetected": {
+        "greater vestibular gland": true,
+        "superficial perineal space": true
+      },
+      "rawContentQualification": "Expected selected terms detected; HTTP status/hash alone do not establish fact verification.",
+      "rawTermCheckMethod": "HTML tags removed and whitespace collapsed; no term presence is treated as scientific approval."
+    }
+  ]
+}
