@@ -1,5 +1,5 @@
 {
-  "release": "0.38.0",
+  "release": "0.39.0",
   "asOf": "2026-10-26",
   "acceptedPhases": [],
   "medicalApproval": false,
@@ -30,7 +30,8 @@
         "Whole-body reference switches preserve the selected entry and layer.",
         "Unavailable geometry cannot select substitute meshes.",
         "Same-side BMFToolkit alternatives remain separately identified and symmetrized.",
-        "Two current-assembly sternum candidates inspectable in a separate qualified audit, with ontology conflict/overlap explicit; original whole-body coverage stays11/50."
+        "Two current-assembly sternum candidates inspectable in a separate qualified audit, with ontology conflict/overlap explicit; original whole-body coverage stays11/50.",
+        "Searchable50-entry current-source inventory distinguishes11mapped overview entries,7qualified gap candidates and32gaps without a named candidate. No geometry or coverage change; lumbar6 and hip/knee part-scope qualifications remain explicit."
       ]
     },
     {
@@ -231,26 +232,25 @@
   ],
   "lastImplementationMilestone": {
     "phase": 1,
-    "title": "Qualified female sternum/manubrium source audit",
-    "status": "qualified_source_audit_implemented_integrity_checked",
-    "release": "0.38.0",
-    "evidence": "data/sternum-evidence.json",
+    "title": "Bounded50-entry female skeletal source inventory",
+    "status": "bounded_source_inventory_implemented_integrity_checked",
+    "release": "0.39.0",
+    "evidence": "data/female-coverage-evidence.json",
     "additionalEvidence": [
-      "data/sternum-source-check.json",
-      "data/sternum-check.json",
-      "data/sternum-browser-check.json",
-      "data/learning-review-check.json"
+      "data/female-coverage-source-check.json",
+      "data/female-coverage-check.json",
+      "data/female-coverage-browser-check.json"
     ],
-    "sourceGeometryImported": 2,
+    "sourceGeometryImported": 0,
     "wholeBodyCoverageChanged": false,
     "browserTested": false,
-    "browserTextFallbackSmokeTested": true,
+    "browserTextInventorySmokeTested": true,
     "webglTested": false,
     "expertApproved": false
   },
   "nextRunnable": {
-    "phase": 1,
-    "requirement": "Audit the retained current HRA united-femalev1.10 skeletal hierarchy against all50 overview entries and the older pinned female source. Produce a bounded availability/identity inventory, emphasizing absent named candidates, source-only tissue/part objects and unresolved lumbar6 metadata. Determine what can be assessed offline and what requires source clarification or expert review before importing more geometry. Do not silently map ambiguous objects, fill whole-bone gaps with fragments, duplicate aggregates/parts, merge reference frames or claim a complete female skeleton. Preserve all51 runtimeassets and the256MiB hosting reserve.",
+    "phase": 0,
+    "requirement": "Audit runtime hosting budget and lossless delivery options before importing more anatomy. The0.39package remains close to the256MiBexpanded cap. Identify runtime source/evidence duplicates or source-only payloads that can be retained outside deployment without losing current teaching features, provenance, source reproducibility or legal attribution. Prepare a concrete safe retention/delivery change; preserve all51GLBs byte-identically, all active links/source identities and current audience. No paid infrastructure, model degradation, external uploads or scientific sign-off. Earlier anatomy/source coverage and operational/device gates remain open.",
     "earlierOpenGates": [
       "Complete female whole-body coverage and lumbar numbering",
       "Complete bone/joint inventory, source-role interpretation and regional acceptance",

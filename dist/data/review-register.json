@@ -1,5 +1,5 @@
 {
-  "release": "0.38.0",
+  "release": "0.39.0",
   "state": "research-prototype",
   "medical_approval": false,
   "reviewer_appointments": [],
@@ -400,6 +400,14 @@
       "reviewer": null,
       "state": "open",
       "evidence_needed": "Review source-labelled sternum1004 completeness, source1005 UBERON:2001553 teleost-context conflict versus contextual sternal term0002205, and132 computationally intersecting trianglepairs. Closed meshes do not establish whole-bone scope or anatomical correctness. Original identifiers/arrays remain preserved, objects standalone; whole-body female coverage remains11/50. Actual3D/device, accessibility and learner acceptance remain open."
+    },
+    {
+      "id": "G50",
+      "name": "Female source inventory, source-role exclusions and lumbar numbering",
+      "owner_role": "Anatomist, ontology curator and medical 3D artist",
+      "reviewer": null,
+      "state": "open",
+      "evidence_needed": "Review all50 current-assembly metadata links against pinned overview availability. Qualified sternum and6knee-regional long-bone objects are not accepted whole-bone replacements. Related iliac tissues do not establish complete hipbones. Lumbar6 missing identity and generic sixth-disc identifier leave numbering unresolved. No old/new source-array equality or new overview registration is established; actual3D/device, accessibility and learner acceptance remain open."
     }
   ],
   "asset_gaps": [
@@ -727,6 +735,13 @@
       "description": "Female sternum remains a whole-body gap. Current-assembly1004 needs part/whole review;1005 has a preserved source ontology conflict, hidden by default. Intersecting source surfaces do not establish a joined complete sternum or valid separate whole bones.",
       "owner_role": "Anatomist and ontology curator",
       "state": "open"
+    },
+    {
+      "id": "A48",
+      "severity": "major",
+      "description": "Current assembly metadata inventory leaves32of39female overview gaps without a named target candidate;7have qualified related objects. Complete female skeleton source coverage, lumbar numbering and specimen/part scopes remain unresolved.",
+      "owner_role": "Anatomist and source curator",
+      "state": "open"
     }
   ],
   "next_actions": [
@@ -737,9 +752,9 @@
     "Use supported browser QA when available, then test the actual Mac and iPad."
   ],
   "verification": {
-    "automated": "Version0.38.0: complete original GLB decoding, exact source positions/normals/ordered triangles, source identity fields/transforms/topology, independent separating-axis overlap checks and actual Three.js CPU checks. Full release regression and scoped DOM/static-fallback evidence remain separate from actual3D/device/scientific acceptance.",
+    "automated": "Version0.39.0: independent full-source JSON field/hierarchy checks, preserved source packet hashes,51priorGLBhashes,50overview link/selection guards and11475canonical route/filter cases. Full release regression required before packaging; actual3D/device/scientific acceptance remains separate.",
     "visual": "CPU render inspection of the two SVG schematics; original research figures visually inspected. This is not a browser render test. CPU mesh projections of the lower body, right femur and foot inspected; marker positions checked against source vertices. In 0.4.0, CPU projections of the male skeleton, 24 vertebrae, left hand and right foot were inspected. No browser or expert approval is inferred. In 0.4.1, CPU projections of full supplied knee geometry, knee close-up and bones-hidden tissues/patches were inspected. Sparse source detail and missing ligament bodies remain explicit; no medical/rendered-browser acceptance is inferred. In 0.5.0, four CPU projections of the selected right thigh, deep anterior, medial/proximal and posterior source groups were inspected. These do not replace browser rendering or scientific review. In 0.6.0, CPU projections of arterial/venous source objects, muscle context and the full great-saphenous source extent were inspected as internal geometry evidence; browser and expert acceptance remain open. In 0.7.0, CPU projections of nerves, same-source skeletal/vessel context, selected knee ligament bodies and cartilage/meniscal objects were inspected as source-geometry projections. Browser and expert review remain open. In 0.8.0, all three original bone schematic SVG rasters and both complete human research figures were inspected offline. This does not provide final browser-layout, device or independent scientific acceptance. In 0.9.0, four offline source projections were inspected: muscle overview, posterior cuff, deep anterior arm and deep posterior arm. These are not browser/WebGL or expert acceptance. In 0.10.0, offline muscle/deep and arterial/venous/full-extent source projections were inspected. These do not provide final browser/WebGL, Mac/iPad or independent scientific acceptance. In 0.11.0, four offline source projections were inspected for plexus/clavicle visibility, five major routes, deep-arm context and all selected neural objects from behind. This is source-geometry inspection, not browser/WebGL or expert acceptance. In 0.12.0, six offline source projections were inspected: glenohumeral overview/socket, acromioclavicular overview/disc and sternoclavicular overview/disc. Sparse web-export contact detail remains a source limit. These do not provide browser/WebGL, Mac/iPad or independent scientific acceptance. In 0.13.0, six offline urinary source projections (female/male surfaces, left kidney layers and collecting surfaces), both original schematic rasters and both complete human research figures were inspected. Diagram arrow size/placement and adjacent filtration-interface layers were corrected from the rasters. This is offline geometry/vector/image inspection, not browser/Mol*/WebGL or expert acceptance. In 0.14.0, eight offline heart source projections and the original adult circulation SVG raster were inspected. These preserve source placement; papillary grouping/placement remains unapproved. No browser or expert acceptance. In 0.15.0, six offline respiratory source projections and the alveolar SVG raster were inspected. Chrome local-preview text/SVG/fallback inspection found and corrected inherited SVG text strokes and arrow/film hit-target overlaps. Actual WebGL could not start in this cloud browser; no 3D/device acceptance is inferred. In 0.16.0, eight offline liver source projections were inspected. Region presets were narrowed to patches alone after observing competing lobe/region surfaces. The original 13-target SVG was visually inspected in the supported Chrome preview with source limits visible. In 0.17.0, four offline pancreas source projections and the supported-preview original relationship map were inspected. In 0.18.0, four offline intestinal source projections and the original mucosal concept SVG were inspected. A villus/core hit-area overlap was corrected and all twelve pointer targets verified. In 0.19.0, four offline source overview/flexure projections and the original colon concept map were visually inspected. In 0.20.0, two offline upper-GI source projections and the original gastric SVG were inspected; adjacent captions were separated and final placement verified after browser reload. In 0.22.0, four offline spleen surface projections and supported-preview SVG were inspected; source patches and separate tissue concepts remain unapproved. In 0.23.0, six qualified Ce3D model projections and the separate lymph-node SVG were visually inspected; no human specimen or expert approval inferred. In0.24.0, four thymus lobe projections and the separate tissue/selection SVG were visually inspected; no source age or scientific acceptance inferred.",
-    "browser": "Scoped sternum source audit DOM/static-fallback evidence: data/sternum-browser-check.json. Actual3D/device, accessibility, learner and independent scientific acceptance remain open.",
+    "browser": "Scoped female source inventory DOM/browser evidence: data/female-coverage-browser-check.json. Actual3D/device, accessibility, learner and independent scientific acceptance remain open.",
     "scientific": "No independent expert sign-off."
   },
   "implementation_milestones": [
@@ -1544,6 +1559,26 @@
       "medical_approval": false,
       "browser_tested": false,
       "browser_text_fallback_smoke_tested": true,
+      "webgl_tested": false,
+      "full_system_requirement_complete": false
+    },
+    {
+      "release": "0.39.0",
+      "phase": 1,
+      "module": "female-coverage",
+      "status": "bounded_source_inventory_implemented_integrity_checked",
+      "record": "data/female-coverage-evidence.json",
+      "source_comparison": "data/female-coverage-source-check.json",
+      "checks": "data/female-coverage-check.json",
+      "entries": 50,
+      "mapped_female_entries": 11,
+      "qualified_candidate_rows": 7,
+      "no_named_candidate_rows": 32,
+      "prior_3d_assets_preserved": 51,
+      "geometry_imported": 0,
+      "medical_approval": false,
+      "browser_tested": false,
+      "browser_text_inventory_smoke_tested": true,
       "webgl_tested": false,
       "full_system_requirement_complete": false
     }

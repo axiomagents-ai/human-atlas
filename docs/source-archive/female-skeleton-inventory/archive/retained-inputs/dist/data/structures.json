@@ -1,0 +1,1953 @@
+[
+  {
+    "id": "skin",
+    "name": "Skin surface",
+    "sourceName": "skin",
+    "sourceConcept": "FMA7163",
+    "region": "Whole body",
+    "layer": "skin",
+    "side": "midline / grouped",
+    "synonyms": [
+      "body surface",
+      "integument"
+    ],
+    "summary": "The external body surface is shown. Microscopic skin layers are not included.",
+    "reference": "hra",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.1.0",
+    "representation": "reconstructed",
+    "scale": "gross anatomy",
+    "scientificStatus": "Source-linked draft; Human Atlas review pending",
+    "learningObjective": "Locate and identify skin surface.",
+    "relationships": [
+      {
+        "type": "part_of",
+        "target": "body"
+      }
+    ],
+    "available": {
+      "male": true,
+      "female": true
+    },
+    "maleSourceMeshes": [
+      "FJ2810"
+    ]
+  },
+  {
+    "id": "frontal",
+    "name": "Frontal bone",
+    "sourceName": "frontal bone",
+    "sourceConcept": "FMA52734",
+    "region": "Head & neck",
+    "layer": "skeleton",
+    "side": "midline / grouped",
+    "synonyms": [],
+    "summary": "Forms the forehead and part of the roof of each eye socket.",
+    "reference": "skull",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.1.0",
+    "representation": "reconstructed",
+    "scale": "gross anatomy",
+    "scientificStatus": "Source-linked draft; Human Atlas review pending",
+    "learningObjective": "Locate and identify frontal bone.",
+    "relationships": [
+      {
+        "type": "part_of",
+        "target": "body"
+      }
+    ],
+    "available": {
+      "male": true,
+      "female": false
+    },
+    "maleSourceMeshes": [
+      "FJ3200"
+    ]
+  },
+  {
+    "id": "occipital",
+    "name": "Occipital bone",
+    "sourceName": "occipital bone",
+    "sourceConcept": "FMA52735",
+    "region": "Head & neck",
+    "layer": "skeleton",
+    "side": "midline / grouped",
+    "synonyms": [],
+    "summary": "Forms the back and part of the base of the skull.",
+    "reference": "skull",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.1.0",
+    "representation": "reconstructed",
+    "scale": "gross anatomy",
+    "scientificStatus": "Source-linked draft; Human Atlas review pending",
+    "learningObjective": "Locate and identify occipital bone.",
+    "relationships": [
+      {
+        "type": "part_of",
+        "target": "body"
+      }
+    ],
+    "available": {
+      "male": true,
+      "female": false
+    },
+    "maleSourceMeshes": [
+      "FJ3309"
+    ]
+  },
+  {
+    "id": "sphenoid",
+    "name": "Sphenoid bone",
+    "sourceName": "sphenoid bone",
+    "sourceConcept": "FMA52736",
+    "region": "Head & neck",
+    "layer": "skeleton",
+    "side": "midline / grouped",
+    "synonyms": [],
+    "summary": "A central bone of the skull base that also contributes to the eye sockets.",
+    "reference": "skull",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.1.0",
+    "representation": "reconstructed",
+    "scale": "gross anatomy",
+    "scientificStatus": "Source-linked draft; Human Atlas review pending",
+    "learningObjective": "Locate and identify sphenoid bone.",
+    "relationships": [
+      {
+        "type": "part_of",
+        "target": "body"
+      }
+    ],
+    "available": {
+      "male": true,
+      "female": false
+    },
+    "maleSourceMeshes": [
+      "FJ3394"
+    ]
+  },
+  {
+    "id": "ethmoid",
+    "name": "Ethmoid bone",
+    "sourceName": "ethmoid",
+    "sourceConcept": "FMA52740",
+    "region": "Head & neck",
+    "layer": "skeleton",
+    "side": "midline / grouped",
+    "synonyms": [],
+    "summary": "Contributes to the nasal cavity and the medial walls of the eye sockets.",
+    "reference": "skull",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.1.0",
+    "representation": "reconstructed",
+    "scale": "gross anatomy",
+    "scientificStatus": "Source-linked draft; Human Atlas review pending",
+    "learningObjective": "Locate and identify ethmoid bone.",
+    "relationships": [
+      {
+        "type": "part_of",
+        "target": "body"
+      }
+    ],
+    "available": {
+      "male": true,
+      "female": false
+    },
+    "maleSourceMeshes": [
+      "FJ3199"
+    ]
+  },
+  {
+    "id": "mandible",
+    "name": "Mandible",
+    "sourceName": "mandible",
+    "sourceConcept": "FMA52748",
+    "region": "Head & neck",
+    "layer": "skeleton",
+    "side": "midline / grouped",
+    "synonyms": [
+      "lower jaw"
+    ],
+    "summary": "The lower jaw; its joints with the temporal bones allow jaw movement.",
+    "reference": "skull",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.1.0",
+    "representation": "reconstructed",
+    "scale": "gross anatomy",
+    "scientificStatus": "Source-linked draft; Human Atlas review pending",
+    "learningObjective": "Locate and identify mandible.",
+    "relationships": [
+      {
+        "type": "part_of",
+        "target": "body"
+      }
+    ],
+    "available": {
+      "male": true,
+      "female": false
+    },
+    "maleSourceMeshes": [
+      "FJ3289"
+    ]
+  },
+  {
+    "id": "hyoid",
+    "name": "Hyoid bone",
+    "sourceName": "hyoid bone",
+    "sourceConcept": "FMA52749",
+    "region": "Head & neck",
+    "layer": "skeleton",
+    "side": "midline / grouped",
+    "synonyms": [],
+    "summary": "A bone in the neck that supports the tongue through muscle attachments.",
+    "reference": "skull",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.1.0",
+    "representation": "reconstructed",
+    "scale": "gross anatomy",
+    "scientificStatus": "Source-linked draft; Human Atlas review pending",
+    "learningObjective": "Locate and identify hyoid bone.",
+    "relationships": [
+      {
+        "type": "part_of",
+        "target": "body"
+      }
+    ],
+    "available": {
+      "male": true,
+      "female": false
+    },
+    "maleSourceMeshes": [
+      "FJ2772",
+      "FJ3201"
+    ]
+  },
+  {
+    "id": "left-parietal",
+    "name": "Left parietal bone",
+    "sourceName": "left parietal bone",
+    "sourceConcept": "FMA52789",
+    "region": "Head & neck",
+    "layer": "skeleton",
+    "side": "left",
+    "synonyms": [],
+    "summary": "Forms part of the upper side and roof of the skull.",
+    "reference": "skull",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.1.0",
+    "representation": "reconstructed",
+    "scale": "gross anatomy",
+    "scientificStatus": "Source-linked draft; Human Atlas review pending",
+    "learningObjective": "Locate and identify left parietal bone.",
+    "relationships": [
+      {
+        "type": "part_of",
+        "target": "body"
+      }
+    ],
+    "available": {
+      "male": true,
+      "female": false
+    },
+    "maleSourceMeshes": [
+      "FJ3274"
+    ]
+  },
+  {
+    "id": "right-parietal",
+    "name": "Right parietal bone",
+    "sourceName": "right parietal bone",
+    "sourceConcept": "FMA52788",
+    "region": "Head & neck",
+    "layer": "skeleton",
+    "side": "right",
+    "synonyms": [],
+    "summary": "Forms part of the upper side and roof of the skull.",
+    "reference": "skull",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.1.0",
+    "representation": "reconstructed",
+    "scale": "gross anatomy",
+    "scientificStatus": "Source-linked draft; Human Atlas review pending",
+    "learningObjective": "Locate and identify right parietal bone.",
+    "relationships": [
+      {
+        "type": "part_of",
+        "target": "body"
+      }
+    ],
+    "available": {
+      "male": true,
+      "female": false
+    },
+    "maleSourceMeshes": [
+      "FJ3380"
+    ]
+  },
+  {
+    "id": "left-temporal",
+    "name": "Left temporal bone",
+    "sourceName": "left temporal bone",
+    "sourceConcept": "FMA52739",
+    "region": "Head & neck",
+    "layer": "skeleton",
+    "side": "left",
+    "synonyms": [],
+    "summary": "Contributes to the side and base of the skull.",
+    "reference": "skull",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.1.0",
+    "representation": "reconstructed",
+    "scale": "gross anatomy",
+    "scientificStatus": "Source-linked draft; Human Atlas review pending",
+    "learningObjective": "Locate and identify left temporal bone.",
+    "relationships": [
+      {
+        "type": "part_of",
+        "target": "body"
+      }
+    ],
+    "available": {
+      "male": true,
+      "female": false
+    },
+    "maleSourceMeshes": [
+      "FJ3281"
+    ]
+  },
+  {
+    "id": "right-temporal",
+    "name": "Right temporal bone",
+    "sourceName": "right temporal bone",
+    "sourceConcept": "FMA52738",
+    "region": "Head & neck",
+    "layer": "skeleton",
+    "side": "right",
+    "synonyms": [],
+    "summary": "Contributes to the side and base of the skull.",
+    "reference": "skull",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.1.0",
+    "representation": "reconstructed",
+    "scale": "gross anatomy",
+    "scientificStatus": "Source-linked draft; Human Atlas review pending",
+    "learningObjective": "Locate and identify right temporal bone.",
+    "relationships": [
+      {
+        "type": "part_of",
+        "target": "body"
+      }
+    ],
+    "available": {
+      "male": true,
+      "female": false
+    },
+    "maleSourceMeshes": [
+      "FJ3386"
+    ]
+  },
+  {
+    "id": "left-maxilla",
+    "name": "Left maxilla",
+    "sourceName": "left maxilla",
+    "sourceConcept": "FMA53650",
+    "region": "Head & neck",
+    "layer": "skeleton",
+    "side": "left",
+    "synonyms": [
+      "upper jaw"
+    ],
+    "summary": "Forms the upper jaw and contributes to the hard palate.",
+    "reference": "skull",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.1.0",
+    "representation": "reconstructed",
+    "scale": "gross anatomy",
+    "scientificStatus": "Source-linked draft; Human Atlas review pending",
+    "learningObjective": "Locate and identify left maxilla.",
+    "relationships": [
+      {
+        "type": "part_of",
+        "target": "body"
+      }
+    ],
+    "available": {
+      "male": true,
+      "female": false
+    },
+    "maleSourceMeshes": [
+      "FJ3269"
+    ]
+  },
+  {
+    "id": "right-maxilla",
+    "name": "Right maxilla",
+    "sourceName": "right maxilla",
+    "sourceConcept": "FMA53649",
+    "region": "Head & neck",
+    "layer": "skeleton",
+    "side": "right",
+    "synonyms": [
+      "upper jaw"
+    ],
+    "summary": "Forms the upper jaw and contributes to the hard palate.",
+    "reference": "skull",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.1.0",
+    "representation": "reconstructed",
+    "scale": "gross anatomy",
+    "scientificStatus": "Source-linked draft; Human Atlas review pending",
+    "learningObjective": "Locate and identify right maxilla.",
+    "relationships": [
+      {
+        "type": "part_of",
+        "target": "body"
+      }
+    ],
+    "available": {
+      "male": true,
+      "female": false
+    },
+    "maleSourceMeshes": [
+      "FJ3375"
+    ]
+  },
+  {
+    "id": "left-zygomatic",
+    "name": "Left zygomatic bone",
+    "sourceName": "left zygomatic bone",
+    "sourceConcept": "FMA52893",
+    "region": "Head & neck",
+    "layer": "skeleton",
+    "side": "left",
+    "synonyms": [
+      "cheekbone"
+    ],
+    "summary": "Forms the prominence of the cheek and part of the eye socket.",
+    "reference": "skull",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.1.0",
+    "representation": "reconstructed",
+    "scale": "gross anatomy",
+    "scientificStatus": "Source-linked draft; Human Atlas review pending",
+    "learningObjective": "Locate and identify left zygomatic bone.",
+    "relationships": [
+      {
+        "type": "part_of",
+        "target": "body"
+      }
+    ],
+    "available": {
+      "male": true,
+      "female": false
+    },
+    "maleSourceMeshes": [
+      "FJ3287"
+    ]
+  },
+  {
+    "id": "right-zygomatic",
+    "name": "Right zygomatic bone",
+    "sourceName": "right zygomatic bone",
+    "sourceConcept": "FMA52892",
+    "region": "Head & neck",
+    "layer": "skeleton",
+    "side": "right",
+    "synonyms": [
+      "cheekbone"
+    ],
+    "summary": "Forms the prominence of the cheek and part of the eye socket.",
+    "reference": "skull",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.1.0",
+    "representation": "reconstructed",
+    "scale": "gross anatomy",
+    "scientificStatus": "Source-linked draft; Human Atlas review pending",
+    "learningObjective": "Locate and identify right zygomatic bone.",
+    "relationships": [
+      {
+        "type": "part_of",
+        "target": "body"
+      }
+    ],
+    "available": {
+      "male": true,
+      "female": false
+    },
+    "maleSourceMeshes": [
+      "FJ3392"
+    ]
+  },
+  {
+    "id": "left-nasal",
+    "name": "Left nasal bone",
+    "sourceName": "left nasal bone",
+    "sourceConcept": "FMA53648",
+    "region": "Head & neck",
+    "layer": "skeleton",
+    "side": "left",
+    "synonyms": [],
+    "summary": "A small bone contributing to the bridge of the nose.",
+    "reference": "skull",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.1.0",
+    "representation": "reconstructed",
+    "scale": "gross anatomy",
+    "scientificStatus": "Source-linked draft; Human Atlas review pending",
+    "learningObjective": "Locate and identify left nasal bone.",
+    "relationships": [
+      {
+        "type": "part_of",
+        "target": "body"
+      }
+    ],
+    "available": {
+      "male": true,
+      "female": false
+    },
+    "maleSourceMeshes": [
+      "FJ3272"
+    ]
+  },
+  {
+    "id": "right-nasal",
+    "name": "Right nasal bone",
+    "sourceName": "right nasal bone",
+    "sourceConcept": "FMA53647",
+    "region": "Head & neck",
+    "layer": "skeleton",
+    "side": "right",
+    "synonyms": [],
+    "summary": "A small bone contributing to the bridge of the nose.",
+    "reference": "skull",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.1.0",
+    "representation": "reconstructed",
+    "scale": "gross anatomy",
+    "scientificStatus": "Source-linked draft; Human Atlas review pending",
+    "learningObjective": "Locate and identify right nasal bone.",
+    "relationships": [
+      {
+        "type": "part_of",
+        "target": "body"
+      }
+    ],
+    "available": {
+      "male": true,
+      "female": false
+    },
+    "maleSourceMeshes": [
+      "FJ3378"
+    ]
+  },
+  {
+    "id": "atlas",
+    "name": "Atlas \u00b7 C1",
+    "sourceName": "atlas",
+    "sourceConcept": "FMA12519",
+    "region": "Spine",
+    "layer": "skeleton",
+    "side": "midline / grouped",
+    "synonyms": [
+      "C1",
+      "first cervical vertebra"
+    ],
+    "summary": "The first cervical vertebra supports the skull.",
+    "reference": "spine",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.1.0",
+    "representation": "reconstructed",
+    "scale": "gross anatomy",
+    "scientificStatus": "Source-linked draft; Human Atlas review pending",
+    "learningObjective": "Locate and identify atlas \u00b7 c1.",
+    "relationships": [
+      {
+        "type": "part_of",
+        "target": "body"
+      }
+    ],
+    "available": {
+      "male": true,
+      "female": true
+    },
+    "maleSourceMeshes": [
+      "FJ3176"
+    ],
+    "femaleSourceMeshes": [
+      "VH_F_cervical_vertebra_1"
+    ]
+  },
+  {
+    "id": "axis",
+    "name": "Axis \u00b7 C2",
+    "sourceName": "axis",
+    "sourceConcept": "FMA12520",
+    "region": "Spine",
+    "layer": "skeleton",
+    "side": "midline / grouped",
+    "synonyms": [
+      "C2",
+      "second cervical vertebra"
+    ],
+    "summary": "The second cervical vertebra has the dens, a pivot for head rotation.",
+    "reference": "spine",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.1.0",
+    "representation": "reconstructed",
+    "scale": "gross anatomy",
+    "scientificStatus": "Source-linked draft; Human Atlas review pending",
+    "learningObjective": "Locate and identify axis \u00b7 c2.",
+    "relationships": [
+      {
+        "type": "part_of",
+        "target": "body"
+      }
+    ],
+    "available": {
+      "male": true,
+      "female": true
+    },
+    "maleSourceMeshes": [
+      "FJ3177"
+    ],
+    "femaleSourceMeshes": [
+      "VH_F_cervical_vertebra_2"
+    ]
+  },
+  {
+    "id": "cervical",
+    "name": "Cervical vertebrae \u00b7 C3\u2013C7",
+    "sourceName": "set of cervical vertebrae",
+    "sourceConcept": "FMA72063",
+    "region": "Spine",
+    "layer": "skeleton",
+    "side": "midline / grouped",
+    "synonyms": [
+      "neck",
+      "cervical spine"
+    ],
+    "summary": "These five vertebrae form the rest of the cervical spine below C1 and C2.",
+    "reference": "spine",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.1.0",
+    "representation": "reconstructed",
+    "scale": "gross anatomy",
+    "scientificStatus": "Source-linked draft; Human Atlas review pending",
+    "learningObjective": "Locate and identify cervical vertebrae \u00b7 c3\u2013c7.",
+    "relationships": [
+      {
+        "type": "part_of",
+        "target": "body"
+      }
+    ],
+    "available": {
+      "male": true,
+      "female": true
+    },
+    "maleSourceMeshes": [
+      "FJ3161",
+      "FJ3164",
+      "FJ3167",
+      "FJ3170",
+      "FJ3172"
+    ],
+    "femaleSourceMeshes": [
+      "VH_F_cervical_vertebra_3",
+      "VH_F_cervical_vertebra_4",
+      "VH_F_cervical_vertebra_5",
+      "VH_F_cervical_vertebra_6",
+      "VH_F_cervical_vertebra_7"
+    ]
+  },
+  {
+    "id": "thoracic",
+    "name": "Thoracic vertebrae \u00b7 T1\u2013T12",
+    "sourceName": "set of thoracic vertebrae",
+    "sourceConcept": "FMA72064",
+    "region": "Spine",
+    "layer": "skeleton",
+    "side": "midline / grouped",
+    "synonyms": [
+      "thoracic spine",
+      "T1",
+      "T12"
+    ],
+    "summary": "The twelve thoracic vertebrae articulate with the ribs.",
+    "reference": "spine",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.1.0",
+    "representation": "reconstructed",
+    "scale": "gross anatomy",
+    "scientificStatus": "Source-linked draft; Human Atlas review pending",
+    "learningObjective": "Locate and identify thoracic vertebrae \u00b7 t1\u2013t12.",
+    "relationships": [
+      {
+        "type": "part_of",
+        "target": "body"
+      }
+    ],
+    "available": {
+      "male": true,
+      "female": true
+    },
+    "maleSourceMeshes": [
+      "FJ3154",
+      "FJ3155",
+      "FJ3156",
+      "FJ3158",
+      "FJ3160",
+      "FJ3163",
+      "FJ3166",
+      "FJ3169",
+      "FJ3171",
+      "FJ3173",
+      "FJ3174",
+      "FJ3175"
+    ],
+    "femaleSourceMeshes": [
+      "VH_F_thoracic_vertebra_1",
+      "VH_F_thoracic_vertebra_2",
+      "VH_F_thoracic_vertebra_3",
+      "VH_F_thoracic_vertebra_4",
+      "VH_F_thoracic_vertebra_5",
+      "VH_F_thoracic_vertebra_6",
+      "VH_F_thoracic_vertebra_7",
+      "VH_F_thoracic_vertebra_8",
+      "VH_F_thoracic_vertebra_9",
+      "VH_F_thoracic_vertebra_10",
+      "VH_F_thoracic_vertebra_11",
+      "VH_F_thoracic_vertebra_12"
+    ]
+  },
+  {
+    "id": "lumbar",
+    "name": "Lumbar vertebrae",
+    "sourceName": "set of lumbar vertebrae",
+    "sourceConcept": "FMA72065",
+    "region": "Spine",
+    "layer": "skeleton",
+    "side": "midline / grouped",
+    "synonyms": [
+      "lower back",
+      "L1",
+      "L5"
+    ],
+    "summary": "Usually five vertebrae form the lumbar region of the lower back.",
+    "reference": "spine",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.1.0",
+    "representation": "reconstructed",
+    "scale": "gross anatomy",
+    "scientificStatus": "Source-linked draft; Human Atlas review pending",
+    "learningObjective": "Locate and identify lumbar vertebrae.",
+    "relationships": [
+      {
+        "type": "part_of",
+        "target": "body"
+      }
+    ],
+    "available": {
+      "male": true,
+      "female": true
+    },
+    "maleSourceMeshes": [
+      "FJ3157",
+      "FJ3159",
+      "FJ3162",
+      "FJ3165",
+      "FJ3168"
+    ],
+    "femaleSourceMeshes": [
+      "VH_F_lumbar_vertebra_1",
+      "VH_F_lumbar_vertebra_2",
+      "VH_F_lumbar_vertebra_3",
+      "VH_F_lumbar_vertebra_4",
+      "VH_F_lumbar_vertebra_5",
+      "VH_F_lumbar_vertebra_6"
+    ],
+    "femaleNote": "This source contains six objects named lumbar vertebrae. Treat this as source-specific anatomy and numbering pending expert review; it is not the usual five-vertebra teaching reference."
+  },
+  {
+    "id": "sacrum",
+    "name": "Sacrum",
+    "sourceName": "sacrum",
+    "sourceConcept": "FMA16202",
+    "region": "Pelvis",
+    "layer": "skeleton",
+    "side": "midline / grouped",
+    "synonyms": [],
+    "summary": "The sacrum forms the posterior part of the bony pelvis.",
+    "reference": "spine",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.1.0",
+    "representation": "reconstructed",
+    "scale": "gross anatomy",
+    "scientificStatus": "Source-linked draft; Human Atlas review pending",
+    "learningObjective": "Locate and identify sacrum.",
+    "relationships": [
+      {
+        "type": "part_of",
+        "target": "body"
+      }
+    ],
+    "available": {
+      "male": true,
+      "female": true
+    },
+    "maleSourceMeshes": [
+      "FJ3393"
+    ],
+    "femaleSourceMeshes": [
+      "VH_F_sacrum"
+    ]
+  },
+  {
+    "id": "sternum",
+    "name": "Sternum",
+    "sourceName": "sternum",
+    "sourceConcept": "FMA7485",
+    "region": "Thorax",
+    "layer": "skeleton",
+    "side": "midline / grouped",
+    "synonyms": [
+      "breastbone"
+    ],
+    "summary": "The breastbone forms the front midline of the thoracic cage.",
+    "reference": "thorax",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.1.0",
+    "representation": "reconstructed",
+    "scale": "gross anatomy",
+    "scientificStatus": "Source-linked draft; Human Atlas review pending",
+    "learningObjective": "Locate and identify sternum.",
+    "relationships": [
+      {
+        "type": "part_of",
+        "target": "body"
+      }
+    ],
+    "available": {
+      "male": true,
+      "female": false
+    },
+    "maleSourceMeshes": [
+      "FJ3153",
+      "FJ3178",
+      "FJ3290"
+    ]
+  },
+  {
+    "id": "left-ribs",
+    "name": "Left ribs",
+    "sourceName": "left side of rib cage",
+    "sourceConcept": "FMA20225",
+    "region": "Thorax",
+    "layer": "skeleton",
+    "side": "left",
+    "synonyms": [
+      "rib cage"
+    ],
+    "summary": "Twelve ribs on each side contribute to the thoracic cage.",
+    "reference": "thorax",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.1.0",
+    "representation": "reconstructed",
+    "scale": "gross anatomy",
+    "scientificStatus": "Source-linked draft; Human Atlas review pending",
+    "learningObjective": "Locate and identify left ribs.",
+    "relationships": [
+      {
+        "type": "part_of",
+        "target": "body"
+      }
+    ],
+    "available": {
+      "male": true,
+      "female": false
+    },
+    "maleSourceMeshes": [
+      "FJ3225",
+      "FJ3226",
+      "FJ3227",
+      "FJ3228",
+      "FJ3229",
+      "FJ3230",
+      "FJ3231",
+      "FJ3232",
+      "FJ3233",
+      "FJ3234",
+      "FJ3235",
+      "FJ3236"
+    ]
+  },
+  {
+    "id": "left-clavicle",
+    "name": "Left clavicle",
+    "sourceName": "left clavicle",
+    "sourceConcept": "FMA13323",
+    "region": "Shoulder",
+    "layer": "skeleton",
+    "side": "left",
+    "synonyms": [
+      "collarbone"
+    ],
+    "summary": "The collarbone joins the sternum to the scapula.",
+    "reference": "shoulder",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.1.0",
+    "representation": "reconstructed",
+    "scale": "gross anatomy",
+    "scientificStatus": "Source-linked draft; Human Atlas review pending",
+    "learningObjective": "Locate and identify left clavicle.",
+    "relationships": [
+      {
+        "type": "part_of",
+        "target": "body"
+      }
+    ],
+    "available": {
+      "male": true,
+      "female": false
+    },
+    "maleSourceMeshes": [
+      "FJ3237"
+    ]
+  },
+  {
+    "id": "left-scapula",
+    "name": "Left scapula",
+    "sourceName": "left scapula",
+    "sourceConcept": "FMA13396",
+    "region": "Shoulder",
+    "layer": "skeleton",
+    "side": "left",
+    "synonyms": [
+      "shoulder blade"
+    ],
+    "summary": "The shoulder blade articulates with the humerus and clavicle.",
+    "reference": "shoulder",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.1.0",
+    "representation": "reconstructed",
+    "scale": "gross anatomy",
+    "scientificStatus": "Source-linked draft; Human Atlas review pending",
+    "learningObjective": "Locate and identify left scapula.",
+    "relationships": [
+      {
+        "type": "part_of",
+        "target": "body"
+      }
+    ],
+    "available": {
+      "male": true,
+      "female": false
+    },
+    "maleSourceMeshes": [
+      "FJ3279"
+    ]
+  },
+  {
+    "id": "left-humerus",
+    "name": "Left humerus",
+    "sourceName": "left humerus",
+    "sourceConcept": "FMA23131",
+    "region": "Upper limb",
+    "layer": "skeleton",
+    "side": "left",
+    "synonyms": [
+      "upper arm"
+    ],
+    "summary": "The bone of the upper arm, between the shoulder and elbow.",
+    "reference": "arm",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.1.0",
+    "representation": "reconstructed",
+    "scale": "gross anatomy",
+    "scientificStatus": "Source-linked draft; Human Atlas review pending",
+    "learningObjective": "Locate and identify left humerus.",
+    "relationships": [
+      {
+        "type": "part_of",
+        "target": "body"
+      }
+    ],
+    "available": {
+      "male": true,
+      "female": false
+    },
+    "maleSourceMeshes": [
+      "FJ3262"
+    ]
+  },
+  {
+    "id": "left-radius",
+    "name": "Left radius",
+    "sourceName": "left radius",
+    "sourceConcept": "FMA23465",
+    "region": "Upper limb",
+    "layer": "skeleton",
+    "side": "left",
+    "synonyms": [
+      "forearm"
+    ],
+    "summary": "The forearm bone on the thumb side in anatomical position.",
+    "reference": "arm",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.1.0",
+    "representation": "reconstructed",
+    "scale": "gross anatomy",
+    "scientificStatus": "Source-linked draft; Human Atlas review pending",
+    "learningObjective": "Locate and identify left radius.",
+    "relationships": [
+      {
+        "type": "part_of",
+        "target": "body"
+      }
+    ],
+    "available": {
+      "male": true,
+      "female": false
+    },
+    "maleSourceMeshes": [
+      "FJ3277"
+    ]
+  },
+  {
+    "id": "left-ulna",
+    "name": "Left ulna",
+    "sourceName": "left ulna",
+    "sourceConcept": "FMA23468",
+    "region": "Upper limb",
+    "layer": "skeleton",
+    "side": "left",
+    "synonyms": [
+      "forearm"
+    ],
+    "summary": "The forearm bone on the little-finger side in anatomical position.",
+    "reference": "arm",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.1.0",
+    "representation": "reconstructed",
+    "scale": "gross anatomy",
+    "scientificStatus": "Source-linked draft; Human Atlas review pending",
+    "learningObjective": "Locate and identify left ulna.",
+    "relationships": [
+      {
+        "type": "part_of",
+        "target": "body"
+      }
+    ],
+    "available": {
+      "male": true,
+      "female": false
+    },
+    "maleSourceMeshes": [
+      "FJ3286"
+    ]
+  },
+  {
+    "id": "left-hand",
+    "name": "Left hand bones",
+    "sourceName": "skeleton of left hand proper",
+    "sourceConcept": "FMA79182",
+    "region": "Upper limb",
+    "layer": "skeleton",
+    "side": "left",
+    "synonyms": [
+      "wrist",
+      "fingers",
+      "carpals",
+      "metacarpals",
+      "phalanges"
+    ],
+    "summary": "The hand contains carpals, metacarpals and phalanges. This entry groups them.",
+    "reference": "arm",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.1.0",
+    "representation": "reconstructed",
+    "scale": "gross anatomy",
+    "scientificStatus": "Source-linked draft; Human Atlas review pending",
+    "learningObjective": "Locate and identify left hand bones.",
+    "relationships": [
+      {
+        "type": "part_of",
+        "target": "body"
+      }
+    ],
+    "available": {
+      "male": true,
+      "female": false
+    },
+    "maleSourceMeshes": [
+      "FJ3183",
+      "FJ3184",
+      "FJ3186",
+      "FJ3187",
+      "FJ3188",
+      "FJ3240",
+      "FJ3243",
+      "FJ3246",
+      "FJ3249",
+      "FJ3252",
+      "FJ3257",
+      "FJ3261",
+      "FJ3268",
+      "FJ3276",
+      "FJ3278",
+      "FJ3283",
+      "FJ3284",
+      "FJ3285",
+      "FJ3291",
+      "FJ3296",
+      "FJ3297",
+      "FJ3299",
+      "FJ3313",
+      "FJ3314",
+      "FJ3316",
+      "FJ3317",
+      "FJ3318"
+    ]
+  },
+  {
+    "id": "left-hip",
+    "name": "Left hip bone",
+    "sourceName": "left hip bone",
+    "sourceConcept": "FMA16587",
+    "region": "Pelvis",
+    "layer": "skeleton",
+    "side": "left",
+    "synonyms": [
+      "pelvis",
+      "os coxae"
+    ],
+    "summary": "The ilium, ischium and pubis unite to form each adult hip bone.",
+    "reference": "pelvis",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.1.0",
+    "representation": "reconstructed",
+    "scale": "gross anatomy",
+    "scientificStatus": "Source-linked draft; Human Atlas review pending",
+    "learningObjective": "Locate and identify left hip bone.",
+    "relationships": [
+      {
+        "type": "part_of",
+        "target": "body"
+      }
+    ],
+    "available": {
+      "male": true,
+      "female": true
+    },
+    "maleSourceMeshes": [
+      "FJ3288"
+    ],
+    "femaleSourceMeshes": [
+      "VH_F_ilium_compact_bone_L",
+      "VH_F_ischium_compact_bone_L",
+      "VH_F_pubis_compact_bone_L"
+    ]
+  },
+  {
+    "id": "left-femur",
+    "name": "Left femur",
+    "sourceName": "left femur",
+    "sourceConcept": "FMA24475",
+    "region": "Lower limb",
+    "layer": "skeleton",
+    "side": "left",
+    "synonyms": [
+      "thigh bone"
+    ],
+    "summary": "The thigh bone connects the hip to the knee.",
+    "reference": "leg",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.1.0",
+    "representation": "reconstructed",
+    "scale": "gross anatomy",
+    "scientificStatus": "Source-linked draft; Human Atlas review pending",
+    "learningObjective": "Locate and identify left femur.",
+    "relationships": [
+      {
+        "type": "part_of",
+        "target": "body"
+      }
+    ],
+    "available": {
+      "male": true,
+      "female": false
+    },
+    "maleSourceMeshes": [
+      "FJ3259"
+    ]
+  },
+  {
+    "id": "left-patella",
+    "name": "Left patella",
+    "sourceName": "left patella",
+    "sourceConcept": "FMA24487",
+    "region": "Lower limb",
+    "layer": "skeleton",
+    "side": "left",
+    "synonyms": [
+      "kneecap"
+    ],
+    "summary": "The kneecap is embedded in the quadriceps tendon.",
+    "reference": "leg",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.1.0",
+    "representation": "reconstructed",
+    "scale": "gross anatomy",
+    "scientificStatus": "Source-linked draft; Human Atlas review pending",
+    "learningObjective": "Locate and identify left patella.",
+    "relationships": [
+      {
+        "type": "part_of",
+        "target": "body"
+      }
+    ],
+    "available": {
+      "male": true,
+      "female": true
+    },
+    "maleSourceMeshes": [
+      "FJ3275"
+    ],
+    "femaleSourceMeshes": [
+      "VH_F_patella_L"
+    ]
+  },
+  {
+    "id": "left-tibia",
+    "name": "Left tibia",
+    "sourceName": "left tibia",
+    "sourceConcept": "FMA24478",
+    "region": "Lower limb",
+    "layer": "skeleton",
+    "side": "left",
+    "synonyms": [
+      "shin bone"
+    ],
+    "summary": "The larger, medial bone of the leg between the knee and ankle.",
+    "reference": "leg",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.1.0",
+    "representation": "reconstructed",
+    "scale": "gross anatomy",
+    "scientificStatus": "Source-linked draft; Human Atlas review pending",
+    "learningObjective": "Locate and identify left tibia.",
+    "relationships": [
+      {
+        "type": "part_of",
+        "target": "body"
+      }
+    ],
+    "available": {
+      "male": true,
+      "female": false
+    },
+    "maleSourceMeshes": [
+      "FJ3282"
+    ]
+  },
+  {
+    "id": "left-fibula",
+    "name": "Left fibula",
+    "sourceName": "left fibula",
+    "sourceConcept": "FMA24481",
+    "region": "Lower limb",
+    "layer": "skeleton",
+    "side": "left",
+    "synonyms": [
+      "leg"
+    ],
+    "summary": "The slender, lateral bone of the leg.",
+    "reference": "leg",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.1.0",
+    "representation": "reconstructed",
+    "scale": "gross anatomy",
+    "scientificStatus": "Source-linked draft; Human Atlas review pending",
+    "learningObjective": "Locate and identify left fibula.",
+    "relationships": [
+      {
+        "type": "part_of",
+        "target": "body"
+      }
+    ],
+    "available": {
+      "male": true,
+      "female": false
+    },
+    "maleSourceMeshes": [
+      "FJ3260"
+    ]
+  },
+  {
+    "id": "left-foot",
+    "name": "Left foot bones",
+    "sourceName": "left foot proper",
+    "sourceConcept": "FMA73087",
+    "region": "Lower limb",
+    "layer": "skeleton",
+    "side": "left",
+    "synonyms": [
+      "ankle",
+      "toes",
+      "tarsals",
+      "metatarsals"
+    ],
+    "summary": "The foot contains tarsals, metatarsals and phalanges. This entry groups them.",
+    "reference": "leg",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.1.0",
+    "representation": "reconstructed",
+    "scale": "gross anatomy",
+    "scientificStatus": "Source-linked draft; Human Atlas review pending",
+    "learningObjective": "Locate and identify left foot bones.",
+    "relationships": [
+      {
+        "type": "part_of",
+        "target": "body"
+      }
+    ],
+    "available": {
+      "male": true,
+      "female": false
+    },
+    "maleSourceMeshes": [
+      "FJ3179",
+      "FJ3180",
+      "FJ3181",
+      "FJ3182",
+      "FJ3185",
+      "FJ3241",
+      "FJ3244",
+      "FJ3247",
+      "FJ3250",
+      "FJ3253",
+      "FJ3256",
+      "FJ3258",
+      "FJ3264",
+      "FJ3267",
+      "FJ3271",
+      "FJ3280",
+      "FJ3293",
+      "FJ3294",
+      "FJ3295",
+      "FJ3298",
+      "FJ3307",
+      "FJ3311",
+      "FJ3312",
+      "FJ3315",
+      "FJ3328",
+      "FJ3329"
+    ]
+  },
+  {
+    "id": "right-ribs",
+    "name": "Right ribs",
+    "sourceName": "right side of rib cage",
+    "sourceConcept": "FMA20224",
+    "region": "Thorax",
+    "layer": "skeleton",
+    "side": "right",
+    "synonyms": [
+      "rib cage"
+    ],
+    "summary": "Twelve ribs on each side contribute to the thoracic cage.",
+    "reference": "thorax",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.1.0",
+    "representation": "reconstructed",
+    "scale": "gross anatomy",
+    "scientificStatus": "Source-linked draft; Human Atlas review pending",
+    "learningObjective": "Locate and identify right ribs.",
+    "relationships": [
+      {
+        "type": "part_of",
+        "target": "body"
+      }
+    ],
+    "available": {
+      "male": true,
+      "female": false
+    },
+    "maleSourceMeshes": [
+      "FJ3330",
+      "FJ3331",
+      "FJ3332",
+      "FJ3334",
+      "FJ3336",
+      "FJ3338",
+      "FJ3340",
+      "FJ3342",
+      "FJ3344",
+      "FJ3346",
+      "FJ3347",
+      "FJ3348"
+    ]
+  },
+  {
+    "id": "right-clavicle",
+    "name": "Right clavicle",
+    "sourceName": "right clavicle",
+    "sourceConcept": "FMA13322",
+    "region": "Shoulder",
+    "layer": "skeleton",
+    "side": "right",
+    "synonyms": [
+      "collarbone"
+    ],
+    "summary": "The collarbone joins the sternum to the scapula.",
+    "reference": "shoulder",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.1.0",
+    "representation": "reconstructed",
+    "scale": "gross anatomy",
+    "scientificStatus": "Source-linked draft; Human Atlas review pending",
+    "learningObjective": "Locate and identify right clavicle.",
+    "relationships": [
+      {
+        "type": "part_of",
+        "target": "body"
+      }
+    ],
+    "available": {
+      "male": true,
+      "female": false
+    },
+    "maleSourceMeshes": [
+      "FJ3362"
+    ]
+  },
+  {
+    "id": "right-scapula",
+    "name": "Right scapula",
+    "sourceName": "right scapula",
+    "sourceConcept": "FMA13395",
+    "region": "Shoulder",
+    "layer": "skeleton",
+    "side": "right",
+    "synonyms": [
+      "shoulder blade"
+    ],
+    "summary": "The shoulder blade articulates with the humerus and clavicle.",
+    "reference": "shoulder",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.1.0",
+    "representation": "reconstructed",
+    "scale": "gross anatomy",
+    "scientificStatus": "Source-linked draft; Human Atlas review pending",
+    "learningObjective": "Locate and identify right scapula.",
+    "relationships": [
+      {
+        "type": "part_of",
+        "target": "body"
+      }
+    ],
+    "available": {
+      "male": true,
+      "female": false
+    },
+    "maleSourceMeshes": [
+      "FJ3384"
+    ]
+  },
+  {
+    "id": "right-humerus",
+    "name": "Right humerus",
+    "sourceName": "right humerus",
+    "sourceConcept": "FMA23130",
+    "region": "Upper limb",
+    "layer": "skeleton",
+    "side": "right",
+    "synonyms": [
+      "upper arm"
+    ],
+    "summary": "The bone of the upper arm, between the shoulder and elbow.",
+    "reference": "arm",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.1.0",
+    "representation": "reconstructed",
+    "scale": "gross anatomy",
+    "scientificStatus": "Source-linked draft; Human Atlas review pending",
+    "learningObjective": "Locate and identify right humerus.",
+    "relationships": [
+      {
+        "type": "part_of",
+        "target": "body"
+      }
+    ],
+    "available": {
+      "male": true,
+      "female": false
+    },
+    "maleSourceMeshes": [
+      "FJ3368"
+    ]
+  },
+  {
+    "id": "right-radius",
+    "name": "Right radius",
+    "sourceName": "right radius",
+    "sourceConcept": "FMA23464",
+    "region": "Upper limb",
+    "layer": "skeleton",
+    "side": "right",
+    "synonyms": [
+      "forearm"
+    ],
+    "summary": "The forearm bone on the thumb side in anatomical position.",
+    "reference": "arm",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.1.0",
+    "representation": "reconstructed",
+    "scale": "gross anatomy",
+    "scientificStatus": "Source-linked draft; Human Atlas review pending",
+    "learningObjective": "Locate and identify right radius.",
+    "relationships": [
+      {
+        "type": "part_of",
+        "target": "body"
+      }
+    ],
+    "available": {
+      "male": true,
+      "female": false
+    },
+    "maleSourceMeshes": [
+      "FJ3349"
+    ]
+  },
+  {
+    "id": "right-ulna",
+    "name": "Right ulna",
+    "sourceName": "right ulna",
+    "sourceConcept": "FMA23467",
+    "region": "Upper limb",
+    "layer": "skeleton",
+    "side": "right",
+    "synonyms": [
+      "forearm"
+    ],
+    "summary": "The forearm bone on the little-finger side in anatomical position.",
+    "reference": "arm",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.1.0",
+    "representation": "reconstructed",
+    "scale": "gross anatomy",
+    "scientificStatus": "Source-linked draft; Human Atlas review pending",
+    "learningObjective": "Locate and identify right ulna.",
+    "relationships": [
+      {
+        "type": "part_of",
+        "target": "body"
+      }
+    ],
+    "available": {
+      "male": true,
+      "female": false
+    },
+    "maleSourceMeshes": [
+      "FJ3391"
+    ]
+  },
+  {
+    "id": "right-hand",
+    "name": "Right hand bones",
+    "sourceName": "skeleton of right hand proper",
+    "sourceConcept": "FMA79181",
+    "region": "Upper limb",
+    "layer": "skeleton",
+    "side": "right",
+    "synonyms": [
+      "wrist",
+      "fingers",
+      "carpals",
+      "metacarpals",
+      "phalanges"
+    ],
+    "summary": "The hand contains carpals, metacarpals and phalanges. This entry groups them.",
+    "reference": "arm",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.1.0",
+    "representation": "reconstructed",
+    "scale": "gross anatomy",
+    "scientificStatus": "Source-linked draft; Human Atlas review pending",
+    "learningObjective": "Locate and identify right hand bones.",
+    "relationships": [
+      {
+        "type": "part_of",
+        "target": "body"
+      }
+    ],
+    "available": {
+      "male": true,
+      "female": false
+    },
+    "maleSourceMeshes": [
+      "FJ3193",
+      "FJ3194",
+      "FJ3196",
+      "FJ3197",
+      "FJ3198",
+      "FJ3292",
+      "FJ3303",
+      "FJ3304",
+      "FJ3306",
+      "FJ3322",
+      "FJ3323",
+      "FJ3325",
+      "FJ3326",
+      "FJ3327",
+      "FJ3350",
+      "FJ3352",
+      "FJ3354",
+      "FJ3356",
+      "FJ3358",
+      "FJ3361",
+      "FJ3367",
+      "FJ3374",
+      "FJ3382",
+      "FJ3383",
+      "FJ3388",
+      "FJ3389",
+      "FJ3390"
+    ]
+  },
+  {
+    "id": "right-hip",
+    "name": "Right hip bone",
+    "sourceName": "right hip bone",
+    "sourceConcept": "FMA16586",
+    "region": "Pelvis",
+    "layer": "skeleton",
+    "side": "right",
+    "synonyms": [
+      "pelvis",
+      "os coxae"
+    ],
+    "summary": "The ilium, ischium and pubis unite to form each adult hip bone.",
+    "reference": "pelvis",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.1.0",
+    "representation": "reconstructed",
+    "scale": "gross anatomy",
+    "scientificStatus": "Source-linked draft; Human Atlas review pending",
+    "learningObjective": "Locate and identify right hip bone.",
+    "relationships": [
+      {
+        "type": "part_of",
+        "target": "body"
+      }
+    ],
+    "available": {
+      "male": true,
+      "female": true
+    },
+    "maleSourceMeshes": [
+      "FJ3152"
+    ],
+    "femaleSourceMeshes": [
+      "VH_F_ilium_compact_bone_R",
+      "VH_F_ischium_compact_bone_R",
+      "VH_F_pubis_compact_bone_R"
+    ]
+  },
+  {
+    "id": "right-femur",
+    "name": "Right femur",
+    "sourceName": "right femur",
+    "sourceConcept": "FMA24474",
+    "region": "Lower limb",
+    "layer": "skeleton",
+    "side": "right",
+    "synonyms": [
+      "thigh bone"
+    ],
+    "summary": "The thigh bone connects the hip to the knee.",
+    "reference": "leg",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.1.0",
+    "representation": "reconstructed",
+    "scale": "gross anatomy",
+    "scientificStatus": "Source-linked draft; Human Atlas review pending",
+    "learningObjective": "Locate and identify right femur.",
+    "relationships": [
+      {
+        "type": "part_of",
+        "target": "body"
+      }
+    ],
+    "available": {
+      "male": true,
+      "female": false
+    },
+    "maleSourceMeshes": [
+      "FJ3365"
+    ]
+  },
+  {
+    "id": "right-patella",
+    "name": "Right patella",
+    "sourceName": "right patella",
+    "sourceConcept": "FMA24486",
+    "region": "Lower limb",
+    "layer": "skeleton",
+    "side": "right",
+    "synonyms": [
+      "kneecap"
+    ],
+    "summary": "The kneecap is embedded in the quadriceps tendon.",
+    "reference": "leg",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.1.0",
+    "representation": "reconstructed",
+    "scale": "gross anatomy",
+    "scientificStatus": "Source-linked draft; Human Atlas review pending",
+    "learningObjective": "Locate and identify right patella.",
+    "relationships": [
+      {
+        "type": "part_of",
+        "target": "body"
+      }
+    ],
+    "available": {
+      "male": true,
+      "female": true
+    },
+    "maleSourceMeshes": [
+      "FJ3381"
+    ],
+    "femaleSourceMeshes": [
+      "VH_F_patella_R"
+    ]
+  },
+  {
+    "id": "right-tibia",
+    "name": "Right tibia",
+    "sourceName": "right tibia",
+    "sourceConcept": "FMA24477",
+    "region": "Lower limb",
+    "layer": "skeleton",
+    "side": "right",
+    "synonyms": [
+      "shin bone"
+    ],
+    "summary": "The larger, medial bone of the leg between the knee and ankle.",
+    "reference": "leg",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.1.0",
+    "representation": "reconstructed",
+    "scale": "gross anatomy",
+    "scientificStatus": "Source-linked draft; Human Atlas review pending",
+    "learningObjective": "Locate and identify right tibia.",
+    "relationships": [
+      {
+        "type": "part_of",
+        "target": "body"
+      }
+    ],
+    "available": {
+      "male": true,
+      "female": false
+    },
+    "maleSourceMeshes": [
+      "FJ3387"
+    ]
+  },
+  {
+    "id": "right-fibula",
+    "name": "Right fibula",
+    "sourceName": "right fibula",
+    "sourceConcept": "FMA24480",
+    "region": "Lower limb",
+    "layer": "skeleton",
+    "side": "right",
+    "synonyms": [
+      "leg"
+    ],
+    "summary": "The slender, lateral bone of the leg.",
+    "reference": "leg",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.1.0",
+    "representation": "reconstructed",
+    "scale": "gross anatomy",
+    "scientificStatus": "Source-linked draft; Human Atlas review pending",
+    "learningObjective": "Locate and identify right fibula.",
+    "relationships": [
+      {
+        "type": "part_of",
+        "target": "body"
+      }
+    ],
+    "available": {
+      "male": true,
+      "female": false
+    },
+    "maleSourceMeshes": [
+      "FJ3366"
+    ]
+  },
+  {
+    "id": "right-foot",
+    "name": "Right foot bones",
+    "sourceName": "right foot proper",
+    "sourceConcept": "FMA73086",
+    "region": "Lower limb",
+    "layer": "skeleton",
+    "side": "right",
+    "synonyms": [
+      "ankle",
+      "toes",
+      "tarsals",
+      "metatarsals"
+    ],
+    "summary": "The foot contains tarsals, metatarsals and phalanges. This entry groups them.",
+    "reference": "leg",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.1.0",
+    "representation": "reconstructed",
+    "scale": "gross anatomy",
+    "scientificStatus": "Source-linked draft; Human Atlas review pending",
+    "learningObjective": "Locate and identify right foot bones.",
+    "relationships": [
+      {
+        "type": "part_of",
+        "target": "body"
+      }
+    ],
+    "available": {
+      "male": true,
+      "female": false
+    },
+    "maleSourceMeshes": [
+      "FJ3189",
+      "FJ3190",
+      "FJ3191",
+      "FJ3192",
+      "FJ3195",
+      "FJ3300",
+      "FJ3301",
+      "FJ3302",
+      "FJ3305",
+      "FJ3308",
+      "FJ3310",
+      "FJ3319",
+      "FJ3320",
+      "FJ3321",
+      "FJ3324",
+      "FJ3351",
+      "FJ3353",
+      "FJ3355",
+      "FJ3357",
+      "FJ3359",
+      "FJ3360",
+      "FJ3364",
+      "FJ3370",
+      "FJ3373",
+      "FJ3377",
+      "FJ3385"
+    ]
+  }
+]

@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "scope": "Bounded female skeletal inventory: unresolved lumbar6 identity and terminology context",
+  "date": "2026-10-26",
+  "medicalApproval": false,
+  "repoEdited": false,
+  "deploymentCardBytes": 6467,
+  "memberCount": 29,
+  "members": [
+    {
+      "file": "archive/current-source-selected-nodes.json",
+      "bytes": 29713,
+      "sha256": "557d5aca47ccad69e5a08911f6f2f7a020ba3356ca1cf3e476eb24645d465fe3",
+      "role": "archive-or-audit"
+    },
+    {
+      "file": "archive/download-receipts.json",
+      "bytes": 9931,
+      "sha256": "87758d9119a7e454ae61c7194f90b2660c3e0a91f9e26fb73c2fff9e855418cf",
+      "role": "archive-or-audit"
+    },
+    {
+      "file": "archive/identity-check.json",
+      "bytes": 6481,
+      "sha256": "6ca65f3316cd1993e06456284796f10baec55fac13f01cedbfc63b9e3109ffe9",
+      "role": "archive-or-audit"
+    },
+    {
+      "file": "archive/local-input-receipts.json",
+      "bytes": 2562,
+      "sha256": "0a6cf2b164c584fa449c5e0ebb890d36b107c8fc7c0a8f362716bd99af809901",
+      "role": "archive-or-audit"
+    },
+    {
+      "file": "archive/raw/FMA-16037-graph.json",
+      "bytes": 3249,
+      "sha256": "938545bf0f66163ac477049996a1b1c81ae4cdb9aa2a52feeb72d54aba07ef55",
+      "role": "archive-or-audit"
+    },
+    {
+      "file": "archive/raw/FMA-16037.json",
+      "bytes": 3046,
+      "sha256": "989eadda482e1e7b9e343278875dd8e6a1a621f4fb6e38142432c60fc0ac542b",
+      "role": "archive-or-audit"
+    },
+    {
+      "file": "archive/raw/UBERON-0001092-graph.json",
+      "bytes": 11998,
+      "sha256": "ab669a5c0ad33819ce45facb33d15a68fd9b2928365c35f6449f52ffa12036f9",
+      "role": "archive-or-audit"
+    },
+    {
+      "file": "archive/raw/UBERON-0001092.json",
+      "bytes": 7929,
+      "sha256": "1e73c31b229e68e946fa38de07805ef8483336ef5fadb299a830351ddb2a21b7",
+      "role": "archive-or-audit"
+    },
+    {
+      "file": "archive/raw/UBERON-0007255-graph.json",
+      "bytes": 1824,
+      "sha256": "306e9d2411504c822cf06df6e24868aa8c770b9bc10d2cdaa14c2d3f6c6cc3ca",
+      "role": "archive-or-audit"
+    },
+    {
+      "file": "archive/raw/UBERON-0007255.json",
+      "bytes": 4175,
+      "sha256": "4b4ef750f15585887743145091e708e99b4102d31a9edfbb932c0749b6c5729b",
+      "role": "archive-or-audit"
+    },
+    {
+      "file": "archive/raw/abola-2019-europepmc.xml",
+      "bytes": 46622,
+      "sha256": "09417c544d5329dbf5ef225bf452471b287118e7b9ce72121f262ab86c423e8c",
+      "role": "archive-or-audit"
+    },
+    {
+      "file": "archive/raw/abola-2019-pmc.html",
+      "bytes": 5581,
+      "sha256": "ffa55f61a6f6e7e5a84ab1a96367c3b49121ac65daed119c8423d3cb4535dbae",
+      "role": "archive-or-audit"
+    },
+    {
+      "file": "archive/raw/openstax-vertebral-column.html",
+      "bytes": 388962,
+      "sha256": "c9d7386114ea48cb7b200d1aff63a217364b591288fbbf3ecb85af39276dad9d",
+      "role": "archive-or-audit"
+    },
+    {
+      "file": "archive/retained/dist__data__provenance.json",
+      "bytes": 9304,
+      "sha256": "1276f9c723944346e36f607dea7aa3e4cb104f23847aed6622e9a42a7c6f2b99",
+      "role": "archive-or-audit"
+    },
+    {
+      "file": "archive/retained/dist__data__structures.json",
+      "bytes": 48799,
+      "sha256": "9b20d8871b4f353f7d2a91b2461d43d247f4778bacfdd305e387145b52ea4a55",
+      "role": "archive-or-audit"
+    },
+    {
+      "file": "archive/retained/dist__sources__3d-vh-f-united.md",
+      "bytes": 1813,
+      "sha256": "ad7566a1ba3e0fc361601eadf66e9471c6d6240d7de77ab23bf0da4f1ec4b811",
+      "role": "archive-or-audit"
+    },
+    {
+      "file": "archive/retained/dist__sources__hra-vagina__current__metadata.json",
+      "bytes": 8855,
+      "sha256": "b9f137b1176c31419c68b78ac87f0926f874dad22f56d4dde7df3e2f15bab501",
+      "role": "archive-or-audit"
+    },
+    {
+      "file": "archive/retained/dist__sources__hra-vagina__download-receipts.json",
+      "bytes": 1083,
+      "sha256": "595863fbc9dbdd9e851aebc67bd8806d8eac74e974e54f0ae7d2a6128eef806e",
+      "role": "archive-or-audit"
+    },
+    {
+      "file": "archive/retained/dist__sources__hra-vagina__source-metadata.json",
+      "bytes": 1365,
+      "sha256": "09ee07c8b47e7ee2169533d9f90a10e15b97c3695297c5c3dffd943351edbe89",
+      "role": "archive-or-audit"
+    },
+    {
+      "file": "archive/retained/dist__sources__hra-vagina__united-female-v1.10-crosswalk.csv",
+      "bytes": 58346,
+      "sha256": "2a367d3ad8c1cf1b083c884aed7d99fb3b504d482e1e49570ecdb4f03c84d55f",
+      "role": "archive-or-audit"
+    },
+    {
+      "file": "archive/retained/docs__female-sternum-next-candidates.json",
+      "bytes": 2076,
+      "sha256": "cb4d10e0163360918e4a4b6f8aab65859ade9c98d0307d66995d6ea2239fe9f8",
+      "role": "archive-or-audit"
+    },
+    {
+      "file": "archive/retained/docs__phase-0.md",
+      "bytes": 5116,
+      "sha256": "13a11005733d36e5e5c753258b26738c3f5af9fd21e045949215954f3142776f",
+      "role": "archive-or-audit"
+    },
+    {
+      "file": "archive/retained/scripts__prepare-assets.py",
+      "bytes": 19073,
+      "sha256": "08cd8632c4031390738d1a54ec932170e68d76ff3ea5e0a7555a5a32cfd86d35",
+      "role": "archive-or-audit"
+    },
+    {
+      "file": "archive/web-abola-verification.json",
+      "bytes": 28609,
+      "sha256": "ba900b09c48cc071a35258310297817e12c9fdef758928f8cfa43c285c1071b4",
+      "role": "archive-or-audit"
+    },
+    {
+      "file": "archive/web-search-and-ols-attempts.json",
+      "bytes": 14931,
+      "sha256": "fd637eb22355e557cf36f4c6b0ce18f2d3a88e605f44f1a2012fbad61707a6d1",
+      "role": "archive-or-audit"
+    },
+    {
+      "file": "build-audit.py",
+      "bytes": 16718,
+      "sha256": "945624db72a7c74351d8507e7eda3e1ebff826de8268f36a14d3ea9882f23b39",
+      "role": "archive-or-audit"
+    },
+    {
+      "file": "deploy/sourcecards.json",
+      "bytes": 6467,
+      "sha256": "4bf4c4805381175924f394918096a9dd6253d05164d20ce92b62a3271caed654",
+      "role": "deploy-sourcecards"
+    },
+    {
+      "file": "fetch.py",
+      "bytes": 2131,
+      "sha256": "d152cb6eb1c7a59b4b37ef26dc50dbb4adec5c10cd91af4cf0ef2da8611cf6dc",
+      "role": "archive-or-audit"
+    },
+    {
+      "file": "reference-audit.md",
+      "bytes": 4277,
+      "sha256": "620772f9c4c1cd76d3c3d962c869465fc4409921b93583f5f16271c073d1a6ae",
+      "role": "archive-or-audit"
+    }
+  ]
+}

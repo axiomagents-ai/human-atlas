@@ -1,0 +1,9 @@
+export const FILTERS=['all','mapped','gaps','qualified','no-candidate'];
+export const FILTER_LABELS={all:'All entries',mapped:'Mapped in atlas',gaps:'Atlas gaps',qualified:'Qualified candidates','no-candidate':'No named candidate'};
+export function normaliseFemaleCoverage(input={},rows){return {filter:FILTERS.includes(input.filter)?input.filter:'all',region:rows.some(r=>r.region===input.region)?input.region:'all',query:typeof input.query==='string'?input.query.slice(0,120):'',selected:rows.some(r=>r.id===input.selected)?input.selected:null};}
+export function parseFemaleCoverage(hash='',rows){const q=new URLSearchParams(hash.replace(/^#/,''));return normaliseFemaleCoverage({filter:q.get('filter'),region:q.get('region'),query:q.get('q'),selected:q.get('entry')},rows);}
+export function encodeFemaleCoverage(s){const q=new URLSearchParams({filter:s.filter,region:s.region,q:s.query});if(s.selected)q.set('entry',s.selected);return '#'+q;}
+export function matchesFilter(row,filter){return filter==='mapped'?row.oldAvailable:filter==='gaps'?!row.oldAvailable:filter==='qualified'?row.status==='qualified_candidate':filter==='no-candidate'?row.status==='no_named_candidate':true;}
+export function filteredRows(rows,s){const terms=s.query.toLocaleLowerCase().trim().split(/\s+/).filter(Boolean);return rows.filter(r=>matchesFilter(r,s.filter)&&(s.region==='all'||r.region===s.region)&&terms.every(t=>JSON.stringify([r.id,r.name,r.region,r.oldSourceNames,r.currentCandidates,r.relatedExcluded]).toLocaleLowerCase().includes(t)));}
+export function selectFemaleCoverage(s,id,rows){return rows.some(r=>r.id===id)?normaliseFemaleCoverage({...s,selected:id},rows):s;}
+export function atlasHref(id){return 'index.html#body=female&layer='+(id==='skin'?'skin':'skeleton')+'&scene=body&structure='+encodeURIComponent(id);}

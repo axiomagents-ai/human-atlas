@@ -1,0 +1,1152 @@
+{
+  "inputPath": "/workspace/sites/human-atlas/docs/source-archive/hra-vagina/archive/source-glb-json.bin",
+  "inputBytes": 939508,
+  "inputSHA256": "452bfabd8a5b3481b792fc3d3e07f4ab6ab1fd315f5cbb9d2368e8b5c46c3d08",
+  "selection": "Exactly selected source nodes; all source node and mesh fields copied unchanged; no ontology correction.",
+  "nodes": [
+    {
+      "nodeIndex": 1030,
+      "sourceNode": {
+        "mesh": 843,
+        "name": "VH_F_cervical_vertebra_1",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHFVertebrae",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "vertebral bone 1",
+          "ontologyid": "UBERON:0001092",
+          "representation_of": "http://purl.obolibrary.org/obo/UBERON_0001092",
+          "glb_file_of_single_organs": "VH_F_Vertebrae&lf;",
+          "node_type": "mesh"
+        }
+      },
+      "parentIndices": [
+        1017
+      ],
+      "sourceParentNodes": [
+        {
+          "nodeIndex": 1017,
+          "sourceNode": {
+            "children": [
+              1018,
+              1019,
+              1020,
+              1021,
+              1022,
+              1023,
+              1024,
+              1025,
+              1026,
+              1027,
+              1028,
+              1029,
+              1030,
+              1031,
+              1032,
+              1033,
+              1034,
+              1035,
+              1036,
+              1037,
+              1038,
+              1039,
+              1040,
+              1041,
+              1042
+            ],
+            "name": "VH_F_vertebra"
+          }
+        }
+      ],
+      "sourceMesh": {
+        "primitives": [
+          {
+            "attributes": {
+              "POSITION": 2664,
+              "NORMAL": 2665
+            },
+            "indices": 2663,
+            "material": 101
+          }
+        ],
+        "name": "VH_F_cervical_vertebra_1"
+      }
+    },
+    {
+      "nodeIndex": 1037,
+      "sourceNode": {
+        "mesh": 850,
+        "name": "VH_F_lumbar_vertebra_6",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHFVertebrae",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "-",
+          "ontologyid": "-",
+          "representation_of": "-",
+          "glb_file_of_single_organs": "VH_F_Vertebrae&lf;",
+          "node_type": "mesh"
+        }
+      },
+      "parentIndices": [
+        1017
+      ],
+      "sourceParentNodes": [
+        {
+          "nodeIndex": 1017,
+          "sourceNode": {
+            "children": [
+              1018,
+              1019,
+              1020,
+              1021,
+              1022,
+              1023,
+              1024,
+              1025,
+              1026,
+              1027,
+              1028,
+              1029,
+              1030,
+              1031,
+              1032,
+              1033,
+              1034,
+              1035,
+              1036,
+              1037,
+              1038,
+              1039,
+              1040,
+              1041,
+              1042
+            ],
+            "name": "VH_F_vertebra"
+          }
+        }
+      ],
+      "sourceMesh": {
+        "primitives": [
+          {
+            "attributes": {
+              "POSITION": 2685,
+              "NORMAL": 2686
+            },
+            "indices": 2684,
+            "material": 101
+          }
+        ],
+        "name": "VH_F_lumbar_vertebra_6"
+      }
+    },
+    {
+      "nodeIndex": 1038,
+      "sourceNode": {
+        "mesh": 851,
+        "name": "VH_F_lumbar_vertebra_5",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHFVertebrae",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "lumbar vertebra 5",
+          "ontologyid": "UBERON:0004621",
+          "representation_of": "http://purl.obolibrary.org/obo/UBERON_0004621",
+          "glb_file_of_single_organs": "VH_F_Vertebrae&lf;",
+          "node_type": "mesh"
+        }
+      },
+      "parentIndices": [
+        1017
+      ],
+      "sourceParentNodes": [
+        {
+          "nodeIndex": 1017,
+          "sourceNode": {
+            "children": [
+              1018,
+              1019,
+              1020,
+              1021,
+              1022,
+              1023,
+              1024,
+              1025,
+              1026,
+              1027,
+              1028,
+              1029,
+              1030,
+              1031,
+              1032,
+              1033,
+              1034,
+              1035,
+              1036,
+              1037,
+              1038,
+              1039,
+              1040,
+              1041,
+              1042
+            ],
+            "name": "VH_F_vertebra"
+          }
+        }
+      ],
+      "sourceMesh": {
+        "primitives": [
+          {
+            "attributes": {
+              "POSITION": 2688,
+              "NORMAL": 2689
+            },
+            "indices": 2687,
+            "material": 101
+          }
+        ],
+        "name": "VH_F_lumbar_vertebra_5"
+      }
+    },
+    {
+      "nodeIndex": 1039,
+      "sourceNode": {
+        "mesh": 852,
+        "name": "VH_F_lumbar_vertebra_4",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHFVertebrae",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "lumbar vertebra 4",
+          "ontologyid": "UBERON:0004620",
+          "representation_of": "http://purl.obolibrary.org/obo/UBERON_0004620",
+          "glb_file_of_single_organs": "VH_F_Vertebrae&lf;",
+          "node_type": "mesh"
+        }
+      },
+      "parentIndices": [
+        1017
+      ],
+      "sourceParentNodes": [
+        {
+          "nodeIndex": 1017,
+          "sourceNode": {
+            "children": [
+              1018,
+              1019,
+              1020,
+              1021,
+              1022,
+              1023,
+              1024,
+              1025,
+              1026,
+              1027,
+              1028,
+              1029,
+              1030,
+              1031,
+              1032,
+              1033,
+              1034,
+              1035,
+              1036,
+              1037,
+              1038,
+              1039,
+              1040,
+              1041,
+              1042
+            ],
+            "name": "VH_F_vertebra"
+          }
+        }
+      ],
+      "sourceMesh": {
+        "primitives": [
+          {
+            "attributes": {
+              "POSITION": 2691,
+              "NORMAL": 2692
+            },
+            "indices": 2690,
+            "material": 101
+          }
+        ],
+        "name": "VH_F_lumbar_vertebra_4"
+      }
+    },
+    {
+      "nodeIndex": 1040,
+      "sourceNode": {
+        "mesh": 853,
+        "name": "VH_F_lumbar_vertebra_3",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHFVertebrae",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "lumbar vertebra 3",
+          "ontologyid": "UBERON:0004619",
+          "representation_of": "http://purl.obolibrary.org/obo/UBERON_0004619",
+          "glb_file_of_single_organs": "VH_F_Vertebrae&lf;",
+          "node_type": "mesh"
+        }
+      },
+      "parentIndices": [
+        1017
+      ],
+      "sourceParentNodes": [
+        {
+          "nodeIndex": 1017,
+          "sourceNode": {
+            "children": [
+              1018,
+              1019,
+              1020,
+              1021,
+              1022,
+              1023,
+              1024,
+              1025,
+              1026,
+              1027,
+              1028,
+              1029,
+              1030,
+              1031,
+              1032,
+              1033,
+              1034,
+              1035,
+              1036,
+              1037,
+              1038,
+              1039,
+              1040,
+              1041,
+              1042
+            ],
+            "name": "VH_F_vertebra"
+          }
+        }
+      ],
+      "sourceMesh": {
+        "primitives": [
+          {
+            "attributes": {
+              "POSITION": 2694,
+              "NORMAL": 2695
+            },
+            "indices": 2693,
+            "material": 101
+          }
+        ],
+        "name": "VH_F_lumbar_vertebra_3"
+      }
+    },
+    {
+      "nodeIndex": 1041,
+      "sourceNode": {
+        "mesh": 854,
+        "name": "VH_F_lumbar_vertebra_2",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHFVertebrae",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "lumbar vertebra 2",
+          "ontologyid": "UBERON:0004618",
+          "representation_of": "http://purl.obolibrary.org/obo/UBERON_0004618",
+          "glb_file_of_single_organs": "VH_F_Vertebrae&lf;",
+          "node_type": "mesh"
+        }
+      },
+      "parentIndices": [
+        1017
+      ],
+      "sourceParentNodes": [
+        {
+          "nodeIndex": 1017,
+          "sourceNode": {
+            "children": [
+              1018,
+              1019,
+              1020,
+              1021,
+              1022,
+              1023,
+              1024,
+              1025,
+              1026,
+              1027,
+              1028,
+              1029,
+              1030,
+              1031,
+              1032,
+              1033,
+              1034,
+              1035,
+              1036,
+              1037,
+              1038,
+              1039,
+              1040,
+              1041,
+              1042
+            ],
+            "name": "VH_F_vertebra"
+          }
+        }
+      ],
+      "sourceMesh": {
+        "primitives": [
+          {
+            "attributes": {
+              "POSITION": 2697,
+              "NORMAL": 2698
+            },
+            "indices": 2696,
+            "material": 101
+          }
+        ],
+        "name": "VH_F_lumbar_vertebra_2"
+      }
+    },
+    {
+      "nodeIndex": 1042,
+      "sourceNode": {
+        "mesh": 855,
+        "name": "VH_F_lumbar_vertebra_1",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHFVertebrae",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "lumbar vertebra 1",
+          "ontologyid": "UBERON:0004617",
+          "representation_of": "http://purl.obolibrary.org/obo/UBERON_0004617",
+          "glb_file_of_single_organs": "VH_F_Vertebrae&lf;",
+          "node_type": "mesh"
+        }
+      },
+      "parentIndices": [
+        1017
+      ],
+      "sourceParentNodes": [
+        {
+          "nodeIndex": 1017,
+          "sourceNode": {
+            "children": [
+              1018,
+              1019,
+              1020,
+              1021,
+              1022,
+              1023,
+              1024,
+              1025,
+              1026,
+              1027,
+              1028,
+              1029,
+              1030,
+              1031,
+              1032,
+              1033,
+              1034,
+              1035,
+              1036,
+              1037,
+              1038,
+              1039,
+              1040,
+              1041,
+              1042
+            ],
+            "name": "VH_F_vertebra"
+          }
+        }
+      ],
+      "sourceMesh": {
+        "primitives": [
+          {
+            "attributes": {
+              "POSITION": 2700,
+              "NORMAL": 2701
+            },
+            "indices": 2699,
+            "material": 101
+          }
+        ],
+        "name": "VH_F_lumbar_vertebra_1"
+      }
+    },
+    {
+      "nodeIndex": 1085,
+      "sourceNode": {
+        "children": [
+          1086,
+          1087,
+          1088,
+          1089,
+          1090,
+          1091
+        ],
+        "name": "VH_F_nucleus_pulposus_of_intervertebral_disk_of_lumbar_vertebra"
+      },
+      "parentIndices": [
+        1044
+      ],
+      "sourceParentNodes": [
+        {
+          "nodeIndex": 1044,
+          "sourceNode": {
+            "children": [
+              1045,
+              1052,
+              1059,
+              1072,
+              1085,
+              1092
+            ],
+            "name": "VH_F_intervertebral_disk"
+          }
+        }
+      ],
+      "sourceMesh": null
+    },
+    {
+      "nodeIndex": 1086,
+      "sourceNode": {
+        "mesh": 892,
+        "name": "VH_F_nucleus_pulposus_of_intervertebral_disk_of_first_lumbar_vertebra",
+        "extras": {
+          "currentUVSet": "DiffuseUV",
+          "anatomical_structure_of": "#VHFIntervertebralDisk",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "nucleus pulposus of intervertebral disk of first lumbar vertebra",
+          "ontologyid": "FMA:16063",
+          "representation_of": "http://purl.obolibrary.org/obo/FMA_16063",
+          "glb_file_of_single_organs": "VH_F_Intervertebral_Disk&lf;",
+          "node_type": "mesh"
+        }
+      },
+      "parentIndices": [
+        1085
+      ],
+      "sourceParentNodes": [
+        {
+          "nodeIndex": 1085,
+          "sourceNode": {
+            "children": [
+              1086,
+              1087,
+              1088,
+              1089,
+              1090,
+              1091
+            ],
+            "name": "VH_F_nucleus_pulposus_of_intervertebral_disk_of_lumbar_vertebra"
+          }
+        }
+      ],
+      "sourceMesh": {
+        "primitives": [
+          {
+            "attributes": {
+              "POSITION": 2840,
+              "TANGENT": 2841,
+              "NORMAL": 2842,
+              "TEXCOORD_0": 2843
+            },
+            "indices": 2839,
+            "material": 138
+          }
+        ],
+        "name": "VH_F_nucleus_pulposus_of_intervertebral_disk_of_first_lumbar_vertebra"
+      }
+    },
+    {
+      "nodeIndex": 1087,
+      "sourceNode": {
+        "mesh": 893,
+        "name": "VH_F_nucleus_pulposus_of_intervertebral_disk_of_second_lumbar_vertebra",
+        "extras": {
+          "currentUVSet": "DiffuseUV",
+          "anatomical_structure_of": "#VHFIntervertebralDisk",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "nucleus pulposus of intervertebral disk of second lumbar vertebra",
+          "ontologyid": "FMA:16064",
+          "representation_of": "http://purl.obolibrary.org/obo/FMA_16064",
+          "glb_file_of_single_organs": "VH_F_Intervertebral_Disk&lf;",
+          "node_type": "mesh"
+        }
+      },
+      "parentIndices": [
+        1085
+      ],
+      "sourceParentNodes": [
+        {
+          "nodeIndex": 1085,
+          "sourceNode": {
+            "children": [
+              1086,
+              1087,
+              1088,
+              1089,
+              1090,
+              1091
+            ],
+            "name": "VH_F_nucleus_pulposus_of_intervertebral_disk_of_lumbar_vertebra"
+          }
+        }
+      ],
+      "sourceMesh": {
+        "primitives": [
+          {
+            "attributes": {
+              "POSITION": 2845,
+              "TANGENT": 2846,
+              "NORMAL": 2847,
+              "TEXCOORD_0": 2848
+            },
+            "indices": 2844,
+            "material": 139
+          }
+        ],
+        "name": "VH_F_nucleus_pulposus_of_intervertebral_disk_of_second_lumbar_vertebra"
+      }
+    },
+    {
+      "nodeIndex": 1088,
+      "sourceNode": {
+        "mesh": 894,
+        "name": "VH_F_nucleus_pulposus_of_intervertebral_disk_of_third_lumbar_vertebra",
+        "extras": {
+          "currentUVSet": "DiffuseUV",
+          "anatomical_structure_of": "#VHFIntervertebralDisk",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "nucleus pulposus of intervertebral disk of third lumbar vertebra",
+          "ontologyid": "FMA:16065",
+          "representation_of": "http://purl.obolibrary.org/obo/FMA_16065",
+          "glb_file_of_single_organs": "VH_F_Intervertebral_Disk&lf;",
+          "node_type": "mesh"
+        }
+      },
+      "parentIndices": [
+        1085
+      ],
+      "sourceParentNodes": [
+        {
+          "nodeIndex": 1085,
+          "sourceNode": {
+            "children": [
+              1086,
+              1087,
+              1088,
+              1089,
+              1090,
+              1091
+            ],
+            "name": "VH_F_nucleus_pulposus_of_intervertebral_disk_of_lumbar_vertebra"
+          }
+        }
+      ],
+      "sourceMesh": {
+        "primitives": [
+          {
+            "attributes": {
+              "POSITION": 2850,
+              "TANGENT": 2851,
+              "NORMAL": 2852,
+              "TEXCOORD_0": 2853
+            },
+            "indices": 2849,
+            "material": 140
+          }
+        ],
+        "name": "VH_F_nucleus_pulposus_of_intervertebral_disk_of_third_lumbar_vertebra"
+      }
+    },
+    {
+      "nodeIndex": 1089,
+      "sourceNode": {
+        "mesh": 895,
+        "name": "VH_F_nucleus_pulposus_of_intervertebral_disk_of_fourth_lumbar_vertebra",
+        "extras": {
+          "currentUVSet": "DiffuseUV",
+          "anatomical_structure_of": "#VHFIntervertebralDisk",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "nucleus pulposus of intervertebral disk of fourth lumbar vertebra",
+          "ontologyid": "FMA:16066",
+          "representation_of": "http://purl.obolibrary.org/obo/FMA_16066",
+          "glb_file_of_single_organs": "VH_F_Intervertebral_Disk&lf;",
+          "node_type": "mesh"
+        }
+      },
+      "parentIndices": [
+        1085
+      ],
+      "sourceParentNodes": [
+        {
+          "nodeIndex": 1085,
+          "sourceNode": {
+            "children": [
+              1086,
+              1087,
+              1088,
+              1089,
+              1090,
+              1091
+            ],
+            "name": "VH_F_nucleus_pulposus_of_intervertebral_disk_of_lumbar_vertebra"
+          }
+        }
+      ],
+      "sourceMesh": {
+        "primitives": [
+          {
+            "attributes": {
+              "POSITION": 2855,
+              "TANGENT": 2856,
+              "NORMAL": 2857,
+              "TEXCOORD_0": 2858
+            },
+            "indices": 2854,
+            "material": 141
+          }
+        ],
+        "name": "VH_F_nucleus_pulposus_of_intervertebral_disk_of_fourth_lumbar_vertebra"
+      }
+    },
+    {
+      "nodeIndex": 1090,
+      "sourceNode": {
+        "mesh": 896,
+        "name": "VH_F_nucleus_pulposus_of_intervertebral_disk_of_fifth_lumbar_vertebra",
+        "extras": {
+          "currentUVSet": "DiffuseUV",
+          "anatomical_structure_of": "#VHFIntervertebralDisk",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "nucleus pulposus of intervertebral disk of fifth lumbar vertebra",
+          "ontologyid": "FMA:16067",
+          "representation_of": "http://purl.obolibrary.org/obo/FMA_16067",
+          "glb_file_of_single_organs": "VH_F_Intervertebral_Disk&lf;",
+          "node_type": "mesh"
+        }
+      },
+      "parentIndices": [
+        1085
+      ],
+      "sourceParentNodes": [
+        {
+          "nodeIndex": 1085,
+          "sourceNode": {
+            "children": [
+              1086,
+              1087,
+              1088,
+              1089,
+              1090,
+              1091
+            ],
+            "name": "VH_F_nucleus_pulposus_of_intervertebral_disk_of_lumbar_vertebra"
+          }
+        }
+      ],
+      "sourceMesh": {
+        "primitives": [
+          {
+            "attributes": {
+              "POSITION": 2860,
+              "TANGENT": 2861,
+              "NORMAL": 2862,
+              "TEXCOORD_0": 2863
+            },
+            "indices": 2859,
+            "material": 142
+          }
+        ],
+        "name": "VH_F_nucleus_pulposus_of_intervertebral_disk_of_fifth_lumbar_vertebra"
+      }
+    },
+    {
+      "nodeIndex": 1091,
+      "sourceNode": {
+        "mesh": 897,
+        "name": "VH_F_nucleus_pulposus_of_intervertebral_disk_of_sixth_lumbar_vertebra",
+        "extras": {
+          "currentUVSet": "DiffuseUV",
+          "anatomical_structure_of": "#VHFIntervertebralDisk",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "nucleus pulposus of intervertebral disk of sixth lumbar vertebra",
+          "ontologyid": "-",
+          "representation_of": "-",
+          "glb_file_of_single_organs": "VH_F_Intervertebral_Disk&lf;",
+          "node_type": "mesh"
+        }
+      },
+      "parentIndices": [
+        1085
+      ],
+      "sourceParentNodes": [
+        {
+          "nodeIndex": 1085,
+          "sourceNode": {
+            "children": [
+              1086,
+              1087,
+              1088,
+              1089,
+              1090,
+              1091
+            ],
+            "name": "VH_F_nucleus_pulposus_of_intervertebral_disk_of_lumbar_vertebra"
+          }
+        }
+      ],
+      "sourceMesh": {
+        "primitives": [
+          {
+            "attributes": {
+              "POSITION": 2865,
+              "TANGENT": 2866,
+              "NORMAL": 2867,
+              "TEXCOORD_0": 2868
+            },
+            "indices": 2864,
+            "material": 143
+          }
+        ],
+        "name": "VH_F_nucleus_pulposus_of_intervertebral_disk_of_sixth_lumbar_vertebra"
+      }
+    },
+    {
+      "nodeIndex": 1092,
+      "sourceNode": {
+        "children": [
+          1093,
+          1094,
+          1095,
+          1096,
+          1097,
+          1098
+        ],
+        "name": "VH_F_intervertebral_disk_of_lumbar_vertebra"
+      },
+      "parentIndices": [
+        1044
+      ],
+      "sourceParentNodes": [
+        {
+          "nodeIndex": 1044,
+          "sourceNode": {
+            "children": [
+              1045,
+              1052,
+              1059,
+              1072,
+              1085,
+              1092
+            ],
+            "name": "VH_F_intervertebral_disk"
+          }
+        }
+      ],
+      "sourceMesh": null
+    },
+    {
+      "nodeIndex": 1093,
+      "sourceNode": {
+        "mesh": 898,
+        "name": "VH_F_intervertebral_disk_of_first_lumbar_vertebra",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHFIntervertebralDisk",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "intervertebral disk of first lumbar vertebra",
+          "ontologyid": "FMA:16033",
+          "representation_of": "http://purl.obolibrary.org/obo/FMA_16033",
+          "glb_file_of_single_organs": "VH_F_Intervertebral_Disk&lf;",
+          "node_type": "mesh"
+        }
+      },
+      "parentIndices": [
+        1092
+      ],
+      "sourceParentNodes": [
+        {
+          "nodeIndex": 1092,
+          "sourceNode": {
+            "children": [
+              1093,
+              1094,
+              1095,
+              1096,
+              1097,
+              1098
+            ],
+            "name": "VH_F_intervertebral_disk_of_lumbar_vertebra"
+          }
+        }
+      ],
+      "sourceMesh": {
+        "primitives": [
+          {
+            "attributes": {
+              "POSITION": 2870,
+              "NORMAL": 2871
+            },
+            "indices": 2869,
+            "material": 144
+          }
+        ],
+        "name": "VH_F_intervertebral_disk_of_first_lumbar_vertebra"
+      }
+    },
+    {
+      "nodeIndex": 1094,
+      "sourceNode": {
+        "mesh": 899,
+        "name": "VH_F_intervertebral_disk_of_second_lumbar_vertebra",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHFIntervertebralDisk",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "intervertebral disk of second lumbar vertebra",
+          "ontologyid": "FMA:16034",
+          "representation_of": "http://purl.obolibrary.org/obo/FMA_16034",
+          "glb_file_of_single_organs": "VH_F_Intervertebral_Disk&lf;",
+          "node_type": "mesh"
+        }
+      },
+      "parentIndices": [
+        1092
+      ],
+      "sourceParentNodes": [
+        {
+          "nodeIndex": 1092,
+          "sourceNode": {
+            "children": [
+              1093,
+              1094,
+              1095,
+              1096,
+              1097,
+              1098
+            ],
+            "name": "VH_F_intervertebral_disk_of_lumbar_vertebra"
+          }
+        }
+      ],
+      "sourceMesh": {
+        "primitives": [
+          {
+            "attributes": {
+              "POSITION": 2873,
+              "NORMAL": 2874
+            },
+            "indices": 2872,
+            "material": 145
+          }
+        ],
+        "name": "VH_F_intervertebral_disk_of_second_lumbar_vertebra"
+      }
+    },
+    {
+      "nodeIndex": 1095,
+      "sourceNode": {
+        "mesh": 900,
+        "name": "VH_F_intervertebral_disk_of_third_lumbar_vertebra",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHFIntervertebralDisk",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "intervertebral disk of third lumbar vertebra",
+          "ontologyid": "FMA:16035",
+          "representation_of": "http://purl.obolibrary.org/obo/FMA_16035",
+          "glb_file_of_single_organs": "VH_F_Intervertebral_Disk&lf;",
+          "node_type": "mesh"
+        }
+      },
+      "parentIndices": [
+        1092
+      ],
+      "sourceParentNodes": [
+        {
+          "nodeIndex": 1092,
+          "sourceNode": {
+            "children": [
+              1093,
+              1094,
+              1095,
+              1096,
+              1097,
+              1098
+            ],
+            "name": "VH_F_intervertebral_disk_of_lumbar_vertebra"
+          }
+        }
+      ],
+      "sourceMesh": {
+        "primitives": [
+          {
+            "attributes": {
+              "POSITION": 2876,
+              "NORMAL": 2877
+            },
+            "indices": 2875,
+            "material": 146
+          }
+        ],
+        "name": "VH_F_intervertebral_disk_of_third_lumbar_vertebra"
+      }
+    },
+    {
+      "nodeIndex": 1096,
+      "sourceNode": {
+        "mesh": 901,
+        "name": "VH_F_intervertebral_disk_of_fourth_lumbar_vertebra",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHFIntervertebralDisk",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "intervertebral disk of fourth lumbar vertebra",
+          "ontologyid": "FMA:16036",
+          "representation_of": "http://purl.obolibrary.org/obo/FMA_16036",
+          "glb_file_of_single_organs": "VH_F_Intervertebral_Disk&lf;",
+          "node_type": "mesh"
+        }
+      },
+      "parentIndices": [
+        1092
+      ],
+      "sourceParentNodes": [
+        {
+          "nodeIndex": 1092,
+          "sourceNode": {
+            "children": [
+              1093,
+              1094,
+              1095,
+              1096,
+              1097,
+              1098
+            ],
+            "name": "VH_F_intervertebral_disk_of_lumbar_vertebra"
+          }
+        }
+      ],
+      "sourceMesh": {
+        "primitives": [
+          {
+            "attributes": {
+              "POSITION": 2879,
+              "NORMAL": 2880
+            },
+            "indices": 2878,
+            "material": 147
+          }
+        ],
+        "name": "VH_F_intervertebral_disk_of_fourth_lumbar_vertebra"
+      }
+    },
+    {
+      "nodeIndex": 1097,
+      "sourceNode": {
+        "mesh": 902,
+        "name": "VH_F_intervertebral_disk_of_fifth_lumbar_vertebra",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHFIntervertebralDisk",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "intervertebral disk of fifth lumbar vertebra",
+          "ontologyid": "FMA:16037",
+          "representation_of": "http://purl.obolibrary.org/obo/FMA_16037",
+          "glb_file_of_single_organs": "VH_F_Intervertebral_Disk&lf;",
+          "node_type": "mesh"
+        }
+      },
+      "parentIndices": [
+        1092
+      ],
+      "sourceParentNodes": [
+        {
+          "nodeIndex": 1092,
+          "sourceNode": {
+            "children": [
+              1093,
+              1094,
+              1095,
+              1096,
+              1097,
+              1098
+            ],
+            "name": "VH_F_intervertebral_disk_of_lumbar_vertebra"
+          }
+        }
+      ],
+      "sourceMesh": {
+        "primitives": [
+          {
+            "attributes": {
+              "POSITION": 2882,
+              "NORMAL": 2883
+            },
+            "indices": 2881,
+            "material": 148
+          }
+        ],
+        "name": "VH_F_intervertebral_disk_of_fifth_lumbar_vertebra"
+      }
+    },
+    {
+      "nodeIndex": 1098,
+      "sourceNode": {
+        "mesh": 903,
+        "name": "VH_F_intervertebral_disk_of_sixth_lumbar_vertebra",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHFIntervertebralDisk",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "intervertebral disk of sixth lumbar vertebra",
+          "ontologyid": "UBERON:0007255",
+          "representation_of": "http://purl.obolibrary.org/obo/UBERON_0007255",
+          "glb_file_of_single_organs": "VH_F_Intervertebral_Disk&lf;",
+          "node_type": "mesh"
+        }
+      },
+      "parentIndices": [
+        1092
+      ],
+      "sourceParentNodes": [
+        {
+          "nodeIndex": 1092,
+          "sourceNode": {
+            "children": [
+              1093,
+              1094,
+              1095,
+              1096,
+              1097,
+              1098
+            ],
+            "name": "VH_F_intervertebral_disk_of_lumbar_vertebra"
+          }
+        }
+      ],
+      "sourceMesh": {
+        "primitives": [
+          {
+            "attributes": {
+              "POSITION": 2885,
+              "NORMAL": 2886
+            },
+            "indices": 2884,
+            "material": 149
+          }
+        ],
+        "name": "VH_F_intervertebral_disk_of_sixth_lumbar_vertebra"
+      }
+    }
+  ]
+}

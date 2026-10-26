@@ -1,0 +1,890 @@
+{
+  "date": "2026-10-26",
+  "sourceFile": "3d-vh-f-united.glb",
+  "sourceSHA256": "95f0c3d2f918582608692ca1139e8bdb18c147a16470e9ee9af8b276bd77c422",
+  "originalBytesVerified": 374505632,
+  "compressedBytesVerified": 181422861,
+  "sourceNodes": 1160,
+  "sourceMeshes": 956,
+  "totals": {
+    "objects": 2,
+    "positions": 6785,
+    "normals": 6785,
+    "orderedTriangles": 13562
+  },
+  "sourceMatches": [
+    {
+      "node": 1004,
+      "name": "VH_F_sternum",
+      "mesh": 823,
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFSternum",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "sternum",
+        "ontologyid": "UBERON:0000975",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0000975",
+        "glb_file_of_single_organs": "VH_F_Sternum",
+        "node_type": "mesh"
+      }
+    },
+    {
+      "node": 1005,
+      "name": "VH_F_manubrium",
+      "mesh": 824,
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFManubrium",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "manubrium",
+        "ontologyid": "UBERON:2001553",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_2001553",
+        "glb_file_of_single_organs": "VH_F_Manubrium",
+        "node_type": "mesh"
+      }
+    }
+  ],
+  "hierarchy": [
+    {
+      "node": 0,
+      "name": "VH_F",
+      "mesh": null,
+      "parent": null,
+      "children": [
+        1,
+        26,
+        403,
+        426,
+        488,
+        603,
+        714,
+        890,
+        985,
+        1003,
+        1099
+      ],
+      "extras": {},
+      "transforms": {}
+    },
+    {
+      "node": 1003,
+      "name": "VH_F_skeletal_system",
+      "mesh": null,
+      "parent": 0,
+      "children": [
+        1004,
+        1005,
+        1006,
+        1016
+      ],
+      "extras": {},
+      "transforms": {}
+    },
+    {
+      "node": 1004,
+      "name": "VH_F_sternum",
+      "mesh": 823,
+      "parent": 1003,
+      "children": [],
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFSternum",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "sternum",
+        "ontologyid": "UBERON:0000975",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0000975",
+        "glb_file_of_single_organs": "VH_F_Sternum",
+        "node_type": "mesh"
+      },
+      "transforms": {}
+    },
+    {
+      "node": 1005,
+      "name": "VH_F_manubrium",
+      "mesh": 824,
+      "parent": 1003,
+      "children": [],
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFManubrium",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "manubrium",
+        "ontologyid": "UBERON:2001553",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_2001553",
+        "glb_file_of_single_organs": "VH_F_Manubrium",
+        "node_type": "mesh"
+      },
+      "transforms": {}
+    }
+  ],
+  "topology": {
+    "1004": {
+      "vertices": 4265,
+      "triangles": 8526,
+      "bounds": [
+        [
+          -0.019452188163995743,
+          0.4046044945716858,
+          -0.01236739568412304
+        ],
+        [
+          0.017245564609766006,
+          0.51028972864151,
+          0.012804207392036915
+        ]
+      ],
+      "indexed": {
+        "components": [
+          {
+            "vertices": 4265,
+            "edges": 12789,
+            "faces": 8526,
+            "boundaryEdges": 0,
+            "eulerCharacteristic": 2
+          }
+        ],
+        "uniquePositionsOrIndices": 4265,
+        "usedVertices": 4265,
+        "edges": 12789,
+        "faces": 8526,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 1,
+        "eulerCharacteristic": 2
+      },
+      "coordinate": {
+        "components": [
+          {
+            "vertices": 4265,
+            "edges": 12789,
+            "faces": 8526,
+            "boundaryEdges": 0,
+            "eulerCharacteristic": 2
+          }
+        ],
+        "uniquePositionsOrIndices": 4265,
+        "usedVertices": 4265,
+        "edges": 12789,
+        "faces": 8526,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 1,
+        "eulerCharacteristic": 2
+      },
+      "repeatedIndexTriangles": 0,
+      "zeroAreaTriangles": 0,
+      "duplicatePositionTriangles": 0
+    },
+    "1005": {
+      "vertices": 2520,
+      "triangles": 5036,
+      "bounds": [
+        [
+          -0.045714639127254486,
+          0.5047246217727661,
+          -0.04297667369246483
+        ],
+        [
+          0.02636381797492504,
+          0.5570592880249023,
+          -0.0026283198967576027
+        ]
+      ],
+      "indexed": {
+        "components": [
+          {
+            "vertices": 2520,
+            "edges": 7554,
+            "faces": 5036,
+            "boundaryEdges": 0,
+            "eulerCharacteristic": 2
+          }
+        ],
+        "uniquePositionsOrIndices": 2520,
+        "usedVertices": 2520,
+        "edges": 7554,
+        "faces": 5036,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 1,
+        "eulerCharacteristic": 2
+      },
+      "coordinate": {
+        "components": [
+          {
+            "vertices": 2520,
+            "edges": 7554,
+            "faces": 5036,
+            "boundaryEdges": 0,
+            "eulerCharacteristic": 2
+          }
+        ],
+        "uniquePositionsOrIndices": 2520,
+        "usedVertices": 2520,
+        "edges": 7554,
+        "faces": 5036,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "maximumEdgeIncidence": 2,
+        "inconsistentWindingEdges": 0,
+        "connectedComponents": 1,
+        "eulerCharacteristic": 2
+      },
+      "repeatedIndexTriangles": 0,
+      "zeroAreaTriangles": 0,
+      "duplicatePositionTriangles": 0
+    }
+  },
+  "overlap": {
+    "exactSharedPositions": 0,
+    "exactSharedPositionTriangles": 0,
+    "aabbIntersectionMinimum": [
+      -0.019452188163995743,
+      0.5047246217727661,
+      -0.01236739568412304
+    ],
+    "aabbIntersectionMaximum": [
+      0.017245564609766006,
+      0.51028972864151,
+      -0.0026283198967576027
+    ],
+    "triangleAabbCandidatePairs": 705,
+    "strictNoncoplanarSegmentTriangleIntersections": 264,
+    "intersectingTrianglePairs": 132,
+    "coplanarTriangleAabbCandidates": 0,
+    "intersectionExamples": [
+      [
+        -0.011535674616570499,
+        0.5055181281560597,
+        -0.007706315813085293
+      ],
+      [
+        -0.011544155423602112,
+        0.5055332703772214,
+        -0.007649232304207695
+      ],
+      [
+        -0.011594167990540106,
+        0.505831200421641,
+        -0.006916128154990985
+      ],
+      [
+        -0.011544155423602112,
+        0.5055332703772214,
+        -0.007649232304207695
+      ],
+      [
+        -0.011605122674546515,
+        0.5059418872886973,
+        -0.00666922041909827
+      ],
+      [
+        -0.011594167990540106,
+        0.505831200421641,
+        -0.006916128154990985
+      ],
+      [
+        -0.0113990850250595,
+        0.5052758268180159,
+        -0.00899465955296329
+      ],
+      [
+        -0.011432345097890038,
+        0.5053151049948823,
+        -0.008752869761493098
+      ]
+    ],
+    "intersectingTrianglePairExamples": [
+      [
+        12,
+        279
+      ],
+      [
+        12,
+        282
+      ],
+      [
+        12,
+        283
+      ],
+      [
+        15,
+        278
+      ],
+      [
+        16,
+        278
+      ],
+      [
+        16,
+        279
+      ],
+      [
+        17,
+        279
+      ],
+      [
+        34,
+        856
+      ]
+    ],
+    "allIntersectingTrianglePairs": [
+      [
+        12,
+        279
+      ],
+      [
+        12,
+        282
+      ],
+      [
+        12,
+        283
+      ],
+      [
+        15,
+        278
+      ],
+      [
+        16,
+        278
+      ],
+      [
+        16,
+        279
+      ],
+      [
+        17,
+        279
+      ],
+      [
+        34,
+        856
+      ],
+      [
+        35,
+        855
+      ],
+      [
+        35,
+        856
+      ],
+      [
+        35,
+        1673
+      ],
+      [
+        36,
+        856
+      ],
+      [
+        36,
+        858
+      ],
+      [
+        36,
+        859
+      ],
+      [
+        37,
+        283
+      ],
+      [
+        37,
+        859
+      ],
+      [
+        52,
+        3422
+      ],
+      [
+        52,
+        3423
+      ],
+      [
+        53,
+        3423
+      ],
+      [
+        53,
+        3595
+      ],
+      [
+        7224,
+        1673
+      ],
+      [
+        7225,
+        1673
+      ],
+      [
+        7246,
+        1663
+      ],
+      [
+        7246,
+        1664
+      ],
+      [
+        7247,
+        1664
+      ],
+      [
+        7247,
+        1665
+      ],
+      [
+        7247,
+        1673
+      ],
+      [
+        7250,
+        2443
+      ],
+      [
+        7250,
+        2448
+      ],
+      [
+        7250,
+        2449
+      ],
+      [
+        7251,
+        1662
+      ],
+      [
+        7251,
+        1663
+      ],
+      [
+        7251,
+        2448
+      ],
+      [
+        7252,
+        2443
+      ],
+      [
+        7253,
+        2441
+      ],
+      [
+        7253,
+        2442
+      ],
+      [
+        7253,
+        2443
+      ],
+      [
+        7296,
+        3587
+      ],
+      [
+        7297,
+        3587
+      ],
+      [
+        7298,
+        3587
+      ],
+      [
+        7298,
+        3594
+      ],
+      [
+        7299,
+        3594
+      ],
+      [
+        7299,
+        3595
+      ],
+      [
+        7300,
+        3586
+      ],
+      [
+        7300,
+        3587
+      ],
+      [
+        7301,
+        3586
+      ],
+      [
+        7301,
+        3590
+      ],
+      [
+        7304,
+        3590
+      ],
+      [
+        7305,
+        3590
+      ],
+      [
+        7308,
+        3590
+      ],
+      [
+        7308,
+        3591
+      ],
+      [
+        7308,
+        3596
+      ],
+      [
+        7309,
+        3596
+      ],
+      [
+        7309,
+        3597
+      ],
+      [
+        7312,
+        3597
+      ],
+      [
+        7313,
+        3597
+      ],
+      [
+        7313,
+        3614
+      ],
+      [
+        7316,
+        3614
+      ],
+      [
+        7317,
+        3614
+      ],
+      [
+        7320,
+        3614
+      ],
+      [
+        7321,
+        3601
+      ],
+      [
+        7321,
+        3606
+      ],
+      [
+        7321,
+        3614
+      ],
+      [
+        7324,
+        3606
+      ],
+      [
+        7325,
+        3606
+      ],
+      [
+        7368,
+        3448
+      ],
+      [
+        7368,
+        3450
+      ],
+      [
+        7369,
+        3450
+      ],
+      [
+        7370,
+        2441
+      ],
+      [
+        7370,
+        3450
+      ],
+      [
+        7370,
+        3451
+      ],
+      [
+        7370,
+        3457
+      ],
+      [
+        7371,
+        2441
+      ],
+      [
+        7382,
+        3448
+      ],
+      [
+        7382,
+        3449
+      ],
+      [
+        7382,
+        3609
+      ],
+      [
+        7383,
+        3448
+      ],
+      [
+        7388,
+        3606
+      ],
+      [
+        7388,
+        3608
+      ],
+      [
+        7388,
+        3609
+      ],
+      [
+        7389,
+        3609
+      ],
+      [
+        7450,
+        842
+      ],
+      [
+        7450,
+        844
+      ],
+      [
+        7451,
+        844
+      ],
+      [
+        7452,
+        278
+      ],
+      [
+        7452,
+        842
+      ],
+      [
+        7452,
+        843
+      ],
+      [
+        7453,
+        278
+      ],
+      [
+        7456,
+        838
+      ],
+      [
+        7456,
+        839
+      ],
+      [
+        7456,
+        844
+      ],
+      [
+        7456,
+        845
+      ],
+      [
+        7459,
+        838
+      ],
+      [
+        7460,
+        837
+      ],
+      [
+        7460,
+        838
+      ],
+      [
+        7461,
+        836
+      ],
+      [
+        7461,
+        837
+      ],
+      [
+        7466,
+        1638
+      ],
+      [
+        7466,
+        1640
+      ],
+      [
+        7467,
+        1640
+      ],
+      [
+        7467,
+        1641
+      ],
+      [
+        7470,
+        1638
+      ],
+      [
+        7471,
+        1638
+      ],
+      [
+        7472,
+        2424
+      ],
+      [
+        7472,
+        2425
+      ],
+      [
+        7473,
+        1638
+      ],
+      [
+        7473,
+        1639
+      ],
+      [
+        7473,
+        2425
+      ],
+      [
+        7477,
+        2424
+      ],
+      [
+        7478,
+        2416
+      ],
+      [
+        7478,
+        2417
+      ],
+      [
+        7478,
+        2424
+      ],
+      [
+        7483,
+        2416
+      ],
+      [
+        7484,
+        2414
+      ],
+      [
+        7484,
+        2415
+      ],
+      [
+        7484,
+        2416
+      ],
+      [
+        7488,
+        2415
+      ],
+      [
+        7488,
+        3432
+      ],
+      [
+        7488,
+        3433
+      ],
+      [
+        7489,
+        2415
+      ],
+      [
+        7492,
+        3425
+      ],
+      [
+        7492,
+        3432
+      ],
+      [
+        7493,
+        3425
+      ],
+      [
+        7496,
+        3422
+      ],
+      [
+        7496,
+        3424
+      ],
+      [
+        7496,
+        3425
+      ],
+      [
+        7502,
+        3422
+      ],
+      [
+        7503,
+        3422
+      ],
+      [
+        7512,
+        1641
+      ],
+      [
+        7513,
+        836
+      ],
+      [
+        7513,
+        1641
+      ],
+      [
+        7547,
+        283
+      ]
+    ],
+    "computationalOnly": true
+  },
+  "sourceColorDisplayOmissions": [
+    1004,
+    1005
+  ],
+  "sourceIndexEncoding": "Original UInt16 values widened to UInt32 in unchanged order",
+  "wholeBoneCompletenessEstablished": false,
+  "oldOverviewRegistrationEstablished": false,
+  "wholeBodyFemaleCoverageUnchanged": "11/50",
+  "ontologyConflict": {
+    "sourceNode": 1005,
+    "originalCurie": "UBERON:2001553",
+    "originalLabel": "manubrium",
+    "fishLinkedCrossReference": "ZFA:0001601",
+    "parent": "UBERON:2000461 Weberian ossicle",
+    "partOf": "UBERON:2000525 intercalarium",
+    "separateHumanSternalReference": "UBERON:0002205 / FMA:7486",
+    "sourceRemapped": false
+  },
+  "priorAssetsPreserved": 50,
+  "medicalApproval": false,
+  "browserTested": false
+}

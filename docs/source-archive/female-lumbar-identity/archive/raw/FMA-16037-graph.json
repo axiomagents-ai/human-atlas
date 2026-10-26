@@ -1,0 +1,80 @@
+{
+  "nodes" : [ {
+    "iri" : "http://purl.org/sig/ont/fma/fma16037",
+    "label" : "Intervertebral disk of fifth lumbar vertebra"
+  }, {
+    "iri" : "http://purl.org/sig/ont/fma/fma13894",
+    "label" : "Intervertebral disk of lumbar vertebra"
+  }, {
+    "iri" : "http://purl.org/sig/ont/fma/fma16067",
+    "label" : "Nucleus pulposus of intervertebral disk of fifth lumbar vertebra"
+  }, {
+    "iri" : "http://purl.org/sig/ont/fma/fma16073",
+    "label" : "Anulus fibrosus of intervertebral disk of fifth lumbar vertebra"
+  }, {
+    "iri" : "http://purl.org/sig/ont/fma/fma26109",
+    "label" : "Fifth lumbar intervertebral symphysis"
+  }, {
+    "iri" : "http://purl.org/sig/ont/fma/fma293696",
+    "label" : "Superior endplate of intervertebral disk of fifth lumbar vertebra"
+  }, {
+    "iri" : "http://purl.org/sig/ont/fma/fma293699",
+    "label" : "Inferior endplate of intervertebral disk of fifth lumbar vertebra"
+  } ],
+  "edges" : [ {
+    "source" : "http://purl.org/sig/ont/fma/fma16037",
+    "target" : "http://purl.org/sig/ont/fma/fma13894",
+    "uri" : "http://www.w3.org/2000/01/rdf-schema#subClassOf",
+    "label" : "subClassOf"
+  }, {
+    "source" : "http://purl.org/sig/ont/fma/fma16037",
+    "target" : "http://purl.org/sig/ont/fma/fma16067",
+    "uri" : "http://purl.org/sig/ont/fma/regional_part",
+    "label" : "regional part"
+  }, {
+    "source" : "http://purl.org/sig/ont/fma/fma16037",
+    "target" : "http://purl.org/sig/ont/fma/fma16073",
+    "uri" : "http://purl.org/sig/ont/fma/regional_part",
+    "label" : "regional part"
+  }, {
+    "source" : "http://purl.org/sig/ont/fma/fma16037",
+    "target" : "http://purl.org/sig/ont/fma/fma26109",
+    "uri" : "http://purl.org/sig/ont/fma/constitutional_part_of",
+    "label" : "constitutional part of"
+  }, {
+    "source" : "http://purl.org/sig/ont/fma/fma16037",
+    "target" : "http://purl.org/sig/ont/fma/fma293696",
+    "uri" : "http://purl.org/sig/ont/fma/regional_part",
+    "label" : "regional part"
+  }, {
+    "source" : "http://purl.org/sig/ont/fma/fma16037",
+    "target" : "http://purl.org/sig/ont/fma/fma293699",
+    "uri" : "http://purl.org/sig/ont/fma/regional_part",
+    "label" : "regional part"
+  }, {
+    "source" : "http://purl.org/sig/ont/fma/fma16067",
+    "target" : "http://purl.org/sig/ont/fma/fma16037",
+    "uri" : "http://purl.org/sig/ont/fma/regional_part_of",
+    "label" : "regional part of"
+  }, {
+    "source" : "http://purl.org/sig/ont/fma/fma16073",
+    "target" : "http://purl.org/sig/ont/fma/fma16037",
+    "uri" : "http://purl.org/sig/ont/fma/regional_part_of",
+    "label" : "regional part of"
+  }, {
+    "source" : "http://purl.org/sig/ont/fma/fma26109",
+    "target" : "http://purl.org/sig/ont/fma/fma16037",
+    "uri" : "http://purl.org/sig/ont/fma/constitutional_part",
+    "label" : "constitutional part"
+  }, {
+    "source" : "http://purl.org/sig/ont/fma/fma293696",
+    "target" : "http://purl.org/sig/ont/fma/fma16037",
+    "uri" : "http://purl.org/sig/ont/fma/regional_part_of",
+    "label" : "regional part of"
+  }, {
+    "source" : "http://purl.org/sig/ont/fma/fma293699",
+    "target" : "http://purl.org/sig/ont/fma/fma16037",
+    "uri" : "http://purl.org/sig/ont/fma/regional_part_of",
+    "label" : "regional part of"
+  } ]
+}

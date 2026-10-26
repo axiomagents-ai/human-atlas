@@ -1,6 +1,6 @@
 {
   "accessed": "2026-10-20",
-  "release": "0.38.0",
+  "release": "0.39.0",
   "upstreamCommit": "b036a91aaf7234f462b1249d4a5f4fb0e982f412",
   "downloads": [
     {
@@ -139,5 +139,6 @@
   "kneeEvidence": "data/knee-evidence.json",
   "thighEvidence": "data/thigh-evidence.json",
   "limbEvidence": "data/limb-evidence.json",
-  "sternumEvidence": "data/sternum-evidence.json"
+  "sternumEvidence": "data/sternum-evidence.json",
+  "femaleCoverageEvidence": "data/female-coverage-evidence.json"
 }

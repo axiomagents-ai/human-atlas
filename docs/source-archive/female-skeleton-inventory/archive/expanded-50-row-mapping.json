@@ -1,0 +1,1386 @@
+[
+  {
+    "id": "skin",
+    "name": "Skin surface",
+    "region": "Whole body",
+    "status": "existing_scene",
+    "olderOverviewAvailable": true,
+    "currentNamedCandidate": true,
+    "currentCandidateKind": "named_source_object_or_group",
+    "candidates": [
+      {
+        "node": 6,
+        "mesh": 3,
+        "parent": 1,
+        "children": [],
+        "sourceName": "VH_F_skin",
+        "sourceLabel": "skin of body",
+        "sourceOntologyID": "UBERON:0002097",
+        "sourceNodeType": "mesh",
+        "role": "skin_surface_with_source_transform",
+        "vertices": 533392,
+        "triangles": 266696,
+        "missingLabel": false,
+        "missingOntologyID": false,
+        "identitylessLabelAndOntology": false
+      }
+    ],
+    "relatedExcludedNodes": [],
+    "wholeBoneImportAccepted": false,
+    "notes": [
+      "Pinned older overview availability retained; current name/identifier correspondence does not establish source-to-source geometry equality.",
+      "Current source node6 contains translation/rotation/scale. Metadata correspondence is not an accepted replacement; no transform is applied by this audit."
+    ]
+  },
+  {
+    "id": "frontal",
+    "name": "Frontal bone",
+    "region": "Head & neck",
+    "status": "no_named_candidate",
+    "olderOverviewAvailable": false,
+    "currentNamedCandidate": false,
+    "currentCandidateKind": "none",
+    "candidates": [],
+    "relatedExcludedNodes": [],
+    "wholeBoneImportAccepted": false,
+    "notes": [
+      "No named target-bone candidate identified in the full assembly metadata scan; unlabelled geometry was not anatomically classified."
+    ]
+  },
+  {
+    "id": "occipital",
+    "name": "Occipital bone",
+    "region": "Head & neck",
+    "status": "no_named_candidate",
+    "olderOverviewAvailable": false,
+    "currentNamedCandidate": false,
+    "currentCandidateKind": "none",
+    "candidates": [],
+    "relatedExcludedNodes": [],
+    "wholeBoneImportAccepted": false,
+    "notes": [
+      "No named target-bone candidate identified in the full assembly metadata scan; unlabelled geometry was not anatomically classified."
+    ]
+  },
+  {
+    "id": "sphenoid",
+    "name": "Sphenoid bone",
+    "region": "Head & neck",
+    "status": "no_named_candidate",
+    "olderOverviewAvailable": false,
+    "currentNamedCandidate": false,
+    "currentCandidateKind": "none",
+    "candidates": [],
+    "relatedExcludedNodes": [],
+    "wholeBoneImportAccepted": false,
+    "notes": [
+      "No named target-bone candidate identified in the full assembly metadata scan; unlabelled geometry was not anatomically classified."
+    ]
+  },
+  {
+    "id": "ethmoid",
+    "name": "Ethmoid bone",
+    "region": "Head & neck",
+    "status": "no_named_candidate",
+    "olderOverviewAvailable": false,
+    "currentNamedCandidate": false,
+    "currentCandidateKind": "none",
+    "candidates": [],
+    "relatedExcludedNodes": [],
+    "wholeBoneImportAccepted": false,
+    "notes": [
+      "No named target-bone candidate identified in the full assembly metadata scan; unlabelled geometry was not anatomically classified."
+    ]
+  },
+  {
+    "id": "mandible",
+    "name": "Mandible",
+    "region": "Head & neck",
+    "status": "no_named_candidate",
+    "olderOverviewAvailable": false,
+    "currentNamedCandidate": false,
+    "currentCandidateKind": "none",
+    "candidates": [],
+    "relatedExcludedNodes": [],
+    "wholeBoneImportAccepted": false,
+    "notes": [
+      "No named target-bone candidate identified in the full assembly metadata scan; unlabelled geometry was not anatomically classified."
+    ]
+  },
+  {
+    "id": "hyoid",
+    "name": "Hyoid bone",
+    "region": "Head & neck",
+    "status": "no_named_candidate",
+    "olderOverviewAvailable": false,
+    "currentNamedCandidate": false,
+    "currentCandidateKind": "none",
+    "candidates": [],
+    "relatedExcludedNodes": [],
+    "wholeBoneImportAccepted": false,
+    "notes": [
+      "No named target-bone candidate identified in the full assembly metadata scan; unlabelled geometry was not anatomically classified."
+    ]
+  },
+  {
+    "id": "left-parietal",
+    "name": "Left parietal bone",
+    "region": "Head & neck",
+    "status": "no_named_candidate",
+    "olderOverviewAvailable": false,
+    "currentNamedCandidate": false,
+    "currentCandidateKind": "none",
+    "candidates": [],
+    "relatedExcludedNodes": [],
+    "wholeBoneImportAccepted": false,
+    "notes": [
+      "No named target-bone candidate identified in the full assembly metadata scan; unlabelled geometry was not anatomically classified."
+    ]
+  },
+  {
+    "id": "right-parietal",
+    "name": "Right parietal bone",
+    "region": "Head & neck",
+    "status": "no_named_candidate",
+    "olderOverviewAvailable": false,
+    "currentNamedCandidate": false,
+    "currentCandidateKind": "none",
+    "candidates": [],
+    "relatedExcludedNodes": [],
+    "wholeBoneImportAccepted": false,
+    "notes": [
+      "No named target-bone candidate identified in the full assembly metadata scan; unlabelled geometry was not anatomically classified."
+    ]
+  },
+  {
+    "id": "left-temporal",
+    "name": "Left temporal bone",
+    "region": "Head & neck",
+    "status": "no_named_candidate",
+    "olderOverviewAvailable": false,
+    "currentNamedCandidate": false,
+    "currentCandidateKind": "none",
+    "candidates": [],
+    "relatedExcludedNodes": [],
+    "wholeBoneImportAccepted": false,
+    "notes": [
+      "No named target-bone candidate identified in the full assembly metadata scan; unlabelled geometry was not anatomically classified."
+    ]
+  },
+  {
+    "id": "right-temporal",
+    "name": "Right temporal bone",
+    "region": "Head & neck",
+    "status": "no_named_candidate",
+    "olderOverviewAvailable": false,
+    "currentNamedCandidate": false,
+    "currentCandidateKind": "none",
+    "candidates": [],
+    "relatedExcludedNodes": [],
+    "wholeBoneImportAccepted": false,
+    "notes": [
+      "No named target-bone candidate identified in the full assembly metadata scan; unlabelled geometry was not anatomically classified."
+    ]
+  },
+  {
+    "id": "left-maxilla",
+    "name": "Left maxilla",
+    "region": "Head & neck",
+    "status": "no_named_candidate",
+    "olderOverviewAvailable": false,
+    "currentNamedCandidate": false,
+    "currentCandidateKind": "none",
+    "candidates": [],
+    "relatedExcludedNodes": [],
+    "wholeBoneImportAccepted": false,
+    "notes": [
+      "No named target-bone candidate identified in the full assembly metadata scan; unlabelled geometry was not anatomically classified."
+    ]
+  },
+  {
+    "id": "right-maxilla",
+    "name": "Right maxilla",
+    "region": "Head & neck",
+    "status": "no_named_candidate",
+    "olderOverviewAvailable": false,
+    "currentNamedCandidate": false,
+    "currentCandidateKind": "none",
+    "candidates": [],
+    "relatedExcludedNodes": [],
+    "wholeBoneImportAccepted": false,
+    "notes": [
+      "No named target-bone candidate identified in the full assembly metadata scan; unlabelled geometry was not anatomically classified."
+    ]
+  },
+  {
+    "id": "left-zygomatic",
+    "name": "Left zygomatic bone",
+    "region": "Head & neck",
+    "status": "no_named_candidate",
+    "olderOverviewAvailable": false,
+    "currentNamedCandidate": false,
+    "currentCandidateKind": "none",
+    "candidates": [],
+    "relatedExcludedNodes": [],
+    "wholeBoneImportAccepted": false,
+    "notes": [
+      "No named target-bone candidate identified in the full assembly metadata scan; unlabelled geometry was not anatomically classified."
+    ]
+  },
+  {
+    "id": "right-zygomatic",
+    "name": "Right zygomatic bone",
+    "region": "Head & neck",
+    "status": "no_named_candidate",
+    "olderOverviewAvailable": false,
+    "currentNamedCandidate": false,
+    "currentCandidateKind": "none",
+    "candidates": [],
+    "relatedExcludedNodes": [],
+    "wholeBoneImportAccepted": false,
+    "notes": [
+      "No named target-bone candidate identified in the full assembly metadata scan; unlabelled geometry was not anatomically classified."
+    ]
+  },
+  {
+    "id": "left-nasal",
+    "name": "Left nasal bone",
+    "region": "Head & neck",
+    "status": "no_named_candidate",
+    "olderOverviewAvailable": false,
+    "currentNamedCandidate": false,
+    "currentCandidateKind": "none",
+    "candidates": [],
+    "relatedExcludedNodes": [],
+    "wholeBoneImportAccepted": false,
+    "notes": [
+      "No named target-bone candidate identified in the full assembly metadata scan; unlabelled geometry was not anatomically classified."
+    ]
+  },
+  {
+    "id": "right-nasal",
+    "name": "Right nasal bone",
+    "region": "Head & neck",
+    "status": "no_named_candidate",
+    "olderOverviewAvailable": false,
+    "currentNamedCandidate": false,
+    "currentCandidateKind": "none",
+    "candidates": [],
+    "relatedExcludedNodes": [],
+    "wholeBoneImportAccepted": false,
+    "notes": [
+      "No named target-bone candidate identified in the full assembly metadata scan; unlabelled geometry was not anatomically classified."
+    ]
+  },
+  {
+    "id": "atlas",
+    "name": "Atlas · C1",
+    "region": "Spine",
+    "status": "existing_scene",
+    "olderOverviewAvailable": true,
+    "currentNamedCandidate": true,
+    "currentCandidateKind": "named_source_object_or_group",
+    "candidates": [
+      {
+        "node": 1030,
+        "mesh": 843,
+        "parent": 1017,
+        "children": [],
+        "sourceName": "VH_F_cervical_vertebra_1",
+        "sourceLabel": "vertebral bone 1",
+        "sourceOntologyID": "UBERON:0001092",
+        "sourceNodeType": "mesh",
+        "role": "vertebra_named_object",
+        "vertices": 7976,
+        "triangles": 15952,
+        "missingLabel": false,
+        "missingOntologyID": false,
+        "identitylessLabelAndOntology": false
+      }
+    ],
+    "relatedExcludedNodes": [],
+    "wholeBoneImportAccepted": false,
+    "notes": [
+      "Pinned older overview availability retained; current name/identifier correspondence does not establish source-to-source geometry equality."
+    ]
+  },
+  {
+    "id": "axis",
+    "name": "Axis · C2",
+    "region": "Spine",
+    "status": "existing_scene",
+    "olderOverviewAvailable": true,
+    "currentNamedCandidate": true,
+    "currentCandidateKind": "named_source_object_or_group",
+    "candidates": [
+      {
+        "node": 1031,
+        "mesh": 844,
+        "parent": 1017,
+        "children": [],
+        "sourceName": "VH_F_cervical_vertebra_2",
+        "sourceLabel": "vertebral bone 2",
+        "sourceOntologyID": "UBERON:0001093",
+        "sourceNodeType": "mesh",
+        "role": "vertebra_named_object",
+        "vertices": 7713,
+        "triangles": 15426,
+        "missingLabel": false,
+        "missingOntologyID": false,
+        "identitylessLabelAndOntology": false
+      }
+    ],
+    "relatedExcludedNodes": [],
+    "wholeBoneImportAccepted": false,
+    "notes": [
+      "Pinned older overview availability retained; current name/identifier correspondence does not establish source-to-source geometry equality."
+    ]
+  },
+  {
+    "id": "cervical",
+    "name": "Cervical vertebrae · C3–C7",
+    "region": "Spine",
+    "status": "existing_scene",
+    "olderOverviewAvailable": true,
+    "currentNamedCandidate": true,
+    "currentCandidateKind": "named_source_object_or_group",
+    "candidates": [
+      {
+        "node": 1032,
+        "mesh": 845,
+        "parent": 1017,
+        "children": [],
+        "sourceName": "VH_F_cervical_vertebra_3",
+        "sourceLabel": "mammalian cervical vertebra 3",
+        "sourceOntologyID": "UBERON:0004612",
+        "sourceNodeType": "mesh",
+        "role": "vertebra_named_object",
+        "vertices": 8963,
+        "triangles": 17926,
+        "missingLabel": false,
+        "missingOntologyID": false,
+        "identitylessLabelAndOntology": false
+      },
+      {
+        "node": 1033,
+        "mesh": 846,
+        "parent": 1017,
+        "children": [],
+        "sourceName": "VH_F_cervical_vertebra_4",
+        "sourceLabel": "mammalian cervical vertebra 4",
+        "sourceOntologyID": "UBERON:0004613",
+        "sourceNodeType": "mesh",
+        "role": "vertebra_named_object",
+        "vertices": 9862,
+        "triangles": 19724,
+        "missingLabel": false,
+        "missingOntologyID": false,
+        "identitylessLabelAndOntology": false
+      },
+      {
+        "node": 1034,
+        "mesh": 847,
+        "parent": 1017,
+        "children": [],
+        "sourceName": "VH_F_cervical_vertebra_5",
+        "sourceLabel": "mammalian cervical vertebra 5",
+        "sourceOntologyID": "UBERON:0004614",
+        "sourceNodeType": "mesh",
+        "role": "vertebra_named_object",
+        "vertices": 9736,
+        "triangles": 19472,
+        "missingLabel": false,
+        "missingOntologyID": false,
+        "identitylessLabelAndOntology": false
+      },
+      {
+        "node": 1035,
+        "mesh": 848,
+        "parent": 1017,
+        "children": [],
+        "sourceName": "VH_F_cervical_vertebra_6",
+        "sourceLabel": "mammalian cervical vertebra 6",
+        "sourceOntologyID": "UBERON:0004615",
+        "sourceNodeType": "mesh",
+        "role": "vertebra_named_object",
+        "vertices": 9424,
+        "triangles": 18848,
+        "missingLabel": false,
+        "missingOntologyID": false,
+        "identitylessLabelAndOntology": false
+      },
+      {
+        "node": 1036,
+        "mesh": 849,
+        "parent": 1017,
+        "children": [],
+        "sourceName": "VH_F_cervical_vertebra_7",
+        "sourceLabel": "mammalian cervical vertebra 7",
+        "sourceOntologyID": "UBERON:0004616",
+        "sourceNodeType": "mesh",
+        "role": "vertebra_named_object",
+        "vertices": 8362,
+        "triangles": 16724,
+        "missingLabel": false,
+        "missingOntologyID": false,
+        "identitylessLabelAndOntology": false
+      }
+    ],
+    "relatedExcludedNodes": [],
+    "wholeBoneImportAccepted": false,
+    "notes": [
+      "Pinned older overview availability retained; current name/identifier correspondence does not establish source-to-source geometry equality."
+    ]
+  },
+  {
+    "id": "thoracic",
+    "name": "Thoracic vertebrae · T1–T12",
+    "region": "Spine",
+    "status": "existing_scene",
+    "olderOverviewAvailable": true,
+    "currentNamedCandidate": true,
+    "currentCandidateKind": "named_source_object_or_group",
+    "candidates": [
+      {
+        "node": 1018,
+        "mesh": 831,
+        "parent": 1017,
+        "children": [],
+        "sourceName": "VH_F_thoracic_vertebra_1",
+        "sourceLabel": "thoracic vertebra 1",
+        "sourceOntologyID": "UBERON:0004626",
+        "sourceNodeType": "mesh",
+        "role": "vertebra_named_object",
+        "vertices": 7546,
+        "triangles": 15084,
+        "missingLabel": false,
+        "missingOntologyID": false,
+        "identitylessLabelAndOntology": false
+      },
+      {
+        "node": 1019,
+        "mesh": 832,
+        "parent": 1017,
+        "children": [],
+        "sourceName": "VH_F_thoracic_vertebra_2",
+        "sourceLabel": "thoracic vertebra 2",
+        "sourceOntologyID": "UBERON:0004627",
+        "sourceNodeType": "mesh",
+        "role": "vertebra_named_object",
+        "vertices": 7772,
+        "triangles": 15536,
+        "missingLabel": false,
+        "missingOntologyID": false,
+        "identitylessLabelAndOntology": false
+      },
+      {
+        "node": 1020,
+        "mesh": 833,
+        "parent": 1017,
+        "children": [],
+        "sourceName": "VH_F_thoracic_vertebra_3",
+        "sourceLabel": "thoracic vertebra 3",
+        "sourceOntologyID": "UBERON:0004628",
+        "sourceNodeType": "mesh",
+        "role": "vertebra_named_object",
+        "vertices": 8120,
+        "triangles": 16232,
+        "missingLabel": false,
+        "missingOntologyID": false,
+        "identitylessLabelAndOntology": false
+      },
+      {
+        "node": 1021,
+        "mesh": 834,
+        "parent": 1017,
+        "children": [],
+        "sourceName": "VH_F_thoracic_vertebra_4",
+        "sourceLabel": "thoracic vertebra 4",
+        "sourceOntologyID": "UBERON:0004629",
+        "sourceNodeType": "mesh",
+        "role": "vertebra_named_object",
+        "vertices": 7650,
+        "triangles": 15292,
+        "missingLabel": false,
+        "missingOntologyID": false,
+        "identitylessLabelAndOntology": false
+      },
+      {
+        "node": 1022,
+        "mesh": 835,
+        "parent": 1017,
+        "children": [],
+        "sourceName": "VH_F_thoracic_vertebra_5",
+        "sourceLabel": "thoracic vertebra 5",
+        "sourceOntologyID": "UBERON:0004630",
+        "sourceNodeType": "mesh",
+        "role": "vertebra_named_object",
+        "vertices": 7927,
+        "triangles": 15846,
+        "missingLabel": false,
+        "missingOntologyID": false,
+        "identitylessLabelAndOntology": false
+      },
+      {
+        "node": 1023,
+        "mesh": 836,
+        "parent": 1017,
+        "children": [],
+        "sourceName": "VH_F_thoracic_vertebra_6",
+        "sourceLabel": "thoracic vertebra 6",
+        "sourceOntologyID": "UBERON:0004631",
+        "sourceNodeType": "mesh",
+        "role": "vertebra_named_object",
+        "vertices": 8019,
+        "triangles": 16030,
+        "missingLabel": false,
+        "missingOntologyID": false,
+        "identitylessLabelAndOntology": false
+      },
+      {
+        "node": 1024,
+        "mesh": 837,
+        "parent": 1017,
+        "children": [],
+        "sourceName": "VH_F_thoracic_vertebra_7",
+        "sourceLabel": "thoracic vertebra 7",
+        "sourceOntologyID": "UBERON:0004632",
+        "sourceNodeType": "mesh",
+        "role": "vertebra_named_object",
+        "vertices": 7928,
+        "triangles": 15848,
+        "missingLabel": false,
+        "missingOntologyID": false,
+        "identitylessLabelAndOntology": false
+      },
+      {
+        "node": 1025,
+        "mesh": 838,
+        "parent": 1017,
+        "children": [],
+        "sourceName": "VH_F_thoracic_vertebra_8",
+        "sourceLabel": "thoracic vertebra 8",
+        "sourceOntologyID": "UBERON:0011050",
+        "sourceNodeType": "mesh",
+        "role": "vertebra_named_object",
+        "vertices": 8419,
+        "triangles": 16830,
+        "missingLabel": false,
+        "missingOntologyID": false,
+        "identitylessLabelAndOntology": false
+      },
+      {
+        "node": 1026,
+        "mesh": 839,
+        "parent": 1017,
+        "children": [],
+        "sourceName": "VH_F_thoracic_vertebra_9",
+        "sourceLabel": "thoracic vertebra 9",
+        "sourceOntologyID": "UBERON:0004633",
+        "sourceNodeType": "mesh",
+        "role": "vertebra_named_object",
+        "vertices": 8247,
+        "triangles": 16486,
+        "missingLabel": false,
+        "missingOntologyID": false,
+        "identitylessLabelAndOntology": false
+      },
+      {
+        "node": 1027,
+        "mesh": 840,
+        "parent": 1017,
+        "children": [],
+        "sourceName": "VH_F_thoracic_vertebra_10",
+        "sourceLabel": "thoracic vertebra 10",
+        "sourceOntologyID": "UBERON:0004634",
+        "sourceNodeType": "mesh",
+        "role": "vertebra_named_object",
+        "vertices": 8205,
+        "triangles": 16402,
+        "missingLabel": false,
+        "missingOntologyID": false,
+        "identitylessLabelAndOntology": false
+      },
+      {
+        "node": 1028,
+        "mesh": 841,
+        "parent": 1017,
+        "children": [],
+        "sourceName": "VH_F_thoracic_vertebra_11",
+        "sourceLabel": "thoracic vertebra 11",
+        "sourceOntologyID": "UBERON:0004635",
+        "sourceNodeType": "mesh",
+        "role": "vertebra_named_object",
+        "vertices": 7811,
+        "triangles": 15614,
+        "missingLabel": false,
+        "missingOntologyID": false,
+        "identitylessLabelAndOntology": false
+      },
+      {
+        "node": 1029,
+        "mesh": 842,
+        "parent": 1017,
+        "children": [],
+        "sourceName": "VH_F_thoracic_vertebra_12",
+        "sourceLabel": "thoracic vertebra 12",
+        "sourceOntologyID": "UBERON:0004636",
+        "sourceNodeType": "mesh",
+        "role": "vertebra_named_object",
+        "vertices": 8872,
+        "triangles": 17736,
+        "missingLabel": false,
+        "missingOntologyID": false,
+        "identitylessLabelAndOntology": false
+      }
+    ],
+    "relatedExcludedNodes": [],
+    "wholeBoneImportAccepted": false,
+    "notes": [
+      "Pinned older overview availability retained; current name/identifier correspondence does not establish source-to-source geometry equality."
+    ]
+  },
+  {
+    "id": "lumbar",
+    "name": "Lumbar vertebrae",
+    "region": "Spine",
+    "status": "existing_scene",
+    "olderOverviewAvailable": true,
+    "currentNamedCandidate": true,
+    "currentCandidateKind": "named_source_object_or_group",
+    "candidates": [
+      {
+        "node": 1042,
+        "mesh": 855,
+        "parent": 1017,
+        "children": [],
+        "sourceName": "VH_F_lumbar_vertebra_1",
+        "sourceLabel": "lumbar vertebra 1",
+        "sourceOntologyID": "UBERON:0004617",
+        "sourceNodeType": "mesh",
+        "role": "vertebra_named_object",
+        "vertices": 9108,
+        "triangles": 18208,
+        "missingLabel": false,
+        "missingOntologyID": false,
+        "identitylessLabelAndOntology": false
+      },
+      {
+        "node": 1041,
+        "mesh": 854,
+        "parent": 1017,
+        "children": [],
+        "sourceName": "VH_F_lumbar_vertebra_2",
+        "sourceLabel": "lumbar vertebra 2",
+        "sourceOntologyID": "UBERON:0004618",
+        "sourceNodeType": "mesh",
+        "role": "vertebra_named_object",
+        "vertices": 8810,
+        "triangles": 17612,
+        "missingLabel": false,
+        "missingOntologyID": false,
+        "identitylessLabelAndOntology": false
+      },
+      {
+        "node": 1040,
+        "mesh": 853,
+        "parent": 1017,
+        "children": [],
+        "sourceName": "VH_F_lumbar_vertebra_3",
+        "sourceLabel": "lumbar vertebra 3",
+        "sourceOntologyID": "UBERON:0004619",
+        "sourceNodeType": "mesh",
+        "role": "vertebra_named_object",
+        "vertices": 9274,
+        "triangles": 18540,
+        "missingLabel": false,
+        "missingOntologyID": false,
+        "identitylessLabelAndOntology": false
+      },
+      {
+        "node": 1039,
+        "mesh": 852,
+        "parent": 1017,
+        "children": [],
+        "sourceName": "VH_F_lumbar_vertebra_4",
+        "sourceLabel": "lumbar vertebra 4",
+        "sourceOntologyID": "UBERON:0004620",
+        "sourceNodeType": "mesh",
+        "role": "vertebra_named_object",
+        "vertices": 9623,
+        "triangles": 19238,
+        "missingLabel": false,
+        "missingOntologyID": false,
+        "identitylessLabelAndOntology": false
+      },
+      {
+        "node": 1038,
+        "mesh": 851,
+        "parent": 1017,
+        "children": [],
+        "sourceName": "VH_F_lumbar_vertebra_5",
+        "sourceLabel": "lumbar vertebra 5",
+        "sourceOntologyID": "UBERON:0004621",
+        "sourceNodeType": "mesh",
+        "role": "vertebra_named_object",
+        "vertices": 9005,
+        "triangles": 18002,
+        "missingLabel": false,
+        "missingOntologyID": false,
+        "identitylessLabelAndOntology": false
+      },
+      {
+        "node": 1037,
+        "mesh": 850,
+        "parent": 1017,
+        "children": [],
+        "sourceName": "VH_F_lumbar_vertebra_6",
+        "sourceLabel": "-",
+        "sourceOntologyID": "-",
+        "sourceNodeType": "mesh",
+        "role": "vertebra_source_name_only",
+        "vertices": 8934,
+        "triangles": 17860,
+        "missingLabel": true,
+        "missingOntologyID": true,
+        "identitylessLabelAndOntology": true
+      }
+    ],
+    "relatedExcludedNodes": [],
+    "wholeBoneImportAccepted": false,
+    "notes": [
+      "Pinned older overview availability retained; current name/identifier correspondence does not establish source-to-source geometry equality.",
+      "Six source-named lumbar objects; node1037 has label and ontologyid \"-\". Keep named L6 as identity-unresolved, with no renumbering or inference of a normal six-vertebra human pattern."
+    ]
+  },
+  {
+    "id": "sacrum",
+    "name": "Sacrum",
+    "region": "Pelvis",
+    "status": "existing_scene",
+    "olderOverviewAvailable": true,
+    "currentNamedCandidate": true,
+    "currentCandidateKind": "named_source_object_or_group",
+    "candidates": [
+      {
+        "node": 1007,
+        "mesh": 825,
+        "parent": 1006,
+        "children": [],
+        "sourceName": "VH_F_sacrum",
+        "sourceLabel": "fused sacrum",
+        "sourceOntologyID": "UBERON:0003690",
+        "sourceNodeType": "mesh",
+        "role": "sacrum_named_object",
+        "vertices": 9786,
+        "triangles": 19636,
+        "missingLabel": false,
+        "missingOntologyID": false,
+        "identitylessLabelAndOntology": false
+      }
+    ],
+    "relatedExcludedNodes": [],
+    "wholeBoneImportAccepted": false,
+    "notes": [
+      "Pinned older overview availability retained; current name/identifier correspondence does not establish source-to-source geometry equality."
+    ]
+  },
+  {
+    "id": "sternum",
+    "name": "Sternum",
+    "region": "Thorax",
+    "status": "qualified_candidate",
+    "olderOverviewAvailable": false,
+    "currentNamedCandidate": true,
+    "currentCandidateKind": "sternal_objects_with_unresolved_scope",
+    "candidates": [
+      {
+        "node": 1004,
+        "mesh": 823,
+        "parent": 1003,
+        "children": [],
+        "sourceName": "VH_F_sternum",
+        "sourceLabel": "sternum",
+        "sourceOntologyID": "UBERON:0000975",
+        "sourceNodeType": "mesh",
+        "role": "sternum_named_object_completeness_unresolved",
+        "vertices": 4265,
+        "triangles": 8526,
+        "missingLabel": false,
+        "missingOntologyID": false,
+        "identitylessLabelAndOntology": false
+      },
+      {
+        "node": 1005,
+        "mesh": 824,
+        "parent": 1003,
+        "children": [],
+        "sourceName": "VH_F_manubrium",
+        "sourceLabel": "manubrium",
+        "sourceOntologyID": "UBERON:2001553",
+        "sourceNodeType": "mesh",
+        "role": "manubrium_named_part_ontology_conflict",
+        "vertices": 2520,
+        "triangles": 5036,
+        "missingLabel": false,
+        "missingOntologyID": false,
+        "identitylessLabelAndOntology": false
+      }
+    ],
+    "relatedExcludedNodes": [],
+    "wholeBoneImportAccepted": false,
+    "notes": [
+      "Node1004 is source-labelled sternum; whole-bone completeness unresolved. Node1005 is source-labelled manubrium but UBERON:2001553 has retained teleost-ontology conflict. Existing standalone sternum audit is linked; neither changes the overview."
+    ]
+  },
+  {
+    "id": "left-ribs",
+    "name": "Left ribs",
+    "region": "Thorax",
+    "status": "no_named_candidate",
+    "olderOverviewAvailable": false,
+    "currentNamedCandidate": false,
+    "currentCandidateKind": "none",
+    "candidates": [],
+    "relatedExcludedNodes": [],
+    "wholeBoneImportAccepted": false,
+    "notes": [
+      "No named target-bone candidate identified in the full assembly metadata scan; unlabelled geometry was not anatomically classified."
+    ]
+  },
+  {
+    "id": "left-clavicle",
+    "name": "Left clavicle",
+    "region": "Shoulder",
+    "status": "no_named_candidate",
+    "olderOverviewAvailable": false,
+    "currentNamedCandidate": false,
+    "currentCandidateKind": "none",
+    "candidates": [],
+    "relatedExcludedNodes": [],
+    "wholeBoneImportAccepted": false,
+    "notes": [
+      "No named target-bone candidate identified in the full assembly metadata scan; unlabelled geometry was not anatomically classified."
+    ]
+  },
+  {
+    "id": "left-scapula",
+    "name": "Left scapula",
+    "region": "Shoulder",
+    "status": "no_named_candidate",
+    "olderOverviewAvailable": false,
+    "currentNamedCandidate": false,
+    "currentCandidateKind": "none",
+    "candidates": [],
+    "relatedExcludedNodes": [],
+    "wholeBoneImportAccepted": false,
+    "notes": [
+      "No named target-bone candidate identified in the full assembly metadata scan; unlabelled geometry was not anatomically classified."
+    ]
+  },
+  {
+    "id": "left-humerus",
+    "name": "Left humerus",
+    "region": "Upper limb",
+    "status": "no_named_candidate",
+    "olderOverviewAvailable": false,
+    "currentNamedCandidate": false,
+    "currentCandidateKind": "none",
+    "candidates": [],
+    "relatedExcludedNodes": [],
+    "wholeBoneImportAccepted": false,
+    "notes": [
+      "No named target-bone candidate identified in the full assembly metadata scan; unlabelled geometry was not anatomically classified."
+    ]
+  },
+  {
+    "id": "left-radius",
+    "name": "Left radius",
+    "region": "Upper limb",
+    "status": "no_named_candidate",
+    "olderOverviewAvailable": false,
+    "currentNamedCandidate": false,
+    "currentCandidateKind": "none",
+    "candidates": [],
+    "relatedExcludedNodes": [],
+    "wholeBoneImportAccepted": false,
+    "notes": [
+      "No named target-bone candidate identified in the full assembly metadata scan; unlabelled geometry was not anatomically classified."
+    ]
+  },
+  {
+    "id": "left-ulna",
+    "name": "Left ulna",
+    "region": "Upper limb",
+    "status": "no_named_candidate",
+    "olderOverviewAvailable": false,
+    "currentNamedCandidate": false,
+    "currentCandidateKind": "none",
+    "candidates": [],
+    "relatedExcludedNodes": [],
+    "wholeBoneImportAccepted": false,
+    "notes": [
+      "No named target-bone candidate identified in the full assembly metadata scan; unlabelled geometry was not anatomically classified."
+    ]
+  },
+  {
+    "id": "left-hand",
+    "name": "Left hand bones",
+    "region": "Upper limb",
+    "status": "no_named_candidate",
+    "olderOverviewAvailable": false,
+    "currentNamedCandidate": false,
+    "currentCandidateKind": "none",
+    "candidates": [],
+    "relatedExcludedNodes": [],
+    "wholeBoneImportAccepted": false,
+    "notes": [
+      "No named target-bone candidate identified in the full assembly metadata scan; unlabelled geometry was not anatomically classified."
+    ]
+  },
+  {
+    "id": "left-hip",
+    "name": "Left hip bone",
+    "region": "Pelvis",
+    "status": "existing_scene",
+    "olderOverviewAvailable": true,
+    "currentNamedCandidate": false,
+    "currentCandidateKind": "none",
+    "candidates": [],
+    "relatedExcludedNodes": [
+      1012,
+      1014
+    ],
+    "wholeBoneImportAccepted": false,
+    "notes": [
+      "Pinned older overview availability retained; current name/identifier correspondence does not establish source-to-source geometry equality.",
+      "Current named iliac compact/trabecular tissue meshes are related evidence only; no complete hip-bone candidate or named current ischium/pubis bone object is established."
+    ]
+  },
+  {
+    "id": "left-femur",
+    "name": "Left femur",
+    "region": "Lower limb",
+    "status": "qualified_candidate",
+    "olderOverviewAvailable": false,
+    "currentNamedCandidate": true,
+    "currentCandidateKind": "knee_regional_object",
+    "candidates": [
+      {
+        "node": 1141,
+        "mesh": 937,
+        "parent": 1140,
+        "children": [
+          1142,
+          1145,
+          1146,
+          1147,
+          1148,
+          1149,
+          1150
+        ],
+        "sourceName": "VH_F_femur_L",
+        "sourceLabel": "Left femur",
+        "sourceOntologyID": "FMA:24475",
+        "sourceNodeType": "mesh",
+        "role": "regional_knee_long_bone_object_whole_bone_unestablished",
+        "vertices": 4517,
+        "triangles": 8916,
+        "missingLabel": false,
+        "missingOntologyID": false,
+        "identitylessLabelAndOntology": false
+      }
+    ],
+    "relatedExcludedNodes": [],
+    "wholeBoneImportAccepted": false,
+    "notes": [
+      "Knee-regional source object; source whole-bone label is retained verbatim, but it is not accepted as complete long-bone coverage or an overview import candidate."
+    ]
+  },
+  {
+    "id": "left-patella",
+    "name": "Left patella",
+    "region": "Lower limb",
+    "status": "existing_scene",
+    "olderOverviewAvailable": true,
+    "currentNamedCandidate": true,
+    "currentCandidateKind": "named_source_object_or_group",
+    "candidates": [
+      {
+        "node": 1157,
+        "mesh": 953,
+        "parent": 1140,
+        "children": [],
+        "sourceName": "VH_F_patella_L",
+        "sourceLabel": "Left patella",
+        "sourceOntologyID": "FMA:24487",
+        "sourceNodeType": "mesh",
+        "role": "patella_named_object",
+        "vertices": 209,
+        "triangles": 414,
+        "missingLabel": false,
+        "missingOntologyID": false,
+        "identitylessLabelAndOntology": false
+      }
+    ],
+    "relatedExcludedNodes": [],
+    "wholeBoneImportAccepted": false,
+    "notes": [
+      "Pinned older overview availability retained; current name/identifier correspondence does not establish source-to-source geometry equality."
+    ]
+  },
+  {
+    "id": "left-tibia",
+    "name": "Left tibia",
+    "region": "Lower limb",
+    "status": "qualified_candidate",
+    "olderOverviewAvailable": false,
+    "currentNamedCandidate": true,
+    "currentCandidateKind": "knee_regional_object",
+    "candidates": [
+      {
+        "node": 1158,
+        "mesh": 954,
+        "parent": 1140,
+        "children": [],
+        "sourceName": "VH_F_tibia_L",
+        "sourceLabel": "Left tibia",
+        "sourceOntologyID": "FMA:24478",
+        "sourceNodeType": "mesh",
+        "role": "regional_knee_long_bone_object_whole_bone_unestablished",
+        "vertices": 1747,
+        "triangles": 3490,
+        "missingLabel": false,
+        "missingOntologyID": false,
+        "identitylessLabelAndOntology": false
+      }
+    ],
+    "relatedExcludedNodes": [],
+    "wholeBoneImportAccepted": false,
+    "notes": [
+      "Knee-regional source object; source whole-bone label is retained verbatim, but it is not accepted as complete long-bone coverage or an overview import candidate."
+    ]
+  },
+  {
+    "id": "left-fibula",
+    "name": "Left fibula",
+    "region": "Lower limb",
+    "status": "qualified_candidate",
+    "olderOverviewAvailable": false,
+    "currentNamedCandidate": true,
+    "currentCandidateKind": "knee_regional_object",
+    "candidates": [
+      {
+        "node": 1159,
+        "mesh": 955,
+        "parent": 1140,
+        "children": [],
+        "sourceName": "VH_F_fibula_L",
+        "sourceLabel": "Left fibula",
+        "sourceOntologyID": "FMA:24481",
+        "sourceNodeType": "mesh",
+        "role": "regional_knee_long_bone_object_whole_bone_unestablished",
+        "vertices": 607,
+        "triangles": 1210,
+        "missingLabel": false,
+        "missingOntologyID": false,
+        "identitylessLabelAndOntology": false
+      }
+    ],
+    "relatedExcludedNodes": [],
+    "wholeBoneImportAccepted": false,
+    "notes": [
+      "Knee-regional source object; source whole-bone label is retained verbatim, but it is not accepted as complete long-bone coverage or an overview import candidate."
+    ]
+  },
+  {
+    "id": "left-foot",
+    "name": "Left foot bones",
+    "region": "Lower limb",
+    "status": "no_named_candidate",
+    "olderOverviewAvailable": false,
+    "currentNamedCandidate": false,
+    "currentCandidateKind": "none",
+    "candidates": [],
+    "relatedExcludedNodes": [],
+    "wholeBoneImportAccepted": false,
+    "notes": [
+      "No named target-bone candidate identified in the full assembly metadata scan; unlabelled geometry was not anatomically classified."
+    ]
+  },
+  {
+    "id": "right-ribs",
+    "name": "Right ribs",
+    "region": "Thorax",
+    "status": "no_named_candidate",
+    "olderOverviewAvailable": false,
+    "currentNamedCandidate": false,
+    "currentCandidateKind": "none",
+    "candidates": [],
+    "relatedExcludedNodes": [],
+    "wholeBoneImportAccepted": false,
+    "notes": [
+      "No named target-bone candidate identified in the full assembly metadata scan; unlabelled geometry was not anatomically classified."
+    ]
+  },
+  {
+    "id": "right-clavicle",
+    "name": "Right clavicle",
+    "region": "Shoulder",
+    "status": "no_named_candidate",
+    "olderOverviewAvailable": false,
+    "currentNamedCandidate": false,
+    "currentCandidateKind": "none",
+    "candidates": [],
+    "relatedExcludedNodes": [],
+    "wholeBoneImportAccepted": false,
+    "notes": [
+      "No named target-bone candidate identified in the full assembly metadata scan; unlabelled geometry was not anatomically classified."
+    ]
+  },
+  {
+    "id": "right-scapula",
+    "name": "Right scapula",
+    "region": "Shoulder",
+    "status": "no_named_candidate",
+    "olderOverviewAvailable": false,
+    "currentNamedCandidate": false,
+    "currentCandidateKind": "none",
+    "candidates": [],
+    "relatedExcludedNodes": [],
+    "wholeBoneImportAccepted": false,
+    "notes": [
+      "No named target-bone candidate identified in the full assembly metadata scan; unlabelled geometry was not anatomically classified."
+    ]
+  },
+  {
+    "id": "right-humerus",
+    "name": "Right humerus",
+    "region": "Upper limb",
+    "status": "no_named_candidate",
+    "olderOverviewAvailable": false,
+    "currentNamedCandidate": false,
+    "currentCandidateKind": "none",
+    "candidates": [],
+    "relatedExcludedNodes": [],
+    "wholeBoneImportAccepted": false,
+    "notes": [
+      "No named target-bone candidate identified in the full assembly metadata scan; unlabelled geometry was not anatomically classified."
+    ]
+  },
+  {
+    "id": "right-radius",
+    "name": "Right radius",
+    "region": "Upper limb",
+    "status": "no_named_candidate",
+    "olderOverviewAvailable": false,
+    "currentNamedCandidate": false,
+    "currentCandidateKind": "none",
+    "candidates": [],
+    "relatedExcludedNodes": [],
+    "wholeBoneImportAccepted": false,
+    "notes": [
+      "No named target-bone candidate identified in the full assembly metadata scan; unlabelled geometry was not anatomically classified."
+    ]
+  },
+  {
+    "id": "right-ulna",
+    "name": "Right ulna",
+    "region": "Upper limb",
+    "status": "no_named_candidate",
+    "olderOverviewAvailable": false,
+    "currentNamedCandidate": false,
+    "currentCandidateKind": "none",
+    "candidates": [],
+    "relatedExcludedNodes": [],
+    "wholeBoneImportAccepted": false,
+    "notes": [
+      "No named target-bone candidate identified in the full assembly metadata scan; unlabelled geometry was not anatomically classified."
+    ]
+  },
+  {
+    "id": "right-hand",
+    "name": "Right hand bones",
+    "region": "Upper limb",
+    "status": "no_named_candidate",
+    "olderOverviewAvailable": false,
+    "currentNamedCandidate": false,
+    "currentCandidateKind": "none",
+    "candidates": [],
+    "relatedExcludedNodes": [],
+    "wholeBoneImportAccepted": false,
+    "notes": [
+      "No named target-bone candidate identified in the full assembly metadata scan; unlabelled geometry was not anatomically classified."
+    ]
+  },
+  {
+    "id": "right-hip",
+    "name": "Right hip bone",
+    "region": "Pelvis",
+    "status": "existing_scene",
+    "olderOverviewAvailable": true,
+    "currentNamedCandidate": false,
+    "currentCandidateKind": "none",
+    "candidates": [],
+    "relatedExcludedNodes": [
+      1011,
+      1015
+    ],
+    "wholeBoneImportAccepted": false,
+    "notes": [
+      "Pinned older overview availability retained; current name/identifier correspondence does not establish source-to-source geometry equality.",
+      "Current named iliac compact/trabecular tissue meshes are related evidence only; no complete hip-bone candidate or named current ischium/pubis bone object is established."
+    ]
+  },
+  {
+    "id": "right-femur",
+    "name": "Right femur",
+    "region": "Lower limb",
+    "status": "qualified_candidate",
+    "olderOverviewAvailable": false,
+    "currentNamedCandidate": true,
+    "currentCandidateKind": "knee_regional_object",
+    "candidates": [
+      {
+        "node": 1111,
+        "mesh": 911,
+        "parent": 1110,
+        "children": [
+          1112,
+          1113,
+          1114,
+          1121,
+          1124,
+          1125,
+          1126
+        ],
+        "sourceName": "VH_F_femur_R",
+        "sourceLabel": "Right femur",
+        "sourceOntologyID": "FMA:24474",
+        "sourceNodeType": "mesh",
+        "role": "regional_knee_long_bone_object_whole_bone_unestablished",
+        "vertices": 4517,
+        "triangles": 8916,
+        "missingLabel": false,
+        "missingOntologyID": false,
+        "identitylessLabelAndOntology": false
+      }
+    ],
+    "relatedExcludedNodes": [],
+    "wholeBoneImportAccepted": false,
+    "notes": [
+      "Knee-regional source object; source whole-bone label is retained verbatim, but it is not accepted as complete long-bone coverage or an overview import candidate."
+    ]
+  },
+  {
+    "id": "right-patella",
+    "name": "Right patella",
+    "region": "Lower limb",
+    "status": "existing_scene",
+    "olderOverviewAvailable": true,
+    "currentNamedCandidate": true,
+    "currentCandidateKind": "named_source_object_or_group",
+    "candidates": [
+      {
+        "node": 1129,
+        "mesh": 929,
+        "parent": 1110,
+        "children": [],
+        "sourceName": "VH_F_patella_R",
+        "sourceLabel": "Right patella",
+        "sourceOntologyID": "FMA:24486",
+        "sourceNodeType": "mesh",
+        "role": "patella_named_object",
+        "vertices": 209,
+        "triangles": 414,
+        "missingLabel": false,
+        "missingOntologyID": false,
+        "identitylessLabelAndOntology": false
+      }
+    ],
+    "relatedExcludedNodes": [],
+    "wholeBoneImportAccepted": false,
+    "notes": [
+      "Pinned older overview availability retained; current name/identifier correspondence does not establish source-to-source geometry equality."
+    ]
+  },
+  {
+    "id": "right-tibia",
+    "name": "Right tibia",
+    "region": "Lower limb",
+    "status": "qualified_candidate",
+    "olderOverviewAvailable": false,
+    "currentNamedCandidate": true,
+    "currentCandidateKind": "knee_regional_object",
+    "candidates": [
+      {
+        "node": 1127,
+        "mesh": 927,
+        "parent": 1110,
+        "children": [],
+        "sourceName": "VH_F_tibia_R",
+        "sourceLabel": "Right tibia",
+        "sourceOntologyID": "FMA:24477",
+        "sourceNodeType": "mesh",
+        "role": "regional_knee_long_bone_object_whole_bone_unestablished",
+        "vertices": 1747,
+        "triangles": 3490,
+        "missingLabel": false,
+        "missingOntologyID": false,
+        "identitylessLabelAndOntology": false
+      }
+    ],
+    "relatedExcludedNodes": [],
+    "wholeBoneImportAccepted": false,
+    "notes": [
+      "Knee-regional source object; source whole-bone label is retained verbatim, but it is not accepted as complete long-bone coverage or an overview import candidate."
+    ]
+  },
+  {
+    "id": "right-fibula",
+    "name": "Right fibula",
+    "region": "Lower limb",
+    "status": "qualified_candidate",
+    "olderOverviewAvailable": false,
+    "currentNamedCandidate": true,
+    "currentCandidateKind": "knee_regional_object",
+    "candidates": [
+      {
+        "node": 1128,
+        "mesh": 928,
+        "parent": 1110,
+        "children": [],
+        "sourceName": "VH_F_fibula_R",
+        "sourceLabel": "Right fibula",
+        "sourceOntologyID": "FMA:24480",
+        "sourceNodeType": "mesh",
+        "role": "regional_knee_long_bone_object_whole_bone_unestablished",
+        "vertices": 607,
+        "triangles": 1210,
+        "missingLabel": false,
+        "missingOntologyID": false,
+        "identitylessLabelAndOntology": false
+      }
+    ],
+    "relatedExcludedNodes": [],
+    "wholeBoneImportAccepted": false,
+    "notes": [
+      "Knee-regional source object; source whole-bone label is retained verbatim, but it is not accepted as complete long-bone coverage or an overview import candidate."
+    ]
+  },
+  {
+    "id": "right-foot",
+    "name": "Right foot bones",
+    "region": "Lower limb",
+    "status": "no_named_candidate",
+    "olderOverviewAvailable": false,
+    "currentNamedCandidate": false,
+    "currentCandidateKind": "none",
+    "candidates": [],
+    "relatedExcludedNodes": [],
+    "wholeBoneImportAccepted": false,
+    "notes": [
+      "No named target-bone candidate identified in the full assembly metadata scan; unlabelled geometry was not anatomically classified."
+    ]
+  }
+]

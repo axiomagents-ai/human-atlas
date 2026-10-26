@@ -1,0 +1,76 @@
+{
+  "version": "0.39.0",
+  "date": "2026-10-26",
+  "reviewStatus": "draft",
+  "expertReviewer": null,
+  "medicalApproval": false,
+  "browserTested": false,
+  "geometryImported": 0,
+  "priorGLBsPreserved": 51,
+  "sourcePacketManifestSHA256": "1f6bda6ba58dbc2091d10eb44e4133ee3c02815029466b77ae48432781b38b7a",
+  "inventorySHA256": "339c70d95293eb432b2c6101a2cad67263452eb5c05290d08a71430f1588d10c",
+  "sourceOriginalSHA256": "95f0c3d2f918582608692ca1139e8bdb18c147a16470e9ee9af8b276bd77c422",
+  "sourceJSONSHA256": "452bfabd8a5b3481b792fc3d3e07f4ab6ab1fd315f5cbb9d2368e8b5c46c3d08",
+  "counts": {
+    "rows": 50,
+    "olderOverviewAvailable": 11,
+    "statusCounts": {
+      "existing_scene": 11,
+      "no_named_candidate": 32,
+      "qualified_candidate": 7
+    },
+    "currentNamedCandidateRows": 16,
+    "currentCandidateObjects": 37,
+    "newQualifiedRows": [
+      "sternum",
+      "left-femur",
+      "left-tibia",
+      "left-fibula",
+      "right-femur",
+      "right-tibia",
+      "right-fibula"
+    ],
+    "newWholeBoneImportsAccepted": 0,
+    "wholeBodyFemaleCoverageUnchanged": "11/50",
+    "runtimeGLBsUnchanged": 51
+  },
+  "lumbarRecords": [
+    {
+      "node": 1037,
+      "mesh": 850,
+      "name": "VH_F_lumbar_vertebra_6",
+      "label": "-",
+      "concept": "-",
+      "role": "Source numbering / identity unresolved"
+    },
+    {
+      "node": 1091,
+      "mesh": 897,
+      "name": "VH_F_nucleus_pulposus_of_intervertebral_disk_of_sixth_lumbar_vertebra",
+      "label": "nucleus pulposus of intervertebral disk of sixth lumbar vertebra",
+      "concept": "-",
+      "role": "Source numbering / identity unresolved"
+    },
+    {
+      "node": 1098,
+      "mesh": 903,
+      "name": "VH_F_intervertebral_disk_of_sixth_lumbar_vertebra",
+      "label": "intervertebral disk of sixth lumbar vertebra",
+      "concept": "UBERON:0007255",
+      "role": "Source numbering / identity unresolved"
+    }
+  ],
+  "scope": [
+    "All50 pinned curriculum entries compared with the retained current HRA united-femalev1.10 assembly metadata:1160nodes/956meshes. Skeletal subtree1003 has96nodes/81meshobjects; lower-limb subtree1099 has61nodes/52meshobjects. These are source-object counts, not bone counts.",
+    "Current source labels, identifiers, hierarchy and roles are separate from pinned older overview availability. Existing11/50 coverage and all51runtimeGLBs are preserved. Seven gap rows have qualified related candidates;32gap rows have no named target candidate in the bounded search.",
+    "The full original374505632-byte source is reused from retained gzipchunks; exact JSON correspondence and originalSHA verified. Fullcatalogue, rawfields, semantic searches, older-runtimeJSON, immutable input snapshots and reproducible audit remain outside runtime."
+  ],
+  "limitations": [
+    "No new geometry, accepted whole-bone candidate, source repair, registration, rescaling or replacement. Current named objects do not prove complete bones or old/new geometric equality.",
+    "Hip rows remain mapped in the older overview from ilium/ischium/pubis components. Current iliac compact/trabecular tissues are related excluded evidence, not complete hipbones. Six knee long-bone names are regional objects without accepted whole-bone completeness.",
+    "Source-labelled sternum completeness, manubrium ontology conflict and source overlap remain qualified by the earlier separateaudit. The current inventory does not close that gate.",
+    "Current source has25vertebra-named objects:7cervical/12thoracic/6lumbar. Lumbar6 bone identity fields are literal dashes; related nucleus lacks an ontology identity. The sixth-disc name uses genericUBERON:0007255; it does not resolve ordinal numbering or assign a donor variation.",
+    "The older full original GLB/source arrays are absent from the bounded retained repository inputs. Older comparison uses its pinned register, importer script, metadata/manifests and packaged runtimeJSON. No old source per-node extra, whole-original revalidation or old/new array equality is claimed.",
+    "No named candidate found is a bounded metadata result, not anatomical absence. Unlabelled geometry is not classified by shape. Source side is repeated only as supplied. No independent anatomy/ontology/illustration, actual3D/device, accessibility or learner acceptance."
+  ]
+}

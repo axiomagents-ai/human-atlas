@@ -1,6 +1,24 @@
-# Human Atlas — research prototype 0.38.0
+# Human Atlas — research prototype 0.39.0
 
 
+
+## Female source inventory checkpoint · 0.39.0
+
+26 October 2026. The new female-coverage.html page audits all 50 curriculum entries. Search, five coverage filters, body regions, exact source fields and links to the atlas keep three findings distinct: 11 entries mapped in the pinned overview, seven gaps with qualified related candidates, and 32 gaps without a named candidate in this bounded current-assembly search. It adds no geometry. Female whole-body coverage stays 11/50 and all 51 runtime GLBs remain byte-identical.
+
+The retained HRA united-female v1.10 assembly has 1,160 nodes and 956 meshes. Skeletal root 1003 contains 96 nodes and 81 mesh objects; lower-limb root 1099 contains 61 nodes and 52 mesh objects. These are source object counts, not bone counts. The seven qualified gap rows are sternum and bilateral femur/tibia/fibula. Knee-region objects do not establish complete long bones. Current iliac compact/trabecular tissues are excluded related evidence; the older hip mappings retain their original ilium/ischium/pubis components. Identityless geometry is not classified by shape, and no anatomical absence is claimed.
+
+Current source names count seven cervical, twelve thoracic and six lumbar vertebral objects. The sixth lumbar bone lacks its supplied label and ontology identity; its nucleus has a label but lacks an ontology identity. The sixth-disc name uses generic UBERON:0007255, which does not establish ordinal specificity. The current crosswalk does not fill the missing identities. Adjacent FMA:16037 and the C1 term were checked; the broader C1 label has atlas/C1 synonyms. The usual teaching pattern and separate primary variation study do not identify the HRA donor or validate numbering. No renumbering, diagnosis, variation assignment or sex-wide six-lumbar claim.
+
+Only the 33,963-byte inventory is deployed from the sealed source packet, at dist/sources/female-skeleton-inventory/inventory.json. Its SHA256 is 339c70d95293eb432b2c6101a2cad67263452eb5c05290d08a71430f1588d10c. The 25-member archive, catalogue, retained inputs and reproducible audit are under docs/source-archive/female-skeleton-inventory; manifest SHA256 is 1f6bda6ba58dbc2091d10eb44e4133ee3c02815029466b77ae48432781b38b7a. The full original and exact JSON chunk were reverified against the earlier retained chunks. Replaying with archived inputs regenerates the packet byte-identically after global release/provenance changes. Use audit.py --repo <repo> --out <outside-repo> --retained-inputs <packet>/archive/retained-inputs.
+
+The older full original GLB/source arrays are absent from the bounded retained inputs. Its comparison uses the pinned register, importer, metadata/manifests and packaged runtime JSON. No old per-node extras, old full-original revalidation or old/new array equality are claimed. Current skin node 6 transforms remain unapplied. Four primary reference cards and 29 raw/receipt members are retained under docs/source-archive/female-lumbar-identity; manifest SHA256 is d51f0bef4c3eaf29217118a6d22c509f1120b22df1361a529298c5f0539abb40. The PMC 203 challenge is distinct from successful Europe PMC full XML. No copied artwork or passages.
+
+Independent checks verify all 50 rows, 41 source field links, source hierarchy, lumbar fields, ontology scope and 51 prior GLB hashes. There are 11,475 canonical route/filter cases and 50 atlas selection/link guards. Browser checks cover all filter counts, search/region controls, source records, empty/outside-filter states, keyboard navigation, clipboard/reload, help, menu/card navigation and the actual coverage-gap return link. A wrapped link had an unreliable hit target; a shorter label and 40px inline-flex area fixed it. The selected correction form stayed blank; no report was prepared or submitted. Screenshot: docs/qa/female-coverage-browser.jpg.
+
+Totals remain 29 tours, 144 steps, 112 questions, 1,597 correction contexts and 42 modules; the atlas menu has 38 entries. G50/A48 are open; all 50 gates remain open, reviewers null, acceptedPhases empty and medicalApproval false. Actual 3D/Mac/iPad, accessibility, learner, independent scientific and operational acceptance remain open. Preserve the current public audience at policy revision 4; this milestone changes no access policy.
+
+Next bounded milestone: audit runtime hosting budget and lossless delivery/source retention options before importing more anatomy. Preserve all 51 GLBs, current teaching features, source identities and attribution. Avoid paid infrastructure or model degradation, and keep the 256MiB expanded cap with 1MiB reserve. Earlier female coverage and scientific/device/operational blockers remain open.
 
 ## Sternum source-audit checkpoint · 0.38.0
 

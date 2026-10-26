@@ -1,0 +1,27 @@
+{
+  "release": "0.39.0",
+  "date": "2026-10-26",
+  "status": "scoped_dom_inventory_passed",
+  "browser": "Supported cloud Chrome preview",
+  "browserTested": false,
+  "browserTextInventorySmokeTested": true,
+  "webglTested": false,
+  "medicalApproval": false,
+  "observations": [
+    "All5filter counts verified in the DOM:50all/11mapped/39gaps/7qualified/32no-named. Qualified+Lowerlimb filter returns6rows.",
+    "Identifier search UBERON:2001553 returnssternum. Exactsource1004/1005fields and preservedontologyconflict inspected.",
+    "Hipmappedold3sourcecomponents stayseparate from2currentiliac tissueobjects. Bothrelatedexclusions and no replacement qualification inspected.",
+    "Lumbar6exactdashes retained; current6sourcebone records and separate1037/1091/1098identity/ordinal evidence inspected. GenericdiscIDnotremapped.",
+    "Searchemptyresult andselected-entry-outside-filter notice verified. Resetfilters restoresallrows.",
+    "Arrow/Home/End keyboard listnavigation+Enter selectsrightfibula. Copyactualclipboard canonicalURL preservesquery/selection;reload restoredlumbar selection and1searchresult.",
+    "Selected body/right-fibula correctioncontext verified withblank form; no preparation/export/submission.",
+    "Actualfemale rightfibula gap remainednotmodelled; no substitutegeometryselected. Linkback toinventory selectedrightfibula.",
+    "Atlas38entrymenu andSources&coveragecard bothnavigate tonewpage. Helpdialog open/close verified.",
+    "Browserinspection found multilineinlinegaplink had unreliableclicktarget; shortened label and addedinline-flex40pxhitarea, thennative semanticclick passed.",
+    "Cream/green inventorylayout visuallyinspected withtotals,qualifiedfilter andfemurpartscope visible."
+  ],
+  "screenshot": "docs/qa/female-coverage-browser.jpg",
+  "limitations": [
+    "Scoped DOM/navigation only. No actual3D/device, accessibility, learner or independentanatomy/ontology/illustration acceptance. Thispageimportsnogeometry."
+  ]
+}

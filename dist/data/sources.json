@@ -2517,5 +2517,94 @@
     ],
     "section": "primary ontology authors research article",
     "use": "The ontology authors describe label collisions when ontologies are merged. Their manubrium example distinguishes an amphibian cranial structure from sternal manubrium. This explains why names alone cannot establish anatomical equivalence."
+  },
+  {
+    "id": "female-coverage-hra",
+    "title": "HRA female source coverage — pinned overview and current assembly",
+    "url": "https://humanatlas.io/3d-reference-library",
+    "section": "Pinned v1.3 overview and distinct united-female v1.10 assembly",
+    "use": "Metadata inventory only. Source naming, ontology identity and mesh scope are separate from accepted whole-bone coverage. No new geometry or cross-version registration."
+  },
+  {
+    "id": "female-source-lumbar-identity",
+    "title": "HRA united-female v1.10 — supplied lumbar source records",
+    "publisher": "HuBMAP / Human Reference Atlas",
+    "url": "https://lod.humanatlas.io/ref-organ/united-female/v1.10",
+    "kind": "primary source metadata; retained GLB JSON and official crosswalk",
+    "verification": "Retained source JSON SHA256 452bfabd8a5b3481b792fc3d3e07f4ab6ab1fd315f5cbb9d2368e8b5c46c3d08; current crosswalk checked by exact source name. Existing HTTP receipts retained; no new full-GLB download performed for this bounded audit.",
+    "originalSummary": "The assembly contains six bone objects named lumbar vertebra 1–6. Node 1037/mesh 850 has no supplied label or ontology identity; node 1091/mesh 897 has a sixth-disc nucleus label but no ontology identity. The crosswalk supplies neither missing identity. Node 1098/mesh 903 retains a sixth-disc name and label with a generic lumbar-disc identifier. These observations count source objects and leave numbering unresolved.",
+    "supports": [
+      "Source-name-only qualification for lumbar6",
+      "Preserving missing values and supplied identifiers",
+      "Source-specific count of six bone objects"
+    ],
+    "doesNotEstablish": [
+      "A usual female lumbar count, donor-level diagnosis, segmentation correctness, or project expert approval"
+    ],
+    "evidenceFiles": [
+      "archive/current-source-selected-nodes.json",
+      "archive/identity-check.json",
+      "archive/local-input-receipts.json"
+    ]
+  },
+  {
+    "id": "lumbar-disc-and-c1-ontology-scope",
+    "title": "UBERON:0007255, FMA:16037 and UBERON:0001092 — current OLS records",
+    "publisher": "Uberon and Foundational Model of Anatomy via EMBL-EBI OLS",
+    "url": "https://www.ebi.ac.uk/ols4/ontologies/uberon/classes?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0007255",
+    "additionalUrls": [
+      "https://www.ebi.ac.uk/ols4/ontologies/fma/classes?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma16037",
+      "https://www.ebi.ac.uk/ols4/ontologies/uberon/classes?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FUBERON_0001092"
+    ],
+    "kind": "primary ontology records and relation graphs",
+    "verification": "HTTP 200 term and graph JSON retained for all three records; is_obsolete is false for each.",
+    "originalSummary": "UBERON:0007255 names a generic lumbar intervertebral disc, cross-references FMA:13894 and is related by part of to the lumbar region. It specifies no sixth level. Adjacent source node 1097 uses FMA:16037, whose record identifies the fifth lumbar disc and lists L5-S1 as a synonym. Thus node 1098 has an ordinal-specificity mismatch, not proof of a wrong anatomical region. UBERON:0001092 has the label vertebral bone 1 and includes atlas, C1 and first cervical vertebra synonyms with FMA:12519; the source C1 label difference alone is not an identity conflict.",
+    "handling": "Preserve every supplied identifier and label. Do not use the generic disc identifier to assign an identity to lumbar6, renumber adjacent nodes, or diagnose a variation. Human teaching synonyms do not certify mesh anatomy.",
+    "evidenceFiles": [
+      "archive/raw/UBERON-0007255.json",
+      "archive/raw/UBERON-0007255-graph.json",
+      "archive/raw/FMA-16037.json",
+      "archive/raw/FMA-16037-graph.json",
+      "archive/raw/UBERON-0001092.json",
+      "archive/raw/UBERON-0001092-graph.json"
+    ]
+  },
+  {
+    "id": "usual-human-lumbar-reference",
+    "title": "The Vertebral Column — Anatomy and Physiology 2e, section 7.3",
+    "publisher": "OpenStax, Rice University",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "kind": "primary teaching textbook",
+    "verification": "HTTP 200 raw HTML retained; relevant vertebral regions and C1/atlas passage verified.",
+    "originalSummary": "The standard human teaching sequence describes lumbar levels L1–L5. It identifies the first cervical vertebra as the atlas. This supplies a usual reference pattern and human terminology, while the HRA six-object observation remains a separate source-specific question.",
+    "doesNotEstablish": [
+      "Which HRA source labels are correct, a donor variation, or expert acceptance of any derivative"
+    ],
+    "reuse": "Original factual paraphrase and link only. No illustration or source passage included in runtime content. Current page reports CC BY-NC-SA; no blanket older CC BY assumption.",
+    "evidenceFiles": [
+      "archive/raw/openstax-vertebral-column.html"
+    ]
+  },
+  {
+    "id": "human-count-variation-primary-study",
+    "title": "Pelvic Incidence in Spines With 4 and 6 Lumbar Vertebrae",
+    "authors": "Abola MV; Teplensky JR; Cooperman DR; Bauer JM; Liu RW",
+    "publisher": "Global Spine Journal / SAGE",
+    "published": "2019-03-03",
+    "doi": "10.1177/2192568219833029",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6745636/",
+    "kind": "primary cadaveric anatomical research study",
+    "verification": "Article readable through web retrieval. Raw PMC request returned HTTP 203 challenge, not article HTML; challenge retained honestly. Official Europe PMC fullTextXML returned HTTP 200 and contains the article title and text.",
+    "originalSummary": "The investigators screened an osteological collection and compared spines with four, five and six lumbar vertebrae. Their direct observations support the existence of variation in lumbar counts. They concern a separate collection and do not identify the HRA donor, validate the model numbering, or justify a diagnosis from object names.",
+    "doesNotEstablish": [
+      "HRA-specific lumbarization, sacralization, a numbering correction, or a sex-wide six-lumbar claim"
+    ],
+    "reuse": "Original factual summary and reference only; no article figures or passages included in runtime content. Article reports CC BY-NC-ND 4.0.",
+    "evidenceFiles": [
+      "archive/raw/abola-2019-europepmc.xml",
+      "archive/raw/abola-2019-pmc.html",
+      "archive/web-abola-verification.json",
+      "archive/download-receipts.json"
+    ]
   }
 ]

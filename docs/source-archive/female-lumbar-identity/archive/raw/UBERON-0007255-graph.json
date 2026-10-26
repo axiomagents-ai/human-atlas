@@ -1,0 +1,47 @@
+{
+  "nodes" : [ {
+    "iri" : "http://purl.obolibrary.org/obo/UBERON_0007255",
+    "label" : "intervertebral disk of lumbar vertebra"
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/UBERON_0001066",
+    "label" : "intervertebral disk"
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/UBERON_0005173",
+    "label" : "abdominal segment element"
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/UBERON_0005174",
+    "label" : "dorsal region element"
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/UBERON_2001457",
+    "label" : "postcranial axial cartilage"
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/UBERON_0006074",
+    "label" : "lumbar region of vertebral column"
+  } ],
+  "edges" : [ {
+    "source" : "http://purl.obolibrary.org/obo/UBERON_0007255",
+    "target" : "http://purl.obolibrary.org/obo/UBERON_0001066",
+    "uri" : "http://www.w3.org/2000/01/rdf-schema#subClassOf",
+    "label" : "subClassOf"
+  }, {
+    "source" : "http://purl.obolibrary.org/obo/UBERON_0007255",
+    "target" : "http://purl.obolibrary.org/obo/UBERON_0005173",
+    "uri" : "http://www.w3.org/2000/01/rdf-schema#subClassOf",
+    "label" : "subClassOf"
+  }, {
+    "source" : "http://purl.obolibrary.org/obo/UBERON_0007255",
+    "target" : "http://purl.obolibrary.org/obo/UBERON_0005174",
+    "uri" : "http://www.w3.org/2000/01/rdf-schema#subClassOf",
+    "label" : "subClassOf"
+  }, {
+    "source" : "http://purl.obolibrary.org/obo/UBERON_0007255",
+    "target" : "http://purl.obolibrary.org/obo/UBERON_2001457",
+    "uri" : "http://www.w3.org/2000/01/rdf-schema#subClassOf",
+    "label" : "subClassOf"
+  }, {
+    "source" : "http://purl.obolibrary.org/obo/UBERON_0007255",
+    "target" : "http://purl.obolibrary.org/obo/UBERON_0006074",
+    "uri" : "http://purl.obolibrary.org/obo/BFO_0000050",
+    "label" : "part of"
+  } ]
+}

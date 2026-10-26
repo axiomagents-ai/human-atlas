@@ -1,0 +1,292 @@
+{
+  "nodes" : [ {
+    "iri" : "http://purl.obolibrary.org/obo/UBERON_0001092",
+    "label" : "vertebral bone 1"
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/UBERON_0002412",
+    "label" : "vertebra"
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/UBERON_0001093",
+    "label" : "vertebral bone 2"
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/UBERON_0000219",
+    "label" : "vertebral foramen of atlas"
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/UBERON_0000220",
+    "label" : "atlanto-occipital joint"
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/UBERON_0003694",
+    "label" : "atlanto-axial joint"
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/UBERON_0003996",
+    "label" : "cervical vertebra 1 arcus anterior"
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/UBERON_0005814",
+    "label" : "arch of atlas"
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/UBERON_0007266",
+    "label" : "intervertebral disk of atlas"
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/UBERON_0007800",
+    "label" : "proatlas"
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/UBERON_0008426",
+    "label" : "transverse foramen of atlas"
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/UBERON_0008437",
+    "label" : "posterior arch of atlas"
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/UBERON_0011013",
+    "label" : "spinalis muscle"
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/UBERON_0011370",
+    "label" : "transverse process of atlas"
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/UBERON_0011465",
+    "label" : "longissimus atlantis muscle"
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/UBERON_0017157",
+    "label" : "exoccipital-atlas joint"
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/UBERON_0018328",
+    "label" : "incisura fossa"
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/UBERON_1200008",
+    "label" : "anterior arch of first cervical vertebra"
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/UBERON_1200012",
+    "label" : "anterior tubercle of first cervical vertebra"
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/UBERON_1200066",
+    "label" : "groove for vertebral artery of first cervical vertebra"
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/UBERON_1200088",
+    "label" : "inferior articular facet of first cervical vertebra"
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/UBERON_1200103",
+    "label" : "inferior articular process of first cervical vertebra"
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/UBERON_1200109",
+    "label" : "inferior vertebral notch of first cervical vertebra"
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/UBERON_1200121",
+    "label" : "lamina of first cervical vertebra"
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/UBERON_1200168",
+    "label" : "pedicle of first cervical vertebra"
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/UBERON_1200172",
+    "label" : "posterior arch of first cervical vertebra"
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/UBERON_1200206",
+    "label" : "spinous process of first cervical vertebra"
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/UBERON_1200231",
+    "label" : "superior articular facet of first cervical vertebra"
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/UBERON_1200250",
+    "label" : "superior articular process of first cervical vertebra"
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/UBERON_1200255",
+    "label" : "superior vertebral notch of first cervical vertebra"
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/UBERON_2000429",
+    "label" : "scaphium"
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/UBERON_2001392",
+    "label" : "parapophysis 1"
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/UBERON_2001983",
+    "label" : "centrum 1"
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/UBERON_3000694",
+    "label" : "atlantal cotyle"
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/UBERON_3000728",
+    "label" : "nucal keel"
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/UBERON_3000800",
+    "label" : "intercotylar space"
+  } ],
+  "edges" : [ {
+    "source" : "http://purl.obolibrary.org/obo/UBERON_0001092",
+    "target" : "http://purl.obolibrary.org/obo/UBERON_0002412",
+    "uri" : "http://www.w3.org/2000/01/rdf-schema#subClassOf",
+    "label" : "subClassOf"
+  }, {
+    "source" : "http://purl.obolibrary.org/obo/UBERON_0001092",
+    "target" : "http://purl.obolibrary.org/obo/UBERON_0001093",
+    "uri" : "http://purl.obolibrary.org/obo/BSPO_0000096",
+    "label" : "anterior to"
+  }, {
+    "source" : "http://purl.obolibrary.org/obo/UBERON_0000219",
+    "target" : "http://purl.obolibrary.org/obo/UBERON_0001092",
+    "uri" : "http://purl.obolibrary.org/obo/BFO_0000050",
+    "label" : "part of"
+  }, {
+    "source" : "http://purl.obolibrary.org/obo/UBERON_0000220",
+    "target" : "http://purl.obolibrary.org/obo/UBERON_0001092",
+    "uri" : "http://purl.obolibrary.org/obo/RO_0002176",
+    "label" : "connects"
+  }, {
+    "source" : "http://purl.obolibrary.org/obo/UBERON_0001093",
+    "target" : "http://purl.obolibrary.org/obo/UBERON_0001092",
+    "uri" : "http://purl.obolibrary.org/obo/uberon/core#anteriorly_connected_to",
+    "label" : "anteriorly connected to"
+  }, {
+    "source" : "http://purl.obolibrary.org/obo/UBERON_0003694",
+    "target" : "http://purl.obolibrary.org/obo/UBERON_0001092",
+    "uri" : "http://purl.obolibrary.org/obo/RO_0002176",
+    "label" : "connects"
+  }, {
+    "source" : "http://purl.obolibrary.org/obo/UBERON_0003996",
+    "target" : "http://purl.obolibrary.org/obo/UBERON_0001092",
+    "uri" : "http://purl.obolibrary.org/obo/BFO_0000050",
+    "label" : "part of"
+  }, {
+    "source" : "http://purl.obolibrary.org/obo/UBERON_0005814",
+    "target" : "http://purl.obolibrary.org/obo/UBERON_0001092",
+    "uri" : "http://purl.obolibrary.org/obo/BFO_0000050",
+    "label" : "part of"
+  }, {
+    "source" : "http://purl.obolibrary.org/obo/UBERON_0007266",
+    "target" : "http://purl.obolibrary.org/obo/UBERON_0001092",
+    "uri" : "http://purl.obolibrary.org/obo/RO_0002176",
+    "label" : "connects"
+  }, {
+    "source" : "http://purl.obolibrary.org/obo/UBERON_0007800",
+    "target" : "http://purl.obolibrary.org/obo/UBERON_0001092",
+    "uri" : "http://purl.obolibrary.org/obo/BSPO_0000096",
+    "label" : "anterior to"
+  }, {
+    "source" : "http://purl.obolibrary.org/obo/UBERON_0008426",
+    "target" : "http://purl.obolibrary.org/obo/UBERON_0001092",
+    "uri" : "http://purl.obolibrary.org/obo/BFO_0000050",
+    "label" : "part of"
+  }, {
+    "source" : "http://purl.obolibrary.org/obo/UBERON_0008437",
+    "target" : "http://purl.obolibrary.org/obo/UBERON_0001092",
+    "uri" : "http://purl.obolibrary.org/obo/BFO_0000050",
+    "label" : "part of"
+  }, {
+    "source" : "http://purl.obolibrary.org/obo/UBERON_0011013",
+    "target" : "http://purl.obolibrary.org/obo/UBERON_0001092",
+    "uri" : "http://purl.obolibrary.org/obo/RO_0002373",
+    "label" : "has muscle insertion"
+  }, {
+    "source" : "http://purl.obolibrary.org/obo/UBERON_0011370",
+    "target" : "http://purl.obolibrary.org/obo/UBERON_0001092",
+    "uri" : "http://purl.obolibrary.org/obo/BFO_0000050",
+    "label" : "part of"
+  }, {
+    "source" : "http://purl.obolibrary.org/obo/UBERON_0011465",
+    "target" : "http://purl.obolibrary.org/obo/UBERON_0001092",
+    "uri" : "http://purl.obolibrary.org/obo/RO_0002371",
+    "label" : "attached to"
+  }, {
+    "source" : "http://purl.obolibrary.org/obo/UBERON_0017157",
+    "target" : "http://purl.obolibrary.org/obo/UBERON_0001092",
+    "uri" : "http://purl.obolibrary.org/obo/RO_0002176",
+    "label" : "connects"
+  }, {
+    "source" : "http://purl.obolibrary.org/obo/UBERON_0018328",
+    "target" : "http://purl.obolibrary.org/obo/UBERON_0001092",
+    "uri" : "http://purl.obolibrary.org/obo/BFO_0000050",
+    "label" : "part of"
+  }, {
+    "source" : "http://purl.obolibrary.org/obo/UBERON_1200008",
+    "target" : "http://purl.obolibrary.org/obo/UBERON_0001092",
+    "uri" : "http://purl.obolibrary.org/obo/BFO_0000050",
+    "label" : "part of"
+  }, {
+    "source" : "http://purl.obolibrary.org/obo/UBERON_1200012",
+    "target" : "http://purl.obolibrary.org/obo/UBERON_0001092",
+    "uri" : "http://purl.obolibrary.org/obo/BFO_0000050",
+    "label" : "part of"
+  }, {
+    "source" : "http://purl.obolibrary.org/obo/UBERON_1200066",
+    "target" : "http://purl.obolibrary.org/obo/UBERON_0001092",
+    "uri" : "http://purl.obolibrary.org/obo/BFO_0000050",
+    "label" : "part of"
+  }, {
+    "source" : "http://purl.obolibrary.org/obo/UBERON_1200088",
+    "target" : "http://purl.obolibrary.org/obo/UBERON_0001092",
+    "uri" : "http://purl.obolibrary.org/obo/BFO_0000050",
+    "label" : "part of"
+  }, {
+    "source" : "http://purl.obolibrary.org/obo/UBERON_1200103",
+    "target" : "http://purl.obolibrary.org/obo/UBERON_0001092",
+    "uri" : "http://purl.obolibrary.org/obo/BFO_0000050",
+    "label" : "part of"
+  }, {
+    "source" : "http://purl.obolibrary.org/obo/UBERON_1200109",
+    "target" : "http://purl.obolibrary.org/obo/UBERON_0001092",
+    "uri" : "http://purl.obolibrary.org/obo/BFO_0000050",
+    "label" : "part of"
+  }, {
+    "source" : "http://purl.obolibrary.org/obo/UBERON_1200121",
+    "target" : "http://purl.obolibrary.org/obo/UBERON_0001092",
+    "uri" : "http://purl.obolibrary.org/obo/BFO_0000050",
+    "label" : "part of"
+  }, {
+    "source" : "http://purl.obolibrary.org/obo/UBERON_1200168",
+    "target" : "http://purl.obolibrary.org/obo/UBERON_0001092",
+    "uri" : "http://purl.obolibrary.org/obo/BFO_0000050",
+    "label" : "part of"
+  }, {
+    "source" : "http://purl.obolibrary.org/obo/UBERON_1200172",
+    "target" : "http://purl.obolibrary.org/obo/UBERON_0001092",
+    "uri" : "http://purl.obolibrary.org/obo/BFO_0000050",
+    "label" : "part of"
+  }, {
+    "source" : "http://purl.obolibrary.org/obo/UBERON_1200206",
+    "target" : "http://purl.obolibrary.org/obo/UBERON_0001092",
+    "uri" : "http://purl.obolibrary.org/obo/BFO_0000050",
+    "label" : "part of"
+  }, {
+    "source" : "http://purl.obolibrary.org/obo/UBERON_1200231",
+    "target" : "http://purl.obolibrary.org/obo/UBERON_0001092",
+    "uri" : "http://purl.obolibrary.org/obo/BFO_0000050",
+    "label" : "part of"
+  }, {
+    "source" : "http://purl.obolibrary.org/obo/UBERON_1200250",
+    "target" : "http://purl.obolibrary.org/obo/UBERON_0001092",
+    "uri" : "http://purl.obolibrary.org/obo/BFO_0000050",
+    "label" : "part of"
+  }, {
+    "source" : "http://purl.obolibrary.org/obo/UBERON_1200255",
+    "target" : "http://purl.obolibrary.org/obo/UBERON_0001092",
+    "uri" : "http://purl.obolibrary.org/obo/BFO_0000050",
+    "label" : "part of"
+  }, {
+    "source" : "http://purl.obolibrary.org/obo/UBERON_2000429",
+    "target" : "http://purl.obolibrary.org/obo/UBERON_0001092",
+    "uri" : "http://purl.obolibrary.org/obo/BFO_0000050",
+    "label" : "part of"
+  }, {
+    "source" : "http://purl.obolibrary.org/obo/UBERON_2001392",
+    "target" : "http://purl.obolibrary.org/obo/UBERON_0001092",
+    "uri" : "http://purl.obolibrary.org/obo/BFO_0000050",
+    "label" : "part of"
+  }, {
+    "source" : "http://purl.obolibrary.org/obo/UBERON_2001983",
+    "target" : "http://purl.obolibrary.org/obo/UBERON_0001092",
+    "uri" : "http://purl.obolibrary.org/obo/BFO_0000050",
+    "label" : "part of"
+  }, {
+    "source" : "http://purl.obolibrary.org/obo/UBERON_3000694",
+    "target" : "http://purl.obolibrary.org/obo/UBERON_0001092",
+    "uri" : "http://purl.obolibrary.org/obo/BFO_0000050",
+    "label" : "part of"
+  }, {
+    "source" : "http://purl.obolibrary.org/obo/UBERON_3000728",
+    "target" : "http://purl.obolibrary.org/obo/UBERON_0001092",
+    "uri" : "http://purl.obolibrary.org/obo/BFO_0000050",
+    "label" : "part of"
+  }, {
+    "source" : "http://purl.obolibrary.org/obo/UBERON_3000800",
+    "target" : "http://purl.obolibrary.org/obo/UBERON_0001092",
+    "uri" : "http://purl.obolibrary.org/obo/BFO_0000050",
+    "label" : "part of"
+  } ]
+}

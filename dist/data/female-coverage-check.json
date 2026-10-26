@@ -1,0 +1,36 @@
+{
+  "release": "0.39.0",
+  "status": "passed",
+  "curriculumRows": 50,
+  "mappedAtlasEntries": 11,
+  "atlasGaps": 39,
+  "qualifiedCandidateRows": 7,
+  "noNamedCandidateRows": 32,
+  "currentCandidateObjects": 37,
+  "relatedExcludedObjects": 4,
+  "sourceFieldLinksVerified": 41,
+  "sourceNodesVerified": 1160,
+  "sourceMeshesVerified": 956,
+  "skeletalSubtreeMeshNodes": 81,
+  "lowerLimbSubtreeMeshNodes": 52,
+  "lumbarNumberingResolved": false,
+  "priorGLBsPreserved": 51,
+  "geometryImported": 0,
+  "medicalApproval": false,
+  "browserTested": false,
+  "routeCases": 11475,
+  "atlasLinksChecked": 50,
+  "filterCounts": {
+    "all": 50,
+    "mapped": 11,
+    "gaps": 39,
+    "qualified": 7,
+    "no-candidate": 32
+  },
+  "correctionContexts": 1597,
+  "modules": 42,
+  "atlasMenuEntries": 38,
+  "limitations": [
+    "Source metadata, route/filter and existing atlas selection guards only. Scoped browser evidence remains separate from actual3D/device, accessibility, learner and independent anatomy/ontology review."
+  ]
+}

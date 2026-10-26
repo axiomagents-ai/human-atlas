@@ -1,0 +1,113 @@
+{
+  "_embedded" : {
+    "terms" : [ {
+      "iri" : "http://purl.obolibrary.org/obo/UBERON_2000525",
+      "lang" : "en",
+      "description" : [ "Neural arch and Weberian ossicle that has been modified in shape relative to other neural arches. Intercalarium includes three parts: an anterolateral process (the manubrium) which is embedded in the interossicular ligament and the ascending and articulating processes." ],
+      "synonyms" : [ "Weberian ossicle 3", "third Weberian ossicle" ],
+      "annotation" : {
+        "database_cross_reference" : [ "ZFA:0000525" ],
+        "id" : [ "UBERON:2000525" ],
+        "provenance_notes" : [ "This class was sourced from an external ontology (teleost_anatomy). Its definitions, naming conventions and relationships may need to be checked for compatibility with uberon" ]
+      },
+      "label" : "intercalarium",
+      "ontology_name" : "uberon",
+      "ontology_prefix" : "UBERON",
+      "ontology_iri" : "http://purl.obolibrary.org/obo/uberon.owl",
+      "is_obsolete" : false,
+      "term_replaced_by" : null,
+      "is_defining_ontology" : true,
+      "has_children" : true,
+      "is_root" : false,
+      "short_form" : "UBERON_2000525",
+      "obo_id" : "UBERON:2000525",
+      "in_subset" : null,
+      "obo_definition_citation" : [ {
+        "definition" : "Neural arch and Weberian ossicle that has been modified in shape relative to other neural arches. Intercalarium includes three parts: an anterolateral process (the manubrium) which is embedded in the interossicular ligament and the ascending and articulating processes.",
+        "oboXrefs" : [ {
+          "database" : "ZFIN",
+          "id" : "curator",
+          "description" : null,
+          "url" : "https://zfin.org/curator"
+        } ]
+      } ],
+      "obo_xref" : [ {
+        "database" : "ZFA",
+        "id" : "0000525",
+        "description" : null,
+        "url" : "https://zfin.org/action/ontology/term/ZFA:0000525"
+      } ],
+      "obo_synonym" : [ {
+        "name" : "Weberian ossicle 3",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "TAO",
+          "id" : "0000525",
+          "description" : null,
+          "url" : "http://purl.obolibrary.org/obo/TAO_0000525"
+        } ]
+      }, {
+        "name" : "third Weberian ossicle",
+        "scope" : "hasExactSynonym",
+        "type" : null,
+        "xrefs" : [ {
+          "database" : "TAO",
+          "id" : "0000525",
+          "description" : null,
+          "url" : "http://purl.obolibrary.org/obo/TAO_0000525"
+        } ]
+      } ],
+      "is_preferred_root" : false,
+      "_links" : {
+        "self" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_2000525?lang=en"
+        },
+        "parents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_2000525/parents"
+        },
+        "ancestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_2000525/ancestors"
+        },
+        "hierarchicalParents" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_2000525/hierarchicalParents"
+        },
+        "hierarchicalAncestors" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_2000525/hierarchicalAncestors"
+        },
+        "jstree" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_2000525/jstree"
+        },
+        "children" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_2000525/children"
+        },
+        "descendants" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_2000525/descendants"
+        },
+        "hierarchicalChildren" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_2000525/hierarchicalChildren"
+        },
+        "hierarchicalDescendants" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_2000525/hierarchicalDescendants"
+        },
+        "graph" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_2000525/graph"
+        },
+        "part_of" : {
+          "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_2000525/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FBFO_0000050"
+        }
+      }
+    } ]
+  },
+  "_links" : {
+    "self" : {
+      "href" : "http://www.ebi.ac.uk/ols4/api/ontologies/uberon/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FUBERON_2001553/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FBFO_0000050?page=0&size=1000"
+    }
+  },
+  "page" : {
+    "size" : 1000,
+    "totalElements" : 1,
+    "totalPages" : 1,
+    "number" : 0
+  }
+}

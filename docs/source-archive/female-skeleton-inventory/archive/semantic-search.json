@@ -1,0 +1,3580 @@
+{
+  "allNodesExamined": 1160,
+  "allMeshesExamined": 956,
+  "fields": [
+    "name",
+    "label",
+    "ontologyid",
+    "representation_of",
+    "anatomical_structure_of",
+    "glb_file_of_single_organs"
+  ],
+  "boundaryRegex": "(?<![a-z])(?:frontal|occipital|sphenoid|ethmoid|mandible|mandibular|hyoid|parietal|temporal|maxilla|maxillary|zygomatic|nasal|skull|cranium|cranial|calvaria|jaw|sternum|manubrium|xiphoid|rib|ribs|costal|clavicle|clavicular|scapula|scapular|humerus|humeral|radius|radial|ulna|ulnar|carpal|metacarpal|metacarpals|carpals|phalange|phalanges|phalanx|hand|scaphoid|lunate|triquetral|pisiform|trapezium|trapezoid|capitate|hamate|ilium|iliac|ischium|pubis|pubic|hip|coxal|sacrum|coccyx|vertebra|vertebral|vertebrae|cervical|thoracic|lumbar|atlas|axis|femur|femoral|patella|tibia|fibula|tarsal|metatarsal|foot|calcaneus|talus|navicular|cuboid|cuneiform|sesamoid|lacrimal|vomer|palatine|malleus|incus|stapes|ossicle|bone|bones)(?![a-z])",
+  "terms": [
+    "frontal",
+    "occipital",
+    "sphenoid",
+    "ethmoid",
+    "mandible",
+    "mandibular",
+    "hyoid",
+    "parietal",
+    "temporal",
+    "maxilla",
+    "maxillary",
+    "zygomatic",
+    "nasal",
+    "skull",
+    "cranium",
+    "cranial",
+    "calvaria",
+    "jaw",
+    "sternum",
+    "manubrium",
+    "xiphoid",
+    "rib",
+    "ribs",
+    "costal",
+    "clavicle",
+    "clavicular",
+    "scapula",
+    "scapular",
+    "humerus",
+    "humeral",
+    "radius",
+    "radial",
+    "ulna",
+    "ulnar",
+    "carpal",
+    "metacarpal",
+    "metacarpals",
+    "carpals",
+    "phalange",
+    "phalanges",
+    "phalanx",
+    "hand",
+    "scaphoid",
+    "lunate",
+    "triquetral",
+    "pisiform",
+    "trapezium",
+    "trapezoid",
+    "capitate",
+    "hamate",
+    "ilium",
+    "iliac",
+    "ischium",
+    "pubis",
+    "pubic",
+    "hip",
+    "coxal",
+    "sacrum",
+    "coccyx",
+    "vertebra",
+    "vertebral",
+    "vertebrae",
+    "cervical",
+    "thoracic",
+    "lumbar",
+    "atlas",
+    "axis",
+    "femur",
+    "femoral",
+    "patella",
+    "tibia",
+    "fibula",
+    "tarsal",
+    "metatarsal",
+    "foot",
+    "calcaneus",
+    "talus",
+    "navicular",
+    "cuboid",
+    "cuneiform",
+    "sesamoid",
+    "lacrimal",
+    "vomer",
+    "palatine",
+    "malleus",
+    "incus",
+    "stapes",
+    "ossicle",
+    "bone",
+    "bones"
+  ],
+  "identifierCheck": "Normalized source ontologyid additionally compared with all50 sourceConcept IDs in the older register; punctuation only removed, no new ontology equivalence inferred.",
+  "hits": [
+    {
+      "node": 91,
+      "mesh": 74,
+      "sourceName": "Allen_frontal_agranular_insular_cortex_area_Fl_L",
+      "sourceLabel": "-",
+      "sourceOntologyID": "-",
+      "fieldMatches": {
+        "name": [
+          "frontal"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_brain_region_lexical_overlap"
+    },
+    {
+      "node": 92,
+      "mesh": 75,
+      "sourceName": "Allen_temporal_agranular_insular_cortex_area_Tl_L",
+      "sourceLabel": "-",
+      "sourceOntologyID": "-",
+      "fieldMatches": {
+        "name": [
+          "temporal"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_brain_region_lexical_overlap"
+    },
+    {
+      "node": 151,
+      "mesh": 134,
+      "sourceName": "Allen_superior_frontal_gyrus_L",
+      "sourceLabel": "superior frontal gyrus",
+      "sourceOntologyID": "UBERON:0002661",
+      "fieldMatches": {
+        "name": [
+          "frontal"
+        ],
+        "label": [
+          "frontal"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_brain_region_lexical_overlap"
+    },
+    {
+      "node": 152,
+      "mesh": 135,
+      "sourceName": "Allen_middle_frontal_gyrus_L",
+      "sourceLabel": "middle frontal gyrus",
+      "sourceOntologyID": "UBERON:0002702",
+      "fieldMatches": {
+        "name": [
+          "frontal"
+        ],
+        "label": [
+          "frontal"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_brain_region_lexical_overlap"
+    },
+    {
+      "node": 153,
+      "mesh": 136,
+      "sourceName": "Allen_inferior_frontal_gyrus_triangular_part_L",
+      "sourceLabel": "triangular part of inferior frontal gyrus",
+      "sourceOntologyID": "UBERON:0002629",
+      "fieldMatches": {
+        "name": [
+          "frontal"
+        ],
+        "label": [
+          "frontal"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_brain_region_lexical_overlap"
+    },
+    {
+      "node": 154,
+      "mesh": 137,
+      "sourceName": "Allen_inferior_frontal_gyrus_opercular_part_L",
+      "sourceLabel": "opercular part of inferior frontal gyrus",
+      "sourceOntologyID": "UBERON:0002980",
+      "fieldMatches": {
+        "name": [
+          "frontal"
+        ],
+        "label": [
+          "frontal"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_brain_region_lexical_overlap"
+    },
+    {
+      "node": 161,
+      "mesh": 144,
+      "sourceName": "Allen_frontal_operculum_L",
+      "sourceLabel": "frontal operculum",
+      "sourceOntologyID": "UBERON:0002947",
+      "fieldMatches": {
+        "name": [
+          "frontal"
+        ],
+        "label": [
+          "frontal"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_brain_region_lexical_overlap"
+    },
+    {
+      "node": 168,
+      "mesh": 151,
+      "sourceName": "Allen_superior_temporal_gyrus_L",
+      "sourceLabel": "superior temporal gyrus",
+      "sourceOntologyID": "UBERON:0002769",
+      "fieldMatches": {
+        "name": [
+          "temporal"
+        ],
+        "label": [
+          "temporal"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_brain_region_lexical_overlap"
+    },
+    {
+      "node": 169,
+      "mesh": 152,
+      "sourceName": "Allen_middle_temporal_gyrus_L",
+      "sourceLabel": "middle temporal gyrus",
+      "sourceOntologyID": "UBERON:0002771",
+      "fieldMatches": {
+        "name": [
+          "temporal"
+        ],
+        "label": [
+          "temporal"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_brain_region_lexical_overlap"
+    },
+    {
+      "node": 170,
+      "mesh": 153,
+      "sourceName": "Allen_inferior_temporal_gyrus_L",
+      "sourceLabel": "inferior temporal gyrus",
+      "sourceOntologyID": "UBERON:0002751",
+      "fieldMatches": {
+        "name": [
+          "temporal"
+        ],
+        "label": [
+          "temporal"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_brain_region_lexical_overlap"
+    },
+    {
+      "node": 171,
+      "mesh": 154,
+      "sourceName": "Allen_occipitotemporal_fusiform_gyrus_temporal_part_L",
+      "sourceLabel": "-",
+      "sourceOntologyID": "-",
+      "fieldMatches": {
+        "name": [
+          "temporal"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_brain_region_lexical_overlap"
+    },
+    {
+      "node": 172,
+      "mesh": 155,
+      "sourceName": "Allen_transverse_temporal_gyrus_Heschls_gyrus_L",
+      "sourceLabel": "-",
+      "sourceOntologyID": "-",
+      "fieldMatches": {
+        "name": [
+          "temporal"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_brain_region_lexical_overlap"
+    },
+    {
+      "node": 174,
+      "mesh": 157,
+      "sourceName": "Allen_temporal_pole_L",
+      "sourceLabel": "temporal pole",
+      "sourceOntologyID": "UBERON:0002576",
+      "fieldMatches": {
+        "name": [
+          "temporal"
+        ],
+        "label": [
+          "temporal"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_brain_region_lexical_overlap"
+    },
+    {
+      "node": 176,
+      "mesh": 159,
+      "sourceName": "Allen_occipital_pole_L",
+      "sourceLabel": "occipital pole",
+      "sourceOntologyID": "UBERON:0002902",
+      "fieldMatches": {
+        "name": [
+          "occipital"
+        ],
+        "label": [
+          "occipital"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_brain_region_lexical_overlap"
+    },
+    {
+      "node": 179,
+      "mesh": 162,
+      "sourceName": "Allen_lateral_occipitotemporal_fusiform_gyrus_occipital_part_L",
+      "sourceLabel": "occipital fusiform gyrus",
+      "sourceOntologyID": "UBERON:0022364",
+      "fieldMatches": {
+        "name": [
+          "occipital"
+        ],
+        "label": [
+          "occipital"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_brain_region_lexical_overlap"
+    },
+    {
+      "node": 180,
+      "mesh": 163,
+      "sourceName": "Allen_inferior_occipital_gyrus_L",
+      "sourceLabel": "inferior occipital gyrus",
+      "sourceOntologyID": "UBERON:0014608",
+      "fieldMatches": {
+        "name": [
+          "occipital"
+        ],
+        "label": [
+          "occipital"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_brain_region_lexical_overlap"
+    },
+    {
+      "node": 181,
+      "mesh": 164,
+      "sourceName": "Allen_superior_occipital_gyrus_L",
+      "sourceLabel": "superior occipital gyrus",
+      "sourceOntologyID": "UBERON:0002948",
+      "fieldMatches": {
+        "name": [
+          "occipital"
+        ],
+        "label": [
+          "occipital"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_brain_region_lexical_overlap"
+    },
+    {
+      "node": 210,
+      "mesh": 193,
+      "sourceName": "Allen_parietal_operculum_L",
+      "sourceLabel": "parietal operculum",
+      "sourceOntologyID": "UBERON:0002911",
+      "fieldMatches": {
+        "name": [
+          "parietal"
+        ],
+        "label": [
+          "parietal"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_brain_region_lexical_overlap"
+    },
+    {
+      "node": 217,
+      "mesh": 200,
+      "sourceName": "Allen_frontal_pole_L",
+      "sourceLabel": "-",
+      "sourceOntologyID": "-",
+      "fieldMatches": {
+        "name": [
+          "frontal"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_brain_region_lexical_overlap"
+    },
+    {
+      "node": 228,
+      "mesh": 209,
+      "sourceName": "Allen_frontal_agranular_insular_cortex_area_Fl_R",
+      "sourceLabel": "-",
+      "sourceOntologyID": "-",
+      "fieldMatches": {
+        "name": [
+          "frontal"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_brain_region_lexical_overlap"
+    },
+    {
+      "node": 229,
+      "mesh": 210,
+      "sourceName": "Allen_temporal_agranular_insular_cortex_area_Tl_R",
+      "sourceLabel": "-",
+      "sourceOntologyID": "-",
+      "fieldMatches": {
+        "name": [
+          "temporal"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_brain_region_lexical_overlap"
+    },
+    {
+      "node": 286,
+      "mesh": 267,
+      "sourceName": "Allen_superior_frontal_gyrus_R",
+      "sourceLabel": "superior frontal gyrus",
+      "sourceOntologyID": "UBERON:0002661",
+      "fieldMatches": {
+        "name": [
+          "frontal"
+        ],
+        "label": [
+          "frontal"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_brain_region_lexical_overlap"
+    },
+    {
+      "node": 287,
+      "mesh": 268,
+      "sourceName": "Allen_middle_frontal_gyrus_R",
+      "sourceLabel": "middle frontal gyrus",
+      "sourceOntologyID": "UBERON:0002702",
+      "fieldMatches": {
+        "name": [
+          "frontal"
+        ],
+        "label": [
+          "frontal"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_brain_region_lexical_overlap"
+    },
+    {
+      "node": 288,
+      "mesh": 269,
+      "sourceName": "Allen_inferior_frontal_gyrus_triangular_part_R",
+      "sourceLabel": "triangular part of inferior frontal gyrus",
+      "sourceOntologyID": "UBERON:0002629",
+      "fieldMatches": {
+        "name": [
+          "frontal"
+        ],
+        "label": [
+          "frontal"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_brain_region_lexical_overlap"
+    },
+    {
+      "node": 289,
+      "mesh": 270,
+      "sourceName": "Allen_inferior_frontal_gyrus_opercular_part_R",
+      "sourceLabel": "opercular part of inferior frontal gyrus",
+      "sourceOntologyID": "UBERON:0002980",
+      "fieldMatches": {
+        "name": [
+          "frontal"
+        ],
+        "label": [
+          "frontal"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_brain_region_lexical_overlap"
+    },
+    {
+      "node": 296,
+      "mesh": 277,
+      "sourceName": "Allen_frontal_operculum_R",
+      "sourceLabel": "frontal operculum",
+      "sourceOntologyID": "UBERON:0002947",
+      "fieldMatches": {
+        "name": [
+          "frontal"
+        ],
+        "label": [
+          "frontal"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_brain_region_lexical_overlap"
+    },
+    {
+      "node": 303,
+      "mesh": 284,
+      "sourceName": "Allen_superior_temporal_gyrus_R",
+      "sourceLabel": "superior temporal gyrus",
+      "sourceOntologyID": "UBERON:0002769",
+      "fieldMatches": {
+        "name": [
+          "temporal"
+        ],
+        "label": [
+          "temporal"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_brain_region_lexical_overlap"
+    },
+    {
+      "node": 304,
+      "mesh": 285,
+      "sourceName": "Allen_middle_temporal_gyrus_R",
+      "sourceLabel": "middle temporal gyrus",
+      "sourceOntologyID": "UBERON:0002771",
+      "fieldMatches": {
+        "name": [
+          "temporal"
+        ],
+        "label": [
+          "temporal"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_brain_region_lexical_overlap"
+    },
+    {
+      "node": 305,
+      "mesh": 286,
+      "sourceName": "Allen_inferior_temporal_gyrus_R",
+      "sourceLabel": "inferior temporal gyrus",
+      "sourceOntologyID": "UBERON:0002751",
+      "fieldMatches": {
+        "name": [
+          "temporal"
+        ],
+        "label": [
+          "temporal"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_brain_region_lexical_overlap"
+    },
+    {
+      "node": 306,
+      "mesh": 287,
+      "sourceName": "Allen_occipitotemporal_fusiform_gyrus_temporal_part_R",
+      "sourceLabel": "-",
+      "sourceOntologyID": "-",
+      "fieldMatches": {
+        "name": [
+          "temporal"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_brain_region_lexical_overlap"
+    },
+    {
+      "node": 307,
+      "mesh": 288,
+      "sourceName": "Allen_transverse_temporal_gyrus_Heschls_gyrus_R",
+      "sourceLabel": "-",
+      "sourceOntologyID": "-",
+      "fieldMatches": {
+        "name": [
+          "temporal"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_brain_region_lexical_overlap"
+    },
+    {
+      "node": 309,
+      "mesh": 290,
+      "sourceName": "Allen_temporal_pole_R",
+      "sourceLabel": "temporal pole",
+      "sourceOntologyID": "UBERON:0002576",
+      "fieldMatches": {
+        "name": [
+          "temporal"
+        ],
+        "label": [
+          "temporal"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_brain_region_lexical_overlap"
+    },
+    {
+      "node": 311,
+      "mesh": 292,
+      "sourceName": "Allen_occipital_pole_R",
+      "sourceLabel": "occipital pole",
+      "sourceOntologyID": "UBERON:0002902",
+      "fieldMatches": {
+        "name": [
+          "occipital"
+        ],
+        "label": [
+          "occipital"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_brain_region_lexical_overlap"
+    },
+    {
+      "node": 314,
+      "mesh": 295,
+      "sourceName": "Allen_lateral_occipitotemporal_fusiform_gyrus_occipital_part_R",
+      "sourceLabel": "occipital fusiform gyrus",
+      "sourceOntologyID": "UBERON:0022364",
+      "fieldMatches": {
+        "name": [
+          "occipital"
+        ],
+        "label": [
+          "occipital"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_brain_region_lexical_overlap"
+    },
+    {
+      "node": 315,
+      "mesh": 296,
+      "sourceName": "Allen_inferior_occipital_gyrus_R",
+      "sourceLabel": "inferior occipital gyrus",
+      "sourceOntologyID": "UBERON:0014608",
+      "fieldMatches": {
+        "name": [
+          "occipital"
+        ],
+        "label": [
+          "occipital"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_brain_region_lexical_overlap"
+    },
+    {
+      "node": 316,
+      "mesh": 297,
+      "sourceName": "Allen_superior_occipital_gyrus_R",
+      "sourceLabel": "superior occipital gyrus",
+      "sourceOntologyID": "UBERON:0002948",
+      "fieldMatches": {
+        "name": [
+          "occipital"
+        ],
+        "label": [
+          "occipital"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_brain_region_lexical_overlap"
+    },
+    {
+      "node": 348,
+      "mesh": 329,
+      "sourceName": "Allen_parietal_operculum_R",
+      "sourceLabel": "parietal operculum",
+      "sourceOntologyID": "UBERON:0002911",
+      "fieldMatches": {
+        "name": [
+          "parietal"
+        ],
+        "label": [
+          "parietal"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_brain_region_lexical_overlap"
+    },
+    {
+      "node": 355,
+      "mesh": 336,
+      "sourceName": "Allen_frontal_pole_R",
+      "sourceLabel": "-",
+      "sourceOntologyID": "-",
+      "fieldMatches": {
+        "name": [
+          "frontal"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_brain_region_lexical_overlap"
+    },
+    {
+      "node": 374,
+      "mesh": 353,
+      "sourceName": "VH_F_C1_segment_of_cervical_spinal_cord",
+      "sourceLabel": "C1 segment of cervical spinal cord",
+      "sourceOntologyID": "UBERON:0006469",
+      "fieldMatches": {
+        "name": [
+          "cervical"
+        ],
+        "label": [
+          "cervical"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_spinal_cord_segment_not_vertebra"
+    },
+    {
+      "node": 375,
+      "mesh": 354,
+      "sourceName": "VH_F_C2_segment_of_cervical_spinal_cord",
+      "sourceLabel": "C2 segment of cervical spinal cord",
+      "sourceOntologyID": "UBERON:0006489",
+      "fieldMatches": {
+        "name": [
+          "cervical"
+        ],
+        "label": [
+          "cervical"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_spinal_cord_segment_not_vertebra"
+    },
+    {
+      "node": 376,
+      "mesh": 355,
+      "sourceName": "VH_F_C3_segment_of_cervical_spinal_cord",
+      "sourceLabel": "C3 segment of cervical spinal cord",
+      "sourceOntologyID": "UBERON:0006488",
+      "fieldMatches": {
+        "name": [
+          "cervical"
+        ],
+        "label": [
+          "cervical"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_spinal_cord_segment_not_vertebra"
+    },
+    {
+      "node": 377,
+      "mesh": 356,
+      "sourceName": "VH_F_C4_segment_of_cervical_spinal_cord",
+      "sourceLabel": "C4 segment of cervical spinal cord",
+      "sourceOntologyID": "UBERON:0006490",
+      "fieldMatches": {
+        "name": [
+          "cervical"
+        ],
+        "label": [
+          "cervical"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_spinal_cord_segment_not_vertebra"
+    },
+    {
+      "node": 378,
+      "mesh": 357,
+      "sourceName": "VH_F_C5_segment_of_cervical_spinal_cord",
+      "sourceLabel": "C5 segment of cervical spinal cord",
+      "sourceOntologyID": "UBERON:0006491",
+      "fieldMatches": {
+        "name": [
+          "cervical"
+        ],
+        "label": [
+          "cervical"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_spinal_cord_segment_not_vertebra"
+    },
+    {
+      "node": 379,
+      "mesh": 358,
+      "sourceName": "VH_F_C6_segment_of_cervical_spinal_cord",
+      "sourceLabel": "C6 segment of cervical spinal cord",
+      "sourceOntologyID": "UBERON:0006492",
+      "fieldMatches": {
+        "name": [
+          "cervical"
+        ],
+        "label": [
+          "cervical"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_spinal_cord_segment_not_vertebra"
+    },
+    {
+      "node": 380,
+      "mesh": 359,
+      "sourceName": "VH_F_C7_segment_of_cervical_spinal_cord",
+      "sourceLabel": "C7 segment of cervical spinal cord",
+      "sourceOntologyID": "UBERON:0006493",
+      "fieldMatches": {
+        "name": [
+          "cervical"
+        ],
+        "label": [
+          "cervical"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_spinal_cord_segment_not_vertebra"
+    },
+    {
+      "node": 381,
+      "mesh": 360,
+      "sourceName": "VH_F_C8_segment_of_cervical_spinal_cord",
+      "sourceLabel": "C8 segment of cervical spinal cord",
+      "sourceOntologyID": "UBERON:0006470",
+      "fieldMatches": {
+        "name": [
+          "cervical"
+        ],
+        "label": [
+          "cervical"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_spinal_cord_segment_not_vertebra"
+    },
+    {
+      "node": 382,
+      "mesh": 361,
+      "sourceName": "VH_F_first_thoracic_spinal_cord_segment",
+      "sourceLabel": "first thoracic spinal cord segment",
+      "sourceOntologyID": "UBERON:0006457",
+      "fieldMatches": {
+        "name": [
+          "thoracic"
+        ],
+        "label": [
+          "thoracic"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_spinal_cord_segment_not_vertebra"
+    },
+    {
+      "node": 383,
+      "mesh": 362,
+      "sourceName": "VH_F_second_thoracic_spinal_cord_segment",
+      "sourceLabel": "second thoracic spinal cord segment",
+      "sourceOntologyID": "UBERON:0006458",
+      "fieldMatches": {
+        "name": [
+          "thoracic"
+        ],
+        "label": [
+          "thoracic"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_spinal_cord_segment_not_vertebra"
+    },
+    {
+      "node": 384,
+      "mesh": 363,
+      "sourceName": "VH_F_third_thoracic_spinal_cord_segment",
+      "sourceLabel": "third thoracic spinal cord segment",
+      "sourceOntologyID": "UBERON:0006459",
+      "fieldMatches": {
+        "name": [
+          "thoracic"
+        ],
+        "label": [
+          "thoracic"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_spinal_cord_segment_not_vertebra"
+    },
+    {
+      "node": 385,
+      "mesh": 364,
+      "sourceName": "VH_F_fourth_thoracic_spinal_cord_segment",
+      "sourceLabel": "fourth thoracic spinal cord segment",
+      "sourceOntologyID": "UBERON:0006452",
+      "fieldMatches": {
+        "name": [
+          "thoracic"
+        ],
+        "label": [
+          "thoracic"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_spinal_cord_segment_not_vertebra"
+    },
+    {
+      "node": 386,
+      "mesh": 365,
+      "sourceName": "VH_F_fifth_thoracic_spinal_cord_segment",
+      "sourceLabel": "fifth thoracic spinal cord segment",
+      "sourceOntologyID": "UBERON:0006453",
+      "fieldMatches": {
+        "name": [
+          "thoracic"
+        ],
+        "label": [
+          "thoracic"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_spinal_cord_segment_not_vertebra"
+    },
+    {
+      "node": 387,
+      "mesh": 366,
+      "sourceName": "VH_F_seventh_thoracic_spinal_cord_segment",
+      "sourceLabel": "seventh thoracic spinal cord segment",
+      "sourceOntologyID": "UBERON:0006455",
+      "fieldMatches": {
+        "name": [
+          "thoracic"
+        ],
+        "label": [
+          "thoracic"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_spinal_cord_segment_not_vertebra"
+    },
+    {
+      "node": 388,
+      "mesh": 367,
+      "sourceName": "VH_F_eigth_thoracic_spinal_cord_segment",
+      "sourceLabel": "eighth thoracic spinal cord segment",
+      "sourceOntologyID": "UBERON:0006456",
+      "fieldMatches": {
+        "name": [
+          "thoracic"
+        ],
+        "label": [
+          "thoracic"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_spinal_cord_segment_not_vertebra"
+    },
+    {
+      "node": 389,
+      "mesh": 368,
+      "sourceName": "VH_F_sixth_thoracic_spinal_cord_segment",
+      "sourceLabel": "sixth thoracic spinal cord segment",
+      "sourceOntologyID": "UBERON:0006454",
+      "fieldMatches": {
+        "name": [
+          "thoracic"
+        ],
+        "label": [
+          "thoracic"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_spinal_cord_segment_not_vertebra"
+    },
+    {
+      "node": 390,
+      "mesh": 369,
+      "sourceName": "VH_F_ninth_thoracic_spinal_cord_segment",
+      "sourceLabel": "ninth thoracic spinal cord segment",
+      "sourceOntologyID": "UBERON:0006465",
+      "fieldMatches": {
+        "name": [
+          "thoracic"
+        ],
+        "label": [
+          "thoracic"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_spinal_cord_segment_not_vertebra"
+    },
+    {
+      "node": 391,
+      "mesh": 370,
+      "sourceName": "VH_F_tenth_thoracic_spinal_cord_segment",
+      "sourceLabel": "tenth thoracic spinal cord segment",
+      "sourceOntologyID": "UBERON:0006466",
+      "fieldMatches": {
+        "name": [
+          "thoracic"
+        ],
+        "label": [
+          "thoracic"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_spinal_cord_segment_not_vertebra"
+    },
+    {
+      "node": 392,
+      "mesh": 371,
+      "sourceName": "VH_F_eleventh_thoracic_spinal_cord_segment",
+      "sourceLabel": "eleventh thoracic spinal cord segment",
+      "sourceOntologyID": "UBERON:0006467",
+      "fieldMatches": {
+        "name": [
+          "thoracic"
+        ],
+        "label": [
+          "thoracic"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_spinal_cord_segment_not_vertebra"
+    },
+    {
+      "node": 393,
+      "mesh": 372,
+      "sourceName": "VH_F_twelfth_thoracic_spinal_cord_segment",
+      "sourceLabel": "twelfth thoracic spinal cord segment",
+      "sourceOntologyID": "UBERON:0006468",
+      "fieldMatches": {
+        "name": [
+          "thoracic"
+        ],
+        "label": [
+          "thoracic"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_spinal_cord_segment_not_vertebra"
+    },
+    {
+      "node": 394,
+      "mesh": 373,
+      "sourceName": "VH_F_first_lumbar_spinal_cord_segment",
+      "sourceLabel": "first lumbar spinal cord segment",
+      "sourceOntologyID": "UBERON:0006448",
+      "fieldMatches": {
+        "name": [
+          "lumbar"
+        ],
+        "label": [
+          "lumbar"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_spinal_cord_segment_not_vertebra"
+    },
+    {
+      "node": 395,
+      "mesh": 374,
+      "sourceName": "VH_F_second_lumbar_spinal_cord_segment",
+      "sourceLabel": "second lumbar spinal cord segment",
+      "sourceOntologyID": "UBERON:0006450",
+      "fieldMatches": {
+        "name": [
+          "lumbar"
+        ],
+        "label": [
+          "lumbar"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_spinal_cord_segment_not_vertebra"
+    },
+    {
+      "node": 396,
+      "mesh": 375,
+      "sourceName": "VH_F_third_lumbar_spinal_cord_segment",
+      "sourceLabel": "third lumbar spinal cord segment",
+      "sourceOntologyID": "UBERON:0006449",
+      "fieldMatches": {
+        "name": [
+          "lumbar"
+        ],
+        "label": [
+          "lumbar"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_spinal_cord_segment_not_vertebra"
+    },
+    {
+      "node": 397,
+      "mesh": 376,
+      "sourceName": "VH_F_fourth_lumbar_spinal_cord_segment",
+      "sourceLabel": "fourth lumbar spinal cord segment",
+      "sourceOntologyID": "UBERON:0006451",
+      "fieldMatches": {
+        "name": [
+          "lumbar"
+        ],
+        "label": [
+          "lumbar"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_spinal_cord_segment_not_vertebra"
+    },
+    {
+      "node": 398,
+      "mesh": 377,
+      "sourceName": "VH_F_fifth_lumbar_spinal_cord_segment",
+      "sourceLabel": "fifth lumbar spinal cord segment",
+      "sourceOntologyID": "UBERON:0006447",
+      "fieldMatches": {
+        "name": [
+          "lumbar"
+        ],
+        "label": [
+          "lumbar"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_spinal_cord_segment_not_vertebra"
+    },
+    {
+      "node": 486,
+      "mesh": 442,
+      "sourceName": "VH_F_internal_cervical_os",
+      "sourceLabel": "internal cervical os",
+      "sourceOntologyID": "UBERON:0013759",
+      "fieldMatches": {
+        "name": [
+          "cervical"
+        ],
+        "label": [
+          "cervical"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_uterine_cervical_os_not_vertebra"
+    },
+    {
+      "node": 487,
+      "mesh": 443,
+      "sourceName": "VH_F_external_cervical_os",
+      "sourceLabel": "external cervical os",
+      "sourceOntologyID": "UBERON:0013760",
+      "fieldMatches": {
+        "name": [
+          "cervical"
+        ],
+        "label": [
+          "cervical"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_uterine_cervical_os_not_vertebra"
+    },
+    {
+      "node": 510,
+      "mesh": 456,
+      "sourceName": "VH_F_ginviva_of_upper_jaw",
+      "sourceLabel": "Gingiva of upper jaw",
+      "sourceOntologyID": "UBERON:0011601",
+      "fieldMatches": {
+        "name": [
+          "jaw"
+        ],
+        "label": [
+          "jaw"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_teeth_or_gingiva_not_target_jaw_bone"
+    },
+    {
+      "node": 511,
+      "mesh": 457,
+      "sourceName": "VH_F_gingiva_of_lower_jaw",
+      "sourceLabel": "Gingiva of lower jaw",
+      "sourceOntologyID": "UBERON:0011602",
+      "fieldMatches": {
+        "name": [
+          "jaw"
+        ],
+        "label": [
+          "jaw"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_teeth_or_gingiva_not_target_jaw_bone"
+    },
+    {
+      "node": 523,
+      "mesh": 465,
+      "sourceName": "VH_F_set_of_lower_jaw_teeth",
+      "sourceLabel": "Lower teeth",
+      "sourceOntologyID": "UBERON:0009679",
+      "fieldMatches": {
+        "name": [
+          "jaw"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_teeth_or_gingiva_not_target_jaw_bone"
+    },
+    {
+      "node": 524,
+      "mesh": 466,
+      "sourceName": "VH_F_set_of_upper_jaw_teeth",
+      "sourceLabel": "Upper teeth",
+      "sourceOntologyID": "UBERON:0009680",
+      "fieldMatches": {
+        "name": [
+          "jaw"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_teeth_or_gingiva_not_target_jaw_bone"
+    },
+    {
+      "node": 587,
+      "mesh": null,
+      "sourceName": "VH_F_palatine_tonsil",
+      "sourceLabel": null,
+      "sourceOntologyID": null,
+      "fieldMatches": {
+        "name": [
+          "palatine"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_gland_or_tonsil_lexical_overlap"
+    },
+    {
+      "node": 588,
+      "mesh": 515,
+      "sourceName": "VH_F_palatine_tonsil_L",
+      "sourceLabel": "Left palatine tonsil",
+      "sourceOntologyID": "FMA:54974",
+      "fieldMatches": {
+        "name": [
+          "palatine"
+        ],
+        "label": [
+          "palatine"
+        ],
+        "glb_file_of_single_organs": [
+          "palatine"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_gland_or_tonsil_lexical_overlap"
+    },
+    {
+      "node": 589,
+      "mesh": 516,
+      "sourceName": "VH_F_palatine_tonsil_R",
+      "sourceLabel": "Right palatine tonsil",
+      "sourceOntologyID": "FMA:54973",
+      "fieldMatches": {
+        "name": [
+          "palatine"
+        ],
+        "label": [
+          "palatine"
+        ],
+        "glb_file_of_single_organs": [
+          "palatine"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_gland_or_tonsil_lexical_overlap"
+    },
+    {
+      "node": 775,
+      "mesh": null,
+      "sourceName": "VH_F_common_iliac_vein",
+      "sourceLabel": null,
+      "sourceOntologyID": null,
+      "fieldMatches": {
+        "name": [
+          "iliac"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_non_bone_named_structure"
+    },
+    {
+      "node": 776,
+      "mesh": 653,
+      "sourceName": "VH_F_left_common_iliac_vein",
+      "sourceLabel": "Left common iliac vein",
+      "sourceOntologyID": "FMA:21388",
+      "fieldMatches": {
+        "name": [
+          "iliac"
+        ],
+        "label": [
+          "iliac"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_non_bone_named_structure"
+    },
+    {
+      "node": 777,
+      "mesh": 654,
+      "sourceName": "VH_F_right_common_iliac_vein",
+      "sourceLabel": "Right common iliac vein",
+      "sourceOntologyID": "FMA:21387",
+      "fieldMatches": {
+        "name": [
+          "iliac"
+        ],
+        "label": [
+          "iliac"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_non_bone_named_structure"
+    },
+    {
+      "node": 785,
+      "mesh": null,
+      "sourceName": "VH_F_internal_iliac_vein",
+      "sourceLabel": null,
+      "sourceOntologyID": null,
+      "fieldMatches": {
+        "name": [
+          "iliac"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_non_bone_named_structure"
+    },
+    {
+      "node": 786,
+      "mesh": 661,
+      "sourceName": "VH_F_internal_iliac_vein_L",
+      "sourceLabel": "internal iliac vein",
+      "sourceOntologyID": "UBERON:0001317",
+      "fieldMatches": {
+        "name": [
+          "iliac"
+        ],
+        "label": [
+          "iliac"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_non_bone_named_structure"
+    },
+    {
+      "node": 787,
+      "mesh": 662,
+      "sourceName": "VH_F_internal_iliac_vein_R",
+      "sourceLabel": "internal iliac vein",
+      "sourceOntologyID": "UBERON:0001317",
+      "fieldMatches": {
+        "name": [
+          "iliac"
+        ],
+        "label": [
+          "iliac"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "rejected_non_bone_named_structure"
+    },
+    {
+      "node": 1004,
+      "mesh": 823,
+      "sourceName": "VH_F_sternum",
+      "sourceLabel": "sternum",
+      "sourceOntologyID": "UBERON:0000975",
+      "fieldMatches": {
+        "name": [
+          "sternum"
+        ],
+        "label": [
+          "sternum"
+        ],
+        "glb_file_of_single_organs": [
+          "Sternum"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1005,
+      "mesh": 824,
+      "sourceName": "VH_F_manubrium",
+      "sourceLabel": "manubrium",
+      "sourceOntologyID": "UBERON:2001553",
+      "fieldMatches": {
+        "name": [
+          "manubrium"
+        ],
+        "label": [
+          "manubrium"
+        ],
+        "glb_file_of_single_organs": [
+          "Manubrium"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1007,
+      "mesh": 825,
+      "sourceName": "VH_F_sacrum",
+      "sourceLabel": "fused sacrum",
+      "sourceOntologyID": "UBERON:0003690",
+      "fieldMatches": {
+        "name": [
+          "sacrum"
+        ],
+        "label": [
+          "sacrum"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1008,
+      "mesh": 826,
+      "sourceName": "VH_F_coccyx",
+      "sourceLabel": "coccyx",
+      "sourceOntologyID": "UBERON:0001350",
+      "fieldMatches": {
+        "name": [
+          "coccyx"
+        ],
+        "label": [
+          "coccyx"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1009,
+      "mesh": null,
+      "sourceName": "VH_F_ilium",
+      "sourceLabel": null,
+      "sourceOntologyID": null,
+      "fieldMatches": {
+        "name": [
+          "ilium"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1010,
+      "mesh": null,
+      "sourceName": "VH_F_ilium_compact_bone",
+      "sourceLabel": null,
+      "sourceOntologyID": null,
+      "fieldMatches": {
+        "name": [
+          "ilium",
+          "bone"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1011,
+      "mesh": 827,
+      "sourceName": "VH_F_ilium_compact_bone_R",
+      "sourceLabel": "compact bone tissue",
+      "sourceOntologyID": "UBERON:0001439",
+      "fieldMatches": {
+        "name": [
+          "ilium",
+          "bone"
+        ],
+        "label": [
+          "bone"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1012,
+      "mesh": 828,
+      "sourceName": "VH_F_ilium_compact_bone_L",
+      "sourceLabel": "compact bone tissue",
+      "sourceOntologyID": "UBERON:0001439",
+      "fieldMatches": {
+        "name": [
+          "ilium",
+          "bone"
+        ],
+        "label": [
+          "bone"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1013,
+      "mesh": null,
+      "sourceName": "VH_F_ilium_spongy_bone",
+      "sourceLabel": null,
+      "sourceOntologyID": null,
+      "fieldMatches": {
+        "name": [
+          "ilium",
+          "bone"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1014,
+      "mesh": 829,
+      "sourceName": "VH_F_ilium_spongy_bone_L",
+      "sourceLabel": "trabecular bone tissue",
+      "sourceOntologyID": "UBERON:0002483",
+      "fieldMatches": {
+        "name": [
+          "ilium",
+          "bone"
+        ],
+        "label": [
+          "bone"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1015,
+      "mesh": 830,
+      "sourceName": "VH_F_ilium_spongy_bone_R",
+      "sourceLabel": "trabecular bone tissue",
+      "sourceOntologyID": "UBERON:0002483",
+      "fieldMatches": {
+        "name": [
+          "ilium",
+          "bone"
+        ],
+        "label": [
+          "bone"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1016,
+      "mesh": null,
+      "sourceName": "VH_F_vertebral_column",
+      "sourceLabel": null,
+      "sourceOntologyID": null,
+      "fieldMatches": {
+        "name": [
+          "vertebral"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1017,
+      "mesh": null,
+      "sourceName": "VH_F_vertebra",
+      "sourceLabel": null,
+      "sourceOntologyID": null,
+      "fieldMatches": {
+        "name": [
+          "vertebra"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1018,
+      "mesh": 831,
+      "sourceName": "VH_F_thoracic_vertebra_1",
+      "sourceLabel": "thoracic vertebra 1",
+      "sourceOntologyID": "UBERON:0004626",
+      "fieldMatches": {
+        "name": [
+          "thoracic",
+          "vertebra"
+        ],
+        "label": [
+          "thoracic",
+          "vertebra"
+        ],
+        "glb_file_of_single_organs": [
+          "Vertebrae"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1019,
+      "mesh": 832,
+      "sourceName": "VH_F_thoracic_vertebra_2",
+      "sourceLabel": "thoracic vertebra 2",
+      "sourceOntologyID": "UBERON:0004627",
+      "fieldMatches": {
+        "name": [
+          "thoracic",
+          "vertebra"
+        ],
+        "label": [
+          "thoracic",
+          "vertebra"
+        ],
+        "glb_file_of_single_organs": [
+          "Vertebrae"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1020,
+      "mesh": 833,
+      "sourceName": "VH_F_thoracic_vertebra_3",
+      "sourceLabel": "thoracic vertebra 3",
+      "sourceOntologyID": "UBERON:0004628",
+      "fieldMatches": {
+        "name": [
+          "thoracic",
+          "vertebra"
+        ],
+        "label": [
+          "thoracic",
+          "vertebra"
+        ],
+        "glb_file_of_single_organs": [
+          "Vertebrae"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1021,
+      "mesh": 834,
+      "sourceName": "VH_F_thoracic_vertebra_4",
+      "sourceLabel": "thoracic vertebra 4",
+      "sourceOntologyID": "UBERON:0004629",
+      "fieldMatches": {
+        "name": [
+          "thoracic",
+          "vertebra"
+        ],
+        "label": [
+          "thoracic",
+          "vertebra"
+        ],
+        "glb_file_of_single_organs": [
+          "Vertebrae"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1022,
+      "mesh": 835,
+      "sourceName": "VH_F_thoracic_vertebra_5",
+      "sourceLabel": "thoracic vertebra 5",
+      "sourceOntologyID": "UBERON:0004630",
+      "fieldMatches": {
+        "name": [
+          "thoracic",
+          "vertebra"
+        ],
+        "label": [
+          "thoracic",
+          "vertebra"
+        ],
+        "glb_file_of_single_organs": [
+          "Vertebrae"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1023,
+      "mesh": 836,
+      "sourceName": "VH_F_thoracic_vertebra_6",
+      "sourceLabel": "thoracic vertebra 6",
+      "sourceOntologyID": "UBERON:0004631",
+      "fieldMatches": {
+        "name": [
+          "thoracic",
+          "vertebra"
+        ],
+        "label": [
+          "thoracic",
+          "vertebra"
+        ],
+        "glb_file_of_single_organs": [
+          "Vertebrae"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1024,
+      "mesh": 837,
+      "sourceName": "VH_F_thoracic_vertebra_7",
+      "sourceLabel": "thoracic vertebra 7",
+      "sourceOntologyID": "UBERON:0004632",
+      "fieldMatches": {
+        "name": [
+          "thoracic",
+          "vertebra"
+        ],
+        "label": [
+          "thoracic",
+          "vertebra"
+        ],
+        "glb_file_of_single_organs": [
+          "Vertebrae"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1025,
+      "mesh": 838,
+      "sourceName": "VH_F_thoracic_vertebra_8",
+      "sourceLabel": "thoracic vertebra 8",
+      "sourceOntologyID": "UBERON:0011050",
+      "fieldMatches": {
+        "name": [
+          "thoracic",
+          "vertebra"
+        ],
+        "label": [
+          "thoracic",
+          "vertebra"
+        ],
+        "glb_file_of_single_organs": [
+          "Vertebrae"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1026,
+      "mesh": 839,
+      "sourceName": "VH_F_thoracic_vertebra_9",
+      "sourceLabel": "thoracic vertebra 9",
+      "sourceOntologyID": "UBERON:0004633",
+      "fieldMatches": {
+        "name": [
+          "thoracic",
+          "vertebra"
+        ],
+        "label": [
+          "thoracic",
+          "vertebra"
+        ],
+        "glb_file_of_single_organs": [
+          "Vertebrae"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1027,
+      "mesh": 840,
+      "sourceName": "VH_F_thoracic_vertebra_10",
+      "sourceLabel": "thoracic vertebra 10",
+      "sourceOntologyID": "UBERON:0004634",
+      "fieldMatches": {
+        "name": [
+          "thoracic",
+          "vertebra"
+        ],
+        "label": [
+          "thoracic",
+          "vertebra"
+        ],
+        "glb_file_of_single_organs": [
+          "Vertebrae"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1028,
+      "mesh": 841,
+      "sourceName": "VH_F_thoracic_vertebra_11",
+      "sourceLabel": "thoracic vertebra 11",
+      "sourceOntologyID": "UBERON:0004635",
+      "fieldMatches": {
+        "name": [
+          "thoracic",
+          "vertebra"
+        ],
+        "label": [
+          "thoracic",
+          "vertebra"
+        ],
+        "glb_file_of_single_organs": [
+          "Vertebrae"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1029,
+      "mesh": 842,
+      "sourceName": "VH_F_thoracic_vertebra_12",
+      "sourceLabel": "thoracic vertebra 12",
+      "sourceOntologyID": "UBERON:0004636",
+      "fieldMatches": {
+        "name": [
+          "thoracic",
+          "vertebra"
+        ],
+        "label": [
+          "thoracic",
+          "vertebra"
+        ],
+        "glb_file_of_single_organs": [
+          "Vertebrae"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1030,
+      "mesh": 843,
+      "sourceName": "VH_F_cervical_vertebra_1",
+      "sourceLabel": "vertebral bone 1",
+      "sourceOntologyID": "UBERON:0001092",
+      "fieldMatches": {
+        "name": [
+          "cervical",
+          "vertebra"
+        ],
+        "label": [
+          "vertebral",
+          "bone"
+        ],
+        "glb_file_of_single_organs": [
+          "Vertebrae"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1031,
+      "mesh": 844,
+      "sourceName": "VH_F_cervical_vertebra_2",
+      "sourceLabel": "vertebral bone 2",
+      "sourceOntologyID": "UBERON:0001093",
+      "fieldMatches": {
+        "name": [
+          "cervical",
+          "vertebra"
+        ],
+        "label": [
+          "vertebral",
+          "bone"
+        ],
+        "glb_file_of_single_organs": [
+          "Vertebrae"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1032,
+      "mesh": 845,
+      "sourceName": "VH_F_cervical_vertebra_3",
+      "sourceLabel": "mammalian cervical vertebra 3",
+      "sourceOntologyID": "UBERON:0004612",
+      "fieldMatches": {
+        "name": [
+          "cervical",
+          "vertebra"
+        ],
+        "label": [
+          "cervical",
+          "vertebra"
+        ],
+        "glb_file_of_single_organs": [
+          "Vertebrae"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1033,
+      "mesh": 846,
+      "sourceName": "VH_F_cervical_vertebra_4",
+      "sourceLabel": "mammalian cervical vertebra 4",
+      "sourceOntologyID": "UBERON:0004613",
+      "fieldMatches": {
+        "name": [
+          "cervical",
+          "vertebra"
+        ],
+        "label": [
+          "cervical",
+          "vertebra"
+        ],
+        "glb_file_of_single_organs": [
+          "Vertebrae"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1034,
+      "mesh": 847,
+      "sourceName": "VH_F_cervical_vertebra_5",
+      "sourceLabel": "mammalian cervical vertebra 5",
+      "sourceOntologyID": "UBERON:0004614",
+      "fieldMatches": {
+        "name": [
+          "cervical",
+          "vertebra"
+        ],
+        "label": [
+          "cervical",
+          "vertebra"
+        ],
+        "glb_file_of_single_organs": [
+          "Vertebrae"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1035,
+      "mesh": 848,
+      "sourceName": "VH_F_cervical_vertebra_6",
+      "sourceLabel": "mammalian cervical vertebra 6",
+      "sourceOntologyID": "UBERON:0004615",
+      "fieldMatches": {
+        "name": [
+          "cervical",
+          "vertebra"
+        ],
+        "label": [
+          "cervical",
+          "vertebra"
+        ],
+        "glb_file_of_single_organs": [
+          "Vertebrae"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1036,
+      "mesh": 849,
+      "sourceName": "VH_F_cervical_vertebra_7",
+      "sourceLabel": "mammalian cervical vertebra 7",
+      "sourceOntologyID": "UBERON:0004616",
+      "fieldMatches": {
+        "name": [
+          "cervical",
+          "vertebra"
+        ],
+        "label": [
+          "cervical",
+          "vertebra"
+        ],
+        "glb_file_of_single_organs": [
+          "Vertebrae"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1037,
+      "mesh": 850,
+      "sourceName": "VH_F_lumbar_vertebra_6",
+      "sourceLabel": "-",
+      "sourceOntologyID": "-",
+      "fieldMatches": {
+        "name": [
+          "lumbar",
+          "vertebra"
+        ],
+        "glb_file_of_single_organs": [
+          "Vertebrae"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1038,
+      "mesh": 851,
+      "sourceName": "VH_F_lumbar_vertebra_5",
+      "sourceLabel": "lumbar vertebra 5",
+      "sourceOntologyID": "UBERON:0004621",
+      "fieldMatches": {
+        "name": [
+          "lumbar",
+          "vertebra"
+        ],
+        "label": [
+          "lumbar",
+          "vertebra"
+        ],
+        "glb_file_of_single_organs": [
+          "Vertebrae"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1039,
+      "mesh": 852,
+      "sourceName": "VH_F_lumbar_vertebra_4",
+      "sourceLabel": "lumbar vertebra 4",
+      "sourceOntologyID": "UBERON:0004620",
+      "fieldMatches": {
+        "name": [
+          "lumbar",
+          "vertebra"
+        ],
+        "label": [
+          "lumbar",
+          "vertebra"
+        ],
+        "glb_file_of_single_organs": [
+          "Vertebrae"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1040,
+      "mesh": 853,
+      "sourceName": "VH_F_lumbar_vertebra_3",
+      "sourceLabel": "lumbar vertebra 3",
+      "sourceOntologyID": "UBERON:0004619",
+      "fieldMatches": {
+        "name": [
+          "lumbar",
+          "vertebra"
+        ],
+        "label": [
+          "lumbar",
+          "vertebra"
+        ],
+        "glb_file_of_single_organs": [
+          "Vertebrae"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1041,
+      "mesh": 854,
+      "sourceName": "VH_F_lumbar_vertebra_2",
+      "sourceLabel": "lumbar vertebra 2",
+      "sourceOntologyID": "UBERON:0004618",
+      "fieldMatches": {
+        "name": [
+          "lumbar",
+          "vertebra"
+        ],
+        "label": [
+          "lumbar",
+          "vertebra"
+        ],
+        "glb_file_of_single_organs": [
+          "Vertebrae"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1042,
+      "mesh": 855,
+      "sourceName": "VH_F_lumbar_vertebra_1",
+      "sourceLabel": "lumbar vertebra 1",
+      "sourceOntologyID": "UBERON:0004617",
+      "fieldMatches": {
+        "name": [
+          "lumbar",
+          "vertebra"
+        ],
+        "label": [
+          "lumbar",
+          "vertebra"
+        ],
+        "glb_file_of_single_organs": [
+          "Vertebrae"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1045,
+      "mesh": null,
+      "sourceName": "VH_F_intervertebral_disk_of_cervical_vertebra",
+      "sourceLabel": null,
+      "sourceOntologyID": null,
+      "fieldMatches": {
+        "name": [
+          "cervical",
+          "vertebra"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1046,
+      "mesh": 856,
+      "sourceName": "VH_F_intervertebral_disk_of_axis",
+      "sourceLabel": "intervertebral disk of axis",
+      "sourceOntologyID": "UBERON:0007265",
+      "fieldMatches": {
+        "name": [
+          "axis"
+        ],
+        "label": [
+          "axis"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1047,
+      "mesh": 857,
+      "sourceName": "VH_F_intervertebral_disk_of_third_cervical_vertebra",
+      "sourceLabel": "intervertebral disk of third cervical vertebra",
+      "sourceOntologyID": "UBERON:0007260",
+      "fieldMatches": {
+        "name": [
+          "cervical",
+          "vertebra"
+        ],
+        "label": [
+          "cervical",
+          "vertebra"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1048,
+      "mesh": 858,
+      "sourceName": "VH_F_intervertebral_disk_of_fourth_cervical_vertebra",
+      "sourceLabel": "intervertebral disk of fourth cervical vertebra",
+      "sourceOntologyID": "UBERON:0007261",
+      "fieldMatches": {
+        "name": [
+          "cervical",
+          "vertebra"
+        ],
+        "label": [
+          "cervical",
+          "vertebra"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1049,
+      "mesh": 859,
+      "sourceName": "VH_F_intervertebral_disk_of_fifth_cervical_vertebra",
+      "sourceLabel": "intervertebral disk of fifth cervical vertebra",
+      "sourceOntologyID": "UBERON:0007262",
+      "fieldMatches": {
+        "name": [
+          "cervical",
+          "vertebra"
+        ],
+        "label": [
+          "cervical",
+          "vertebra"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1050,
+      "mesh": 860,
+      "sourceName": "VH_F_intervertebral_disk_of_sixth_cervical_vertebra",
+      "sourceLabel": "intervertebral disk of sixth cervical vertebra",
+      "sourceOntologyID": "UBERON:0007263",
+      "fieldMatches": {
+        "name": [
+          "cervical",
+          "vertebra"
+        ],
+        "label": [
+          "cervical",
+          "vertebra"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1051,
+      "mesh": 861,
+      "sourceName": "VH_F_intervertebral_disk_of_seventh_cervical_vertebra",
+      "sourceLabel": "intervertebral disk of seventh cervical vertebra",
+      "sourceOntologyID": "UBERON:0007264",
+      "fieldMatches": {
+        "name": [
+          "cervical",
+          "vertebra"
+        ],
+        "label": [
+          "cervical",
+          "vertebra"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1052,
+      "mesh": null,
+      "sourceName": "VH_F_nucleus_pulposus_of_intervertebral_disk_of_cervical_vertebra",
+      "sourceLabel": null,
+      "sourceOntologyID": null,
+      "fieldMatches": {
+        "name": [
+          "cervical",
+          "vertebra"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1053,
+      "mesh": 862,
+      "sourceName": "VH_F_nucleus_pulposus_of_intervertebral_disk_of_axis",
+      "sourceLabel": "nucleus pulposus of intervertebral disk of axis",
+      "sourceOntologyID": "FMA:24926",
+      "fieldMatches": {
+        "name": [
+          "axis"
+        ],
+        "label": [
+          "axis"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1054,
+      "mesh": 863,
+      "sourceName": "VH_F_nucleus_pulposus_of_intervertebral_disk_of_third_cervical_vertebra",
+      "sourceLabel": "nucleus pulposus of intervertebral disk of third cervical vertebra",
+      "sourceOntologyID": "FMA:24927",
+      "fieldMatches": {
+        "name": [
+          "cervical",
+          "vertebra"
+        ],
+        "label": [
+          "cervical",
+          "vertebra"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1055,
+      "mesh": 864,
+      "sourceName": "VH_F_nucleus_pulposus_of_intervertebral_disk_of_fourth_cervical_vertebra",
+      "sourceLabel": "nucleus pulposus of intervertebral disk of fourth cervical vertebra",
+      "sourceOntologyID": "FMA:24928",
+      "fieldMatches": {
+        "name": [
+          "cervical",
+          "vertebra"
+        ],
+        "label": [
+          "cervical",
+          "vertebra"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1056,
+      "mesh": 865,
+      "sourceName": "VH_F_nucleus_pulposus_of_intervertebral_disk_of_fifth_cervical_vertebra",
+      "sourceLabel": "nucleus pulposus of intervertebral disk of fifth cervical vertebra",
+      "sourceOntologyID": "FMA:24929",
+      "fieldMatches": {
+        "name": [
+          "cervical",
+          "vertebra"
+        ],
+        "label": [
+          "cervical",
+          "vertebra"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1057,
+      "mesh": 866,
+      "sourceName": "VH_F_nucleus_pulposus_of_intervertebral_disk_of_sixth_cervical_vertebra",
+      "sourceLabel": "nucleus pulposus of intervertebral disk of sixth cervical vertebra",
+      "sourceOntologyID": "FMA:24930",
+      "fieldMatches": {
+        "name": [
+          "cervical",
+          "vertebra"
+        ],
+        "label": [
+          "cervical",
+          "vertebra"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1058,
+      "mesh": 867,
+      "sourceName": "VH_F_nucleus_pulposus_of_intervertebral_disk_of_seventh_cervical_vertebra",
+      "sourceLabel": "nucleus pulposus of intervertebral disk of seventh cervical vertebra",
+      "sourceOntologyID": "FMA:24931",
+      "fieldMatches": {
+        "name": [
+          "cervical",
+          "vertebra"
+        ],
+        "label": [
+          "cervical",
+          "vertebra"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1059,
+      "mesh": null,
+      "sourceName": "VH_F_nucleus_pulposus_of_intervertebral_disk_of_thoracic_vertebra",
+      "sourceLabel": null,
+      "sourceOntologyID": null,
+      "fieldMatches": {
+        "name": [
+          "thoracic",
+          "vertebra"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1060,
+      "mesh": 868,
+      "sourceName": "VH_F_nucleus_pulposus_of_intervertebral_disk_of_first_thoracic_vertebra",
+      "sourceLabel": "nucleus pulposus of intervertebral disk of first thoracic vertebra",
+      "sourceOntologyID": "FMA:10459",
+      "fieldMatches": {
+        "name": [
+          "thoracic",
+          "vertebra"
+        ],
+        "label": [
+          "thoracic",
+          "vertebra"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1061,
+      "mesh": 869,
+      "sourceName": "VH_F_nucleus_pulposus_of_intervertebral_disk_of_second_thoracic_vertebra",
+      "sourceLabel": "nucleus pulposus of intervertebral disk of second thoracic vertebra",
+      "sourceOntologyID": "FMA:13497",
+      "fieldMatches": {
+        "name": [
+          "thoracic",
+          "vertebra"
+        ],
+        "label": [
+          "thoracic",
+          "vertebra"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1062,
+      "mesh": 870,
+      "sourceName": "VH_F_nucleus_pulposus_of_intervertebral_disk_of_third_thoracic_vertebra",
+      "sourceLabel": "nucleus pulposus of intervertebral disk of third thoracic vertebra",
+      "sourceOntologyID": "FMA:13510",
+      "fieldMatches": {
+        "name": [
+          "thoracic",
+          "vertebra"
+        ],
+        "label": [
+          "thoracic",
+          "vertebra"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1063,
+      "mesh": 871,
+      "sourceName": "VH_F_nucleus_pulposus_of_intervertebral_disk_of_fourth_thoracic_vertebra",
+      "sourceLabel": "nucleus pulposus of intervertebral disk of fourth thoracic vertebra",
+      "sourceOntologyID": "FMA:13511",
+      "fieldMatches": {
+        "name": [
+          "thoracic",
+          "vertebra"
+        ],
+        "label": [
+          "thoracic",
+          "vertebra"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1064,
+      "mesh": 872,
+      "sourceName": "VH_F_nucleus_pulposus_of_intervertebral_disk_of_fifth_thoracic_vertebra",
+      "sourceLabel": "nucleus pulposus of intervertebral disk of fifth thoracic vertebra",
+      "sourceOntologyID": "FMA:13512",
+      "fieldMatches": {
+        "name": [
+          "thoracic",
+          "vertebra"
+        ],
+        "label": [
+          "thoracic",
+          "vertebra"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1065,
+      "mesh": 873,
+      "sourceName": "VH_F_nucleus_pulposus_of_intervertebral_disk_of_sixth_thoracic_vertebra",
+      "sourceLabel": "nucleus pulposus of intervertebral disk of sixth thoracic vertebra",
+      "sourceOntologyID": "FMA:13513",
+      "fieldMatches": {
+        "name": [
+          "thoracic",
+          "vertebra"
+        ],
+        "label": [
+          "thoracic",
+          "vertebra"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1066,
+      "mesh": 874,
+      "sourceName": "VH_F_nucleus_pulposus_of_intervertebral_disk_of_seventh_thoracic_vertebra",
+      "sourceLabel": "nucleus pulposus of intervertebral disk of seventh thoracic vertebra",
+      "sourceOntologyID": "FMA:13514",
+      "fieldMatches": {
+        "name": [
+          "thoracic",
+          "vertebra"
+        ],
+        "label": [
+          "thoracic",
+          "vertebra"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1067,
+      "mesh": 875,
+      "sourceName": "VH_F_nucleus_pulposus_of_intervertebral_disk_of_eighth_thoracic_vertebra",
+      "sourceLabel": "nucleus pulposus of intervertebral disk of eighth thoracic vertebra",
+      "sourceOntologyID": "FMA:13515",
+      "fieldMatches": {
+        "name": [
+          "thoracic",
+          "vertebra"
+        ],
+        "label": [
+          "thoracic",
+          "vertebra"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1068,
+      "mesh": 876,
+      "sourceName": "VH_F_nucleus_pulposus_of_intervertebral_disk_of_ninth_thoracic_vertebra",
+      "sourceLabel": "nucleus pulposus of intervertebral disk of ninth thoracic vertebra",
+      "sourceOntologyID": "FMA:13516",
+      "fieldMatches": {
+        "name": [
+          "thoracic",
+          "vertebra"
+        ],
+        "label": [
+          "thoracic",
+          "vertebra"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1069,
+      "mesh": 877,
+      "sourceName": "VH_F_nucleus_pulposus_of_intervertebral_disk_of_tenth_thoracic_vertebra",
+      "sourceLabel": "nucleus pulposus of intervertebral disk of tenth thoracic vertebra",
+      "sourceOntologyID": "FMA:13517",
+      "fieldMatches": {
+        "name": [
+          "thoracic",
+          "vertebra"
+        ],
+        "label": [
+          "thoracic",
+          "vertebra"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1070,
+      "mesh": 878,
+      "sourceName": "VH_F_nucleus_pulposus_of_intervertebral_disk_of_eleventh_thoracic_vertebra",
+      "sourceLabel": "nucleus pulposus of intervertebral disk of eleventh thoracic vertebra",
+      "sourceOntologyID": "FMA:13518",
+      "fieldMatches": {
+        "name": [
+          "thoracic",
+          "vertebra"
+        ],
+        "label": [
+          "thoracic",
+          "vertebra"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1071,
+      "mesh": 879,
+      "sourceName": "VH_F_nucleus_pulposus_of_intervertebral_disk_of_twelfth_thoracic_vertebra",
+      "sourceLabel": "nucleus pulposus of intervertebral disk of twelfth thoracic vertebra",
+      "sourceOntologyID": "FMA:13519",
+      "fieldMatches": {
+        "name": [
+          "thoracic",
+          "vertebra"
+        ],
+        "label": [
+          "thoracic",
+          "vertebra"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1072,
+      "mesh": null,
+      "sourceName": "VH_F_intervertebral_disk_of_thoracic_vertebra",
+      "sourceLabel": null,
+      "sourceOntologyID": null,
+      "fieldMatches": {
+        "name": [
+          "thoracic",
+          "vertebra"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1073,
+      "mesh": 880,
+      "sourceName": "VH_F_intervertebral_disk_of_first_thoracic_vertebra",
+      "sourceLabel": "intervertebral disk of first thoracic vertebra",
+      "sourceOntologyID": "FMA:10458",
+      "fieldMatches": {
+        "name": [
+          "thoracic",
+          "vertebra"
+        ],
+        "label": [
+          "thoracic",
+          "vertebra"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1074,
+      "mesh": 881,
+      "sourceName": "VH_F_intervertebral_disk_of_second_thoracic_vertebra",
+      "sourceLabel": "intervertebral disk of second thoracic vertebra",
+      "sourceOntologyID": "FMA:13495",
+      "fieldMatches": {
+        "name": [
+          "thoracic",
+          "vertebra"
+        ],
+        "label": [
+          "thoracic",
+          "vertebra"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1075,
+      "mesh": 882,
+      "sourceName": "VH_F_intervertebral_disk_of_third_thoracic_vertebra",
+      "sourceLabel": "intervertebral disk of third thoracic vertebra",
+      "sourceOntologyID": "FMA:13500",
+      "fieldMatches": {
+        "name": [
+          "thoracic",
+          "vertebra"
+        ],
+        "label": [
+          "thoracic",
+          "vertebra"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1076,
+      "mesh": 883,
+      "sourceName": "VH_F_intervertebral_disk_of_fourth_thoracic_vertebra",
+      "sourceLabel": "intervertebral disk of fourth thoracic vertebra",
+      "sourceOntologyID": "FMA:13501",
+      "fieldMatches": {
+        "name": [
+          "thoracic",
+          "vertebra"
+        ],
+        "label": [
+          "thoracic",
+          "vertebra"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1077,
+      "mesh": 884,
+      "sourceName": "VH_F_intervertebral_disk_of_fifth_thoracic_vertebra",
+      "sourceLabel": "intervertebral disk of fifth thoracic vertebra",
+      "sourceOntologyID": "FMA:13502",
+      "fieldMatches": {
+        "name": [
+          "thoracic",
+          "vertebra"
+        ],
+        "label": [
+          "thoracic",
+          "vertebra"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1078,
+      "mesh": 885,
+      "sourceName": "VH_F_intervertebral_disk_of_sixth_thoracic_vertebra",
+      "sourceLabel": "intervertebral disk of sixth thoracic vertebra",
+      "sourceOntologyID": "FMA:13503",
+      "fieldMatches": {
+        "name": [
+          "thoracic",
+          "vertebra"
+        ],
+        "label": [
+          "thoracic",
+          "vertebra"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1079,
+      "mesh": 886,
+      "sourceName": "VH_F_intervertebral_disk_of_seventh_thoracic_vertebra",
+      "sourceLabel": "intervertebral disk of seventh thoracic vertebra",
+      "sourceOntologyID": "FMA:13504",
+      "fieldMatches": {
+        "name": [
+          "thoracic",
+          "vertebra"
+        ],
+        "label": [
+          "thoracic",
+          "vertebra"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1080,
+      "mesh": 887,
+      "sourceName": "VH_F_intervertebral_disk_of_eighth_thoracic_vertebra",
+      "sourceLabel": "intervertebral disk of eighth thoracic vertebra",
+      "sourceOntologyID": "FMA:13505",
+      "fieldMatches": {
+        "name": [
+          "thoracic",
+          "vertebra"
+        ],
+        "label": [
+          "thoracic",
+          "vertebra"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1081,
+      "mesh": 888,
+      "sourceName": "VH_F_intervertebral_disk_of_ninth_thoracic_vertebra",
+      "sourceLabel": "intervertebral disk of ninth thoracic vertebra",
+      "sourceOntologyID": "FMA:13506",
+      "fieldMatches": {
+        "name": [
+          "thoracic",
+          "vertebra"
+        ],
+        "label": [
+          "thoracic",
+          "vertebra"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1082,
+      "mesh": 889,
+      "sourceName": "VH_F_intervertebral_disk_of_tenth_thoracic_vertebra",
+      "sourceLabel": "intervertebral disk of tenth thoracic vertebra",
+      "sourceOntologyID": "FMA:13507",
+      "fieldMatches": {
+        "name": [
+          "thoracic",
+          "vertebra"
+        ],
+        "label": [
+          "thoracic",
+          "vertebra"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1083,
+      "mesh": 890,
+      "sourceName": "VH_F_intervertebral_disk_of_eleventh_thoracic_vertebra",
+      "sourceLabel": "intervertebral disk of eleventh thoracic vertebra",
+      "sourceOntologyID": "FMA:13508",
+      "fieldMatches": {
+        "name": [
+          "thoracic",
+          "vertebra"
+        ],
+        "label": [
+          "thoracic",
+          "vertebra"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1084,
+      "mesh": 891,
+      "sourceName": "VH_F_intervertebral_disk_of_twelfth_thoracic_vertebra",
+      "sourceLabel": "intervertebral disk of twelfth thoracic vertebra",
+      "sourceOntologyID": "FMA:13509",
+      "fieldMatches": {
+        "name": [
+          "thoracic",
+          "vertebra"
+        ],
+        "label": [
+          "thoracic",
+          "vertebra"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1085,
+      "mesh": null,
+      "sourceName": "VH_F_nucleus_pulposus_of_intervertebral_disk_of_lumbar_vertebra",
+      "sourceLabel": null,
+      "sourceOntologyID": null,
+      "fieldMatches": {
+        "name": [
+          "lumbar",
+          "vertebra"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1086,
+      "mesh": 892,
+      "sourceName": "VH_F_nucleus_pulposus_of_intervertebral_disk_of_first_lumbar_vertebra",
+      "sourceLabel": "nucleus pulposus of intervertebral disk of first lumbar vertebra",
+      "sourceOntologyID": "FMA:16063",
+      "fieldMatches": {
+        "name": [
+          "lumbar",
+          "vertebra"
+        ],
+        "label": [
+          "lumbar",
+          "vertebra"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1087,
+      "mesh": 893,
+      "sourceName": "VH_F_nucleus_pulposus_of_intervertebral_disk_of_second_lumbar_vertebra",
+      "sourceLabel": "nucleus pulposus of intervertebral disk of second lumbar vertebra",
+      "sourceOntologyID": "FMA:16064",
+      "fieldMatches": {
+        "name": [
+          "lumbar",
+          "vertebra"
+        ],
+        "label": [
+          "lumbar",
+          "vertebra"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1088,
+      "mesh": 894,
+      "sourceName": "VH_F_nucleus_pulposus_of_intervertebral_disk_of_third_lumbar_vertebra",
+      "sourceLabel": "nucleus pulposus of intervertebral disk of third lumbar vertebra",
+      "sourceOntologyID": "FMA:16065",
+      "fieldMatches": {
+        "name": [
+          "lumbar",
+          "vertebra"
+        ],
+        "label": [
+          "lumbar",
+          "vertebra"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1089,
+      "mesh": 895,
+      "sourceName": "VH_F_nucleus_pulposus_of_intervertebral_disk_of_fourth_lumbar_vertebra",
+      "sourceLabel": "nucleus pulposus of intervertebral disk of fourth lumbar vertebra",
+      "sourceOntologyID": "FMA:16066",
+      "fieldMatches": {
+        "name": [
+          "lumbar",
+          "vertebra"
+        ],
+        "label": [
+          "lumbar",
+          "vertebra"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1090,
+      "mesh": 896,
+      "sourceName": "VH_F_nucleus_pulposus_of_intervertebral_disk_of_fifth_lumbar_vertebra",
+      "sourceLabel": "nucleus pulposus of intervertebral disk of fifth lumbar vertebra",
+      "sourceOntologyID": "FMA:16067",
+      "fieldMatches": {
+        "name": [
+          "lumbar",
+          "vertebra"
+        ],
+        "label": [
+          "lumbar",
+          "vertebra"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1091,
+      "mesh": 897,
+      "sourceName": "VH_F_nucleus_pulposus_of_intervertebral_disk_of_sixth_lumbar_vertebra",
+      "sourceLabel": "nucleus pulposus of intervertebral disk of sixth lumbar vertebra",
+      "sourceOntologyID": "-",
+      "fieldMatches": {
+        "name": [
+          "lumbar",
+          "vertebra"
+        ],
+        "label": [
+          "lumbar",
+          "vertebra"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1092,
+      "mesh": null,
+      "sourceName": "VH_F_intervertebral_disk_of_lumbar_vertebra",
+      "sourceLabel": null,
+      "sourceOntologyID": null,
+      "fieldMatches": {
+        "name": [
+          "lumbar",
+          "vertebra"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1093,
+      "mesh": 898,
+      "sourceName": "VH_F_intervertebral_disk_of_first_lumbar_vertebra",
+      "sourceLabel": "intervertebral disk of first lumbar vertebra",
+      "sourceOntologyID": "FMA:16033",
+      "fieldMatches": {
+        "name": [
+          "lumbar",
+          "vertebra"
+        ],
+        "label": [
+          "lumbar",
+          "vertebra"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1094,
+      "mesh": 899,
+      "sourceName": "VH_F_intervertebral_disk_of_second_lumbar_vertebra",
+      "sourceLabel": "intervertebral disk of second lumbar vertebra",
+      "sourceOntologyID": "FMA:16034",
+      "fieldMatches": {
+        "name": [
+          "lumbar",
+          "vertebra"
+        ],
+        "label": [
+          "lumbar",
+          "vertebra"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1095,
+      "mesh": 900,
+      "sourceName": "VH_F_intervertebral_disk_of_third_lumbar_vertebra",
+      "sourceLabel": "intervertebral disk of third lumbar vertebra",
+      "sourceOntologyID": "FMA:16035",
+      "fieldMatches": {
+        "name": [
+          "lumbar",
+          "vertebra"
+        ],
+        "label": [
+          "lumbar",
+          "vertebra"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1096,
+      "mesh": 901,
+      "sourceName": "VH_F_intervertebral_disk_of_fourth_lumbar_vertebra",
+      "sourceLabel": "intervertebral disk of fourth lumbar vertebra",
+      "sourceOntologyID": "FMA:16036",
+      "fieldMatches": {
+        "name": [
+          "lumbar",
+          "vertebra"
+        ],
+        "label": [
+          "lumbar",
+          "vertebra"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1097,
+      "mesh": 902,
+      "sourceName": "VH_F_intervertebral_disk_of_fifth_lumbar_vertebra",
+      "sourceLabel": "intervertebral disk of fifth lumbar vertebra",
+      "sourceOntologyID": "FMA:16037",
+      "fieldMatches": {
+        "name": [
+          "lumbar",
+          "vertebra"
+        ],
+        "label": [
+          "lumbar",
+          "vertebra"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1098,
+      "mesh": 903,
+      "sourceName": "VH_F_intervertebral_disk_of_sixth_lumbar_vertebra",
+      "sourceLabel": "intervertebral disk of sixth lumbar vertebra",
+      "sourceOntologyID": "UBERON:0007255",
+      "fieldMatches": {
+        "name": [
+          "lumbar",
+          "vertebra"
+        ],
+        "label": [
+          "lumbar",
+          "vertebra"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1111,
+      "mesh": 911,
+      "sourceName": "VH_F_femur_R",
+      "sourceLabel": "Right femur",
+      "sourceOntologyID": "FMA:24474",
+      "fieldMatches": {
+        "name": [
+          "femur"
+        ],
+        "label": [
+          "femur"
+        ]
+      },
+      "olderConceptIDMatch": "right-femur",
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1112,
+      "mesh": 912,
+      "sourceName": "VH_F_trochlear_groove_R",
+      "sourceLabel": "Patellar surface of right femur",
+      "sourceOntologyID": "FMA:43746",
+      "fieldMatches": {
+        "label": [
+          "femur"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1114,
+      "mesh": 914,
+      "sourceName": "VH_F_articular_cartilage_of_knee_R",
+      "sourceLabel": "Articular cartilage of distal epiphysis of right femur",
+      "sourceOntologyID": "FMA:33189",
+      "fieldMatches": {
+        "label": [
+          "femur"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1115,
+      "mesh": 915,
+      "sourceName": "VH_F_medial_condyle_of_right_femur_sup",
+      "sourceLabel": "Medial condyle of right femur",
+      "sourceOntologyID": "FMA:32862",
+      "fieldMatches": {
+        "name": [
+          "femur"
+        ],
+        "label": [
+          "femur"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1116,
+      "mesh": 916,
+      "sourceName": "VH_F_lateral_condyle_of_femur_sup_R",
+      "sourceLabel": "Lateral condyle of right femur",
+      "sourceOntologyID": "FMA:32860",
+      "fieldMatches": {
+        "name": [
+          "femur"
+        ],
+        "label": [
+          "femur"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1117,
+      "mesh": 917,
+      "sourceName": "VH_F_medial_condyle_of_right_femur_inf",
+      "sourceLabel": "Medial condyle of right femur",
+      "sourceOntologyID": "FMA:32862",
+      "fieldMatches": {
+        "name": [
+          "femur"
+        ],
+        "label": [
+          "femur"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1118,
+      "mesh": 918,
+      "sourceName": "VH_F_lateral_condyle_of_femur_inf_R",
+      "sourceLabel": "Lateral condyle of right femur",
+      "sourceOntologyID": "FMA:32860",
+      "fieldMatches": {
+        "name": [
+          "femur"
+        ],
+        "label": [
+          "femur"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1119,
+      "mesh": 919,
+      "sourceName": "VH_F_lateral_condyle_of_femur_frontal_R",
+      "sourceLabel": "Lateral condyle of right femur",
+      "sourceOntologyID": "FMA:32860",
+      "fieldMatches": {
+        "name": [
+          "femur",
+          "frontal"
+        ],
+        "label": [
+          "femur"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1120,
+      "mesh": 920,
+      "sourceName": "VH_F_distal_most_point_of_medial_condyle_R",
+      "sourceLabel": "distal-most point of medial condyle of femur",
+      "sourceOntologyID": "UBERON:7500033",
+      "fieldMatches": {
+        "label": [
+          "femur"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1121,
+      "mesh": 921,
+      "sourceName": "VH_F_intercondylar_fossa_R",
+      "sourceLabel": "Intercondylar fossa of right femur",
+      "sourceOntologyID": "FMA:43749",
+      "fieldMatches": {
+        "label": [
+          "femur"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1127,
+      "mesh": 927,
+      "sourceName": "VH_F_tibia_R",
+      "sourceLabel": "Right tibia",
+      "sourceOntologyID": "FMA:24477",
+      "fieldMatches": {
+        "name": [
+          "tibia"
+        ],
+        "label": [
+          "tibia"
+        ]
+      },
+      "olderConceptIDMatch": "right-tibia",
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1128,
+      "mesh": 928,
+      "sourceName": "VH_F_fibula_R",
+      "sourceLabel": "Right fibula",
+      "sourceOntologyID": "FMA:24480",
+      "fieldMatches": {
+        "name": [
+          "fibula"
+        ],
+        "label": [
+          "fibula"
+        ]
+      },
+      "olderConceptIDMatch": "right-fibula",
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1129,
+      "mesh": 929,
+      "sourceName": "VH_F_patella_R",
+      "sourceLabel": "Right patella",
+      "sourceOntologyID": "FMA:24486",
+      "fieldMatches": {
+        "name": [
+          "patella"
+        ],
+        "label": [
+          "patella"
+        ]
+      },
+      "olderConceptIDMatch": "right-patella",
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1141,
+      "mesh": 937,
+      "sourceName": "VH_F_femur_L",
+      "sourceLabel": "Left femur",
+      "sourceOntologyID": "FMA:24475",
+      "fieldMatches": {
+        "name": [
+          "femur"
+        ],
+        "label": [
+          "femur"
+        ]
+      },
+      "olderConceptIDMatch": "left-femur",
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1142,
+      "mesh": 938,
+      "sourceName": "VH_F_intercondylar_fossa_L",
+      "sourceLabel": "Intercondylar fossa of left femur",
+      "sourceOntologyID": "FMA:43750",
+      "fieldMatches": {
+        "label": [
+          "femur"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1148,
+      "mesh": 944,
+      "sourceName": "VH_F_trochlear_groove_L",
+      "sourceLabel": "Patellar surface of left femur",
+      "sourceOntologyID": "FMA:43747",
+      "fieldMatches": {
+        "label": [
+          "femur"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1150,
+      "mesh": 946,
+      "sourceName": "VH_F_articular_cartilage_of_knee_L",
+      "sourceLabel": "Articular cartilage of distal epiphysis of left femur",
+      "sourceOntologyID": "FMA:33190",
+      "fieldMatches": {
+        "label": [
+          "femur"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1151,
+      "mesh": 947,
+      "sourceName": "VH_F_medial_condyle_of_left_femur_inf",
+      "sourceLabel": "Medial condyle of left femur",
+      "sourceOntologyID": "FMA:32863",
+      "fieldMatches": {
+        "name": [
+          "femur"
+        ],
+        "label": [
+          "femur"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1152,
+      "mesh": 948,
+      "sourceName": "VH_F_lateral_condyle_of_femur_inf_L",
+      "sourceLabel": "Lateral condyle of left femur",
+      "sourceOntologyID": "FMA:32861",
+      "fieldMatches": {
+        "name": [
+          "femur"
+        ],
+        "label": [
+          "femur"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1153,
+      "mesh": 949,
+      "sourceName": "VH_F_lateral_condyle_of_femur_frontal_L",
+      "sourceLabel": "Lateral condyle of left femur",
+      "sourceOntologyID": "FMA:32861",
+      "fieldMatches": {
+        "name": [
+          "femur",
+          "frontal"
+        ],
+        "label": [
+          "femur"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1154,
+      "mesh": 950,
+      "sourceName": "VH_F_distal_most_point_of_medial_condyle_L",
+      "sourceLabel": "distal-most point of medial condyle of femur",
+      "sourceOntologyID": "UBERON:7500033",
+      "fieldMatches": {
+        "label": [
+          "femur"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1155,
+      "mesh": 951,
+      "sourceName": "VH_F_lateral_condyle_of_femur_sup_L",
+      "sourceLabel": "Lateral condyle of left femur",
+      "sourceOntologyID": "FMA:32861",
+      "fieldMatches": {
+        "name": [
+          "femur"
+        ],
+        "label": [
+          "femur"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1156,
+      "mesh": 952,
+      "sourceName": "VH_F_medial_condyle_of_left_femur_sup",
+      "sourceLabel": "Medial condyle of left femur",
+      "sourceOntologyID": "FMA:32863",
+      "fieldMatches": {
+        "name": [
+          "femur"
+        ],
+        "label": [
+          "femur"
+        ]
+      },
+      "olderConceptIDMatch": null,
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1157,
+      "mesh": 953,
+      "sourceName": "VH_F_patella_L",
+      "sourceLabel": "Left patella",
+      "sourceOntologyID": "FMA:24487",
+      "fieldMatches": {
+        "name": [
+          "patella"
+        ],
+        "label": [
+          "patella"
+        ]
+      },
+      "olderConceptIDMatch": "left-patella",
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1158,
+      "mesh": 954,
+      "sourceName": "VH_F_tibia_L",
+      "sourceLabel": "Left tibia",
+      "sourceOntologyID": "FMA:24478",
+      "fieldMatches": {
+        "name": [
+          "tibia"
+        ],
+        "label": [
+          "tibia"
+        ]
+      },
+      "olderConceptIDMatch": "left-tibia",
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    },
+    {
+      "node": 1159,
+      "mesh": 955,
+      "sourceName": "VH_F_fibula_L",
+      "sourceLabel": "Left fibula",
+      "sourceOntologyID": "FMA:24481",
+      "fieldMatches": {
+        "name": [
+          "fibula"
+        ],
+        "label": [
+          "fibula"
+        ]
+      },
+      "olderConceptIDMatch": "left-fibula",
+      "decision": "inventoried_skeletal_or_lower_limb_subtree"
+    }
+  ],
+  "outsideSubtreesHitCount": 78,
+  "outsideSubtreesAcceptedWholeBoneCandidates": [],
+  "conclusion": "No additional semantically named skull/rib/shoulder/upper-limb/hand/foot bone object was identified in this full assembly metadata scan. This is a bounded named-object result, not a universal absence or geometric completeness claim."
+}

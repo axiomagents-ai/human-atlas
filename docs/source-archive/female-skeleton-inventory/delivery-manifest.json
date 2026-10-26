@@ -1,0 +1,130 @@
+{
+  "date": "2026-10-26",
+  "files": [
+    {
+      "file": "README.md",
+      "bytes": 3054,
+      "sha256": "ffb352cc365d408f7d8ae96f6787b45894c95be36da86c6eb272183a4c06fc79"
+    },
+    {
+      "file": "archive/expanded-50-row-mapping.json",
+      "bytes": 44241,
+      "sha256": "23b6fa6bc00e3f8c799f51e8fc277294f7fc1cd92ba458c343b3fe82e9244a11"
+    },
+    {
+      "file": "archive/full-assembly-catalogue.json",
+      "bytes": 3522820,
+      "sha256": "0e71c2194812071d66e2fa17bed12023af1e0f935cf6665158487180efdb078b"
+    },
+    {
+      "file": "archive/older-runtime-json.json",
+      "bytes": 22132,
+      "sha256": "81afde4ea3827816a044dc7d2c2807b794bdf0e4e4aabdc78506472d44fe040e"
+    },
+    {
+      "file": "archive/older-source-audit.json",
+      "bytes": 18667,
+      "sha256": "caa624f40b338f905ce396da7d7988e40b9b9de6d07393745c26350fd37e63fd"
+    },
+    {
+      "file": "archive/receipt.json",
+      "bytes": 8457,
+      "sha256": "5b463696d3fcca5b8d3a56527b7ae6c6e7856cafedecfefd3f677157e5c0ee67"
+    },
+    {
+      "file": "archive/retained-inputs/dist/data/assets.json",
+      "bytes": 23250,
+      "sha256": "2939d087108961893432915f7290aa3e37d90aa14f816d01d9560f1c304ea04a"
+    },
+    {
+      "file": "archive/retained-inputs/dist/data/optimization.json",
+      "bytes": 12639,
+      "sha256": "ab8dec85f230b3ea02b684062f5b1876a0136ec8ae212a6dc1d54d663ddb90af"
+    },
+    {
+      "file": "archive/retained-inputs/dist/data/provenance.json",
+      "bytes": 9304,
+      "sha256": "1276f9c723944346e36f607dea7aa3e4cb104f23847aed6622e9a42a7c6f2b99"
+    },
+    {
+      "file": "archive/retained-inputs/dist/data/structures.json",
+      "bytes": 48799,
+      "sha256": "9b20d8871b4f353f7d2a91b2461d43d247f4778bacfdd305e387145b52ea4a55"
+    },
+    {
+      "file": "archive/retained-inputs/dist/sources/hra-sternum/audit.json",
+      "bytes": 14425,
+      "sha256": "f57a8113696c227272ff1e3f5770d7266d052b5884f72d2ea169c5e55b9f1b13"
+    },
+    {
+      "file": "archive/retained-inputs/dist/sources/hra-sternum/ontology-receipts.json",
+      "bytes": 1641,
+      "sha256": "156b0df47ada83e34def3190fd1d9033033b7e5b7cb50d34374ee19cee96564c"
+    },
+    {
+      "file": "archive/retained-inputs/dist/sources/hra-sternum/prior-source.json",
+      "bytes": 941,
+      "sha256": "d76a692dd86e7bb7e2e6b9c91580a4be11a69aed13c52891996c5cbc19696429"
+    },
+    {
+      "file": "archive/retained-inputs/dist/sources/hra-sternum/records.json",
+      "bytes": 8697,
+      "sha256": "c0e64490e2493fad66261b60fec1ecd2e1bb30b3a1af481c92074b2dce773c2f"
+    },
+    {
+      "file": "archive/retained-inputs/dist/sources/hra-vagina/archive-manifest.json",
+      "bytes": 1466,
+      "sha256": "60c6c4bf1c0e840ea8bec43e990dacc4b3a9b0268a05642268170e3cc92e51f9"
+    },
+    {
+      "file": "archive/retained-inputs/dist/sources/hra-vagina/source-metadata.json",
+      "bytes": 1365,
+      "sha256": "09ee07c8b47e7ee2169533d9f90a10e15b97c3695297c5c3dffd943351edbe89"
+    },
+    {
+      "file": "archive/retained-inputs/docs/source-archive/hra-sternum/archive/ontology/UBERON-2001553-part_of.json",
+      "bytes": 5366,
+      "sha256": "8c9b42f006c1a74c7c555500b856a329118d229afd8ccbcbc3024ee39ae2a836"
+    },
+    {
+      "file": "archive/retained-inputs/docs/source-archive/hra-sternum/archive/ontology/UBERON-2001553.json",
+      "bytes": 4138,
+      "sha256": "4a1217bb47367b447d9dbb3e141d878fead467fed846d270c02086aacefa7e56"
+    },
+    {
+      "file": "archive/retained-inputs/scripts/prepare-assets.py",
+      "bytes": 19073,
+      "sha256": "08cd8632c4031390738d1a54ec932170e68d76ff3ea5e0a7555a5a32cfd86d35"
+    },
+    {
+      "file": "archive/runtime-glb-baseline.json",
+      "bytes": 7682,
+      "sha256": "18da9be1d434f55a0f805edcc0d2d8ea0ac4ca8d1cc584458775378a5a904d45"
+    },
+    {
+      "file": "archive/semantic-search.json",
+      "bytes": 92174,
+      "sha256": "40657ade1ff2e06c76784aa4a566d45cf3256e90441400b83a45c9d1295104b6"
+    },
+    {
+      "file": "archive/skeletal-subtrees.json",
+      "bytes": 505060,
+      "sha256": "11f1789d8b845c68f6f5760c48209a31c6c3c0a72053d15d3ace39f88966263e"
+    },
+    {
+      "file": "audit.py",
+      "bytes": 33080,
+      "sha256": "13c223d862e66e4d697752f9bc2fe8160c3f774b014c6d1df396753513ce756b"
+    },
+    {
+      "file": "candidate-inventory.json",
+      "bytes": 33630,
+      "sha256": "9d4569f14c8b797859ec79b7452c237ad5e4e0af8b079c989c3ed8cc33d14c00"
+    },
+    {
+      "file": "inventory.json",
+      "bytes": 33963,
+      "sha256": "339c70d95293eb432b2c6101a2cad67263452eb5c05290d08a71430f1588d10c"
+    }
+  ]
+}

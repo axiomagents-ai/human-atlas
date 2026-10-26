@@ -1,0 +1,646 @@
+{
+  "comparisonScope": "Retained structures.json, assets/provenance/optimization metadata, prepare-assets.py mappings, and parsed older runtime GLB JSON. No older full-original assembly GLB or source arrays exist among these retained repository inputs; the archived full-original GLB is the current v1.10 source. No source-to-source geometry equality is asserted.",
+  "olderSourceContainerRelease": "v1.3",
+  "olderPinnedCommit": "b036a91aaf7234f462b1249d4a5f4fb0e982f412",
+  "olderArchiveDownload": {
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.3/models/3d-vh-f-united.glb.zip",
+    "bytes": 85416241,
+    "sha256": "2e74c82af5120f588c562c8bf003fb7e357ce75aa848fa16f5a0084fe930f9e2"
+  },
+  "availability": "11/50",
+  "rows": [
+    {
+      "id": "skin",
+      "olderOverviewAvailable": true,
+      "olderMappedSourceNames": [
+        "VH_F_skin"
+      ],
+      "currentExactNameComparison": [
+        {
+          "name": "VH_F_skin",
+          "currentNode": 6,
+          "currentNamePresent": true
+        }
+      ],
+      "olderFemaleNote": null,
+      "geometryEqualityEstablished": false
+    },
+    {
+      "id": "frontal",
+      "olderOverviewAvailable": false,
+      "olderMappedSourceNames": [],
+      "currentExactNameComparison": [],
+      "olderFemaleNote": null,
+      "geometryEqualityEstablished": false
+    },
+    {
+      "id": "occipital",
+      "olderOverviewAvailable": false,
+      "olderMappedSourceNames": [],
+      "currentExactNameComparison": [],
+      "olderFemaleNote": null,
+      "geometryEqualityEstablished": false
+    },
+    {
+      "id": "sphenoid",
+      "olderOverviewAvailable": false,
+      "olderMappedSourceNames": [],
+      "currentExactNameComparison": [],
+      "olderFemaleNote": null,
+      "geometryEqualityEstablished": false
+    },
+    {
+      "id": "ethmoid",
+      "olderOverviewAvailable": false,
+      "olderMappedSourceNames": [],
+      "currentExactNameComparison": [],
+      "olderFemaleNote": null,
+      "geometryEqualityEstablished": false
+    },
+    {
+      "id": "mandible",
+      "olderOverviewAvailable": false,
+      "olderMappedSourceNames": [],
+      "currentExactNameComparison": [],
+      "olderFemaleNote": null,
+      "geometryEqualityEstablished": false
+    },
+    {
+      "id": "hyoid",
+      "olderOverviewAvailable": false,
+      "olderMappedSourceNames": [],
+      "currentExactNameComparison": [],
+      "olderFemaleNote": null,
+      "geometryEqualityEstablished": false
+    },
+    {
+      "id": "left-parietal",
+      "olderOverviewAvailable": false,
+      "olderMappedSourceNames": [],
+      "currentExactNameComparison": [],
+      "olderFemaleNote": null,
+      "geometryEqualityEstablished": false
+    },
+    {
+      "id": "right-parietal",
+      "olderOverviewAvailable": false,
+      "olderMappedSourceNames": [],
+      "currentExactNameComparison": [],
+      "olderFemaleNote": null,
+      "geometryEqualityEstablished": false
+    },
+    {
+      "id": "left-temporal",
+      "olderOverviewAvailable": false,
+      "olderMappedSourceNames": [],
+      "currentExactNameComparison": [],
+      "olderFemaleNote": null,
+      "geometryEqualityEstablished": false
+    },
+    {
+      "id": "right-temporal",
+      "olderOverviewAvailable": false,
+      "olderMappedSourceNames": [],
+      "currentExactNameComparison": [],
+      "olderFemaleNote": null,
+      "geometryEqualityEstablished": false
+    },
+    {
+      "id": "left-maxilla",
+      "olderOverviewAvailable": false,
+      "olderMappedSourceNames": [],
+      "currentExactNameComparison": [],
+      "olderFemaleNote": null,
+      "geometryEqualityEstablished": false
+    },
+    {
+      "id": "right-maxilla",
+      "olderOverviewAvailable": false,
+      "olderMappedSourceNames": [],
+      "currentExactNameComparison": [],
+      "olderFemaleNote": null,
+      "geometryEqualityEstablished": false
+    },
+    {
+      "id": "left-zygomatic",
+      "olderOverviewAvailable": false,
+      "olderMappedSourceNames": [],
+      "currentExactNameComparison": [],
+      "olderFemaleNote": null,
+      "geometryEqualityEstablished": false
+    },
+    {
+      "id": "right-zygomatic",
+      "olderOverviewAvailable": false,
+      "olderMappedSourceNames": [],
+      "currentExactNameComparison": [],
+      "olderFemaleNote": null,
+      "geometryEqualityEstablished": false
+    },
+    {
+      "id": "left-nasal",
+      "olderOverviewAvailable": false,
+      "olderMappedSourceNames": [],
+      "currentExactNameComparison": [],
+      "olderFemaleNote": null,
+      "geometryEqualityEstablished": false
+    },
+    {
+      "id": "right-nasal",
+      "olderOverviewAvailable": false,
+      "olderMappedSourceNames": [],
+      "currentExactNameComparison": [],
+      "olderFemaleNote": null,
+      "geometryEqualityEstablished": false
+    },
+    {
+      "id": "atlas",
+      "olderOverviewAvailable": true,
+      "olderMappedSourceNames": [
+        "VH_F_cervical_vertebra_1"
+      ],
+      "currentExactNameComparison": [
+        {
+          "name": "VH_F_cervical_vertebra_1",
+          "currentNode": 1030,
+          "currentNamePresent": true
+        }
+      ],
+      "olderFemaleNote": null,
+      "geometryEqualityEstablished": false
+    },
+    {
+      "id": "axis",
+      "olderOverviewAvailable": true,
+      "olderMappedSourceNames": [
+        "VH_F_cervical_vertebra_2"
+      ],
+      "currentExactNameComparison": [
+        {
+          "name": "VH_F_cervical_vertebra_2",
+          "currentNode": 1031,
+          "currentNamePresent": true
+        }
+      ],
+      "olderFemaleNote": null,
+      "geometryEqualityEstablished": false
+    },
+    {
+      "id": "cervical",
+      "olderOverviewAvailable": true,
+      "olderMappedSourceNames": [
+        "VH_F_cervical_vertebra_3",
+        "VH_F_cervical_vertebra_4",
+        "VH_F_cervical_vertebra_5",
+        "VH_F_cervical_vertebra_6",
+        "VH_F_cervical_vertebra_7"
+      ],
+      "currentExactNameComparison": [
+        {
+          "name": "VH_F_cervical_vertebra_3",
+          "currentNode": 1032,
+          "currentNamePresent": true
+        },
+        {
+          "name": "VH_F_cervical_vertebra_4",
+          "currentNode": 1033,
+          "currentNamePresent": true
+        },
+        {
+          "name": "VH_F_cervical_vertebra_5",
+          "currentNode": 1034,
+          "currentNamePresent": true
+        },
+        {
+          "name": "VH_F_cervical_vertebra_6",
+          "currentNode": 1035,
+          "currentNamePresent": true
+        },
+        {
+          "name": "VH_F_cervical_vertebra_7",
+          "currentNode": 1036,
+          "currentNamePresent": true
+        }
+      ],
+      "olderFemaleNote": null,
+      "geometryEqualityEstablished": false
+    },
+    {
+      "id": "thoracic",
+      "olderOverviewAvailable": true,
+      "olderMappedSourceNames": [
+        "VH_F_thoracic_vertebra_1",
+        "VH_F_thoracic_vertebra_2",
+        "VH_F_thoracic_vertebra_3",
+        "VH_F_thoracic_vertebra_4",
+        "VH_F_thoracic_vertebra_5",
+        "VH_F_thoracic_vertebra_6",
+        "VH_F_thoracic_vertebra_7",
+        "VH_F_thoracic_vertebra_8",
+        "VH_F_thoracic_vertebra_9",
+        "VH_F_thoracic_vertebra_10",
+        "VH_F_thoracic_vertebra_11",
+        "VH_F_thoracic_vertebra_12"
+      ],
+      "currentExactNameComparison": [
+        {
+          "name": "VH_F_thoracic_vertebra_1",
+          "currentNode": 1018,
+          "currentNamePresent": true
+        },
+        {
+          "name": "VH_F_thoracic_vertebra_2",
+          "currentNode": 1019,
+          "currentNamePresent": true
+        },
+        {
+          "name": "VH_F_thoracic_vertebra_3",
+          "currentNode": 1020,
+          "currentNamePresent": true
+        },
+        {
+          "name": "VH_F_thoracic_vertebra_4",
+          "currentNode": 1021,
+          "currentNamePresent": true
+        },
+        {
+          "name": "VH_F_thoracic_vertebra_5",
+          "currentNode": 1022,
+          "currentNamePresent": true
+        },
+        {
+          "name": "VH_F_thoracic_vertebra_6",
+          "currentNode": 1023,
+          "currentNamePresent": true
+        },
+        {
+          "name": "VH_F_thoracic_vertebra_7",
+          "currentNode": 1024,
+          "currentNamePresent": true
+        },
+        {
+          "name": "VH_F_thoracic_vertebra_8",
+          "currentNode": 1025,
+          "currentNamePresent": true
+        },
+        {
+          "name": "VH_F_thoracic_vertebra_9",
+          "currentNode": 1026,
+          "currentNamePresent": true
+        },
+        {
+          "name": "VH_F_thoracic_vertebra_10",
+          "currentNode": 1027,
+          "currentNamePresent": true
+        },
+        {
+          "name": "VH_F_thoracic_vertebra_11",
+          "currentNode": 1028,
+          "currentNamePresent": true
+        },
+        {
+          "name": "VH_F_thoracic_vertebra_12",
+          "currentNode": 1029,
+          "currentNamePresent": true
+        }
+      ],
+      "olderFemaleNote": null,
+      "geometryEqualityEstablished": false
+    },
+    {
+      "id": "lumbar",
+      "olderOverviewAvailable": true,
+      "olderMappedSourceNames": [
+        "VH_F_lumbar_vertebra_1",
+        "VH_F_lumbar_vertebra_2",
+        "VH_F_lumbar_vertebra_3",
+        "VH_F_lumbar_vertebra_4",
+        "VH_F_lumbar_vertebra_5",
+        "VH_F_lumbar_vertebra_6"
+      ],
+      "currentExactNameComparison": [
+        {
+          "name": "VH_F_lumbar_vertebra_1",
+          "currentNode": 1042,
+          "currentNamePresent": true
+        },
+        {
+          "name": "VH_F_lumbar_vertebra_2",
+          "currentNode": 1041,
+          "currentNamePresent": true
+        },
+        {
+          "name": "VH_F_lumbar_vertebra_3",
+          "currentNode": 1040,
+          "currentNamePresent": true
+        },
+        {
+          "name": "VH_F_lumbar_vertebra_4",
+          "currentNode": 1039,
+          "currentNamePresent": true
+        },
+        {
+          "name": "VH_F_lumbar_vertebra_5",
+          "currentNode": 1038,
+          "currentNamePresent": true
+        },
+        {
+          "name": "VH_F_lumbar_vertebra_6",
+          "currentNode": 1037,
+          "currentNamePresent": true
+        }
+      ],
+      "olderFemaleNote": "This source contains six objects named lumbar vertebrae. Treat this as source-specific anatomy and numbering pending expert review; it is not the usual five-vertebra teaching reference.",
+      "geometryEqualityEstablished": false
+    },
+    {
+      "id": "sacrum",
+      "olderOverviewAvailable": true,
+      "olderMappedSourceNames": [
+        "VH_F_sacrum"
+      ],
+      "currentExactNameComparison": [
+        {
+          "name": "VH_F_sacrum",
+          "currentNode": 1007,
+          "currentNamePresent": true
+        }
+      ],
+      "olderFemaleNote": null,
+      "geometryEqualityEstablished": false
+    },
+    {
+      "id": "sternum",
+      "olderOverviewAvailable": false,
+      "olderMappedSourceNames": [],
+      "currentExactNameComparison": [],
+      "olderFemaleNote": null,
+      "geometryEqualityEstablished": false
+    },
+    {
+      "id": "left-ribs",
+      "olderOverviewAvailable": false,
+      "olderMappedSourceNames": [],
+      "currentExactNameComparison": [],
+      "olderFemaleNote": null,
+      "geometryEqualityEstablished": false
+    },
+    {
+      "id": "left-clavicle",
+      "olderOverviewAvailable": false,
+      "olderMappedSourceNames": [],
+      "currentExactNameComparison": [],
+      "olderFemaleNote": null,
+      "geometryEqualityEstablished": false
+    },
+    {
+      "id": "left-scapula",
+      "olderOverviewAvailable": false,
+      "olderMappedSourceNames": [],
+      "currentExactNameComparison": [],
+      "olderFemaleNote": null,
+      "geometryEqualityEstablished": false
+    },
+    {
+      "id": "left-humerus",
+      "olderOverviewAvailable": false,
+      "olderMappedSourceNames": [],
+      "currentExactNameComparison": [],
+      "olderFemaleNote": null,
+      "geometryEqualityEstablished": false
+    },
+    {
+      "id": "left-radius",
+      "olderOverviewAvailable": false,
+      "olderMappedSourceNames": [],
+      "currentExactNameComparison": [],
+      "olderFemaleNote": null,
+      "geometryEqualityEstablished": false
+    },
+    {
+      "id": "left-ulna",
+      "olderOverviewAvailable": false,
+      "olderMappedSourceNames": [],
+      "currentExactNameComparison": [],
+      "olderFemaleNote": null,
+      "geometryEqualityEstablished": false
+    },
+    {
+      "id": "left-hand",
+      "olderOverviewAvailable": false,
+      "olderMappedSourceNames": [],
+      "currentExactNameComparison": [],
+      "olderFemaleNote": null,
+      "geometryEqualityEstablished": false
+    },
+    {
+      "id": "left-hip",
+      "olderOverviewAvailable": true,
+      "olderMappedSourceNames": [
+        "VH_F_ilium_compact_bone_L",
+        "VH_F_ischium_compact_bone_L",
+        "VH_F_pubis_compact_bone_L"
+      ],
+      "currentExactNameComparison": [
+        {
+          "name": "VH_F_ilium_compact_bone_L",
+          "currentNode": 1012,
+          "currentNamePresent": true
+        },
+        {
+          "name": "VH_F_ischium_compact_bone_L",
+          "currentNode": null,
+          "currentNamePresent": false
+        },
+        {
+          "name": "VH_F_pubis_compact_bone_L",
+          "currentNode": null,
+          "currentNamePresent": false
+        }
+      ],
+      "olderFemaleNote": null,
+      "geometryEqualityEstablished": false
+    },
+    {
+      "id": "left-femur",
+      "olderOverviewAvailable": false,
+      "olderMappedSourceNames": [],
+      "currentExactNameComparison": [],
+      "olderFemaleNote": null,
+      "geometryEqualityEstablished": false
+    },
+    {
+      "id": "left-patella",
+      "olderOverviewAvailable": true,
+      "olderMappedSourceNames": [
+        "VH_F_patella_L"
+      ],
+      "currentExactNameComparison": [
+        {
+          "name": "VH_F_patella_L",
+          "currentNode": 1157,
+          "currentNamePresent": true
+        }
+      ],
+      "olderFemaleNote": null,
+      "geometryEqualityEstablished": false
+    },
+    {
+      "id": "left-tibia",
+      "olderOverviewAvailable": false,
+      "olderMappedSourceNames": [],
+      "currentExactNameComparison": [],
+      "olderFemaleNote": null,
+      "geometryEqualityEstablished": false
+    },
+    {
+      "id": "left-fibula",
+      "olderOverviewAvailable": false,
+      "olderMappedSourceNames": [],
+      "currentExactNameComparison": [],
+      "olderFemaleNote": null,
+      "geometryEqualityEstablished": false
+    },
+    {
+      "id": "left-foot",
+      "olderOverviewAvailable": false,
+      "olderMappedSourceNames": [],
+      "currentExactNameComparison": [],
+      "olderFemaleNote": null,
+      "geometryEqualityEstablished": false
+    },
+    {
+      "id": "right-ribs",
+      "olderOverviewAvailable": false,
+      "olderMappedSourceNames": [],
+      "currentExactNameComparison": [],
+      "olderFemaleNote": null,
+      "geometryEqualityEstablished": false
+    },
+    {
+      "id": "right-clavicle",
+      "olderOverviewAvailable": false,
+      "olderMappedSourceNames": [],
+      "currentExactNameComparison": [],
+      "olderFemaleNote": null,
+      "geometryEqualityEstablished": false
+    },
+    {
+      "id": "right-scapula",
+      "olderOverviewAvailable": false,
+      "olderMappedSourceNames": [],
+      "currentExactNameComparison": [],
+      "olderFemaleNote": null,
+      "geometryEqualityEstablished": false
+    },
+    {
+      "id": "right-humerus",
+      "olderOverviewAvailable": false,
+      "olderMappedSourceNames": [],
+      "currentExactNameComparison": [],
+      "olderFemaleNote": null,
+      "geometryEqualityEstablished": false
+    },
+    {
+      "id": "right-radius",
+      "olderOverviewAvailable": false,
+      "olderMappedSourceNames": [],
+      "currentExactNameComparison": [],
+      "olderFemaleNote": null,
+      "geometryEqualityEstablished": false
+    },
+    {
+      "id": "right-ulna",
+      "olderOverviewAvailable": false,
+      "olderMappedSourceNames": [],
+      "currentExactNameComparison": [],
+      "olderFemaleNote": null,
+      "geometryEqualityEstablished": false
+    },
+    {
+      "id": "right-hand",
+      "olderOverviewAvailable": false,
+      "olderMappedSourceNames": [],
+      "currentExactNameComparison": [],
+      "olderFemaleNote": null,
+      "geometryEqualityEstablished": false
+    },
+    {
+      "id": "right-hip",
+      "olderOverviewAvailable": true,
+      "olderMappedSourceNames": [
+        "VH_F_ilium_compact_bone_R",
+        "VH_F_ischium_compact_bone_R",
+        "VH_F_pubis_compact_bone_R"
+      ],
+      "currentExactNameComparison": [
+        {
+          "name": "VH_F_ilium_compact_bone_R",
+          "currentNode": 1011,
+          "currentNamePresent": true
+        },
+        {
+          "name": "VH_F_ischium_compact_bone_R",
+          "currentNode": null,
+          "currentNamePresent": false
+        },
+        {
+          "name": "VH_F_pubis_compact_bone_R",
+          "currentNode": null,
+          "currentNamePresent": false
+        }
+      ],
+      "olderFemaleNote": null,
+      "geometryEqualityEstablished": false
+    },
+    {
+      "id": "right-femur",
+      "olderOverviewAvailable": false,
+      "olderMappedSourceNames": [],
+      "currentExactNameComparison": [],
+      "olderFemaleNote": null,
+      "geometryEqualityEstablished": false
+    },
+    {
+      "id": "right-patella",
+      "olderOverviewAvailable": true,
+      "olderMappedSourceNames": [
+        "VH_F_patella_R"
+      ],
+      "currentExactNameComparison": [
+        {
+          "name": "VH_F_patella_R",
+          "currentNode": 1129,
+          "currentNamePresent": true
+        }
+      ],
+      "olderFemaleNote": null,
+      "geometryEqualityEstablished": false
+    },
+    {
+      "id": "right-tibia",
+      "olderOverviewAvailable": false,
+      "olderMappedSourceNames": [],
+      "currentExactNameComparison": [],
+      "olderFemaleNote": null,
+      "geometryEqualityEstablished": false
+    },
+    {
+      "id": "right-fibula",
+      "olderOverviewAvailable": false,
+      "olderMappedSourceNames": [],
+      "currentExactNameComparison": [],
+      "olderFemaleNote": null,
+      "geometryEqualityEstablished": false
+    },
+    {
+      "id": "right-foot",
+      "olderOverviewAvailable": false,
+      "olderMappedSourceNames": [],
+      "currentExactNameComparison": [],
+      "olderFemaleNote": null,
+      "geometryEqualityEstablished": false
+    }
+  ],
+  "importantDifference": "Older hip entries used named ilium+ischium+pubis compact-bone components per side. The current full assembly has only named ilium compact/trabecular tissue components in this subtree; those do not reconstruct a complete hip bone."
+}

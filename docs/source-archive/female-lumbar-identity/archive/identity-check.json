@@ -1,0 +1,193 @@
+{
+  "date": "2026-10-26",
+  "sourceInput": {
+    "path": "/workspace/sites/human-atlas/docs/source-archive/hra-vagina/archive/source-glb-json.bin",
+    "bytes": 939508,
+    "sha256": "452bfabd8a5b3481b792fc3d3e07f4ab6ab1fd315f5cbb9d2368e8b5c46c3d08"
+  },
+  "lumbarBoneObjectCountByExactSourceName": 6,
+  "lumbarBoneSourceNames": [
+    "VH_F_lumbar_vertebra_1",
+    "VH_F_lumbar_vertebra_2",
+    "VH_F_lumbar_vertebra_3",
+    "VH_F_lumbar_vertebra_4",
+    "VH_F_lumbar_vertebra_5",
+    "VH_F_lumbar_vertebra_6"
+  ],
+  "missingIdentityBone": {
+    "nodeIndex": 1037,
+    "meshIndex": 850,
+    "sourceName": "VH_F_lumbar_vertebra_6",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFVertebrae",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "-",
+      "ontologyid": "-",
+      "representation_of": "-",
+      "glb_file_of_single_organs": "VH_F_Vertebrae&lf;",
+      "node_type": "mesh"
+    },
+    "qualification": "Source-name-only candidate. No replacement identifier or anatomical diagnosis supplied."
+  },
+  "missingIdentityNucleus": {
+    "nodeIndex": 1091,
+    "meshIndex": 897,
+    "sourceName": "VH_F_nucleus_pulposus_of_intervertebral_disk_of_sixth_lumbar_vertebra",
+    "sourceExtras": {
+      "currentUVSet": "DiffuseUV",
+      "anatomical_structure_of": "#VHFIntervertebralDisk",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "nucleus pulposus of intervertebral disk of sixth lumbar vertebra",
+      "ontologyid": "-",
+      "representation_of": "-",
+      "glb_file_of_single_organs": "VH_F_Intervertebral_Disk&lf;",
+      "node_type": "mesh"
+    },
+    "qualification": "Source label and name retained; ontology identity unavailable."
+  },
+  "underspecificDiscIdentity": {
+    "nodeIndex": 1098,
+    "meshIndex": 903,
+    "sourceName": "VH_F_intervertebral_disk_of_sixth_lumbar_vertebra",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFIntervertebralDisk",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "intervertebral disk of sixth lumbar vertebra",
+      "ontologyid": "UBERON:0007255",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0007255",
+      "glb_file_of_single_organs": "VH_F_Intervertebral_Disk&lf;",
+      "node_type": "mesh"
+    },
+    "qualification": "Ordinal source name/label is more specific than generic ontology term. This does not resolve or independently contradict the supplied sixth-level numbering."
+  },
+  "exactCrosswalkNameChecks": [
+    {
+      "sourceName": "VH_F_lumbar_vertebra_6",
+      "exactRows": []
+    },
+    {
+      "sourceName": "VH_F_nucleus_pulposus_of_intervertebral_disk_of_sixth_lumbar_vertebra",
+      "exactRows": []
+    },
+    {
+      "sourceName": "VH_F_intervertebral_disk_of_fifth_lumbar_vertebra",
+      "exactRows": [
+        [
+          "VH_F_intervertebral_disk_of_fifth_lumbar_vertebra",
+          "FMA:16037",
+          "intervertebral disk of fifth lumbar vertebra"
+        ]
+      ]
+    },
+    {
+      "sourceName": "VH_F_intervertebral_disk_of_sixth_lumbar_vertebra",
+      "exactRows": [
+        [
+          "VH_F_intervertebral_disk_of_sixth_lumbar_vertebra",
+          "UBERON:0007255",
+          "intervertebral disk of sixth lumbar vertebra"
+        ]
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "requestedSourceIdentifier": "UBERON:0007255",
+      "resolvedIRI": "http://purl.obolibrary.org/obo/UBERON_0007255",
+      "label": "intervertebral disk of lumbar vertebra",
+      "is_obsolete": false,
+      "sourceDescription": [
+        "An intervertebral disk that is part of a lumbar region of vertebral column. A lumbar intervertebral disk connects at least one lumbar vertebra, either to another thoracic vertebra, or at one point on the vertebral colummn, to a sacral vertebra."
+      ],
+      "sourceSynonyms": [
+        "intervertebral disc of lumbar region"
+      ],
+      "sourceAnnotation": {
+        "database_cross_reference": [
+          "EMAPA:19468",
+          "FMA:13894"
+        ],
+        "id": [
+          "UBERON:0007255"
+        ]
+      },
+      "rawFile": "raw/UBERON-0007255.json"
+    },
+    {
+      "requestedSourceIdentifier": "FMA:16037",
+      "resolvedIRI": "http://purl.org/sig/ont/fma/fma16037",
+      "label": "Intervertebral disk of fifth lumbar vertebra",
+      "is_obsolete": false,
+      "sourceDescription": [],
+      "sourceSynonyms": [],
+      "sourceAnnotation": {
+        "FMAID": [
+          16037.0
+        ],
+        "preferred name": [
+          "Intervertebral disk of fifth lumbar vertebra"
+        ],
+        "synonym": [
+          "Intervertebral disk, L5-S1",
+          "L5 intervertebral disk"
+        ]
+      },
+      "rawFile": "raw/FMA-16037.json"
+    },
+    {
+      "requestedSourceIdentifier": "UBERON:0001092",
+      "resolvedIRI": "http://purl.obolibrary.org/obo/UBERON_0001092",
+      "label": "vertebral bone 1",
+      "is_obsolete": false,
+      "sourceDescription": [
+        "The first vertebral bone in the vertebral column."
+      ],
+      "sourceSynonyms": [
+        "C1 vertebra",
+        "C1",
+        "atlas (CI)",
+        "atlas vertebra",
+        "atlas",
+        "first cervical vertebra",
+        "atlas [C I]",
+        "cervical atlas",
+        "cervical vertebra 1",
+        "vertebra 1"
+      ],
+      "sourceAnnotation": {
+        "database_cross_reference": [
+          "AAO:0000709",
+          "EHDAA:10606",
+          "EMAPA:19431",
+          "FMA:12519",
+          "GAID:236",
+          "MA:0001421",
+          "MESH:D001270",
+          "NCIT:C32239",
+          "SCTID:181818007",
+          "TAO:0001167",
+          "Wikipedia:Atlas_(anatomy)",
+          "ZFA:0001167",
+          "UMLS:C0004170"
+        ],
+        "external_definition": [
+          "First postcranial vertebra, which is modified anteriorly to articulate with the skull.[AAO]",
+          "Vertebra that is posteriorly adjacent to the neurocranium.[TAO]"
+        ],
+        "id": [
+          "UBERON:0001092"
+        ],
+        "vertebra number": [
+          "1"
+        ]
+      },
+      "rawFile": "raw/UBERON-0001092.json"
+    }
+  ],
+  "canonicalFMAQualification": "Source FMA:16037 and supplied purl.obolibrary representation_of are preserved. The OLS FMA record was resolved using its canonical FMA IRI http://purl.org/sig/ont/fma/fma16037; this is a lookup normalization, not a source-field replacement.",
+  "medicalApproval": false,
+  "anatomicalDiagnosis": null,
+  "geometryInspected": false
+}
