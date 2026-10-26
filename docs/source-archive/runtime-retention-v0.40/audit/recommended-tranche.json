@@ -1,0 +1,33 @@
+{
+  "readOnlyAudit": true,
+  "baselineRuntimeBytes": 267198630,
+  "runtimeGLBCount": 51,
+  "grossBytesRemoved": 2757403,
+  "runtimeBytesBeforeSmallMetadataEdits": 264441227,
+  "files": [
+    {
+      "path": "dist/sources/bp3d-stomach/isa_element_parts.txt",
+      "bytes": 1081344,
+      "sha256": "ff0df5b446ab3cf5e6f7edeff2ee6ec181bee18ec6e71c0e964c7d72681e8761",
+      "canonicalRuntimeFile": "dist/sources/bp3d-detail/isa_element_parts.txt",
+      "proposedArchiveFile": "docs/source-archive/runtime-retention-v0.40/dist/sources/bp3d-stomach/isa_element_parts.txt",
+      "canonicalByteIdentityProved": true
+    },
+    {
+      "path": "dist/sources/bp3d-biliary/isa_element_parts.txt",
+      "bytes": 1081344,
+      "sha256": "ff0df5b446ab3cf5e6f7edeff2ee6ec181bee18ec6e71c0e964c7d72681e8761",
+      "canonicalRuntimeFile": "dist/sources/bp3d-detail/isa_element_parts.txt",
+      "proposedArchiveFile": "docs/source-archive/runtime-retention-v0.40/dist/sources/bp3d-biliary/isa_element_parts.txt",
+      "canonicalByteIdentityProved": true
+    },
+    {
+      "path": "dist/sources/hra-thymus/hra-tree.json",
+      "bytes": 594715,
+      "sha256": "01365974785c6705e9d4681beb905f72572ab48abac33f7a0656bf22afa90fc2",
+      "canonicalRuntimeFile": "dist/sources/thyroid-coverage/hra-tree.json",
+      "proposedArchiveFile": "docs/source-archive/runtime-retention-v0.40/dist/sources/hra-thymus/hra-tree.json",
+      "canonicalByteIdentityProved": true
+    }
+  ]
+}

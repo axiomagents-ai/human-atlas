@@ -1,0 +1,43 @@
+{
+  "version": "0.40.0",
+  "date": "2026-10-26",
+  "scope": "Three unused metadata duplicates; no geometry, study media, attribution or editable downloads changed.",
+  "baselineRuntimeBytes": 267198630,
+  "grossDuplicateBytesRemoved": 2757403,
+  "entries": [
+    {
+      "originalRuntimeFile": "sources/bp3d-stomach/isa_element_parts.txt",
+      "canonicalRuntimeFile": "sources/bp3d-detail/isa_element_parts.txt",
+      "archiveFile": "docs/source-archive/runtime-retention-v0.40/dist/sources/bp3d-stomach/isa_element_parts.txt",
+      "bytes": 1081344,
+      "sha256": "ff0df5b446ab3cf5e6f7edeff2ee6ec181bee18ec6e71c0e964c7d72681e8761",
+      "byteIdentityVerified": true,
+      "reason": "Unused deployment duplicate; exact source bytes remain in the repository and shared runtime collection."
+    },
+    {
+      "originalRuntimeFile": "sources/bp3d-biliary/isa_element_parts.txt",
+      "canonicalRuntimeFile": "sources/bp3d-detail/isa_element_parts.txt",
+      "archiveFile": "docs/source-archive/runtime-retention-v0.40/dist/sources/bp3d-biliary/isa_element_parts.txt",
+      "bytes": 1081344,
+      "sha256": "ff0df5b446ab3cf5e6f7edeff2ee6ec181bee18ec6e71c0e964c7d72681e8761",
+      "byteIdentityVerified": true,
+      "reason": "Unused deployment duplicate; exact source bytes remain in the repository and shared runtime collection."
+    },
+    {
+      "originalRuntimeFile": "sources/hra-thymus/hra-tree.json",
+      "canonicalRuntimeFile": "sources/thyroid-coverage/hra-tree.json",
+      "archiveFile": "docs/source-archive/runtime-retention-v0.40/dist/sources/hra-thymus/hra-tree.json",
+      "bytes": 594715,
+      "sha256": "01365974785c6705e9d4681beb905f72572ab48abac33f7a0656bf22afa90fc2",
+      "byteIdentityVerified": true,
+      "reason": "Unused deployment duplicate; exact source bytes remain in the repository and shared runtime collection."
+    }
+  ],
+  "archiveManifest": "docs/source-archive/runtime-retention-v0.40/baseline-runtime.json",
+  "medicalApproval": false,
+  "browserTested": false,
+  "limitations": [
+    "The broader duplicate pool includes portable-audit dependencies and is outside this tranche.",
+    "This is a source retention and engineering change, not scientific/device/accessibility acceptance."
+  ]
+}

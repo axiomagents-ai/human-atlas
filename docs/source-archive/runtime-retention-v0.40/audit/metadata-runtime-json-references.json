@@ -1,0 +1,122 @@
+[
+  {
+    "consumer": "dist/data/pituitary-evidence.json",
+    "field": ".metadata.file",
+    "value": "isa_element_parts.txt"
+  },
+  {
+    "consumer": "dist/data/stomach-evidence.json",
+    "field": ".metadata.file",
+    "value": "isa_element_parts.txt"
+  },
+  {
+    "consumer": "dist/data/adrenal-evidence.json",
+    "field": ".metadata.file",
+    "value": "isa_element_parts.txt"
+  },
+  {
+    "consumer": "dist/data/seminal-evidence.json",
+    "field": ".inputs[0].metadata",
+    "value": "isa_element_parts.txt"
+  },
+  {
+    "consumer": "dist/data/seminal-evidence.json",
+    "field": ".inputs[1].metadata",
+    "value": "isa_element_parts.txt"
+  },
+  {
+    "consumer": "dist/data/shoulder-evidence.json",
+    "field": ".inputs[1].file",
+    "value": "sources/bp3d-detail/isa_element_parts.txt"
+  },
+  {
+    "consumer": "dist/data/male-bones-evidence.json",
+    "field": ".inputs[1].url",
+    "value": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_element_parts.txt"
+  },
+  {
+    "consumer": "dist/data/male-bones-evidence.json",
+    "field": ".inputs[1].file",
+    "value": "isa_element_parts.txt"
+  },
+  {
+    "consumer": "dist/data/male-bones-evidence.json",
+    "field": ".inputs[2].url",
+    "value": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_parts_list_e.txt"
+  },
+  {
+    "consumer": "dist/data/male-bones-evidence.json",
+    "field": ".inputs[2].file",
+    "value": "isa_parts_list_e.txt"
+  },
+  {
+    "consumer": "dist/data/male-bones-evidence.json",
+    "field": ".inputs[3].url",
+    "value": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/partof_element_parts.txt"
+  },
+  {
+    "consumer": "dist/data/male-bones-evidence.json",
+    "field": ".inputs[3].file",
+    "value": "partof_element_parts.txt"
+  },
+  {
+    "consumer": "dist/data/male-bones-evidence.json",
+    "field": ".inputs[4].url",
+    "value": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/partof_parts_list_e.txt"
+  },
+  {
+    "consumer": "dist/data/male-bones-evidence.json",
+    "field": ".inputs[4].file",
+    "value": "partof_parts_list_e.txt"
+  },
+  {
+    "consumer": "dist/data/biliary-evidence.json",
+    "field": ".metadata.file",
+    "value": "isa_element_parts.txt"
+  },
+  {
+    "consumer": "dist/data/deferens-evidence.json",
+    "field": ".inputs[0].metadata",
+    "value": "isa_element_parts.txt"
+  },
+  {
+    "consumer": "dist/data/deferens-evidence.json",
+    "field": ".inputs[1].metadata",
+    "value": "isa_element_parts.txt"
+  },
+  {
+    "consumer": "dist/data/thigh-evidence.json",
+    "field": ".inputs[1].file",
+    "value": "sources/bp3d-detail/isa_element_parts.txt"
+  },
+  {
+    "consumer": "dist/data/epididymis-evidence.json",
+    "field": ".inputs[0].metadata",
+    "value": "isa_element_parts.txt"
+  },
+  {
+    "consumer": "dist/data/epididymis-evidence.json",
+    "field": ".inputs[1].metadata",
+    "value": "isa_element_parts.txt"
+  },
+  {
+    "consumer": "dist/data/provenance.json",
+    "field": ".downloads[9].url",
+    "value": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/partof_parts_list_e.txt"
+  },
+  {
+    "consumer": "dist/data/provenance.json",
+    "field": ".downloads[10].url",
+    "value": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/partof_element_parts.txt"
+  },
+  {
+    "consumer": "dist/data/provenance.json",
+    "field": ".downloads[11].url",
+    "value": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_parts_list_e.txt"
+  },
+  {
+    "consumer": "dist/data/provenance.json",
+    "field": ".downloads[18].url",
+    "value": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_element_parts.txt"
+  }
+]

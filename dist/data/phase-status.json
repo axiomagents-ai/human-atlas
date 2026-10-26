@@ -1,5 +1,5 @@
 {
-  "release": "0.39.0",
+  "release": "0.40.0",
   "asOf": "2026-10-26",
   "acceptedPhases": [],
   "medicalApproval": false,
@@ -14,7 +14,9 @@
         "Female complete skeleton source is unresolved."
       ],
       "acceptance": "Every imported asset has an explicit licence, origin, transformations, source version and a review route.",
-      "implemented": []
+      "implemented": [
+        "Three unused deployed metadata duplicates retained byte-for-byte outside deployment, with shared live source counterparts and explicit originalfilename/location mappings. No geometry or teaching payload changed."
+      ]
     },
     {
       "phase": 1,
@@ -231,26 +233,26 @@
     }
   ],
   "lastImplementationMilestone": {
-    "phase": 1,
-    "title": "Bounded50-entry female skeletal source inventory",
-    "status": "bounded_source_inventory_implemented_integrity_checked",
-    "release": "0.39.0",
-    "evidence": "data/female-coverage-evidence.json",
+    "phase": 0,
+    "title": "Exact duplicate source retention and shared metadata access",
+    "status": "exact_duplicate_retention_implemented_integrity_checked",
+    "release": "0.40.0",
+    "evidence": "data/runtime-retention.json",
     "additionalEvidence": [
-      "data/female-coverage-source-check.json",
-      "data/female-coverage-check.json",
-      "data/female-coverage-browser-check.json"
+      "data/runtime-retention-check.json",
+      "data/runtime-retention-browser-check.json"
     ],
+    "sourceFilesArchived": 3,
+    "grossDuplicateBytesRemoved": 2757403,
     "sourceGeometryImported": 0,
-    "wholeBodyCoverageChanged": false,
     "browserTested": false,
-    "browserTextInventorySmokeTested": true,
-    "webglTested": false,
-    "expertApproved": false
+    "browserDownloadSmokeTested": false,
+    "expertApproved": false,
+    "browserSourceLinkSmokeTested": true
   },
   "nextRunnable": {
-    "phase": 0,
-    "requirement": "Audit runtime hosting budget and lossless delivery options before importing more anatomy. The0.39package remains close to the256MiBexpanded cap. Identify runtime source/evidence duplicates or source-only payloads that can be retained outside deployment without losing current teaching features, provenance, source reproducibility or legal attribution. Prepare a concrete safe retention/delivery change; preserve all51GLBs byte-identically, all active links/source identities and current audience. No paid infrastructure, model degradation, external uploads or scientific sign-off. Earlier anatomy/source coverage and operational/device gates remain open.",
+    "phase": 5,
+    "requirement": "Resume anatomy and learning expansion with a bounded esophagus study, starting from the already retained BodyParts3D FJ2563/FMA7131 original in the stomach packet. Audit its source identity/frame/extent and academic human wall/epithelial references before separate original tissue/cell concepts and learning tasks. Preserve source geometry, source qualifications and independent review gates; no clinical inference or fabricated microscopic registration. Follow the user-confirmed future downloadable/offline direction: prioritize completeness and quality over package size, retain full source assets, and treat the current web host cap only as a preview-delivery constraint. No further storage-only milestone is planned now.",
     "earlierOpenGates": [
       "Complete female whole-body coverage and lumbar numbering",
       "Complete bone/joint inventory, source-role interpretation and regional acceptance",
@@ -264,5 +266,13 @@
     "requirement": "Interpret Open3DModel capsule/MCL and meniscal-horn overlays; independently approve selected joint geometry and content. The earlier source-access blocker is improved by three accessible ligament bodies, not a complete accepted joint.",
     "status": "scientific_review_required",
     "blocker": "Knee MCL/capsular and meniscal-horn overlay interpretation, shoulder joint/source-role review, complete promised joint coverage and final expert/browser/device acceptance remain open."
+  },
+  "productDirection": {
+    "confirmedByUserOn": "2026-10-26",
+    "longTermDelivery": "Downloadable application with local assets and offline use",
+    "currentDelivery": "Hosted research preview",
+    "priority": "Anatomical completeness, visual quality, provenance and learning depth. Download size is not a primary product constraint.",
+    "sourceRetention": "Keep exact originals and reusable study assets available for a future offline package. Do not simplify geometry or reduce media quality merely to fit the hosted preview.",
+    "downloadableAppBuilt": false
   }
 }

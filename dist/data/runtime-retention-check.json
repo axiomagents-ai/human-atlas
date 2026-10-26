@@ -1,0 +1,18 @@
+{
+  "release": "0.40.0",
+  "status": "passed",
+  "duplicateFilesArchived": 3,
+  "grossDuplicateBytesRemoved": 2757403,
+  "protectedPayloadFiles": 978,
+  "protectedPayloadBytes": 258651053,
+  "runtimeGLBsPreserved": 51,
+  "sourceIdentitiesUnchanged": true,
+  "originalMetadataIdentityUnchanged": true,
+  "archiveCanonicalFullByteEquality": true,
+  "localHtmlLinksChecked": 638,
+  "medicalApproval": false,
+  "browserTested": false,
+  "limitations": [
+    "Exact file/path and source identity checks; final net package size is measured by release/package receipts. No scientific/device/accessibility/hosted rollback acceptance."
+  ]
+}

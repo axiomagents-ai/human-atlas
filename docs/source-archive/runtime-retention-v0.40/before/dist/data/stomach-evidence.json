@@ -1,0 +1,77 @@
+{
+  "version": "0.20.0",
+  "reviewStatus": "draft",
+  "expertReviewer": null,
+  "expertReviewedAt": null,
+  "medicalApproval": false,
+  "browserTested": false,
+  "accessed": "2026-10-21",
+  "referenceCoverage": {
+    "male": 2,
+    "female": 0
+  },
+  "assets": [
+    {
+      "file": "assets/male-stomach.glb",
+      "bytes": 60424,
+      "sha256": "d59073e725fea1e04d76f15c90c9640c12d11f3a6200e286a5e72db35ad0383c",
+      "objects": 2,
+      "triangles": 2388,
+      "source": "bp3d-stomach",
+      "bounds": [
+        [
+          -0.028951600193977356,
+          1.0398800373077393,
+          0.06638730317354202
+        ],
+        [
+          0.10552400350570679,
+          1.3903900384902954,
+          0.19437000155448914
+        ]
+      ]
+    }
+  ],
+  "inputs": [
+    {
+      "file": "FJ2564.obj",
+      "sha256": "b11689fa42e28706ddeecb6ccbf1e70769d8b91ad4158e51d77613870c049f6d",
+      "bytes": 106974,
+      "concept": "FMA7148",
+      "archiveMember": "FJ2564.obj"
+    },
+    {
+      "file": "FJ2563.obj",
+      "sha256": "d81ae7fe6b1dbf7bccbbb7cb1fa37e1681c05d2475a49e137f9d72b5297f6858",
+      "bytes": 35886,
+      "concept": "FMA7131",
+      "archiveMember": "FJ2563.obj"
+    }
+  ],
+  "archive": {
+    "file": "isa_BP3D_4.0_obj_99.zip",
+    "sha256": "40665852c49f218326590e204db91064a1ecfc3c6f8cbd7bbbcaac62c7cd409e",
+    "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_BP3D_4.0_obj_99.zip"
+  },
+  "metadata": {
+    "file": "isa_element_parts.txt",
+    "sha256": "ff0df5b446ab3cf5e6f7edeff2ee6ec181bee18ec6e71c0e964c7d72681e8761"
+  },
+  "preservation": {
+    "baseline": "sources/bp3d-stomach/baseline-0.19-assets.json",
+    "sha256": "9678ed4c036d1a665fffe81e0910599d58dee17075f0987557478d1894c8aaa3",
+    "priorAssets": 27
+  },
+  "transformations": [
+    "Exact OBJ vertex and source-normal order retained. Positions: (x,z,-y)/1000 from source millimetres to metres, then Float32. Normals: (nx,nz,-ny), then Float32; no recomputation. Every ordered triangle index retained as UInt32.",
+    "No smoothing, decimation, repair, welding, mirroring, organ clipping, registration or invented gastric subregions. Teaching material replaces source material; display root recentering does not change stored coordinates."
+  ],
+  "limitations": [
+    "Pinned HRA v1.3/current checked tree b036a91aaf7234f462b1249d4a5f4fb0e982f412 has no stomach/esophagus files. This bounded male BodyParts3D source is used instead; female geometry is unavailable and is never substituted or mirrored.",
+    "Two complete reduced organ surfaces, not a detailed gastric-region, wall-layer, pit/gland/cell, vessel, sphincter or functional-lumen reconstruction. Source header volumes are retained as raw metadata, not used as measured anatomical values. No junction patency, motility, secretion or digestion rates.",
+    "The gastric concept is an original fundic/body gland diagram with a separate pyloric/antral G-cell inset. No universal regional gland arrangement, fixed cell proportions, pH, mucus thickness, turnover or enzyme activation simulation. Microscopic concepts are not registered to either gross organ.",
+    "BodyParts3D is a constructed adult male reference, not a population norm or evidence of sex differences. Coordinates use the established BP3D conversion; this module is not registered to HRA organ references.",
+    "Current publisher licence is CC BY4.0; exact OBJ headers retain historical CC BY-SA2.1 Japan wording. Both records remain visible. Upstream authors have not approved Human Atlas. Independent scientific, WebGL/device, accessibility and learner acceptance remain open."
+  ],
+  "browserInspectionRecord": "data/stomach-browser-check.json"
+}

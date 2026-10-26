@@ -55,7 +55,11 @@
   },
   "metadata": {
     "file": "isa_element_parts.txt",
-    "sha256": "ff0df5b446ab3cf5e6f7edeff2ee6ec181bee18ec6e71c0e964c7d72681e8761"
+    "sha256": "ff0df5b446ab3cf5e6f7edeff2ee6ec181bee18ec6e71c0e964c7d72681e8761",
+    "runtimeFile": "sources/bp3d-detail/isa_element_parts.txt",
+    "archiveFile": "docs/source-archive/runtime-retention-v0.40/dist/sources/bp3d-stomach/isa_element_parts.txt",
+    "retentionRecord": "data/runtime-retention.json",
+    "fileMeaning": "Original source filename; runtimeFile gives its shared deployed location."
   },
   "preservation": {
     "baseline": "sources/bp3d-stomach/baseline-0.19-assets.json",

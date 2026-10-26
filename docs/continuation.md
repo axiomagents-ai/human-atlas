@@ -8,7 +8,7 @@ audience, or claim medical approval. Explain material choices and uncertainty.
 ## Resume from durable source
 
 This repository is the authoritative checkpoint. The Site is
-`appgprj_6ad6f22ed1848191a7fa4d669f5bd1d1`, currently at research edition 0.39.0.
+`appgprj_6ad6f22ed1848191a7fa4d669f5bd1d1`, currently at research edition 0.40.0.
 Use Sites `get_site` and a fresh write credential, then the supported Sites
 source helper before editing. Never rely on scratch paths from a prior run.
 Read README, CHANGELOG, the phase documents, `dist/data/phase-status.json` and
@@ -26,6 +26,26 @@ Before editing, confirm the current source head and clean working tree. If
 another session owns uncommitted changes, do not overwrite them: leave that run
 undisturbed and report deferred work. Never force-push to resolve concurrent
 changes. Re-read newer checkpoints and reconcile through the supported helper.
+
+## Source retention checkpoint · 0.40.0
+
+26 October 2026. A bounded cleanup removes three unused deployment copies: stomach and biliary isa_element_parts.txt, and the thymus hra-tree.json. Their 2,757,403 gross bytes remain byte-identical in the existing shared runtime collection and in docs/source-archive/runtime-retention-v0.40 at their original relative paths. This is reversible source retention, without changing geometry, teaching media, molecular files, editable downloads or attribution. All 51 runtime GLBs remain byte-identical.
+
+The two metadata tables share the exact old BodyParts3D snapshot in sources/bp3d-detail; its SHA256 is ff0df5b446ab3cf5e6f7edeff2ee6ec181bee18ec6e71c0e964c7d72681e8761. The shared tree in sources/thyroid-coverage has SHA256 01365974785c6705e9d4681beb905f72572ab48abac33f7a0656bf22afa90fc2. Preserve these exact snapshots, rather than substituting newer files with the same names. Source records retain original filename/hash and add explicit runtimeFile/archiveFile/retentionRecord fields. Two prepare scripts no longer create redundant copies; source parsing, identity checks and geometry conversion are unchanged.
+
+The reproducible prepare-runtime-retention.py script is idempotent and rejects differing source bytes. The independent checker verifies full archive/shared byte equality, unchanged original metadata identity, 978 protected asset/source/vendor files totaling258651053bytes, all51modelhashes and638staticHTMLlinks. Complete before/after source records, the0.39runtime inventory and audit report are retained outside deployment. Later release/package receipts measure net savings after metadata costs; gross duplicate bytes are not presented as exact net savings.
+
+Supported browser QA verifies the source-location map and existing gastric study with2sourceentries. Browser completion of exploratory large metadata downloads could not be confirmed; a large raw text view stalled the browser accessibility API. Those exploratory controls were removed, leaving only the small, tested location-map link in the final source card. Existing editable/source downloads remain unchanged. Screenshot: docs/qa/runtime-retention-browser.jpg. Actual3D/Mac/iPad, accessibility, learner, independent scientific and hosted rollback/restore acceptance remain open.
+
+Learning and correction-target content remain at version0.39.0 because this release changes no lessons or targets. Keeping the learning content version stable preserves existing local study marks and practice answers.
+
+G51 is open; all51gates remain open, reviewers null, acceptedPhases empty and medicalApproval false. Totals remain29tours/144steps/112questions/1597correctioncontexts/42modules/38menuentries. Female whole-body coverage remains11/50. Current public access policyrevision4 is preserved.
+
+Pascal clarified during this milestone that the final atlas should be downloadable for local/offline use and download size is not a primary concern. Prioritize completeness and visual quality, keep originals and reusable assets for that edition, and treat the current website as a hosted research preview. No downloadable desktop application is implemented yet. Do not continue storage-only milestones: next is a bounded esophagus source/tissue learning study using the already retained FJ2563/FMA7131 sample, with source/reference audits and separate original wall/epithelial concepts before learning tasks. Existing source qualifications and scientific/device gates stay open.
+
+## Product direction confirmed · 26 October 2026
+
+Pascal clarified that the eventual atlas should be downloadable and usable locally, rather than constrained to a website. Download size is not a primary concern. Prioritize completeness and visual quality; retain originals and reusable study assets for offline packaging. The current hosted Site is a research preview with its own delivery cap. A downloadable/offline application has not yet been built. Finish the small, reversible duplicate-retention change already underway, then resume anatomy and learning features; do not make further storage-only work the next milestone.
 
 ## Female source inventory checkpoint · 0.39.0
 
