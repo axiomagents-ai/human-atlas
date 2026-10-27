@@ -1,0 +1,101 @@
+{
+  "release": "0.42.0",
+  "status": "passed",
+  "sourceSelections": 5,
+  "originalFullSourceBytesCompared": 374505632,
+  "positionsCompared": 555960,
+  "normalsCompared": 555960,
+  "orderedTrianglesCompared": 276246,
+  "fullSelectedGLBBytes": 16646736,
+  "sourceMaterialPreserved": true,
+  "sourceIndexTypesPreserved": true,
+  "sourceTransformsAbsent": true,
+  "retainedSourceManifestMembers": 28,
+  "retainedReferenceManifestMembers": 11,
+  "topology": {
+    "513": {
+      "sourceIndex": {
+        "boundaries": 224016,
+        "nonmanifold": 0,
+        "components": 56508,
+        "euler": 56508
+      },
+      "exactCoordinateAnalysis": {
+        "boundaries": 778,
+        "nonmanifold": 0,
+        "components": 1,
+        "euler": 1
+      },
+      "runtimeWelded": false
+    },
+    "514": {
+      "sourceIndex": {
+        "boundaries": 221300,
+        "nonmanifold": 0,
+        "components": 55507,
+        "euler": 55507
+      },
+      "exactCoordinateAnalysis": {
+        "boundaries": 2484,
+        "nonmanifold": 0,
+        "components": 2,
+        "euler": -53
+      },
+      "runtimeWelded": false
+    },
+    "515": {
+      "sourceIndex": {
+        "boundaries": 105068,
+        "nonmanifold": 0,
+        "components": 26448,
+        "euler": 26448
+      },
+      "exactCoordinateAnalysis": {
+        "boundaries": 1476,
+        "nonmanifold": 0,
+        "components": 1,
+        "euler": -2
+      },
+      "runtimeWelded": false
+    },
+    "516": {
+      "sourceIndex": {
+        "boundaries": 2328,
+        "nonmanifold": 0,
+        "components": 582,
+        "euler": 582
+      },
+      "exactCoordinateAnalysis": {
+        "boundaries": 718,
+        "nonmanifold": 0,
+        "components": 42,
+        "euler": 42
+      },
+      "runtimeWelded": false
+    },
+    "517": {
+      "sourceIndex": {
+        "boundaries": 3248,
+        "nonmanifold": 0,
+        "components": 812,
+        "euler": 812
+      },
+      "exactCoordinateAnalysis": {
+        "boundaries": 476,
+        "nonmanifold": 0,
+        "components": 13,
+        "euler": 13
+      },
+      "runtimeWelded": false
+    }
+  },
+  "pairwiseExactTriangleDuplicates": 0,
+  "triangleIntersectionsTested": false,
+  "runtime3DImported": false,
+  "priorRuntimeGLBsPreserved": 51,
+  "browserTested": false,
+  "medicalApproval": false,
+  "limitations": [
+    "Original/retained byte and computational topology comparisons only; no biological papilla counts, patent joins, nonintersection, microscopic registration, browser/device or scientific acceptance."
+  ]
+}

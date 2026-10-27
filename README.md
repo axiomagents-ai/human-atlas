@@ -1,6 +1,18 @@
-# Human Atlas — research prototype 0.41.0
+# Human Atlas — research prototype 0.42.0
 
 
+
+## Tongue checkpoint · 0.42.0
+
+27 October2026. The bounded tongue study adds five audited female HRA source objects and thirteen separate original mucosal/papillary/taste-bud concepts. All555960positions/normals and276246orderedtriangles are preserved in the full16646736-byte selectedsourceGLB, without simplification. Full geometry remains outside hosted runtime for the future offline edition. Ten source-axis projections provide the hosted anatomy view; no newinteractive3D, complete mouth or microscopic registration is claimed. All51previousruntimeGLBs remain unchanged.
+
+The28-member source packet is retained under docs/source-archive/hra-oral, manifestSHA8519b20c95759bdeb244bc370fb510b2b7f055c53d2533eba61c23070bf87d3c. Its independent originalGLB parser compares all source arrays, material/index types, metadata/transforms and indexed/exact-coordinate topology. Source patch components are not papilla population counts; shared positions are not proven joins, and intersections were not tested. Exact publisher responses, cached/indexed primary text and failed requests remain distinguished in the11-member reference packet. No external art or passages deployed.
+
+Sixstudy steps/fourdraftquestions bring totals to31tours/156steps/120questions;1630correctioncontexts across44modules;40menuentries. Learning/review-target content advances0.42.0 under the existing older-version progress reset policy. G53 and all53gates remain open, reviewers null, acceptedPhases empty, medicalApproval false. Female overview stays11/50 and public policyrevision4 is preserved. Downloadable/offline delivery remains the long-term direction; no desktop app is built yet.
+
+The original diagrams and source projections were inspected as local rasters; source/static/route checks are separate from browser verification. Earlier cloud-browser access was blocked by automatic approval review due to usage limit; no recovery evidence or alternate workaround. No0.42browser interaction, screenshot, clipboard/bookmark/download or device acceptance is claimed. See docs/phase-5-oral.md and data/oral-browser-check.json.
+
+Next: first bounded downloadable/offline atlas foundation and local asset/launcher proof. The hosted cap now constrains full-quality additions, so preserve the current preview and use the future local edition for growth. Salivary glands remain the next anatomy expansion after that foundation; no storage-only or geometry-degrading workaround.
 
 ## Esophagus checkpoint · 0.41.0
 

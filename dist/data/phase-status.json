@@ -1,5 +1,5 @@
 {
-  "release": "0.41.0",
+  "release": "0.42.0",
   "asOf": "2026-10-27",
   "acceptedPhases": [],
   "medicalApproval": false,
@@ -99,6 +99,7 @@
       "title": "Organ systems and expanded eye",
       "status": "partial_prototype",
       "remaining": [
+        "Oral coverage remains partial: hosted tongue view uses static projections; full-quality source selection is retained for futureoffline. Complete mouth/salivary/muscle/neural anatomy, registered microscopy, source joins/patency and device/scientific acceptance remain open. Source papilla labels/components are not microscopic cell identities or population counts.",
         "Vaginal source coverage is partial: one selected surface with138 open boundaries/two components, excluded unidentified cervicovaginal child and no microscopic wall/cell/vessel segmentation. No source joins/patency, measured thickness, hormonal response, pH/microbiome, disease or clinical model. Independent source/scientific/illustration, actual WebGL/device, accessibility and learner acceptance remain open.",
         "Urethra coverage is partial: one identified prostatic object and one unidentified source object, without complete labelled regional coverage or female geometry. Historical file has open/disconnected surfaces; no source tissue layers/cells, glands, sphincters, joins/patency, measured voiding/transport or clinical interpretation. Independent source/scientific/illustration and actual WebGL/device, accessibility and learner acceptance remain open.",
         "Prostate coverage remains partial: missing identity for source node12, no source urethra or microscopic glands/cells, open patches and disconnected source ducts. No verified patent joins, measured secretion/contraction, microscopic zone map, disease or clinical interpretation. Independent source/scientific/illustration and actual WebGL/device, accessibility and learner acceptance remain open.",
@@ -159,7 +160,8 @@
         "Current HRA prostatev1.2 core14 surfaces retain70351 exact source positions/normals and140231 ordered triangles in original coordinates. One unidentified source object is excluded from default13-identified view; four neighboring source objects are audited and withheld. Current metadata corrections, historical array equality, 423 open boundaries and disconnected duct topology remain explicit. Twelve separate glandular/epithelial/stromal concepts supply no microscopic zone registration or function.",
         "Historical HRA standalone urethra release-v1.2: two source objects retain3609 original Float32 positions/normals and4964 ordered triangles. Identified prostatic surface defaultvisible; source-name-only object explicitly unidentified and separately inspectable. Library-level licence/citation, missing dedicated metadata and2384 open boundary edges remain qualified. Twelve separate route/epithelial-variation/supporting-tissue concepts are not a source-registered regional map.",
         "One identified vaginal source surface selected from current HRA united-femalev1.10 retains4461 exact positions/normals and8780 ordered triangles. Its138 open boundaries/two components and excluded unidentified child with coincident boundaries stay explicit. Twelve separate folded-mucosa, epithelial and supporting-wall concepts supply no registered microscopy or function.",
-        "Dedicated esophagus study reuses the exact existing BodyParts3D FJ2563/FMA7131 and stomach context without new geometry. Independent full-array and source-index/exact-coordinate topology audits,3visibility-matched source projections and13separate original wall/epithelial targets; no source microscopy, patent lumen or functional model."
+        "Dedicated esophagus study reuses the exact existing BodyParts3D FJ2563/FMA7131 and stomach context without new geometry. Independent full-array and source-index/exact-coordinate topology audits,3visibility-matched source projections and13separate original wall/epithelial targets; no source microscopy, patent lumen or functional model.",
+        "Five exact high-resolution tongue objects from retained current female assembly;555960positions/normals and276246orderedtriangles preserved outside hostedruntime. Ten source-axis projections,13original papillary/taste-bud concepts and explicit limited oral coverage. No geometry simplification or newruntimeGLB."
       ]
     },
     {
@@ -201,8 +203,8 @@
       ],
       "acceptance": "Progressive lessons and meaningful assessments; optional tutor only with approved retrieval/citations and an authorized service.",
       "implemented": [
-        "Thirty guided study routes with150 explicit steps, valid source-specific study links and browser-local marks.",
-        "One hundred twelve source-linked draft self-check questions with deterministic answer evaluation, explanations, related-study links and content-version progress handling. Core learning uses no AI backend."
+        "Thirty-one guided study routes with156 explicit steps, valid source-specific study links and browser-local marks.",
+        "One hundred twenty source-linked draft self-check questions with deterministic answer evaluation, explanations, related-study links and content-version progress handling. Core learning uses no AI backend."
       ]
     },
     {
@@ -216,7 +218,7 @@
       ],
       "acceptance": "All relevant review gates pass with evidence, accessibility/performance acceptance, corrections process and verified rollback.",
       "implemented": [
-        "Review/remaining-work page and local correction form with1612 whitelisted contexts across43 modules. Download/copy exports are explicitly not submitted or assigned.",
+        "Review/remaining-work page and local correction form with1630 whitelisted contexts across44 modules. Download/copy exports are explicitly not submitted or assigned.",
         "Dated release file inventory and local byte-integrity/per-object-size checks. Supported-helper package bytes and extraction are verified before native deployment preserving current audience."
       ]
     },
@@ -235,24 +237,27 @@
   ],
   "lastImplementationMilestone": {
     "phase": 5,
-    "title": "Esophagus source, wall and epithelial study",
+    "title": "Tongue source retention, projections and tissue concepts",
     "status": "partial_implementation_integrity_checked",
-    "release": "0.41.0",
-    "evidence": "data/esophagus-evidence.json",
+    "release": "0.42.0",
+    "evidence": "data/oral-evidence.json",
     "additionalEvidence": [
-      "data/esophagus-source-check.json",
-      "data/esophagus-check.json",
-      "data/esophagus-browser-check.json"
+      "data/oral-source-check.json",
+      "data/oral-check.json",
+      "data/oral-browser-check.json"
     ],
-    "sourceGeometryImported": 0,
-    "prior3DAssetsPreserved": 51,
+    "sourceObjectsRetained": 5,
+    "positionsRetained": 555960,
+    "trianglesRetained": 276246,
+    "hostedRuntime3DImported": false,
+    "priorRuntimeGLBsPreserved": 51,
     "schematicTargets": 13,
     "browserTested": false,
     "expertApproved": false
   },
   "nextRunnable": {
-    "phase": 5,
-    "requirement": "Begin a bounded oral cavity and tongue study using retained source catalogues and primary academic human tissue references first. Audit actual source availability, identities, frame, extent, laterality and topology before separate epithelial/papillary or muscle concepts. Do not fabricate taste-bud geometry, functional innervation, registered cells or swallowing/clinical models. Retain full source assets for future offline delivery and preserve all existing studies and independent acceptance gates.",
+    "phase": 9,
+    "requirement": "Prepare the first bounded downloadable/offline atlas foundation: audit local asset/dependency/licence requirements, choose and implement a portable local launcher/package proof that can retain full-quality source geometry including the exact tongue selection, and verify operation without external network requests after installation. Preserve the hosted preview and existing features; do not claim native Mac/iPad, signing/notarization, device or scientific acceptance without actual tests. Salivary-gland source/reference audit remains the next anatomy expansion after this delivery foundation. Do not simplify geometry or repeat storage-only milestones to fit the current host.",
     "earlierOpenGates": [
       "Complete female whole-body coverage and lumbar numbering",
       "Complete bone/joint inventory, source-role interpretation and regional acceptance",

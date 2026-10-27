@@ -1,0 +1,125 @@
+{
+  "date": "2026-10-26",
+  "files": [
+    {
+      "file": "archive-manifest.json",
+      "bytes": 1466,
+      "sha256": "60c6c4bf1c0e840ea8bec43e990dacc4b3a9b0268a05642268170e3cc92e51f9"
+    },
+    {
+      "file": "source-accessor-ranges.json",
+      "bytes": 2687,
+      "sha256": "8e2807f91a959580a5a699aec0cd7b69eaa298f082f482476f0e520950bb7726"
+    },
+    {
+      "file": "current/metadata.json",
+      "bytes": 8855,
+      "sha256": "b9f137b1176c31419c68b78ac87f0926f874dad22f56d4dde7df3e2f15bab501"
+    },
+    {
+      "file": "united-female-v1.10-crosswalk.csv",
+      "bytes": 58346,
+      "sha256": "2a367d3ad8c1cf1b083c884aed7d99fb3b504d482e1e49570ecdb4f03c84d55f"
+    },
+    {
+      "file": "retained-hra-ref-organ-catalog.json",
+      "bytes": 20333,
+      "sha256": "ce4c7bf8ba67e7bc61f51fcdbd6d238768b663ef514f4dcba00da931318404f2"
+    },
+    {
+      "file": "retained-hra-catalog-receipt.json",
+      "bytes": 318,
+      "sha256": "22ca0785e3220873ad81c88bb10946f8e9cab6ce007b1ef0a5d54542baee2221"
+    },
+    {
+      "file": "retained-pelvis-female-crosswalk.csv",
+      "bytes": 1379,
+      "sha256": "0bfeff126f5707b6ca58160af4cf192143453380be8e528f86d20898df30c48b"
+    },
+    {
+      "file": "ontology/UBERON-0000996.json",
+      "bytes": 8821,
+      "sha256": "58b2525b5e5eb9e0a8b8167f53487bbb19dc1bdb45e1f789ae8871a92d65900b"
+    },
+    {
+      "file": "ontology-check.json",
+      "bytes": 479,
+      "sha256": "be28eee07498a34fffb4bd313cbcbca16092486934d91608d6b2a3209b906907"
+    },
+    {
+      "file": "source-metadata.json",
+      "bytes": 1365,
+      "sha256": "09ee07c8b47e7ee2169533d9f90a10e15b97c3695297c5c3dffd943351edbe89"
+    },
+    {
+      "file": "archive/source-glb-json.bin",
+      "bytes": 939508,
+      "sha256": "452bfabd8a5b3481b792fc3d3e07f4ab6ab1fd315f5cbb9d2368e8b5c46c3d08"
+    },
+    {
+      "file": "archive/source-accessor-ranges.bin",
+      "bytes": 229188,
+      "sha256": "6c179b8a245b34046b73a596a04de63796412527d0fffe89934d2fef944a9d7d"
+    },
+    {
+      "file": "archive/hra-tree.json",
+      "bytes": 594715,
+      "sha256": "01365974785c6705e9d4681beb905f72572ab48abac33f7a0656bf22afa90fc2"
+    },
+    {
+      "file": "archive/retained-publisher-data.yaml",
+      "bytes": 327333,
+      "sha256": "eb95d19acce0b469b05ae8be9a5484583bc95e6fcea5ab2fc743dd48944eaed3"
+    },
+    {
+      "file": "archive/isa_parts_list_e.txt",
+      "bytes": 128086,
+      "sha256": "ab7796deedd49205e77f3609a1cb8c53e2bbee14ecb5c9a6ca05227469780513"
+    },
+    {
+      "file": "archive/partof_parts_list_e.txt",
+      "bytes": 59351,
+      "sha256": "9224080557053e6f1322f1e13ab27f0ecde0db19bb3b505f0631afad230eeebd"
+    },
+    {
+      "file": "archive/isa_element_parts.txt",
+      "bytes": 1142159,
+      "sha256": "a3de74423f943b0d724ae8f59b3a817f87c423a544f8db98113b1980817cbeaf"
+    },
+    {
+      "file": "archive/partof_element_parts.txt",
+      "bytes": 651179,
+      "sha256": "3f5f6df1028eb122b30de77c711597b6bb8e5541658e5985859fd228adbf88ea"
+    },
+    {
+      "file": "archive/3d-vh-f-united.glb.gz.part01",
+      "bytes": 33554432,
+      "sha256": "48268d81c162a029f3eda9ea0913edb54c19842501b71367a0b2b8403094bcf5"
+    },
+    {
+      "file": "archive/3d-vh-f-united.glb.gz.part02",
+      "bytes": 33554432,
+      "sha256": "8d0b7752f802bd11d8a970b9b29e4ebe40958bbed1a7b563ec94747ef76c7617"
+    },
+    {
+      "file": "archive/3d-vh-f-united.glb.gz.part03",
+      "bytes": 33554432,
+      "sha256": "252fd9b78697eb909ace9208a57fbfcc6777744c06732608acd57554dee15846"
+    },
+    {
+      "file": "archive/3d-vh-f-united.glb.gz.part04",
+      "bytes": 33554432,
+      "sha256": "3a9e21b8bb1042f2c48c068bd5372c8e4bb68a35346eb316cd97ef38bb8900a5"
+    },
+    {
+      "file": "archive/3d-vh-f-united.glb.gz.part05",
+      "bytes": 33554432,
+      "sha256": "6547f3dd921ee75aa79234f1e61afbf40479046cc8afe83840ca9183a8dc34b7"
+    },
+    {
+      "file": "archive/3d-vh-f-united.glb.gz.part06",
+      "bytes": 13650701,
+      "sha256": "32d0b579749fc83e911cebf19feceaf9dfe5304027513dc00c023ce80c921764"
+    }
+  ]
+}

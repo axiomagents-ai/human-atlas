@@ -1,5 +1,5 @@
 {
-  "version": "0.41.0",
+  "version": "0.42.0",
   "reviewStatus": "draft",
   "medicalApproval": false,
   "browserTested": false,
@@ -1319,6 +1319,69 @@
           "sources": [
             "es-leeds-basal",
             "es-columbia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oral-depth",
+      "title": "Tongue → papillae → taste-bud cells",
+      "intro": "Keep exact source projections separate from original tissue concepts.",
+      "steps": [
+        {
+          "id": "source",
+          "title": "Inspect an exact source object",
+          "task": "Inspect the dorsal source object identity and projection. Full geometry is retained separately; the hosted image is not a 3D orbit or microscopic tissue map.",
+          "href": "oral.html#structure=tg-female-514",
+          "sources": [
+            "hra-oral"
+          ]
+        },
+        {
+          "id": "filiform",
+          "title": "Distinguish a papilla from a taste bud",
+          "task": "Find the selected filiform connective core and keratinized epithelium. Filiform papillae do not contain taste buds.",
+          "href": "oral.html#stage=papillae&part=tg-s-filiform",
+          "sources": [
+            "tg-basel-filiform",
+            "tg-leeds"
+          ]
+        },
+        {
+          "id": "vallate",
+          "title": "Locate lateral epithelial taste-bud context",
+          "task": "Compare the circumvallate profile and its trench. The taste-bud symbols face the trench instead of forming a cap-only pattern.",
+          "href": "oral.html#stage=papillae&part=tg-s-vallate",
+          "sources": [
+            "tg-columbia"
+          ]
+        },
+        {
+          "id": "gland",
+          "title": "Trace a selected gland-and-duct relationship",
+          "task": "Keep a serous gland distinct from its duct, the trench space and the epithelial taste buds beside that space.",
+          "href": "oral.html#stage=papillae&part=tg-s-gland",
+          "sources": [
+            "tg-columbia"
+          ]
+        },
+        {
+          "id": "cells",
+          "title": "Compare a bud, pore and selected cell contexts",
+          "task": "Inspect the separate taste-bud enlargement. The pore is an opening, while sensory, supporting and basal examples are qualitative cell contexts.",
+          "href": "oral.html#stage=tastebud&part=tg-s-pore",
+          "sources": [
+            "tg-columbia",
+            "tg-leeds"
+          ]
+        },
+        {
+          "id": "regions",
+          "title": "Compare regional mucosal contexts",
+          "task": "Return to the ventral lining example. Do not apply one keratinization pattern, papillary plan or tongue taste map to every region.",
+          "href": "oral.html#stage=papillae&part=tg-s-ventral",
+          "sources": [
+            "tg-michigan-oral"
           ]
         }
       ]
@@ -5061,6 +5124,137 @@
       "expertReviewer": null,
       "expertReviewedAt": null,
       "contentVersion": "0.41.0"
+    },
+    {
+      "id": "oral-filiform",
+      "prompt": "Which statement fits the selected filiform papilla?",
+      "options": [
+        {
+          "id": "0",
+          "text": "It is a taste pore"
+        },
+        {
+          "id": "1",
+          "text": "It has a connective core and keratinized epithelium, without taste buds"
+        },
+        {
+          "id": "2",
+          "text": "It is a serous gland duct"
+        },
+        {
+          "id": "3",
+          "text": "It is an entire taste bud"
+        }
+      ],
+      "answer": "1",
+      "explanation": "Filiform papillae are mechanical projections with a connective-tissue core and keratinized epithelial covering. They do not contain taste buds.",
+      "href": "oral.html#stage=papillae&part=tg-s-filiform",
+      "sources": [
+        "tg-basel-filiform",
+        "tg-leeds"
+      ],
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.42.0"
+    },
+    {
+      "id": "oral-vallate",
+      "prompt": "Where is taste-bud context shown in the circumvallate example?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Only deep within skeletal muscle"
+        },
+        {
+          "id": "1",
+          "text": "As every connective-tissue core"
+        },
+        {
+          "id": "2",
+          "text": "Within lateral epithelium facing the trench"
+        },
+        {
+          "id": "3",
+          "text": "Only as a keratin sheet on the dorsal cap"
+        }
+      ],
+      "answer": "2",
+      "explanation": "The selected human circumvallate context places taste buds in lateral epithelial walls facing the trench. A bud is distinct from the whole papilla and trench space.",
+      "href": "oral.html#stage=papillae&part=tg-s-vallate",
+      "sources": [
+        "tg-columbia"
+      ],
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.42.0"
+    },
+    {
+      "id": "oral-gland",
+      "prompt": "Where do the selected von Ebner gland ducts open?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Into the circumvallate trench"
+        },
+        {
+          "id": "1",
+          "text": "Into every basal cell"
+        },
+        {
+          "id": "2",
+          "text": "Into a source-registered motor nerve"
+        },
+        {
+          "id": "3",
+          "text": "Into a keratinized filiform tip"
+        }
+      ],
+      "answer": "0",
+      "explanation": "Serous von Ebner glands drain through ducts toward the circumvallate furrow. This teaching relationship supplies no measured flow or source-segmented patent duct.",
+      "href": "oral.html#stage=papillae&part=tg-s-gland",
+      "sources": [
+        "tg-columbia",
+        "tg-leeds"
+      ],
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.42.0"
+    },
+    {
+      "id": "oral-pore",
+      "prompt": "What does the taste pore represent in this enlargement?",
+      "options": [
+        {
+          "id": "0",
+          "text": "A whole papilla"
+        },
+        {
+          "id": "1",
+          "text": "A supporting cell"
+        },
+        {
+          "id": "2",
+          "text": "The complete molecular receptor inventory"
+        },
+        {
+          "id": "3",
+          "text": "A small opening at the local epithelial surface"
+        }
+      ],
+      "answer": "3",
+      "explanation": "The taste pore is an opening at the apical region of a taste bud. It is distinct from a sensory cell, whole bud or entire papilla; this diagram models no receptor signalling.",
+      "href": "oral.html#stage=tastebud&part=tg-s-pore",
+      "sources": [
+        "tg-columbia",
+        "tg-leeds"
+      ],
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.42.0"
     }
   ],
   "sources": [
@@ -6483,6 +6677,109 @@
       "accessed": "2026-10-26",
       "publication": "No page publication/update date supplied; site copyright2026 University of Leeds.",
       "license": "No reuse licence asserted; facts paraphrased, no diagrams or passages copied."
+    },
+    {
+      "id": "hra-oral",
+      "title": "HRA · selected tongue objects in united-female v1.10",
+      "url": "https://doi.org/10.48539/HBM637.DWBM.744",
+      "section": "Browne & Schlehlein2026 · assembly tongue root512, selected source nodes513–517",
+      "use": "Exact original coordinates, normals and ordered triangles retained in a full-quality selection outside hosted runtime. Projected source objects are not registered histology or complete oral anatomy. Assembly citation/version, not a dedicated tongue-model metadata record.",
+      "license": "CC BY 4.0",
+      "accessed": "2026-10-27"
+    },
+    {
+      "id": "tg-columbia",
+      "title": "Columbia University · human circumvallate papilla, taste bud and gland relationships",
+      "url": "https://histologylab.ctl.columbia.edu/lab16/oral-cavity/",
+      "section": "Histology Lab Manual · Oral Cavity / Tongue · #116 human H&E",
+      "use": "Papillae include connective cores beneath epithelium. Selected human circumvallate section supports lateral epithelial taste buds, taste pores, qualitative sensory/supporting/basal categories, von Ebner gland ducts toward the furrow and interlacing skeletal muscle. No fixed cell inventory, pathway or source registration.",
+      "publication": "No page publication/update date supplied; human #116 H&E explicitly identified.",
+      "license": "Site content CC BY-SA4.0; code GNU GPLv3. Facts paraphrased; no artwork or prose copied.",
+      "retrieval": "Exact publisher HTML retained, HTTP200.",
+      "accessed": "2026-10-27",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null
+    },
+    {
+      "id": "tg-leeds",
+      "title": "University of Leeds · tongue papillae, taste pore and selected cell context",
+      "url": "https://histology.leeds.ac.uk/home/oral/tongue/",
+      "section": "The Histology Guide · Fungiform/Filiform Papillae; Circumvallate Papillae",
+      "use": "Filiform keratinization; fungiform taste-bud context; circumvallate furrow, lateral taste buds and serous-gland openings. Taste buds are epithelial structures with receptor/supporting/basal context and a surface pore. Cell categories are qualitative examples, without a fixed three-type inventory, marker panel, lineage or neural-function model.",
+      "publication": "No page publication/update date supplied; University of Leeds copyright2026. Individual slide donor/species not stated.",
+      "license": "No reuse licence asserted; reference-only, no diagrams, microscopy or passages copied.",
+      "retrieval": "Exact publisher HTML retained, HTTP200.",
+      "accessed": "2026-10-27",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null
+    },
+    {
+      "id": "tg-basel-filiform",
+      "title": "University of Basel · human filiform papilla and intrinsic muscle",
+      "url": "https://tales.nmc.unibas.ch/en/histology-12/verdauungsorgane-mundhohle-anatomische-mikroskopie-54/tongue-filiform-papillae-1862",
+      "section": "Histology18.11 · human sagittal tongue, Azan; selected papillary and muscular relationships",
+      "use": "Human filiform papillae have a connective core beneath keratinized stratified squamous epithelium and lack taste buds. Intrinsic skeletal muscle bundles interweave in longitudinal, transverse and vertical directions. This is not a complete source-registered muscle or papilla map.",
+      "publication": "Specimen explicitly Human, Azan; publication/update and collection dates not supplied.",
+      "license": "Page credits University of Basel; no explicit reusable artwork licence asserted. Facts paraphrased, no microscopy or drawing copied.",
+      "retrieval": "Primary page retrieved through web cache (turn303view0); direct publisher HTTP fetch returned503. Normalized web text retained, not original HTML.",
+      "accessed": "2026-10-27",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null
+    },
+    {
+      "id": "tg-kentucky-ventral",
+      "title": "University of Kentucky · ventral tongue and floor-of-mouth lining",
+      "url": "https://www.uky.edu/~brmacp/oralhist/module1/lab/imgshtml/image13.htm",
+      "section": "Oral Histology Digital Lab · Mucosa · Image13: Undersurface of the Tongue",
+      "use": "The ventral tongue/floor-of-mouth example has nonkeratinized stratified squamous epithelium. The floor-of-mouth submucosa and glands are separate from the source tongue surface. Independent Michigan oral-mucosa teaching notes support the selected regional distinction.",
+      "publication": "Page date and individual donor/species details not supplied in indexed text.",
+      "license": "No reuse licence asserted; reference-only, no image or text passage copied.",
+      "retrieval": "Indexed primary-university text verified (turn301search4/turn305search0); direct publisher503 and web open403. Not an exact original HTML capture.",
+      "accessed": "2026-10-27",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null
+    },
+    {
+      "id": "tg-kentucky-foliate",
+      "title": "University of Kentucky · qualified human foliate context",
+      "url": "https://www.uky.edu/~brmacp/oralhist/module1/lab/imgshtml/image21.htm",
+      "section": "Oral Histology Digital Lab · Mucosa · Image21: Lateral Aspect of the Tongue",
+      "use": "Foliate papillae are described at the posterior lateral border and as poorly developed in humans. Their omission from this selected circumvallate/filiform/fungiform drawing does not mean anatomical absence. Michigan notes independently qualify foliate papillae as rudimentary in humans.",
+      "publication": "Page date and donor details not supplied in indexed text; human qualification is explicit.",
+      "license": "No reuse licence asserted; reference-only, no image or passage copied.",
+      "retrieval": "Primary-university indexed text verified in turn301search10; direct publisher503 and web open403. Independent Michigan cached PDF evidence retained.",
+      "accessed": "2026-10-27",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null
+    },
+    {
+      "id": "tg-michigan-oral",
+      "title": "University of Michigan Medical School · regional oral mucosa",
+      "url": "https://open.umich.edu/sites/default/files/downloads/01.05.09-hist-oralcavity.pdf",
+      "section": "M1 GI Sequence · Oral Cavity and Salivary Glands · Winter2009 · PDFpage5, Oral Mucosa",
+      "use": "Ventral tongue is a selected nonkeratinized lining-mucosa region; dorsal tongue has specialized mucosa with papillary variation. Foliate papillae are qualified as rudimentary in humans. Use these morphological distinctions only; no copied figures, saliva measurements or taste-area map.",
+      "publication": "Winter2009; University of Michigan Medical School, Department of Cell and Developmental Biology.",
+      "license": "CC BY-NC-SA3.0 unless otherwise noted; third-party artwork has separate credits. No figures or passages reused; facts paraphrased.",
+      "retrieval": "PDF text retrieved through web cache (turn304view0); direct PDF fetch403. Selected normalized text retained, not full original PDF bytes.",
+      "accessed": "2026-10-27",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null
+    },
+    {
+      "id": "tg-siu",
+      "title": "Southern Illinois University · regional oral mucosa and tongue muscle",
+      "url": "https://histology.siu.edu/erg/oralcav.htm",
+      "section": "Oral Cavity / Tongue · regional lining and skeletal muscle",
+      "use": "Regional keratinization and absence of muscularis mucosae in oral mucosa. Tongue skeletal muscle interlaces along three axes. No universal absence of submucosa, fixed wall thickness, swallowing or clinical model.",
+      "accessed": "2026-10-27",
+      "retrieval": "Exact publisher response retained in the reference packet as raw/tg-siu-oral.html; reference-only.",
+      "license": "No artwork/text reuse licence asserted; facts paraphrased, no copied figures or passages."
     }
   ]
 }

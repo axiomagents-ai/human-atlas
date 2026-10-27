@@ -5,6 +5,18 @@ phase by phase while he rests. Continue concrete implementation and
 publication preserving the current audience. Do not spend money, engage reviewers, contact people, change the
 audience, or claim medical approval. Explain material choices and uncertainty.
 
+## Tongue checkpoint · 0.42.0
+
+27 October2026. The bounded tongue study adds five audited female HRA source objects and thirteen separate original mucosal/papillary/taste-bud concepts. All555960positions/normals and276246orderedtriangles are preserved in the full16646736-byte selectedsourceGLB, without simplification. Full geometry remains outside hosted runtime for the future offline edition. Ten source-axis projections provide the hosted anatomy view; no newinteractive3D, complete mouth or microscopic registration is claimed. All51previousruntimeGLBs remain unchanged.
+
+The28-member source packet is retained under docs/source-archive/hra-oral, manifestSHA8519b20c95759bdeb244bc370fb510b2b7f055c53d2533eba61c23070bf87d3c. Its independent originalGLB parser compares all source arrays, material/index types, metadata/transforms and indexed/exact-coordinate topology. Source patch components are not papilla population counts; shared positions are not proven joins, and intersections were not tested. Exact publisher responses, cached/indexed primary text and failed requests remain distinguished in the11-member reference packet. No external art or passages deployed.
+
+Sixstudy steps/fourdraftquestions bring totals to31tours/156steps/120questions;1630correctioncontexts across44modules;40menuentries. Learning/review-target content advances0.42.0 under the existing older-version progress reset policy. G53 and all53gates remain open, reviewers null, acceptedPhases empty, medicalApproval false. Female overview stays11/50 and public policyrevision4 is preserved. Downloadable/offline delivery remains the long-term direction; no desktop app is built yet.
+
+The original diagrams and source projections were inspected as local rasters; source/static/route checks are separate from browser verification. Earlier cloud-browser access was blocked by automatic approval review due to usage limit; no recovery evidence or alternate workaround. No0.42browser interaction, screenshot, clipboard/bookmark/download or device acceptance is claimed. See docs/phase-5-oral.md and data/oral-browser-check.json.
+
+Next: first bounded downloadable/offline atlas foundation and local asset/launcher proof. The hosted cap now constrains full-quality additions, so preserve the current preview and use the future local edition for growth. Salivary glands remain the next anatomy expansion after that foundation; no storage-only or geometry-degrading workaround.
+
 ## Esophagus checkpoint · 0.41.0
 
 27 October 2026. The dedicated esophagus study reuses the exact existing BodyParts3D FJ2563/FMA7131 surface and unchanged same-source stomach context. Thirteen original, unscaled wall and epithelial concepts distinguish the mucosal components, submucosal glands/ducts, regional muscle composition, outer covering, stratified epithelial cells and extracellular basal support. No new3Dgeometry, source microscopy, lumen patency or clinical model. All51priorGLBs remain unchanged;3visibility-matched offline projections are separate fallback images.
@@ -20,7 +32,7 @@ Next: bounded oral cavity and tongue source/reference audit, then only source-su
 ## Resume from durable source
 
 This repository is the authoritative checkpoint. The Site is
-`appgprj_6ad6f22ed1848191a7fa4d669f5bd1d1`, currently at research edition 0.41.0.
+`appgprj_6ad6f22ed1848191a7fa4d669f5bd1d1`, currently at research edition 0.42.0.
 Use Sites `get_site` and a fresh write credential, then the supported Sites
 source helper before editing. Never rely on scratch paths from a prior run.
 Read README, CHANGELOG, the phase documents, `dist/data/phase-status.json` and

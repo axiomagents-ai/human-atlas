@@ -1,0 +1,124 @@
+[
+  {
+    "id": "tg-columbia",
+    "url": "https://histologylab.ctl.columbia.edu/lab16/oral-cavity/",
+    "responseURL": "https://histologylab.ctl.columbia.edu/lab16/oral-cavity/",
+    "status": 200,
+    "retrievedUTC": "2026-10-27T07:52:20.379904+00:00",
+    "file": "raw/tg-columbia.html",
+    "bytes": 8991,
+    "sha256": "a10d9049ce5efd4ba6566e1b702b46afde1427678a0d1f52310e5433aae11f5c",
+    "headers": {
+      "content-type": "text/html",
+      "content-length": "8991",
+      "server": "envoy",
+      "date": "Tue, 27 Oct 2026 07:52:21 GMT",
+      "x-amz-meta-s3cmd-attrs": "atime:1721660592/ctime:1721660592/gid:1001/gname:pusher/md5:3dc95ee67bbe1b43f2db757a5ab2e6f9/mode:33188/mtime:1721660592/uid:1001/uname:pusher",
+      "last-modified": "Mon, 22 Jul 2024 15:03:25 GMT",
+      "etag": "\"3dc95ee67bbe1b43f2db757a5ab2e6f9\"",
+      "x-cache": "Miss from cloudfront",
+      "via": "1.1 dc3111e5eff45efb8b1b12b8ca8ea854.cloudfront.net (CloudFront)",
+      "x-amz-cf-pop": "SFO53-P2",
+      "x-amz-cf-id": "cohL58NIc4Swbd9NlvjX7s7ZXo9gHWg8O9P5dkoRCYfzxXbqbxD7bw==",
+      "x-envoy-upstream-service-time": "1283",
+      "connection": "close"
+    }
+  },
+  {
+    "id": "tg-leeds",
+    "url": "https://histology.leeds.ac.uk/home/oral/tongue/",
+    "responseURL": "https://histology.leeds.ac.uk/home/oral/tongue/",
+    "status": 200,
+    "retrievedUTC": "2026-10-27T07:52:20.387644+00:00",
+    "file": "raw/tg-leeds.html",
+    "bytes": 101512,
+    "sha256": "e7c49651d29a9cdb70b695ebda3fec290e8165cd194952c0cbbcb0a4a4b8c790",
+    "headers": {
+      "date": "Tue, 27 Oct 2026 07:52:20 GMT",
+      "content-type": "text/html; charset=UTF-8",
+      "server": "envoy",
+      "vary": "Accept-Encoding,Accept-Encoding,Cookie",
+      "link": "<https://histology.leeds.ac.uk/wp-json/>; rel=\"https://api.w.org/\"",
+      "x-powered-by": "WP Engine",
+      "x-cacheable": "SHORT",
+      "cache-control": "max-age=600, must-revalidate",
+      "x-cache": "HIT: 1",
+      "x-cache-group": "normal",
+      "last-modified": "Tue, 27 Oct 2026 07:52:20 GMT",
+      "cf-cache-status": "HIT",
+      "set-cookie": "__cf_bm=tv6Zc8GIF30bD7dXWUAUHTgFVc88j6YcXz_3RKd16pM-1793087539.9503024-1.0.1.1-FJAJ9MhAd0Tze6HRF9P6u6mSoao0DWhicfCra6SxI7U4HAC4l3110Us.CVPRgDIMVFI2NbYWcysvd._kHYcOJ701Fcm8ZhVg2IN5jpkpX7c.S4G7cNtDnAixBCcPhWM1; HttpOnly; SameSite=None; Secure; Path=/; Domain=histology.leeds.ac.uk; Expires=Tue, 27 Oct 2026 08:22:20 GMT",
+      "permissions-policy": "geolocation=(), midi=(), sync-xhr=(), microphone=(), camera=(), magnetometer=(), gyroscope=(), fullscreen=(self \"https://www.youtube.com\" \"https://leeds.cloud.panopto.eu\"), payment=()",
+      "referrer-policy": "no-referrer-when-downgrade",
+      "strict-transport-security": "max-age=63072000",
+      "x-content-type-options": "nosniff",
+      "x-frame-options": "SAMEORIGIN",
+      "cf-ray": "a5101ee4add1fa56-SJC",
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "x-envoy-upstream-service-time": "1060",
+      "connection": "close",
+      "transfer-encoding": "chunked"
+    }
+  },
+  {
+    "id": "tg-basel-filiform",
+    "url": "https://tales.nmc.unibas.ch/en/histology-12/verdauungsorgane-mundhohle-anatomische-mikroskopie-54/tongue-filiform-papillae-1862",
+    "error": "HTTP Error 503: Service Unavailable",
+    "status": 503
+  },
+  {
+    "id": "tg-kentucky-ventral",
+    "url": "https://www.uky.edu/~brmacp/oralhist/module1/lab/imgshtml/image13.htm",
+    "error": "HTTP Error 503: Service Unavailable",
+    "status": 503
+  },
+  {
+    "id": "tg-kentucky-foliate",
+    "url": "https://www.uky.edu/~brmacp/oralhist/module1/lab/imgshtml/image21.htm",
+    "error": "HTTP Error 503: Service Unavailable",
+    "status": 503
+  },
+  {
+    "id": "tg-basel-fungiform-conflict",
+    "url": "https://tales.nmc.unibas.ch/en/histology-12/verdauungsorgane-mundhohle-anatomische-mikroskopie-54/fungiform-papillae-of-the-tongue-1863",
+    "error": "HTTP Error 503: Service Unavailable",
+    "status": 503
+  },
+  {
+    "id": "tg-kentucky-muscle",
+    "url": "https://www.uky.edu/~brmacp/oralhist/module1/lab/imgshtml/image04.htm",
+    "error": "HTTP Error 503: Service Unavailable",
+    "status": 503
+  },
+  {
+    "id": "tg-siu-oral",
+    "url": "https://histology.siu.edu/erg/oralcav.htm",
+    "responseURL": "https://histology.siu.edu/erg/oralcav.htm",
+    "status": 200,
+    "retrievedUTC": "2026-10-27T07:52:50.781084+00:00",
+    "file": "raw/tg-siu-oral.html",
+    "bytes": 13423,
+    "sha256": "c876a82a85e086588e04905818e5190fd16d41a5abc922dbad422da0d199ad70",
+    "headers": {
+      "date": "Tue, 27 Oct 2026 07:52:50 GMT",
+      "server": "envoy",
+      "last-modified": "Tue, 16 May 2023 17:17:21 GMT",
+      "etag": "\"346f-5fbd2be88dce3\"",
+      "accept-ranges": "bytes",
+      "content-length": "13423",
+      "vary": "Accept-Encoding,User-Agent",
+      "x-powered-by": "PleskLin",
+      "content-type": "text/html",
+      "x-envoy-upstream-service-time": "293",
+      "connection": "close"
+    }
+  },
+  {
+    "id": "tg-michigan-oral",
+    "url": "https://open.umich.edu/sites/default/files/downloads/01.05.09-hist-oralcavity.pdf",
+    "status": 403,
+    "error": "HTTP Error 403: Forbidden",
+    "file": "raw/tg-michigan-oral-error.html",
+    "bytes": 239,
+    "sha256": "ab768623070128ccef048c88def86155dbe776c3d8db423cc8fa89432673d8a8"
+  }
+]

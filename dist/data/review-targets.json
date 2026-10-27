@@ -1,5 +1,5 @@
 {
-  "version": "0.41.0",
+  "version": "0.42.0",
   "modules": [
     {
       "id": "body",
@@ -9926,6 +9926,108 @@
           "id": "es-s-basement",
           "name": "Basement membrane",
           "href": "esophagus.html#stage=epithelium&part=es-s-basement"
+        }
+      ]
+    },
+    {
+      "id": "oral",
+      "title": "Tongue source projections & tissue concepts",
+      "href": "oral.html",
+      "targets": [
+        {
+          "id": "tg-female-513",
+          "name": "Posterior part of tongue",
+          "href": "oral.html#structure=tg-female-513",
+          "reference": "female"
+        },
+        {
+          "id": "tg-female-514",
+          "name": "Superior surface of tongue",
+          "href": "oral.html#structure=tg-female-514",
+          "reference": "female"
+        },
+        {
+          "id": "tg-female-515",
+          "name": "Inferior surface of tongue",
+          "href": "oral.html#structure=tg-female-515",
+          "reference": "female"
+        },
+        {
+          "id": "tg-female-516",
+          "name": "Fungiform papilla",
+          "href": "oral.html#structure=tg-female-516",
+          "reference": "female"
+        },
+        {
+          "id": "tg-female-517",
+          "name": "Vallate papilla",
+          "href": "oral.html#structure=tg-female-517",
+          "reference": "female"
+        },
+        {
+          "id": "tg-s-dorsal",
+          "name": "Dorsal mucosal context",
+          "href": "oral.html#stage=papillae&part=tg-s-dorsal"
+        },
+        {
+          "id": "tg-s-ventral",
+          "name": "Ventral mucosal context",
+          "href": "oral.html#stage=papillae&part=tg-s-ventral"
+        },
+        {
+          "id": "tg-s-filiform",
+          "name": "Filiform papilla",
+          "href": "oral.html#stage=papillae&part=tg-s-filiform"
+        },
+        {
+          "id": "tg-s-fungiform",
+          "name": "Fungiform papilla",
+          "href": "oral.html#stage=papillae&part=tg-s-fungiform"
+        },
+        {
+          "id": "tg-s-vallate",
+          "name": "Circumvallate papilla",
+          "href": "oral.html#stage=papillae&part=tg-s-vallate"
+        },
+        {
+          "id": "tg-s-trench",
+          "name": "Circumvallate trench",
+          "href": "oral.html#stage=papillae&part=tg-s-trench"
+        },
+        {
+          "id": "tg-s-gland",
+          "name": "Von Ebner gland & duct",
+          "href": "oral.html#stage=papillae&part=tg-s-gland"
+        },
+        {
+          "id": "tg-s-muscle",
+          "name": "Interlacing skeletal muscle",
+          "href": "oral.html#stage=papillae&part=tg-s-muscle"
+        },
+        {
+          "id": "tg-s-bud",
+          "name": "Epithelial taste bud",
+          "href": "oral.html#stage=tastebud&part=tg-s-bud"
+        },
+        {
+          "id": "tg-s-pore",
+          "name": "Taste pore",
+          "href": "oral.html#stage=tastebud&part=tg-s-pore"
+        },
+        {
+          "id": "tg-s-sensory",
+          "name": "Sensory cell examples",
+          "href": "oral.html#stage=tastebud&part=tg-s-sensory"
+        },
+        {
+          "id": "tg-s-support",
+          "name": "Supporting cell examples",
+          "href": "oral.html#stage=tastebud&part=tg-s-support"
+        },
+        {
+          "id": "tg-s-basal",
+          "name": "Basal cell context",
+          "href": "oral.html#stage=tastebud&part=tg-s-basal"
         }
       ]
     }

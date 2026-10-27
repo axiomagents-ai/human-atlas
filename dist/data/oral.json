@@ -1,0 +1,317 @@
+[
+  {
+    "id": "tg-female-513",
+    "name": "Posterior part of tongue",
+    "reference": "female",
+    "sourceName": "VH_F_posterior_part_of_tongue",
+    "sourceLabel": "Posterior part of tongue",
+    "sourceConcept": "UBERON:0010033",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFMouth",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "Posterior part of tongue",
+      "ontologyid": "UBERON:0010033",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0010033",
+      "glb_file_of_single_organs": "3d-vh-f-mouth",
+      "node_type": "surface"
+    },
+    "sourceNode": 513,
+    "sourceMesh": 458,
+    "sourceFile": "3d-vh-f-united.glb",
+    "sourceSHA256": "95f0c3d2f918582608692ca1139e8bdb18c147a16470e9ee9af8b276bd77c422",
+    "vertices": 224016,
+    "normals": 224016,
+    "triangles": 111000,
+    "positionSHA256": "a8c9ec97a99743fb11716de8d34ea5ba98a2f4e8be8c38a406765c62d8078f64",
+    "normalSHA256": "07afede1f38281464209d3bdc4a9e83a7aa7e92756db4153e63163e2e6187d00",
+    "sourceIndexSHA256": "f466a7ea7dd8c2857aa6f2bf04d43b06d78c6a4ebd1a9d78225dae3c528b268c",
+    "sourceIndexComponentType": 5125,
+    "sourceIndexBoundaryEdges": 224016,
+    "sourceIndexComponents": 56508,
+    "coordinateBoundaryEdges": 778,
+    "coordinateComponents": 1,
+    "coordinateUniquePositions": 55890,
+    "coordinateEuler": 1,
+    "bounds": [
+      [
+        -0.029066085815429688,
+        0.6559522747993469,
+        -0.0456305555999279
+      ],
+      [
+        0.01728973351418972,
+        0.7004410624504089,
+        -0.0012066744966432452
+      ]
+    ],
+    "summary": "One exact source object, shown here as a static projection. Every original position, normal and ordered triangle is retained in the full-quality source selection.",
+    "labelNote": "This is a selected source surface, not a complete tongue, closed wall-layer volume or registered microscopic map.",
+    "synonyms": [
+      "Posterior part of tongue",
+      "VH_F_posterior_part_of_tongue",
+      "UBERON:0010033"
+    ],
+    "sources": [
+      "hra-oral"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.42.0",
+    "representation": "source-derived surface shown as static orthographic projection",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "tg-female-514",
+    "name": "Superior surface of tongue",
+    "reference": "female",
+    "sourceName": "VH_F_dorsal_tongue",
+    "sourceLabel": "Superior surface of tongue",
+    "sourceConcept": "UBERON:0007371",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFMouth",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "Superior surface of tongue",
+      "ontologyid": "UBERON:0007371",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0007371",
+      "glb_file_of_single_organs": "3d-vh-f-mouth",
+      "node_type": "surface"
+    },
+    "sourceNode": 514,
+    "sourceMesh": 459,
+    "sourceFile": "3d-vh-f-united.glb",
+    "sourceSHA256": "95f0c3d2f918582608692ca1139e8bdb18c147a16470e9ee9af8b276bd77c422",
+    "vertices": 221300,
+    "normals": 221300,
+    "triangles": 110286,
+    "positionSHA256": "6b5ddb541018cd6e9ce0c3b2008d622985a806c19c5a3e18de7698cb1d168e3d",
+    "normalSHA256": "8dbd0ac2025de522516b44222f88257bd08ed46e1cdd9cb0bbcabf063e41400f",
+    "sourceIndexSHA256": "643fbc200929767a224be955f6141ce9714f08602bc4fe0c156bbb916e82bf88",
+    "sourceIndexComponentType": 5125,
+    "sourceIndexBoundaryEdges": 221300,
+    "sourceIndexComponents": 55507,
+    "coordinateBoundaryEdges": 2484,
+    "coordinateComponents": 2,
+    "coordinateUniquePositions": 56332,
+    "coordinateEuler": -53,
+    "bounds": [
+      [
+        -0.02854694239795208,
+        0.6926740407943726,
+        -0.03932253643870354
+      ],
+      [
+        0.017987022176384926,
+        0.7192808985710144,
+        0.034676626324653625
+      ]
+    ],
+    "summary": "One exact source object, shown here as a static projection. Every original position, normal and ordered triangle is retained in the full-quality source selection.",
+    "labelNote": "This is a selected source surface, not a complete tongue, closed wall-layer volume or registered microscopic map.",
+    "synonyms": [
+      "Superior surface of tongue",
+      "VH_F_dorsal_tongue",
+      "UBERON:0007371"
+    ],
+    "sources": [
+      "hra-oral"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.42.0",
+    "representation": "source-derived surface shown as static orthographic projection",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "tg-female-515",
+    "name": "Inferior surface of tongue",
+    "reference": "female",
+    "sourceName": "VH_F_ventral_tongue",
+    "sourceLabel": "Inferior surface of tongue",
+    "sourceConcept": "UBERON:0007373",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFMouth",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "Inferior surface of tongue",
+      "ontologyid": "UBERON:0007373",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0007373",
+      "glb_file_of_single_organs": "3d-vh-f-mouth",
+      "node_type": "surface"
+    },
+    "sourceNode": 515,
+    "sourceMesh": 460,
+    "sourceFile": "3d-vh-f-united.glb",
+    "sourceSHA256": "95f0c3d2f918582608692ca1139e8bdb18c147a16470e9ee9af8b276bd77c422",
+    "vertices": 105068,
+    "normals": 105068,
+    "triangles": 52172,
+    "positionSHA256": "bfade258743cb70689e81011697062d951a548d5c9b789aa477b69f946381b88",
+    "normalSHA256": "d4a3df9766ae16debfbe905ffe972a4533f50821d8323c6cacca923a96f34631",
+    "sourceIndexSHA256": "e35d4ebe5ed726b8011c90b50bc805692276027e6366c0860248b6f15996c63f",
+    "sourceIndexComponentType": 5125,
+    "sourceIndexBoundaryEdges": 105068,
+    "sourceIndexComponents": 26448,
+    "coordinateBoundaryEdges": 1476,
+    "coordinateComponents": 1,
+    "coordinateUniquePositions": 26822,
+    "coordinateEuler": -2,
+    "bounds": [
+      [
+        -0.02813011035323143,
+        0.6820358633995056,
+        -0.021052207797765732
+      ],
+      [
+        0.016777686774730682,
+        0.6977972388267517,
+        0.03476304933428764
+      ]
+    ],
+    "summary": "One exact source object, shown here as a static projection. Every original position, normal and ordered triangle is retained in the full-quality source selection.",
+    "labelNote": "This is a selected source surface, not a complete tongue, closed wall-layer volume or registered microscopic map.",
+    "synonyms": [
+      "Inferior surface of tongue",
+      "VH_F_ventral_tongue",
+      "UBERON:0007373"
+    ],
+    "sources": [
+      "hra-oral"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.42.0",
+    "representation": "source-derived surface shown as static orthographic projection",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "tg-female-516",
+    "name": "Fungiform papilla",
+    "reference": "female",
+    "sourceName": "VH_F_fungiform_papillae",
+    "sourceLabel": "Fungiform papilla",
+    "sourceConcept": "UBERON:0002448",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFMouth",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "Fungiform papilla",
+      "ontologyid": "UBERON:0002448",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002448",
+      "glb_file_of_single_organs": "3d-vh-f-mouth",
+      "node_type": "surface"
+    },
+    "sourceNode": 516,
+    "sourceMesh": 461,
+    "sourceFile": "3d-vh-f-united.glb",
+    "sourceSHA256": "95f0c3d2f918582608692ca1139e8bdb18c147a16470e9ee9af8b276bd77c422",
+    "vertices": 2328,
+    "normals": 2328,
+    "triangles": 1164,
+    "positionSHA256": "f7d0392822c112635e3e89be20bcd4411c7a99a84c50f3001399587666f467c2",
+    "normalSHA256": "b9726c63f61a178b9d3882373292e974060b91533725385e3412a59d8532777b",
+    "sourceIndexSHA256": "6f1e0f8afa5d2d70b9337d35b28590fe89e150007e9a2874250179cec0fb120f",
+    "sourceIndexComponentType": 5123,
+    "sourceIndexBoundaryEdges": 2328,
+    "sourceIndexComponents": 582,
+    "coordinateBoundaryEdges": 718,
+    "coordinateComponents": 42,
+    "coordinateUniquePositions": 983,
+    "coordinateEuler": 42,
+    "bounds": [
+      [
+        -0.024665527045726776,
+        0.6991643905639648,
+        -0.012690877541899681
+      ],
+      [
+        0.0168747715651989,
+        0.7141769528388977,
+        0.03270542994141579
+      ]
+    ],
+    "summary": "One exact source object, shown here as a static projection. Every original position, normal and ordered triangle is retained in the full-quality source selection.",
+    "labelNote": "Source-labelled papilla geometry is not a segmented microscopic taste bud, individual sensory cell or population papilla count.",
+    "synonyms": [
+      "Fungiform papilla",
+      "VH_F_fungiform_papillae",
+      "UBERON:0002448"
+    ],
+    "sources": [
+      "hra-oral"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.42.0",
+    "representation": "source-derived surface shown as static orthographic projection",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "tg-female-517",
+    "name": "Vallate papilla",
+    "reference": "female",
+    "sourceName": "VH_F_circumvallate_papillae",
+    "sourceLabel": "Vallate papilla",
+    "sourceConcept": "UBERON:0000396",
+    "sourceExtras": {
+      "currentUVSet": "map1",
+      "anatomical_structure_of": "#VHFMouth",
+      "source_spatial_entity": "#VHFemaleOrgans",
+      "label": "Vallate papilla",
+      "ontologyid": "UBERON:0000396",
+      "representation_of": "http://purl.obolibrary.org/obo/UBERON_0000396",
+      "glb_file_of_single_organs": "3d-vh-f-mouth",
+      "node_type": "surface"
+    },
+    "sourceNode": 517,
+    "sourceMesh": 462,
+    "sourceFile": "3d-vh-f-united.glb",
+    "sourceSHA256": "95f0c3d2f918582608692ca1139e8bdb18c147a16470e9ee9af8b276bd77c422",
+    "vertices": 3248,
+    "normals": 3248,
+    "triangles": 1624,
+    "positionSHA256": "c1e9d07d2226094322a2fb8496771683a7cac30ad69ae9a4440acfbb79e443e1",
+    "normalSHA256": "e63526f132d0a3606dca963503b641e6ceee577f5197ea39ac495f44fc9fe7a5",
+    "sourceIndexSHA256": "14f7eaa645c6712dde6af09af0d2a46084348d1f3e9af44b86d6e5442d3d8b71",
+    "sourceIndexComponentType": 5123,
+    "sourceIndexBoundaryEdges": 3248,
+    "sourceIndexComponents": 812,
+    "coordinateBoundaryEdges": 476,
+    "coordinateComponents": 13,
+    "coordinateUniquePositions": 1063,
+    "coordinateEuler": 13,
+    "bounds": [
+      [
+        -0.028245696797966957,
+        0.6974697709083557,
+        -0.036812178790569305
+      ],
+      [
+        0.01695438288152218,
+        0.7066505551338196,
+        -0.020033350214362144
+      ]
+    ],
+    "summary": "One exact source object, shown here as a static projection. Every original position, normal and ordered triangle is retained in the full-quality source selection.",
+    "labelNote": "Source-labelled papilla geometry is not a segmented microscopic taste bud, individual sensory cell or population papilla count.",
+    "synonyms": [
+      "Vallate papilla",
+      "VH_F_circumvallate_papillae",
+      "UBERON:0000396"
+    ],
+    "sources": [
+      "hra-oral"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.42.0",
+    "representation": "source-derived surface shown as static orthographic projection",
+    "license": "CC BY 4.0"
+  }
+]

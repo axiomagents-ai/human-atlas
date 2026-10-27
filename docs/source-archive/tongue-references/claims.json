@@ -1,0 +1,161 @@
+{
+  "release": "0.42.0",
+  "accessed": "2026-10-27",
+  "reviewStatus": "draft",
+  "expertReviewer": null,
+  "expertReviewedAt": null,
+  "claims": [
+    {
+      "id": "TG01",
+      "target": "Dorsal mucosa",
+      "claim": "Dorsal tongue has selected specialized papillary mucosa, with regional variation in epithelial keratinization.",
+      "sources": [
+        "tg-basel-filiform",
+        "tg-leeds",
+        "tg-michigan-oral"
+      ],
+      "qualification": "Do not cover the whole dorsal tongue with one uniform keratin sheet or a measured papilla map."
+    },
+    {
+      "id": "TG02",
+      "target": "Ventral mucosa",
+      "claim": "The selected ventral tongue lining is nonkeratinized stratified squamous epithelium.",
+      "sources": [
+        "tg-kentucky-ventral",
+        "tg-michigan-oral"
+      ],
+      "qualification": "Separate floor-of-mouth submucosa/glands from the source tongue surface; no registered microscopic geometry."
+    },
+    {
+      "id": "TG03",
+      "target": "Filiform papilla",
+      "claim": "Filiform examples have keratinized epithelial covering over a lamina-propria connective core and no taste buds.",
+      "sources": [
+        "tg-basel-filiform"
+      ],
+      "qualification": "Shapes, keratin thickness and density are illustrative; no measured mechanical function."
+    },
+    {
+      "id": "TG04",
+      "target": "Fungiform papilla",
+      "claim": "Mushroom-shaped fungiform papillae may contain taste buds in their epithelial covering.",
+      "sources": [
+        "tg-leeds",
+        "tg-basel-filiform"
+      ],
+      "qualification": "Avoid a universal keratinization statement: Leeds/Michigan and Basel fungiform page differ. No universal bud count."
+    },
+    {
+      "id": "TG05",
+      "target": "Circumvallate papilla",
+      "claim": "Selected circumvallate papilla includes a connective core and lateral epithelial taste buds facing its furrow.",
+      "sources": [
+        "tg-columbia",
+        "tg-leeds"
+      ],
+      "qualification": "A taste bud is not the whole papilla; no fixed number of papillae, buds or measured arrangement."
+    },
+    {
+      "id": "TG06",
+      "target": "Trench/furrow",
+      "claim": "The circumvallate example is surrounded by a furrow receiving nearby serous-gland duct openings.",
+      "sources": [
+        "tg-columbia",
+        "tg-leeds"
+      ],
+      "qualification": "Do not infer a source-segmented patent duct, lumen or flow rate."
+    },
+    {
+      "id": "TG07",
+      "target": "Von Ebner gland and duct",
+      "claim": "Selected serous von Ebner glands drain through ducts toward the circumvallate furrow.",
+      "sources": [
+        "tg-columbia",
+        "tg-leeds"
+      ],
+      "qualification": "Gland body, duct and secretion are separate concepts; no measured secretion or complete gland network."
+    },
+    {
+      "id": "TG08",
+      "target": "Skeletal muscle",
+      "claim": "Intrinsic skeletal bundles interweave in longitudinal, transverse and vertical directions.",
+      "sources": [
+        "tg-basel-filiform",
+        "tg-columbia",
+        "tg-leeds"
+      ],
+      "qualification": "No complete segmented intrinsic muscles, motor innervation, contraction or swallowing simulation."
+    },
+    {
+      "id": "TG09",
+      "target": "Epithelial taste bud",
+      "claim": "A taste bud is a specialized epithelial cellular structure within the lining, distinct from a papilla and its connective core.",
+      "sources": [
+        "tg-columbia",
+        "tg-leeds"
+      ],
+      "qualification": "Selected enlargement is unscaled and separate from gross source geometry; no universal cellular inventory."
+    },
+    {
+      "id": "TG10",
+      "target": "Taste pore",
+      "claim": "The taste pore is the small apical opening toward the local epithelial surface.",
+      "sources": [
+        "tg-columbia",
+        "tg-leeds"
+      ],
+      "qualification": "In the circumvallate example it opens toward the adjacent furrow; a separate enlarged bud may be reoriented with its local surface labelled."
+    },
+    {
+      "id": "TG11",
+      "target": "Sensory/receptor cell example",
+      "claim": "Epithelial receptor-cell context is distinguishable from supporting-cell and basal-cell concepts.",
+      "sources": [
+        "tg-columbia",
+        "tg-leeds"
+      ],
+      "qualification": "Use qualitative examples; no fixed TypeI/II/III taxonomy, receptor panel, tastes map, neuron identity, signalling or conduction model."
+    },
+    {
+      "id": "TG12",
+      "target": "Supporting cell example",
+      "claim": "Supporting/sustentacular cells form part of selected taste-bud cell context.",
+      "sources": [
+        "tg-columbia",
+        "tg-leeds"
+      ],
+      "qualification": "Cell shapes and ratios are illustrative, not a required spatial arrangement or quantitative cell census."
+    },
+    {
+      "id": "TG13",
+      "target": "Basal cell context",
+      "claim": "Basal cells contribute to epithelial taste-bud renewal context.",
+      "sources": [
+        "tg-columbia",
+        "tg-leeds"
+      ],
+      "qualification": "No unique stem-cell state, lineage tree, renewal duration, proliferative rate or mandatory three-type inventory."
+    },
+    {
+      "id": "TG14",
+      "target": "Foliate omission qualification",
+      "claim": "Human foliate papillae are a qualified posterior-lateral context even when omitted from a bounded three-example drawing.",
+      "sources": [
+        "tg-kentucky-foliate",
+        "tg-michigan-oral",
+        "tg-basel-filiform"
+      ],
+      "qualification": "Do not equate omission or rudimentary wording with anatomical absence; no rabbit specimen claimed human."
+    }
+  ],
+  "exclusions": [
+    "No tongue taste map or exclusive regional taste assignments.",
+    "No external artwork, microscope tiles, source diagrams, page passages or scale bars copied.",
+    "Columbia broad oral-cavity nonkeratinization wording is not generalized to hard palate, gingiva or all tongue regions.",
+    "The tongue does not inherit the esophageal four-coat wall plan or a muscularis mucosae. SIU primary oral-cavity raw source explicitly records absence of muscularis mucosae.",
+    "No uniform absence of submucosa along the entire tongue; Kentucky selected section and ventral/floor-of-mouth contexts differ.",
+    "SIU foliate slide is rabbit; MinnesotaMH108 species is not explicitly identified. Neither is adopted as measured human geometry.",
+    "Basel fungiform keratinization conflicts with Leeds/Michigan; no universal claim adopted.",
+    "Human papilla and taste-bud source references do not validate Human Atlas geometry or confer expert approval."
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "release": "0.42.0",
+  "createdOn": "2026-10-27",
+  "status": "draft",
+  "files": [
+    {
+      "file": "REPORT.md",
+      "bytes": 4123,
+      "sha256": "db5700110ae983224d0b2d4e9f9e0a747d6bde3c33da3f5359473830f7b21e80"
+    },
+    {
+      "file": "claims.json",
+      "bytes": 6661,
+      "sha256": "e7ff004da8559d1c87c6ddfe79dd481dc7d50bc8ac32f68a8eb731a9e3709219"
+    },
+    {
+      "file": "raw/tg-columbia.html",
+      "bytes": 8991,
+      "sha256": "a10d9049ce5efd4ba6566e1b702b46afde1427678a0d1f52310e5433aae11f5c"
+    },
+    {
+      "file": "raw/tg-leeds.html",
+      "bytes": 101512,
+      "sha256": "e7c49651d29a9cdb70b695ebda3fec290e8165cd194952c0cbbcb0a4a4b8c790"
+    },
+    {
+      "file": "raw/tg-michigan-oral-error.html",
+      "bytes": 239,
+      "sha256": "ab768623070128ccef048c88def86155dbe776c3d8db423cc8fa89432673d8a8"
+    },
+    {
+      "file": "raw/tg-siu-oral.html",
+      "bytes": 13423,
+      "sha256": "c876a82a85e086588e04905818e5190fd16d41a5abc922dbad422da0d199ad70"
+    },
+    {
+      "file": "receipts.json",
+      "bytes": 5298,
+      "sha256": "68537441cedc46272575f67a2d743d454d207d782e575f6c5ad02ad3ff0937da"
+    },
+    {
+      "file": "tongue-sources.json",
+      "bytes": 6598,
+      "sha256": "65de33474d5c922273f42753f49053d23c6628891d9a843a51d814ccb594e8b0"
+    },
+    {
+      "file": "web-retrieval-basel-kentucky.txt",
+      "bytes": 11740,
+      "sha256": "488b9989ce1e41ef1be7b625248f47b00416f9aea00f057cba5adfa5ede255a8"
+    },
+    {
+      "file": "web-retrieval-michigan.txt",
+      "bytes": 2958,
+      "sha256": "8a5152a58cebcae382217b0676831ec8632569bab34414136c16d26862c936b4"
+    },
+    {
+      "file": "web-search-kentucky.txt",
+      "bytes": 1864,
+      "sha256": "87c7c11df35b55cd17e179ee1faf6e705169e904dd77320583093a24b2e3389e"
+    }
+  ]
+}

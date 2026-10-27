@@ -1,0 +1,198 @@
+{
+  "tour": {
+    "id": "oral-depth",
+    "title": "Tongue → papillae → taste-bud cells",
+    "intro": "Keep exact source projections separate from original tissue concepts.",
+    "steps": [
+      {
+        "id": "source",
+        "title": "Inspect an exact source object",
+        "task": "Inspect the dorsal source object identity and projection. Full geometry is retained separately; the hosted image is not a 3D orbit or microscopic tissue map.",
+        "href": "oral.html#structure=tg-female-514",
+        "sources": [
+          "hra-oral"
+        ]
+      },
+      {
+        "id": "filiform",
+        "title": "Distinguish a papilla from a taste bud",
+        "task": "Find the selected filiform connective core and keratinized epithelium. Filiform papillae do not contain taste buds.",
+        "href": "oral.html#stage=papillae&part=tg-s-filiform",
+        "sources": [
+          "tg-basel-filiform",
+          "tg-leeds"
+        ]
+      },
+      {
+        "id": "vallate",
+        "title": "Locate lateral epithelial taste-bud context",
+        "task": "Compare the circumvallate profile and its trench. The taste-bud symbols face the trench instead of forming a cap-only pattern.",
+        "href": "oral.html#stage=papillae&part=tg-s-vallate",
+        "sources": [
+          "tg-columbia"
+        ]
+      },
+      {
+        "id": "gland",
+        "title": "Trace a selected gland-and-duct relationship",
+        "task": "Keep a serous gland distinct from its duct, the trench space and the epithelial taste buds beside that space.",
+        "href": "oral.html#stage=papillae&part=tg-s-gland",
+        "sources": [
+          "tg-columbia"
+        ]
+      },
+      {
+        "id": "cells",
+        "title": "Compare a bud, pore and selected cell contexts",
+        "task": "Inspect the separate taste-bud enlargement. The pore is an opening, while sensory, supporting and basal examples are qualitative cell contexts.",
+        "href": "oral.html#stage=tastebud&part=tg-s-pore",
+        "sources": [
+          "tg-columbia",
+          "tg-leeds"
+        ]
+      },
+      {
+        "id": "regions",
+        "title": "Compare regional mucosal contexts",
+        "task": "Return to the ventral lining example. Do not apply one keratinization pattern, papillary plan or tongue taste map to every region.",
+        "href": "oral.html#stage=papillae&part=tg-s-ventral",
+        "sources": [
+          "tg-michigan-oral"
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "oral-filiform",
+      "prompt": "Which statement fits the selected filiform papilla?",
+      "options": [
+        {
+          "id": "0",
+          "text": "It is a taste pore"
+        },
+        {
+          "id": "1",
+          "text": "It has a connective core and keratinized epithelium, without taste buds"
+        },
+        {
+          "id": "2",
+          "text": "It is a serous gland duct"
+        },
+        {
+          "id": "3",
+          "text": "It is an entire taste bud"
+        }
+      ],
+      "answer": "1",
+      "explanation": "Filiform papillae are mechanical projections with a connective-tissue core and keratinized epithelial covering. They do not contain taste buds.",
+      "href": "oral.html#stage=papillae&part=tg-s-filiform",
+      "sources": [
+        "tg-basel-filiform",
+        "tg-leeds"
+      ],
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.42.0"
+    },
+    {
+      "id": "oral-vallate",
+      "prompt": "Where is taste-bud context shown in the circumvallate example?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Only deep within skeletal muscle"
+        },
+        {
+          "id": "1",
+          "text": "As every connective-tissue core"
+        },
+        {
+          "id": "2",
+          "text": "Within lateral epithelium facing the trench"
+        },
+        {
+          "id": "3",
+          "text": "Only as a keratin sheet on the dorsal cap"
+        }
+      ],
+      "answer": "2",
+      "explanation": "The selected human circumvallate context places taste buds in lateral epithelial walls facing the trench. A bud is distinct from the whole papilla and trench space.",
+      "href": "oral.html#stage=papillae&part=tg-s-vallate",
+      "sources": [
+        "tg-columbia"
+      ],
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.42.0"
+    },
+    {
+      "id": "oral-gland",
+      "prompt": "Where do the selected von Ebner gland ducts open?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Into the circumvallate trench"
+        },
+        {
+          "id": "1",
+          "text": "Into every basal cell"
+        },
+        {
+          "id": "2",
+          "text": "Into a source-registered motor nerve"
+        },
+        {
+          "id": "3",
+          "text": "Into a keratinized filiform tip"
+        }
+      ],
+      "answer": "0",
+      "explanation": "Serous von Ebner glands drain through ducts toward the circumvallate furrow. This teaching relationship supplies no measured flow or source-segmented patent duct.",
+      "href": "oral.html#stage=papillae&part=tg-s-gland",
+      "sources": [
+        "tg-columbia",
+        "tg-leeds"
+      ],
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.42.0"
+    },
+    {
+      "id": "oral-pore",
+      "prompt": "What does the taste pore represent in this enlargement?",
+      "options": [
+        {
+          "id": "0",
+          "text": "A whole papilla"
+        },
+        {
+          "id": "1",
+          "text": "A supporting cell"
+        },
+        {
+          "id": "2",
+          "text": "The complete molecular receptor inventory"
+        },
+        {
+          "id": "3",
+          "text": "A small opening at the local epithelial surface"
+        }
+      ],
+      "answer": "3",
+      "explanation": "The taste pore is an opening at the apical region of a taste bud. It is distinct from a sensory cell, whole bud or entire papilla; this diagram models no receptor signalling.",
+      "href": "oral.html#stage=tastebud&part=tg-s-pore",
+      "sources": [
+        "tg-columbia",
+        "tg-leeds"
+      ],
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.42.0"
+    }
+  ]
+}

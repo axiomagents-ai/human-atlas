@@ -1,0 +1,21 @@
+{
+  "release": "0.42.0",
+  "status": "passed",
+  "sourceObjects": 5,
+  "schematicTargets": 13,
+  "canonicalRouteCases": 936,
+  "projectionIdentityAndDirectionCases": 10,
+  "svgXmlDocuments": 2,
+  "correctionContexts": 18,
+  "guidedSteps": 6,
+  "draftQuestions": 4,
+  "fullSourcePositionsRetained": 555960,
+  "fullSourceTrianglesRetained": 276246,
+  "priorRuntimeGLBsPreserved": 51,
+  "runtime3DImported": false,
+  "browserTested": false,
+  "medicalApproval": false,
+  "limitations": [
+    "Source/data/canonical route/XML/PNG/content checks only; no browser layout/interaction, download/clipboard/bookmark, accessibility, learner, actual3D/device or scientific acceptance."
+  ]
+}

@@ -1,0 +1,559 @@
+{
+  "sourceSHA256": "95f0c3d2f918582608692ca1139e8bdb18c147a16470e9ee9af8b276bd77c422",
+  "nodes": [
+    {
+      "node": 0,
+      "parent": null,
+      "record": {
+        "children": [
+          1,
+          26,
+          403,
+          426,
+          488,
+          603,
+          714,
+          890,
+          985,
+          1003,
+          1099
+        ],
+        "name": "VH_F"
+      }
+    },
+    {
+      "node": 488,
+      "parent": 0,
+      "record": {
+        "children": [
+          489,
+          493,
+          525,
+          558,
+          564,
+          576,
+          587,
+          590,
+          601
+        ],
+        "name": "VH_F_digestive_system"
+      }
+    },
+    {
+      "node": 493,
+      "parent": 488,
+      "record": {
+        "children": [
+          494,
+          504,
+          505,
+          508,
+          509,
+          512,
+          518,
+          522
+        ],
+        "name": "VH_F_mouth"
+      }
+    },
+    {
+      "node": 494,
+      "parent": 493,
+      "record": {
+        "children": [
+          495,
+          498,
+          501
+        ],
+        "name": "VH_F_major_salivary_gland"
+      }
+    },
+    {
+      "node": 495,
+      "parent": 494,
+      "record": {
+        "children": [
+          496,
+          497
+        ],
+        "name": "VH_F_submandibular_gland"
+      }
+    },
+    {
+      "node": 496,
+      "parent": 495,
+      "record": {
+        "mesh": 446,
+        "name": "VH_F_submandibular_gland_L",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHFMouth",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "Left submandibular gland",
+          "ontologyid": "FMA:59803",
+          "representation_of": "http://purl.obolibrary.org/obo/FMA_59803",
+          "glb_file_of_single_organs": "3d-vh-f-mouth",
+          "node_type": "mesh"
+        }
+      }
+    },
+    {
+      "node": 497,
+      "parent": 495,
+      "record": {
+        "mesh": 447,
+        "name": "VH_F_submandibular_gland_R",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHFMouth",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "Right submandibular gland",
+          "ontologyid": "FMA:59802",
+          "representation_of": "http://purl.obolibrary.org/obo/FMA_59802",
+          "glb_file_of_single_organs": "3d-vh-f-mouth",
+          "node_type": "mesh"
+        }
+      }
+    },
+    {
+      "node": 498,
+      "parent": 494,
+      "record": {
+        "children": [
+          499,
+          500
+        ],
+        "name": "VH_F_parotid_gland"
+      }
+    },
+    {
+      "node": 499,
+      "parent": 498,
+      "record": {
+        "mesh": 448,
+        "name": "VH_F_parotid_gland_R",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHFMouth",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "Right parotid gland",
+          "ontologyid": "FMA:59797",
+          "representation_of": "http://purl.obolibrary.org/obo/FMA_59797",
+          "glb_file_of_single_organs": "3d-vh-f-mouth",
+          "node_type": "mesh"
+        }
+      }
+    },
+    {
+      "node": 500,
+      "parent": 498,
+      "record": {
+        "mesh": 449,
+        "name": "VH_F_parotid_gland_L",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHFMouth",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "Left parotid gland",
+          "ontologyid": "FMA:59798",
+          "representation_of": "http://purl.obolibrary.org/obo/FMA_59798",
+          "glb_file_of_single_organs": "3d-vh-f-mouth",
+          "node_type": "mesh"
+        }
+      }
+    },
+    {
+      "node": 501,
+      "parent": 494,
+      "record": {
+        "children": [
+          502,
+          503
+        ],
+        "name": "VH_F_sublingual_gland"
+      }
+    },
+    {
+      "node": 502,
+      "parent": 501,
+      "record": {
+        "mesh": 450,
+        "name": "VH_F_sublingual_gland_R",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHFMouth",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "Right sublingual gland",
+          "ontologyid": "FMA:59804",
+          "representation_of": "http://purl.obolibrary.org/obo/FMA_59804",
+          "glb_file_of_single_organs": "3d-vh-f-mouth",
+          "node_type": "mesh"
+        }
+      }
+    },
+    {
+      "node": 503,
+      "parent": 501,
+      "record": {
+        "mesh": 451,
+        "name": "VH_F_sublingual_gland_L",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHFMouth",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "Left sublingual gland",
+          "ontologyid": "FMA:59805",
+          "representation_of": "http://purl.obolibrary.org/obo/FMA_59805",
+          "glb_file_of_single_organs": "3d-vh-f-mouth",
+          "node_type": "mesh"
+        }
+      }
+    },
+    {
+      "node": 504,
+      "parent": 493,
+      "record": {
+        "mesh": 452,
+        "name": "VH_F_buccal_mucosa",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHFMouth",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "Buccal mucosa",
+          "ontologyid": "UBERON:0006956",
+          "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006956",
+          "glb_file_of_single_organs": "3d-vh-f-mouth",
+          "node_type": "mesh"
+        }
+      }
+    },
+    {
+      "node": 505,
+      "parent": 493,
+      "record": {
+        "children": [
+          506,
+          507
+        ],
+        "name": "VH_F_frenulum_of_lip"
+      }
+    },
+    {
+      "node": 506,
+      "parent": 505,
+      "record": {
+        "mesh": 453,
+        "name": "VH_F_frenulum_of_upper_lip",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHFMouth",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "Frenulum of upper lip",
+          "ontologyid": "UBERON:0016912",
+          "representation_of": "http://purl.obolibrary.org/obo/UBERON_0016912",
+          "glb_file_of_single_organs": "3d-vh-f-mouth",
+          "node_type": "surface"
+        }
+      }
+    },
+    {
+      "node": 507,
+      "parent": 505,
+      "record": {
+        "mesh": 454,
+        "name": "VH_F_frenulum_of_lower_lip",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHFMouth",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "Frenulum of lower lip",
+          "ontologyid": "UBERON:0016913",
+          "representation_of": "http://purl.obolibrary.org/obo/UBERON_0016913",
+          "glb_file_of_single_organs": "3d-vh-f-mouth",
+          "node_type": "surface"
+        }
+      }
+    },
+    {
+      "node": 508,
+      "parent": 493,
+      "record": {
+        "mesh": 455,
+        "name": "VH_F_mouth_floor",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHFMouth",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "Mouth floor",
+          "ontologyid": "UBERON:0003679",
+          "representation_of": "http://purl.obolibrary.org/obo/UBERON_0003679",
+          "glb_file_of_single_organs": "3d-vh-f-mouth",
+          "node_type": "mesh"
+        }
+      }
+    },
+    {
+      "node": 509,
+      "parent": 493,
+      "record": {
+        "children": [
+          510,
+          511
+        ],
+        "name": "VH_F_gingiva"
+      }
+    },
+    {
+      "node": 510,
+      "parent": 509,
+      "record": {
+        "mesh": 456,
+        "name": "VH_F_ginviva_of_upper_jaw",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHFMouth",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "Gingiva of upper jaw",
+          "ontologyid": "UBERON:0011601",
+          "representation_of": "http://purl.obolibrary.org/obo/UBERON_0011601",
+          "glb_file_of_single_organs": "3d-vh-f-mouth",
+          "node_type": "mesh"
+        }
+      }
+    },
+    {
+      "node": 511,
+      "parent": 509,
+      "record": {
+        "mesh": 457,
+        "name": "VH_F_gingiva_of_lower_jaw",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHFMouth",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "Gingiva of lower jaw",
+          "ontologyid": "UBERON:0011602",
+          "representation_of": "http://purl.obolibrary.org/obo/UBERON_0011602",
+          "glb_file_of_single_organs": "3d-vh-f-mouth",
+          "node_type": "mesh"
+        }
+      }
+    },
+    {
+      "node": 512,
+      "parent": 493,
+      "record": {
+        "children": [
+          513,
+          514,
+          515,
+          516,
+          517
+        ],
+        "name": "VH_F_tongue"
+      }
+    },
+    {
+      "node": 513,
+      "parent": 512,
+      "record": {
+        "mesh": 458,
+        "name": "VH_F_posterior_part_of_tongue",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHFMouth",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "Posterior part of tongue",
+          "ontologyid": "UBERON:0010033",
+          "representation_of": "http://purl.obolibrary.org/obo/UBERON_0010033",
+          "glb_file_of_single_organs": "3d-vh-f-mouth",
+          "node_type": "surface"
+        }
+      }
+    },
+    {
+      "node": 514,
+      "parent": 512,
+      "record": {
+        "mesh": 459,
+        "name": "VH_F_dorsal_tongue",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHFMouth",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "Superior surface of tongue",
+          "ontologyid": "UBERON:0007371",
+          "representation_of": "http://purl.obolibrary.org/obo/UBERON_0007371",
+          "glb_file_of_single_organs": "3d-vh-f-mouth",
+          "node_type": "surface"
+        }
+      }
+    },
+    {
+      "node": 515,
+      "parent": 512,
+      "record": {
+        "mesh": 460,
+        "name": "VH_F_ventral_tongue",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHFMouth",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "Inferior surface of tongue",
+          "ontologyid": "UBERON:0007373",
+          "representation_of": "http://purl.obolibrary.org/obo/UBERON_0007373",
+          "glb_file_of_single_organs": "3d-vh-f-mouth",
+          "node_type": "surface"
+        }
+      }
+    },
+    {
+      "node": 516,
+      "parent": 512,
+      "record": {
+        "mesh": 461,
+        "name": "VH_F_fungiform_papillae",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHFMouth",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "Fungiform papilla",
+          "ontologyid": "UBERON:0002448",
+          "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002448",
+          "glb_file_of_single_organs": "3d-vh-f-mouth",
+          "node_type": "surface"
+        }
+      }
+    },
+    {
+      "node": 517,
+      "parent": 512,
+      "record": {
+        "mesh": 462,
+        "name": "VH_F_circumvallate_papillae",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHFMouth",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "Vallate papilla",
+          "ontologyid": "UBERON:0000396",
+          "representation_of": "http://purl.obolibrary.org/obo/UBERON_0000396",
+          "glb_file_of_single_organs": "3d-vh-f-mouth",
+          "node_type": "surface"
+        }
+      }
+    },
+    {
+      "node": 518,
+      "parent": 493,
+      "record": {
+        "children": [
+          519,
+          520
+        ],
+        "name": "VH_F_secondary_palate"
+      }
+    },
+    {
+      "node": 519,
+      "parent": 518,
+      "record": {
+        "mesh": 463,
+        "name": "VH_F_hard_palate",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHFMouth",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "Hard palate",
+          "ontologyid": "UBERON:0003216",
+          "representation_of": "http://purl.obolibrary.org/obo/UBERON_0003216",
+          "glb_file_of_single_organs": "3d-vh-f-mouth",
+          "node_type": "surface"
+        }
+      }
+    },
+    {
+      "node": 520,
+      "parent": 518,
+      "record": {
+        "children": [
+          521
+        ],
+        "name": "VH_F_soft_palate"
+      }
+    },
+    {
+      "node": 521,
+      "parent": 520,
+      "record": {
+        "mesh": 464,
+        "name": "VH_F_mucosa_of_soft_palate",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHFMouth",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "Mucosa of soft palate",
+          "ontologyid": "UBERON:0005024",
+          "representation_of": "http://purl.obolibrary.org/obo/UBERON_0005024",
+          "glb_file_of_single_organs": "3d-vh-f-mouth",
+          "node_type": "mesh"
+        }
+      }
+    },
+    {
+      "node": 522,
+      "parent": 493,
+      "record": {
+        "children": [
+          523,
+          524
+        ],
+        "name": "VH_F_tooth_row"
+      }
+    },
+    {
+      "node": 523,
+      "parent": 522,
+      "record": {
+        "mesh": 465,
+        "name": "VH_F_set_of_lower_jaw_teeth",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHFMouth",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "Lower teeth",
+          "ontologyid": "UBERON:0009679",
+          "representation_of": "http://purl.obolibrary.org/obo/UBERON_0009679",
+          "glb_file_of_single_organs": "3d-vh-f-mouth",
+          "node_type": "mesh"
+        }
+      }
+    },
+    {
+      "node": 524,
+      "parent": 522,
+      "record": {
+        "mesh": 466,
+        "name": "VH_F_set_of_upper_jaw_teeth",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHFMouth",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "Upper teeth",
+          "ontologyid": "UBERON:0009680",
+          "representation_of": "http://purl.obolibrary.org/obo/UBERON_0009680",
+          "glb_file_of_single_organs": "3d-vh-f-mouth",
+          "node_type": "mesh"
+        }
+      }
+    }
+  ],
+  "tongueRoot": 512,
+  "tongueSelectedNodes": [
+    513,
+    514,
+    515,
+    516,
+    517
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "release": "0.42.0",
+  "createdOn": "2026-10-27",
+  "status": "draft_source_engineering_only",
+  "excludedTransientDirectory": "archive/",
+  "files": [
+    {
+      "file": "REPORT.md",
+      "bytes": 5236,
+      "sha256": "0e068134b7a622400bb10b63e21e59430822991ec43fc04cc09c65034051a5e5"
+    },
+    {
+      "file": "audit_hra_tongue.py",
+      "bytes": 8451,
+      "sha256": "2fe85742bfb70cda7df3aa8df8c2e432743ec4459b172e824e9da9af1f55d76a"
+    },
+    {
+      "file": "bp3d-candidate-acquisition.json",
+      "bytes": 393,
+      "sha256": "40e652d68c9fc0140bb8a860343a888ac6d6deeb269c7e03917aefe5ea9c2c02"
+    },
+    {
+      "file": "hra-tongue/513-index.bin",
+      "bytes": 1332000,
+      "sha256": "f466a7ea7dd8c2857aa6f2bf04d43b06d78c6a4ebd1a9d78225dae3c528b268c"
+    },
+    {
+      "file": "hra-tongue/513-normal.bin",
+      "bytes": 2688192,
+      "sha256": "07afede1f38281464209d3bdc4a9e83a7aa7e92756db4153e63163e2e6187d00"
+    },
+    {
+      "file": "hra-tongue/513-position.bin",
+      "bytes": 2688192,
+      "sha256": "a8c9ec97a99743fb11716de8d34ea5ba98a2f4e8be8c38a406765c62d8078f64"
+    },
+    {
+      "file": "hra-tongue/514-index.bin",
+      "bytes": 1323432,
+      "sha256": "643fbc200929767a224be955f6141ce9714f08602bc4fe0c156bbb916e82bf88"
+    },
+    {
+      "file": "hra-tongue/514-normal.bin",
+      "bytes": 2655600,
+      "sha256": "8dbd0ac2025de522516b44222f88257bd08ed46e1cdd9cb0bbcabf063e41400f"
+    },
+    {
+      "file": "hra-tongue/514-position.bin",
+      "bytes": 2655600,
+      "sha256": "6b5ddb541018cd6e9ce0c3b2008d622985a806c19c5a3e18de7698cb1d168e3d"
+    },
+    {
+      "file": "hra-tongue/515-index.bin",
+      "bytes": 626064,
+      "sha256": "e35d4ebe5ed726b8011c90b50bc805692276027e6366c0860248b6f15996c63f"
+    },
+    {
+      "file": "hra-tongue/515-normal.bin",
+      "bytes": 1260816,
+      "sha256": "d4a3df9766ae16debfbe905ffe972a4533f50821d8323c6cacca923a96f34631"
+    },
+    {
+      "file": "hra-tongue/515-position.bin",
+      "bytes": 1260816,
+      "sha256": "bfade258743cb70689e81011697062d951a548d5c9b789aa477b69f946381b88"
+    },
+    {
+      "file": "hra-tongue/516-index.bin",
+      "bytes": 6984,
+      "sha256": "6f1e0f8afa5d2d70b9337d35b28590fe89e150007e9a2874250179cec0fb120f"
+    },
+    {
+      "file": "hra-tongue/516-normal.bin",
+      "bytes": 27936,
+      "sha256": "b9726c63f61a178b9d3882373292e974060b91533725385e3412a59d8532777b"
+    },
+    {
+      "file": "hra-tongue/516-position.bin",
+      "bytes": 27936,
+      "sha256": "f7d0392822c112635e3e89be20bcd4411c7a99a84c50f3001399587666f467c2"
+    },
+    {
+      "file": "hra-tongue/517-index.bin",
+      "bytes": 9744,
+      "sha256": "14f7eaa645c6712dde6af09af0d2a46084348d1f3e9af44b86d6e5442d3d8b71"
+    },
+    {
+      "file": "hra-tongue/517-normal.bin",
+      "bytes": 38976,
+      "sha256": "e63526f132d0a3606dca963503b641e6ceee577f5197ea39ac495f44fc9fe7a5"
+    },
+    {
+      "file": "hra-tongue/517-position.bin",
+      "bytes": 38976,
+      "sha256": "c1e9d07d2226094322a2fb8496771683a7cac30ad69ae9a4440acfbb79e443e1"
+    },
+    {
+      "file": "hra-tongue/selected-source.glb",
+      "bytes": 16646736,
+      "sha256": "33d747da33bd2c647b268e554e4489b6cea20ae702a428488ecc766a7ff54de4"
+    },
+    {
+      "file": "hra-tongue-audit.json",
+      "bytes": 1847358,
+      "sha256": "aed5dd673b4b56f94a26bd0c6d9712c6393533f51bccf48e0ad35d83dfa94211"
+    },
+    {
+      "file": "retained-assembly-provenance/archive-manifest.json",
+      "bytes": 1466,
+      "sha256": "60c6c4bf1c0e840ea8bec43e990dacc4b3a9b0268a05642268170e3cc92e51f9"
+    },
+    {
+      "file": "retained-assembly-provenance/authority-receipts.json",
+      "bytes": 1021,
+      "sha256": "691887c96fd66141a9a88a21167224b4a11dcce4f1a80f66c3bdd429fcb868ff"
+    },
+    {
+      "file": "retained-assembly-provenance/current/metadata.json",
+      "bytes": 8855,
+      "sha256": "b9f137b1176c31419c68b78ac87f0926f874dad22f56d4dde7df3e2f15bab501"
+    },
+    {
+      "file": "retained-assembly-provenance/download-receipts.json",
+      "bytes": 1083,
+      "sha256": "595863fbc9dbdd9e851aebc67bd8806d8eac74e974e54f0ae7d2a6128eef806e"
+    },
+    {
+      "file": "retained-assembly-provenance/source-metadata.json",
+      "bytes": 1365,
+      "sha256": "09ee07c8b47e7ee2169533d9f90a10e15b97c3695297c5c3dffd943351edbe89"
+    },
+    {
+      "file": "retained-assembly-provenance/source-pins.json",
+      "bytes": 4051,
+      "sha256": "91d602e71be4170dc26392197761a41a8a33c9f790a4cb299a9a4182e1dcff76"
+    },
+    {
+      "file": "source-glb-json.bin",
+      "bytes": 939508,
+      "sha256": "452bfabd8a5b3481b792fc3d3e07f4ab6ab1fd315f5cbb9d2368e8b5c46c3d08"
+    },
+    {
+      "file": "source-mouth-hierarchy.json",
+      "bytes": 14617,
+      "sha256": "1bcc99af13fdb98060f46ea3058bff640b1355b5bb88c69b6fa57ff92dde2012"
+    }
+  ]
+}
