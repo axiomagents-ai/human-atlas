@@ -1,4 +1,15 @@
-# Human Atlas — research prototype 0.43.0
+# Human Atlas — research prototype 0.44.0
+
+## Study backup checkpoint · 0.44.0
+
+27 October 2026. One study-backup page exports and restores 37 explicitly inventoried storage entries: same-version marks/answers, 30 saved-view modules and six bookmark collections. JSON stays local. Previewed merge preserves existing answer conflicts; replace touches only included lists. All imported IDs and canonical routes are checked by the existing source records and state parsers. Unknown keys, malformed entries, changed learning/source fingerprints, oversized files and stale previews are rejected before writes. Storage failure rolls back changed entries where storage remains writable; a before-restore download is prepared. Close other study tabs and verify downloads were saved.
+
+The version/source fingerprint includes learning, source/evidence records and parser dependencies; infrastructure-only app release changes keep learning at 0.42.0. Hosted and local copies may transfer manually if compatible. No correction drafts, arbitrary storage, account sync, preferences, camera orbit or automatic migration/updater are included. Keep an exported backup and the old atlas folder, extract updates separately and reuse the same browser/profile/port. See docs/phase-9-study-backup.md.
+
+Pure-state checks cover all 37 entries, malformed/incompatible input, merge/replace, stale previews, unrelated storage and quota rollback. No browser download/import, clipboard, actual Mac/Windows/iPad, GPU, accessibility or scientific acceptance is claimed. Earlier browser approval-review usage-limit block remains unresolved; no workaround attempted. G55 and all 55 gates remain open, reviewers null, acceptedPhases empty and medicalApproval false. All 51 hosted and 52 offline GLBs remain exact; anatomy, 31 tours/156 steps/120 questions and 1630 correction contexts/44 modules are unchanged. Public audience is preserved.
+
+Next: salivary-gland source/reference audit for full-quality offline anatomy growth. Browser/device/update/migration acceptance remains open.
+
 
 
 

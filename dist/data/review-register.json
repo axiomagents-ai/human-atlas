@@ -1,5 +1,5 @@
 {
-  "release": "0.43.0",
+  "release": "0.44.0",
   "state": "research-prototype",
   "medical_approval": false,
   "reviewer_appointments": [],
@@ -440,6 +440,14 @@
       "reviewer": null,
       "state": "open",
       "evidence_needed": "Review offline package file/attribution integrity, loopback-only read-only serving, local-only connection policy, stable origin/progress behaviour, full-quality tongue source/3Ddisplay and actualMac/Windows/browser/GPU/accessibility/learner operation. Signing/native-app, backup/update and independent scientific acceptance remain open."
+    },
+    {
+      "id": "G55",
+      "name": "Study backup, source compatibility and offline update acceptance",
+      "owner_role": "Release maintainer and target-browser tester",
+      "reviewer": null,
+      "state": "open",
+      "evidence_needed": "Verify real browser JSON downloads, file selection, merge/replace, storage failures, cross-origin manual transfer and update/rollback on target devices. Pure-state tests do not accept browser/OS operation; automatic migrations/updater/signing remain absent."
     }
   ],
   "asset_gaps": [
@@ -1674,6 +1682,16 @@
       "native_application": false,
       "browser_tested": false,
       "device_tested": false,
+      "medical_approval": false,
+      "full_system_requirement_complete": false
+    },
+    {
+      "release": "0.44.0",
+      "phase": 9,
+      "module": "study-backup",
+      "status": "partial_engineering_prototype",
+      "record": "data/backup-check.json",
+      "browser_tested": false,
       "medical_approval": false,
       "full_system_requirement_complete": false
     }

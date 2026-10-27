@@ -1,5 +1,5 @@
 {
-  "release": "0.43.0",
+  "release": "0.44.0",
   "asOf": "2026-10-27",
   "acceptedPhases": [],
   "medicalApproval": false,
@@ -131,7 +131,7 @@
       "implemented": [
         "Separate HRA female/male urinary references: 87/79 source selections from ten pinned organ GLBs. All 253121 positions/normals and 495377 ordered triangles preserved with source-qualified bladder conflicts, papilla file-organisation discrepancy, original units and source frames.",
         "Kidney layer and collecting-route controls, full extents, exact source selection, unique-role reference switching, local saved views and canonical links.",
-        "Kidney → nephron → filtration-interface pathway: two original schematics, 16 selectable targets and two unchanged original human microscopy figures with explicit MCD/control context.",
+        "Kidney \u2192 nephron \u2192 filtration-interface pathway: two original schematics, 16 selectable targets and two unchanged original human microscopy figures with explicit MCD/control context.",
         "Separate HRA female/male heart references with 14 source selections each: four chamber surfaces, one septum, four static valves and five source papillary muscle/head selections. All 125626 positions/normals and 250033 ordered triangles retain exact source payloads; earlier 15 GLBs are unchanged.",
         "Source-preserving hide/reveal, reference switching for unambiguous roles, source-qualified papillary identities and two male URI-field mismatches. A 14-target adult concept map links eight source counterparts per reference and marks six concept-only targets; no flow or valve motion.",
         "Separate HRA respiratory references: 63 female and 65 male source selections, five source lobe scopes per reference, segment/airway/cartilage/hilar controls. All 337302 selected positions/normals and 659443 ordered triangles preserved, with four whole hilar aggregates withheld and originals retained.",
@@ -238,24 +238,17 @@
     }
   ],
   "lastImplementationMilestone": {
+    "release": "0.44.0",
     "phase": 9,
-    "title": "Portable offline atlas foundation and full-quality local tongue",
+    "module": "study-backup",
     "status": "partial_engineering_prototype",
-    "release": "0.43.0",
-    "evidence": "data/offline-foundation.json",
-    "additionalEvidence": [
-      "data/offline-server-check.json",
-      "data/offline-viewer-check.json"
-    ],
-    "baseRuntimeGLBsPreserved": 51,
-    "offlineRuntimeGLBs": 52,
-    "medicalApproval": false,
+    "record": "data/backup-check.json",
     "browserTested": false,
-    "deviceTested": false
+    "medicalApproval": false
   },
   "nextRunnable": {
     "phase": 9,
-    "requirement": "Add bounded offline progress/saved-view export and restore with version/source guards and a portable update policy before larger offline anatomy expansion. ActualMac/Windows/browser/GPU and scientific acceptance require real target tests and remain open. Salivary glands remain the next anatomy study; retain full-quality local assets and do not simplify for the hosted cap.",
+    "requirement": "Next anatomy: bounded salivary-gland source/reference audit for full-quality offline growth. Offline backup now has pure-state and package checks; actual browser/download/import, target-device/update rehearsal, migration and signing remain open.",
     "earlierOpenGates": [
       "Complete female whole-body coverage and lumbar numbering",
       "Complete bone/joint inventory, source-role interpretation and regional acceptance",

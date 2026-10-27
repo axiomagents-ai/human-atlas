@@ -1,5 +1,16 @@
 # Human Atlas continuation instructions
 
+## Study backup checkpoint · 0.44.0
+
+27 October 2026. One study-backup page exports and restores 37 explicitly inventoried storage entries: same-version marks/answers, 30 saved-view modules and six bookmark collections. JSON stays local. Previewed merge preserves existing answer conflicts; replace touches only included lists. All imported IDs and canonical routes are checked by the existing source records and state parsers. Unknown keys, malformed entries, changed learning/source fingerprints, oversized files and stale previews are rejected before writes. Storage failure rolls back changed entries where storage remains writable; a before-restore download is prepared. Close other study tabs and verify downloads were saved.
+
+The version/source fingerprint includes learning, source/evidence records and parser dependencies; infrastructure-only app release changes keep learning at 0.42.0. Hosted and local copies may transfer manually if compatible. No correction drafts, arbitrary storage, account sync, preferences, camera orbit or automatic migration/updater are included. Keep an exported backup and the old atlas folder, extract updates separately and reuse the same browser/profile/port. See docs/phase-9-study-backup.md.
+
+Pure-state checks cover all 37 entries, malformed/incompatible input, merge/replace, stale previews, unrelated storage and quota rollback. No browser download/import, clipboard, actual Mac/Windows/iPad, GPU, accessibility or scientific acceptance is claimed. Earlier browser approval-review usage-limit block remains unresolved; no workaround attempted. G55 and all 55 gates remain open, reviewers null, acceptedPhases empty and medicalApproval false. All 51 hosted and 52 offline GLBs remain exact; anatomy, 31 tours/156 steps/120 questions and 1630 correction contexts/44 modules are unchanged. Public audience is preserved.
+
+Next: salivary-gland source/reference audit for full-quality offline anatomy growth. Browser/device/update/migration acceptance remains open.
+
+
 The owner, Pascal, asked on 20 October 2026 to continue the production roadmap
 phase by phase while he rests. Continue concrete implementation and
 publication preserving the current audience. Do not spend money, engage reviewers, contact people, change the
@@ -44,7 +55,7 @@ Next: bounded oral cavity and tongue source/reference audit, then only source-su
 ## Resume from durable source
 
 This repository is the authoritative checkpoint. The Site is
-`appgprj_6ad6f22ed1848191a7fa4d669f5bd1d1`, currently at research edition 0.43.0.
+`appgprj_6ad6f22ed1848191a7fa4d669f5bd1d1`, currently at research edition 0.44.0.
 Use Sites `get_site` and a fresh write credential, then the supported Sites
 source helper before editing. Never rely on scratch paths from a prior run.
 Read README, CHANGELOG, the phase documents, `dist/data/phase-status.json` and

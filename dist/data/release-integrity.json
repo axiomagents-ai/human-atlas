@@ -1,5 +1,5 @@
 {
-  "release": "0.43.0",
+  "release": "0.44.0",
   "asOf": "2026-10-27",
   "files": [
     {
@@ -443,6 +443,21 @@
       "sha256": "acdea4e97ebad4f74a05eeba425401b740c127b38e67f98e30215370f2ee6db4"
     },
     {
+      "file": "backup-state.js",
+      "bytes": 5622,
+      "sha256": "8f40bf9f8f18812f959ed4f38d4dd485cd144db359d9b944fcc1e52e6a8cc8e6"
+    },
+    {
+      "file": "backup.html",
+      "bytes": 4175,
+      "sha256": "af8ae7f4752d455f63f35f31f3d8d7c062fb0c257edbefac4c2973f318640174"
+    },
+    {
+      "file": "backup.js",
+      "bytes": 3035,
+      "sha256": "78d9f0f5605b8d8a1f4fc582a5bf496718cc23a42409265fb0a353e659d9831a"
+    },
+    {
       "file": "biliary-content.js",
       "bytes": 6664,
       "sha256": "df6c5d3074e97dbe8545daef420bafd93747f2e9e1e3ec9b338c742d154269f9"
@@ -616,6 +631,16 @@
       "file": "data/assets.json",
       "bytes": 23250,
       "sha256": "2939d087108961893432915f7290aa3e37d90aa14f816d01d9560f1c304ea04a"
+    },
+    {
+      "file": "data/backup-check.json",
+      "bytes": 555,
+      "sha256": "a044cab3471953031c83717d9c4aacb0e3ce7e202f115f83e3f1da3c72004416"
+    },
+    {
+      "file": "data/backup-schema.json",
+      "bytes": 27132,
+      "sha256": "09d5096ad2a0affdaff4e414b3216d31283212ce2249e8ee0009a2f92cd7bef7"
     },
     {
       "file": "data/biliary-browser-check.json",
@@ -1259,8 +1284,8 @@
     },
     {
       "file": "data/phase-status.json",
-      "bytes": 38839,
-      "sha256": "2b079cc21ac34ac34bf635c7f2ba40c5507ae3ec6b47134fca5daeaee7934df3"
+      "bytes": 38451,
+      "sha256": "fad63477629aa13e21d8b61e3c0ae73344d82f3f3a5d16c22eeaf83f9ce9c207"
     },
     {
       "file": "data/pituitary-browser-check.json",
@@ -1334,8 +1359,8 @@
     },
     {
       "file": "data/review-register.json",
-      "bytes": 97226,
-      "sha256": "a50094cc888c8bf538eadeb815ddb828492da1e5e2eff86d8303f7242000eeae"
+      "bytes": 98033,
+      "sha256": "b9f3634e635565b3e4338feabcd3785bdafa36db08b66b74dae2d37d58775c10"
     },
     {
       "file": "data/review-targets.json",
@@ -1350,7 +1375,7 @@
     {
       "file": "data/runtime-retention-check.json",
       "bytes": 633,
-      "sha256": "da1bc0e851de6f0736c1cee381db7dc2524b8703594db60ac28c6debf3817c07"
+      "sha256": "5d02c1628c04b525a94f4828ec546afa8d558c9d9a86d3fecf5715e23f32f1dd"
     },
     {
       "file": "data/runtime-retention.json",
@@ -2044,8 +2069,8 @@
     },
     {
       "file": "learn.html",
-      "bytes": 2624,
-      "sha256": "2335cd53e41b3e0270aeed1c8bd05ace6ce077409a1b84c3a2e9555d2b6832bf"
+      "bytes": 2679,
+      "sha256": "102e7af167301325a94c79e28cdd3961c55e6a3c0e088948cbd8ec1f689111dd"
     },
     {
       "file": "learning-state.js",
@@ -2239,8 +2264,8 @@
     },
     {
       "file": "offline.html",
-      "bytes": 4535,
-      "sha256": "727859ffbf3c4809a81b0e0129fe3b445bc1d2d363c429407aa8474236c8bd96"
+      "bytes": 4624,
+      "sha256": "4845e453a69f36289705630cf458d34c03c764bde300a5b3b8a202a9bea0e346"
     },
     {
       "file": "oral-content.js",
