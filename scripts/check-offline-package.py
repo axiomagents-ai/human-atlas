@@ -2,15 +2,15 @@
 from pathlib import Path,PurePosixPath
 import argparse,concurrent.futures,hashlib,http.client,importlib.util,json,os,stat,sys,tempfile,threading,urllib.parse,zipfile,subprocess
 sys.dont_write_bytecode=True
-R=Path(__file__).resolve().parents[1];D=R/'dist';H=lambda b:hashlib.sha256(b).hexdigest();ap=argparse.ArgumentParser();ap.add_argument('--zip',type=Path,required=True);ap.add_argument('--report',type=Path,required=True);ap.add_argument('--require-clean',action='store_true');args=ap.parse_args();seen=set()
+R=Path(__file__).resolve().parents[1];D=R/'dist';H=lambda b:hashlib.sha256(b).hexdigest();ap=argparse.ArgumentParser();ap.add_argument('--zip',type=Path,required=True);ap.add_argument('--report',type=Path,required=True);ap.add_argument('--require-clean',action='store_true');args=ap.parse_args();seen=set();version=json.loads((R/'package.json').read_text())['version'];package_name='HumanAtlas-Offline-'+version
 with tempfile.TemporaryDirectory(prefix='atlas-offline-verify-') as tmp:
  temp=Path(tmp)
  with zipfile.ZipFile(args.zip) as z:
   assert z.testzip() is None
   for i in z.infolist():
-   path=PurePosixPath(i.filename);assert not path.is_absolute() and '..' not in path.parts and i.filename not in seen;seen.add(i.filename);assert not stat.S_ISLNK(i.external_attr>>16);assert path.parts[0]=='HumanAtlas-Offline-0.43.0'
+   path=PurePosixPath(i.filename);assert not path.is_absolute() and '..' not in path.parts and i.filename not in seen;seen.add(i.filename);assert not stat.S_ISLNK(i.external_attr>>16);assert path.parts[0]==package_name
    dest=temp/str(path);dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(z.read(i));dest.chmod((i.external_attr>>16)&0o777)
- root=temp/'HumanAtlas-Offline-0.43.0';manifest=json.load(open(root/'package-manifest.json'));assert manifest['release']=='0.43.0'
+ root=temp/package_name;manifest=json.load(open(root/'package-manifest.json'));assert manifest['release']==version
  if args.require_clean:
   assert not manifest['sourceTreeDirtyAtBuild'];assert manifest['sourceCommit']==subprocess.check_output(['git','rev-parse','HEAD'],cwd=R,text=True).strip();assert not subprocess.check_output(['git','status','--porcelain'],cwd=R,text=True).strip()
  expected={x['file'] for x in manifest['files']}|{'package-manifest.json'};assert expected=={str(p.relative_to(root)) for p in root.rglob('*') if p.is_file()}
@@ -32,4 +32,4 @@ with tempfile.TemporaryDirectory(prefix='atlas-offline-verify-') as tmp:
  import struct
  for p in (root/'atlas/assets').glob('*.glb'):
   b=p.read_bytes();n=struct.unpack_from('<I',b,12)[0];d=json.loads(b[20:20+n]);assert all('uri' not in x for x in d.get('buffers',[]));assert all('uri' not in x for x in d.get('images',[]));assert not d.get('extensionsRequired')
-report={'release':'0.43.0','status':'passed','archive':str(args.zip),'archiveSHA256':H(args.zip.read_bytes()),'archiveBytes':args.zip.stat().st_size,'sourceCommit':manifest['sourceCommit'],'sourceTreeDirtyAtBuild':manifest['sourceTreeDirtyAtBuild'],'zipFilesVerified':len(seen),'httpFilesCompared':len(resources),'httpPayloadBytesCompared':totalHTTP,'baseRuntimeGLBsPreserved':51,'additionalExactTongueGLB':True,'localRuntimeGLBs':52,'launcherVerifyOnlyPassed':True,'loopbackHTTPAssetsPassed':True,'externalRequestsMadeByTest':0,'browserTested':False,'deviceTested':False,'medicalApproval':False,'limitations':['ZIP/file/launcher-checksum and actualPython loopbackHTTP payload tests, plus static model dependency inspection. No browser execution/traffic, WebGL/Mol*, Mac/Windows shell launch, accessibility or learner acceptance.']};args.report.parent.mkdir(parents=True,exist_ok=True);args.report.write_text(json.dumps(report,indent=2)+'\n');print(json.dumps(report))
+report={'release':version,'status':'passed','archive':str(args.zip),'archiveSHA256':H(args.zip.read_bytes()),'archiveBytes':args.zip.stat().st_size,'sourceCommit':manifest['sourceCommit'],'sourceTreeDirtyAtBuild':manifest['sourceTreeDirtyAtBuild'],'zipFilesVerified':len(seen),'httpFilesCompared':len(resources),'httpPayloadBytesCompared':totalHTTP,'baseRuntimeGLBsPreserved':51,'additionalExactTongueGLB':True,'localRuntimeGLBs':52,'launcherVerifyOnlyPassed':True,'loopbackHTTPAssetsPassed':True,'externalRequestsMadeByTest':0,'browserTested':False,'deviceTested':False,'medicalApproval':False,'limitations':['ZIP/file/launcher-checksum and actualPython loopbackHTTP payload tests, plus static model dependency inspection. No browser execution/traffic, WebGL/Mol*, Mac/Windows shell launch, accessibility or learner acceptance.']};args.report.parent.mkdir(parents=True,exist_ok=True);args.report.write_text(json.dumps(report,indent=2)+'\n');print(json.dumps(report))
