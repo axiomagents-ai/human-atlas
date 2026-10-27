@@ -1,0 +1,16 @@
+{
+  "release": "0.41.0",
+  "asOf": "2026-10-27",
+  "status": "blocked",
+  "browserTested": false,
+  "actual3DTested": false,
+  "medicalApproval": false,
+  "sourceProjectionAndVectorRastersInspected": true,
+  "browserInteractionVerified": false,
+  "blockingReason": "Automatic approval review blocked cloud-browser access due to usage limit. No browser, alternate browser surface, raw CDP or external page-control workaround was attempted.",
+  "localVerification": "Independent original-source/GLB byte comparison, source-index and exact-coordinate topology, actual Three.js CPU visibility/picking, canonical route/data checks and offline SVG/source projection inspection. These do not establish browser, accessibility, learner, scientific or device acceptance.",
+  "localVisualEvidence": [
+    "docs/qa/esophagus-wall.png",
+    "docs/qa/esophagus-epithelium.png"
+  ]
+}

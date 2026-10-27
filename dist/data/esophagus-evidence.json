@@ -1,0 +1,87 @@
+{
+  "version": "0.41.0",
+  "reviewStatus": "draft",
+  "expertReviewer": null,
+  "expertReviewedAt": null,
+  "medicalApproval": false,
+  "browserTested": false,
+  "accessed": "2026-10-26",
+  "referenceCoverage": {
+    "male": 2,
+    "female": 0
+  },
+  "assets": [
+    {
+      "file": "assets/male-stomach.glb",
+      "bytes": 60424,
+      "sha256": "d59073e725fea1e04d76f15c90c9640c12d11f3a6200e286a5e72db35ad0383c",
+      "objects": 2,
+      "triangles": 2388,
+      "source": "bp3d-stomach",
+      "bounds": [
+        [
+          -0.028951600193977356,
+          1.0398800373077393,
+          0.06638730317354202
+        ],
+        [
+          0.10552400350570679,
+          1.3903900384902954,
+          0.19437000155448914
+        ]
+      ]
+    }
+  ],
+  "inputs": [
+    {
+      "file": "FJ2564.obj",
+      "sha256": "b11689fa42e28706ddeecb6ccbf1e70769d8b91ad4158e51d77613870c049f6d",
+      "bytes": 106974,
+      "concept": "FMA7148",
+      "archiveMember": "FJ2564.obj"
+    },
+    {
+      "file": "FJ2563.obj",
+      "sha256": "d81ae7fe6b1dbf7bccbbb7cb1fa37e1681c05d2475a49e137f9d72b5297f6858",
+      "bytes": 35886,
+      "concept": "FMA7131",
+      "archiveMember": "FJ2563.obj"
+    }
+  ],
+  "archive": {
+    "file": "isa_BP3D_4.0_obj_99.zip",
+    "sha256": "40665852c49f218326590e204db91064a1ecfc3c6f8cbd7bbbcaac62c7cd409e",
+    "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_BP3D_4.0_obj_99.zip"
+  },
+  "metadata": {
+    "file": "isa_element_parts.txt",
+    "sha256": "ff0df5b446ab3cf5e6f7edeff2ee6ec181bee18ec6e71c0e964c7d72681e8761",
+    "runtimeFile": "sources/bp3d-detail/isa_element_parts.txt",
+    "archiveFile": "docs/source-archive/runtime-retention-v0.40/dist/sources/bp3d-stomach/isa_element_parts.txt",
+    "retentionRecord": "data/runtime-retention.json",
+    "fileMeaning": "Original source filename; runtimeFile gives its shared deployed location."
+  },
+  "preservation": {
+    "baseline": "data/esophagus-baseline-0.40-assets.json",
+    "sha256": "9dfec360f8f2ba04441da382f8f6f8689ad56972a2fa4d002aada9df46d1c86c",
+    "priorAssets": 51
+  },
+  "transformations": [
+    "Exact OBJ vertex and source-normal order retained. Positions: (x,z,-y)/1000 from source millimetres to metres, then Float32. Normals: (nx,nz,-ny), then Float32; no recomputation. Every ordered triangle index retained as UInt32.",
+    "No smoothing, decimation, repair, welding, mirroring, organ clipping, registration or invented gastric subregions. Teaching material replaces source material; display root recentering does not change stored coordinates."
+  ],
+  "limitations": [
+    "Existing BodyParts3D 4.0 constructed adult male esophagus FJ2563/FMA7131 and stomach FJ2564/FMA7148 are reused byte-identically. Female geometry is unavailable; no source sex comparison is supplied.",
+    "FJ2563 retains323 positions/normals and578 ordered triangles, including72 source-index boundary edges. Complete supplied payload is not evidence of a complete closed anatomical organ. Source surfaces establish no lumen, wall thickness, sphincter, gland, cell, patent junction or motility.",
+    "Two original, unscaled teaching diagrams show selected wall and epithelial relationships. They are not source histology, a measured cross-section or registered microscopic geometry. Layer thickness, cell counts and proportions are illustrative.",
+    "Muscularis externa composition varies along the esophagus; the regional summary is qualitative, without measured thirds, segment boundaries or a contraction/transport model. Adventitia predominates; a short abdominal portion has serosal covering. No uniform wall plan along the entire organ is claimed.",
+    "The esophagogastric epithelial transition is a separate teaching comparison, not a mapped line on these source surfaces. No clinical or pathological inference is supplied.",
+    "Current publisher licence is CC BY4.0; original OBJ headers retain historical CC BY-SA2.1 Japan wording. Both remain visible. Independent scientific, illustration, actual WebGL/device, accessibility and learner acceptance stay open."
+  ],
+  "browserInspectionRecord": "data/esophagus-browser-check.json",
+  "sharedAssetFrom": "data/stomach-evidence.json",
+  "sourceAudit": "data/esophagus-source-check.json",
+  "sourceTopologyNote": "FJ2563 has4source-index components and72boundary edges; exact original-coordinate equivalence analysis yields291unique positions,1component,0boundary edges,Euler2. FJ2564 has914indexed vertices and22boundary edges; exact-coordinate analysis yields907unique positions,1component,0boundary edges,Euler2. This analysis does not weld or repair runtime geometry and does not identify a lumen or establish anatomical completeness.",
+  "projections": "data/esophagus-projections.json",
+  "referencesArchive": "docs/source-archive/esophagus-references"
+}

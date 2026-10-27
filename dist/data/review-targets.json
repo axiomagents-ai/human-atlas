@@ -1,5 +1,5 @@
 {
-  "version": "0.39.0",
+  "version": "0.41.0",
   "modules": [
     {
       "id": "body",
@@ -9842,6 +9842,90 @@
           "name": "Source-labelled manubrium · identifier conflict",
           "href": "sternum.html#reference=female&structure=fs-female-1005",
           "reference": "female"
+        }
+      ]
+    },
+    {
+      "id": "esophagus",
+      "title": "Esophagus source, wall & epithelial study",
+      "href": "esophagus.html",
+      "targets": [
+        {
+          "id": "st-male-fj2563",
+          "name": "Esophagus",
+          "href": "esophagus.html#structure=st-male-fj2563",
+          "reference": "male"
+        },
+        {
+          "id": "st-male-fj2564",
+          "name": "Stomach",
+          "href": "esophagus.html#structure=st-male-fj2564",
+          "reference": "male"
+        },
+        {
+          "id": "es-s-lumen",
+          "name": "Luminal space",
+          "href": "esophagus.html#stage=wall&part=es-s-lumen"
+        },
+        {
+          "id": "es-s-lining",
+          "name": "Stratified squamous lining",
+          "href": "esophagus.html#stage=wall&part=es-s-lining"
+        },
+        {
+          "id": "es-s-lamina",
+          "name": "Lamina propria",
+          "href": "esophagus.html#stage=wall&part=es-s-lamina"
+        },
+        {
+          "id": "es-s-mucosa-muscle",
+          "name": "Muscularis mucosae",
+          "href": "esophagus.html#stage=wall&part=es-s-mucosa-muscle"
+        },
+        {
+          "id": "es-s-submucosa",
+          "name": "Submucosa",
+          "href": "esophagus.html#stage=wall&part=es-s-submucosa"
+        },
+        {
+          "id": "es-s-glands",
+          "name": "Submucosal gland & duct",
+          "href": "esophagus.html#stage=wall&part=es-s-glands"
+        },
+        {
+          "id": "es-s-externa",
+          "name": "Muscularis externa",
+          "href": "esophagus.html#stage=wall&part=es-s-externa"
+        },
+        {
+          "id": "es-s-outer",
+          "name": "Adventitial covering",
+          "href": "esophagus.html#stage=wall&part=es-s-outer"
+        },
+        {
+          "id": "es-s-sheet",
+          "name": "One stratified epithelial sheet",
+          "href": "esophagus.html#stage=epithelium&part=es-s-sheet"
+        },
+        {
+          "id": "es-s-basal",
+          "name": "Basal epithelial cells",
+          "href": "esophagus.html#stage=epithelium&part=es-s-basal"
+        },
+        {
+          "id": "es-s-suprabasal",
+          "name": "Suprabasal cell examples",
+          "href": "esophagus.html#stage=epithelium&part=es-s-suprabasal"
+        },
+        {
+          "id": "es-s-surface",
+          "name": "Flattened superficial cells",
+          "href": "esophagus.html#stage=epithelium&part=es-s-surface"
+        },
+        {
+          "id": "es-s-basement",
+          "name": "Basement membrane",
+          "href": "esophagus.html#stage=epithelium&part=es-s-basement"
         }
       ]
     }

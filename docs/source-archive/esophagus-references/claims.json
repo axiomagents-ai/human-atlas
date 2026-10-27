@@ -1,0 +1,130 @@
+{
+  "module": "esophagus",
+  "version": "0.41.0",
+  "accessedOn": "2026-10-26",
+  "status": "draft",
+  "expertReviewer": null,
+  "expertReviewDate": null,
+  "claims": [
+    {
+      "id": "wall",
+      "claim": "The wall is organized as mucosa, submucosa, muscularis externa and an outer connective covering; mucosa contains epithelium, lamina propria and muscularis mucosae.",
+      "references": [
+        "es-leeds",
+        "es-minnesota"
+      ],
+      "limits": "Unscaled relational schematic; no fixed thickness, number of folds, source-mesh registration or histological measurement."
+    },
+    {
+      "id": "lining",
+      "claim": "The usual human esophageal luminal lining is stratified squamous nonkeratinized epithelium.",
+      "references": [
+        "es-columbia",
+        "es-minnesota"
+      ],
+      "limits": "Do not use rodent keratinized esophagus or represent a keratin coat as normal human lining. No pathological interpretation."
+    },
+    {
+      "id": "renewal",
+      "claim": "Basal epithelial proliferation contributes to renewal, with differentiating cells moving toward the surface.",
+      "references": [
+        "es-leeds"
+      ],
+      "limits": "No uniquely identified stem-cell lineage, fixed division fraction, cell count or turnover time."
+    },
+    {
+      "id": "glands",
+      "claim": "Esophageal glands in submucosa send ducts toward the mucosal surface and contribute mucus for lubrication.",
+      "references": [
+        "es-leeds",
+        "es-minnesota",
+        "es-duke-2015"
+      ],
+      "limits": "Not every histological section contains glands; no uniform arrangement or duct epithelium. Distinguish optional cardiac-type glands in lamina propria; a submucosal gland symbol is not a universal gland at each point."
+    },
+    {
+      "id": "muscle-distinction",
+      "claim": "Muscularis mucosae is smooth muscle associated with mucosa; muscularis externa is a separate larger muscle system outside submucosa.",
+      "references": [
+        "es-columbia",
+        "es-minnesota"
+      ],
+      "limits": "Do not imply that proximal muscularis mucosae becomes skeletal when the externa is skeletal. Sources differ on detailed mucosae layering/orientation: omit a fixed double-layer claim."
+    },
+    {
+      "id": "muscle-region",
+      "claim": "The common teaching pattern for muscularis externa is mostly skeletal muscle proximally, mixed in a middle region and smooth muscle distally.",
+      "references": [
+        "es-columbia",
+        "es-leeds"
+      ],
+      "limits": "Qualitative regions rather than exactly equal measured thirds or abrupt boundaries; no source labels, motion, peristaltic velocity or sphincter reconstruction."
+    },
+    {
+      "id": "externa-orientation",
+      "claim": "Muscularis externa has an inner circular and outer longitudinal arrangement, with myenteric plexus between.",
+      "references": [
+        "es-minnesota",
+        "es-unam"
+      ],
+      "limits": "Concept symbols, not traced individual nerve fibres or modelled contractions."
+    },
+    {
+      "id": "outer-covering",
+      "claim": "Adventitia is the principal outer connective tissue covering; the short abdominal portion has a serosal qualification.",
+      "references": [
+        "es-leeds",
+        "es-unam",
+        "es-duke-2015"
+      ],
+      "limits": "Avoid saying the entire lower third is serosa. The referenced UNAM section does not state species/donor; no source-mesh exterior transition assigned. No complete circumferential coverage claim."
+    },
+    {
+      "id": "epithelial-transition",
+      "claim": "At the human esophagus–stomach junction, squamous esophageal epithelium transitions to simple columnar gastric epithelium.",
+      "references": [
+        "es-columbia"
+      ],
+      "limits": "Separate comparison only; no geometric registration, exact Z-line, patent join, functional sphincter, metaplasia or diagnostic inference."
+    },
+    {
+      "id": "papillae",
+      "claim": "Connective papillae can indent the basal epithelial boundary.",
+      "references": [
+        "es-siu"
+      ],
+      "limits": "Schematic outline only; no fixed spacing. Oblique sections can create apparent connective islands; do not label these glands."
+    },
+    {
+      "id": "superficial-nuclei",
+      "claim": "Typical nonkeratinized human esophageal epithelium has flattened superficial cells that retain nuclei.",
+      "references": [
+        "es-columbia",
+        "es-duke-2015"
+      ],
+      "limits": "No keratin coat drawn as usual human anatomy; no precise cell shape/number/thickness. Basal and suprabasal are positional concepts, not uniquely measured lineages."
+    },
+    {
+      "id": "basal-support",
+      "claim": "Extracellular basal support beneath the epithelial sheet is distinct from the basal epithelial cells themselves.",
+      "references": [
+        "es-leeds-basal"
+      ],
+      "limits": "General epithelial relationship. No exact esophageal basement-membrane thickness, composition model, compulsory visible sublayers or molecular permeability adopted."
+    }
+  ],
+  "exclusions": [
+    {
+      "url": "https://histologyguide.com/slideview/MH-111a-cardioesophageal-junction/14-slide-1.html",
+      "reason": "MH111a is labelled MONKEY; not used as human junction evidence."
+    },
+    {
+      "url": "https://ntp.niehs.nih.gov/atlas/us/alimentary-system/esophagus",
+      "reason": "Rodent atlas has keratinized lining and different muscle distribution; not human evidence."
+    },
+    {
+      "url": "https://histology.oit.duke.edu/MBS/SysSci/SS-GItract/SS-GItract.html",
+      "reason": "Useful human junction references, but broad retroperitoneal wording not adopted; Columbia provides a cleaner human transition source."
+    }
+  ]
+}

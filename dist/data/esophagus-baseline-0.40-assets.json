@@ -1,0 +1,209 @@
+{
+  "release": "0.40.0",
+  "assets": [
+    {
+      "file": "assets/male-skin.glb",
+      "sha256": "1387df893d1128da07387ab0a2efc20a64ce02353660bb6c314524f8c52a5731"
+    },
+    {
+      "file": "assets/male-skeleton.glb",
+      "sha256": "37fa959df66af8b00d3184c61f7ce8e74ac7fe78309da099bca5e501447a8f04"
+    },
+    {
+      "file": "assets/female-skin.glb",
+      "sha256": "03197d0f8366da9a24164d8c1476da8eadea9eaa2bba39cf1e0200712188cf6b"
+    },
+    {
+      "file": "assets/female-skeleton.glb",
+      "sha256": "e3fbf536b3869ec464b4a8f47c839b2c62b109ea3149779d8629e46ebfabcd9a"
+    },
+    {
+      "file": "assets/eye-sample.glb",
+      "sha256": "3c90c4e057586dbf6244af17d639d5b2b9bf0c6bae2294ab2770b8b874a818e0"
+    },
+    {
+      "file": "assets/female-lower-body.glb",
+      "sha256": "9b75a20b4f71edb32ba06d69312f96b86b9f82bec92c0ddf7ed332092dc041a2"
+    },
+    {
+      "file": "assets/male-bones.glb",
+      "sha256": "78e386fed232234dcc9c07e71768fd9a450df11d0cfde8d05f960b062ca03e3f"
+    },
+    {
+      "file": "assets/female-knee.glb",
+      "sha256": "c67fd3a5dccf328a3c75989898372c72ebcd909b5321bee44d64dfe20fe025c0"
+    },
+    {
+      "file": "assets/male-thigh.glb",
+      "sha256": "60ff39049cc01db6e75cd347570b4298f424e8ab5739c3b40b3affd1ec345773"
+    },
+    {
+      "file": "assets/open3d-limb.glb",
+      "sha256": "32d1e5a0314a30f9a2eda73d8b750f50c000b026595403b6c31d96edfe2ace4e"
+    },
+    {
+      "file": "assets/male-shoulder.glb",
+      "sha256": "79e8b0e014183156ce5b32e38cfb3f0bdda5cbd67464d10d3863a56771af8f80"
+    },
+    {
+      "file": "assets/open3d-upper.glb",
+      "sha256": "316cc8ce9d0ebd8c29994432a5b3d28cfb9b0836ec7f2f224e098b0e9f617982"
+    },
+    {
+      "file": "assets/open3d-joints.glb",
+      "sha256": "778e2cf8e72cd7161bfbcf5f4733de46dcebaa34a500c2fbdcf6176475a03bd2"
+    },
+    {
+      "file": "assets/female-urinary.glb",
+      "sha256": "d39e30995d5914effcafc3abfab3051518a49434c9b4f1213907b1dc59a9c694"
+    },
+    {
+      "file": "assets/male-urinary.glb",
+      "sha256": "0a506d87127665bf06fe5229fa68424f91beaade4bb16acdbe9f7ef002832bf8"
+    },
+    {
+      "file": "assets/female-heart.glb",
+      "sha256": "ddd668085759645fc4484a87529d9b34a91f7621520a71f7eacf82483388b392"
+    },
+    {
+      "file": "assets/male-heart.glb",
+      "sha256": "7ec4e6d59dd87eb59033429b502cac2c593cc6cb1d100b9f04ea57f935b1a290"
+    },
+    {
+      "file": "assets/female-lungs.glb",
+      "sha256": "b291f039540b44625e110d2352980c3cf2c5f5c460f79b8691c0f36e31577567"
+    },
+    {
+      "file": "assets/male-lungs.glb",
+      "sha256": "efd3d823ad3689fcff9380e81e4e8dd6df44a2d81cc05878a6a5fec95ba11761"
+    },
+    {
+      "file": "assets/female-liver.glb",
+      "sha256": "63336c70dbb0198c376069314b41fd68e488d4892c92e59b4cf70f61b1ba3be7"
+    },
+    {
+      "file": "assets/male-liver.glb",
+      "sha256": "893a527096ccb07a5ea63921dc6093d5e61da54ca2889f999750dcd88efcd99b"
+    },
+    {
+      "file": "assets/female-pancreas.glb",
+      "sha256": "d373f792f17a997ad7c60bcb85cfe785a42efc6aee3b75cf7f900bbaf79880f5"
+    },
+    {
+      "file": "assets/male-pancreas.glb",
+      "sha256": "a58cc20f203e07dd707743b1f35738dddd9b3bfe09ca89ff94e23765b4011cdb"
+    },
+    {
+      "file": "assets/female-intestine.glb",
+      "sha256": "0daee2748044eb36839ae5012163cb098fffde0ff1f683c84e6a80d9b8ec0f4c"
+    },
+    {
+      "file": "assets/male-intestine.glb",
+      "sha256": "cb72e30b332bfeec7f5fe827334de888eb98b4ed4b0005532e83d6dbea5fdffa"
+    },
+    {
+      "file": "assets/female-colon.glb",
+      "sha256": "bbbfb3bd28d7eb436955f8f06a649cba2f410cc08a051eefe360ac91d398a3fa"
+    },
+    {
+      "file": "assets/male-colon.glb",
+      "sha256": "5598e81f1179b73a41a8ecd4fd516685ac1d95c28622ddceca203a14b10a2b39"
+    },
+    {
+      "file": "assets/male-stomach.glb",
+      "sha256": "d59073e725fea1e04d76f15c90c9640c12d11f3a6200e286a5e72db35ad0383c"
+    },
+    {
+      "file": "assets/male-biliary.glb",
+      "sha256": "f2cb34c851bd217e5e50c693d57774b9ab065144e69926ef2877afec464504c5"
+    },
+    {
+      "file": "assets/female-spleen.glb",
+      "sha256": "754e31d30ef2b4769531fb3daf9ebe1a12eae547687101e0b6fe4f2b4c9f1712"
+    },
+    {
+      "file": "assets/male-spleen.glb",
+      "sha256": "65172292f262e68db90922e992897829ea6b05a42592bd331cbf080288f0ee2c"
+    },
+    {
+      "file": "assets/female-lymph.glb",
+      "sha256": "1b84c9bc5a11e46bc2d57a3e4de9565dceba24a1306ac44f392c0d3835703f3b"
+    },
+    {
+      "file": "assets/male-lymph.glb",
+      "sha256": "c910789f0aa6ed74d7c474cbdf87efbbf391a505f38ca073423efa37e40b3f55"
+    },
+    {
+      "file": "assets/female-thymus.glb",
+      "sha256": "2be55855a99e21a97fef5a246acee8e587dea971613eab199e00ef46a0db19af"
+    },
+    {
+      "file": "assets/male-thymus.glb",
+      "sha256": "6255ad437336e577f9a7f54d14134870c6ef38355d9b69a593aa47306dce8db9"
+    },
+    {
+      "file": "assets/male-adrenal.glb",
+      "sha256": "ced781ea1f6f619f58c2f11abd4ac6a35caf67b37ac2b71e87b93e48bdb8e628"
+    },
+    {
+      "file": "assets/male-pituitary.glb",
+      "sha256": "f3014b01f21e9f6c88ebd3adc05cb44aeea33358d72e1be89aeb6ad6fe1875f1"
+    },
+    {
+      "file": "assets/female-brain.glb",
+      "sha256": "32479b068c037c830b10f748646a146523e781f153914412d514c6b91a62fe7d"
+    },
+    {
+      "file": "assets/male-brain.glb",
+      "sha256": "43e8c5f7d8940d4aac2b49f944be1b27ef4399247c6fbc085555dc51f63b048b"
+    },
+    {
+      "file": "assets/female-spinal.glb",
+      "sha256": "7a7a4bc5f3bc242435f9b3b49010ba6883d502554c679caf2dc5cf8d0d1eda84"
+    },
+    {
+      "file": "assets/male-spinal.glb",
+      "sha256": "325e43cce2e99401f2dac44c13d93a892376c59d61aae6996b18d43f218f3617"
+    },
+    {
+      "file": "assets/female-uterus.glb",
+      "sha256": "a9fe5b4e796f6f5462a3156ddf54525c525797ea57e8a23a989d435895d5b549"
+    },
+    {
+      "file": "assets/female-ovary.glb",
+      "sha256": "5dbfa4174df8fac13a33f9381538a41655f8e1561830ac5dd32865da605b2908"
+    },
+    {
+      "file": "assets/male-testis.glb",
+      "sha256": "2b5895bb713167e3150d53e14af4f11f0e1bdf4db594811c36fe777f0f078f6e"
+    },
+    {
+      "file": "assets/male-epididymis.glb",
+      "sha256": "e58b9f2ff5e3bd999070392f28e049abbf7238c91c244dc96ff4f8f134d144e8"
+    },
+    {
+      "file": "assets/male-deferens.glb",
+      "sha256": "e94098feab4f3e2c37e8f7647633730d0bdb0a8ab28fb5cace2e33c4d6eb1158"
+    },
+    {
+      "file": "assets/male-seminal.glb",
+      "sha256": "b42015ce27f724f7222d20c36acc22ab6b43db4759dad6d9d72afb8ae005fbdd"
+    },
+    {
+      "file": "assets/male-prostate.glb",
+      "sha256": "7d338d5821277d9c020e23717822916424156911c9b08333e20e69a1fdafd831"
+    },
+    {
+      "file": "assets/male-urethra.glb",
+      "sha256": "3a6a0d9b6a13338142ad18fd7f136d6bffb0018c55cf07f674f5b4e3bfd78021"
+    },
+    {
+      "file": "assets/female-vagina.glb",
+      "sha256": "728f59e24d793cbb31c74966965d25eb2485c76bda449439c3927708b8919d92"
+    },
+    {
+      "file": "assets/female-sternum.glb",
+      "sha256": "7425872c458b33ef5b52a5c9bcfb4026ed8caaa878a25aa38db798d74e47bad1"
+    }
+  ]
+}

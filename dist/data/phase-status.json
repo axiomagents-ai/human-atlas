@@ -1,6 +1,6 @@
 {
-  "release": "0.40.0",
-  "asOf": "2026-10-26",
+  "release": "0.41.0",
+  "asOf": "2026-10-27",
   "acceptedPhases": [],
   "medicalApproval": false,
   "policy": "A prototype is not an accepted phase. Work in phase order on runnable tasks; record external blockers instead of inventing sign-off. Later draft engineering can proceed after documenting an earlier external blocker, but cannot imply that earlier phase is complete.",
@@ -158,7 +158,8 @@
         "Bounded male BodyParts3D Seminal vesicle study: two side-specific source surfaces retain479 source positions/normals and730 ordered triangles through documented axis/unit conversion. Original indexed normal seams are retained. Exact-coordinate analysis is computational only; no runtime welding. Closed coordinate-analysis surfaces do not establish internal folds, glandular spaces, patency or function. Twelve separate original concepts distinguish complex mucosal folds and apparent profiles, columnar secretory lining and selected basal cells, polarity, basal lamina, lamina propria, muscle, adventitia, lumen and qualitative secretion. Simple or pseudostratified appearance varies; no fixed cell ratios. The gland contributes fluid to semen; it does not produce sperm or serve as a sperm-storage sac.",
         "Current HRA prostatev1.2 core14 surfaces retain70351 exact source positions/normals and140231 ordered triangles in original coordinates. One unidentified source object is excluded from default13-identified view; four neighboring source objects are audited and withheld. Current metadata corrections, historical array equality, 423 open boundaries and disconnected duct topology remain explicit. Twelve separate glandular/epithelial/stromal concepts supply no microscopic zone registration or function.",
         "Historical HRA standalone urethra release-v1.2: two source objects retain3609 original Float32 positions/normals and4964 ordered triangles. Identified prostatic surface defaultvisible; source-name-only object explicitly unidentified and separately inspectable. Library-level licence/citation, missing dedicated metadata and2384 open boundary edges remain qualified. Twelve separate route/epithelial-variation/supporting-tissue concepts are not a source-registered regional map.",
-        "One identified vaginal source surface selected from current HRA united-femalev1.10 retains4461 exact positions/normals and8780 ordered triangles. Its138 open boundaries/two components and excluded unidentified child with coincident boundaries stay explicit. Twelve separate folded-mucosa, epithelial and supporting-wall concepts supply no registered microscopy or function."
+        "One identified vaginal source surface selected from current HRA united-femalev1.10 retains4461 exact positions/normals and8780 ordered triangles. Its138 open boundaries/two components and excluded unidentified child with coincident boundaries stay explicit. Twelve separate folded-mucosa, epithelial and supporting-wall concepts supply no registered microscopy or function.",
+        "Dedicated esophagus study reuses the exact existing BodyParts3D FJ2563/FMA7131 and stomach context without new geometry. Independent full-array and source-index/exact-coordinate topology audits,3visibility-matched source projections and13separate original wall/epithelial targets; no source microscopy, patent lumen or functional model."
       ]
     },
     {
@@ -200,7 +201,7 @@
       ],
       "acceptance": "Progressive lessons and meaningful assessments; optional tutor only with approved retrieval/citations and an authorized service.",
       "implemented": [
-        "Twenty-nine guided study routes with144 explicit steps, valid source-specific study links and browser-local marks.",
+        "Thirty guided study routes with150 explicit steps, valid source-specific study links and browser-local marks.",
         "One hundred twelve source-linked draft self-check questions with deterministic answer evaluation, explanations, related-study links and content-version progress handling. Core learning uses no AI backend."
       ]
     },
@@ -215,7 +216,7 @@
       ],
       "acceptance": "All relevant review gates pass with evidence, accessibility/performance acceptance, corrections process and verified rollback.",
       "implemented": [
-        "Review/remaining-work page and local correction form with1597 whitelisted contexts across42 modules. Download/copy exports are explicitly not submitted or assigned.",
+        "Review/remaining-work page and local correction form with1612 whitelisted contexts across43 modules. Download/copy exports are explicitly not submitted or assigned.",
         "Dated release file inventory and local byte-integrity/per-object-size checks. Supported-helper package bytes and extraction are verified before native deployment preserving current audience."
       ]
     },
@@ -233,26 +234,25 @@
     }
   ],
   "lastImplementationMilestone": {
-    "phase": 0,
-    "title": "Exact duplicate source retention and shared metadata access",
-    "status": "exact_duplicate_retention_implemented_integrity_checked",
-    "release": "0.40.0",
-    "evidence": "data/runtime-retention.json",
+    "phase": 5,
+    "title": "Esophagus source, wall and epithelial study",
+    "status": "partial_implementation_integrity_checked",
+    "release": "0.41.0",
+    "evidence": "data/esophagus-evidence.json",
     "additionalEvidence": [
-      "data/runtime-retention-check.json",
-      "data/runtime-retention-browser-check.json"
+      "data/esophagus-source-check.json",
+      "data/esophagus-check.json",
+      "data/esophagus-browser-check.json"
     ],
-    "sourceFilesArchived": 3,
-    "grossDuplicateBytesRemoved": 2757403,
     "sourceGeometryImported": 0,
+    "prior3DAssetsPreserved": 51,
+    "schematicTargets": 13,
     "browserTested": false,
-    "browserDownloadSmokeTested": false,
-    "expertApproved": false,
-    "browserSourceLinkSmokeTested": true
+    "expertApproved": false
   },
   "nextRunnable": {
     "phase": 5,
-    "requirement": "Resume anatomy and learning expansion with a bounded esophagus study, starting from the already retained BodyParts3D FJ2563/FMA7131 original in the stomach packet. Audit its source identity/frame/extent and academic human wall/epithelial references before separate original tissue/cell concepts and learning tasks. Preserve source geometry, source qualifications and independent review gates; no clinical inference or fabricated microscopic registration. Follow the user-confirmed future downloadable/offline direction: prioritize completeness and quality over package size, retain full source assets, and treat the current web host cap only as a preview-delivery constraint. No further storage-only milestone is planned now.",
+    "requirement": "Begin a bounded oral cavity and tongue study using retained source catalogues and primary academic human tissue references first. Audit actual source availability, identities, frame, extent, laterality and topology before separate epithelial/papillary or muscle concepts. Do not fabricate taste-bud geometry, functional innervation, registered cells or swallowing/clinical models. Retain full source assets for future offline delivery and preserve all existing studies and independent acceptance gates.",
     "earlierOpenGates": [
       "Complete female whole-body coverage and lumbar numbering",
       "Complete bone/joint inventory, source-role interpretation and regional acceptance",

@@ -1,0 +1,130 @@
+[
+  {
+    "id": "st-male-fj2563",
+    "name": "Esophagus",
+    "reference": "male",
+    "group": "region",
+    "role": "FMA7131",
+    "sourceName": "Esophagus",
+    "sourceLabel": "Esophagus",
+    "sourceConcept": "FMA7131",
+    "sourceFile": "FJ2563.obj",
+    "sourceMesh": "FJ2563",
+    "sourceNode": null,
+    "sourceParent": null,
+    "sourceExtras": {
+      "Compatibility version": "4.0",
+      "File ID": "FJ2563",
+      "Representation ID": "BP9222",
+      "Build-up logic": "FMA 3.0 is_a",
+      "Concept ID": "FMA7131",
+      "English name": "Esophagus"
+    },
+    "sourceAttributes": {
+      "positions": "v",
+      "normals": "vn",
+      "faces": "f"
+    },
+    "sourceSHA256": "d81ae7fe6b1dbf7bccbbb7cb1fa37e1681c05d2475a49e137f9d72b5297f6858",
+    "identityUncertain": false,
+    "summary": "All supplied reduced source geometry is retained. This gross surface does not segment wall layers, an internal lumen, sphincters or microscopic cells.",
+    "labelNote": "Male source only; no female counterpart is supplied here. Original surface and source normals are retained with the documented millimetre-to-metre axis conversion. Surface proximity is not a reconstructed functional junction.",
+    "synonyms": [
+      "esophagus",
+      "oesophagus"
+    ],
+    "sources": [
+      "bp3d-stomach",
+      "bp3d-construction"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.41.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 323,
+    "triangles": 578,
+    "sourcePositionFloat64SHA256": "45777568d79d65283ae252fa09654f00d7482f21ec2daf10d8ac3dbbf4b74063",
+    "sourceNormalFloat64SHA256": "91f617cfcc655786008eddb20a30fd8f9604df1614897eb1500e3cd066f09b12",
+    "positionSHA256": "70f6bad2de96922885b8f57205b137e35d2b7c70c86207c306d1e8d2f01c3d1c",
+    "normalSHA256": "85f91f3871ce224895b4829f01ae62e14caf9590fdbfa13ac774ff13fb09fb4c",
+    "indexSHA256": "e2112a72f77e53ed1fff27b0cc6286f5da16c61e520a377ad520e424096b563f",
+    "bounds": [
+      [
+        -0.008810630068182945,
+        1.1159900426864624,
+        0.06638730317354202
+      ],
+      [
+        0.023603200912475586,
+        1.3903900384902954,
+        0.12426400184631348
+      ]
+    ]
+  },
+  {
+    "id": "st-male-fj2564",
+    "name": "Stomach",
+    "reference": "male",
+    "group": "region",
+    "role": "FMA7148",
+    "sourceName": "Stomach",
+    "sourceLabel": "Stomach",
+    "sourceConcept": "FMA7148",
+    "sourceFile": "FJ2564.obj",
+    "sourceMesh": "FJ2564",
+    "sourceNode": null,
+    "sourceParent": null,
+    "sourceExtras": {
+      "Compatibility version": "4.0",
+      "File ID": "FJ2564",
+      "Representation ID": "BP7926",
+      "Build-up logic": "FMA 3.0 is_a",
+      "Concept ID": "FMA7148",
+      "English name": "Stomach"
+    },
+    "sourceAttributes": {
+      "positions": "v",
+      "normals": "vn",
+      "faces": "f"
+    },
+    "sourceSHA256": "b11689fa42e28706ddeecb6ccbf1e70769d8b91ad4158e51d77613870c049f6d",
+    "identityUncertain": false,
+    "summary": "The unchanged stomach surface is available as same-source context. Proximity to the esophagus does not establish a patent junction or microscopic transition.",
+    "labelNote": "Male source only; no female counterpart is supplied here. Original surface and source normals are retained with the documented millimetre-to-metre axis conversion. Surface proximity is not a reconstructed functional junction.",
+    "synonyms": [
+      "stomach",
+      "gastric"
+    ],
+    "sources": [
+      "bp3d-stomach",
+      "bp3d-construction"
+    ],
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null,
+    "contentVersion": "0.41.0",
+    "license": "CC BY 4.0",
+    "representation": "source-derived anatomical reconstruction",
+    "vertices": 914,
+    "triangles": 1810,
+    "sourcePositionFloat64SHA256": "3ef7de00c034c6b654c8bcb843c701b512f7363489864af553491b60cdd3f7fb",
+    "sourceNormalFloat64SHA256": "28e89a46919766cfdd8f1e41f6cd09c64a92453b0d3aed039a2812da4fc5e1a9",
+    "positionSHA256": "586d692f90a4578ac6447aecf245ee175bec4464d50df8462780f51700d5a617",
+    "normalSHA256": "f5a749f0134317b098b821cb0d61ef1e9e63adb77e52c97609d7db84691c2fbd",
+    "indexSHA256": "9a3c0d06176eb224e224ef4c94c386a38e2d6018a2d76f90af581e088ac43fa8",
+    "bounds": [
+      [
+        -0.028951600193977356,
+        1.0398800373077393,
+        0.08147989958524704
+      ],
+      [
+        0.10552400350570679,
+        1.1568900346755981,
+        0.19437000155448914
+      ]
+    ]
+  }
+]

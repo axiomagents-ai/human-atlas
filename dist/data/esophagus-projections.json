@@ -1,0 +1,43 @@
+{
+  "release": "0.41.0",
+  "assetSHA256": "d59073e725fea1e04d76f15c90c9640c12d11f3a6200e286a5e72db35ad0383c",
+  "projections": [
+    {
+      "file": "assets/esophagus-source-esophagus.png",
+      "bytes": 20213,
+      "sha256": "21fda9b46aa597eca8a910b20bfa640ecb799c23c156f5e1c8f4216a387b1f42",
+      "sourceIds": [
+        "st-male-fj2563"
+      ],
+      "view": "+Z orthographic",
+      "selectionHighlight": false,
+      "browserRendered": false
+    },
+    {
+      "file": "assets/esophagus-source-stomach.png",
+      "bytes": 92530,
+      "sha256": "6217555b2d1f7d5355a7012e1a77dde6a7bb316297996bf98f69b94e5944e9d3",
+      "sourceIds": [
+        "st-male-fj2564"
+      ],
+      "view": "+Z orthographic",
+      "selectionHighlight": false,
+      "browserRendered": false
+    },
+    {
+      "file": "assets/esophagus-source-both.png",
+      "bytes": 41171,
+      "sha256": "a157d91fe5e02d62eca0db610cdf2fb97dc96df963083049420171c5bc3ffa2c",
+      "sourceIds": [
+        "st-male-fj2563",
+        "st-male-fj2564"
+      ],
+      "view": "+Z orthographic",
+      "selectionHighlight": false,
+      "browserRendered": false
+    }
+  ],
+  "limitations": [
+    "Offline source projections with teaching colours; no selection highlighting, calibrated dimensions or actual WebGL/device acceptance."
+  ]
+}

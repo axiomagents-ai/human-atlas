@@ -1,0 +1,83 @@
+{
+  "status": "passed",
+  "version": "0.41.0",
+  "entries": 2,
+  "originalFiles": 2,
+  "verticesCompared": 1237,
+  "normalsCompared": 1237,
+  "orderedTrianglesCompared": 2388,
+  "topology": {
+    "st-male-fj2563": {
+      "sourceIndexBoundaryEdges": 72,
+      "sourceIndexNonManifoldEdges": 0,
+      "sourceIndexComponents": 4,
+      "componentVertexCounts": [
+        311,
+        4,
+        4,
+        4
+      ],
+      "sourceIndexEuler": -2,
+      "bounds": [
+        -0.008810630068182945,
+        1.1159900426864624,
+        0.06638730317354202,
+        0.023603200912475586,
+        1.3903900384902954,
+        0.12426400184631348
+      ],
+      "extentMetres": [
+        0.03241383284330368,
+        0.274399995803833,
+        0.057876698672771454
+      ],
+      "exactSourceCoordinateAnalysis": {
+        "uniquePositions": 291,
+        "components": 1,
+        "euler": 2,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "runtimeWelded": false
+      }
+    },
+    "st-male-fj2564": {
+      "sourceIndexBoundaryEdges": 22,
+      "sourceIndexNonManifoldEdges": 0,
+      "sourceIndexComponents": 1,
+      "componentVertexCounts": [
+        914
+      ],
+      "sourceIndexEuler": -2,
+      "bounds": [
+        -0.028951600193977356,
+        1.0398800373077393,
+        0.08147989958524704,
+        0.10552400350570679,
+        1.1568900346755981,
+        0.19437000155448914
+      ],
+      "extentMetres": [
+        0.13447560369968414,
+        0.11700999736785889,
+        0.1128901019692421
+      ],
+      "exactSourceCoordinateAnalysis": {
+        "uniquePositions": 907,
+        "components": 1,
+        "euler": 2,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "runtimeWelded": false
+      }
+    }
+  },
+  "earlier3DAssetsPreserved": 51,
+  "assets": {
+    "assets/male-stomach.glb": "d59073e725fea1e04d76f15c90c9640c12d11f3a6200e286a5e72db35ad0383c"
+  },
+  "medicalApproval": false,
+  "browserTested": false,
+  "limitations": [
+    "Source-index topology and extent are computational properties, not anatomical completeness, organ length, closed lumen, tissue segmentation or patent junction. Original source normals and all ordered triangles retained. No runtime welding or geometry edits."
+  ]
+}

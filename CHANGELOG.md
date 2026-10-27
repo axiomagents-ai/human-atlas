@@ -1,5 +1,17 @@
 # Change log
 
+## Esophagus checkpoint · 0.41.0
+
+27 October 2026. The dedicated esophagus study reuses the exact existing BodyParts3D FJ2563/FMA7131 surface and unchanged same-source stomach context. Thirteen original, unscaled wall and epithelial concepts distinguish the mucosal components, submucosal glands/ducts, regional muscle composition, outer covering, stratified epithelial cells and extracellular basal support. No new3Dgeometry, source microscopy, lumen patency or clinical model. All51priorGLBs remain unchanged;3visibility-matched offline projections are separate fallback images.
+
+The independent source audit verifies all1237positions/normals and2388ordered triangles, original identity fields and exact-source-coordinate seam analysis without runtime welding. FJ2563 has4indexed components/72boundary edges; exact-coordinate analysis yields1component/0boundary edges/Euler2, not a reconstructed lumen or anatomical-completeness finding. Seven primary reference responses and11manifest members are retained and checked; no external art or passages copied. See docs/phase-5-esophagus.md.
+
+Six guided steps/four draft questions bring totals to30tours/150steps/116questions and1612correctioncontexts across43modules;39menuentries. Learning/review-target content now0.41.0; the existing policy clears older-version local learning marks/answers. G52 and all52gates remain open, reviewers null, acceptedPhases empty, medicalApproval false. Female overview stays11/50. Future downloadable/offline direction is preserved; completeness and visual quality remain primary. No desktop application has been implemented.
+
+Browser access was blocked by automatic approval review because of the usage limit. No browser workaround was attempted. Both originalSVGdiagrams and source projections passed local raster inspection; CPU source/route/visibility/picking checks do not establish browser, actual3D/device, accessibility, learner or scientific acceptance. The scoped blocked record is data/esophagus-browser-check.json. Public audience policyrevision4 is preserved.
+
+Next: bounded oral cavity and tongue source/reference audit, then only source-supported separate tissue learning concepts. Preserve earlier source qualifications, all full assets and independent review gates.
+
 ## Source retention checkpoint · 0.40.0
 
 26 October 2026. A bounded cleanup removes three unused deployment copies: stomach and biliary isa_element_parts.txt, and the thymus hra-tree.json. Their 2,757,403 gross bytes remain byte-identical in the existing shared runtime collection and in docs/source-archive/runtime-retention-v0.40 at their original relative paths. This is reversible source retention, without changing geometry, teaching media, molecular files, editable downloads or attribution. All 51 runtime GLBs remain byte-identical.

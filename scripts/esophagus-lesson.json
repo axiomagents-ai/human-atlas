@@ -1,0 +1,198 @@
+{
+  "tour": {
+    "id": "esophagus-depth",
+    "title": "Esophagus → wall layers → epithelial lining",
+    "intro": "Keep exact source surfaces separate from the original wall and epithelial concepts.",
+    "steps": [
+      {
+        "id": "source",
+        "title": "Inspect supplied source coverage",
+        "task": "Select FJ2563/FMA7131 and inspect its source identity. The unchanged stomach is same-source context, without a verified patent junction.",
+        "href": "esophagus.html#structure=st-male-fj2563",
+        "sources": [
+          "bp3d-stomach"
+        ]
+      },
+      {
+        "id": "mucosa",
+        "title": "Identify the three parts of mucosa",
+        "task": "Distinguish the epithelial lining, lamina propria and muscularis mucosae from the deeper submucosa.",
+        "href": "esophagus.html#stage=wall&part=es-s-mucosa-muscle",
+        "sources": [
+          "es-columbia",
+          "es-leeds"
+        ]
+      },
+      {
+        "id": "muscle",
+        "title": "Compare the two named muscle contexts",
+        "task": "Keep muscularis mucosae separate from muscularis externa, then inspect qualitative upper, middle and lower regional composition.",
+        "href": "esophagus.html#stage=wall&part=es-s-externa",
+        "sources": [
+          "es-columbia"
+        ]
+      },
+      {
+        "id": "glands",
+        "title": "Trace a selected gland-and-duct relationship",
+        "task": "Find a gland in the submucosal context and follow its schematic duct toward the luminal space. No patent duct is segmented in the source.",
+        "href": "esophagus.html#stage=wall&part=es-s-glands",
+        "sources": [
+          "es-duke-2015"
+        ]
+      },
+      {
+        "id": "cells",
+        "title": "Read the layered epithelial sheet",
+        "task": "Compare basal, suprabasal and flattened nucleated superficial examples. Cell counts and thickness are illustrative.",
+        "href": "esophagus.html#stage=epithelium&part=es-s-surface",
+        "sources": [
+          "es-columbia",
+          "es-duke-2015"
+        ]
+      },
+      {
+        "id": "boundary",
+        "title": "Separate basal cells from extracellular support",
+        "task": "Locate the basement membrane beneath the epithelial sheet. Compare the separate gastric lining study without mapping a transition line onto the organs.",
+        "href": "esophagus.html#stage=epithelium&part=es-s-basement",
+        "sources": [
+          "es-leeds-basal",
+          "es-columbia"
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "esophagus-mucosa",
+      "prompt": "Which three components form the esophageal mucosa in this selected wall plan?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Epithelium, lamina propria and muscularis mucosae"
+        },
+        {
+          "id": "1",
+          "text": "Lumen, submucosa and adventitia"
+        },
+        {
+          "id": "2",
+          "text": "Inner circular muscle, outer longitudinal muscle and serosa"
+        },
+        {
+          "id": "3",
+          "text": "Gland, duct and secretion"
+        }
+      ],
+      "answer": "0",
+      "explanation": "The mucosa comprises epithelial lining, lamina propria and muscularis mucosae. Muscularis externa lies deeper, beyond the submucosa.",
+      "href": "esophagus.html#stage=wall&part=es-s-mucosa-muscle",
+      "sources": [
+        "es-leeds",
+        "es-columbia"
+      ],
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.41.0"
+    },
+    {
+      "id": "esophagus-gland",
+      "prompt": "Where is the selected esophageal gland body shown?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Inside a basal epithelial cell"
+        },
+        {
+          "id": "1",
+          "text": "Within the luminal space"
+        },
+        {
+          "id": "2",
+          "text": "In the submucosal context, with a duct toward lumen"
+        },
+        {
+          "id": "3",
+          "text": "As the entire muscularis externa"
+        }
+      ],
+      "answer": "2",
+      "explanation": "The selected mucous gland lies in submucosal connective tissue. Its duct traverses the mucosa toward the lumen; the source organ surface does not segment this duct.",
+      "href": "esophagus.html#stage=wall&part=es-s-glands",
+      "sources": [
+        "es-duke-2015"
+      ],
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.41.0"
+    },
+    {
+      "id": "esophagus-surface",
+      "prompt": "Which surface-cell description fits the normal human esophageal lining?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Simple columnar cells covering every esophageal region"
+        },
+        {
+          "id": "1",
+          "text": "Flattened nucleated cells in a nonkeratinized stratified sheet"
+        },
+        {
+          "id": "2",
+          "text": "A thick keratin sheet with no cellular nuclei"
+        },
+        {
+          "id": "3",
+          "text": "A single basal cell that forms the entire lining"
+        }
+      ],
+      "answer": "1",
+      "explanation": "The normal human lining is nonkeratinized stratified squamous epithelium. Flattened superficial cells retain nuclei. The simple columnar gastric lining is a separate comparison.",
+      "href": "esophagus.html#stage=epithelium&part=es-s-surface",
+      "sources": [
+        "es-columbia",
+        "es-duke-2015"
+      ],
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.41.0"
+    },
+    {
+      "id": "esophagus-muscle",
+      "prompt": "Which statement fits the muscularis externa regional summary?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Its composition is uniform along the whole organ"
+        },
+        {
+          "id": "1",
+          "text": "It is the same layer as the muscularis mucosae"
+        },
+        {
+          "id": "2",
+          "text": "Its equal thirds are measured on this source mesh"
+        },
+        {
+          "id": "3",
+          "text": "It changes from mainly skeletal proximally through mixed muscle to mainly smooth distally"
+        }
+      ],
+      "answer": "3",
+      "explanation": "Muscularis externa composition varies regionally. The teaching summary is qualitative, with no exact thirds or regional boundaries measured on FJ2563. It is distinct from muscularis mucosae.",
+      "href": "esophagus.html#stage=wall&part=es-s-externa",
+      "sources": [
+        "es-columbia"
+      ],
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.41.0"
+    }
+  ]
+}
