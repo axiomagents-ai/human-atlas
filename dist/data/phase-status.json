@@ -1,5 +1,5 @@
 {
-  "release": "0.42.0",
+  "release": "0.43.0",
   "asOf": "2026-10-27",
   "acceptedPhases": [],
   "medicalApproval": false,
@@ -212,6 +212,7 @@
       "title": "Independent review and production release",
       "status": "blocked",
       "remaining": [
+        "Portable offline prototype needs actualMac/Windows/browser/GPU, accessibility, learner, update/backup and distribution/signing acceptance. CoreHTTP/source tests do not prove complete browser traffic/rendering.",
         "No independent medical/illustration/domain approval or learner beta.",
         "No supported browser, accessibility, actual Mac/iPad acceptance or hosted rollback/backup-restore rehearsal.",
         "Local correction packets do not create a staffed service, ticket backend, assigned reviewer or monitoring system."
@@ -219,7 +220,8 @@
       "acceptance": "All relevant review gates pass with evidence, accessibility/performance acceptance, corrections process and verified rollback.",
       "implemented": [
         "Review/remaining-work page and local correction form with1630 whitelisted contexts across44 modules. Download/copy exports are explicitly not submitted or assigned.",
-        "Dated release file inventory and local byte-integrity/per-object-size checks. Supported-helper package bytes and extraction are verified before native deployment preserving current audience."
+        "Dated release file inventory and local byte-integrity/per-object-size checks. Supported-helper package bytes and extraction are verified before native deployment preserving current audience.",
+        "Portable offline prototype builder, Python3.10+ read-only loopback launcher, local-only app connection policy, complete runtime/attribution bundle and exact full-quality tongue local3Dview. No native/signedapp or actualtargetdevice acceptance."
       ]
     },
     {
@@ -236,28 +238,24 @@
     }
   ],
   "lastImplementationMilestone": {
-    "phase": 5,
-    "title": "Tongue source retention, projections and tissue concepts",
-    "status": "partial_implementation_integrity_checked",
-    "release": "0.42.0",
-    "evidence": "data/oral-evidence.json",
+    "phase": 9,
+    "title": "Portable offline atlas foundation and full-quality local tongue",
+    "status": "partial_engineering_prototype",
+    "release": "0.43.0",
+    "evidence": "data/offline-foundation.json",
     "additionalEvidence": [
-      "data/oral-source-check.json",
-      "data/oral-check.json",
-      "data/oral-browser-check.json"
+      "data/offline-server-check.json",
+      "data/offline-viewer-check.json"
     ],
-    "sourceObjectsRetained": 5,
-    "positionsRetained": 555960,
-    "trianglesRetained": 276246,
-    "hostedRuntime3DImported": false,
-    "priorRuntimeGLBsPreserved": 51,
-    "schematicTargets": 13,
+    "baseRuntimeGLBsPreserved": 51,
+    "offlineRuntimeGLBs": 52,
+    "medicalApproval": false,
     "browserTested": false,
-    "expertApproved": false
+    "deviceTested": false
   },
   "nextRunnable": {
     "phase": 9,
-    "requirement": "Prepare the first bounded downloadable/offline atlas foundation: audit local asset/dependency/licence requirements, choose and implement a portable local launcher/package proof that can retain full-quality source geometry including the exact tongue selection, and verify operation without external network requests after installation. Preserve the hosted preview and existing features; do not claim native Mac/iPad, signing/notarization, device or scientific acceptance without actual tests. Salivary-gland source/reference audit remains the next anatomy expansion after this delivery foundation. Do not simplify geometry or repeat storage-only milestones to fit the current host.",
+    "requirement": "Add bounded offline progress/saved-view export and restore with version/source guards and a portable update policy before larger offline anatomy expansion. ActualMac/Windows/browser/GPU and scientific acceptance require real target tests and remain open. Salivary glands remain the next anatomy study; retain full-quality local assets and do not simplify for the hosted cap.",
     "earlierOpenGates": [
       "Complete female whole-body coverage and lumbar numbering",
       "Complete bone/joint inventory, source-role interpretation and regional acceptance",
@@ -275,9 +273,11 @@
   "productDirection": {
     "confirmedByUserOn": "2026-10-26",
     "longTermDelivery": "Downloadable application with local assets and offline use",
-    "currentDelivery": "Hosted research preview",
+    "currentDelivery": "Hosted research preview and portable offline engineering prototype",
     "priority": "Anatomical completeness, visual quality, provenance and learning depth. Download size is not a primary product constraint.",
     "sourceRetention": "Keep exact originals and reusable study assets available for a future offline package. Do not simplify geometry or reduce media quality merely to fit the hosted preview.",
-    "downloadableAppBuilt": false
+    "downloadableAppBuilt": true,
+    "downloadableAppStatus": "portable_prototype_requires_python_and_browser",
+    "nativeDesktopAppBuilt": false
   }
 }

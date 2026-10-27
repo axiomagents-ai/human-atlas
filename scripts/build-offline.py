@@ -1,0 +1,33 @@
+"""Assemble a distributable runtime, not a source repository or hosted deployment archive."""
+from pathlib import Path
+import argparse,json,hashlib,shutil,stat,subprocess,zipfile
+R=Path(__file__).resolve().parents[1];D=R/'dist';H=lambda b:hashlib.sha256(b).hexdigest();J=lambda p:json.loads(p.read_text());ap=argparse.ArgumentParser();ap.add_argument('--out',type=Path,required=True);args=ap.parse_args();out=args.out.resolve();out.mkdir(parents=True,exist_ok=True);version=J(R/'package.json')['version'];name='HumanAtlas-Offline-'+version;root=out/name
+if root.exists():raise SystemExit('Output folder already exists. Use a new output directory.')
+root.mkdir();atlas=root/'atlas';atlas.mkdir()
+for p in sorted(D.rglob('*')):
+ rel=p.relative_to(D)
+ if '.openai' in rel.parts:continue
+ if p.is_symlink():raise ValueError('Source symlink is not allowed: '+str(p))
+ if p.is_file():q=atlas/rel;q.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(p,q)
+for p in sorted((R/'offline').glob('*')):
+ if p.is_file():shutil.copy2(p,root/p.name)
+for p in sorted((R/'offline/app').glob('*')):
+ if p.is_file():shutil.copy2(p,atlas/p.name)
+source=R/'docs/source-archive/hra-oral/hra-tongue/selected-source.glb';raw=source.read_bytes();assert len(raw)==16646736 and H(raw)=='33d747da33bd2c647b268e554e4489b6cea20ae702a428488ecc766a7ff54de4';file=atlas/'assets/offline-tongue-source.glb';file.write_bytes(raw)
+asset={'file':'assets/offline-tongue-source.glb','bytes':len(raw),'sha256':H(raw),'objects':5,'positions':555960,'triangles':276246,'source':'hra-oral','changes':'No array/geometry/index/material-value changes in retained source GLB; local viewer uses teaching display materials.'}
+assets=J(atlas/'data/assets.json');assets.append(asset);(atlas/'data/assets.json').write_text(json.dumps(assets,indent=2)+'\n')
+local={'release':version,'edition':'portable-offline-prototype','nativeApplication':False,'requirements':['Python3.10+','Modern browser; WebGL2 for3D'],'coreAssetsLocal':True,'externalConnectionsPolicy':"connect-src 'self'",'citationsRequireInternet':True,'tongueAsset':asset,'browserTested':False,'deviceTested':False,'medicalApproval':False};(atlas/'data/offline-edition.json').write_text(json.dumps(local,indent=2)+'\n')
+# The downloaded runtime adds a local-only navigation link; the hosted page remains a projection study.
+p=atlas/'oral.html';s=p.read_text();s=s.replace('</footer>','<p><a href="offline-tongue.html">Open full-quality local3Dsource →</a></p></footer>');p.write_text(s)
+head=subprocess.check_output(['git','rev-parse','HEAD'],cwd=R,text=True).strip();dirty=bool(subprocess.check_output(['git','status','--porcelain'],cwd=R,text=True).strip());files=[]
+for p in sorted(root.rglob('*')):
+ if p.is_symlink():raise ValueError('No symlinks in output.')
+ if not p.is_file():continue
+ raw=p.read_bytes();files.append({'file':str(p.relative_to(root)),'bytes':len(raw),'sha256':H(raw)})
+manifest={'release':version,'sourceCommit':head,'sourceTreeDirtyAtBuild':dirty,'edition':'portable-offline-prototype','runtimeModelGLBs':52,'baseRuntimeModelGLBs':51,'additionalExactTongueGLB':asset,'files':files,'manifestSelfHashExcluded':True,'browserTested':False,'medicalApproval':False};(root/'package-manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
+archive=out/(name+'.zip')
+with zipfile.ZipFile(archive,'x',compression=zipfile.ZIP_DEFLATED,compresslevel=6) as z:
+ for p in sorted(root.rglob('*')):
+  if not p.is_file():continue
+  info=zipfile.ZipInfo(str(p.relative_to(out)),(2026,10,27,0,0,0));info.create_system=3;mode=0o755 if p.suffix in {'.py','.sh','.command'} else 0o644;info.external_attr=(stat.S_IFREG|mode)<<16;info.compress_type=zipfile.ZIP_DEFLATED;z.writestr(info,p.read_bytes())
+receipt={'release':version,'root':str(root),'archive':str(archive),'archiveBytes':archive.stat().st_size,'archiveSHA256':H(archive.read_bytes()),'files':len(files)+1,'payloadBytes':sum(x['bytes'] for x in files),'sourceCommit':head,'sourceTreeDirtyAtBuild':dirty,'browserTested':False,'deviceTested':False,'medicalApproval':False};(out/'offline-build.json').write_text(json.dumps(receipt,indent=2)+'\n');print(json.dumps(receipt))

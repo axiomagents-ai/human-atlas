@@ -1,0 +1,33 @@
+HUMAN ATLAS · PORTABLE RESEARCH PROTOTYPE
+
+The included source files and per-module credit/evidence records retain the original
+attribution, source versions, transformation notes and separate review qualifications.
+This inventory is not an expert/legal approval or a replacement for those exact terms.
+
+Three.js r180: MIT; atlas/vendor/LICENSE.
+Mol*5.7.0: MIT; atlas/vendor/molstar/LICENSE.
+BMFToolkit selected reference: zlib; atlas/sources/BMFToolkit-LICENSE.txt.
+HRA/HuBMAP reference models and full tongue source: CC BY4.0 in per-module credits.
+  Tongue: Browne, Kristen, and Heidi Schlehlein.2026.
+  3D Reference Organ Set for Female,v1.10. DOI10.48539/HBM637.DWBM.744.
+  Five exact source objects; original coordinates/normals/indices/material values retained.
+  Local 3D display uses teaching materials, not source-registered microscopic cells.
+BodyParts3D: current publisher CC BY4.0; original headers retain historical CC BY-SA2.1
+  Japan wording. Preserve both records and source qualifications.
+Open3DModel selected geometry and editable derivatives: CC BY-SA4.0;
+  atlas/sources/open3d-{limb,upper,joints}/CREDIT.md. Share-alike terms remain with derivatives.
+Bundled PDB coordinates6CMO,5LE5,3N0I: CC0 1.0, with research attribution and construct,
+  species and missing-coordinate limitations in the asset/evidence records.
+Selected research figures: individual source licences/attribution retained in their
+  original asset records. Human Atlas did not create those figures; tissue/sample/scale
+  qualifications remain visible. See atlas/data/pathway-assets.json and related records.
+Original Human Atlas teaching text/vector diagrams: CC BY4.0 as credited per module.
+Academic references are cited for facts; textbook diagrams/passages are not copied.
+
+41 existing runtime licence/credit records and all source/evidence manifests remain
+included unchanged. The machine-readable local package manifest covers every shipped
+file except itself. Upstream source review does not approve this app. All independent
+scientific, device, accessibility, learner, operational and release acceptance gates remain open.
+
+The launcher uses Python's standard library already installed by the user. Python and
+browser runtimes are not redistributed in this ZIP. There are no pip/npm dependencies.

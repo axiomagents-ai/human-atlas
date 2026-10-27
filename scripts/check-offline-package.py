@@ -1,0 +1,35 @@
+"""Independent ZIP extraction/hash + actual loopbackHTTP payload test. No browser execution."""
+from pathlib import Path,PurePosixPath
+import argparse,concurrent.futures,hashlib,http.client,importlib.util,json,os,stat,sys,tempfile,threading,urllib.parse,zipfile,subprocess
+sys.dont_write_bytecode=True
+R=Path(__file__).resolve().parents[1];D=R/'dist';H=lambda b:hashlib.sha256(b).hexdigest();ap=argparse.ArgumentParser();ap.add_argument('--zip',type=Path,required=True);ap.add_argument('--report',type=Path,required=True);ap.add_argument('--require-clean',action='store_true');args=ap.parse_args();seen=set()
+with tempfile.TemporaryDirectory(prefix='atlas-offline-verify-') as tmp:
+ temp=Path(tmp)
+ with zipfile.ZipFile(args.zip) as z:
+  assert z.testzip() is None
+  for i in z.infolist():
+   path=PurePosixPath(i.filename);assert not path.is_absolute() and '..' not in path.parts and i.filename not in seen;seen.add(i.filename);assert not stat.S_ISLNK(i.external_attr>>16);assert path.parts[0]=='HumanAtlas-Offline-0.43.0'
+   dest=temp/str(path);dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(z.read(i));dest.chmod((i.external_attr>>16)&0o777)
+ root=temp/'HumanAtlas-Offline-0.43.0';manifest=json.load(open(root/'package-manifest.json'));assert manifest['release']=='0.43.0'
+ if args.require_clean:
+  assert not manifest['sourceTreeDirtyAtBuild'];assert manifest['sourceCommit']==subprocess.check_output(['git','rev-parse','HEAD'],cwd=R,text=True).strip();assert not subprocess.check_output(['git','status','--porcelain'],cwd=R,text=True).strip()
+ expected={x['file'] for x in manifest['files']}|{'package-manifest.json'};assert expected=={str(p.relative_to(root)) for p in root.rglob('*') if p.is_file()}
+ for x in manifest['files']:
+  b=(root/x['file']).read_bytes();assert len(b)==x['bytes'] and H(b)==x['sha256']
+ base=json.load(open(D/'data/assets.json'));assert len(base)==51
+ for x in base:assert (root/'atlas'/x['file']).read_bytes()==(D/x['file']).read_bytes()
+ full=root/'atlas/assets/offline-tongue-source.glb';assert full.stat().st_size==16646736 and H(full.read_bytes())=='33d747da33bd2c647b268e554e4489b6cea20ae702a428488ecc766a7ff54de4';assert len(json.load(open(root/'atlas/data/assets.json')))==52
+ for p in ['Start-Mac.command','Start-Linux.sh','launch.py']:assert (root/p).stat().st_mode&stat.S_IXUSR
+ result=subprocess.run([sys.executable,str(root/'launch.py'),'--verify-only'],capture_output=True,text=True,timeout=30);assert result.returncode==0,result.stderr
+ spec=importlib.util.spec_from_file_location('package_launcher',root/'launch.py');m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m);server=m.AtlasServer(root/'atlas',0);thread=threading.Thread(target=server.serve_forever,daemon=True);thread.start();port=server.server_port
+ resources=[x for x in manifest['files'] if x['file'].startswith('atlas/')];totalHTTP=0
+ def get(x):
+  c=http.client.HTTPConnection('127.0.0.1',port,timeout=30);c.request('GET','/'+urllib.parse.quote(x['file'][6:]));r=c.getresponse();b=r.read();assert r.status==200,(x['file'],r.status);assert H(b)==x['sha256'];assert "connect-src 'self'" in r.getheader('Content-Security-Policy');c.close();return len(b)
+ try:
+  with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:totalHTTP=sum(pool.map(get,resources))
+ finally:server.shutdown();server.server_close();thread.join(timeout=5)
+ # Every model is a self-contained GLB, so active buffer/image resources need no CDN or decoder.
+ import struct
+ for p in (root/'atlas/assets').glob('*.glb'):
+  b=p.read_bytes();n=struct.unpack_from('<I',b,12)[0];d=json.loads(b[20:20+n]);assert all('uri' not in x for x in d.get('buffers',[]));assert all('uri' not in x for x in d.get('images',[]));assert not d.get('extensionsRequired')
+report={'release':'0.43.0','status':'passed','archive':str(args.zip),'archiveSHA256':H(args.zip.read_bytes()),'archiveBytes':args.zip.stat().st_size,'sourceCommit':manifest['sourceCommit'],'sourceTreeDirtyAtBuild':manifest['sourceTreeDirtyAtBuild'],'zipFilesVerified':len(seen),'httpFilesCompared':len(resources),'httpPayloadBytesCompared':totalHTTP,'baseRuntimeGLBsPreserved':51,'additionalExactTongueGLB':True,'localRuntimeGLBs':52,'launcherVerifyOnlyPassed':True,'loopbackHTTPAssetsPassed':True,'externalRequestsMadeByTest':0,'browserTested':False,'deviceTested':False,'medicalApproval':False,'limitations':['ZIP/file/launcher-checksum and actualPython loopbackHTTP payload tests, plus static model dependency inspection. No browser execution/traffic, WebGL/Mol*, Mac/Windows shell launch, accessibility or learner acceptance.']};args.report.parent.mkdir(parents=True,exist_ok=True);args.report.write_text(json.dumps(report,indent=2)+'\n');print(json.dumps(report))

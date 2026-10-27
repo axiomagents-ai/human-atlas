@@ -1,0 +1,22 @@
+{
+  "asOf": "2026-10-27",
+  "status": "static-audit-only",
+  "browserTested": false,
+  "files": [
+    {
+      "file": "REPORT.md",
+      "bytes": 6558,
+      "sha256": "42acd952c74aadb18b10c0f1e1ceab5f77b4c9fe747b94c62b6e7e5495afa133"
+    },
+    {
+      "file": "audit.py",
+      "bytes": 5557,
+      "sha256": "2a5cf210dce3f8b26caf8d281e0f85e2bf71bb2009c1d32057e73f31572ac6b0"
+    },
+    {
+      "file": "findings.json",
+      "bytes": 73070,
+      "sha256": "aebc455bcb07ecd0125141e7a8fa563a0ad5d763bd6c68294c9a2f590fa5c9fb"
+    }
+  ]
+}

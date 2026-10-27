@@ -1,0 +1,24 @@
+{
+  "release": "0.43.0",
+  "status": "passed",
+  "archive": "/workspace/scratch/419dff1d084a/offline-proof-0.43-b/HumanAtlas-Offline-0.43.0.zip",
+  "archiveSHA256": "8a4f699cec5f19e65b61136ccd37c51221a1844c85f83cfed39ccbeb5be46dc0",
+  "archiveBytes": 151048708,
+  "sourceCommit": "416226f1e0d55bd103ffd4285246bf32e653f2a4",
+  "sourceTreeDirtyAtBuild": true,
+  "zipFilesVerified": 1518,
+  "httpFilesCompared": 1511,
+  "httpPayloadBytesCompared": 283626490,
+  "baseRuntimeGLBsPreserved": 51,
+  "additionalExactTongueGLB": true,
+  "localRuntimeGLBs": 52,
+  "launcherVerifyOnlyPassed": true,
+  "loopbackHTTPAssetsPassed": true,
+  "externalRequestsMadeByTest": 0,
+  "browserTested": false,
+  "deviceTested": false,
+  "medicalApproval": false,
+  "limitations": [
+    "ZIP/file/launcher-checksum and actualPython loopbackHTTP payload tests, plus static model dependency inspection. No browser execution/traffic, WebGL/Mol*, Mac/Windows shell launch, accessibility or learner acceptance."
+  ]
+}

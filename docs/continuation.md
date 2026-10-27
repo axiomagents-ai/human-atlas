@@ -5,6 +5,18 @@ phase by phase while he rests. Continue concrete implementation and
 publication preserving the current audience. Do not spend money, engage reviewers, contact people, change the
 audience, or claim medical approval. Explain material choices and uncertainty.
 
+## Portable offline checkpoint · 0.43.0
+
+27 October2026. The first portable offline engineering prototype bundles the existing atlas, all51models and the exact full-quality tongue source as a52ndlocalGLB. A Python3.10+ read-only loopback launcher serves bundled assets with a local-only app connection policy. It requires an installed Python runtime and modern browser/WebGL2; it is not a signed/native app and has no actualMac/Windows/iPad acceptance. All source geometry and attribution remain unchanged. See docs/phase-9-offline-foundation.md.
+
+The new local tongue view maps5original source objects without geometry edits, with source visibility/orbit/zoom/framing and canonical local links. Independent checks pass52HTTPcontract cases,24routes/120actualThree.jsCPUvisibility cases/10picks/24frames, and ZIP/hash/launcher-verify-only proof. All1511atlasresources in the initial working-tree proof were served byte-identically over actualPythonloopbackHTTP; this is not browser traffic, GPU/Mol*, OSlaunch or scientific acceptance. Final delivery is rebuilt from the pushed clean source and reverified, preserving one owner-download identity.
+
+The offline package retains41licence/credit records and localCIFs/figures/diagrams/source records. Optional citations/full-original/validation links still need internet. Mol* contains remote defaults despite local-only wrappers, so the server enforcesconnect-srcself; no complete browser execution/traffic claim is made. Earlier browser approval-review usage-limit block remains unresolved and no alternate browser workaround is attempted.
+
+G54 and all54gates remain open; reviewers null, acceptedPhases empty, medicalApproval false. Female overview11/50,31tours/156steps/120questions and1630contexts/44modules stay unchanged;41menuentries. Learning/review-target content remains0.42.0 to preserve same-version local progress. Hosted-origin progress does not transfer to the local origin; no backup/account sync is implemented. Current public Site policyrevision4 is preserved; the downloadable prototype is an owner copy, with public app distribution and signing still open.
+
+Next: bounded offline progress/saved-view export and restore, with version/source and update guards. Actual target-device/browser tests remain human acceptance work; salivary glands remain the next anatomy study.
+
 ## Tongue checkpoint · 0.42.0
 
 27 October2026. The bounded tongue study adds five audited female HRA source objects and thirteen separate original mucosal/papillary/taste-bud concepts. All555960positions/normals and276246orderedtriangles are preserved in the full16646736-byte selectedsourceGLB, without simplification. Full geometry remains outside hosted runtime for the future offline edition. Ten source-axis projections provide the hosted anatomy view; no newinteractive3D, complete mouth or microscopic registration is claimed. All51previousruntimeGLBs remain unchanged.
@@ -32,7 +44,7 @@ Next: bounded oral cavity and tongue source/reference audit, then only source-su
 ## Resume from durable source
 
 This repository is the authoritative checkpoint. The Site is
-`appgprj_6ad6f22ed1848191a7fa4d669f5bd1d1`, currently at research edition 0.42.0.
+`appgprj_6ad6f22ed1848191a7fa4d669f5bd1d1`, currently at research edition 0.43.0.
 Use Sites `get_site` and a fresh write credential, then the supported Sites
 source helper before editing. Never rely on scratch paths from a prior run.
 Read README, CHANGELOG, the phase documents, `dist/data/phase-status.json` and

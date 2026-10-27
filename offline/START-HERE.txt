@@ -1,0 +1,37 @@
+HUMAN ATLAS · PORTABLE OFFLINE RESEARCH PROTOTYPE 0.43
+
+1. Extract the whole ZIP into a folder on your computer. Keep every file together.
+2. Install Python 3.10 or newer if it is not already available, and use a modern browser.
+   No pip/npm packages, accounts or paid services are required.
+3. Mac: open Start-Mac.command. Linux: run Start-Linux.sh. Windows: open Start-Windows.cmd.
+   If your system does not launch the script, open a terminal in this folder and run:
+   python3 launch.py
+   On Windows, use: py -3 launch.py
+4. The launcher checks the included files and opens http://127.0.0.1:8765/offline-home.html.
+   Keep its terminal window open. Press Control+C in that window to stop.
+
+Core study pages, models, diagrams, research images and molecular files are included.
+The full-resolution tongue source has a dedicated local 3D page. No geometry is reduced
+for this package. The browser must support WebGL2 for 3D; text and diagrams remain local.
+Source/reference links and the original full assembly download still require internet.
+They are optional outbound links, not automatically downloaded study dependencies.
+
+After Python/browser installation, core study uses local files. The launcher binds only
+127.0.0.1. It provides no remote access or upload API. This is an engineering prototype,
+not a signed native Mac/Windows application or a production medical product. Actual Mac,
+Windows, Safari/iPad, browser accessibility and independent scientific acceptance remain open.
+
+Browser bookmarks and study progress belong to this local browser origin; they are not
+copied from the hosted preview, stored in this ZIP, backed up or synced to an account.
+Keep port8765 for a stable local origin. A different port has separate browser storage.
+You can choose another port with: python3 launch.py --port 8766
+Check files without starting the server: python3 launch.py --verify-only
+Start without opening a browser: python3 launch.py --no-browser
+
+Attribution and existing licences remain inside atlas/sources and atlas/vendor.
+See THIRD-PARTY-NOTICES.txt for the redistribution inventory and qualifications.
+All lessons/content remain drafts; upstream source reviewers have not approved this app.
+
+Existing validation receipts describe the base hosted research build and their own scope.
+package-manifest.json covers this downloaded runtime and local-only additions; neither
+checksum records nor a successful local server check provide scientific/browser approval.

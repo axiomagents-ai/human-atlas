@@ -1,0 +1,17 @@
+{
+  "release": "0.43.0",
+  "status": "passed",
+  "httpContractCases": 52,
+  "bindAddress": "127.0.0.1",
+  "readOnlyMethods": true,
+  "pathAndHostGuards": true,
+  "rangeAndMIMETypes": true,
+  "localOnlyCSP": true,
+  "externalRequestsMadeByTest": 0,
+  "browserTested": false,
+  "deviceTested": false,
+  "medicalApproval": false,
+  "limitations": [
+    "Python loopbackHTTP fixture tests only. No browser/CSP execution, source-link browsing, GPU/Mol*, OS launcher, accessibility or learner acceptance."
+  ]
+}

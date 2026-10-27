@@ -1,0 +1,18 @@
+{
+  "release": "0.43.0",
+  "status": "passed",
+  "canonicalRoutes": 24,
+  "actualThreeCPUVisibilityCases": 120,
+  "actualTrianglePickingCases": 10,
+  "frameCases": 24,
+  "sourcePositions": 555960,
+  "sourceTriangles": 276246,
+  "fullSourceGLBUnchanged": true,
+  "sourceIndexTypesPreserved": true,
+  "browserTested": false,
+  "deviceTested": false,
+  "medicalApproval": false,
+  "limitations": [
+    "ActualThree.jsCPU arrays/visibility/picking/frame and route checks only. NoDOM/WebGL/browser, device, accessibility, learner or scientific acceptance."
+  ]
+}

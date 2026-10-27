@@ -1,0 +1,43 @@
+{
+  "release": "0.43.0",
+  "status": "portable_engineering_prototype",
+  "requirements": [
+    "Python3.10+",
+    "Modern browser; WebGL2 for3D"
+  ],
+  "nativeApplication": false,
+  "coreAssetsBundled": true,
+  "runtimeModelsPreserved": 51,
+  "additionalExactTongueSource": {
+    "bytes": 16646736,
+    "positions": 555960,
+    "triangles": 276246,
+    "sha256": "33d747da33bd2c647b268e554e4489b6cea20ae702a428488ecc766a7ff54de4"
+  },
+  "localBind": "127.0.0.1",
+  "defaultPort": 8765,
+  "readOnlyServer": true,
+  "appConnectPolicy": "connect-src 'self'",
+  "onlineExtras": "Publisher/source/validation links are optional and still require internet.",
+  "localProgress": "Browser-origin-specific; hosted progress is not migrated, synced or backed up.",
+  "browserTested": false,
+  "deviceTested": false,
+  "medicalApproval": false,
+  "limitations": [
+    "Portable prototype requires a preinstalled Python runtime and browser; no signed/native application, notarization, actualMac/Windows/iPad, browsertraffic/rendering, accessibility, learner or scientific acceptance.",
+    "Static dependency audit and enforced localHTTPpolicy do not prove that a vendored renderer never attempts an optional remote request; actual browser traffic remains unverified."
+  ],
+  "verification": {
+    "httpContractCases": 52,
+    "threeCPUVisibilityCases": 120,
+    "trianglePickingCases": 10,
+    "initialZIPFilesVerified": 1518,
+    "initialLoopbackHTTPFilesCompared": 1511,
+    "initialLoopbackHTTPPayloadBytesCompared": 283626490,
+    "initialProofSourceTreeDirty": true,
+    "finalCleanSourceRebuildRequired": true,
+    "browserExecutionTested": false
+  },
+  "ownerPrototypeDownload": "https://chatgpt.com/library?file_id=libfile_87f71ef826ec8191bbe251e783205dbb&account_id=personal",
+  "downloadFileName": "HumanAtlas-Offline-0.43.0.zip"
+}

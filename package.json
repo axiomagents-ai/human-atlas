@@ -1,6 +1,6 @@
 {
   "name": "human-atlas",
-  "version": "0.42.0",
+  "version": "0.43.0",
   "private": true,
   "type": "module",
   "description": "Source-linked anatomy research prototype",
@@ -42,6 +42,8 @@
     "check:urethra": "python scripts/check-urethra-source.py && node scripts/check-urethra.mjs",
     "check:vagina": "python scripts/check-vagina-source.py && node scripts/check-vagina.mjs",
     "check:esophagus": "python scripts/check-esophagus-source.py && node scripts/check-esophagus.mjs",
-    "check:oral": "python scripts/check-oral-source.py && node scripts/check-oral.mjs"
+    "check:oral": "python scripts/check-oral-source.py && node scripts/check-oral.mjs",
+    "offline:build": "python scripts/build-offline.py --out tmp/offline-build",
+    "check:offline": "python scripts/check-offline-server.py && node scripts/check-offline-viewer.mjs"
   }
 }

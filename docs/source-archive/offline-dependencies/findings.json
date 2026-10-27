@@ -1,0 +1,3341 @@
+{
+  "auditedAt": "2026-10-27",
+  "scope": "Static audit of retained Human Atlas runtime; no browser or external network execution",
+  "root": "/workspace/sites/human-atlas",
+  "appOwnedHTMLCount": 42,
+  "appOwnedJSCount": 178,
+  "automaticLiteralHTMLResources": [
+    {
+      "file": "adrenal.html",
+      "tag": "link",
+      "url": "icon.svg"
+    },
+    {
+      "file": "adrenal.html",
+      "tag": "link",
+      "url": "styles.css"
+    },
+    {
+      "file": "adrenal.html",
+      "tag": "link",
+      "url": "adrenal.css"
+    },
+    {
+      "file": "adrenal.html",
+      "tag": "img",
+      "url": "icon.svg"
+    },
+    {
+      "file": "adrenal.html",
+      "tag": "script",
+      "url": "adrenal.js"
+    },
+    {
+      "file": "biliary.html",
+      "tag": "link",
+      "url": "icon.svg"
+    },
+    {
+      "file": "biliary.html",
+      "tag": "link",
+      "url": "styles.css"
+    },
+    {
+      "file": "biliary.html",
+      "tag": "link",
+      "url": "biliary.css"
+    },
+    {
+      "file": "biliary.html",
+      "tag": "img",
+      "url": "icon.svg"
+    },
+    {
+      "file": "biliary.html",
+      "tag": "script",
+      "url": "biliary.js"
+    },
+    {
+      "file": "bone.html",
+      "tag": "link",
+      "url": "icon.svg"
+    },
+    {
+      "file": "bone.html",
+      "tag": "link",
+      "url": "styles.css"
+    },
+    {
+      "file": "bone.html",
+      "tag": "link",
+      "url": "bone-tissue.css"
+    },
+    {
+      "file": "bone.html",
+      "tag": "img",
+      "url": "icon.svg"
+    },
+    {
+      "file": "bone.html",
+      "tag": "script",
+      "url": "bone-tissue.js"
+    },
+    {
+      "file": "brain.html",
+      "tag": "link",
+      "url": "icon.svg"
+    },
+    {
+      "file": "brain.html",
+      "tag": "link",
+      "url": "styles.css"
+    },
+    {
+      "file": "brain.html",
+      "tag": "link",
+      "url": "brain.css"
+    },
+    {
+      "file": "brain.html",
+      "tag": "img",
+      "url": "icon.svg"
+    },
+    {
+      "file": "brain.html",
+      "tag": "script",
+      "url": "brain.js"
+    },
+    {
+      "file": "colon.html",
+      "tag": "link",
+      "url": "icon.svg"
+    },
+    {
+      "file": "colon.html",
+      "tag": "link",
+      "url": "styles.css"
+    },
+    {
+      "file": "colon.html",
+      "tag": "link",
+      "url": "colon.css"
+    },
+    {
+      "file": "colon.html",
+      "tag": "img",
+      "url": "icon.svg"
+    },
+    {
+      "file": "colon.html",
+      "tag": "script",
+      "url": "colon.js"
+    },
+    {
+      "file": "deferens.html",
+      "tag": "link",
+      "url": "icon.svg"
+    },
+    {
+      "file": "deferens.html",
+      "tag": "link",
+      "url": "styles.css"
+    },
+    {
+      "file": "deferens.html",
+      "tag": "link",
+      "url": "deferens.css"
+    },
+    {
+      "file": "deferens.html",
+      "tag": "img",
+      "url": "icon.svg"
+    },
+    {
+      "file": "deferens.html",
+      "tag": "script",
+      "url": "deferens.js"
+    },
+    {
+      "file": "epididymis.html",
+      "tag": "link",
+      "url": "icon.svg"
+    },
+    {
+      "file": "epididymis.html",
+      "tag": "link",
+      "url": "styles.css"
+    },
+    {
+      "file": "epididymis.html",
+      "tag": "link",
+      "url": "epididymis.css"
+    },
+    {
+      "file": "epididymis.html",
+      "tag": "img",
+      "url": "icon.svg"
+    },
+    {
+      "file": "epididymis.html",
+      "tag": "script",
+      "url": "epididymis.js"
+    },
+    {
+      "file": "esophagus.html",
+      "tag": "link",
+      "url": "icon.svg"
+    },
+    {
+      "file": "esophagus.html",
+      "tag": "link",
+      "url": "styles.css"
+    },
+    {
+      "file": "esophagus.html",
+      "tag": "link",
+      "url": "esophagus.css"
+    },
+    {
+      "file": "esophagus.html",
+      "tag": "img",
+      "url": "icon.svg"
+    },
+    {
+      "file": "esophagus.html",
+      "tag": "script",
+      "url": "esophagus.js"
+    },
+    {
+      "file": "female-coverage.html",
+      "tag": "link",
+      "url": "icon.svg"
+    },
+    {
+      "file": "female-coverage.html",
+      "tag": "link",
+      "url": "styles.css"
+    },
+    {
+      "file": "female-coverage.html",
+      "tag": "link",
+      "url": "female-coverage.css"
+    },
+    {
+      "file": "female-coverage.html",
+      "tag": "img",
+      "url": "icon.svg"
+    },
+    {
+      "file": "female-coverage.html",
+      "tag": "script",
+      "url": "female-coverage.js"
+    },
+    {
+      "file": "heart.html",
+      "tag": "link",
+      "url": "icon.svg"
+    },
+    {
+      "file": "heart.html",
+      "tag": "link",
+      "url": "styles.css"
+    },
+    {
+      "file": "heart.html",
+      "tag": "link",
+      "url": "heart.css"
+    },
+    {
+      "file": "heart.html",
+      "tag": "img",
+      "url": "icon.svg"
+    },
+    {
+      "file": "heart.html",
+      "tag": "script",
+      "url": "heart.js"
+    },
+    {
+      "file": "index.html",
+      "tag": "link",
+      "url": "icon.svg"
+    },
+    {
+      "file": "index.html",
+      "tag": "link",
+      "url": "styles.css"
+    },
+    {
+      "file": "index.html",
+      "tag": "link",
+      "url": "pathway.css"
+    },
+    {
+      "file": "index.html",
+      "tag": "link",
+      "url": "male-bones.css"
+    },
+    {
+      "file": "index.html",
+      "tag": "link",
+      "url": "knee.css"
+    },
+    {
+      "file": "index.html",
+      "tag": "img",
+      "url": "icon.svg"
+    },
+    {
+      "file": "index.html",
+      "tag": "script",
+      "url": "app.js"
+    },
+    {
+      "file": "intestine.html",
+      "tag": "link",
+      "url": "icon.svg"
+    },
+    {
+      "file": "intestine.html",
+      "tag": "link",
+      "url": "styles.css"
+    },
+    {
+      "file": "intestine.html",
+      "tag": "link",
+      "url": "intestine.css"
+    },
+    {
+      "file": "intestine.html",
+      "tag": "img",
+      "url": "icon.svg"
+    },
+    {
+      "file": "intestine.html",
+      "tag": "script",
+      "url": "intestine.js"
+    },
+    {
+      "file": "joints.html",
+      "tag": "link",
+      "url": "icon.svg"
+    },
+    {
+      "file": "joints.html",
+      "tag": "link",
+      "url": "styles.css"
+    },
+    {
+      "file": "joints.html",
+      "tag": "link",
+      "url": "thigh.css"
+    },
+    {
+      "file": "joints.html",
+      "tag": "link",
+      "url": "joints.css"
+    },
+    {
+      "file": "joints.html",
+      "tag": "img",
+      "url": "icon.svg"
+    },
+    {
+      "file": "joints.html",
+      "tag": "script",
+      "url": "joints.js"
+    },
+    {
+      "file": "learn.html",
+      "tag": "link",
+      "url": "icon.svg"
+    },
+    {
+      "file": "learn.html",
+      "tag": "link",
+      "url": "styles.css"
+    },
+    {
+      "file": "learn.html",
+      "tag": "link",
+      "url": "learning.css"
+    },
+    {
+      "file": "learn.html",
+      "tag": "img",
+      "url": "icon.svg"
+    },
+    {
+      "file": "learn.html",
+      "tag": "script",
+      "url": "learning.js"
+    },
+    {
+      "file": "limb.html",
+      "tag": "link",
+      "url": "icon.svg"
+    },
+    {
+      "file": "limb.html",
+      "tag": "link",
+      "url": "styles.css"
+    },
+    {
+      "file": "limb.html",
+      "tag": "link",
+      "url": "thigh.css"
+    },
+    {
+      "file": "limb.html",
+      "tag": "img",
+      "url": "icon.svg"
+    },
+    {
+      "file": "limb.html",
+      "tag": "script",
+      "url": "limb.js"
+    },
+    {
+      "file": "liver.html",
+      "tag": "link",
+      "url": "icon.svg"
+    },
+    {
+      "file": "liver.html",
+      "tag": "link",
+      "url": "styles.css"
+    },
+    {
+      "file": "liver.html",
+      "tag": "link",
+      "url": "liver.css"
+    },
+    {
+      "file": "liver.html",
+      "tag": "img",
+      "url": "icon.svg"
+    },
+    {
+      "file": "liver.html",
+      "tag": "script",
+      "url": "liver.js"
+    },
+    {
+      "file": "lungs.html",
+      "tag": "link",
+      "url": "icon.svg"
+    },
+    {
+      "file": "lungs.html",
+      "tag": "link",
+      "url": "styles.css"
+    },
+    {
+      "file": "lungs.html",
+      "tag": "link",
+      "url": "lungs.css"
+    },
+    {
+      "file": "lungs.html",
+      "tag": "img",
+      "url": "icon.svg"
+    },
+    {
+      "file": "lungs.html",
+      "tag": "script",
+      "url": "lungs.js"
+    },
+    {
+      "file": "lymph.html",
+      "tag": "link",
+      "url": "icon.svg"
+    },
+    {
+      "file": "lymph.html",
+      "tag": "link",
+      "url": "styles.css"
+    },
+    {
+      "file": "lymph.html",
+      "tag": "link",
+      "url": "lymph.css"
+    },
+    {
+      "file": "lymph.html",
+      "tag": "img",
+      "url": "icon.svg"
+    },
+    {
+      "file": "lymph.html",
+      "tag": "script",
+      "url": "lymph.js"
+    },
+    {
+      "file": "molecular.html",
+      "tag": "link",
+      "url": "icon.svg"
+    },
+    {
+      "file": "molecular.html",
+      "tag": "link",
+      "url": "styles.css"
+    },
+    {
+      "file": "molecular.html",
+      "tag": "link",
+      "url": "molecular.css"
+    },
+    {
+      "file": "molecular.html",
+      "tag": "img",
+      "url": "icon.svg"
+    },
+    {
+      "file": "molecular.html",
+      "tag": "script",
+      "url": "molecular.js"
+    },
+    {
+      "file": "molecule.html",
+      "tag": "link",
+      "url": "vendor/molstar/molstar.css"
+    },
+    {
+      "file": "molecule.html",
+      "tag": "link",
+      "url": "molecule.css"
+    },
+    {
+      "file": "molecule.html",
+      "tag": "script",
+      "url": "vendor/molstar/molstar.js"
+    },
+    {
+      "file": "molecule.html",
+      "tag": "script",
+      "url": "molecule.js"
+    },
+    {
+      "file": "oral.html",
+      "tag": "link",
+      "url": "icon.svg"
+    },
+    {
+      "file": "oral.html",
+      "tag": "link",
+      "url": "styles.css"
+    },
+    {
+      "file": "oral.html",
+      "tag": "link",
+      "url": "oral.css"
+    },
+    {
+      "file": "oral.html",
+      "tag": "img",
+      "url": "icon.svg"
+    },
+    {
+      "file": "oral.html",
+      "tag": "script",
+      "url": "oral.js"
+    },
+    {
+      "file": "ovary.html",
+      "tag": "link",
+      "url": "icon.svg"
+    },
+    {
+      "file": "ovary.html",
+      "tag": "link",
+      "url": "styles.css"
+    },
+    {
+      "file": "ovary.html",
+      "tag": "link",
+      "url": "ovary.css"
+    },
+    {
+      "file": "ovary.html",
+      "tag": "img",
+      "url": "icon.svg"
+    },
+    {
+      "file": "ovary.html",
+      "tag": "script",
+      "url": "ovary.js"
+    },
+    {
+      "file": "pancreas.html",
+      "tag": "link",
+      "url": "icon.svg"
+    },
+    {
+      "file": "pancreas.html",
+      "tag": "link",
+      "url": "styles.css"
+    },
+    {
+      "file": "pancreas.html",
+      "tag": "link",
+      "url": "pancreas.css"
+    },
+    {
+      "file": "pancreas.html",
+      "tag": "img",
+      "url": "icon.svg"
+    },
+    {
+      "file": "pancreas.html",
+      "tag": "script",
+      "url": "pancreas.js"
+    },
+    {
+      "file": "pituitary.html",
+      "tag": "link",
+      "url": "icon.svg"
+    },
+    {
+      "file": "pituitary.html",
+      "tag": "link",
+      "url": "styles.css"
+    },
+    {
+      "file": "pituitary.html",
+      "tag": "link",
+      "url": "pituitary.css"
+    },
+    {
+      "file": "pituitary.html",
+      "tag": "img",
+      "url": "icon.svg"
+    },
+    {
+      "file": "pituitary.html",
+      "tag": "script",
+      "url": "pituitary.js"
+    },
+    {
+      "file": "prostate.html",
+      "tag": "link",
+      "url": "icon.svg"
+    },
+    {
+      "file": "prostate.html",
+      "tag": "link",
+      "url": "styles.css"
+    },
+    {
+      "file": "prostate.html",
+      "tag": "link",
+      "url": "prostate.css"
+    },
+    {
+      "file": "prostate.html",
+      "tag": "img",
+      "url": "icon.svg"
+    },
+    {
+      "file": "prostate.html",
+      "tag": "script",
+      "url": "prostate.js"
+    },
+    {
+      "file": "research-molecule.html",
+      "tag": "link",
+      "url": "vendor/molstar/molstar.css"
+    },
+    {
+      "file": "research-molecule.html",
+      "tag": "link",
+      "url": "molecule.css"
+    },
+    {
+      "file": "research-molecule.html",
+      "tag": "script",
+      "url": "vendor/molstar/molstar.js"
+    },
+    {
+      "file": "research-molecule.html",
+      "tag": "script",
+      "url": "research-molecule.js"
+    },
+    {
+      "file": "review.html",
+      "tag": "link",
+      "url": "icon.svg"
+    },
+    {
+      "file": "review.html",
+      "tag": "link",
+      "url": "styles.css"
+    },
+    {
+      "file": "review.html",
+      "tag": "link",
+      "url": "review.css"
+    },
+    {
+      "file": "review.html",
+      "tag": "img",
+      "url": "icon.svg"
+    },
+    {
+      "file": "review.html",
+      "tag": "script",
+      "url": "review.js"
+    },
+    {
+      "file": "seminal.html",
+      "tag": "link",
+      "url": "icon.svg"
+    },
+    {
+      "file": "seminal.html",
+      "tag": "link",
+      "url": "styles.css"
+    },
+    {
+      "file": "seminal.html",
+      "tag": "link",
+      "url": "seminal.css"
+    },
+    {
+      "file": "seminal.html",
+      "tag": "img",
+      "url": "icon.svg"
+    },
+    {
+      "file": "seminal.html",
+      "tag": "script",
+      "url": "seminal.js"
+    },
+    {
+      "file": "shoulder.html",
+      "tag": "link",
+      "url": "icon.svg"
+    },
+    {
+      "file": "shoulder.html",
+      "tag": "link",
+      "url": "styles.css"
+    },
+    {
+      "file": "shoulder.html",
+      "tag": "link",
+      "url": "thigh.css"
+    },
+    {
+      "file": "shoulder.html",
+      "tag": "link",
+      "url": "shoulder.css"
+    },
+    {
+      "file": "shoulder.html",
+      "tag": "img",
+      "url": "icon.svg"
+    },
+    {
+      "file": "shoulder.html",
+      "tag": "script",
+      "url": "shoulder.js"
+    },
+    {
+      "file": "spinal.html",
+      "tag": "link",
+      "url": "icon.svg"
+    },
+    {
+      "file": "spinal.html",
+      "tag": "link",
+      "url": "styles.css"
+    },
+    {
+      "file": "spinal.html",
+      "tag": "link",
+      "url": "spinal.css"
+    },
+    {
+      "file": "spinal.html",
+      "tag": "img",
+      "url": "icon.svg"
+    },
+    {
+      "file": "spinal.html",
+      "tag": "script",
+      "url": "spinal.js"
+    },
+    {
+      "file": "spleen.html",
+      "tag": "link",
+      "url": "icon.svg"
+    },
+    {
+      "file": "spleen.html",
+      "tag": "link",
+      "url": "styles.css"
+    },
+    {
+      "file": "spleen.html",
+      "tag": "link",
+      "url": "spleen.css"
+    },
+    {
+      "file": "spleen.html",
+      "tag": "img",
+      "url": "icon.svg"
+    },
+    {
+      "file": "spleen.html",
+      "tag": "script",
+      "url": "spleen.js"
+    },
+    {
+      "file": "sternum.html",
+      "tag": "link",
+      "url": "icon.svg"
+    },
+    {
+      "file": "sternum.html",
+      "tag": "link",
+      "url": "styles.css"
+    },
+    {
+      "file": "sternum.html",
+      "tag": "link",
+      "url": "sternum.css"
+    },
+    {
+      "file": "sternum.html",
+      "tag": "img",
+      "url": "icon.svg"
+    },
+    {
+      "file": "sternum.html",
+      "tag": "script",
+      "url": "sternum.js"
+    },
+    {
+      "file": "stomach.html",
+      "tag": "link",
+      "url": "icon.svg"
+    },
+    {
+      "file": "stomach.html",
+      "tag": "link",
+      "url": "styles.css"
+    },
+    {
+      "file": "stomach.html",
+      "tag": "link",
+      "url": "stomach.css"
+    },
+    {
+      "file": "stomach.html",
+      "tag": "img",
+      "url": "icon.svg"
+    },
+    {
+      "file": "stomach.html",
+      "tag": "script",
+      "url": "stomach.js"
+    },
+    {
+      "file": "testis.html",
+      "tag": "link",
+      "url": "icon.svg"
+    },
+    {
+      "file": "testis.html",
+      "tag": "link",
+      "url": "styles.css"
+    },
+    {
+      "file": "testis.html",
+      "tag": "link",
+      "url": "testis.css"
+    },
+    {
+      "file": "testis.html",
+      "tag": "img",
+      "url": "icon.svg"
+    },
+    {
+      "file": "testis.html",
+      "tag": "script",
+      "url": "testis.js"
+    },
+    {
+      "file": "thigh.html",
+      "tag": "link",
+      "url": "icon.svg"
+    },
+    {
+      "file": "thigh.html",
+      "tag": "link",
+      "url": "styles.css"
+    },
+    {
+      "file": "thigh.html",
+      "tag": "link",
+      "url": "thigh.css"
+    },
+    {
+      "file": "thigh.html",
+      "tag": "img",
+      "url": "icon.svg"
+    },
+    {
+      "file": "thigh.html",
+      "tag": "script",
+      "url": "thigh.js"
+    },
+    {
+      "file": "thymus.html",
+      "tag": "link",
+      "url": "icon.svg"
+    },
+    {
+      "file": "thymus.html",
+      "tag": "link",
+      "url": "styles.css"
+    },
+    {
+      "file": "thymus.html",
+      "tag": "link",
+      "url": "thymus.css"
+    },
+    {
+      "file": "thymus.html",
+      "tag": "img",
+      "url": "icon.svg"
+    },
+    {
+      "file": "thymus.html",
+      "tag": "script",
+      "url": "thymus.js"
+    },
+    {
+      "file": "thyroid.html",
+      "tag": "link",
+      "url": "icon.svg"
+    },
+    {
+      "file": "thyroid.html",
+      "tag": "link",
+      "url": "styles.css"
+    },
+    {
+      "file": "thyroid.html",
+      "tag": "link",
+      "url": "thyroid.css"
+    },
+    {
+      "file": "thyroid.html",
+      "tag": "img",
+      "url": "icon.svg"
+    },
+    {
+      "file": "thyroid.html",
+      "tag": "script",
+      "url": "thyroid.js"
+    },
+    {
+      "file": "upper.html",
+      "tag": "link",
+      "url": "icon.svg"
+    },
+    {
+      "file": "upper.html",
+      "tag": "link",
+      "url": "styles.css"
+    },
+    {
+      "file": "upper.html",
+      "tag": "link",
+      "url": "thigh.css"
+    },
+    {
+      "file": "upper.html",
+      "tag": "link",
+      "url": "upper.css"
+    },
+    {
+      "file": "upper.html",
+      "tag": "img",
+      "url": "icon.svg"
+    },
+    {
+      "file": "upper.html",
+      "tag": "script",
+      "url": "upper.js"
+    },
+    {
+      "file": "urethra.html",
+      "tag": "link",
+      "url": "icon.svg"
+    },
+    {
+      "file": "urethra.html",
+      "tag": "link",
+      "url": "styles.css"
+    },
+    {
+      "file": "urethra.html",
+      "tag": "link",
+      "url": "urethra.css"
+    },
+    {
+      "file": "urethra.html",
+      "tag": "img",
+      "url": "icon.svg"
+    },
+    {
+      "file": "urethra.html",
+      "tag": "script",
+      "url": "urethra.js"
+    },
+    {
+      "file": "urinary.html",
+      "tag": "link",
+      "url": "icon.svg"
+    },
+    {
+      "file": "urinary.html",
+      "tag": "link",
+      "url": "styles.css"
+    },
+    {
+      "file": "urinary.html",
+      "tag": "link",
+      "url": "bone-tissue.css"
+    },
+    {
+      "file": "urinary.html",
+      "tag": "link",
+      "url": "urinary.css"
+    },
+    {
+      "file": "urinary.html",
+      "tag": "img",
+      "url": "icon.svg"
+    },
+    {
+      "file": "urinary.html",
+      "tag": "script",
+      "url": "urinary.js"
+    },
+    {
+      "file": "uterus.html",
+      "tag": "link",
+      "url": "icon.svg"
+    },
+    {
+      "file": "uterus.html",
+      "tag": "link",
+      "url": "styles.css"
+    },
+    {
+      "file": "uterus.html",
+      "tag": "link",
+      "url": "uterus.css"
+    },
+    {
+      "file": "uterus.html",
+      "tag": "img",
+      "url": "icon.svg"
+    },
+    {
+      "file": "uterus.html",
+      "tag": "script",
+      "url": "uterus.js"
+    },
+    {
+      "file": "vagina.html",
+      "tag": "link",
+      "url": "icon.svg"
+    },
+    {
+      "file": "vagina.html",
+      "tag": "link",
+      "url": "styles.css"
+    },
+    {
+      "file": "vagina.html",
+      "tag": "link",
+      "url": "vagina.css"
+    },
+    {
+      "file": "vagina.html",
+      "tag": "img",
+      "url": "icon.svg"
+    },
+    {
+      "file": "vagina.html",
+      "tag": "script",
+      "url": "vagina.js"
+    }
+  ],
+  "remoteLiteralHTMLResources": [],
+  "literalHTMLRemoteAnchors": [
+    {
+      "file": "bone.html",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "file": "molecule.html",
+      "url": "https://www.rcsb.org/3d-view/6CMO"
+    },
+    {
+      "file": "shoulder.html",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "cssUrlReferences": [
+    {
+      "file": "adrenal.css",
+      "url": "heart.css"
+    },
+    {
+      "file": "biliary.css",
+      "url": "heart.css"
+    },
+    {
+      "file": "brain.css",
+      "url": "heart.css"
+    },
+    {
+      "file": "colon.css",
+      "url": "heart.css"
+    },
+    {
+      "file": "deferens.css",
+      "url": "heart.css"
+    },
+    {
+      "file": "epididymis.css",
+      "url": "heart.css"
+    },
+    {
+      "file": "esophagus.css",
+      "url": "heart.css"
+    },
+    {
+      "file": "heart.css",
+      "url": "urinary.css"
+    },
+    {
+      "file": "intestine.css",
+      "url": "heart.css"
+    },
+    {
+      "file": "liver.css",
+      "url": "heart.css"
+    },
+    {
+      "file": "lungs.css",
+      "url": "heart.css"
+    },
+    {
+      "file": "lymph.css",
+      "url": "heart.css"
+    },
+    {
+      "file": "oral.css",
+      "url": "heart.css"
+    },
+    {
+      "file": "ovary.css",
+      "url": "heart.css"
+    },
+    {
+      "file": "pancreas.css",
+      "url": "heart.css"
+    },
+    {
+      "file": "pituitary.css",
+      "url": "heart.css"
+    },
+    {
+      "file": "prostate.css",
+      "url": "heart.css"
+    },
+    {
+      "file": "seminal.css",
+      "url": "heart.css"
+    },
+    {
+      "file": "spinal.css",
+      "url": "heart.css"
+    },
+    {
+      "file": "spleen.css",
+      "url": "heart.css"
+    },
+    {
+      "file": "sternum.css",
+      "url": "heart.css"
+    },
+    {
+      "file": "stomach.css",
+      "url": "heart.css"
+    },
+    {
+      "file": "testis.css",
+      "url": "heart.css"
+    },
+    {
+      "file": "thymus.css",
+      "url": "heart.css"
+    },
+    {
+      "file": "thyroid.css",
+      "url": "heart.css"
+    },
+    {
+      "file": "urethra.css",
+      "url": "heart.css"
+    },
+    {
+      "file": "uterus.css",
+      "url": "heart.css"
+    },
+    {
+      "file": "vagina.css",
+      "url": "heart.css"
+    }
+  ],
+  "remoteCSSReferences": [],
+  "appOwnedNetworkLoadExpressions": [
+    {
+      "file": "adrenal.js",
+      "line": 74,
+      "expression": "fetch('data/'+f+'.json')"
+    },
+    {
+      "file": "app.js",
+      "line": 376,
+      "expression": "fetch(`data/${name}.json`)"
+    },
+    {
+      "file": "biliary.js",
+      "line": 74,
+      "expression": "fetch('data/'+f+'.json')"
+    },
+    {
+      "file": "bone-tissue.js",
+      "line": 76,
+      "expression": "fetch('data/'+f+'.json')"
+    },
+    {
+      "file": "brain.js",
+      "line": 74,
+      "expression": "fetch('data/'+f+'.json')"
+    },
+    {
+      "file": "colon.js",
+      "line": 74,
+      "expression": "fetch('data/'+f+'.json')"
+    },
+    {
+      "file": "deferens.js",
+      "line": 74,
+      "expression": "fetch('data/'+f+'.json')"
+    },
+    {
+      "file": "epididymis.js",
+      "line": 74,
+      "expression": "fetch('data/'+f+'.json')"
+    },
+    {
+      "file": "esophagus.js",
+      "line": 75,
+      "expression": "fetch('data/'+f+'.json')"
+    },
+    {
+      "file": "female-coverage.js",
+      "line": 18,
+      "expression": "fetch(p)"
+    },
+    {
+      "file": "heart.js",
+      "line": 77,
+      "expression": "fetch('data/'+f+'.json')"
+    },
+    {
+      "file": "intestine.js",
+      "line": 74,
+      "expression": "fetch('data/'+f+'.json')"
+    },
+    {
+      "file": "joints.js",
+      "line": 50,
+      "expression": "fetch(path)"
+    },
+    {
+      "file": "learning.js",
+      "line": 20,
+      "expression": "fetch('data/learning.json')"
+    },
+    {
+      "file": "limb.js",
+      "line": 83,
+      "expression": "fetch(`data/${x}.json`)"
+    },
+    {
+      "file": "liver.js",
+      "line": 74,
+      "expression": "fetch('data/'+f+'.json')"
+    },
+    {
+      "file": "lungs.js",
+      "line": 75,
+      "expression": "fetch('data/'+f+'.json')"
+    },
+    {
+      "file": "lymph.js",
+      "line": 74,
+      "expression": "fetch('data/'+f+'.json')"
+    },
+    {
+      "file": "molecular.js",
+      "line": 25,
+      "expression": "fetch('data/'+f+'.json')"
+    },
+    {
+      "file": "molecule.js",
+      "line": 30,
+      "expression": "loadStructureFromUrl('assets/pathway/6cmo.cif','mmcif',false,{label:'6CMO \u00b7 engineered rhodopsin\u2013Gi complex'})"
+    },
+    {
+      "file": "oral.js",
+      "line": 20,
+      "expression": "fetch('data/'+f+'.json')"
+    },
+    {
+      "file": "ovary.js",
+      "line": 74,
+      "expression": "fetch('data/'+f+'.json')"
+    },
+    {
+      "file": "pancreas.js",
+      "line": 74,
+      "expression": "fetch('data/'+f+'.json')"
+    },
+    {
+      "file": "pathway.js",
+      "line": 50,
+      "expression": "fetch('data/pathway-evidence.json')"
+    },
+    {
+      "file": "pituitary.js",
+      "line": 74,
+      "expression": "fetch('data/'+f+'.json')"
+    },
+    {
+      "file": "prostate.js",
+      "line": 74,
+      "expression": "fetch('data/'+f+'.json')"
+    },
+    {
+      "file": "research-molecule.js",
+      "line": 10,
+      "expression": "fetch('data/molecular-catalogue.json')"
+    },
+    {
+      "file": "research-molecule.js",
+      "line": 12,
+      "expression": "loadStructureFromUrl(entry.asset.file,'mmcif',false,{label:entry.entryId+' \u00b7 '+entry.title})"
+    },
+    {
+      "file": "review.js",
+      "line": 7,
+      "expression": "fetch('data/'+f+'.json')"
+    },
+    {
+      "file": "seminal.js",
+      "line": 74,
+      "expression": "fetch('data/'+f+'.json')"
+    },
+    {
+      "file": "shoulder.js",
+      "line": 81,
+      "expression": "fetch('data/'+name+'.json')"
+    },
+    {
+      "file": "spinal.js",
+      "line": 74,
+      "expression": "fetch('data/'+f+'.json')"
+    },
+    {
+      "file": "spleen.js",
+      "line": 74,
+      "expression": "fetch('data/'+f+'.json')"
+    },
+    {
+      "file": "sternum.js",
+      "line": 26,
+      "expression": "fetch('data/'+f+'.json')"
+    },
+    {
+      "file": "stomach.js",
+      "line": 74,
+      "expression": "fetch('data/'+f+'.json')"
+    },
+    {
+      "file": "testis.js",
+      "line": 74,
+      "expression": "fetch('data/'+f+'.json')"
+    },
+    {
+      "file": "thigh.js",
+      "line": 89,
+      "expression": "fetch(`data/${x}.json`)"
+    },
+    {
+      "file": "thymus.js",
+      "line": 74,
+      "expression": "fetch('data/'+f+'.json')"
+    },
+    {
+      "file": "thyroid.js",
+      "line": 27,
+      "expression": "fetch('data/'+n+'.json')"
+    },
+    {
+      "file": "upper.js",
+      "line": 60,
+      "expression": "fetch('data/'+name+'.json')"
+    },
+    {
+      "file": "urethra.js",
+      "line": 74,
+      "expression": "fetch('data/'+f+'.json')"
+    },
+    {
+      "file": "urinary.js",
+      "line": 61,
+      "expression": "fetch('assets/urinary/'+name+'.svg')"
+    },
+    {
+      "file": "urinary.js",
+      "line": 72,
+      "expression": "fetch('data/'+f+'.json')"
+    },
+    {
+      "file": "uterus.js",
+      "line": 75,
+      "expression": "fetch('data/'+f+'.json')"
+    },
+    {
+      "file": "vagina.js",
+      "line": 74,
+      "expression": "fetch('data/'+f+'.json')"
+    },
+    {
+      "file": "viewer.js",
+      "line": 102,
+      "expression": "loadAsync(`assets/${p}.glb`)))"
+    }
+  ],
+  "literalRemoteAppLoadExpressions": [],
+  "appOwnedImportSpecifiers": [
+    {
+      "file": "adrenal-map.js",
+      "specifier": "./adrenal-content.js"
+    },
+    {
+      "file": "adrenal-state.js",
+      "specifier": "./adrenal-content.js"
+    },
+    {
+      "file": "adrenal-viewer.js",
+      "specifier": "three"
+    },
+    {
+      "file": "adrenal-viewer.js",
+      "specifier": "./viewer.js"
+    },
+    {
+      "file": "adrenal-viewer.js",
+      "specifier": "./adrenal-state.js"
+    },
+    {
+      "file": "adrenal.js",
+      "specifier": "./adrenal-content.js"
+    },
+    {
+      "file": "adrenal.js",
+      "specifier": "./adrenal-map.js"
+    },
+    {
+      "file": "adrenal.js",
+      "specifier": "./adrenal-state.js"
+    },
+    {
+      "file": "adrenal.js",
+      "specifier": "./state.js"
+    },
+    {
+      "file": "adrenal.js",
+      "specifier": "./adrenal-viewer.js"
+    },
+    {
+      "file": "app.js",
+      "specifier": "./state.js"
+    },
+    {
+      "file": "app.js",
+      "specifier": "./lower-body.js"
+    },
+    {
+      "file": "app.js",
+      "specifier": "./pathway.js"
+    },
+    {
+      "file": "app.js",
+      "specifier": "./pathway-data.js"
+    },
+    {
+      "file": "app.js",
+      "specifier": "./coverage.js"
+    },
+    {
+      "file": "app.js",
+      "specifier": "./male-bones.js"
+    },
+    {
+      "file": "app.js",
+      "specifier": "./knee.js"
+    },
+    {
+      "file": "app.js",
+      "specifier": "./bone-tissue-data.js"
+    },
+    {
+      "file": "app.js",
+      "specifier": "./viewer.js"
+    },
+    {
+      "file": "biliary-map.js",
+      "specifier": "./biliary-content.js"
+    },
+    {
+      "file": "biliary-state.js",
+      "specifier": "./biliary-content.js"
+    },
+    {
+      "file": "biliary-viewer.js",
+      "specifier": "three"
+    },
+    {
+      "file": "biliary-viewer.js",
+      "specifier": "./viewer.js"
+    },
+    {
+      "file": "biliary-viewer.js",
+      "specifier": "./biliary-state.js"
+    },
+    {
+      "file": "biliary.js",
+      "specifier": "./biliary-content.js"
+    },
+    {
+      "file": "biliary.js",
+      "specifier": "./biliary-map.js"
+    },
+    {
+      "file": "biliary.js",
+      "specifier": "./biliary-state.js"
+    },
+    {
+      "file": "biliary.js",
+      "specifier": "./state.js"
+    },
+    {
+      "file": "biliary.js",
+      "specifier": "./biliary-viewer.js"
+    },
+    {
+      "file": "bone-tissue.js",
+      "specifier": "./bone-tissue-data.js"
+    },
+    {
+      "file": "bone-tissue.js",
+      "specifier": "./bone-tissue-visuals.js"
+    },
+    {
+      "file": "brain-map.js",
+      "specifier": "./brain-content.js"
+    },
+    {
+      "file": "brain-state.js",
+      "specifier": "./brain-content.js"
+    },
+    {
+      "file": "brain-viewer.js",
+      "specifier": "three"
+    },
+    {
+      "file": "brain-viewer.js",
+      "specifier": "./viewer.js"
+    },
+    {
+      "file": "brain-viewer.js",
+      "specifier": "./brain-state.js"
+    },
+    {
+      "file": "brain.js",
+      "specifier": "./brain-content.js"
+    },
+    {
+      "file": "brain.js",
+      "specifier": "./brain-map.js"
+    },
+    {
+      "file": "brain.js",
+      "specifier": "./brain-state.js"
+    },
+    {
+      "file": "brain.js",
+      "specifier": "./state.js"
+    },
+    {
+      "file": "brain.js",
+      "specifier": "./brain-viewer.js"
+    },
+    {
+      "file": "colon-map.js",
+      "specifier": "./colon-content.js"
+    },
+    {
+      "file": "colon-state.js",
+      "specifier": "./colon-content.js"
+    },
+    {
+      "file": "colon-viewer.js",
+      "specifier": "three"
+    },
+    {
+      "file": "colon-viewer.js",
+      "specifier": "./viewer.js"
+    },
+    {
+      "file": "colon-viewer.js",
+      "specifier": "./colon-state.js"
+    },
+    {
+      "file": "colon.js",
+      "specifier": "./colon-content.js"
+    },
+    {
+      "file": "colon.js",
+      "specifier": "./colon-map.js"
+    },
+    {
+      "file": "colon.js",
+      "specifier": "./colon-state.js"
+    },
+    {
+      "file": "colon.js",
+      "specifier": "./state.js"
+    },
+    {
+      "file": "colon.js",
+      "specifier": "./colon-viewer.js"
+    },
+    {
+      "file": "deferens-map.js",
+      "specifier": "./deferens-content.js"
+    },
+    {
+      "file": "deferens-state.js",
+      "specifier": "./deferens-content.js"
+    },
+    {
+      "file": "deferens-viewer.js",
+      "specifier": "three"
+    },
+    {
+      "file": "deferens-viewer.js",
+      "specifier": "./viewer.js"
+    },
+    {
+      "file": "deferens-viewer.js",
+      "specifier": "./deferens-state.js"
+    },
+    {
+      "file": "deferens.js",
+      "specifier": "./deferens-content.js"
+    },
+    {
+      "file": "deferens.js",
+      "specifier": "./deferens-map.js"
+    },
+    {
+      "file": "deferens.js",
+      "specifier": "./deferens-state.js"
+    },
+    {
+      "file": "deferens.js",
+      "specifier": "./state.js"
+    },
+    {
+      "file": "deferens.js",
+      "specifier": "./deferens-viewer.js"
+    },
+    {
+      "file": "epididymis-map.js",
+      "specifier": "./epididymis-content.js"
+    },
+    {
+      "file": "epididymis-state.js",
+      "specifier": "./epididymis-content.js"
+    },
+    {
+      "file": "epididymis-viewer.js",
+      "specifier": "three"
+    },
+    {
+      "file": "epididymis-viewer.js",
+      "specifier": "./viewer.js"
+    },
+    {
+      "file": "epididymis-viewer.js",
+      "specifier": "./epididymis-state.js"
+    },
+    {
+      "file": "epididymis.js",
+      "specifier": "./epididymis-content.js"
+    },
+    {
+      "file": "epididymis.js",
+      "specifier": "./epididymis-map.js"
+    },
+    {
+      "file": "epididymis.js",
+      "specifier": "./epididymis-state.js"
+    },
+    {
+      "file": "epididymis.js",
+      "specifier": "./state.js"
+    },
+    {
+      "file": "epididymis.js",
+      "specifier": "./epididymis-viewer.js"
+    },
+    {
+      "file": "esophagus-map.js",
+      "specifier": "./esophagus-content.js"
+    },
+    {
+      "file": "esophagus-state.js",
+      "specifier": "./esophagus-content.js"
+    },
+    {
+      "file": "esophagus-viewer.js",
+      "specifier": "three"
+    },
+    {
+      "file": "esophagus-viewer.js",
+      "specifier": "./viewer.js"
+    },
+    {
+      "file": "esophagus-viewer.js",
+      "specifier": "./esophagus-state.js"
+    },
+    {
+      "file": "esophagus.js",
+      "specifier": "./esophagus-content.js"
+    },
+    {
+      "file": "esophagus.js",
+      "specifier": "./esophagus-map.js"
+    },
+    {
+      "file": "esophagus.js",
+      "specifier": "./esophagus-state.js"
+    },
+    {
+      "file": "esophagus.js",
+      "specifier": "./state.js"
+    },
+    {
+      "file": "esophagus.js",
+      "specifier": "./esophagus-viewer.js"
+    },
+    {
+      "file": "female-coverage.js",
+      "specifier": "./female-coverage-state.js"
+    },
+    {
+      "file": "heart-map.js",
+      "specifier": "./heart-content.js"
+    },
+    {
+      "file": "heart-state.js",
+      "specifier": "./heart-content.js"
+    },
+    {
+      "file": "heart-viewer.js",
+      "specifier": "three"
+    },
+    {
+      "file": "heart-viewer.js",
+      "specifier": "./viewer.js"
+    },
+    {
+      "file": "heart-viewer.js",
+      "specifier": "./heart-state.js"
+    },
+    {
+      "file": "heart.js",
+      "specifier": "./heart-content.js"
+    },
+    {
+      "file": "heart.js",
+      "specifier": "./heart-map.js"
+    },
+    {
+      "file": "heart.js",
+      "specifier": "./heart-state.js"
+    },
+    {
+      "file": "heart.js",
+      "specifier": "./state.js"
+    },
+    {
+      "file": "heart.js",
+      "specifier": "./heart-viewer.js"
+    },
+    {
+      "file": "intestine-map.js",
+      "specifier": "./intestine-content.js"
+    },
+    {
+      "file": "intestine-state.js",
+      "specifier": "./intestine-content.js"
+    },
+    {
+      "file": "intestine-viewer.js",
+      "specifier": "three"
+    },
+    {
+      "file": "intestine-viewer.js",
+      "specifier": "./viewer.js"
+    },
+    {
+      "file": "intestine-viewer.js",
+      "specifier": "./intestine-state.js"
+    },
+    {
+      "file": "intestine.js",
+      "specifier": "./intestine-content.js"
+    },
+    {
+      "file": "intestine.js",
+      "specifier": "./intestine-map.js"
+    },
+    {
+      "file": "intestine.js",
+      "specifier": "./intestine-state.js"
+    },
+    {
+      "file": "intestine.js",
+      "specifier": "./state.js"
+    },
+    {
+      "file": "intestine.js",
+      "specifier": "./intestine-viewer.js"
+    },
+    {
+      "file": "joints-viewer.js",
+      "specifier": "three"
+    },
+    {
+      "file": "joints-viewer.js",
+      "specifier": "./viewer.js"
+    },
+    {
+      "file": "joints-viewer.js",
+      "specifier": "./joints-state.js"
+    },
+    {
+      "file": "joints.js",
+      "specifier": "./joints-state.js"
+    },
+    {
+      "file": "joints.js",
+      "specifier": "./state.js"
+    },
+    {
+      "file": "joints.js",
+      "specifier": "./joints-viewer.js"
+    },
+    {
+      "file": "learning.js",
+      "specifier": "./learning-state.js"
+    },
+    {
+      "file": "limb-viewer.js",
+      "specifier": "three"
+    },
+    {
+      "file": "limb-viewer.js",
+      "specifier": "./viewer.js"
+    },
+    {
+      "file": "limb-viewer.js",
+      "specifier": "./limb-state.js"
+    },
+    {
+      "file": "limb.js",
+      "specifier": "./limb-state.js"
+    },
+    {
+      "file": "limb.js",
+      "specifier": "./state.js"
+    },
+    {
+      "file": "limb.js",
+      "specifier": "./limb-viewer.js"
+    },
+    {
+      "file": "liver-map.js",
+      "specifier": "./liver-content.js"
+    },
+    {
+      "file": "liver-state.js",
+      "specifier": "./liver-content.js"
+    },
+    {
+      "file": "liver-viewer.js",
+      "specifier": "three"
+    },
+    {
+      "file": "liver-viewer.js",
+      "specifier": "./viewer.js"
+    },
+    {
+      "file": "liver-viewer.js",
+      "specifier": "./liver-state.js"
+    },
+    {
+      "file": "liver.js",
+      "specifier": "./liver-content.js"
+    },
+    {
+      "file": "liver.js",
+      "specifier": "./liver-map.js"
+    },
+    {
+      "file": "liver.js",
+      "specifier": "./liver-state.js"
+    },
+    {
+      "file": "liver.js",
+      "specifier": "./state.js"
+    },
+    {
+      "file": "liver.js",
+      "specifier": "./liver-viewer.js"
+    },
+    {
+      "file": "lungs-map.js",
+      "specifier": "./lungs-content.js"
+    },
+    {
+      "file": "lungs-state.js",
+      "specifier": "./lungs-content.js"
+    },
+    {
+      "file": "lungs-viewer.js",
+      "specifier": "three"
+    },
+    {
+      "file": "lungs-viewer.js",
+      "specifier": "./viewer.js"
+    },
+    {
+      "file": "lungs-viewer.js",
+      "specifier": "./lungs-state.js"
+    },
+    {
+      "file": "lungs.js",
+      "specifier": "./lungs-content.js"
+    },
+    {
+      "file": "lungs.js",
+      "specifier": "./lungs-map.js"
+    },
+    {
+      "file": "lungs.js",
+      "specifier": "./lungs-state.js"
+    },
+    {
+      "file": "lungs.js",
+      "specifier": "./state.js"
+    },
+    {
+      "file": "lungs.js",
+      "specifier": "./lungs-viewer.js"
+    },
+    {
+      "file": "lymph-map.js",
+      "specifier": "./lymph-content.js"
+    },
+    {
+      "file": "lymph-state.js",
+      "specifier": "./lymph-content.js"
+    },
+    {
+      "file": "lymph-viewer.js",
+      "specifier": "three"
+    },
+    {
+      "file": "lymph-viewer.js",
+      "specifier": "./viewer.js"
+    },
+    {
+      "file": "lymph-viewer.js",
+      "specifier": "./lymph-state.js"
+    },
+    {
+      "file": "lymph.js",
+      "specifier": "./lymph-content.js"
+    },
+    {
+      "file": "lymph.js",
+      "specifier": "./lymph-map.js"
+    },
+    {
+      "file": "lymph.js",
+      "specifier": "./lymph-state.js"
+    },
+    {
+      "file": "lymph.js",
+      "specifier": "./state.js"
+    },
+    {
+      "file": "lymph.js",
+      "specifier": "./lymph-viewer.js"
+    },
+    {
+      "file": "molecular.js",
+      "specifier": "./molecular-state.js"
+    },
+    {
+      "file": "oral-map.js",
+      "specifier": "./oral-content.js"
+    },
+    {
+      "file": "oral-state.js",
+      "specifier": "./oral-content.js"
+    },
+    {
+      "file": "oral.js",
+      "specifier": "./oral-content.js"
+    },
+    {
+      "file": "oral.js",
+      "specifier": "./oral-map.js"
+    },
+    {
+      "file": "oral.js",
+      "specifier": "./oral-state.js"
+    },
+    {
+      "file": "oral.js",
+      "specifier": "./state.js"
+    },
+    {
+      "file": "ovary-map.js",
+      "specifier": "./ovary-content.js"
+    },
+    {
+      "file": "ovary-state.js",
+      "specifier": "./ovary-content.js"
+    },
+    {
+      "file": "ovary-viewer.js",
+      "specifier": "three"
+    },
+    {
+      "file": "ovary-viewer.js",
+      "specifier": "./viewer.js"
+    },
+    {
+      "file": "ovary-viewer.js",
+      "specifier": "./ovary-state.js"
+    },
+    {
+      "file": "ovary.js",
+      "specifier": "./ovary-content.js"
+    },
+    {
+      "file": "ovary.js",
+      "specifier": "./ovary-map.js"
+    },
+    {
+      "file": "ovary.js",
+      "specifier": "./ovary-state.js"
+    },
+    {
+      "file": "ovary.js",
+      "specifier": "./state.js"
+    },
+    {
+      "file": "ovary.js",
+      "specifier": "./ovary-viewer.js"
+    },
+    {
+      "file": "pancreas-map.js",
+      "specifier": "./pancreas-content.js"
+    },
+    {
+      "file": "pancreas-state.js",
+      "specifier": "./pancreas-content.js"
+    },
+    {
+      "file": "pancreas-viewer.js",
+      "specifier": "three"
+    },
+    {
+      "file": "pancreas-viewer.js",
+      "specifier": "./viewer.js"
+    },
+    {
+      "file": "pancreas-viewer.js",
+      "specifier": "./pancreas-state.js"
+    },
+    {
+      "file": "pancreas.js",
+      "specifier": "./pancreas-content.js"
+    },
+    {
+      "file": "pancreas.js",
+      "specifier": "./pancreas-map.js"
+    },
+    {
+      "file": "pancreas.js",
+      "specifier": "./pancreas-state.js"
+    },
+    {
+      "file": "pancreas.js",
+      "specifier": "./state.js"
+    },
+    {
+      "file": "pancreas.js",
+      "specifier": "./pancreas-viewer.js"
+    },
+    {
+      "file": "pathway-visuals.js",
+      "specifier": "./pathway-data.js"
+    },
+    {
+      "file": "pathway.js",
+      "specifier": "./pathway-data.js"
+    },
+    {
+      "file": "pathway.js",
+      "specifier": "./pathway-visuals.js"
+    },
+    {
+      "file": "pituitary-map.js",
+      "specifier": "./pituitary-content.js"
+    },
+    {
+      "file": "pituitary-state.js",
+      "specifier": "./pituitary-content.js"
+    },
+    {
+      "file": "pituitary-viewer.js",
+      "specifier": "three"
+    },
+    {
+      "file": "pituitary-viewer.js",
+      "specifier": "./viewer.js"
+    },
+    {
+      "file": "pituitary-viewer.js",
+      "specifier": "./pituitary-state.js"
+    },
+    {
+      "file": "pituitary.js",
+      "specifier": "./pituitary-content.js"
+    },
+    {
+      "file": "pituitary.js",
+      "specifier": "./pituitary-map.js"
+    },
+    {
+      "file": "pituitary.js",
+      "specifier": "./pituitary-state.js"
+    },
+    {
+      "file": "pituitary.js",
+      "specifier": "./state.js"
+    },
+    {
+      "file": "pituitary.js",
+      "specifier": "./pituitary-viewer.js"
+    },
+    {
+      "file": "prostate-map.js",
+      "specifier": "./prostate-content.js"
+    },
+    {
+      "file": "prostate-state.js",
+      "specifier": "./prostate-content.js"
+    },
+    {
+      "file": "prostate-viewer.js",
+      "specifier": "three"
+    },
+    {
+      "file": "prostate-viewer.js",
+      "specifier": "./viewer.js"
+    },
+    {
+      "file": "prostate-viewer.js",
+      "specifier": "./prostate-state.js"
+    },
+    {
+      "file": "prostate.js",
+      "specifier": "./prostate-content.js"
+    },
+    {
+      "file": "prostate.js",
+      "specifier": "./prostate-map.js"
+    },
+    {
+      "file": "prostate.js",
+      "specifier": "./prostate-state.js"
+    },
+    {
+      "file": "prostate.js",
+      "specifier": "./state.js"
+    },
+    {
+      "file": "prostate.js",
+      "specifier": "./prostate-viewer.js"
+    },
+    {
+      "file": "research-molecule.js",
+      "specifier": "./molecular-state.js"
+    },
+    {
+      "file": "review.js",
+      "specifier": "./review-state.js"
+    },
+    {
+      "file": "seminal-map.js",
+      "specifier": "./seminal-content.js"
+    },
+    {
+      "file": "seminal-state.js",
+      "specifier": "./seminal-content.js"
+    },
+    {
+      "file": "seminal-viewer.js",
+      "specifier": "three"
+    },
+    {
+      "file": "seminal-viewer.js",
+      "specifier": "./viewer.js"
+    },
+    {
+      "file": "seminal-viewer.js",
+      "specifier": "./seminal-state.js"
+    },
+    {
+      "file": "seminal.js",
+      "specifier": "./seminal-content.js"
+    },
+    {
+      "file": "seminal.js",
+      "specifier": "./seminal-map.js"
+    },
+    {
+      "file": "seminal.js",
+      "specifier": "./seminal-state.js"
+    },
+    {
+      "file": "seminal.js",
+      "specifier": "./state.js"
+    },
+    {
+      "file": "seminal.js",
+      "specifier": "./seminal-viewer.js"
+    },
+    {
+      "file": "shoulder-viewer.js",
+      "specifier": "three"
+    },
+    {
+      "file": "shoulder-viewer.js",
+      "specifier": "./viewer.js"
+    },
+    {
+      "file": "shoulder-viewer.js",
+      "specifier": "./shoulder-state.js"
+    },
+    {
+      "file": "shoulder.js",
+      "specifier": "./shoulder-state.js"
+    },
+    {
+      "file": "shoulder.js",
+      "specifier": "./state.js"
+    },
+    {
+      "file": "shoulder.js",
+      "specifier": "./shoulder-viewer.js"
+    },
+    {
+      "file": "spinal-map.js",
+      "specifier": "./spinal-content.js"
+    },
+    {
+      "file": "spinal-state.js",
+      "specifier": "./spinal-content.js"
+    },
+    {
+      "file": "spinal-viewer.js",
+      "specifier": "three"
+    },
+    {
+      "file": "spinal-viewer.js",
+      "specifier": "./viewer.js"
+    },
+    {
+      "file": "spinal-viewer.js",
+      "specifier": "./spinal-state.js"
+    },
+    {
+      "file": "spinal.js",
+      "specifier": "./spinal-content.js"
+    },
+    {
+      "file": "spinal.js",
+      "specifier": "./spinal-map.js"
+    },
+    {
+      "file": "spinal.js",
+      "specifier": "./spinal-state.js"
+    },
+    {
+      "file": "spinal.js",
+      "specifier": "./state.js"
+    },
+    {
+      "file": "spinal.js",
+      "specifier": "./spinal-viewer.js"
+    },
+    {
+      "file": "spleen-map.js",
+      "specifier": "./spleen-content.js"
+    },
+    {
+      "file": "spleen-state.js",
+      "specifier": "./spleen-content.js"
+    },
+    {
+      "file": "spleen-viewer.js",
+      "specifier": "three"
+    },
+    {
+      "file": "spleen-viewer.js",
+      "specifier": "./viewer.js"
+    },
+    {
+      "file": "spleen-viewer.js",
+      "specifier": "./spleen-state.js"
+    },
+    {
+      "file": "spleen.js",
+      "specifier": "./spleen-content.js"
+    },
+    {
+      "file": "spleen.js",
+      "specifier": "./spleen-map.js"
+    },
+    {
+      "file": "spleen.js",
+      "specifier": "./spleen-state.js"
+    },
+    {
+      "file": "spleen.js",
+      "specifier": "./state.js"
+    },
+    {
+      "file": "spleen.js",
+      "specifier": "./spleen-viewer.js"
+    },
+    {
+      "file": "sternum-viewer.js",
+      "specifier": "three"
+    },
+    {
+      "file": "sternum-viewer.js",
+      "specifier": "./viewer.js"
+    },
+    {
+      "file": "sternum-viewer.js",
+      "specifier": "./sternum-state.js"
+    },
+    {
+      "file": "sternum.js",
+      "specifier": "./sternum-state.js"
+    },
+    {
+      "file": "sternum.js",
+      "specifier": "./state.js"
+    },
+    {
+      "file": "sternum.js",
+      "specifier": "./sternum-viewer.js"
+    },
+    {
+      "file": "stomach-map.js",
+      "specifier": "./stomach-content.js"
+    },
+    {
+      "file": "stomach-state.js",
+      "specifier": "./stomach-content.js"
+    },
+    {
+      "file": "stomach-viewer.js",
+      "specifier": "three"
+    },
+    {
+      "file": "stomach-viewer.js",
+      "specifier": "./viewer.js"
+    },
+    {
+      "file": "stomach-viewer.js",
+      "specifier": "./stomach-state.js"
+    },
+    {
+      "file": "stomach.js",
+      "specifier": "./stomach-content.js"
+    },
+    {
+      "file": "stomach.js",
+      "specifier": "./stomach-map.js"
+    },
+    {
+      "file": "stomach.js",
+      "specifier": "./stomach-state.js"
+    },
+    {
+      "file": "stomach.js",
+      "specifier": "./state.js"
+    },
+    {
+      "file": "stomach.js",
+      "specifier": "./stomach-viewer.js"
+    },
+    {
+      "file": "testis-map.js",
+      "specifier": "./testis-content.js"
+    },
+    {
+      "file": "testis-state.js",
+      "specifier": "./testis-content.js"
+    },
+    {
+      "file": "testis-viewer.js",
+      "specifier": "three"
+    },
+    {
+      "file": "testis-viewer.js",
+      "specifier": "./viewer.js"
+    },
+    {
+      "file": "testis-viewer.js",
+      "specifier": "./testis-state.js"
+    },
+    {
+      "file": "testis.js",
+      "specifier": "./testis-content.js"
+    },
+    {
+      "file": "testis.js",
+      "specifier": "./testis-map.js"
+    },
+    {
+      "file": "testis.js",
+      "specifier": "./testis-state.js"
+    },
+    {
+      "file": "testis.js",
+      "specifier": "./state.js"
+    },
+    {
+      "file": "testis.js",
+      "specifier": "./testis-viewer.js"
+    },
+    {
+      "file": "thigh-viewer.js",
+      "specifier": "three"
+    },
+    {
+      "file": "thigh-viewer.js",
+      "specifier": "./viewer.js"
+    },
+    {
+      "file": "thigh-viewer.js",
+      "specifier": "./thigh-state.js"
+    },
+    {
+      "file": "thigh.js",
+      "specifier": "./thigh-state.js"
+    },
+    {
+      "file": "thigh.js",
+      "specifier": "./state.js"
+    },
+    {
+      "file": "thigh.js",
+      "specifier": "./thigh-viewer.js"
+    },
+    {
+      "file": "thymus-map.js",
+      "specifier": "./thymus-content.js"
+    },
+    {
+      "file": "thymus-state.js",
+      "specifier": "./thymus-content.js"
+    },
+    {
+      "file": "thymus-viewer.js",
+      "specifier": "three"
+    },
+    {
+      "file": "thymus-viewer.js",
+      "specifier": "./viewer.js"
+    },
+    {
+      "file": "thymus-viewer.js",
+      "specifier": "./thymus-state.js"
+    },
+    {
+      "file": "thymus.js",
+      "specifier": "./thymus-content.js"
+    },
+    {
+      "file": "thymus.js",
+      "specifier": "./thymus-map.js"
+    },
+    {
+      "file": "thymus.js",
+      "specifier": "./thymus-state.js"
+    },
+    {
+      "file": "thymus.js",
+      "specifier": "./state.js"
+    },
+    {
+      "file": "thymus.js",
+      "specifier": "./thymus-viewer.js"
+    },
+    {
+      "file": "thyroid-map.js",
+      "specifier": "./thyroid-content.js"
+    },
+    {
+      "file": "thyroid-state.js",
+      "specifier": "./thyroid-content.js"
+    },
+    {
+      "file": "thyroid.js",
+      "specifier": "./thyroid-content.js"
+    },
+    {
+      "file": "thyroid.js",
+      "specifier": "./thyroid-map.js"
+    },
+    {
+      "file": "thyroid.js",
+      "specifier": "./thyroid-state.js"
+    },
+    {
+      "file": "upper-viewer.js",
+      "specifier": "three"
+    },
+    {
+      "file": "upper-viewer.js",
+      "specifier": "./viewer.js"
+    },
+    {
+      "file": "upper-viewer.js",
+      "specifier": "./upper-state.js"
+    },
+    {
+      "file": "upper.js",
+      "specifier": "./upper-state.js"
+    },
+    {
+      "file": "upper.js",
+      "specifier": "./state.js"
+    },
+    {
+      "file": "upper.js",
+      "specifier": "./joints-state.js"
+    },
+    {
+      "file": "upper.js",
+      "specifier": "./upper-viewer.js"
+    },
+    {
+      "file": "urethra-map.js",
+      "specifier": "./urethra-content.js"
+    },
+    {
+      "file": "urethra-state.js",
+      "specifier": "./urethra-content.js"
+    },
+    {
+      "file": "urethra-viewer.js",
+      "specifier": "three"
+    },
+    {
+      "file": "urethra-viewer.js",
+      "specifier": "./viewer.js"
+    },
+    {
+      "file": "urethra-viewer.js",
+      "specifier": "./urethra-state.js"
+    },
+    {
+      "file": "urethra.js",
+      "specifier": "./urethra-content.js"
+    },
+    {
+      "file": "urethra.js",
+      "specifier": "./urethra-map.js"
+    },
+    {
+      "file": "urethra.js",
+      "specifier": "./urethra-state.js"
+    },
+    {
+      "file": "urethra.js",
+      "specifier": "./state.js"
+    },
+    {
+      "file": "urethra.js",
+      "specifier": "./urethra-viewer.js"
+    },
+    {
+      "file": "urinary-state.js",
+      "specifier": "./urinary-content.js"
+    },
+    {
+      "file": "urinary-viewer.js",
+      "specifier": "three"
+    },
+    {
+      "file": "urinary-viewer.js",
+      "specifier": "./viewer.js"
+    },
+    {
+      "file": "urinary-viewer.js",
+      "specifier": "./urinary-state.js"
+    },
+    {
+      "file": "urinary.js",
+      "specifier": "./urinary-content.js"
+    },
+    {
+      "file": "urinary.js",
+      "specifier": "./urinary-state.js"
+    },
+    {
+      "file": "urinary.js",
+      "specifier": "./state.js"
+    },
+    {
+      "file": "urinary.js",
+      "specifier": "./urinary-viewer.js"
+    },
+    {
+      "file": "uterus-map.js",
+      "specifier": "./uterus-content.js"
+    },
+    {
+      "file": "uterus-state.js",
+      "specifier": "./uterus-content.js"
+    },
+    {
+      "file": "uterus-viewer.js",
+      "specifier": "three"
+    },
+    {
+      "file": "uterus-viewer.js",
+      "specifier": "./viewer.js"
+    },
+    {
+      "file": "uterus-viewer.js",
+      "specifier": "./uterus-state.js"
+    },
+    {
+      "file": "uterus.js",
+      "specifier": "./uterus-content.js"
+    },
+    {
+      "file": "uterus.js",
+      "specifier": "./uterus-map.js"
+    },
+    {
+      "file": "uterus.js",
+      "specifier": "./uterus-state.js"
+    },
+    {
+      "file": "uterus.js",
+      "specifier": "./state.js"
+    },
+    {
+      "file": "uterus.js",
+      "specifier": "./uterus-viewer.js"
+    },
+    {
+      "file": "vagina-map.js",
+      "specifier": "./vagina-content.js"
+    },
+    {
+      "file": "vagina-state.js",
+      "specifier": "./vagina-content.js"
+    },
+    {
+      "file": "vagina-viewer.js",
+      "specifier": "three"
+    },
+    {
+      "file": "vagina-viewer.js",
+      "specifier": "./viewer.js"
+    },
+    {
+      "file": "vagina-viewer.js",
+      "specifier": "./vagina-state.js"
+    },
+    {
+      "file": "vagina.js",
+      "specifier": "./vagina-content.js"
+    },
+    {
+      "file": "vagina.js",
+      "specifier": "./vagina-map.js"
+    },
+    {
+      "file": "vagina.js",
+      "specifier": "./vagina-state.js"
+    },
+    {
+      "file": "vagina.js",
+      "specifier": "./state.js"
+    },
+    {
+      "file": "vagina.js",
+      "specifier": "./vagina-viewer.js"
+    },
+    {
+      "file": "viewer.js",
+      "specifier": "three"
+    },
+    {
+      "file": "viewer.js",
+      "specifier": "three/addons/controls/OrbitControls.js"
+    },
+    {
+      "file": "viewer.js",
+      "specifier": "three/addons/loaders/GLTFLoader.js"
+    },
+    {
+      "file": "viewer.js",
+      "specifier": "./knee.js"
+    }
+  ],
+  "runtimeGLBReferences": [
+    {
+      "file": "assets/male-skin.glb",
+      "externalUris": [],
+      "extensionsRequired": []
+    },
+    {
+      "file": "assets/male-skeleton.glb",
+      "externalUris": [],
+      "extensionsRequired": []
+    },
+    {
+      "file": "assets/female-skin.glb",
+      "externalUris": [],
+      "extensionsRequired": []
+    },
+    {
+      "file": "assets/female-skeleton.glb",
+      "externalUris": [],
+      "extensionsRequired": []
+    },
+    {
+      "file": "assets/eye-sample.glb",
+      "externalUris": [],
+      "extensionsRequired": []
+    },
+    {
+      "file": "assets/female-lower-body.glb",
+      "externalUris": [],
+      "extensionsRequired": []
+    },
+    {
+      "file": "assets/male-bones.glb",
+      "externalUris": [],
+      "extensionsRequired": []
+    },
+    {
+      "file": "assets/female-knee.glb",
+      "externalUris": [],
+      "extensionsRequired": []
+    },
+    {
+      "file": "assets/male-thigh.glb",
+      "externalUris": [],
+      "extensionsRequired": []
+    },
+    {
+      "file": "assets/open3d-limb.glb",
+      "externalUris": [],
+      "extensionsRequired": []
+    },
+    {
+      "file": "assets/male-shoulder.glb",
+      "externalUris": [],
+      "extensionsRequired": []
+    },
+    {
+      "file": "assets/open3d-upper.glb",
+      "externalUris": [],
+      "extensionsRequired": []
+    },
+    {
+      "file": "assets/open3d-joints.glb",
+      "externalUris": [],
+      "extensionsRequired": []
+    },
+    {
+      "file": "assets/female-urinary.glb",
+      "externalUris": [],
+      "extensionsRequired": []
+    },
+    {
+      "file": "assets/male-urinary.glb",
+      "externalUris": [],
+      "extensionsRequired": []
+    },
+    {
+      "file": "assets/female-heart.glb",
+      "externalUris": [],
+      "extensionsRequired": []
+    },
+    {
+      "file": "assets/male-heart.glb",
+      "externalUris": [],
+      "extensionsRequired": []
+    },
+    {
+      "file": "assets/female-lungs.glb",
+      "externalUris": [],
+      "extensionsRequired": []
+    },
+    {
+      "file": "assets/male-lungs.glb",
+      "externalUris": [],
+      "extensionsRequired": []
+    },
+    {
+      "file": "assets/female-liver.glb",
+      "externalUris": [],
+      "extensionsRequired": []
+    },
+    {
+      "file": "assets/male-liver.glb",
+      "externalUris": [],
+      "extensionsRequired": []
+    },
+    {
+      "file": "assets/female-pancreas.glb",
+      "externalUris": [],
+      "extensionsRequired": []
+    },
+    {
+      "file": "assets/male-pancreas.glb",
+      "externalUris": [],
+      "extensionsRequired": []
+    },
+    {
+      "file": "assets/female-intestine.glb",
+      "externalUris": [],
+      "extensionsRequired": []
+    },
+    {
+      "file": "assets/male-intestine.glb",
+      "externalUris": [],
+      "extensionsRequired": []
+    },
+    {
+      "file": "assets/female-colon.glb",
+      "externalUris": [],
+      "extensionsRequired": []
+    },
+    {
+      "file": "assets/male-colon.glb",
+      "externalUris": [],
+      "extensionsRequired": []
+    },
+    {
+      "file": "assets/male-stomach.glb",
+      "externalUris": [],
+      "extensionsRequired": []
+    },
+    {
+      "file": "assets/male-biliary.glb",
+      "externalUris": [],
+      "extensionsRequired": []
+    },
+    {
+      "file": "assets/female-spleen.glb",
+      "externalUris": [],
+      "extensionsRequired": []
+    },
+    {
+      "file": "assets/male-spleen.glb",
+      "externalUris": [],
+      "extensionsRequired": []
+    },
+    {
+      "file": "assets/female-lymph.glb",
+      "externalUris": [],
+      "extensionsRequired": []
+    },
+    {
+      "file": "assets/male-lymph.glb",
+      "externalUris": [],
+      "extensionsRequired": []
+    },
+    {
+      "file": "assets/female-thymus.glb",
+      "externalUris": [],
+      "extensionsRequired": []
+    },
+    {
+      "file": "assets/male-thymus.glb",
+      "externalUris": [],
+      "extensionsRequired": []
+    },
+    {
+      "file": "assets/male-adrenal.glb",
+      "externalUris": [],
+      "extensionsRequired": []
+    },
+    {
+      "file": "assets/male-pituitary.glb",
+      "externalUris": [],
+      "extensionsRequired": []
+    },
+    {
+      "file": "assets/female-brain.glb",
+      "externalUris": [],
+      "extensionsRequired": []
+    },
+    {
+      "file": "assets/male-brain.glb",
+      "externalUris": [],
+      "extensionsRequired": []
+    },
+    {
+      "file": "assets/female-spinal.glb",
+      "externalUris": [],
+      "extensionsRequired": []
+    },
+    {
+      "file": "assets/male-spinal.glb",
+      "externalUris": [],
+      "extensionsRequired": []
+    },
+    {
+      "file": "assets/female-uterus.glb",
+      "externalUris": [],
+      "extensionsRequired": []
+    },
+    {
+      "file": "assets/female-ovary.glb",
+      "externalUris": [],
+      "extensionsRequired": []
+    },
+    {
+      "file": "assets/male-testis.glb",
+      "externalUris": [],
+      "extensionsRequired": []
+    },
+    {
+      "file": "assets/male-epididymis.glb",
+      "externalUris": [],
+      "extensionsRequired": []
+    },
+    {
+      "file": "assets/male-deferens.glb",
+      "externalUris": [],
+      "extensionsRequired": []
+    },
+    {
+      "file": "assets/male-seminal.glb",
+      "externalUris": [],
+      "extensionsRequired": []
+    },
+    {
+      "file": "assets/male-prostate.glb",
+      "externalUris": [],
+      "extensionsRequired": []
+    },
+    {
+      "file": "assets/male-urethra.glb",
+      "externalUris": [],
+      "extensionsRequired": []
+    },
+    {
+      "file": "assets/female-vagina.glb",
+      "externalUris": [],
+      "extensionsRequired": []
+    },
+    {
+      "file": "assets/female-sternum.glb",
+      "externalUris": [],
+      "extensionsRequired": []
+    }
+  ],
+  "licenceAndCreditFiles": [
+    {
+      "file": "sources/BMFToolkit-LICENSE.txt",
+      "bytes": 1057,
+      "sha256": "6ec45e78555ea5fac185e3dbb644232cac36a7e2644041a1ed28b9f9e573b778"
+    },
+    {
+      "file": "sources/bp3d-adrenal/CREDIT.md",
+      "bytes": 636,
+      "sha256": "2266ea92c78c6344ea135b0d9f89a56b01ec429afd1e3c9544359e01c273bf9e"
+    },
+    {
+      "file": "sources/bp3d-adrenal/publisher-license.html",
+      "bytes": 14694,
+      "sha256": "f2d38d23259855d1af19a0090b02acfc808a69c6c48212a7b09fa69136846db9"
+    },
+    {
+      "file": "sources/bp3d-biliary/CREDIT.md",
+      "bytes": 778,
+      "sha256": "5014c7ac5122876254465ba778b58809d2619d743b642e0f91ee46a2b19d7432"
+    },
+    {
+      "file": "sources/bp3d-deferens/CREDIT.md",
+      "bytes": 900,
+      "sha256": "eea8a670ef687de80b1aab57b45c6c82f4da68a5ac1c22de67de8a9ed068617b"
+    },
+    {
+      "file": "sources/bp3d-deferens/publisher-license.html",
+      "bytes": 14694,
+      "sha256": "d20dda495332dd798ee1cadad201e21dfd7328a4b7bd2b6864c1b7a364314eea"
+    },
+    {
+      "file": "sources/bp3d-epididymis/CREDIT.md",
+      "bytes": 1020,
+      "sha256": "dfb73d7592a08fbf17d24ac79562a384b2dc5da6069a0f378d4ad8a1bd00a28c"
+    },
+    {
+      "file": "sources/bp3d-epididymis/publisher-license.html",
+      "bytes": 14694,
+      "sha256": "d20dda495332dd798ee1cadad201e21dfd7328a4b7bd2b6864c1b7a364314eea"
+    },
+    {
+      "file": "sources/bp3d-pituitary/CREDIT.md",
+      "bytes": 635,
+      "sha256": "f90f23ef6ec6df2e6cb95f3889e45511393f92703e8aafc9bbb72116832ad6ee"
+    },
+    {
+      "file": "sources/bp3d-pituitary/publisher-license.html",
+      "bytes": 14694,
+      "sha256": "f9403f851ffcf02ef8df6edd3685c3647ab3ca1153744aac176f9862e3af35bc"
+    },
+    {
+      "file": "sources/bp3d-seminal/CREDIT.md",
+      "bytes": 903,
+      "sha256": "cc0bdb881e8d1a2e55eaeab91a6dbb151a4a8083d0cdaddc11f00194d7e1ab2b"
+    },
+    {
+      "file": "sources/bp3d-seminal/publisher-license.html",
+      "bytes": 14694,
+      "sha256": "d20dda495332dd798ee1cadad201e21dfd7328a4b7bd2b6864c1b7a364314eea"
+    },
+    {
+      "file": "sources/bp3d-stomach/CREDIT.md",
+      "bytes": 678,
+      "sha256": "5dfa5bd1e0891c133a73eac97b8024bda86836bc7f1b8335ddd748722b2997f2"
+    },
+    {
+      "file": "sources/bp3d-testis/CREDIT.md",
+      "bytes": 965,
+      "sha256": "2af54f7b60f87f8404c6bccee4888cec7c629a5cfdb68593b4c87601e9efb67d"
+    },
+    {
+      "file": "sources/bp3d-testis/publisher-license.html",
+      "bytes": 14694,
+      "sha256": "d20dda495332dd798ee1cadad201e21dfd7328a4b7bd2b6864c1b7a364314eea"
+    },
+    {
+      "file": "sources/hra-brain/CREDIT.md",
+      "bytes": 865,
+      "sha256": "3c43bcea5878d6dd5512db00d72ca3ed5819f12570ea582a8100768fc45c1f3e"
+    },
+    {
+      "file": "sources/hra-colon/CREDIT.md",
+      "bytes": 852,
+      "sha256": "9beb24daf35041a3a30ac54ec396e69cc195972b62a75ee89fd1d55467642279"
+    },
+    {
+      "file": "sources/hra-heart/CREDIT.md",
+      "bytes": 1453,
+      "sha256": "584e7ae5fde00fac947fe7dc239c1e90b239753375aa9b4482bf141ec0007490"
+    },
+    {
+      "file": "sources/hra-intestine/CREDIT.md",
+      "bytes": 785,
+      "sha256": "9339b2b5bb0ddaab15b4fa84891e4cb712b48681e674c7ed1dbec72bc107bc78"
+    },
+    {
+      "file": "sources/hra-liver/CREDIT.md",
+      "bytes": 1297,
+      "sha256": "b78f9d9f8e724736bd0962cc359acd67edc5afc58f75d866be372608c19d3d59"
+    },
+    {
+      "file": "sources/hra-lungs/CREDIT.md",
+      "bytes": 1403,
+      "sha256": "69fcc451f3b239fd8ed28290c5d6ea74c44194325b0b0a73eaa244a8dd207075"
+    },
+    {
+      "file": "sources/hra-lymph/CREDIT.md",
+      "bytes": 551,
+      "sha256": "2b6df3e572cb9349a7925a360f16e2eb5f81dc2ff848dac3cd3b56c96b8bcfd0"
+    },
+    {
+      "file": "sources/hra-oral/CREDIT.md",
+      "bytes": 862,
+      "sha256": "eb195e6157ce8545fefe219096795470722555bf14f51dac0bdd6cc4d29ff042"
+    },
+    {
+      "file": "sources/hra-ovary/CREDIT.md",
+      "bytes": 736,
+      "sha256": "3d525ddc8d222a607e34d22d20c063d43ee10d3543b3eb7b7af66c39b436ad10"
+    },
+    {
+      "file": "sources/hra-pancreas/CREDIT.md",
+      "bytes": 778,
+      "sha256": "1368b79ac77e7a4d217aea4cee8c87613ce9773986996a48a87f3392b6e571ed"
+    },
+    {
+      "file": "sources/hra-prostate/CREDIT.md",
+      "bytes": 1694,
+      "sha256": "020c50ff5bce5b6c3f02ecb6c5a7ed9014de02432ec069628bd7c6ddc6ddba36"
+    },
+    {
+      "file": "sources/hra-spinal/CREDIT.md",
+      "bytes": 677,
+      "sha256": "7163cbf3f149677e8cd2276d4475a4bc4a25f078a2d4b25506c515e503e94de7"
+    },
+    {
+      "file": "sources/hra-spleen/CREDIT.md",
+      "bytes": 776,
+      "sha256": "74935ec7747648b080393c085a313db63ed0d6530e17841d34507d0e47100814"
+    },
+    {
+      "file": "sources/hra-sternum/CREDIT.md",
+      "bytes": 1408,
+      "sha256": "10934aecda95031d196ab140bbebc8940a9d353f3eaeeaa854ec1164055090a1"
+    },
+    {
+      "file": "sources/hra-thymus/CREDIT.md",
+      "bytes": 552,
+      "sha256": "5ac17ad274775689cb6e096e8d6c2f83a89f4da7a206ec72bc3895b8b4586094"
+    },
+    {
+      "file": "sources/hra-urethra/CREDIT.md",
+      "bytes": 1283,
+      "sha256": "352999f467647fc6de129ab3e8f7db4876ef642736ecbd54cccd1647329ceecc"
+    },
+    {
+      "file": "sources/hra-urethra/publisher-license-receipt.json",
+      "bytes": 1039,
+      "sha256": "77b127c290815900cb534d7b61d21f8b9a91f179af0aadaea38893ae8591a983"
+    },
+    {
+      "file": "sources/hra-urinary/CREDIT.md",
+      "bytes": 1328,
+      "sha256": "62671d4f6f60e9d02921c542c04759f6edb866dcdbd7dfee9ac8e90a65093c61"
+    },
+    {
+      "file": "sources/hra-uterus/CREDIT.md",
+      "bytes": 868,
+      "sha256": "71f37e914ede23af7a0af7080305c695f00feda791d716f139d7901fa59f46cc"
+    },
+    {
+      "file": "sources/hra-vagina/CREDIT.md",
+      "bytes": 1463,
+      "sha256": "d7374b3841214d6550090767b432a42dfce2f9d4133b8a5d9cff055966cdb6d7"
+    },
+    {
+      "file": "sources/open3d-joints/CREDIT.md",
+      "bytes": 2675,
+      "sha256": "d8b1597d67b21d5b99eda730a569cf088684d0c07d91e48b96458ae0d6df0b2c"
+    },
+    {
+      "file": "sources/open3d-limb/CREDIT.md",
+      "bytes": 1799,
+      "sha256": "056eadee60982a33cdf4e20b7e757c02e99d72dda352bf06831235f210440f6d"
+    },
+    {
+      "file": "sources/open3d-upper/CREDIT.md",
+      "bytes": 2390,
+      "sha256": "76d3c568dbc9322cfdc962cee280ba23a5605a33ed9a055c6c138501d0e688db"
+    },
+    {
+      "file": "sources/thyroid-coverage/CREDIT.md",
+      "bytes": 612,
+      "sha256": "a240c3743ce182c3f5b0e8a5d77e0e3dd5c7e9ecf47aaaad287ff1841c981dd7"
+    },
+    {
+      "file": "vendor/LICENSE",
+      "bytes": 1081,
+      "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601"
+    },
+    {
+      "file": "vendor/molstar/LICENSE",
+      "bytes": 1108,
+      "sha256": "eabd1831ed605a29cf9d7e60221c019c1bc026add81e3c0686ce5f24b3d4d500"
+    }
+  ],
+  "molstarVendorURLStrings": [
+    "http://alex.vlachos.com/graphics/Alex_Vlachos_Advanced_VR_Rendering_GDC2015.pdf",
+    "http://caniuse.com/#feat=webgl",
+    "http://dl.acm.org/citation.cfm?id=2386396",
+    "http://graphicrants.blogspot.com/2013/08/specular-brdf-reference.html",
+    "http://www.jcgt.org/published/0008/01/03/",
+    "http://www.w3.org/1998/Math/MathML",
+    "http://www.w3.org/1999/xhtml",
+    "http://www.w3.org/1999/xlink",
+    "http://www.w3.org/2000/svg",
+    "http://www.w3.org/XML/1998/namespace",
+    "https://blog.demofox.org/2020/05/25/casual-shadertoy-path-tracing-1-basic-camera-diffuse-emissive/",
+    "https://bugs.webkit.org/show_bug.cgi?id=244152",
+    "https://catlikecoding.com/unity/tutorials/advanced-rendering/depth-of-field/",
+    "https://cdn2.unrealengine.com/Resources/files/2013SiggraphPresentationsNotes-26915738.pdf",
+    "https://channelsdb2.biodata.ceitec.cz/api",
+    "https://data.pdbjlc1.pdbj.org/pub/pdb/data/structures/divided/mmCIF/${t.toLowerCase().substring(1,3)}/${t.toLowerCase()}.cif",
+    "https://data.rcsb.org/graphql",
+    "https://ds.litemol.org",
+    "https://files.rcsb.org/download/${t.toUpperCase()}.cif",
+    "https://files.rcsb.org/validation/view",
+    "https://files.wwpdb.org/pub/emdb/structures",
+    "https://ftp.ebi.ac.uk/pub/databases/emdb/structures/EMD-${o}/map/emd_${o}.map.gz",
+    "https://gist.github.com/bgolus/a07ed65602c009d5e2f753826e8078a0",
+    "https://github.com/0beqz/realism-effects/blob/v2-debug/src/ssgi/shader/ssgi.frag",
+    "https://github.com/BrutPitt/glslSmartDeNoise",
+    "https://github.com/equinor/glsl-float-to-rgba",
+    "https://github.com/graphitemaster/normals_revisited",
+    "https://github.com/ihmeuw/glsl-rgba-to-float",
+    "https://github.com/kosua20/Rendu",
+    "https://github.com/remarkjs/react-markdown/blob/main/changelog.md",
+    "https://github.com/syntax-tree/hast-util-to-jsx-runtime",
+    "https://github.com/tsherif/webgl2examples",
+    "https://github.com/zeux/niagara",
+    "https://gpuopen.com/fsr",
+    "https://interplayoflight.wordpress.com/2022/03/26/raytraced-global-illumination-denoising/",
+    "https://jcgt.org/published/0009/03/02/",
+    "https://maps.rcsb.org/em/${n.params.provider.id.toLowerCase()}/cell?detail=${n.params.detail}",
+    "https://maps.rcsb.org/x-ray/${n.params.provider.id.toLowerCase()}/cell?detail=${n.params.detail}",
+    "https://mmikk.github.io/papers3d/mm_sfgrad_bump.pdf",
+    "https://models.rcsb.org/${t.toUpperCase()}.bcif",
+    "https://molstar.org",
+    "https://panoskarabelas.com/posts/screen_space_shadows/",
+    "https://pdb-ihm.org/bcif/${g.toLowerCase()}.bcif",
+    "https://pdb-ihm.org/bcif/${m}.bcif",
+    "https://pdb-ihm.org/cif/${g.toLowerCase()}.cif",
+    "https://pdb-ihm.org/cif/${m}.cif",
+    "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/CID/${g.trim()}/record/SDF/?record_type=3d",
+    "https://reactjs.org/docs/error-decoder.html?invariant=",
+    "https://seblagarde.files.wordpress.com/2015/07/course_notes_moving_frostbite_to_pbr_v32.pdf",
+    "https://swissmodel.expasy.org/repository/uniprot/${g.toUpperCase()}.pdb",
+    "https://webchem.ncbr.muni.cz/molstar-state",
+    "https://www.alphafold.ebi.ac.uk/api/prediction/${g.toUpperCase()}",
+    "https://www.ebi.ac.uk/emdb/api/entry/map/${r}",
+    "https://www.ebi.ac.uk/pdbe/api/emdb/entry/map/${r}",
+    "https://www.ebi.ac.uk/pdbe/api/pdb/entry/summary/${r}",
+    "https://www.ebi.ac.uk/pdbe/api/validation/residuewise_outlier_summary/entry/",
+    "https://www.ebi.ac.uk/pdbe/coordinates/files/${n.params.provider.id.toLowerCase()}.ccp4",
+    "https://www.ebi.ac.uk/pdbe/coordinates/files/${n.params.provider.id.toLowerCase()}_diff.ccp4",
+    "https://www.ebi.ac.uk/pdbe/densities/emd/${n.params.provider.id.toLowerCase()}/cell?detail=${n.params.detail}",
+    "https://www.ebi.ac.uk/pdbe/densities/x-ray/${n.params.provider.id.toLowerCase()}/cell?detail=${n.params.detail}",
+    "https://www.ebi.ac.uk/pdbe/entry-files/download/${t.toLowerCase()}.bcif",
+    "https://www.ebi.ac.uk/pdbe/static/entry/${t.toLowerCase()}.cif",
+    "https://www.ebi.ac.uk/pdbe/static/entry/${t.toLowerCase()}_updated.cif",
+    "https://www.ebi.ac.uk/pdbe/static/entry/1cbs_updated.cif",
+    "https://www.modelarchive.org/doi/10.5452/${g.toLowerCase()}.cif",
+    "https://www.pcg-random.org/",
+    "https://www.shadertoy.com/view/3s33zj",
+    "https://www.shadertoy.com/view/4djSRW",
+    "https://www.shadertoy.com/view/4lcSRn",
+    "https://www.shadertoy.com/view/ftsXzM",
+    "https://www.shadertoy.com/view/stXSWB",
+    "https://www.unrealengine.com/blog/physically-based-shading-on-mobile",
+    "https://www.w3.org/TR/WCAG21/#dfn-relative-luminance",
+    "https://zenodo.org/api/records/${this.state.recordValues.record}"
+  ],
+  "molecularEntryFiles": [
+    "assets/molecules/5le5.cif",
+    "assets/molecules/3n0i.cif"
+  ],
+  "findings": [
+    {
+      "id": "local-core",
+      "status": "static-supported",
+      "claim": "App-owned automatic loaders use local data, GLB, SVG, microscopy and mmCIF assets; literal HTML/CSS automatic-resource references contain no remote URLs."
+    },
+    {
+      "id": "molecular-defaults",
+      "status": "browser-unverified",
+      "claim": "Molecule wrappers disable extensions and volume streaming and load local mmCIF files. Vendored Molstar still contains remote endpoints/defaults, so static inspection alone cannot prove zero attempted requests or offline WebGL success."
+    },
+    {
+      "id": "local-server",
+      "status": "required",
+      "claim": "ES modules/fetch/import maps need a loopback HTTP origin. Opening index.html via file:// is not a supported offline launch."
+    },
+    {
+      "id": "outbound-links",
+      "status": "intentional-online-extras",
+      "claim": "Academic citation/DOI/licence/official original-source/wwPDB validation-report anchors can require internet if clicked. Remote URLs in evidence/source JSON are provenance, not automatically fetched by the app loaders examined."
+    },
+    {
+      "id": "browser-state",
+      "status": "origin-bound",
+      "claim": "Saved views/progress remain browser-local and origin-specific. Stable loopback hostname/port matters; cloud browser progress is not automatically transferred."
+    },
+    {
+      "id": "full-tongue",
+      "status": "separate-retained-source",
+      "claim": "The exact full tongue selection is archived outside dist. Copy it plus attribution into the offline package; dist oral.html alone provides only projections."
+    }
+  ],
+  "limitations": [
+    "No browser traffic capture, rendering, worker execution, clipboard, storage, nativeMac/iPad or accessibility verification.",
+    "Vendored libraries include dormant remote capabilities and many unused modules; URL-string occurrence is not proof of runtime access.",
+    "Literal-resource scanning does not resolve every dynamic JS template; source/API expressions and relevant runtime manifests were separately inspected."
+  ]
+}
