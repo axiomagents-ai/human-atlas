@@ -1,5 +1,5 @@
 {
-  "release": "0.44.0",
+  "release": "0.45.0",
   "asOf": "2026-10-27",
   "files": [
     {
@@ -39,8 +39,8 @@
     },
     {
       "file": "app.js",
-      "bytes": 69607,
-      "sha256": "7f1e2601e4fe5cb63cf8e94f83373282d00a8e6f1a2b0ec2c2b7ba851035e2ab"
+      "bytes": 70042,
+      "sha256": "a5c1fb4fa90a2e9bb6bca0c049202d248d186f37bdb9e913f650b406b44427db"
     },
     {
       "file": "assets/bone-tissue/genthial-2017-figure8.jpg",
@@ -1284,8 +1284,8 @@
     },
     {
       "file": "data/phase-status.json",
-      "bytes": 38451,
-      "sha256": "fad63477629aa13e21d8b61e3c0ae73344d82f3f3a5d16c22eeaf83f9ce9c207"
+      "bytes": 38887,
+      "sha256": "d070186e2ec2eb3251f544f41a23fbd44566ee5d59faf236d85dcab34a8f4dc6"
     },
     {
       "file": "data/pituitary-browser-check.json",
@@ -1359,8 +1359,8 @@
     },
     {
       "file": "data/review-register.json",
-      "bytes": 98033,
-      "sha256": "b9f3634e635565b3e4338feabcd3785bdafa36db08b66b74dae2d37d58775c10"
+      "bytes": 99020,
+      "sha256": "424da54ec8798acd9feaeef4b207614e2dc4a62ab454e3299bcf40db6b8d654b"
     },
     {
       "file": "data/review-targets.json",
@@ -1375,12 +1375,37 @@
     {
       "file": "data/runtime-retention-check.json",
       "bytes": 633,
-      "sha256": "5d02c1628c04b525a94f4828ec546afa8d558c9d9a86d3fecf5715e23f32f1dd"
+      "sha256": "dd77313678bbde39f7bc6dcbecbc1be9112cfdc6ebf99e6d6132a977a2b20a33"
     },
     {
       "file": "data/runtime-retention.json",
       "bytes": 2248,
       "sha256": "f2db27c32464392ed855ee0ee933cd1b74f684577f2323ee78dc3fd9a3eb26c8"
+    },
+    {
+      "file": "data/salivary-check.json",
+      "bytes": 632,
+      "sha256": "864b2506a7ad0bf39e7e2a356ae819f46bb8d5db015f7727aaec33147f8edb9e"
+    },
+    {
+      "file": "data/salivary-evidence.json",
+      "bytes": 1503,
+      "sha256": "35eff1ce6ad0595ec59a029b5697bbc9d64d85ed675d9bb1513d79347ea8b54c"
+    },
+    {
+      "file": "data/salivary-sources.json",
+      "bytes": 4484,
+      "sha256": "14df5206977b04a0a4e3025e1c4b902ad7857a831d2438e75b46c7f11f7f854e"
+    },
+    {
+      "file": "data/salivary-viewer-check.json",
+      "bytes": 556,
+      "sha256": "d1edf55f2e41c854a3daa8a3eade57655a153acf2f4cdb41ec4e903873c731a0"
+    },
+    {
+      "file": "data/salivary.json",
+      "bytes": 7821,
+      "sha256": "0606d3eb6f993aa3801e933b8d2b7e6030ac2e7e7577dfcdb9d68f305d24b9b6"
     },
     {
       "file": "data/seminal-browser-check.json",
@@ -1994,8 +2019,8 @@
     },
     {
       "file": "index.html",
-      "bytes": 15695,
-      "sha256": "c056a446dd143d1cddad613454d1c6ca4d37a0d6ccc1bd99759fcce481e4d82c"
+      "bytes": 15842,
+      "sha256": "4a483e8478422e799132354433230a69941b0725a4a542e17a7dadc161462007"
     },
     {
       "file": "intestine-content.js",
@@ -2264,8 +2289,8 @@
     },
     {
       "file": "offline.html",
-      "bytes": 4624,
-      "sha256": "4845e453a69f36289705630cf458d34c03c764bde300a5b3b8a202a9bea0e346"
+      "bytes": 4714,
+      "sha256": "aeae0d87fd39f42c8199478022b0f72e7d8fb5bd8762706ab053f173cd5418f7"
     },
     {
       "file": "oral-content.js",
@@ -2486,6 +2511,16 @@
       "file": "review.js",
       "bytes": 5322,
       "sha256": "a8d48ffb44a8b9de4b188d22ccdfff78b58ceeaefd169595e30ba31a029a04d4"
+    },
+    {
+      "file": "salivary.html",
+      "bytes": 9677,
+      "sha256": "ce519515d1ddbee69d40b76b34d749d1b24cd51917423a4e7b7142dc13f916a7"
+    },
+    {
+      "file": "salivary.js",
+      "bytes": 1775,
+      "sha256": "d151bcbaa84bf659f4399cd997980fee075988dc2dcd6b672293b30dc6c8c587"
     },
     {
       "file": "seminal-content.js",
@@ -5206,6 +5241,11 @@
       "file": "sources/hra-prostate/sources.json",
       "bytes": 1043,
       "sha256": "5981b69795a303d8382f71f8c3fd97df6f422ffe9b99bb0d1a4b6d3a019feb82"
+    },
+    {
+      "file": "sources/hra-salivary/CREDIT.md",
+      "bytes": 1076,
+      "sha256": "ec35de611be7061adadf7958797712c8e82a482a01007889836873d126d9427d"
     },
     {
       "file": "sources/hra-spinal/audit.json",

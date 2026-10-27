@@ -16,7 +16,10 @@ for p in sorted((R/'offline/app').glob('*')):
 source=R/'docs/source-archive/hra-oral/hra-tongue/selected-source.glb';raw=source.read_bytes();assert len(raw)==16646736 and H(raw)=='33d747da33bd2c647b268e554e4489b6cea20ae702a428488ecc766a7ff54de4';file=atlas/'assets/offline-tongue-source.glb';file.write_bytes(raw)
 asset={'file':'assets/offline-tongue-source.glb','bytes':len(raw),'sha256':H(raw),'objects':5,'positions':555960,'triangles':276246,'source':'hra-oral','changes':'No array/geometry/index/material-value changes in retained source GLB; local viewer uses teaching display materials.'}
 assets=J(atlas/'data/assets.json');assets.append(asset);(atlas/'data/assets.json').write_text(json.dumps(assets,indent=2)+'\n')
-local={'release':version,'edition':'portable-offline-prototype','nativeApplication':False,'requirements':['Python3.10+','Modern browser; WebGL2 for3D'],'coreAssetsLocal':True,'externalConnectionsPolicy':"connect-src 'self'",'citationsRequireInternet':True,'tongueAsset':asset,'browserTested':False,'deviceTested':False,'medicalApproval':False};(atlas/'data/offline-edition.json').write_text(json.dumps(local,indent=2)+'\n')
+salivary_source=R/'docs/source-archive/salivary-candidates/selected-source.glb';salivary_raw=salivary_source.read_bytes();assert len(salivary_raw)==4060040 and H(salivary_raw)=='5ad9059db8e5b470b5f0081f2b39542c927b6e8750744ae3b01746381466a18c';(atlas/'assets/offline-salivary-source.glb').write_bytes(salivary_raw)
+salivary_asset={'file':'assets/offline-salivary-source.glb','bytes':len(salivary_raw),'sha256':H(salivary_raw),'objects':6,'positions':79452,'triangles':39470,'source':'hra-salivary','changes':'Exact selected-source arrays, source index types, hierarchy and original material values; teaching display materials only.'}
+assets.append(salivary_asset);(atlas/'data/assets.json').write_text(json.dumps(assets,indent=2)+'\n')
+local={'release':version,'edition':'portable-offline-prototype','nativeApplication':False,'requirements':['Python3.10+','Modern browser; WebGL2 for3D'],'coreAssetsLocal':True,'externalConnectionsPolicy':"connect-src 'self'",'citationsRequireInternet':True,'tongueAsset':asset,'salivaryAsset':salivary_asset,'browserTested':False,'deviceTested':False,'medicalApproval':False};(atlas/'data/offline-edition.json').write_text(json.dumps(local,indent=2)+'\n')
 # The downloaded runtime adds a local-only navigation link; the hosted page remains a projection study.
 p=atlas/'oral.html';s=p.read_text();s=s.replace('</footer>','<p><a href="offline-tongue.html">Open full-quality local3Dsource →</a></p></footer>');p.write_text(s)
 head=subprocess.check_output(['git','rev-parse','HEAD'],cwd=R,text=True).strip();dirty=bool(subprocess.check_output(['git','status','--porcelain'],cwd=R,text=True).strip());files=[]
@@ -24,7 +27,7 @@ for p in sorted(root.rglob('*')):
  if p.is_symlink():raise ValueError('No symlinks in output.')
  if not p.is_file():continue
  raw=p.read_bytes();files.append({'file':str(p.relative_to(root)),'bytes':len(raw),'sha256':H(raw)})
-manifest={'release':version,'sourceCommit':head,'sourceTreeDirtyAtBuild':dirty,'edition':'portable-offline-prototype','runtimeModelGLBs':52,'baseRuntimeModelGLBs':51,'additionalExactTongueGLB':asset,'files':files,'manifestSelfHashExcluded':True,'browserTested':False,'medicalApproval':False};(root/'package-manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
+manifest={'release':version,'sourceCommit':head,'sourceTreeDirtyAtBuild':dirty,'edition':'portable-offline-prototype','runtimeModelGLBs':53,'baseRuntimeModelGLBs':51,'additionalExactTongueGLB':asset,'additionalExactSalivaryGLB':salivary_asset,'files':files,'manifestSelfHashExcluded':True,'browserTested':False,'medicalApproval':False};(root/'package-manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
 archive=out/(name+'.zip')
 with zipfile.ZipFile(archive,'x',compression=zipfile.ZIP_DEFLATED,compresslevel=6) as z:
  for p in sorted(root.rglob('*')):

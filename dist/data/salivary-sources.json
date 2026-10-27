@@ -1,0 +1,58 @@
+[
+  {
+    "id": "sg-columbia",
+    "title": "Columbia University \u00b7 major salivary glands",
+    "url": "https://histologylab.ctl.columbia.edu/lab17/major-salivary-glands/",
+    "use": "Adult parotid has serous secretory endpieces. Submandibular is mixed and mostly serous; sublingual is mixed with a strong mucous component. Secretory units drain through intercalated, striated and larger excretory ducts. Myoepithelial cells lie outside secretory cells and inside their basal lamina.",
+    "specimen": "Teaching manual; #40 parotid and #41 sublingual H&E examples. The legacy manual identifies the parotid slide as monkey or rabbit, while stating the adult-human secretory pattern. The current page does not name that slide species.",
+    "limitations": "Paraphrased general relationships only; no source-registered human microscopy, exact cell percentages, secretion rates or proof of duct continuity in the retained 3D model. Pale mucous-cell staining is preparation-sensitive.",
+    "publication": "Current page date not supplied; legacy laboratory manual directory 2009.",
+    "license": "Current site: content CC BY-SA 4.0, code GNU GPLv3. No prose or artwork copied into runtime.",
+    "accessed": "2026-10-27",
+    "retrieval": "Exact publisher HTML retained; HTTP 200.",
+    "reviewStatus": "draft",
+    "expertReviewer": null
+  },
+  {
+    "id": "sg-basel-sublingual",
+    "title": "University of Basel \u00b7 human sublingual gland",
+    "url": "https://tales.nmc.unibas.ch/en/histology-12/drusen-allgemeine-histologie-40/sublingual-gland-233",
+    "use": "Human H&E example of predominantly mucous endpieces with pale cytoplasm and basal flattened nuclei; intercalated and striated ducts are relatively few and short. Larger excretory ducts occur in connective tissue septa.",
+    "specimen": "Explicitly human sublingual gland, H&E.",
+    "limitations": "One teaching specimen, not a population measurement or atlas-registered tissue. Relative duct prominence is qualitative; do not assert complete absence of striated ducts or fixed serous/mucous proportions.",
+    "publication": "Publication and collection dates not stated.",
+    "license": "Page credits University of Basel; no explicit reusable artwork licence asserted. Facts paraphrased only.",
+    "accessed": "2026-10-27",
+    "retrieval": "Exact publisher HTML retained; HTTP 200.",
+    "reviewStatus": "draft",
+    "expertReviewer": null
+  },
+  {
+    "id": "sg-basel-submandibular",
+    "title": "University of Basel \u00b7 human submandibular gland",
+    "url": "https://tales.nmc.unibas.ch/en/histology-12/drusen-allgemeine-histologie-40/submandibular-gland-1-235",
+    "use": "Human mixed-gland example with mainly serous acini and additional mucous tubules. Lobules are separated by connective tissue septa; striated ducts lie within lobules and have basal membrane infoldings with mitochondria.",
+    "specimen": "Explicitly human submandibular gland, H&E.",
+    "limitations": "No fixed cell ratio, universal nuclear position or measured transport model. Conventional demilune appearances do not establish the living three-dimensional cell arrangement.",
+    "publication": "Publication and collection dates not stated.",
+    "license": "Page credits University of Basel; no explicit reusable artwork licence asserted. Facts paraphrased only.",
+    "accessed": "2026-10-27",
+    "retrieval": "Exact publisher HTML retained; HTTP 200.",
+    "reviewStatus": "draft",
+    "expertReviewer": null
+  },
+  {
+    "id": "sg-nidcr",
+    "title": "NIH NIDCR \u00b7 major salivary-gland locations",
+    "url": "https://www.nidcr.nih.gov/health-info/saliva-salivary-gland-disorders",
+    "use": "Three major pairs: parotid near the ear, submandibular below the jaw and sublingual beneath the tongue. These glands release saliva to the mouth through ducts; numerous minor glands also contribute.",
+    "specimen": "Public NIH educational overview; not a specific specimen.",
+    "limitations": "General location labels only. This does not identify source mesh parts, establish patent ducts or prove completeness of a selected geometry packet. No diagnosis or treatment content reused.",
+    "publication": "Page last reviewed October 2024.",
+    "license": "Government educational reference. No artwork or text passage copied; third-party rights not assumed.",
+    "accessed": "2026-10-27",
+    "retrieval": "Exact publisher HTML retained; HTTP 200.",
+    "reviewStatus": "draft",
+    "expertReviewer": null
+  }
+]

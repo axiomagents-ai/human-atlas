@@ -1,0 +1,13 @@
+# Retained major salivary gland source audit
+
+Six named surfaces are present under mouth node493 → major salivary gland494 in the pinned HRA united-female v1.10 assembly. Source nodes496/497 are left/right submandibular;499/500 right/left parotid;502/503 right/left sublingual. Names, exact ontology IDs and source extras remain in inventory.json and audit.json.
+
+The exact selected GLB retains 79,452 positions, all normals/tangents/UV coordinates and 39,470 ordered triangles. Original indices are UInt16, source materials64–66 are plain PBR factors and there are no texture/image objects in this assembly. Every attribute's raw bytes and original metadata are retained. Original ancestor and selected-node transforms are absent. The original hierarchy is kept from major-gland root494; source indices and accessor buffer offsets/references are relocated only. No simplification, repair, registration, inferred ducts or microscopic geometry is added.
+
+Assembly citation: Browne, Kristen, and Heidi Schlehlein. 2026. *3D Reference Organ Set for Female, v1.10*. https://doi.org/10.48539/HBM637.DWBM.744. CC BY4.0. Source assembly date15June2026; graph date9June2026. Metadata/publisher provenance remains in ../hra-oral/retained-assembly-provenance and full original compressed chunks in ../hra-vagina/archive. No dedicated mouth/salivary metadata was acquired or inferred; upstream assembly reviewers have not approved Human Atlas.
+
+Named gland surfaces do not establish minor gland coverage, acini, histological ducts, patent excretory ducts, nerves, blood vessels, measured secretion or independent scientific acceptance. Coordinates are retained but not registered to the older female overview or BodyParts3D male anatomy. Indexed and exact-coordinate topology are numerical source descriptions rather than completeness findings; no triangle intersection test was run.
+
+BP3D matches in the retained isa_element_parts table identify four named submandibular/sublingual FJ candidates only. They do not establish downloaded source geometry and were not used for this selected GLB. The bounded scan found no parotid row in that exact table; this is not a claim that parotid geometry is absent from all BP3D releases.
+
+Reproduce with audit_salivary.py, then independently check with check_salivary.py. The latter separately decodes original/selected GLBs, compares all30attribute/index arrays and source metadata/material values, and verifies indexed edge/component counts through a separate graph traversal. Full original data is reconstructed in memory only. All output remains source/research material; no browser, target-device, gland-function or scientific acceptance is asserted.

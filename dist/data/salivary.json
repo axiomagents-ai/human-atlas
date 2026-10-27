@@ -1,0 +1,218 @@
+[
+  {
+    "id": "sg-female-496",
+    "name": "Left submandibular gland",
+    "sourceName": "VH_F_submandibular_gland_L",
+    "sourceConcept": "FMA:59803",
+    "reference": "female",
+    "side": "left",
+    "gland": "submandibular",
+    "sourceNode": 496,
+    "sourceMesh": 446,
+    "vertices": 788,
+    "triangles": 394,
+    "sourceIndexComponentType": 5123,
+    "sourceMaterialIndex": 64,
+    "bounds": [
+      [
+        0.02020236849784851,
+        0.6524520516395569,
+        -0.04164647310972214
+      ],
+      [
+        0.04647403582930565,
+        0.6868534684181213,
+        -0.019790105521678925
+      ]
+    ],
+    "ancestorTransformsAbsent": true,
+    "sourceAttributeHashes": {
+      "POSITION": "a79dd5484fa559e00e730b882706d84730ab895b7b9b5efb70413e5b237bd1df",
+      "TANGENT": "ad7d9e85c9f414cbcbea9e98b3c156e1b71c34088b1faffa97daaf0c9b73ae5d",
+      "NORMAL": "a31a297ec36d0af0eb562418a686319251337d3e10e8f6abf9e4c93b304d41a5",
+      "TEXCOORD_0": "9295b37980a9d6cbacb187b351e7a472018e680e239b4e28b0335f7bd5aee6cb",
+      "indices": "b847c229c274e5bfb23f01e1eb008d32c2c95e9affe91ee8ce4a2b45d02ec692"
+    },
+    "labelNote": "Source label and side are retained from the female HRA assembly. This surface is not a labelled duct system, microscopic tissue map or proof of gland completeness."
+  },
+  {
+    "id": "sg-female-497",
+    "name": "Right submandibular gland",
+    "sourceName": "VH_F_submandibular_gland_R",
+    "sourceConcept": "FMA:59802",
+    "reference": "female",
+    "side": "right",
+    "gland": "submandibular",
+    "sourceNode": 497,
+    "sourceMesh": 447,
+    "vertices": 848,
+    "triangles": 424,
+    "sourceIndexComponentType": 5123,
+    "sourceMaterialIndex": 64,
+    "bounds": [
+      [
+        -0.05232410132884979,
+        0.6457753777503967,
+        -0.03832394629716873
+      ],
+      [
+        -0.029914282262325287,
+        0.6857935786247253,
+        -0.015334777534008026
+      ]
+    ],
+    "ancestorTransformsAbsent": true,
+    "sourceAttributeHashes": {
+      "POSITION": "59f550f72f3a60cb93cf064f9ee195b1a21402dae338cb580da26d3af20c9ede",
+      "TANGENT": "24c30b5b1f8e85c9a8f51a2983d7f7ef504b752854c4c6c1e7a877e6bc506389",
+      "NORMAL": "acc9926fb11e84600c8106833186251dc9b558ad86b25ac6607b0342f23c4b76",
+      "TEXCOORD_0": "a2f40cf20b301fae08bcbd1010b14e33e530a4844db26b16b62cf42e86f4797a",
+      "indices": "313983dce49f4f74043bb49e3c4fa4d477a32980b2136c6e9a5f5dff0d1d6b0e"
+    },
+    "labelNote": "Source label and side are retained from the female HRA assembly. This surface is not a labelled duct system, microscopic tissue map or proof of gland completeness."
+  },
+  {
+    "id": "sg-female-499",
+    "name": "Right parotid gland",
+    "sourceName": "VH_F_parotid_gland_R",
+    "sourceConcept": "FMA:59797",
+    "reference": "female",
+    "side": "right",
+    "gland": "parotid",
+    "sourceNode": 499,
+    "sourceMesh": 448,
+    "vertices": 5964,
+    "triangles": 2982,
+    "sourceIndexComponentType": 5123,
+    "sourceMaterialIndex": 65,
+    "bounds": [
+      [
+        -0.07904437929391861,
+        0.6557425260543823,
+        -0.0750398263335228
+      ],
+      [
+        -0.0399039052426815,
+        0.7473281025886536,
+        -0.011837434954941273
+      ]
+    ],
+    "ancestorTransformsAbsent": true,
+    "sourceAttributeHashes": {
+      "POSITION": "8a9eeca5ae296ad62a768cf9fe03ab05ba1c0ef81cf5649aa7228f713dea4ab3",
+      "TANGENT": "79b5243c7b4a8d011bd0a1f4e93203f2cc5fcd31f3a97537a8e0f0747554ca2c",
+      "NORMAL": "55c89485fa047a6851dfa472ead690cbb3d6c5ab8aeb3cbf5f9bdb745425cec6",
+      "TEXCOORD_0": "2a825c9f40e4381fd82b20ef579b3ce2fb9aff056ab411f63753b9fb9f2d60ef",
+      "indices": "25d404e7ebc8855f84cd422e77625bd04a38d92bb796a1978debf906251685f2"
+    },
+    "labelNote": "Source label and side are retained from the female HRA assembly. This surface is not a labelled duct system, microscopic tissue map or proof of gland completeness."
+  },
+  {
+    "id": "sg-female-500",
+    "name": "Left parotid gland",
+    "sourceName": "VH_F_parotid_gland_L",
+    "sourceConcept": "FMA:59798",
+    "reference": "female",
+    "side": "left",
+    "gland": "parotid",
+    "sourceNode": 500,
+    "sourceMesh": 449,
+    "vertices": 6828,
+    "triangles": 3414,
+    "sourceIndexComponentType": 5123,
+    "sourceMaterialIndex": 65,
+    "bounds": [
+      [
+        0.029008368030190468,
+        0.6605625748634338,
+        -0.07469795644283295
+      ],
+      [
+        0.06595569103956223,
+        0.7541292309761047,
+        -0.01583201438188553
+      ]
+    ],
+    "ancestorTransformsAbsent": true,
+    "sourceAttributeHashes": {
+      "POSITION": "bf1e4ba2540bba6cbcf1749939aed87ba7d0cabc40f3a87eeb40f112bd728c1b",
+      "TANGENT": "4b8a1e0b4262f9bdfe669019d9a2abd34b875176ef401d1b5ed7d3e916a3d997",
+      "NORMAL": "4ff39ccec3eedf5f48cc9828b03dfb0ec8d27ded4de6fc3fd1b05d78bbfdfac3",
+      "TEXCOORD_0": "7d03f00350c5a10d0a9fee60e639314569966a613479bc7fedf7669dd5689ca6",
+      "indices": "379f5169274be52f1285aad9c25fe48959dbcf4ab6458889ec30b77e0af40df2"
+    },
+    "labelNote": "Source label and side are retained from the female HRA assembly. This surface is not a labelled duct system, microscopic tissue map or proof of gland completeness."
+  },
+  {
+    "id": "sg-female-502",
+    "name": "Right sublingual gland",
+    "sourceName": "VH_F_sublingual_gland_R",
+    "sourceConcept": "FMA:59804",
+    "reference": "female",
+    "side": "right",
+    "gland": "sublingual",
+    "sourceNode": 502,
+    "sourceMesh": 450,
+    "vertices": 32512,
+    "triangles": 16128,
+    "sourceIndexComponentType": 5123,
+    "sourceMaterialIndex": 64,
+    "bounds": [
+      [
+        -0.034276578575372696,
+        0.6700812578201294,
+        -0.01875266060233116
+      ],
+      [
+        -0.005916862282902002,
+        0.690574049949646,
+        0.01855503022670746
+      ]
+    ],
+    "ancestorTransformsAbsent": true,
+    "sourceAttributeHashes": {
+      "POSITION": "d9194753e5c4dc44ff71df8ea6665808a4a847e25c36c03ac6c63a2d1eae0e19",
+      "TANGENT": "f66c305f75deb0678efbacc05906d2d3eaebd78d6b2770663d98dd702133b037",
+      "NORMAL": "d3a2cfee70c982d4032d3d3e8da5d8a3fb625080a8f031f4f0d135e9bc95fc15",
+      "TEXCOORD_0": "305b4b5b822155d39160d03aaf9b8c0ec0b6e125d5bd63ce9d80d2525a84fc2f",
+      "indices": "486a1d672340439b683973f5f05bc392c5f230637103f5909bc9f47bcb2dbd41"
+    },
+    "labelNote": "Source label and side are retained from the female HRA assembly. This surface is not a labelled duct system, microscopic tissue map or proof of gland completeness."
+  },
+  {
+    "id": "sg-female-503",
+    "name": "Left sublingual gland",
+    "sourceName": "VH_F_sublingual_gland_L",
+    "sourceConcept": "FMA:59805",
+    "reference": "female",
+    "side": "left",
+    "gland": "sublingual",
+    "sourceNode": 503,
+    "sourceMesh": 451,
+    "vertices": 32512,
+    "triangles": 16128,
+    "sourceIndexComponentType": 5123,
+    "sourceMaterialIndex": 66,
+    "bounds": [
+      [
+        -0.0001224899315275252,
+        0.670055627822876,
+        -0.019658593460917473
+      ],
+      [
+        0.02549041621387005,
+        0.6896162033081055,
+        0.019900931045413017
+      ]
+    ],
+    "ancestorTransformsAbsent": true,
+    "sourceAttributeHashes": {
+      "POSITION": "ceaad4faac6fd789143a5137ff063131b1158563c55b65b742569d9bf8eb2d3d",
+      "TANGENT": "abe04538adce0c788f30fb1626f965deeaf6e4d1cae76b04788ca6e2df889753",
+      "NORMAL": "de09e82f26bb184d4a219445e52fbfce8edbc380a8ed43b1d10a94b13473b894",
+      "TEXCOORD_0": "dcf27365a5cba56795420d6fd360433f6f313f37c0e1a9a527d3d3f72d196498",
+      "indices": "486a1d672340439b683973f5f05bc392c5f230637103f5909bc9f47bcb2dbd41"
+    },
+    "labelNote": "Source label and side are retained from the female HRA assembly. This surface is not a labelled duct system, microscopic tissue map or proof of gland completeness."
+  }
+]

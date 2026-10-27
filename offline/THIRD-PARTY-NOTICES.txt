@@ -7,7 +7,7 @@ This inventory is not an expert/legal approval or a replacement for those exact 
 Three.js r180: MIT; atlas/vendor/LICENSE.
 Mol*5.7.0: MIT; atlas/vendor/molstar/LICENSE.
 BMFToolkit selected reference: zlib; atlas/sources/BMFToolkit-LICENSE.txt.
-HRA/HuBMAP reference models and full tongue source: CC BY4.0 in per-module credits.
+HRA/HuBMAP reference models and full tongue and salivary sources: CC BY4.0 in per-module credits.
   Tongue: Browne, Kristen, and Heidi Schlehlein.2026.
   3D Reference Organ Set for Female,v1.10. DOI10.48539/HBM637.DWBM.744.
   Five exact source objects; original coordinates/normals/indices/material values retained.
@@ -24,10 +24,14 @@ Selected research figures: individual source licences/attribution retained in th
 Original Human Atlas teaching text/vector diagrams: CC BY4.0 as credited per module.
 Academic references are cited for facts; textbook diagrams/passages are not copied.
 
-41 existing runtime licence/credit records and all source/evidence manifests remain
-included unchanged. The machine-readable local package manifest covers every shipped
+42 runtime licence/credit records and all source/evidence manifests remain
+included with their original terms. Salivary credit: atlas/sources/hra-salivary/CREDIT.md. The machine-readable local package manifest covers every shipped
 file except itself. Upstream source review does not approve this app. All independent
 scientific, device, accessibility, learner, operational and release acceptance gates remain open.
 
 The launcher uses Python's standard library already installed by the user. Python and
 browser runtimes are not redistributed in this ZIP. There are no pip/npm dependencies.
+
+Six major salivary gland sources: same Browne/Schlehlein2026 assembly, CC BY4.0.
+All source positions/normals/tangents/UVs/orderedindices and material values retained;
+reference claims are paraphrased, no external histology artwork bundled.

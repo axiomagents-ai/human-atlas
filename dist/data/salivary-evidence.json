@@ -1,0 +1,33 @@
+{
+  "release": "0.45.0",
+  "scope": "Bounded source inventory and offline full-quality source view; separate primary histology reference comparison, no new microscopic geometry.",
+  "records": 6,
+  "positions": 79452,
+  "triangles": 39470,
+  "sourceAssembly": "HRA united-female v1.10",
+  "sourceDOI": "https://doi.org/10.48539/HBM637.DWBM.744",
+  "sourceArchive": "docs/source-archive/salivary-candidates",
+  "selectedSourceGLB": {
+    "file": "selected-source.glb",
+    "bytes": 4060040,
+    "sha256": "5ad9059db8e5b470b5f0081f2b39542c927b6e8750744ae3b01746381466a18c",
+    "allFourAttributesAndOrderedIndicesByteIdentical": true,
+    "sourceMaterialsPreserved": true,
+    "sourceTexturesPresent": false,
+    "hierarchyAndPrimitiveReferencesRemappedOnly": true
+  },
+  "qualifications": [
+    "No named ducts, acini, cellular, neural or vascular segmentation in selected source.",
+    "Source frame preserved; no independent registration, anatomical completeness or population anatomy claim.",
+    "Original four vertex attributes, source UInt16 indices and original PBR material values retained; display uses teaching colours.",
+    "Source topology and pairwise geometry checks do not establish patency or biological joins.",
+    "No copied external microscopy or illustrations; reference facts paraphrased."
+  ],
+  "learningContentVersion": "0.42.0",
+  "newTours": 0,
+  "newQuestions": 0,
+  "newCorrectionContexts": 0,
+  "browserTested": false,
+  "deviceTested": false,
+  "medicalApproval": false
+}

@@ -1,4 +1,17 @@
-# Human Atlas — research prototype 0.44.0
+# Human Atlas — research prototype 0.45.0
+
+## Major salivary source checkpoint · 0.45.0
+
+27 October 2026. Six explicitly named female HRA gland surfaces are audited: bilateral parotid, submandibular and sublingual. The exact 4,060,040-byte selected GLB preserves 79,452 positions, normals, tangents, UVs, 39,470 ordered UInt16 triangles, original hierarchy/extras and material values. Reference indices/offsets are relocated only; no simplification, welding, repair, rescaling or new anatomical registration. Full-quality source assets are included in the offline edition as a 53rd GLB; all 51 hosted and 52 previous offline GLBs remain unchanged.
+
+The hosted salivary.html page adds six source identities/search and a separate primary histology reference comparison. The local edition adds source selection, all-six visibility, source±Z framing, orbit/zoom and canonical links. No new persistent storage, lessons/questions, correction contexts, microscopic geometry, named ducts, secretory simulation, complete-mouth or population reference is claimed. Source-index seams and exact-coordinate topology remain distinct; neither proves biological joins, nonintersection, patency or completeness. See docs/phase-5-salivary-sources.md.
+
+The retained source packet has 38 members/8,442,622 bytes with manifest SHA ec484be9ead56a8f0ebd4597fd25d1c78d218ce7139f4eb5872dfb1dc411bb25; independent original-versus-selection checking passes 157 assertions across all 30 attribute/index arrays. Four primary reference cards distinguish human specimens from the legacy Columbia nonhuman slide context. Exact publisher responses, failed DOI retrieval and no-copied-artwork qualifications remain in the 15-member reference packet, manifest SHA 12c744ed3c3e8c62eea27919387502e6fb5f87d9a9d17dd3e51abd34d7c18b37.
+
+Separate Three.js CPU checks pass 28 routes/168 visibility cases/12 actual triangle picks/28 frames, with all four attributes and index types checked. These are not browser/GPU/device/scientific acceptance. The earlier browser approval-review usage-limit block remains unresolved; no workaround is attempted. G56 and all 56 gates stay open, reviewers null, acceptedPhases empty and medicalApproval false. Learning/review-target content remains 0.42.0, preserving same-source backup compatibility and study marks. Totals remain 31 tours/156 steps/120 questions and 1630 correction contexts/44 modules; female overview11/50;42 atlas-menu entries. Public audience preserved; owner offline download is not public distribution or a signed native app.
+
+Next: bounded original salivary tissue concepts and guided study, grounded in retained primary sources, separate from source surfaces. Actual browser/device/update/migration and scientific acceptance stay open.
+
 
 ## Study backup checkpoint · 0.44.0
 

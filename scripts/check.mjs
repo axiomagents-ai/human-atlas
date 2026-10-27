@@ -456,6 +456,8 @@ execFileSync('python',[path.join(root,'scripts/check-oral-source.py')],{stdio:'i
 execFileSync(process.execPath,[path.join(root,'scripts/check-oral.mjs')],{stdio:'inherit',cwd:root});
 execFileSync('python',[path.join(root,'scripts/check-offline-server.py')],{stdio:'inherit',cwd:root});
 execFileSync(process.execPath,[path.join(root,'scripts/check-offline-viewer.mjs')],{stdio:'inherit',cwd:root});
+execFileSync(process.execPath,[path.join(root,'scripts/check-salivary.mjs')],{stdio:'inherit',cwd:root});
+execFileSync(process.execPath,[path.join(root,'scripts/check-salivary-viewer.mjs')],{stdio:'inherit',cwd:root});
 execFileSync(process.execPath,[path.join(root,'scripts/check-backup.mjs')],{stdio:'inherit',cwd:root});
 execFileSync(process.execPath,[path.join(root,'scripts/check-runtime-retention.mjs')],{stdio:'inherit',cwd:root});
 execFileSync(process.execPath,[path.join(root,'scripts/prepare-release.mjs')],{stdio:'inherit',cwd:root});

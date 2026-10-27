@@ -1,0 +1,17 @@
+{
+  "sourceFile": "dist/sources/bp3d-detail/isa_element_parts.txt",
+  "sourceSHA256": "ff0df5b446ab3cf5e6f7edeff2ee6ec181bee18ec6e71c0e964c7d72681e8761",
+  "rows": [
+    "FMA55093\tsubmandibular gland\tFJ2766",
+    "FMA55093\tsubmandibular gland\tFJ2768",
+    "FMA59791\tsublingual gland\tFJ2765",
+    "FMA59791\tsublingual gland\tFJ2767",
+    "FMA59802\tright submandibular gland\tFJ2768",
+    "FMA59803\tleft submandibular gland\tFJ2766",
+    "FMA59804\tright sublingual gland\tFJ2767",
+    "FMA59805\tleft sublingual gland\tFJ2765"
+  ],
+  "geometryAcquired": false,
+  "candidateTableOnly": true,
+  "qualification": "Named table matches only. No source mesh was downloaded and no geometry or exact source identity is established by these rows."
+}

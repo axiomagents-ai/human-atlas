@@ -1,5 +1,5 @@
 {
-  "release": "0.44.0",
+  "release": "0.45.0",
   "asOf": "2026-10-27",
   "acceptedPhases": [],
   "medicalApproval": false,
@@ -221,7 +221,8 @@
       "implemented": [
         "Review/remaining-work page and local correction form with1630 whitelisted contexts across44 modules. Download/copy exports are explicitly not submitted or assigned.",
         "Dated release file inventory and local byte-integrity/per-object-size checks. Supported-helper package bytes and extraction are verified before native deployment preserving current audience.",
-        "Portable offline prototype builder, Python3.10+ read-only loopback launcher, local-only app connection policy, complete runtime/attribution bundle and exact full-quality tongue local3Dview. No native/signedapp or actualtargetdevice acceptance."
+        "Portable offline prototype builder, Python3.10+ read-only loopback launcher, local-only app connection policy, complete runtime/attribution bundle and exact full-quality tongue local3Dview. No native/signedapp or actualtargetdevice acceptance.",
+        "Manual study backup/guarded restore and exact six-source salivary-gland offline3Dview; no automatic updater, migration, signing or actual target-device acceptance."
       ]
     },
     {
@@ -238,17 +239,21 @@
     }
   ],
   "lastImplementationMilestone": {
-    "release": "0.44.0",
-    "phase": 9,
-    "module": "study-backup",
-    "status": "partial_engineering_prototype",
-    "record": "data/backup-check.json",
+    "release": "0.45.0",
+    "phase": 5,
+    "module": "salivary-source-audit",
+    "status": "partial_source_and_offline_view_prototype",
+    "record": "data/salivary-evidence.json",
+    "sourceObjects": 6,
+    "positions": 79452,
+    "triangles": 39470,
+    "offlineRuntimeGLBs": 53,
     "browserTested": false,
     "medicalApproval": false
   },
   "nextRunnable": {
-    "phase": 9,
-    "requirement": "Next anatomy: bounded salivary-gland source/reference audit for full-quality offline growth. Offline backup now has pure-state and package checks; actual browser/download/import, target-device/update rehearsal, migration and signing remain open.",
+    "phase": 5,
+    "requirement": "Bounded original salivary-gland tissue concepts and guided study using the retained primary references: distinguish secretory endpieces, duct classes and myoepithelial support, without registering cells to source surfaces or inferring patent ducts. Keep all source assets full quality for offline use; actual browser/device, update/migration and scientific acceptance stay open.",
     "earlierOpenGates": [
       "Complete female whole-body coverage and lumbar numbering",
       "Complete bone/joint inventory, source-role interpretation and regional acceptance",

@@ -1,0 +1,90 @@
+{
+  "release": "0.45.0",
+  "createdOn": "2026-10-27",
+  "scope": "Compact gland comparison and selected source inventory, not a microscopic drawing or complete physiology lesson.",
+  "claims": [
+    {
+      "id": "major-pairs",
+      "text": "Parotid, submandibular and sublingual are the three major gland pairs.",
+      "sources": [
+        "sg-nidcr",
+        "sg-columbia"
+      ]
+    },
+    {
+      "id": "parotid-secretory-pattern",
+      "text": "Adult parotid secretory endpieces are classically serous.",
+      "sources": [
+        "sg-columbia"
+      ],
+      "qualification": "Adult-human teaching pattern; do not describe nonhuman parotid slide as human."
+    },
+    {
+      "id": "submandibular-secretory-pattern",
+      "text": "Submandibular glands are mixed, predominantly serous.",
+      "sources": [
+        "sg-columbia",
+        "sg-basel-submandibular"
+      ]
+    },
+    {
+      "id": "sublingual-secretory-pattern",
+      "text": "Sublingual glands are mixed, predominantly mucous.",
+      "sources": [
+        "sg-columbia",
+        "sg-basel-sublingual"
+      ]
+    },
+    {
+      "id": "duct-sequence",
+      "text": "A selected typical sequence is secretory endpiece, intercalated duct, striated duct and larger excretory duct.",
+      "sources": [
+        "sg-columbia",
+        "sg-basel-submandibular"
+      ],
+      "qualification": "Duct development varies by gland; sublingual intercalated/striated ducts can be sparse. Not every arbitrary section shows every segment; retained mesh lumen continuity is unproven."
+    },
+    {
+      "id": "myoepithelial-position",
+      "text": "Myoepithelial cells occur between secretory cells and their basal lamina.",
+      "sources": [
+        "sg-columbia"
+      ],
+      "qualification": "No exhaustive cell atlas or immunomarker inference."
+    },
+    {
+      "id": "striated-duct-structure",
+      "text": "Basal membrane infoldings with mitochondria contribute to striated-duct appearance.",
+      "sources": [
+        "sg-basel-submandibular"
+      ],
+      "qualification": "No quantitative ion or water transport simulation."
+    },
+    {
+      "id": "mucous-preparation",
+      "text": "Mucous endpieces can look pale after routine preparation; this appearance is not an empty living cell.",
+      "sources": [
+        "sg-columbia",
+        "sg-basel-sublingual"
+      ]
+    }
+  ],
+  "methodologicalQualification": {
+    "text": "Demilune appearance depends on preparation and cannot be used alone to assert the universal living human arrangement. A primary 1999 rat sublingual experiment found different cellular arrangements with rapid freezing versus immersion fixation; the species and method must remain explicit. A later critique disputes generalization. No demilune mechanism drawing or universal artifact claim is recommended.",
+    "primaryURL": "https://www.jstage.jst.go.jp/article/aohc/62/4/62_4_347/_article",
+    "primaryDOI": "10.1679/aohc.62.347",
+    "primarySpecies": "rat",
+    "primaryYear": 1999,
+    "critiqueURL": "https://doi.org/10.4172/2157-7099.1000218",
+    "critiqueRetrieval": "Publisher DOI fetch timed out; indexed primary-publisher abstract and cached DOI text were inspected, with web-method-retrieval.json retaining the DOI redirect failure. No exact critique publisher bytes claimed."
+  },
+  "excludedClaims": [
+    "Complete gland/duct topology from source meshes",
+    "Histology registered to source geometry",
+    "Exact saliva production rates or serous/mucous cell fractions",
+    "Universal absence of sublingual striated ducts",
+    "Universal demilunes-as-fixation-artifact claim across human glands",
+    "Detailed water transport from simplified teaching pages",
+    "Clinical diagnosis, procedural advice or medical approval"
+  ]
+}

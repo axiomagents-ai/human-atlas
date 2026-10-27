@@ -1,5 +1,5 @@
 {
-  "release": "0.44.0",
+  "release": "0.45.0",
   "state": "research-prototype",
   "medical_approval": false,
   "reviewer_appointments": [],
@@ -448,6 +448,14 @@
       "reviewer": null,
       "state": "open",
       "evidence_needed": "Verify real browser JSON downloads, file selection, merge/replace, storage failures, cross-origin manual transfer and update/rollback on target devices. Pure-state tests do not accept browser/OS operation; automatic migrations/updater/signing remain absent."
+    },
+    {
+      "id": "G56",
+      "name": "Major salivary gland source identity, histology comparison and offline viewer acceptance",
+      "owner_role": "Anatomy/histology reviewer and target-browser tester",
+      "reviewer": null,
+      "state": "open",
+      "evidence_needed": "Independently review source labels/laterality, unchanged arrays/materials/hierarchy, separate histology/specimen qualifications, and actual offline source selection/framing/browser/GPU/device/accessibility behaviour. No duct/cell registration, secretion model, complete gland anatomy or scientific acceptance inferred."
     }
   ],
   "asset_gaps": [
@@ -1691,6 +1699,18 @@
       "module": "study-backup",
       "status": "partial_engineering_prototype",
       "record": "data/backup-check.json",
+      "browser_tested": false,
+      "medical_approval": false,
+      "full_system_requirement_complete": false
+    },
+    {
+      "release": "0.45.0",
+      "phase": 5,
+      "module": "salivary-source-audit",
+      "status": "partial_source_and_offline_view_prototype",
+      "record": "data/salivary-evidence.json",
+      "source_objects": 6,
+      "offline_runtime_glbs": 53,
       "browser_tested": false,
       "medical_approval": false,
       "full_system_requirement_complete": false

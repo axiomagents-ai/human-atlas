@@ -1,0 +1,87 @@
+{
+  "release": "0.45.0",
+  "createdOn": "2026-10-27",
+  "status": "draft",
+  "files": [
+    {
+      "file": "REPORT.md",
+      "bytes": 3184,
+      "sha256": "38db21f6dca7961c6debe0f452be5bd8e1efaccef69c64ca47b2ee528d7994ee"
+    },
+    {
+      "file": "acquire.py",
+      "bytes": 2333,
+      "sha256": "a51ce5322ee78d803d192d5f569b5628ac1e38653f5aaebfa842328782245797"
+    },
+    {
+      "file": "claims.json",
+      "bytes": 3762,
+      "sha256": "53a73cc1a0ada0005c687e2e7c3cd5b7781c3c38d7e79ea2fe69f3c997b16de6"
+    },
+    {
+      "file": "raw/sg-basel-sublingual.html",
+      "bytes": 483134,
+      "sha256": "f4a868347513d9411997fac68e79a2bd1c29601313980eaafc3492de434472ba"
+    },
+    {
+      "file": "raw/sg-basel-submandibular.html",
+      "bytes": 484237,
+      "sha256": "c8e45315f85631ba27f11072653f64ceb8aa754605c746c7612a4cf78ecf25ea"
+    },
+    {
+      "file": "raw/sg-columbia-legacy.html",
+      "bytes": 6168,
+      "sha256": "3f97026f661bbd040d515c3242e0f23a53de4612c82adfbf9c1165e883faa16a"
+    },
+    {
+      "file": "raw/sg-columbia.html",
+      "bytes": 10678,
+      "sha256": "f72055a6765cc6d94c56bf2aa32440510f33b06422cf3f549e365fd009ed47b7"
+    },
+    {
+      "file": "raw/sg-duke.pdf",
+      "bytes": 2533497,
+      "sha256": "c17fe2d8cad4e7b0f088d30cb765630f09bda0d272b4aad963fe630a4187bc8e"
+    },
+    {
+      "file": "raw/sg-leeds.html",
+      "bytes": 115974,
+      "sha256": "88bafebe2d9ff24843073289b45b72a786822966bd9b71ec82973d578f191aef"
+    },
+    {
+      "file": "raw/sg-nidcr.html",
+      "bytes": 69981,
+      "sha256": "312602a63bf774ac6d4dd004751eaf2db1d0738500c464b1d908f6e8985c45f2"
+    },
+    {
+      "file": "raw/sg-tandler-error.txt",
+      "bytes": 28,
+      "sha256": "693919be92a592d0ab39d3a80a50801930732ee20d6dee5aaf1c0eb0cda7c5ff"
+    },
+    {
+      "file": "raw/sg-yamashina.html",
+      "bytes": 77325,
+      "sha256": "f4860c20c4b93c3f5f6fd48b98c247b24a6968505525ac6df03fec1dee4c1095"
+    },
+    {
+      "file": "receipts.json",
+      "bytes": 4442,
+      "sha256": "df5c9bbc780caa8c2641e116f5aea716187fe65765d6a28e0b9e8032ee9292d1"
+    },
+    {
+      "file": "salivary-sources.json",
+      "bytes": 4484,
+      "sha256": "14df5206977b04a0a4e3025e1c4b902ad7857a831d2438e75b46c7f11f7f854e"
+    },
+    {
+      "file": "web-method-retrieval.json",
+      "bytes": 11901,
+      "sha256": "9c23197fee01c2bd0a9bcd205db1b9e2b984787e311d3292c4ef10ccad6df0bf"
+    }
+  ],
+  "exactSuccessfulPublisherResponses": 8,
+  "transportErrors": 1,
+  "proposedRuntimeReferenceCards": 4,
+  "copiedRuntimeArt": false,
+  "medicalApproval": false
+}

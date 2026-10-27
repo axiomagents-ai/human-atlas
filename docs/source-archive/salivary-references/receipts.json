@@ -1,0 +1,109 @@
+[
+  {
+    "id": "sg-columbia",
+    "url": "https://histologylab.ctl.columbia.edu/lab17/major-salivary-glands/",
+    "accessed": "2026-10-27",
+    "status": 200,
+    "finalUrl": "https://histologylab.ctl.columbia.edu/lab17/major-salivary-glands/",
+    "contentType": "text/html",
+    "retrieval": "exact publisher response",
+    "file": "raw/sg-columbia.html",
+    "bytes": 10678,
+    "sha256": "f72055a6765cc6d94c56bf2aa32440510f33b06422cf3f549e365fd009ed47b7"
+  },
+  {
+    "id": "sg-columbia-legacy",
+    "url": "https://www.columbia.edu/itc/hs/medical/sbpm_histology_2009/lab/lab14_salivaryglands.html",
+    "accessed": "2026-10-27",
+    "status": 200,
+    "finalUrl": "https://www.columbia.edu/itc/hs/medical/sbpm_histology_2009/lab/lab14_salivaryglands.html",
+    "contentType": "text/html",
+    "retrieval": "exact publisher response",
+    "file": "raw/sg-columbia-legacy.html",
+    "bytes": 6168,
+    "sha256": "3f97026f661bbd040d515c3242e0f23a53de4612c82adfbf9c1165e883faa16a"
+  },
+  {
+    "id": "sg-leeds",
+    "url": "https://histology.leeds.ac.uk/home/oral/salivary/",
+    "accessed": "2026-10-27",
+    "status": 200,
+    "finalUrl": "https://histology.leeds.ac.uk/home/oral/salivary/",
+    "contentType": "text/html; charset=UTF-8",
+    "retrieval": "exact publisher response",
+    "file": "raw/sg-leeds.html",
+    "bytes": 115974,
+    "sha256": "88bafebe2d9ff24843073289b45b72a786822966bd9b71ec82973d578f191aef"
+  },
+  {
+    "id": "sg-basel-sublingual",
+    "url": "https://tales.nmc.unibas.ch/en/histology-12/drusen-allgemeine-histologie-40/sublingual-gland-233",
+    "accessed": "2026-10-27",
+    "status": 200,
+    "finalUrl": "https://tales.nmc.unibas.ch/en/histology-12/drusen-allgemeine-histologie-40/sublingual-gland-233",
+    "contentType": "text/html; charset=utf-8",
+    "retrieval": "exact publisher response",
+    "file": "raw/sg-basel-sublingual.html",
+    "bytes": 483134,
+    "sha256": "f4a868347513d9411997fac68e79a2bd1c29601313980eaafc3492de434472ba"
+  },
+  {
+    "id": "sg-basel-submandibular",
+    "url": "https://tales.nmc.unibas.ch/en/histology-12/drusen-allgemeine-histologie-40/submandibular-gland-1-235",
+    "accessed": "2026-10-27",
+    "status": 200,
+    "finalUrl": "https://tales.nmc.unibas.ch/en/histology-12/drusen-allgemeine-histologie-40/submandibular-gland-1-235",
+    "contentType": "text/html; charset=utf-8",
+    "retrieval": "exact publisher response",
+    "file": "raw/sg-basel-submandibular.html",
+    "bytes": 484237,
+    "sha256": "c8e45315f85631ba27f11072653f64ceb8aa754605c746c7612a4cf78ecf25ea"
+  },
+  {
+    "id": "sg-nidcr",
+    "url": "https://www.nidcr.nih.gov/health-info/saliva-salivary-gland-disorders",
+    "accessed": "2026-10-27",
+    "status": 200,
+    "finalUrl": "https://www.nidcr.nih.gov/health-info/saliva-salivary-gland-disorders",
+    "contentType": "text/html; charset=utf-8",
+    "retrieval": "exact publisher response",
+    "file": "raw/sg-nidcr.html",
+    "bytes": 69981,
+    "sha256": "312602a63bf774ac6d4dd004751eaf2db1d0738500c464b1d908f6e8985c45f2"
+  },
+  {
+    "id": "sg-duke",
+    "url": "https://histology.oit.duke.edu/MBS/Videos/Histo/2015-Histo-SalivaryGlands/2015-Histo-SalivaryGlands-SLIDES.pdf",
+    "accessed": "2026-10-27",
+    "status": 200,
+    "finalUrl": "https://histology.oit.duke.edu/MBS/Videos/Histo/2015-Histo-SalivaryGlands/2015-Histo-SalivaryGlands-SLIDES.pdf",
+    "contentType": "application/pdf",
+    "retrieval": "exact publisher response",
+    "file": "raw/sg-duke.pdf",
+    "bytes": 2533497,
+    "sha256": "c17fe2d8cad4e7b0f088d30cb765630f09bda0d272b4aad963fe630a4187bc8e"
+  },
+  {
+    "id": "sg-yamashina",
+    "url": "https://www.jstage.jst.go.jp/article/aohc/62/4/62_4_347/_article",
+    "accessed": "2026-10-27",
+    "status": 200,
+    "finalUrl": "https://www.jstage.jst.go.jp/article/aohc/62/4/62_4_347/_article",
+    "contentType": "text/html;charset=utf-8",
+    "retrieval": "exact publisher response",
+    "file": "raw/sg-yamashina.html",
+    "bytes": 77325,
+    "sha256": "f4860c20c4b93c3f5f6fd48b98c247b24a6968505525ac6df03fec1dee4c1095"
+  },
+  {
+    "id": "sg-tandler",
+    "url": "https://doi.org/10.4172/2157-7099.1000218",
+    "accessed": "2026-10-27",
+    "status": null,
+    "retrieval": "transport error; not source content",
+    "error": "The read operation timed out",
+    "file": "raw/sg-tandler-error.txt",
+    "bytes": 28,
+    "sha256": "693919be92a592d0ab39d3a80a50801930732ee20d6dee5aaf1c0eb0cda7c5ff"
+  }
+]
