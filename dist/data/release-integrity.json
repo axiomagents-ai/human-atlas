@@ -1,6 +1,6 @@
 {
-  "release": "0.45.0",
-  "asOf": "2026-10-27",
+  "release": "0.46.0",
+  "asOf": "2026-10-28",
   "files": [
     {
       "file": "adrenal-content.js",
@@ -444,13 +444,13 @@
     },
     {
       "file": "backup-state.js",
-      "bytes": 5622,
-      "sha256": "8f40bf9f8f18812f959ed4f38d4dd485cd144db359d9b944fcc1e52e6a8cc8e6"
+      "bytes": 5687,
+      "sha256": "3e11bf1e76f05718f9e7b8343ec4a3a5b9339f00e9cd7b8e0c08c4f6f43283c7"
     },
     {
       "file": "backup.html",
-      "bytes": 4175,
-      "sha256": "af8ae7f4752d455f63f35f31f3d8d7c062fb0c257edbefac4c2973f318640174"
+      "bytes": 4324,
+      "sha256": "600c2d0056e63d4e2e357a4af8357e946b24301abe8618411cac9f29a008c0f8"
     },
     {
       "file": "backup.js",
@@ -635,12 +635,12 @@
     {
       "file": "data/backup-check.json",
       "bytes": 555,
-      "sha256": "a044cab3471953031c83717d9c4aacb0e3ce7e202f115f83e3f1da3c72004416"
+      "sha256": "13d4868ebb99e5749dcdda144b6873619c7623ab0f6e0df7cf4bc3d20c676d31"
     },
     {
       "file": "data/backup-schema.json",
-      "bytes": 27132,
-      "sha256": "09d5096ad2a0affdaff4e414b3216d31283212ce2249e8ee0009a2f92cd7bef7"
+      "bytes": 27673,
+      "sha256": "50e95925f8157250a1602f3cc8d1ab610e5b89f5e770713936f1f60e85c76264"
     },
     {
       "file": "data/biliary-browser-check.json",
@@ -979,13 +979,13 @@
     },
     {
       "file": "data/learning-review-check.json",
-      "bytes": 532,
-      "sha256": "d2497fb810d53b0e14a101122afca6ab7e6dcccf49743cbbc692f66c3dcee7d9"
+      "bytes": 575,
+      "sha256": "3f9faf8f9246c251621206844ee18be4d0f9b9a72631f06e38d94f243cfc6c40"
     },
     {
       "file": "data/learning.json",
-      "bytes": 260737,
-      "sha256": "1e77bfabcb3001186c8837c3080bc7b36c9502e3aec459cc10cec5c2a2b849ff"
+      "bytes": 273219,
+      "sha256": "f4fbfa4a245283105fca69238c9a75d4cf9bd74258035dbcc3bb4099c8061bd3"
     },
     {
       "file": "data/limb-check.json",
@@ -1284,8 +1284,8 @@
     },
     {
       "file": "data/phase-status.json",
-      "bytes": 38887,
-      "sha256": "d070186e2ec2eb3251f544f41a23fbd44566ee5d59faf236d85dcab34a8f4dc6"
+      "bytes": 38697,
+      "sha256": "755048928615922ade9fb96ba880cad846ce6640c402d899e7a7490ed477b5d4"
     },
     {
       "file": "data/pituitary-browser-check.json",
@@ -1359,13 +1359,13 @@
     },
     {
       "file": "data/review-register.json",
-      "bytes": 99020,
-      "sha256": "424da54ec8798acd9feaeef4b207614e2dc4a62ab454e3299bcf40db6b8d654b"
+      "bytes": 99966,
+      "sha256": "a6f75af669f3786e82c5653c5c4736dc1fb9a829bc11ed6fd6e96c190831e060"
     },
     {
       "file": "data/review-targets.json",
-      "bytes": 351877,
-      "sha256": "ad5d4751ac02242ac05a849934cc9aa23c4bdeb6222892df33c9e6813b5ecd63"
+      "bytes": 357843,
+      "sha256": "76c77fa39d445194d2569b0e590c79186e398c29333534f55b0696cfd5984acc"
     },
     {
       "file": "data/runtime-retention-browser-check.json",
@@ -1375,7 +1375,7 @@
     {
       "file": "data/runtime-retention-check.json",
       "bytes": 633,
-      "sha256": "dd77313678bbde39f7bc6dcbecbc1be9112cfdc6ebf99e6d6132a977a2b20a33"
+      "sha256": "55ff30bc32cc58509b7d31d00de92ad49fa34fce13ffad84135be250a6f1d0a2"
     },
     {
       "file": "data/runtime-retention.json",
@@ -1385,7 +1385,7 @@
     {
       "file": "data/salivary-check.json",
       "bytes": 632,
-      "sha256": "864b2506a7ad0bf39e7e2a356ae819f46bb8d5db015f7727aaec33147f8edb9e"
+      "sha256": "41ab898d0048bb80a456f963b35b959f4dcf3fe5e6ff857d116d7d8d3fbbf95c"
     },
     {
       "file": "data/salivary-evidence.json",
@@ -1396,6 +1396,11 @@
       "file": "data/salivary-sources.json",
       "bytes": 4484,
       "sha256": "14df5206977b04a0a4e3025e1c4b902ad7857a831d2438e75b46c7f11f7f854e"
+    },
+    {
+      "file": "data/salivary-tissue-check.json",
+      "bytes": 696,
+      "sha256": "e26803c6dbd39fe522dffee453b549436fb96cc05b8519689482fc581f1cf7cf"
     },
     {
       "file": "data/salivary-viewer-check.json",
@@ -2019,8 +2024,8 @@
     },
     {
       "file": "index.html",
-      "bytes": 15842,
-      "sha256": "4a483e8478422e799132354433230a69941b0725a4a542e17a7dadc161462007"
+      "bytes": 15990,
+      "sha256": "60d279f6507c65e5a4a6b2dece9a65c48e17c235c6a0c3792bb4f719114f1384"
     },
     {
       "file": "intestine-content.js",
@@ -2099,8 +2104,8 @@
     },
     {
       "file": "learning-state.js",
-      "bytes": 1324,
-      "sha256": "b3ff0210efdca8bf34a901595be30aa32f2b99b78c93b528544c572d32cca6ba"
+      "bytes": 1390,
+      "sha256": "f4b9a737cc946c5c9ddb6bfe0229490efc8f8f2a834891da35208248e0a7525c"
     },
     {
       "file": "learning.css",
@@ -2290,7 +2295,7 @@
     {
       "file": "offline.html",
       "bytes": 4714,
-      "sha256": "aeae0d87fd39f42c8199478022b0f72e7d8fb5bd8762706ab053f173cd5418f7"
+      "sha256": "7438442217b668ccc0211215e7cfb551fc48818342b456ddbd37a06edcf97ea1"
     },
     {
       "file": "oral-content.js",
@@ -2513,9 +2518,44 @@
       "sha256": "a8d48ffb44a8b9de4b188d22ccdfff78b58ceeaefd169595e30ba31a029a04d4"
     },
     {
+      "file": "salivary-tissue-content.js",
+      "bytes": 6764,
+      "sha256": "b301e3607e74f1702708af5d1723259847dbc994bc95629397abb7e28496167a"
+    },
+    {
+      "file": "salivary-tissue-duct.svg",
+      "bytes": 2984,
+      "sha256": "8c2a987c1aa7b88415553aa4a1baecb4d7bcd9fa6d62ecaeb22a883f71cafb4c"
+    },
+    {
+      "file": "salivary-tissue-endpiece.svg",
+      "bytes": 3129,
+      "sha256": "39e54257653b2799f3709f53d81c3a3b7a2e5af16bdb5b2ff393a3b41fe1dbff"
+    },
+    {
+      "file": "salivary-tissue-route.svg",
+      "bytes": 2643,
+      "sha256": "f1bd603e268acba6a26a7ac08923e90c12267e2cd6cbf23986b9480aeaef81e1"
+    },
+    {
+      "file": "salivary-tissue-state.js",
+      "bytes": 614,
+      "sha256": "8b29c3ea810995216a5826be0d5f0d67c2b18ca12964e93768e07c726fac6aa5"
+    },
+    {
+      "file": "salivary-tissue.html",
+      "bytes": 5251,
+      "sha256": "2d006750bd70259f6bcbe59c295081899a2067376e7c0d3cc1418bdd387ab820"
+    },
+    {
+      "file": "salivary-tissue.js",
+      "bytes": 4227,
+      "sha256": "94343e43fb836aec04e41a03d1b01e6bf875c41151db08aa40d892eb0b4ed0ae"
+    },
+    {
       "file": "salivary.html",
-      "bytes": 9677,
-      "sha256": "ce519515d1ddbee69d40b76b34d749d1b24cd51917423a4e7b7142dc13f916a7"
+      "bytes": 9775,
+      "sha256": "3c401092adcca1a207cfb0173fcff890bcb7927386ef95ef4cab93e534b5f445"
     },
     {
       "file": "salivary.js",

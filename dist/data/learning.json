@@ -1,9 +1,9 @@
 {
-  "version": "0.42.0",
+  "version": "0.46.0",
   "reviewStatus": "draft",
   "medicalApproval": false,
   "browserTested": false,
-  "progressPolicy": "Explicit study-step checks and practice results are stored in this browser. They are not a qualification, evidence of medical competence or a backed-up account record.",
+  "progressPolicy": "Study progress is local to this browser and can be exported on the backup page. Existing 0.42.0 marks/answers are retained under audited append-only compatibility; unknown versions are filtered out. Backup imports still require an exact source fingerprint.",
   "tours": [
     {
       "id": "bone-depth",
@@ -44,7 +44,7 @@
     },
     {
       "id": "kidney-depth",
-      "title": "Kidney → nephron → filtration interface",
+      "title": "Kidney \u2192 nephron \u2192 filtration interface",
       "intro": "Use the new urinary reference, a long-loop nephron schematic and separate human microscopy.",
       "steps": [
         {
@@ -118,7 +118,7 @@
         {
           "id": "rod",
           "title": "Begin with the rod pathway",
-          "task": "Read the cellular context, then the engineered, mixed-species rhodopsin–Gi research complex.",
+          "task": "Read the cellular context, then the engineered, mixed-species rhodopsin\u2013Gi research complex.",
           "href": "index.html#path=vision&stage=molecule"
         },
         {
@@ -149,7 +149,7 @@
     },
     {
       "id": "heart-route",
-      "title": "Heart surfaces → circulation concepts",
+      "title": "Heart surfaces \u2192 circulation concepts",
       "intro": "Keep reconstructed surfaces, source labels and the adult blood route distinct.",
       "steps": [
         {
@@ -186,7 +186,7 @@
     },
     {
       "id": "lung-depth",
-      "title": "Lung branches → alveolar interface",
+      "title": "Lung branches \u2192 alveolar interface",
       "intro": "Keep source lobe groups, airway surfaces and three gas-exchange concepts distinct.",
       "steps": [
         {
@@ -216,14 +216,14 @@
         {
           "id": "processes",
           "title": "Separate air, gas and blood movement",
-          "task": "Compare ventilation, diffusion and perfusion arrows. No rate, pressure or measured ventilation–perfusion ratio is supplied.",
+          "task": "Compare ventilation, diffusion and perfusion arrows. No rate, pressure or measured ventilation\u2013perfusion ratio is supplied.",
           "href": "lungs.html#stage=exchange&part=lu-s-diffusion&level=detail"
         }
       ]
     },
     {
       "id": "liver-depth",
-      "title": "Liver surfaces → blood, bile & cells",
+      "title": "Liver surfaces \u2192 blood, bile & cells",
       "intro": "Keep source patches, functional names and microscopic relationship maps distinct.",
       "steps": [
         {
@@ -260,7 +260,7 @@
     },
     {
       "id": "pancreas-depth",
-      "title": "Pancreatic regions → two secretory routes",
+      "title": "Pancreatic regions \u2192 two secretory routes",
       "intro": "Distinguish gross source regions, exocrine duct secretion and endocrine blood-borne signals.",
       "steps": [
         {
@@ -297,7 +297,7 @@
     },
     {
       "id": "intestine-depth",
-      "title": "Small intestine → lining → nutrient destinations",
+      "title": "Small intestine \u2192 lining \u2192 nutrient destinations",
       "intro": "Keep source identity, structural scales and blood/lymph routes distinct.",
       "steps": [
         {
@@ -334,7 +334,7 @@
     },
     {
       "id": "colon-depth",
-      "title": "Large intestine → crypts → water handling",
+      "title": "Large intestine \u2192 crypts \u2192 water handling",
       "intro": "Separate gross custom references from original colon-lining concepts.",
       "steps": [
         {
@@ -371,7 +371,7 @@
     },
     {
       "id": "stomach-depth",
-      "title": "Stomach → pits → secretory roles",
+      "title": "Stomach \u2192 pits \u2192 secretory roles",
       "intro": "Male gross source anatomy and a separate region-qualified gastric concept.",
       "steps": [
         {
@@ -408,7 +408,7 @@
     },
     {
       "id": "biliary-depth",
-      "title": "Bile production → storage → lining",
+      "title": "Bile production \u2192 storage \u2192 lining",
       "intro": "Keep male source surfaces separate from a qualitative route and epithelial concept.",
       "steps": [
         {
@@ -445,7 +445,7 @@
     },
     {
       "id": "spleen-depth",
-      "title": "Spleen → pulp → immune compartments",
+      "title": "Spleen \u2192 pulp \u2192 immune compartments",
       "intro": "Gross source anatomy and a separate tissue-relationship concept.",
       "steps": [
         {
@@ -482,7 +482,7 @@
     },
     {
       "id": "lymph-depth",
-      "title": "Lymph node → sinuses → immune areas",
+      "title": "Lymph node \u2192 sinuses \u2192 immune areas",
       "intro": "Qualified source geometry and a separate tissue/route concept.",
       "steps": [
         {
@@ -519,7 +519,7 @@
     },
     {
       "id": "thymus-depth",
-      "title": "Thymus → tissue → T-cell development",
+      "title": "Thymus \u2192 tissue \u2192 T-cell development",
       "intro": "Source anatomy and a separate qualitative development/tolerance concept.",
       "steps": [
         {
@@ -556,7 +556,7 @@
     },
     {
       "id": "thyroid-depth",
-      "title": "Thyroid → follicle → endocrine release",
+      "title": "Thyroid \u2192 follicle \u2192 endocrine release",
       "intro": "A documented source geometry gap and a separate follicular/endocrine teaching concept.",
       "steps": [
         {
@@ -593,7 +593,7 @@
     },
     {
       "id": "adrenal-depth",
-      "title": "Adrenal → cortical zones → distinct endocrine signals",
+      "title": "Adrenal \u2192 cortical zones \u2192 distinct endocrine signals",
       "intro": "Separate source anatomy from an original qualitative teaching concept.",
       "steps": [
         {
@@ -643,7 +643,7 @@
     },
     {
       "id": "pituitary-depth",
-      "title": "Pituitary → distinct tissues → two signalling routes",
+      "title": "Pituitary \u2192 distinct tissues \u2192 two signalling routes",
       "intro": "Keep supplied gross anatomy separate from original tissue and endocrine concepts.",
       "steps": [
         {
@@ -693,7 +693,7 @@
     },
     {
       "id": "brain-depth",
-      "title": "Brain → neural tissue → signalling concepts",
+      "title": "Brain \u2192 neural tissue \u2192 signalling concepts",
       "intro": "Keep gross source anatomy separate from original tissue and communication concepts.",
       "steps": [
         {
@@ -743,7 +743,7 @@
     },
     {
       "id": "spinal-depth",
-      "title": "Spinal cord → tissue organisation → neural routes",
+      "title": "Spinal cord \u2192 tissue organisation \u2192 neural routes",
       "intro": "Distinguish gross source coverage from the separate tissue and route concept.",
       "steps": [
         {
@@ -795,7 +795,7 @@
     },
     {
       "id": "uterus-depth",
-      "title": "Uterus → lining → uterine-tube tissue",
+      "title": "Uterus \u2192 lining \u2192 uterine-tube tissue",
       "intro": "Keep source geometry separate from original wall and epithelial concepts.",
       "steps": [
         {
@@ -847,7 +847,7 @@
     },
     {
       "id": "ovary-depth",
-      "title": "Ovary → tissue regions → follicular relationships",
+      "title": "Ovary \u2192 tissue regions \u2192 follicular relationships",
       "intro": "Keep supplied source anatomy separate from generic tissue and cell concepts.",
       "steps": [
         {
@@ -900,7 +900,7 @@
     },
     {
       "id": "testis-depth",
-      "title": "Testis → tubule → supporting and germ cells",
+      "title": "Testis \u2192 tubule \u2192 supporting and germ cells",
       "intro": "Keep supplied source anatomy separate from generic tissue and cell relationships.",
       "steps": [
         {
@@ -952,7 +952,7 @@
     },
     {
       "id": "epididymis-depth",
-      "title": "Epididymis → duct profiles → epithelial surfaces",
+      "title": "Epididymis \u2192 duct profiles \u2192 epithelial surfaces",
       "intro": "Keep supplied organ anatomy separate from selected tissue and cell concepts.",
       "steps": [
         {
@@ -1004,7 +1004,7 @@
     },
     {
       "id": "deferens-depth",
-      "title": "Ductus deferens → folded lining → muscular wall",
+      "title": "Ductus deferens \u2192 folded lining \u2192 muscular wall",
       "intro": "Separate source surfaces from a selected duct-wall concept.",
       "steps": [
         {
@@ -1055,7 +1055,7 @@
     },
     {
       "id": "seminal-depth",
-      "title": "Seminal vesicle → folded gland → secretion",
+      "title": "Seminal vesicle \u2192 folded gland \u2192 secretion",
       "intro": "Separate source anatomy from selected lining and supporting-wall concepts.",
       "steps": [
         {
@@ -1107,7 +1107,7 @@
     },
     {
       "id": "prostate-depth",
-      "title": "Prostate → glandular lining → fibromuscular stroma",
+      "title": "Prostate \u2192 glandular lining \u2192 fibromuscular stroma",
       "intro": "Keep gross source anatomy separate from selected tissue and cell relationships.",
       "steps": [
         {
@@ -1158,7 +1158,7 @@
     },
     {
       "id": "urethra-depth",
-      "title": "Urethra → variable lining → supporting tissue",
+      "title": "Urethra \u2192 variable lining \u2192 supporting tissue",
       "intro": "Keep source anatomy separate from selected regional and reference-dependent tissue concepts.",
       "steps": [
         {
@@ -1210,7 +1210,7 @@
     },
     {
       "id": "vagina-depth",
-      "title": "Vagina → folded mucosa → epithelial support",
+      "title": "Vagina \u2192 folded mucosa \u2192 epithelial support",
       "intro": "Keep supplied source anatomy separate from the original wall and epithelial concepts.",
       "steps": [
         {
@@ -1261,7 +1261,7 @@
     },
     {
       "id": "esophagus-depth",
-      "title": "Esophagus → wall layers → epithelial lining",
+      "title": "Esophagus \u2192 wall layers \u2192 epithelial lining",
       "intro": "Keep exact source surfaces separate from the original wall and epithelial concepts.",
       "steps": [
         {
@@ -1325,7 +1325,7 @@
     },
     {
       "id": "oral-depth",
-      "title": "Tongue → papillae → taste-bud cells",
+      "title": "Tongue \u2192 papillae \u2192 taste-bud cells",
       "intro": "Keep exact source projections separate from original tissue concepts.",
       "steps": [
         {
@@ -1382,6 +1382,67 @@
           "href": "oral.html#stage=papillae&part=tg-s-ventral",
           "sources": [
             "tg-michigan-oral"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "salivary-depth",
+      "title": "Salivary glands \u2192 endpieces \u2192 duct cells",
+      "intro": "Change representation explicitly while distinguishing secretory cells, duct classes and basal support.",
+      "steps": [
+        {
+          "id": "source",
+          "title": "Keep surfaces separate from tissue",
+          "task": "Inspect the six named source surfaces. None is a segmented duct system or microscopic cell map.",
+          "href": "salivary.html#structure=sg-female-499",
+          "sources": [
+            "sg-columbia"
+          ]
+        },
+        {
+          "id": "route",
+          "title": "Trace the selected duct relationship",
+          "task": "Follow an endpiece through intercalated and striated duct contexts toward a larger duct. Diagram lengths and branches are illustrative.",
+          "href": "salivary-tissue.html#part=sg-intercalated",
+          "sources": [
+            "sg-columbia"
+          ]
+        },
+        {
+          "id": "space",
+          "title": "Distinguish a cell from its lumen",
+          "task": "Select the white lumen space, then a serous epithelial cell. The isolated mucous-cell example is a comparison, not attached to this endpiece.",
+          "href": "salivary-tissue.html#part=sg-lumen",
+          "sources": [
+            "sg-columbia"
+          ]
+        },
+        {
+          "id": "support",
+          "title": "Locate the basal support",
+          "task": "Find the myoepithelial profile outside the secretory cells but inside the dashed basal lamina.",
+          "href": "salivary-tissue.html#part=sg-myoepithelial",
+          "sources": [
+            "sg-columbia"
+          ]
+        },
+        {
+          "id": "basal",
+          "title": "Change to a duct-cell enlargement",
+          "task": "Inspect mitochondria in basal cytoplasm between selected membrane infoldings. This is a separate duct-cell context.",
+          "href": "salivary-tissue.html#part=sg-mitochondria",
+          "sources": [
+            "sg-basel-submandibular"
+          ]
+        },
+        {
+          "id": "compare",
+          "title": "Compare gland patterns without fixed ratios",
+          "task": "Read the major-gland comparison. Sublingual tissue is predominantly mucous; duct prominence varies. No cell percentages are assigned.",
+          "href": "salivary.html#references",
+          "sources": [
+            "sg-basel-sublingual"
           ]
         }
       ]
@@ -1941,7 +2002,7 @@
     },
     {
       "id": "lung-diffusion",
-      "prompt": "Which process transfers oxygen across the air–blood interface?",
+      "prompt": "Which process transfers oxygen across the air\u2013blood interface?",
       "options": [
         {
           "id": "0",
@@ -2042,19 +2103,19 @@
       "options": [
         {
           "id": "0",
-          "text": "Central vein → bile duct → hepatocytes"
+          "text": "Central vein \u2192 bile duct \u2192 hepatocytes"
         },
         {
           "id": "1",
-          "text": "Portal/arterial inflow → sinusoid → central outflow"
+          "text": "Portal/arterial inflow \u2192 sinusoid \u2192 central outflow"
         },
         {
           "id": "2",
-          "text": "Canaliculus → Disse → portal artery"
+          "text": "Canaliculus \u2192 Disse \u2192 portal artery"
         },
         {
           "id": "3",
-          "text": "Bile duct → sinusoid → gallbladder"
+          "text": "Bile duct \u2192 sinusoid \u2192 gallbladder"
         }
       ],
       "answer": "1",
@@ -3106,7 +3167,7 @@
         },
         {
           "id": "1",
-          "text": "Survival after appropriate self-peptide–MHC recognition"
+          "text": "Survival after appropriate self-peptide\u2013MHC recognition"
         },
         {
           "id": "2",
@@ -3294,19 +3355,19 @@
       "options": [
         {
           "id": "0",
-          "text": "C cell → PTH; chief cell → T4"
+          "text": "C cell \u2192 PTH; chief cell \u2192 T4"
         },
         {
           "id": "1",
-          "text": "Follicular cell → insulin; C cell → bile"
+          "text": "Follicular cell \u2192 insulin; C cell \u2192 bile"
         },
         {
           "id": "2",
-          "text": "Chief cell → calcitonin; C cell → TSH"
+          "text": "Chief cell \u2192 calcitonin; C cell \u2192 TSH"
         },
         {
           "id": "3",
-          "text": "Thyroid C cell → calcitonin; parathyroid chief cell → PTH"
+          "text": "Thyroid C cell \u2192 calcitonin; parathyroid chief cell \u2192 PTH"
         }
       ],
       "answer": "3",
@@ -3327,19 +3388,19 @@
       "options": [
         {
           "id": "0",
-          "text": "Glomerulosa → mineralocorticoids"
+          "text": "Glomerulosa \u2192 mineralocorticoids"
         },
         {
           "id": "1",
-          "text": "Glomerulosa → catecholamines"
+          "text": "Glomerulosa \u2192 catecholamines"
         },
         {
           "id": "2",
-          "text": "Medulla → adrenal androgens"
+          "text": "Medulla \u2192 adrenal androgens"
         },
         {
           "id": "3",
-          "text": "Chromaffin cell → cortisol"
+          "text": "Chromaffin cell \u2192 cortisol"
         }
       ],
       "answer": "0",
@@ -3419,23 +3480,23 @@
     },
     {
       "id": "adrenal-control",
-      "prompt": "Which input–output pairing fits the medulla?",
+      "prompt": "Which input\u2013output pairing fits the medulla?",
       "options": [
         {
           "id": "0",
-          "text": "TSH → cortical steroids"
+          "text": "TSH \u2192 cortical steroids"
         },
         {
           "id": "1",
-          "text": "ACTH → every adrenal output"
+          "text": "ACTH \u2192 every adrenal output"
         },
         {
           "id": "2",
-          "text": "Angiotensin II → chromaffin catecholamines"
+          "text": "Angiotensin II \u2192 chromaffin catecholamines"
         },
         {
           "id": "3",
-          "text": "Preganglionic sympathetic input → chromaffin catecholamines"
+          "text": "Preganglionic sympathetic input \u2192 chromaffin catecholamines"
         }
       ],
       "answer": "3",
@@ -3547,23 +3608,23 @@
     },
     {
       "id": "pituitary-tsh",
-      "prompt": "Which anterior cell–output pairing is correct?",
+      "prompt": "Which anterior cell\u2013output pairing is correct?",
       "options": [
         {
           "id": "0",
-          "text": "Lactotroph → vasopressin"
+          "text": "Lactotroph \u2192 vasopressin"
         },
         {
           "id": "1",
-          "text": "Gonadotroph → oxytocin"
+          "text": "Gonadotroph \u2192 oxytocin"
         },
         {
           "id": "2",
-          "text": "Pituicyte → ACTH"
+          "text": "Pituicyte \u2192 ACTH"
         },
         {
           "id": "3",
-          "text": "Thyrotroph → TSH"
+          "text": "Thyrotroph \u2192 TSH"
         }
       ],
       "answer": "3",
@@ -4123,7 +4184,7 @@
     },
     {
       "id": "testis-junction",
-      "prompt": "What forms the principal epithelial blood–testis barrier in this concept?",
+      "prompt": "What forms the principal epithelial blood\u2013testis barrier in this concept?",
       "explanation": "The relevant junctions lie between Sertoli cells and separate basal and adluminal compartments. They are distinct from the basal lamina outside the epithelium.",
       "sources": [
         "buffalo-testis-interstitium"
@@ -4172,7 +4233,7 @@
         },
         {
           "id": "1",
-          "text": "A Sertoli–Sertoli cell contact"
+          "text": "A Sertoli\u2013Sertoli cell contact"
         },
         {
           "id": "2",
@@ -5255,69 +5316,197 @@
       "expertReviewer": null,
       "expertReviewedAt": null,
       "contentVersion": "0.42.0"
+    },
+    {
+      "id": "salivary-link",
+      "prompt": "Which duct class links a secretory endpiece with a striated duct?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Intercalated duct"
+        },
+        {
+          "id": "1",
+          "text": "Basal lamina"
+        },
+        {
+          "id": "2",
+          "text": "Myoepithelial cell"
+        },
+        {
+          "id": "3",
+          "text": "Connective-tissue septum"
+        }
+      ],
+      "answer": "0",
+      "explanation": "An intercalated duct provides the selected epithelial link. The drawing is a teaching relationship, not proof of a patent lumen in the source surfaces.",
+      "href": "salivary-tissue.html#part=sg-intercalated",
+      "sources": [
+        "sg-columbia"
+      ],
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.46.0"
+    },
+    {
+      "id": "salivary-basal",
+      "prompt": "Where is the selected myoepithelial profile?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Inside the secretory lumen"
+        },
+        {
+          "id": "1",
+          "text": "Outside the secretory epithelium but inside its basal lamina"
+        },
+        {
+          "id": "2",
+          "text": "Inside a mitochondrial matrix"
+        },
+        {
+          "id": "3",
+          "text": "Outside every connective-tissue septum"
+        }
+      ],
+      "answer": "1",
+      "explanation": "Myoepithelial cells occupy the basal epithelial context between secretory cells and the basal lamina. Shape and number here are illustrative.",
+      "href": "salivary-tissue.html#part=sg-myoepithelial",
+      "sources": [
+        "sg-columbia"
+      ],
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.46.0"
+    },
+    {
+      "id": "salivary-striations",
+      "prompt": "What contributes to the basal pattern in a striated duct?",
+      "options": [
+        {
+          "id": "0",
+          "text": "An empty cell with no organelles"
+        },
+        {
+          "id": "1",
+          "text": "Mucous droplets flowing outside the gland"
+        },
+        {
+          "id": "2",
+          "text": "Basal membrane infoldings with associated mitochondria"
+        },
+        {
+          "id": "3",
+          "text": "A duct entirely made of basal lamina"
+        }
+      ],
+      "answer": "2",
+      "explanation": "Membrane infoldings and mitochondria in basal cytoplasm contribute to the characteristic appearance. No measured transport or secretion rate is simulated.",
+      "href": "salivary-tissue.html#part=sg-infolding",
+      "sources": [
+        "sg-basel-submandibular"
+      ],
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.46.0"
+    },
+    {
+      "id": "salivary-pattern",
+      "prompt": "Which major gland is typically predominantly mucous?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Parotid only"
+        },
+        {
+          "id": "1",
+          "text": "All major glands have an identical fixed ratio"
+        },
+        {
+          "id": "2",
+          "text": "None of the major glands"
+        },
+        {
+          "id": "3",
+          "text": "Sublingual"
+        }
+      ],
+      "answer": "3",
+      "explanation": "Sublingual tissue is predominantly mucous. Intercalated and striated ducts may be short or inconspicuous; this does not establish their universal absence.",
+      "href": "salivary-tissue.html#part=sg-mucous-cell",
+      "sources": [
+        "sg-basel-sublingual"
+      ],
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.46.0"
     }
   ],
   "sources": [
     {
       "id": "niddk-urinary",
-      "title": "NIDDK · The Urinary Tract & How It Works",
+      "title": "NIDDK \u00b7 The Urinary Tract & How It Works",
       "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-tract-how-it-works",
       "section": "Urinary tract; how urination occurs",
-      "use": "Kidney→ureter→bladder→urethra context. Urethra geometry remains explicitly absent.",
+      "use": "Kidney\u2192ureter\u2192bladder\u2192urethra context. Urethra geometry remains explicitly absent.",
       "accessed": "2026-10-21"
     },
     {
       "id": "openstax-renal-micro",
-      "title": "OpenStax · Microscopic Anatomy of the Kidney",
+      "title": "OpenStax \u00b7 Microscopic Anatomy of the Kidney",
       "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-4-microscopic-anatomy-of-the-kidney",
-      "section": "§25.4 · renal corpuscle and nephron segments",
+      "section": "\u00a725.4 \u00b7 renal corpuscle and nephron segments",
       "use": "Conceptual nephron and filtration-barrier topology. Original diagrams remain schematic, with no copied artwork.",
       "accessed": "2026-10-21"
     },
     {
       "id": "niddk-kidneys",
-      "title": "NIDDK · Your Kidneys & How They Work",
+      "title": "NIDDK \u00b7 Your Kidneys & How They Work",
       "url": "https://www.niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work",
-      "section": "How do my kidneys work? · nephron and filtration",
+      "section": "How do my kidneys work? \u00b7 nephron and filtration",
       "use": "Short original kidney-function context; no artwork or passages reproduced.",
       "accessed": "2026-10-21"
     },
     {
       "id": "openstax-tubules",
-      "title": "OpenStax · Physiology of Urine Formation: Tubular Reabsorption and Secretion",
+      "title": "OpenStax \u00b7 Physiology of Urine Formation: Tubular Reabsorption and Secretion",
       "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
-      "section": "§25.6 · tubular transport",
+      "section": "\u00a725.6 \u00b7 tubular transport",
       "use": "Reabsorption versus secretion directions; no molecule counts, clinical guidance or simulated physiology.",
       "accessed": "2026-10-21"
     },
     {
       "id": "siegerist-2017",
-      "title": "Siegerist et al. · Human podocyte imaging with SIM",
+      "title": "Siegerist et al. \u00b7 Human podocyte imaging with SIM",
       "url": "https://doi.org/10.1038/s41598-017-11553-x",
-      "section": "Scientific Reports 7:11473 · 13 September 2017 · Figures 1–2 and Methods",
+      "section": "Scientific Reports 7:11473 \u00b7 13 September 2017 \u00b7 Figures 1\u20132 and Methods",
       "use": "Unchanged original CC BY 4.0 figures. Fixed human MCD and control specimens; no diagnosis, donor registration or image segmentation is added.",
       "license": "CC BY 4.0",
       "accessed": "2026-10-21"
     },
     {
       "id": "pdb-5le5",
-      "title": "RCSB PDB · 5LE5",
+      "title": "RCSB PDB \u00b7 5LE5",
       "url": "https://www.rcsb.org/structure/5LE5",
-      "section": "Entry 1.2 · X-ray 1.80 Å · biological assembly 1 and macromolecules",
+      "section": "Entry 1.2 \u00b7 X-ray 1.80 \u00c5 \u00b7 biological assembly 1 and macromolecules",
       "accessed": "2026-10-21",
       "use": "Source-specific factual context, with original explanatory text. No portal/article artwork or passages copied. Coordinate data are preserved separately under archive terms."
     },
     {
       "id": "proteasome-26s",
-      "title": "Schweitzer et al. · Human 26S structure",
+      "title": "Schweitzer et al. \u00b7 Human 26S structure",
       "url": "https://doi.org/10.1073/pnas.1608050113",
-      "section": "PNAS 113:7816–7821 (2016) · primary core/regulatory-particle distinction",
+      "section": "PNAS 113:7816\u20137821 (2016) \u00b7 primary core/regulatory-particle distinction",
       "accessed": "2026-10-21",
       "use": "Source-specific factual context, with original explanatory text. No portal/article artwork or passages copied. Coordinate data are preserved separately under archive terms."
     },
     {
       "id": "pdb-3n0i",
-      "title": "RCSB PDB · 3N0I",
+      "title": "RCSB PDB \u00b7 3N0I",
       "url": "https://www.rcsb.org/structure/3N0I",
       "section": "Entry/method; BiologicalAssembly1; Macromolecule/Oligosaccharides; revision2.1",
       "accessed": "2026-10-21",
@@ -5341,57 +5530,57 @@
     },
     {
       "id": "atlas-joint-method",
-      "title": "Human Atlas · joint transformation and representation record",
+      "title": "Human Atlas \u00b7 joint transformation and representation record",
       "url": "data/joints-evidence.json",
-      "section": "Transformations and limitations · release 0.12.0",
+      "section": "Transformations and limitations \u00b7 release 0.12.0",
       "use": "App-specific reveal behaviour, not a medical reference."
     },
     {
       "id": "hra-female-kidney-left",
-      "title": "HRA · Female Kidney L",
+      "title": "HRA \u00b7 Female Kidney L",
       "url": "https://doi.org/10.48539/HBM898.QGVV.734",
-      "section": "Pinned HRA v1.3 container; organ v1.2 · 6 May 2022",
+      "section": "Pinned HRA v1.3 container; organ v1.2 \u00b7 6 May 2022",
       "use": "Original object names, source coordinates and CC BY 4.0. Upstream review does not approve this application.",
       "accessed": "2026-10-21",
       "license": "CC BY 4.0"
     },
     {
       "id": "nhlbi-heart-flow",
-      "title": "NHLBI · How Blood Flows through the Heart",
+      "title": "NHLBI \u00b7 How Blood Flows through the Heart",
       "url": "https://www.nhlbi.nih.gov/health/heart/blood-flow",
-      "section": "Heart valves; adding oxygen; coronary supply · updated 25 June 2025",
+      "section": "Heart valves; adding oxygen; coronary supply \u00b7 updated 25 June 2025",
       "use": "Valve endpoints and separate pulmonary/systemic routes. Concept arrows carry no velocity, pressure or timing. No artwork/video copied.",
       "accessed": "2026-10-21"
     },
     {
       "id": "aha-heart-valves",
-      "title": "American Heart Association · Heart Valves and Circulation",
+      "title": "American Heart Association \u00b7 Heart Valves and Circulation",
       "url": "https://www.heart.org/en/health-topics/heart-valve-problems-and-disease/about-heart-valves",
-      "section": "Four valves in circulation order · reviewed 2 June 2026",
+      "section": "Four valves in circulation order \u00b7 reviewed 2 June 2026",
       "use": "Independent cross-check of route and valve relationships. No illustration, video or prose reproduced.",
       "accessed": "2026-10-21"
     },
     {
       "id": "hra-heart-female",
-      "title": "HRA · Female heart v1.2",
+      "title": "HRA \u00b7 Female heart v1.2",
       "url": "https://doi.org/10.48539/HBM384.VWVH.465",
-      "section": "6 May 2022 · pinned v1.3 release container",
+      "section": "6 May 2022 \u00b7 pinned v1.3 release container",
       "use": "Original 14-object reference, exact source labels and coordinates. CC BY 4.0. Upstream review is separate from Human Atlas approval.",
       "accessed": "2026-10-21",
       "license": "CC BY 4.0"
     },
     {
       "id": "hra-heart-male",
-      "title": "HRA · Male heart v1.2",
+      "title": "HRA \u00b7 Male heart v1.2",
       "url": "https://doi.org/10.48539/HBM373.VSTV.568",
-      "section": "6 May 2022 · pinned v1.3 release container",
+      "section": "6 May 2022 \u00b7 pinned v1.3 release container",
       "use": "Original 14-object reference, exact source labels and coordinates. CC BY 4.0. Upstream review is separate from Human Atlas approval.",
       "accessed": "2026-10-21",
       "license": "CC BY 4.0"
     },
     {
       "id": "fma-papillary-left",
-      "title": "FMA via EMBL-EBI OLS · Anterior papillary muscle of left ventricle",
+      "title": "FMA via EMBL-EBI OLS \u00b7 Anterior papillary muscle of left ventricle",
       "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/classes?iri=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma7264",
       "section": "FMA:7264 parent-level term and head-level parts",
       "use": "Source terminology scope: a muscle and one of its heads are not two independent whole muscles. Does not validate geometry placement.",
@@ -5399,7 +5588,7 @@
     },
     {
       "id": "mesh-lamellar",
-      "title": "NLM MeSH · Lamellar Bodies",
+      "title": "NLM MeSH \u00b7 Lamellar Bodies",
       "url": "https://www.ncbi.nlm.nih.gov/mesh/2101086",
       "section": "Type II pneumocyte surfactant-secretion context",
       "use": "Original type II cell/surfactant explanation, without molecular or vesicle reconstruction.",
@@ -5407,48 +5596,48 @@
     },
     {
       "id": "travaglini-lung-atlas",
-      "title": "Travaglini et al. · A molecular cell atlas of the human lung",
+      "title": "Travaglini et al. \u00b7 A molecular cell atlas of the human lung",
       "url": "https://doi.org/10.1038/s41586-020-2922-4",
-      "section": "Nature 587:619–625 (2020) · human AT1/AT2 and resident macrophages",
+      "section": "Nature 587:619\u2013625 (2020) \u00b7 human AT1/AT2 and resident macrophages",
       "use": "Primary human cell context, link-only. One schematic AT2 symbol is not a complete cell atlas or a registered HRA cell. No manuscript figure/prose copied.",
       "accessed": "2026-10-21"
     },
     {
       "id": "nhlbi-gas-exchange",
-      "title": "NHLBI · What Breathing Does for the Body",
+      "title": "NHLBI \u00b7 What Breathing Does for the Body",
       "url": "https://www.nhlbi.nih.gov/health/lungs/breathing-benefits",
-      "section": "Breathing in/out and gas exchange · updated 27 June 2025",
+      "section": "Breathing in/out and gas exchange \u00b7 updated 27 June 2025",
       "use": "Air movement, gas-transfer directions and pulmonary blood return as separate concepts. No copyrighted NHLBI/Nucleus artwork or video copied.",
       "accessed": "2026-10-21"
     },
     {
       "id": "mesh-air-blood",
-      "title": "NLM MeSH · Blood–Air Barrier",
+      "title": "NLM MeSH \u00b7 Blood\u2013Air Barrier",
       "url": "https://www.ncbi.nlm.nih.gov/mesh/68015824",
-      "section": "D015824 · epithelial, basement-membrane and endothelial interface",
+      "section": "D015824 \u00b7 epithelial, basement-membrane and endothelial interface",
       "use": "Supports original simplified barrier organisation; no measured thickness or universal fused-membrane detail is claimed.",
       "accessed": "2026-10-21"
     },
     {
       "id": "mesh-alveolar-macrophage",
-      "title": "NLM MeSH · Alveolar Macrophages",
+      "title": "NLM MeSH \u00b7 Alveolar Macrophages",
       "url": "https://www.ncbi.nlm.nih.gov/mesh/68016676",
-      "section": "D016676 · pulmonary airspace phagocytes",
-      "use": "Macrophage as immune context, not an extra layer of the air–blood barrier.",
+      "section": "D016676 \u00b7 pulmonary airspace phagocytes",
+      "use": "Macrophage as immune context, not an extra layer of the air\u2013blood barrier.",
       "accessed": "2026-10-21"
     },
     {
       "id": "hra-lungs-female",
-      "title": "HRA · Female lung v1.2",
+      "title": "HRA \u00b7 Female lung v1.2",
       "url": "https://doi.org/10.48539/HBM733.JCZJ.647",
-      "section": "6 May 2022 · pinned v1.3 release container",
+      "section": "6 May 2022 \u00b7 pinned v1.3 release container",
       "use": "Original source geometry/labels. CC BY 4.0. Selected derivatives keep source identity; upstream review is separate from Human Atlas approval.",
       "license": "CC BY 4.0",
       "accessed": "2026-10-21"
     },
     {
       "id": "basel-human-liver",
-      "title": "University of Basel, Histology · 20.2 Liver, Human",
+      "title": "University of Basel, Histology \u00b7 20.2 Liver, Human",
       "url": "https://tales.nmc.unibas.ch/en/histology-12/verdauungsorgane-lebergallepankreas-anatomische-mikroskopie-56/liver-human-368",
       "section": "Authoritative anatomy/histology teaching context",
       "use": "Link and concise original paraphrase only. No specimen, micrograph or other image copied.",
@@ -5456,7 +5645,7 @@
     },
     {
       "id": "columbia-liver",
-      "title": "Columbia University Histology Laboratory · Liver",
+      "title": "Columbia University Histology Laboratory \u00b7 Liver",
       "url": "https://histologylab.ctl.columbia.edu/lab17/liver/",
       "section": "Authoritative anatomy/histology teaching context",
       "use": "Link and concise original paraphrase only; no figure, slide or prose copied.",
@@ -5464,7 +5653,7 @@
     },
     {
       "id": "leeds-hepatocyte",
-      "title": "University of Leeds, The Histology Guide · Hepatocyte function",
+      "title": "University of Leeds, The Histology Guide \u00b7 Hepatocyte function",
       "url": "https://histology.leeds.ac.uk/home/digestive/liver_hepatocyte/",
       "section": "Authoritative anatomy/histology teaching context",
       "use": "Link and concise original paraphrase only; no schematic, microscopy or prose copied.",
@@ -5472,16 +5661,16 @@
     },
     {
       "id": "hra-liver-female",
-      "title": "HRA · Female liver v1.1",
+      "title": "HRA \u00b7 Female liver v1.1",
       "url": "https://doi.org/10.48539/HBM798.JZZM.649",
-      "section": "6 May 2022 · pinned v1.3 release container",
+      "section": "6 May 2022 \u00b7 pinned v1.3 release container",
       "use": "Source geometry and exact metadata. CC BY 4.0. Upstream review is separate from Human Atlas approval.",
       "license": "CC BY 4.0",
       "accessed": "2026-10-21"
     },
     {
       "id": "nlm-kupffer",
-      "title": "U.S. National Library of Medicine · Kupffer Cells (MeSH D007728)",
+      "title": "U.S. National Library of Medicine \u00b7 Kupffer Cells (MeSH D007728)",
       "url": "https://www.ncbi.nlm.nih.gov/mesh/68007728",
       "section": "Authoritative anatomy/histology teaching context",
       "use": "Link and concise original paraphrase of definition; no image reuse.",
@@ -5489,7 +5678,7 @@
     },
     {
       "id": "nlm-stellate",
-      "title": "U.S. National Library of Medicine · Hepatic Stellate Cells (MeSH D055166)",
+      "title": "U.S. National Library of Medicine \u00b7 Hepatic Stellate Cells (MeSH D055166)",
       "url": "https://www.ncbi.nlm.nih.gov/mesh/D055166",
       "section": "Authoritative anatomy/histology teaching context",
       "use": "Link and concise original paraphrase of definition; no image reuse.",
@@ -5497,7 +5686,7 @@
     },
     {
       "id": "niddk-pancreas-functions",
-      "title": "NIDDK · Definition & Facts for Exocrine Pancreatic Insufficiency",
+      "title": "NIDDK \u00b7 Definition & Facts for Exocrine Pancreatic Insufficiency",
       "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/exocrine-pancreatic-insufficiency/definition-facts",
       "section": "Normal exocrine/endocrine distinction and digestive juice route, before disease discussion",
       "use": "Only normal-anatomy facts about enzymes reaching small intestine and hormones; no clinical advice or disease statistics used. No artwork/prose copied.",
@@ -5505,23 +5694,23 @@
     },
     {
       "id": "duke-pancreas",
-      "title": "Duke University · GI Glands histology",
+      "title": "Duke University \u00b7 GI Glands histology",
       "url": "https://histology.oit.duke.edu/DPT/GIglands/GIglands.html",
-      "section": "III. Pancreas · acinus lumen, centroacinar/intercalated ducts and bicarbonate; updated 16 January 2012",
+      "section": "III. Pancreas \u00b7 acinus lumen, centroacinar/intercalated ducts and bicarbonate; updated 16 January 2012",
       "use": "Original explanation of acinar versus ductal roles, duct epithelial boundary and lumen. No specimen or third-party textbook images copied.",
       "accessed": "2026-10-21"
     },
     {
       "id": "niddk-pancreatic-hormones",
-      "title": "NIDDK · Story of discovery: pancreatic hormone research",
+      "title": "NIDDK \u00b7 Story of discovery: pancreatic hormone research",
       "url": "https://www.niddk.nih.gov/news/archive/2021/story-discovery-medications-diabetes-obesity-emerged-research-pancreatic-hormone",
-      "section": "2021 · normal beta/insulin and alpha/glucagon roles",
+      "section": "2021 \u00b7 normal beta/insulin and alpha/glucagon roles",
       "use": "Concise original explanation of normal hormone signals only, without treatment, dosing, glucose thresholds or a dynamic regulation model. No prose/media copied.",
       "accessed": "2026-10-21"
     },
     {
       "id": "columbia-islets",
-      "title": "Columbia University · Endocrine Pancreas / Islets of Langerhans",
+      "title": "Columbia University \u00b7 Endocrine Pancreas / Islets of Langerhans",
       "url": "https://histologylab.ctl.columbia.edu/lab13/endocrine-pancreas-islets-of-langerhans/",
       "section": "Endocrine cell groups, capillary plexus, alpha/glucagon and beta/insulin",
       "use": "Original cell-role and capillary context; no measured positions, percentages, fixed core/mantle layout or microscopy identification claimed. No media/prose copied.",
@@ -5529,16 +5718,16 @@
     },
     {
       "id": "hra-pancreas-female",
-      "title": "HRA · Female pancreas v1.1",
+      "title": "HRA \u00b7 Female pancreas v1.1",
       "url": "https://doi.org/10.48539/HBM338.VKSF.574",
-      "section": "6 May 2022 · pinned v1.3 release container",
+      "section": "6 May 2022 \u00b7 pinned v1.3 release container",
       "use": "Source geometry and exact metadata, CC BY 4.0. Upstream review is separate from Human Atlas approval.",
       "license": "CC BY 4.0",
       "accessed": "2026-10-21"
     },
     {
       "id": "leeds-microvilli",
-      "title": "University of Leeds Histology Guide — Epithelia: Microvilli",
+      "title": "University of Leeds Histology Guide \u2014 Epithelia: Microvilli",
       "url": "https://histology.leeds.ac.uk/home/tissue_types/epithelia/epi_microvilli/",
       "section": "Microvilli; EM description",
       "use": "Apical microvilli increase absorptive membrane surface. Omit numerical sizes because webpage unit rendering is ambiguous.",
@@ -5546,7 +5735,7 @@
     },
     {
       "id": "siu-lacteals",
-      "title": "Southern Illinois University School of Medicine — Histology of the Gastrointestinal System",
+      "title": "Southern Illinois University School of Medicine \u2014 Histology of the Gastrointestinal System",
       "url": "https://histology.siu.edu/erg/giguide.htm",
       "section": "Villi; Lacteals",
       "use": "Villus lamina propria has capillaries and lacteals; chylomicrons enter intestinal lymphatic drainage.",
@@ -5554,32 +5743,32 @@
     },
     {
       "id": "duke-gi-tract",
-      "title": "Duke University School of Medicine — Gastrointestinal Tract",
+      "title": "Duke University School of Medicine \u2014 Gastrointestinal Tract",
       "url": "https://histology.oit.duke.edu/NormalBody/GItract/GItract.html",
-      "section": "Overview points 4–5; Small Intestine, Jejunum and ileum",
+      "section": "Overview points 4\u20135; Small Intestine, Jejunum and ileum",
       "use": "Villus connective-tissue core versus crypt lumen; enterocytes; crypt and stem/progenitor context; lamina propria.",
       "accessed": "2026-10-21"
     },
     {
       "id": "hra-intestine-female",
-      "title": "HRA · Female intestine v1.1",
+      "title": "HRA \u00b7 Female intestine v1.1",
       "url": "https://doi.org/10.48539/HBM887.PSNL.257",
-      "section": "6 May 2022 · pinned v1.3 release container",
+      "section": "6 May 2022 \u00b7 pinned v1.3 release container",
       "use": "Source geometry and exact metadata, CC BY 4.0. Upstream review is separate from Human Atlas approval.",
       "license": "CC BY 4.0",
       "accessed": "2026-10-21"
     },
     {
       "id": "duke-colon",
-      "title": "Duke University School of Medicine — Gastrointestinal Tract",
+      "title": "Duke University School of Medicine \u2014 Gastrointestinal Tract",
       "url": "https://histology.oit.duke.edu/NormalBody/GItract/GItract.html",
-      "section": "Overview 3–5; IV Large Intestine / Colon, slide UMich176",
+      "section": "Overview 3\u20135; IV Large Intestine / Colon, slide UMich176",
       "use": "Simple columnar surface, straight crypt glands, epithelial wall versus internal gland lumen; thin brush border.",
       "accessed": "2026-10-21"
     },
     {
       "id": "siu-gi-cells",
-      "title": "Southern Illinois University School of Medicine — Specialized Cells of the GI System",
+      "title": "Southern Illinois University School of Medicine \u2014 Specialized Cells of the GI System",
       "url": "https://histology.siu.edu/erg/gicells.htm",
       "section": "Intestinal absorptive cells; Goblet cells; Stem cells",
       "use": "Absorptive cell polarity, mucus secretion and epithelial replenishment without fixed rates or proportions.",
@@ -5587,7 +5776,7 @@
     },
     {
       "id": "niddk-colon-digestion",
-      "title": "NIDDK — Your Digestive System & How it Works",
+      "title": "NIDDK \u2014 Your Digestive System & How it Works",
       "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works",
       "section": "Large intestine in food movement and food breakdown",
       "use": "Lumen contents, water moving toward bloodstream, stool formation and bacterial digestive contribution.",
@@ -5595,7 +5784,7 @@
     },
     {
       "id": "basel-colon",
-      "title": "University of Basel Histology — Human Colon",
+      "title": "University of Basel Histology \u2014 Human Colon",
       "url": "https://tales.nmc.unibas.ch/en/histology-12/verdauungsorgane-magen-darm-trakt-anatomische-mikroskopie-55/colon-356",
       "section": "Human H&E specimen; Special Features, Tasks",
       "use": "Colon absorptive cells, water reabsorption coupled to sodium transport; microvilli present without mucosal villi.",
@@ -5603,16 +5792,16 @@
     },
     {
       "id": "hra-colon-male",
-      "title": "HRA · Male large intestine v1.2",
+      "title": "HRA \u00b7 Male large intestine v1.2",
       "url": "https://doi.org/10.48539/HBM334.LVTH.937",
-      "section": "6 May 2022 · pinned v1.3 release container",
+      "section": "6 May 2022 \u00b7 pinned v1.3 release container",
       "use": "Source geometry and exact metadata, CC BY 4.0. Upstream review is separate from Human Atlas approval.",
       "license": "CC BY 4.0",
       "accessed": "2026-10-21"
     },
     {
       "id": "columbia-stomach",
-      "title": "Columbia University Histology Lab Manual — Stomach",
+      "title": "Columbia University Histology Lab Manual \u2014 Stomach",
       "url": "https://histologylab.ctl.columbia.edu/lab16/stomach/",
       "section": "Opening paragraphs and secretory cell types; slide 34",
       "use": "Pit/gland distinction and mucous-neck context in fundus/body; no fixed cell arrangement or gland count.",
@@ -5620,7 +5809,7 @@
     },
     {
       "id": "leeds-stomach",
-      "title": "University of Leeds Histology Guide — Stomach",
+      "title": "University of Leeds Histology Guide \u2014 Stomach",
       "url": "https://histology.leeds.ac.uk/home/digestive/stomach/",
       "section": "Gastric glands in the fundus/body",
       "use": "Parietal hydrochloric acid/intrinsic factor, vitamin B12 destination; no measured secretion or transport model.",
@@ -5628,15 +5817,15 @@
     },
     {
       "id": "edinburgh-stomach",
-      "title": "University of Edinburgh Pathologia — GI: Stomach",
+      "title": "University of Edinburgh Pathologia \u2014 GI: Stomach",
       "url": "https://pathologia.ed.ac.uk/topic/gi-stomach-normal-histology/",
-      "section": "Part 2 — Oxyntic mucosa",
+      "section": "Part 2 \u2014 Oxyntic mucosa",
       "use": "Chief-cell pepsinogen and active-pepsin distinction.",
       "accessed": "2026-10-21"
     },
     {
       "id": "bp3d-stomach",
-      "title": "BodyParts3D 4.0 · male stomach and esophagus",
+      "title": "BodyParts3D 4.0 \u00b7 male stomach and esophagus",
       "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
       "section": "IS-A 99% polygon-reduction archive; FJ2564/FMA7148 and FJ2563/FMA7131",
       "use": "Complete supplied reduced surfaces. Current publisher licence CC BY4.0; legacy OBJ headers retain earlier CC BY-SA2.1 Japan text. No app approval.",
@@ -5663,7 +5852,7 @@
     {
       "id": "glasgow-cystic",
       "title": "Investigation of the functional three-dimensional anatomy of the human cystic duct: A single helix?",
-      "organization": "University of Glasgow repository; Bird et al., Clinical Anatomy 19, 528–534 (2006)",
+      "organization": "University of Glasgow repository; Bird et al., Clinical Anatomy 19, 528\u2013534 (2006)",
       "url": "https://eprints.gla.ac.uk/13231/",
       "section": "Abstract",
       "doi": "10.1002/ca.20219",
@@ -5680,7 +5869,7 @@
     },
     {
       "id": "pennstate-transport",
-      "title": "EM083 Gallbladder — Simple Columnar Epithelium",
+      "title": "EM083 Gallbladder \u2014 Simple Columnar Epithelium",
       "organization": "Penn State-hosted Histology Guide; T. Clark Brelje and Robert L. Sorenson",
       "url": "https://histopathology.pennstatehealth.net/EM-view/EM-083-gallbladder/02-photo-1.html",
       "section": "Description of epithelial transport",
@@ -5696,7 +5885,7 @@
     },
     {
       "id": "bp3d-biliary",
-      "title": "BodyParts3D 4.0 · male gallbladder and four named duct surfaces",
+      "title": "BodyParts3D 4.0 \u00b7 male gallbladder and four named duct surfaces",
       "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
       "section": "IS-A 99% polygon-reduction archive; FJ2817/FMA7202; FJ3080/FMA14539; FJ3079/FMA14668; FJ3123/FMA14669; FJ3096/FMA14670",
       "use": "Complete supplied reduced surfaces. Current publisher licence CC BY4.0; legacy OBJ headers retain earlier CC BY-SA2.1 Japan text. No app approval.",
@@ -5705,31 +5894,31 @@
     },
     {
       "id": "columbia-spleen",
-      "title": "Columbia University · Spleen laboratory",
+      "title": "Columbia University \u00b7 Spleen laboratory",
       "url": "https://histologylab.ctl.columbia.edu/lab08/spleen/",
-      "section": "Slides 76 and 25 · capsule, trabeculae, red/white pulp and central arterioles",
+      "section": "Slides 76 and 25 \u00b7 capsule, trabeculae, red/white pulp and central arterioles",
       "use": "Primary university teaching source for tissue organisation. Text and images are linked, not copied.",
       "accessed": "2026-10-21"
     },
     {
       "id": "yale-spleen-red",
-      "title": "Histology@Yale · Spleen red pulp",
+      "title": "Histology@Yale \u00b7 Spleen red pulp",
       "url": "https://medcell.org/histology/immune_system_lab/spleen_red_pulp.php",
-      "section": "Red pulp · cords, sinus endothelial slits and venous drainage",
+      "section": "Red pulp \u00b7 cords, sinus endothelial slits and venous drainage",
       "use": "Primary university teaching source for qualitative red-pulp relationships. No image reused.",
       "accessed": "2026-10-21"
     },
     {
       "id": "yale-spleen-white",
-      "title": "Histology@Yale · Spleen white pulp",
+      "title": "Histology@Yale \u00b7 Spleen white pulp",
       "url": "https://medcell.org/histology/immune_system_lab/spleen_white_pulp.php",
-      "section": "White pulp · PALS, follicles and germinal centre context",
+      "section": "White pulp \u00b7 PALS, follicles and germinal centre context",
       "use": "Primary university teaching source for selected immune-cell compartments. No fixed cell distribution or copied image.",
       "accessed": "2026-10-21"
     },
     {
       "id": "leeds-lymph",
-      "title": "University of Leeds · Lymph nodes",
+      "title": "University of Leeds \u00b7 Lymph nodes",
       "url": "https://histology.leeds.ac.uk/home/lymphoid/lymphnodes/",
       "section": "Afferent/subcapsular/medullary/efferent lymph route and lymph-node organisation",
       "use": "Primary university teaching source for qualitative lymph drainage. No numerical flow, size, count or copied media.",
@@ -5737,7 +5926,7 @@
     },
     {
       "id": "yale-lymph-paracortex",
-      "title": "Histology@Yale · Lymph node paracortex",
+      "title": "Histology@Yale \u00b7 Lymph node paracortex",
       "url": "https://medcell.org/histology/immune_system_lab/lymph_node_paracortex.php",
       "section": "T-cell region and high endothelial blood venules",
       "use": "Primary university teaching source for separate blood-to-tissue lymphocyte entry, not afferent lymph flow. No image reused.",
@@ -5745,15 +5934,15 @@
     },
     {
       "id": "columbia-lymph",
-      "title": "Columbia University · Lymph nodes",
+      "title": "Columbia University \u00b7 Lymph nodes",
       "url": "https://histologylab.ctl.columbia.edu/lab08/lymph-nodes/",
-      "section": "Slides 22, 31 and 24 · capsule, sinus spaces, medullary cords and macrophages",
+      "section": "Slides 22, 31 and 24 \u00b7 capsule, sinus spaces, medullary cords and macrophages",
       "use": "Primary university teaching source for support/tissue/space and macrophage distinctions. Images and passages are linked, not copied.",
       "accessed": "2026-10-21"
     },
     {
       "id": "yale-lymph-follicle",
-      "title": "Histology@Yale · Lymph node secondary follicle",
+      "title": "Histology@Yale \u00b7 Lymph node secondary follicle",
       "url": "https://medcell.org/histology/immune_system_lab/lymph_node_secondary_follicle.php",
       "section": "Follicle, germinal centre and B-cell context",
       "use": "Primary university teaching source for selected follicular concepts. No fixed cell distribution, immune simulation or copied image.",
@@ -5761,7 +5950,7 @@
     },
     {
       "id": "leeds-thymus",
-      "title": "University of Leeds · Thymus",
+      "title": "University of Leeds \u00b7 Thymus",
       "url": "https://histology.leeds.ac.uk/home/lymphoid/thymus/",
       "section": "Primary lymphoid role, cortex/medulla and epithelial tissue",
       "use": "University teaching reference. Generic tissue relationships only; no copied images or fixed cell counts.",
@@ -5769,7 +5958,7 @@
     },
     {
       "id": "bsi-thymus",
-      "title": "British Society for Immunology · T-cell development in thymus",
+      "title": "British Society for Immunology \u00b7 T-cell development in thymus",
       "url": "https://www.immunology.org/public-information/bitesized-immunology/immune-development/t-cell-development-thymus",
       "section": "Thymocytes, stromal interactions, positive selection and peripheral exit",
       "use": "Official specialist-society teaching source. Mouse marker figure is not reused or presented as a human specimen; no fixed stage percentages.",
@@ -5777,7 +5966,7 @@
     },
     {
       "id": "columbia-thymus",
-      "title": "Columbia University · Thymus",
+      "title": "Columbia University \u00b7 Thymus",
       "url": "https://histologylab.ctl.columbia.edu/lab08/thymus/",
       "section": "Capsule/septa, epithelial-reticular cells and Hassall corpuscles",
       "use": "University teaching reference; named slide ages apply to those slides, not to the atlas geometry. No copied media or age registration.",
@@ -5785,15 +5974,15 @@
     },
     {
       "id": "basel-thymus",
-      "title": "University of Basel · Thymus, adult",
+      "title": "University of Basel \u00b7 Thymus, adult",
       "url": "https://tales.nmc.unibas.ch/en/histology-12/lymphatische-organe-anatomische-mikroskopie-51/thymus-adult-327",
-      "section": "Human adult specimen · qualitative thymic involution",
+      "section": "Human adult specimen \u00b7 qualitative thymic involution",
       "use": "University human-specimen teaching reference. This separate specimen supplies no age or registration for the source meshes. Images are linked, not copied.",
       "accessed": "2026-10-22"
     },
     {
       "id": "yale-thyroid",
-      "title": "Histology@Yale · Thyroid",
+      "title": "Histology@Yale \u00b7 Thyroid",
       "url": "https://medcell.org/histology/endocrine_systems_lab/thyroid.php",
       "section": "Follicular epithelium, lumen and colloid",
       "use": "Primary university histology teaching source. Tissue images linked only; no source registration or copied media.",
@@ -5801,23 +5990,23 @@
     },
     {
       "id": "yale-thyroid-polarity",
-      "title": "Yale Team-Based Learning · Endocrine system",
+      "title": "Yale Team-Based Learning \u00b7 Endocrine system",
       "url": "https://medcell.org/tbl/histology_of_the_endocrine_system/reading.php",
-      "section": "Thyroid · apical/basal interfaces and basal release into circulation",
+      "section": "Thyroid \u00b7 apical/basal interfaces and basal release into circulation",
       "use": "Primary university teaching source for qualitative follicular polarity. No transport kinetics, modelled cell count or copied figure.",
       "accessed": "2026-10-22"
     },
     {
       "id": "duke-thyroid",
-      "title": "Duke University · Endocrine glands",
+      "title": "Duke University \u00b7 Endocrine glands",
       "url": "https://histology.oit.duke.edu/NormalBody/Endocrine/Endocrine_2024.html",
-      "section": "II. Thyroid gland · thyroglobulin, pituitary TSH and T3/T4 release to capillaries",
+      "section": "II. Thyroid gland \u00b7 thyroglobulin, pituitary TSH and T3/T4 release to capillaries",
       "use": "Primary university teaching source. Human/animal teaching specimens remain distinct from app source anatomy; no clinical assessment or copied media.",
       "accessed": "2026-10-22"
     },
     {
       "id": "columbia-thyroid",
-      "title": "Columbia University · Thyroid",
+      "title": "Columbia University \u00b7 Thyroid",
       "url": "https://histologylab.ctl.columbia.edu/lab13/thyroid/",
       "section": "Follicles, follicular cells and parafollicular calcitonin context",
       "use": "Primary university teaching source; no embryological-origin claim, fixed cell layout, copied image or passage.",
@@ -5825,7 +6014,7 @@
     },
     {
       "id": "columbia-parathyroid",
-      "title": "Columbia University · Parathyroid",
+      "title": "Columbia University \u00b7 Parathyroid",
       "url": "https://histologylab.ctl.columbia.edu/lab13/parathyroid/",
       "section": "Parathyroid chief cells and PTH",
       "use": "Primary university teaching source for a bounded identity comparison; no inferred parathyroid mesh or calcium simulation.",
@@ -5895,13 +6084,13 @@
       "title": "Colorado State University: Overview of Hypothalamic and Pituitary Hormones",
       "url": "https://vivo.colostate.edu/hbooks/pathphys/endocrine/hypopit/overview.html",
       "section": "Releasing/inhibiting hormones and TSH example",
-      "use": "Qualitative anterior-pituitary regulation and thyrotroph–TSH identity.",
+      "use": "Qualitative anterior-pituitary regulation and thyrotroph\u2013TSH identity.",
       "accessed": "2026-10-23",
       "license": "Linked educational reference; no external text or images reproduced."
     },
     {
       "id": "tartu-cns",
-      "title": "University of Tartu · Central nervous system",
+      "title": "University of Tartu \u00b7 Central nervous system",
       "url": "https://sisu.ut.ee/histology/central-nervous-system/",
       "section": "Gray/white matter and cerebral cortical arrangement",
       "use": "Tissue composition and cortical/deeper distinction; no source-mesh registration or fixed cell proportions.",
@@ -5910,7 +6099,7 @@
     },
     {
       "id": "leeds-cns-glia",
-      "title": "University of Leeds · Supporting cells in CNS",
+      "title": "University of Leeds \u00b7 Supporting cells in CNS",
       "url": "https://histology.leeds.ac.uk/home/tissue_types/nerves/nerve_support_cell/",
       "section": "Oligodendrocytes, myelin and selected glial roles",
       "use": "Central versus peripheral myelin and qualitative glial roles; no disease model, measured sheath or cell-ratio claim.",
@@ -5919,7 +6108,7 @@
     },
     {
       "id": "uth-cns-synapses",
-      "title": "UTHealth McGovern Medical School · CNS synaptic transmission",
+      "title": "UTHealth McGovern Medical School \u00b7 CNS synaptic transmission",
       "url": "https://nba.uth.tmc.edu/neuroscience/s1/chapter06.html",
       "section": "Excitatory/inhibitory responses and6.9 chemical versus electrical transmission",
       "use": "Selected chemical-synapse and postsynaptic response concepts; not all synapses are chemical or all inputs spike-triggering.",
@@ -5928,7 +6117,7 @@
     },
     {
       "id": "uth-neuron-networks",
-      "title": "UTHealth McGovern Medical School · Neurons and neuronal networks",
+      "title": "UTHealth McGovern Medical School \u00b7 Neurons and neuronal networks",
       "url": "https://nba.uth.tmc.edu/neuroscience/s1/introduction.html",
       "section": "Action potentials, synaptic integration and convergence/divergence",
       "use": "Qualitative axonal electrical signalling and network influences; no measured voltage, timing or whole-brain functional map.",
@@ -5937,25 +6126,25 @@
     },
     {
       "id": "hra-spinal-female",
-      "title": "HRA · female spinal cord reference",
+      "title": "HRA \u00b7 female spinal cord reference",
       "url": "https://doi.org/10.48539/HBM625.LDJN.633",
-      "section": "Spinal Cord v1.0 (HRA v2.0 metadata, v1.2 source geometry) ·6May2022",
+      "section": "Spinal Cord v1.0 (HRA v2.0 metadata, v1.2 source geometry) \u00b76May2022",
       "use": "All supplied cord-segment surfaces, CC BY4.0. Source labels identify cord segments rather than vertebral levels. Reference frames and mesh resolution remain separate.",
       "license": "CC BY 4.0",
       "accessed": "2026-10-23"
     },
     {
       "id": "hra-spinal-male",
-      "title": "HRA · male spinal cord reference",
+      "title": "HRA \u00b7 male spinal cord reference",
       "url": "https://doi.org/10.48539/HBM366.MTJD.685",
-      "section": "Spinal Cord v1.0 (HRA v2.0 metadata, v1.2 source geometry) ·6May2022",
+      "section": "Spinal Cord v1.0 (HRA v2.0 metadata, v1.2 source geometry) \u00b76May2022",
       "use": "All supplied cord-segment surfaces, CC BY4.0. Source labels identify cord segments rather than vertebral levels. Reference frames and mesh resolution remain separate.",
       "license": "CC BY 4.0",
       "accessed": "2026-10-23"
     },
     {
       "id": "leeds-spinal-tissue",
-      "title": "University of Leeds · CNS histology",
+      "title": "University of Leeds \u00b7 CNS histology",
       "url": "https://histology.leeds.ac.uk/home/tissue_types/nerves/nerves_cns/",
       "section": "Spinal gray/white arrangement and tissue components",
       "use": "Tissue relationships only; no source image or passage copied.",
@@ -5964,16 +6153,16 @@
     },
     {
       "id": "uth-spinal-anatomy",
-      "title": "UTHealth · Anatomy of the Spinal Cord",
+      "title": "UTHealth \u00b7 Anatomy of the Spinal Cord",
       "url": "https://nba.uth.tmc.edu/neuroscience/m/s2/chapter03.html",
-      "section": "Nachum Dafny · sections3.3,3.4,3.8–3.10 · revised7July2026",
+      "section": "Nachum Dafny \u00b7 sections3.3,3.4,3.8\u20133.10 \u00b7 revised7July2026",
       "use": "Horns, mixed nerves and ascending direction; no clinical localisation or measured segment mapping.",
       "license": "Reference link only; original Human Atlas paraphrase and schematic. No source image or substantial passage reused.",
       "accessed": "2026-10-23"
     },
     {
       "id": "yale-spinal-ependymal",
-      "title": "Histology@Yale · Ependymal Cells",
+      "title": "Histology@Yale \u00b7 Ependymal Cells",
       "url": "https://medcell.org/histology/nervous_system_lab/ependymal_cells.php",
       "section": "Ependymal lining of the spinal central canal",
       "use": "Lining relationship only; no lumen patency, continuity, CSF production rate or flow model.",
@@ -5982,7 +6171,7 @@
     },
     {
       "id": "yale-spinal-cord",
-      "title": "Histology@Yale · Spinal Cord",
+      "title": "Histology@Yale \u00b7 Spinal Cord",
       "url": "https://medcell.org/histology/nervous_system_lab/spinal_cord.php",
       "section": "Dorsal afferent entry and ventral efferent exit",
       "use": "Root direction and separation only; no copied images or detailed complete pathway.",
@@ -5991,7 +6180,7 @@
     },
     {
       "id": "yale-spinal-ganglion",
-      "title": "Histology@Yale · Dorsal Root Ganglion",
+      "title": "Histology@Yale \u00b7 Dorsal Root Ganglion",
       "url": "https://medcell.org/histology/nervous_system_lab/dorsal_root_ganglion.php",
       "section": "Sensory soma and peripheral/central branches",
       "use": "Generic sensory neuron relationship; no traced source neuron or clinical inference.",
@@ -6000,52 +6189,52 @@
     },
     {
       "id": "uth-spinal-synapses",
-      "title": "UTHealth · Synaptic Transmission in the CNS",
+      "title": "UTHealth \u00b7 Synaptic Transmission in the CNS",
       "url": "https://nba.uth.tmc.edu/neuroscience/s1/chapter06.html",
-      "section": "John H.Byrne · section6.1 · revisedSummer2023",
+      "section": "John H.Byrne \u00b7 section6.1 \u00b7 revisedSummer2023",
       "use": "Interneuron relationship only; no complete reflex circuit, numerical physiology or copied diagram.",
       "license": "Reference link only; original Human Atlas paraphrase and schematic. No source image or substantial passage reused.",
       "accessed": "2026-10-23"
     },
     {
       "id": "uth-spinal-motor",
-      "title": "UTHealth · Spinal Reflexes and Descending Motor Pathways",
+      "title": "UTHealth \u00b7 Spinal Reflexes and Descending Motor Pathways",
       "url": "https://nba.uth.tmc.edu/neuroscience/m/s3/chapter02.html",
-      "section": "James Knierim · sections2.1–2.3 · reviewed7July2026",
+      "section": "James Knierim \u00b7 sections2.1\u20132.3 \u00b7 reviewed7July2026",
       "use": "Excitatory/inhibitory spinal relationships and descending influence; no full motor circuit or clinical assessment.",
       "license": "Reference link only; original Human Atlas paraphrase and schematic. No source image or substantial passage reused.",
       "accessed": "2026-10-23"
     },
     {
       "id": "hra-uterus",
-      "title": "HRA · uterus catalogue source",
+      "title": "HRA \u00b7 uterus catalogue source",
       "url": "https://doi.org/10.48539/HBM228.JBNJ.299",
-      "section": "Model v1.1 ·6May2022 · v2.0 metadata links v1.2-container geometry",
+      "section": "Model v1.1 \u00b76May2022 \u00b7 v2.0 metadata links v1.2-container geometry",
       "use": "CC BY4.0 source surfaces; labels and original frames retained. Female catalogue identity conflicts with male donor wording in description; unresolved.",
       "license": "CC BY 4.0",
       "accessed": "2026-10-23"
     },
     {
       "id": "hra-uterine-tube-left",
-      "title": "HRA · uterine tube left",
+      "title": "HRA \u00b7 uterine tube left",
       "url": "https://doi.org/10.48539/HBM887.HZKB.637",
-      "section": "Model v1.1 ·6May2022 · v2.0 metadata links v1.2-container geometry",
+      "section": "Model v1.1 \u00b76May2022 \u00b7 v2.0 metadata links v1.2-container geometry",
       "use": "CC BY4.0 source surfaces; labels and original frames retained. Tube metadata identifies the Visible Human Female reference.",
       "license": "CC BY 4.0",
       "accessed": "2026-10-23"
     },
     {
       "id": "hra-uterine-tube-right",
-      "title": "HRA · uterine tube right",
+      "title": "HRA \u00b7 uterine tube right",
       "url": "https://doi.org/10.48539/HBM875.FCDP.878",
-      "section": "Model v1.1 ·6May2022 · v2.0 metadata links v1.2-container geometry",
+      "section": "Model v1.1 \u00b76May2022 \u00b7 v2.0 metadata links v1.2-container geometry",
       "use": "CC BY4.0 source surfaces; labels and original frames retained. Tube metadata identifies the Visible Human Female reference.",
       "license": "CC BY 4.0",
       "accessed": "2026-10-23"
     },
     {
       "id": "siu-uterine-wall",
-      "title": "Southern Illinois University · uterus",
+      "title": "Southern Illinois University \u00b7 uterus",
       "url": "https://histology.siu.edu/erg/uterus.htm",
       "section": "Endometrium, vascular stroma, functionalis/basalis and myometrium",
       "use": "Factual check for lining versus muscle, gland-supporting stroma and the functional distinction between superficial and basal endometrium. No text or images reproduced.",
@@ -6053,23 +6242,23 @@
     },
     {
       "id": "leeds-uterine-glands",
-      "title": "University of Leeds · uterus",
+      "title": "University of Leeds \u00b7 uterus",
       "url": "https://histology.leeds.ac.uk/home/female/uterus/",
-      "section": "Proliferative and secretory phase · endometrial gland relationships",
+      "section": "Proliferative and secretory phase \u00b7 endometrial gland relationships",
       "use": "Tubular endometrial glands opening at the lining surface; no phase, calendar date or measured thickness assigned to the drawing. No text or images reproduced.",
       "accessed": "2026-10-23"
     },
     {
       "id": "yale-uterine-wall",
-      "title": "Histology@Yale · female reproductive system lab",
+      "title": "Histology@Yale \u00b7 female reproductive system lab",
       "url": "https://medcell.org/histology/female_reproductive_system_lab.php",
-      "section": "The Uterus · columnar epithelium, endometrium and myometrium",
+      "section": "The Uterus \u00b7 columnar epithelium, endometrium and myometrium",
       "use": "Factual cross-check of epithelial lining and smooth-muscle wall. No pregnancy simulation or source-specimen state inferred. No text or images reproduced.",
       "accessed": "2026-10-23"
     },
     {
       "id": "yale-uterine-tube-cervix",
-      "title": "Histology@Yale · female genital tract",
+      "title": "Histology@Yale \u00b7 female genital tract",
       "url": "https://medcell.org/histology/female_genital_tract_uterine_cycle.php",
       "section": "Oviduct epithelium and cervix",
       "use": "Distinct ciliated/secretory tubal cells and mucus-producing endocervical lining, separate from ectocervical squamous tissue. No fixed cell ratio or transport simulation. No text or images reproduced.",
@@ -6077,7 +6266,7 @@
     },
     {
       "id": "leeds-uterine-tube",
-      "title": "University of Leeds · oviduct",
+      "title": "University of Leeds \u00b7 oviduct",
       "url": "https://histology.leeds.ac.uk/home/female/oviduct/",
       "section": "Mucosal folds, epithelium and smooth-muscle wall",
       "use": "Factual check of folded lining and separate muscular wall. No measured fold geometry, patent lumen or motility model. No text or images reproduced.",
@@ -6085,87 +6274,87 @@
     },
     {
       "id": "yale-ovary-organisation",
-      "title": "Histology@Yale · ovarian organisation",
+      "title": "Histology@Yale \u00b7 ovarian organisation",
       "url": "https://medcell.org/histology/ovary_follicle.php",
-      "section": "Ovary · cortex and medulla",
+      "section": "Ovary \u00b7 cortex and medulla",
       "use": "Factual cross-reference for outer cortical and inner medullary organisation and indistinct boundaries. No source images, cycle calendar, hormone model or meiotic-stage statements reproduced.",
       "accessed": "2026-10-24"
     },
     {
       "id": "siu-ovarian-stroma",
-      "title": "Southern Illinois University · ovarian stroma and follicles",
+      "title": "Southern Illinois University \u00b7 ovarian stroma and follicles",
       "url": "https://histology.siu.edu/erg/ovary.htm",
-      "section": "Ovary · stromal tissue, cortical follicles and section-plane limits",
+      "section": "Ovary \u00b7 stromal tissue, cortical follicles and section-plane limits",
       "use": "Factual cross-reference for cellular stroma and follicle/oocyte relationships. No follicle totals, reserve inference, fixed recruitment sequence, physiology model or source art reproduced.",
       "accessed": "2026-10-24"
     },
     {
       "id": "columbia-follicle-relationships",
-      "title": "Columbia University · ovarian follicle relationships",
+      "title": "Columbia University \u00b7 ovarian follicle relationships",
       "url": "https://histologylab.ctl.columbia.edu/lab15/ovary/",
-      "section": "Ovary · follicular cells, zona pellucida and antral relationships",
+      "section": "Ovary \u00b7 follicular cells, zona pellucida and antral relationships",
       "use": "Factual cross-reference for oocyte, granulosa and fluid-space relationships. Stage names are not used as a source-mesh classification or a cycle timeline; no images reproduced.",
       "accessed": "2026-10-24"
     },
     {
       "id": "leeds-follicle-layers",
-      "title": "University of Leeds · follicular coats and boundaries",
+      "title": "University of Leeds \u00b7 follicular coats and boundaries",
       "url": "https://histology.leeds.ac.uk/home/female/frs_ovarian_fol/",
-      "section": "Ovarian follicles · zona pellucida; basal boundary; fibrous theca externa",
+      "section": "Ovarian follicles \u00b7 zona pellucida; basal boundary; fibrous theca externa",
       "use": "Factual cross-reference for structural coats and follicular-wall relationships. No calendar, cell counts, hormone pathway, chromosome state or copied illustration.",
       "accessed": "2026-10-24"
     },
     {
       "id": "duke-follicular-cells",
-      "title": "Duke University · theca and cumulus relationships",
+      "title": "Duke University \u00b7 theca and cumulus relationships",
       "url": "https://histology.oit.duke.edu/MBS/SysSci/SS-FemaleRepro/SS-FemaleRepro.html",
-      "section": "Extra slides I · Ovary · follicular wall, capillary supply and cumulus; human/primate teaching collection",
+      "section": "Extra slides I \u00b7 Ovary \u00b7 follicular wall, capillary supply and cumulus; human/primate teaching collection",
       "use": "Factual cross-reference for theca interna outside the granulosa basal boundary and cumulus supporting the oocyte region. The linked teaching collection includes human and primate slides; this app copies no image or specimen and supplies a generic concept.",
       "accessed": "2026-10-24"
     },
     {
       "id": "leeds-testis-capsule",
-      "title": "University of Leeds · testis organisation",
+      "title": "University of Leeds \u00b7 testis organisation",
       "url": "https://histology.leeds.ac.uk/home/male/testis/",
-      "section": "Testis organisation · tunica albuginea",
+      "section": "Testis organisation \u00b7 tunica albuginea",
       "use": "Factual check of connective-tissue capsule and seminiferous organisation. No lobule/tubule counts, lengths, copied image or passages.",
       "accessed": "2026-10-24"
     },
     {
       "id": "yale-testis-organisation",
-      "title": "Histology@Yale · testis and germinal epithelium",
+      "title": "Histology@Yale \u00b7 testis and germinal epithelium",
       "url": "https://medcell.org/histology/testis_sperm_development.php",
-      "section": "Testes · seminiferous tubules · Sertoli cells",
+      "section": "Testes \u00b7 seminiferous tubules \u00b7 Sertoli cells",
       "use": "Factual check of tubular epithelium/lumen and supporting cells. No measured sperm output, transport, donor age, stage timing or source-registered tissue.",
       "accessed": "2026-10-24"
     },
     {
       "id": "columbia-testis-cells",
-      "title": "Columbia University · testis cell relationships",
+      "title": "Columbia University \u00b7 testis cell relationships",
       "url": "https://histologylab.ctl.columbia.edu/lab14/testis-and-epididymis/",
-      "section": "Adult testis teaching section · germinal elements, basal lamina and myoid cells",
+      "section": "Adult testis teaching section \u00b7 germinal elements, basal lamina and myoid cells",
       "use": "Factual check of germ-cell positions and peritubular myoid cells. Adult teaching context does not establish the age or state of the app source anatomy. No images copied.",
       "accessed": "2026-10-24"
     },
     {
       "id": "leeds-sertoli-boundary",
-      "title": "University of Leeds · Sertoli support and junctions",
+      "title": "University of Leeds \u00b7 Sertoli support and junctions",
       "url": "https://histology.leeds.ac.uk/home/male/sertoli_cells/",
-      "section": "Sertoli cell extent · basal junctions · basal and adluminal compartments",
-      "use": "Cross-check of supporting-cell extent and the Sertoli–Sertoli junctional boundary. The selected diagram distinguishes this from basal lamina; no permeability or endocrine model. Unrelated source wording is not imported.",
+      "section": "Sertoli cell extent \u00b7 basal junctions \u00b7 basal and adluminal compartments",
+      "use": "Cross-check of supporting-cell extent and the Sertoli\u2013Sertoli junctional boundary. The selected diagram distinguishes this from basal lamina; no permeability or endocrine model. Unrelated source wording is not imported.",
       "accessed": "2026-10-24"
     },
     {
       "id": "buffalo-testis-interstitium",
-      "title": "University at Buffalo · tubular compartments and interstitium",
+      "title": "University at Buffalo \u00b7 tubular compartments and interstitium",
       "url": "https://ubwp.buffalo.edu/histology/malereproductivehistologynotes/",
-      "section": "Testis · Sertoli cells · Leydig cells",
+      "section": "Testis \u00b7 Sertoli cells \u00b7 Leydig cells",
       "use": "Factual check of basal lamina, Sertoli junctional compartments and interstitial Leydig/vessel location. Historical semen thresholds, fertility statements, timing and quantitative hormone claims on this page are not used. No textbook images copied.",
       "accessed": "2026-10-24"
     },
     {
       "id": "duke-testis-relationships",
-      "title": "Duke University · testicular tissue relationships",
+      "title": "Duke University \u00b7 testicular tissue relationships",
       "url": "https://histology.oit.duke.edu/MBS/SysSci/SS-MaleRepro/SS-MaleRepro.html",
       "section": "Human testis slides 0087_M / 0275_M; separate hamster cell example 0031_M",
       "use": "Cross-check of capsule, tubular and interstitial organisation and selected germ-cell relationships. The collection includes human and hamster material; no source specimen, age or image is adopted by this generic diagram.",
@@ -6173,23 +6362,23 @@
     },
     {
       "id": "yale-epididymal-profiles",
-      "title": "Histology@Yale · epididymal profiles",
+      "title": "Histology@Yale \u00b7 epididymal profiles",
       "url": "https://medcell.org/histology/male_reproductive_system_lab/epididymis.php",
-      "section": "Epididymis · coiled duct, epithelial lining and luminal contents",
+      "section": "Epididymis \u00b7 coiled duct, epithelial lining and luminal contents",
       "use": "Factual check of coiling, repeated sectional profiles, pseudostratified lining and sperm in a teaching section. No source image, tubule length, density, maturation rate or clinical inference adopted.",
       "accessed": "2026-10-24"
     },
     {
       "id": "columbia-epididymal-cells",
-      "title": "Columbia University · epididymal epithelial cells",
+      "title": "Columbia University \u00b7 epididymal epithelial cells",
       "url": "https://histologylab.ctl.columbia.edu/lab14/",
-      "section": "Male reproductive system · ductus epididymis entry",
+      "section": "Male reproductive system \u00b7 ductus epididymis entry",
       "use": "Factual check of principal and basal cells, nonmotile stereocilia and surrounding smooth muscle. General maturation/storage roles do not become a measured app process or source-geometry claim.",
       "accessed": "2026-10-24"
     },
     {
       "id": "duke-epididymal-relationships",
-      "title": "Duke University · epididymal tissue relationships",
+      "title": "Duke University \u00b7 epididymal tissue relationships",
       "url": "https://histology.oit.duke.edu/NormalBody/MaleRepro/MaleRepro.html",
       "section": "Webslide0088_M epididymis, monkey, Orange G; human teaching material discussed separately",
       "use": "Cross-check of epithelial cells, luminal sperm, muscle and the distinction from true efferent-ductule cilia. The linked collection includes an explicitly monkey epididymis slide; no image, species, age or specimen is adopted by this generic concept.",
@@ -6197,31 +6386,31 @@
     },
     {
       "id": "yale-stereocilia-actin",
-      "title": "Histology@Yale · stereocilia and actin",
+      "title": "Histology@Yale \u00b7 stereocilia and actin",
       "url": "https://medcell.org/histology/epithelia_lab/stereocilia.php",
-      "section": "Stereocilia · cytoskeletal composition",
+      "section": "Stereocilia \u00b7 cytoskeletal composition",
       "use": "Factual check that stereocilia contain actin. No universal size ranking between cilia/stereocilia, copied image, absorption rate or molecular model imported.",
       "accessed": "2026-10-24"
     },
     {
       "id": "leeds-pseudostratified-contact",
-      "title": "University of Leeds · pseudostratified epithelial contact",
+      "title": "University of Leeds \u00b7 pseudostratified epithelial contact",
       "url": "https://histology.leeds.ac.uk/home/tissue_types/epithelia/epi_pseudo/",
-      "section": "Pseudostratified epithelium · nuclei at different levels, basal-lamina contact",
+      "section": "Pseudostratified epithelium \u00b7 nuclei at different levels, basal-lamina contact",
       "use": "General epithelial classification check only. Airway cilia, goblet cells and unrelated specimen wording on this page are not assigned to epididymal tissue.",
       "accessed": "2026-10-24"
     },
     {
       "id": "leeds-epithelial-polarity",
-      "title": "University of Leeds · epithelial polarity and supporting tissue",
+      "title": "University of Leeds \u00b7 epithelial polarity and supporting tissue",
       "url": "https://histology.leeds.ac.uk/home/tissue_types/epithelia/epithelia_function/",
-      "section": "Epithelial characteristics · basal attachment, apical polarity and avascularity",
+      "section": "Epithelial characteristics \u00b7 basal attachment, apical polarity and avascularity",
       "use": "Factual check of basal support, apical surface and vessels outside the epithelium. No measured permeability, absorption/secretion arrows, capillary reconstruction or hormone model.",
       "accessed": "2026-10-24"
     },
     {
       "id": "bp3d-deferens",
-      "title": "BodyParts3D4.0 · Ductus deferens source surfaces",
+      "title": "BodyParts3D4.0 \u00b7 Ductus deferens source surfaces",
       "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
       "section": "FJ3135/FMA19236 left; FJ3140/FMA19235 right",
       "use": "Original indexed normal seams are retained. Exact-coordinate analysis is computational only; no runtime welding. Both coarse one-handle surfaces do not identify an internal lumen or establish a patent connected route. Current publisher CC BY4.0; legacy CC BY-SA2.1 Japan notices retained.",
@@ -6230,7 +6419,7 @@
     },
     {
       "id": "dd-leeds-wall",
-      "title": "University of Leeds · ductus deferens wall",
+      "title": "University of Leeds \u00b7 ductus deferens wall",
       "url": "https://histology.leeds.ac.uk/home/male/epidymis/",
       "section": "Vas (ductus) deferens section",
       "use": "Folded lamina propria, pseudostratified lining and selected muscular organisation; no fixed dimensions or physiological simulation.",
@@ -6238,7 +6427,7 @@
     },
     {
       "id": "dd-columbia-lumen",
-      "title": "Columbia University · ductus deferens profile",
+      "title": "Columbia University \u00b7 ductus deferens profile",
       "url": "https://histologylab.ctl.columbia.edu/lab14/ductus-deferens/",
       "section": "Slide58 ductus deferens",
       "use": "Stellate lumen and muscularis organisation; no source section, organ dimensions or clinical interpretation adopted.",
@@ -6246,7 +6435,7 @@
     },
     {
       "id": "dd-yale-wall",
-      "title": "Histology@Yale · ductus deferens layers",
+      "title": "Histology@Yale \u00b7 ductus deferens layers",
       "url": "https://medcell.org/histology/male_reproductive_system_lab/ductus_deferens.php",
       "section": "Ductus deferens",
       "use": "Lining, muscle and external connective-tissue adventitia; gross source geometry remains separate.",
@@ -6254,15 +6443,15 @@
     },
     {
       "id": "dd-minnesota-cells",
-      "title": "University of Minnesota faculty · ductus epithelial cells",
+      "title": "University of Minnesota faculty \u00b7 ductus epithelial cells",
       "url": "https://histologyguide.com/slideview/MH-181-ductus-deferens/19-slide-1.html",
-      "section": "MH181 · human ductus deferens",
+      "section": "MH181 \u00b7 human ductus deferens",
       "use": "Principal cells, basal cells and apical long microvilli; source images, cell lengths and specimen measurements are not imported.",
       "accessed": "2026-10-25"
     },
     {
       "id": "dd-yale-actin",
-      "title": "Histology@Yale · stereocilia composition",
+      "title": "Histology@Yale \u00b7 stereocilia composition",
       "url": "https://medcell.org/histology/epithelia_lab/stereocilia.php",
       "section": "Stereocilia",
       "use": "Actin-supported microvilli; no motion or molecular mesh. Relative size rankings on page are not adopted.",
@@ -6270,15 +6459,15 @@
     },
     {
       "id": "dd-duke-variation",
-      "title": "Duke University · regional ductus examples",
+      "title": "Duke University \u00b7 regional ductus examples",
       "url": "https://histology.oit.duke.edu/NormalBody/MaleRepro/MaleRepro.html",
-      "section": "0089A_M and0089B_M · human vas deferens",
+      "section": "0089A_M and0089B_M \u00b7 human vas deferens",
       "use": "Regional variation guard: three robust layers at the start, folded lining with stereocilia. No proximal/distal specimen assignment or trace adopted.",
       "accessed": "2026-10-25"
     },
     {
       "id": "dd-leeds-polarity",
-      "title": "University of Leeds · epithelial support",
+      "title": "University of Leeds \u00b7 epithelial support",
       "url": "https://histology.leeds.ac.uk/home/tissue_types/epithelia/epithelia_function/",
       "section": "Epithelial characteristics",
       "use": "Basal attachment, polarity and vessels outside epithelial cells; no measured permeability or vascular reconstruction.",
@@ -6286,7 +6475,7 @@
     },
     {
       "id": "dd-leeds-pseudostratified",
-      "title": "University of Leeds · pseudostratified appearance",
+      "title": "University of Leeds \u00b7 pseudostratified appearance",
       "url": "https://histology.leeds.ac.uk/home/tissue_types/epithelia/epi_pseudo/",
       "section": "Pseudostratified epithelium",
       "use": "General epithelial classification only; unrelated airway/goblet examples are excluded.",
@@ -6294,7 +6483,7 @@
     },
     {
       "id": "bp3d-seminal",
-      "title": "BodyParts3D4.0 · Seminal vesicle source surfaces",
+      "title": "BodyParts3D4.0 \u00b7 Seminal vesicle source surfaces",
       "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
       "section": "FJ3137/FMA19388 left; FJ3143/FMA19387 right",
       "use": "Original indexed normal seams are retained. Exact-coordinate analysis is computational only; no runtime welding. Closed coordinate-analysis surfaces do not establish internal folds, glandular spaces, patency or function. Current publisher CC BY4.0; legacy CC BY-SA2.1 Japan notices retained.",
@@ -6303,23 +6492,23 @@
     },
     {
       "id": "bp3d-construction",
-      "title": "Mitsuhashi et al. — BodyParts3D construction",
+      "title": "Mitsuhashi et al. \u2014 BodyParts3D construction",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2686534/",
-      "section": "Nucleic Acids Research 37, D782–D785; Construction process",
+      "section": "Nucleic Acids Research 37, D782\u2013D785; Construction process",
       "use": "An MRI-based framework supplemented and edited with anatomical references. Source-derived reconstruction is distinct from a raw scan.",
       "accessed": "2026-10-20"
     },
     {
       "id": "sv-columbia-folds",
-      "title": "Columbia University · seminal vesicle folds",
+      "title": "Columbia University \u00b7 seminal vesicle folds",
       "url": "https://histologylab.ctl.columbia.edu/lab14/seminal-vesicle/",
-      "section": "Slide60 · adult seminal vesicle",
+      "section": "Slide60 \u00b7 adult seminal vesicle",
       "use": "Folded lining, variable epithelial appearance and absence of discrete secretory alveoli; not a sperm storage site. No source image or specimen details adopted.",
       "accessed": "2026-10-25"
     },
     {
       "id": "sv-yale-spaces",
-      "title": "Histology@Yale · seminal spaces",
+      "title": "Histology@Yale \u00b7 seminal spaces",
       "url": "https://medcell.org/histology/male_reproductive_system_lab/seminal_vesicle.php",
       "section": "Seminal vesicle",
       "use": "Branched mucosal folds and irregular luminal spaces; no measured connectivity or stored-fluid quantity.",
@@ -6327,23 +6516,23 @@
     },
     {
       "id": "sv-leeds-muscle",
-      "title": "University of Leeds · seminal wall and secretion",
+      "title": "University of Leeds \u00b7 seminal wall and secretion",
       "url": "https://histology.leeds.ac.uk/home/male/accessory/",
-      "section": "Accessory sex glands · seminal vesicle only",
+      "section": "Accessory sex glands \u00b7 seminal vesicle only",
       "use": "Qualitative secretion and selected circular/longitudinal muscle orientations. Percentage output, chemical concentrations and prostate content are excluded.",
       "accessed": "2026-10-25"
     },
     {
       "id": "sv-minnesota-cells",
-      "title": "University of Minnesota faculty · seminal tissue",
+      "title": "University of Minnesota faculty \u00b7 seminal tissue",
       "url": "https://www.histologyguide.org/slideview/MH-182-seminal-vesicle-and-ductus-deferens/19-slide-2.html",
-      "section": "MH182 · human seminal vesicle",
+      "section": "MH182 \u00b7 human seminal vesicle",
       "use": "Columnar secretory cells, basal cells, lamina propria and adventitia; source images, output percentages and dimensions not imported.",
       "accessed": "2026-10-25"
     },
     {
       "id": "sv-duke-variation",
-      "title": "Duke University · seminal epithelial variation",
+      "title": "Duke University \u00b7 seminal epithelial variation",
       "url": "https://histology.oit.duke.edu/NormalBody/MaleRepro/MaleRepro.html",
       "section": "0090_M monkey and0054_M human seminal vesicle",
       "use": "Simple or pseudostratified columnar variation, connective tissue and muscle. Species are explicit in source; no source image or specimen identity adopted by generic app.",
@@ -6351,7 +6540,7 @@
     },
     {
       "id": "sv-leeds-polarity",
-      "title": "University of Leeds · epithelial polarity",
+      "title": "University of Leeds \u00b7 epithelial polarity",
       "url": "https://histology.leeds.ac.uk/home/tissue_types/epithelia/epithelia_function/",
       "section": "Epithelial characteristics",
       "use": "General apical/basal orientation and extracellular basal support; no measured secretion or molecular permeability.",
@@ -6359,7 +6548,7 @@
     },
     {
       "id": "sv-siu-gland",
-      "title": "Southern Illinois University · coiled secretory gland",
+      "title": "Southern Illinois University \u00b7 coiled secretory gland",
       "url": "https://histology.siu.edu/erg/semves.htm",
       "section": "Seminal vesicle",
       "use": "Coiled gland, folded secretory lining and ejaculatory duct outlet. No rate, quantity, source connection or complete reproductive tract simulated.",
@@ -6367,24 +6556,24 @@
     },
     {
       "id": "sv-siu-profiles",
-      "title": "Southern Illinois University · section-plane example",
+      "title": "Southern Illinois University \u00b7 section-plane example",
       "url": "https://histology.siu.edu/erg/RE035b.htm",
-      "section": "Non-human teaching specimen · explicit source context",
+      "section": "Non-human teaching specimen \u00b7 explicit source context",
       "use": "Repeated profiles from coiling, with species caveat. No copied image or non-human microanatomical proportions adopted.",
       "accessed": "2026-10-25"
     },
     {
       "id": "hra-prostate",
-      "title": "Browne & Schlehlein · HRA prostate male v1.2",
+      "title": "Browne & Schlehlein \u00b7 HRA prostate male v1.2",
       "url": "https://doi.org/10.48539/HBM545.CTNV.442",
-      "section": "3D Reference Organ for Prostate, Male v1.2 · 15 June 2024",
+      "section": "3D Reference Organ for Prostate, Male v1.2 \u00b7 15 June 2024",
       "use": "Fourteen selected core source surfaces retain raw coordinates, normals and ordered triangles. One left duct named object lacks an ontology identity; four neighboring structures are withheld. Current metadata corrections and comparison with historical data remain explicit. Upstream review does not approve this app.",
       "license": "CC BY 4.0",
       "accessed": "2026-10-25"
     },
     {
       "id": "hra-prostate-current",
-      "title": "HRA official digital object · prostate male v1.2",
+      "title": "HRA official digital object \u00b7 prostate male v1.2",
       "url": "https://apps.humanatlas.io/kg-explorer/ref-organ/prostate-male/v1.2",
       "section": "Official metadata, GLB, crosswalk and graph",
       "use": "Authenticity and discovery of current v1.2, missing identity and urethra geometry, and original source-field audit.",
@@ -6392,31 +6581,31 @@
     },
     {
       "id": "pr-columbia-glands",
-      "title": "Columbia University · prostatic glands and stroma",
+      "title": "Columbia University \u00b7 prostatic glands and stroma",
       "url": "https://histologylab.ctl.columbia.edu/lab14/prostate-gland/",
-      "section": "Slide59 · adult prostate, Masson and H&E",
+      "section": "Slide59 \u00b7 adult prostate, Masson and H&E",
       "use": "Tubuloalveolar glands, variable cuboidal/columnar/pseudostratified lining and fibroelastic stroma with smooth muscle. No source image, zone geometry, concretions or clinical interpretation adopted.",
       "accessed": "2026-10-25"
     },
     {
       "id": "pr-yale-tissue",
-      "title": "Histology@Yale · prostate tissue context",
+      "title": "Histology@Yale \u00b7 prostate tissue context",
       "url": "https://medcell.org/histology/male_reproductive_system_lab/prostate_gland.php",
-      "section": "Prostate gland · normal tissue description only",
+      "section": "Prostate gland \u00b7 normal tissue description only",
       "use": "Variable-height glandular lining, connective tissue/smooth muscle and qualitative fluid contribution. Diagnostic and age-dependent concretion material is excluded.",
       "accessed": "2026-10-25"
     },
     {
       "id": "pr-minnesota-cells",
-      "title": "University of Minnesota faculty · human prostatic epithelium",
+      "title": "University of Minnesota faculty \u00b7 human prostatic epithelium",
       "url": "https://www.histologyguide.org/slideview/MH-183-prostate/19-slide-1.html",
-      "section": "MH183 · human prostate, H&E",
+      "section": "MH183 \u00b7 human prostate, H&E",
       "use": "Tubuloalveolar glands, variable epithelial appearance, basal cells and short glandular ducts. No image, size, gland count, stem-cell assignment, fluid percentage or clinical inference adopted.",
       "accessed": "2026-10-25"
     },
     {
       "id": "pr-duke-stroma",
-      "title": "Duke University · human prostate glands and fibromuscular stroma",
+      "title": "Duke University \u00b7 human prostate glands and fibromuscular stroma",
       "url": "https://histology.oit.duke.edu/NormalBody/MaleRepro/MaleRepro.html",
       "section": "UMich281/282 human prostate only",
       "use": "Simple or pseudostratified lining and connective tissue intermingled with smooth muscle. No non-human examples, source images, fixed gland numbers or zonal disease claims adopted.",
@@ -6424,15 +6613,15 @@
     },
     {
       "id": "pr-leeds-secretion",
-      "title": "University of Leeds · prostate lining and secretion",
+      "title": "University of Leeds \u00b7 prostate lining and secretion",
       "url": "https://histology.leeds.ac.uk/home/male/accessory/",
-      "section": "Prostate gland subsection only · specimen described as peripheral zone",
-      "use": "Secretory luminal cells, basal-cell context and qualitative contribution to seminal fluid. The source section’s region is not assigned to the generic app diagram; no chemical concentrations, rate or zone model.",
+      "section": "Prostate gland subsection only \u00b7 specimen described as peripheral zone",
+      "use": "Secretory luminal cells, basal-cell context and qualitative contribution to seminal fluid. The source section\u2019s region is not assigned to the generic app diagram; no chemical concentrations, rate or zone model.",
       "accessed": "2026-10-25"
     },
     {
       "id": "pr-leeds-polarity",
-      "title": "University of Leeds · epithelial polarity",
+      "title": "University of Leeds \u00b7 epithelial polarity",
       "url": "https://histology.leeds.ac.uk/home/tissue_types/epithelia/epithelia_function/",
       "section": "General epithelial characteristics",
       "use": "Apical/basal orientation, supporting basement membrane and epithelial avascularity. No measured permeability or molecular transport model.",
@@ -6440,7 +6629,7 @@
     },
     {
       "id": "pr-leeds-basal-lamina",
-      "title": "University of Leeds · extracellular basal lamina",
+      "title": "University of Leeds \u00b7 extracellular basal lamina",
       "url": "https://histology.leeds.ac.uk/home/tissue_types/connective/con_basal_lam/",
       "section": "Basal lamina beneath epithelia",
       "use": "Extracellular support between epithelial cells and underlying connective tissue. No source microscopy, calibrated thickness, renal filtration or diagnostic material adopted.",
@@ -6448,15 +6637,15 @@
     },
     {
       "id": "pr-toronto-basal",
-      "title": "Srigley et al. · human prostatic basal-cell identity",
+      "title": "Srigley et al. \u00b7 human prostatic basal-cell identity",
       "url": "https://pubmed.ncbi.nlm.nih.gov/1691595/",
-      "section": "Am J Pathol136(4),957–966(1990) · human immunohistochemical/ultrastructural comparison",
+      "section": "Am J Pathol136(4),957\u2013966(1990) \u00b7 human immunohistochemical/ultrastructural comparison",
       "use": "Primary University of Toronto research distinguishes prostatic basal epithelial cells from salivary myoepithelial cells. No image, molecular-marker panel, lineage/stem-cell claim or diagnostic rule adopted.",
       "accessed": "2026-10-25"
     },
     {
       "id": "hra-urethra",
-      "title": "HRA archived release v1.2 · standalone male urethra source",
+      "title": "HRA archived release v1.2 \u00b7 standalone male urethra source",
       "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/b036a91aaf7234f462b1249d4a5f4fb0e982f412/v1.2/models/VH_M_Urethra.glb",
       "section": "Pinned standalone VH_M_Urethra.glb, release-container v1.2; not a dedicated current organ-model version",
       "use": "One resolved prostatic object and one explicitly unidentified source-name-only object. Raw positions/normals/ordered triangles retained. Global HRA CC BY4.0 and overall release citation apply; no dedicated DOI, model date, reviewer or complete urethral coverage invented.",
@@ -6465,7 +6654,7 @@
     },
     {
       "id": "hra-urethra-license",
-      "title": "HRA portal · global reference-object licence and archived-release citation",
+      "title": "HRA portal \u00b7 global reference-object licence and archived-release citation",
       "url": "https://humanatlas.io/3d-reference-library",
       "section": "Licence and overall data-files v1.2 citation",
       "use": "Official portal states all HRA3Dreference objects use CC BY4.0. Archived standalone source attributed to library/release; upstream review is not HumanAtlas approval.",
@@ -6473,7 +6662,7 @@
     },
     {
       "id": "ur-yale-route-lining",
-      "title": "Histology@Yale · urinary routes and urethral lining",
+      "title": "Histology@Yale \u00b7 urinary routes and urethral lining",
       "url": "https://medcell.org/histology/urinary_system_lab.php",
       "section": "Introduction and Urethra sections only",
       "use": "Ureter versus urethra and selected transitional/columnar/squamous lining descriptions. No image, fixed transition location or voiding measurement adopted.",
@@ -6481,31 +6670,31 @@
     },
     {
       "id": "ur-columbia-penile",
-      "title": "Columbia University · penile urethral variation",
+      "title": "Columbia University \u00b7 penile urethral variation",
       "url": "https://histologylab.ctl.columbia.edu/lab12/urethra/",
-      "section": "Slide 55 · corpus spongiosum; older primary manual labels Human or Rabbit",
+      "section": "Slide 55 \u00b7 corpus spongiosum; older primary manual labels Human or Rabbit",
       "use": "Columnar/pseudostratified appearance, mucous glands and surrounding vascular context. Mixed historical specimen label retained; no species, regional proportion or source image adopted.",
       "accessed": "2026-10-25"
     },
     {
       "id": "ur-carlile-female",
-      "title": "Carlile et al. · human female epithelial variation",
+      "title": "Carlile et al. \u00b7 human female epithelial variation",
       "url": "https://pubmed.ncbi.nlm.nih.gov/3656531/",
-      "section": "J Urol 138(4), 775–777 (1987) · 16 women aged 19–82",
+      "section": "J Urol 138(4), 775\u2013777 (1987) \u00b7 16 women aged 19\u201382",
       "use": "Primary histological evidence of mixed squamous, pseudostratified columnar and occasional transitional lining. No cohort percentage, age prediction or universal transition boundary adopted.",
       "accessed": "2026-10-25"
     },
     {
       "id": "ur-iastate-squamous",
-      "title": "Iowa State University · selected nonkeratinized lining example",
+      "title": "Iowa State University \u00b7 selected nonkeratinized lining example",
       "url": "https://iastate.pressbooks.pub/humananatomylab/chapter/lab-14-urinary-system-reproductive-system/",
-      "section": "Fundamentals of Human Anatomy Laboratory Manual · Lab 14 · Urethra",
+      "section": "Fundamentals of Human Anatomy Laboratory Manual \u00b7 Lab 14 \u00b7 Urethra",
       "use": "Supports a selected nonkeratinized stratified squamous urethral example and broad epithelial variation. Its textbook regional sequence is not imposed as a universal boundary map or used to override primary human female variation. No copied figure or functional model.",
       "accessed": "2026-10-25"
     },
     {
       "id": "ur-leeds-polarity",
-      "title": "University of Leeds · epithelial polarity and avascularity",
+      "title": "University of Leeds \u00b7 epithelial polarity and avascularity",
       "url": "https://histology.leeds.ac.uk/home/tissue_types/epithelia/epithelia_function/",
       "section": "General epithelial characteristics",
       "use": "Apical/basal orientation and blood supply outside the epithelial sheet. No source vascular map or measured permeability.",
@@ -6513,7 +6702,7 @@
     },
     {
       "id": "ur-leeds-basal-lamina",
-      "title": "University of Leeds · extracellular basal lamina",
+      "title": "University of Leeds \u00b7 extracellular basal lamina",
       "url": "https://histology.leeds.ac.uk/home/tissue_types/connective/con_basal_lam/",
       "section": "Basal support beneath epithelial sheets",
       "use": "Extracellular support distinct from basal cells and underlying connective tissue. No source microscopy, calibrated thickness or diagnostic material adopted.",
@@ -6521,40 +6710,40 @@
     },
     {
       "id": "ur-karam-muscle",
-      "title": "Karam et al. · smooth and striated muscle distinction",
+      "title": "Karam et al. \u00b7 smooth and striated muscle distinction",
       "url": "https://pubmed.ncbi.nlm.nih.gov/15817107/",
-      "section": "J Anat 206(4), 395–403 (2005) · ten human male fetal specimens",
+      "section": "J Anat 206(4), 395\u2013403 (2005) \u00b7 ten human male fetal specimens",
       "use": "Primary fetal histology distinguishes smooth and striated muscle. Only the tissue-type distinction is used; no fetal proportions, adult layer geometry, innervation or continence mechanics adopted.",
       "accessed": "2026-10-25"
     },
     {
       "id": "ur-iowa-female",
-      "title": "Bergman, Afifi & Heidger · human female urethral mucosa",
+      "title": "Bergman, Afifi & Heidger \u00b7 human female urethral mucosa",
       "url": "https://mail.anatomyatlases.org/MicroscopicAnatomy/Section12/Plate12243.shtml",
-      "section": "Atlas of Microscopic Anatomy · plate 12.243 · human female H&E",
+      "section": "Atlas of Microscopic Anatomy \u00b7 plate 12.243 \u00b7 human female H&E",
       "use": "Site-dependent epithelial variation and loose connective-tissue lamina propria. No image, magnification calibration, fixed regional extent or source registration adopted.",
       "accessed": "2026-10-25"
     },
     {
       "id": "hra-vagina",
-      "title": "HRA united-female v1.10 · selected vagina source surface",
+      "title": "HRA united-female v1.10 \u00b7 selected vagina source surface",
       "url": "https://doi.org/10.48539/HBM637.DWBM.744",
-      "section": "Whole-body reference assembly v1.10 · 15 June2026 · selected node437",
+      "section": "Whole-body reference assembly v1.10 \u00b7 15 June2026 \u00b7 selected node437",
       "use": "Browne & Schlehlein, whole-body assembly source and licence. One identified vagina object retains all original source positions, normals and triangles; unresolved child438 is audited/excluded. Open source patches and exact boundary coincidence do not prove luminal patency, source histology or a registered join. No standalone vagina version/date/DOI/reviewer invented; upstream assembly review is separate from this app.",
       "license": "CC BY 4.0",
       "accessed": "2026-10-26"
     },
     {
       "id": "vg-basel-vagina",
-      "title": "University of Basel · human vaginal lining and wall",
+      "title": "University of Basel \u00b7 human vaginal lining and wall",
       "url": "https://tales.nmc.unibas.ch/en/histology-12/fortpflanzungsorgane-weiblich-anatomische-mikroskopie-46/vagina-274",
-      "section": "10.1 Vagina · human H&E section; donor age and hormonal context unspecified",
+      "section": "10.1 Vagina \u00b7 human H&E section; donor age and hormonal context unspecified",
       "use": "Selected basal, intermediate and nucleated superficial epithelial relationships; variable appearance, vascular support and wall tissues. No fixed strata count, thickness, cycle stage, pH or function adopted.",
       "accessed": "2026-10-26"
     },
     {
       "id": "vg-duke-vagina",
-      "title": "Duke University · human vaginal mucosa and supporting wall",
+      "title": "Duke University \u00b7 human vaginal mucosa and supporting wall",
       "url": "https://histology.oit.duke.edu/NormalBody/FemaleRepro/FemaleRepro.html",
       "section": "Human slides250-1 H&E and250-2 trichrome; human cervix249 provides separate gland context",
       "use": "Connective lamina propria, small veins, indistinct smooth-muscle bundles and adventitia. Vaginal mucosa lacks intrinsic glands; nearby cervical glands are separate. No image, age, measured function or gland connection adopted.",
@@ -6562,15 +6751,15 @@
     },
     {
       "id": "vg-minnesota-folds",
-      "title": "Minnesota faculty · vaginal folds and mucosa",
+      "title": "Minnesota faculty \u00b7 vaginal folds and mucosa",
       "url": "https://www.histologyguide.org/slideview/MH-173-vagina/18-slide-1.html",
-      "section": "Brelje & Sorenson · MH173 · human vagina, H&E",
+      "section": "Brelje & Sorenson \u00b7 MH173 \u00b7 human vagina, H&E",
       "use": "Mucosal rugae and nonkeratinized stratified squamous lining. Adventitia is explicitly absent from this specimen; outer-wall context uses other sources. No slide pixels or calibration copied.",
       "accessed": "2026-10-26"
     },
     {
       "id": "vg-leeds-polarity",
-      "title": "University of Leeds · epithelial polarity and avascularity",
+      "title": "University of Leeds \u00b7 epithelial polarity and avascularity",
       "url": "https://histology.leeds.ac.uk/home/tissue_types/epithelia/epithelia_function/",
       "section": "General epithelial characteristics",
       "use": "Luminal/apical versus basal orientation and blood supply outside the epithelial sheet. No registered vessels, diffusion rate or permeability model adopted.",
@@ -6578,7 +6767,7 @@
     },
     {
       "id": "vg-leeds-basal-lamina",
-      "title": "University of Leeds · extracellular basal lamina",
+      "title": "University of Leeds \u00b7 extracellular basal lamina",
       "url": "https://histology.leeds.ac.uk/home/tissue_types/connective/con_basal_lam/",
       "section": "Basal support beneath epithelial sheets",
       "use": "Extracellular support between epithelial cells and underlying connective tissue; distinct from basal cells. No measured thickness, molecular filtering model or microscopy copied.",
@@ -6586,33 +6775,33 @@
     },
     {
       "id": "vg-unsw-vagina",
-      "title": "UNSW · selected vaginal epithelial and wall relationships",
+      "title": "UNSW \u00b7 selected vaginal epithelial and wall relationships",
       "url": "https://embryology.med.unsw.edu.au/embryology/index.php/BGDA_Practical_-_Female_Reproductive_Tract_Histology",
-      "section": "Vagina only · general teaching descriptions; virtual-slide donor context unspecified",
+      "section": "Vagina only \u00b7 general teaching descriptions; virtual-slide donor context unspecified",
       "use": "Deep basal, intermediate and flattened superficial regions, supporting lamina propria, smooth muscle and adventitia. No fixed layer count, animal-cycle transfer, hormonal state or physiological rate adopted.",
       "accessed": "2026-10-26"
     },
     {
       "id": "vg-leeds-vagina",
-      "title": "University of Leeds · vaginal supporting tissues",
+      "title": "University of Leeds \u00b7 vaginal supporting tissues",
       "url": "https://histology.leeds.ac.uk/home/female/vagina/",
-      "section": "Vagina · general wall descriptions",
+      "section": "Vagina \u00b7 general wall descriptions",
       "use": "Squamous lining, gland-free lamina propria, smooth muscle and outer connective tissue. No image or measured function copied; ambiguous lubrication wording and contraction assertions are not adopted.",
       "accessed": "2026-10-26"
     },
     {
       "id": "vg-uams-vestibular",
-      "title": "UAMS · greater vestibular glands are a separate context",
+      "title": "UAMS \u00b7 greater vestibular glands are a separate context",
       "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/viscera-tables/visceral-structures-of-the-pelvis-and-perineum/",
-      "section": "Human Structure Module · greater vestibular gland and vestibule rows only",
+      "section": "Human Structure Module \u00b7 greater vestibular gland and vestibule rows only",
       "use": "Greater vestibular glands lie in superficial perineal tissue and open into the vestibule. They are not intrinsic vaginal mucosal glands; no table, gland image, connected duct or secretion rate adopted.",
       "accessed": "2026-10-26"
     },
     {
       "id": "es-columbia",
-      "title": "Columbia University · human esophageal lining, muscle pattern and epithelial transition",
+      "title": "Columbia University \u00b7 human esophageal lining, muscle pattern and epithelial transition",
       "url": "https://histologylab.ctl.columbia.edu/lab16/esophagus/",
-      "section": "Histology Lab Manual · esophagus; #32 middle-third human H&E, #33 human esophagus–stomach junction H&E",
+      "section": "Histology Lab Manual \u00b7 esophagus; #32 middle-third human H&E, #33 human esophagus\u2013stomach junction H&E",
       "use": "Human nonkeratinized stratified squamous lining; distinct smooth muscularis mucosae beneath lamina propria; muscularis externa changes from mainly skeletal proximally to mixed and then smooth distally. Human junction section contrasts squamous esophageal with simple columnar gastric epithelium. Use a qualitative regional pattern, without exact source-mesh boundaries or a sphincter model.",
       "accessed": "2026-10-26",
       "publication": "Page date not supplied; current site footer content CC BY-SA 4.0; code GNU GPLv3.",
@@ -6620,9 +6809,9 @@
     },
     {
       "id": "es-leeds",
-      "title": "University of Leeds · esophageal wall and epithelial renewal",
+      "title": "University of Leeds \u00b7 esophageal wall and epithelial renewal",
       "url": "https://histology.leeds.ac.uk/home/oral/oesophagus/",
-      "section": "The Histology Guide · Layers; Oesophageal Epithelium; Oesophogeal Mucosa; Other layers",
+      "section": "The Histology Guide \u00b7 Layers; Oesophageal Epithelium; Oesophogeal Mucosa; Other layers",
       "use": "Four-layer wall organization, folds, mucosa membership, basal proliferation and movement toward the surface; submucosal mucus-secreting glands. Distinguish muscularis mucosae from muscularis externa. No fixed thickness, renewal duration, gland density or measured bolus transport adopted.",
       "accessed": "2026-10-26",
       "publication": "No page publication/update date supplied; site copyright 2026 University of Leeds.",
@@ -6630,19 +6819,19 @@
     },
     {
       "id": "es-minnesota",
-      "title": "Minnesota faculty · human middle-third esophageal wall",
+      "title": "Minnesota faculty \u00b7 human middle-third esophageal wall",
       "url": "https://histologyguide.com/slideview/MH-109-esophagus/14-slide-1.html",
-      "section": "Brelje & Sorenson · MH109 · human esophagus, H&E; middle third",
+      "section": "Brelje & Sorenson \u00b7 MH109 \u00b7 human esophagus, H&E; middle third",
       "use": "Mucosal squamous lining, lamina propria, smooth muscularis mucosae, submucosa with glands and ducts, inner circular and outer longitudinal muscularis externa with myenteric plexus between. Adventitia is absent from this particular specimen; that limitation does not establish anatomical absence. No slide pixels, scale bars or duct epithelial uniformity adopted.",
       "accessed": "2026-10-26",
-      "publication": "Copyright 2005–2026 T. Clark Brelje and Robert L. Sorenson; viewer version8.3; no specimen collection date given.",
+      "publication": "Copyright 2005\u20132026 T. Clark Brelje and Robert L. Sorenson; viewer version8.3; no specimen collection date given.",
       "license": "Copyright retained by source; reference-only, no micrograph or copied drawing."
     },
     {
       "id": "es-unam",
-      "title": "UNAM Faculty of Medicine · esophageal wall and outer-covering qualification",
+      "title": "UNAM Faculty of Medicine \u00b7 esophageal wall and outer-covering qualification",
       "url": "https://saluddigital.facmed.unam.mx/microscopio/imagen_41.php",
-      "section": "Departamento de Biología Celular y Tisular · Esófago · brightfield Masson trichrome teaching section",
+      "section": "Departamento de Biolog\u00eda Celular y Tisular \u00b7 Es\u00f3fago \u00b7 brightfield Masson trichrome teaching section",
       "use": "Submucosal esophageal glands; inner circular and outer longitudinal muscle with myenteric plexus; adventitial connective covering with a serosal qualification for the abdominal portion. Species/donor/age are not explicitly provided on this page. Use the outer-covering relationship as qualified teaching context, without assigning it to FJ2563 geometry.",
       "accessed": "2026-10-26",
       "publication": "Site copyright2023; page publication/update date not supplied.",
@@ -6650,9 +6839,9 @@
     },
     {
       "id": "es-siu",
-      "title": "Southern Illinois University · esophageal connective papillae and sampled gland coverage",
+      "title": "Southern Illinois University \u00b7 esophageal connective papillae and sampled gland coverage",
       "url": "https://histology.siu.edu/erg/GI060b.htm",
-      "section": "David King, SIUC School of Medicine / Anatomy · esophagus, basic layers (cross section)",
+      "section": "David King, SIUC School of Medicine / Anatomy \u00b7 esophagus, basic layers (cross section)",
       "use": "Connective tissue papillae indent the basal epithelial surface and may resemble islands in oblique sections. Submucosal glands are scattered and may be missing from a given sample. No universal gland spacing or cross-section geometry inferred.",
       "accessed": "2026-10-26",
       "publication": "Last updated9May2022 / David King.",
@@ -6660,9 +6849,9 @@
     },
     {
       "id": "es-duke-2015",
-      "title": "Duke University · human esophageal surface nuclei and gland ducts",
+      "title": "Duke University \u00b7 human esophageal surface nuclei and gland ducts",
       "url": "https://histology.oit.duke.edu/MBS/Videos/Histo/2015-Histo-GI-1/2015-Histo-GI-1_2-NOTES.pdf",
-      "section": "Normal Body2015 · The Digestive System · printedpp6–7 (PDFpages6–7)",
+      "section": "Normal Body2015 \u00b7 The Digestive System \u00b7 printedpp6\u20137 (PDFpages6\u20137)",
       "use": "Human superficial epithelial cells retain nuclei; basal contour follows connective papillae. Submucosal glands send ducts across muscularis mucosae and lamina propria toward lumen. Cervical/thoracic adventitial covering contrasts with the short abdominal serosal context. No transit time, fixed dimensions, gland density, nerve function or speculative sphincter mechanism adopted.",
       "accessed": "2026-10-26",
       "publication": "2015 course notes; no named author or document reuse licence supplied.",
@@ -6670,9 +6859,9 @@
     },
     {
       "id": "es-leeds-basal",
-      "title": "University of Leeds · extracellular basal support",
+      "title": "University of Leeds \u00b7 extracellular basal support",
       "url": "https://histology.leeds.ac.uk/home/tissue_types/connective/con_basal_lam/",
-      "section": "The Histology Guide · Basal Lamina, epithelial support relationship only",
+      "section": "The Histology Guide \u00b7 Basal Lamina, epithelial support relationship only",
       "use": "Extracellular basal support lies beneath epithelial sheets and helps attachment to underlying connective tissue. Basal cells and basement-membrane support are different structures. Use general support relationship only; no measured thickness, mandatory microscopic sublayers, molecular filtering or pathology adopted.",
       "accessed": "2026-10-26",
       "publication": "No page publication/update date supplied; site copyright2026 University of Leeds.",
@@ -6680,18 +6869,18 @@
     },
     {
       "id": "hra-oral",
-      "title": "HRA · selected tongue objects in united-female v1.10",
+      "title": "HRA \u00b7 selected tongue objects in united-female v1.10",
       "url": "https://doi.org/10.48539/HBM637.DWBM.744",
-      "section": "Browne & Schlehlein2026 · assembly tongue root512, selected source nodes513–517",
+      "section": "Browne & Schlehlein2026 \u00b7 assembly tongue root512, selected source nodes513\u2013517",
       "use": "Exact original coordinates, normals and ordered triangles retained in a full-quality selection outside hosted runtime. Projected source objects are not registered histology or complete oral anatomy. Assembly citation/version, not a dedicated tongue-model metadata record.",
       "license": "CC BY 4.0",
       "accessed": "2026-10-27"
     },
     {
       "id": "tg-columbia",
-      "title": "Columbia University · human circumvallate papilla, taste bud and gland relationships",
+      "title": "Columbia University \u00b7 human circumvallate papilla, taste bud and gland relationships",
       "url": "https://histologylab.ctl.columbia.edu/lab16/oral-cavity/",
-      "section": "Histology Lab Manual · Oral Cavity / Tongue · #116 human H&E",
+      "section": "Histology Lab Manual \u00b7 Oral Cavity / Tongue \u00b7 #116 human H&E",
       "use": "Papillae include connective cores beneath epithelium. Selected human circumvallate section supports lateral epithelial taste buds, taste pores, qualitative sensory/supporting/basal categories, von Ebner gland ducts toward the furrow and interlacing skeletal muscle. No fixed cell inventory, pathway or source registration.",
       "publication": "No page publication/update date supplied; human #116 H&E explicitly identified.",
       "license": "Site content CC BY-SA4.0; code GNU GPLv3. Facts paraphrased; no artwork or prose copied.",
@@ -6703,9 +6892,9 @@
     },
     {
       "id": "tg-leeds",
-      "title": "University of Leeds · tongue papillae, taste pore and selected cell context",
+      "title": "University of Leeds \u00b7 tongue papillae, taste pore and selected cell context",
       "url": "https://histology.leeds.ac.uk/home/oral/tongue/",
-      "section": "The Histology Guide · Fungiform/Filiform Papillae; Circumvallate Papillae",
+      "section": "The Histology Guide \u00b7 Fungiform/Filiform Papillae; Circumvallate Papillae",
       "use": "Filiform keratinization; fungiform taste-bud context; circumvallate furrow, lateral taste buds and serous-gland openings. Taste buds are epithelial structures with receptor/supporting/basal context and a surface pore. Cell categories are qualitative examples, without a fixed three-type inventory, marker panel, lineage or neural-function model.",
       "publication": "No page publication/update date supplied; University of Leeds copyright2026. Individual slide donor/species not stated.",
       "license": "No reuse licence asserted; reference-only, no diagrams, microscopy or passages copied.",
@@ -6717,9 +6906,9 @@
     },
     {
       "id": "tg-basel-filiform",
-      "title": "University of Basel · human filiform papilla and intrinsic muscle",
+      "title": "University of Basel \u00b7 human filiform papilla and intrinsic muscle",
       "url": "https://tales.nmc.unibas.ch/en/histology-12/verdauungsorgane-mundhohle-anatomische-mikroskopie-54/tongue-filiform-papillae-1862",
-      "section": "Histology18.11 · human sagittal tongue, Azan; selected papillary and muscular relationships",
+      "section": "Histology18.11 \u00b7 human sagittal tongue, Azan; selected papillary and muscular relationships",
       "use": "Human filiform papillae have a connective core beneath keratinized stratified squamous epithelium and lack taste buds. Intrinsic skeletal muscle bundles interweave in longitudinal, transverse and vertical directions. This is not a complete source-registered muscle or papilla map.",
       "publication": "Specimen explicitly Human, Azan; publication/update and collection dates not supplied.",
       "license": "Page credits University of Basel; no explicit reusable artwork licence asserted. Facts paraphrased, no microscopy or drawing copied.",
@@ -6731,9 +6920,9 @@
     },
     {
       "id": "tg-kentucky-ventral",
-      "title": "University of Kentucky · ventral tongue and floor-of-mouth lining",
+      "title": "University of Kentucky \u00b7 ventral tongue and floor-of-mouth lining",
       "url": "https://www.uky.edu/~brmacp/oralhist/module1/lab/imgshtml/image13.htm",
-      "section": "Oral Histology Digital Lab · Mucosa · Image13: Undersurface of the Tongue",
+      "section": "Oral Histology Digital Lab \u00b7 Mucosa \u00b7 Image13: Undersurface of the Tongue",
       "use": "The ventral tongue/floor-of-mouth example has nonkeratinized stratified squamous epithelium. The floor-of-mouth submucosa and glands are separate from the source tongue surface. Independent Michigan oral-mucosa teaching notes support the selected regional distinction.",
       "publication": "Page date and individual donor/species details not supplied in indexed text.",
       "license": "No reuse licence asserted; reference-only, no image or text passage copied.",
@@ -6745,9 +6934,9 @@
     },
     {
       "id": "tg-kentucky-foliate",
-      "title": "University of Kentucky · qualified human foliate context",
+      "title": "University of Kentucky \u00b7 qualified human foliate context",
       "url": "https://www.uky.edu/~brmacp/oralhist/module1/lab/imgshtml/image21.htm",
-      "section": "Oral Histology Digital Lab · Mucosa · Image21: Lateral Aspect of the Tongue",
+      "section": "Oral Histology Digital Lab \u00b7 Mucosa \u00b7 Image21: Lateral Aspect of the Tongue",
       "use": "Foliate papillae are described at the posterior lateral border and as poorly developed in humans. Their omission from this selected circumvallate/filiform/fungiform drawing does not mean anatomical absence. Michigan notes independently qualify foliate papillae as rudimentary in humans.",
       "publication": "Page date and donor details not supplied in indexed text; human qualification is explicit.",
       "license": "No reuse licence asserted; reference-only, no image or passage copied.",
@@ -6759,9 +6948,9 @@
     },
     {
       "id": "tg-michigan-oral",
-      "title": "University of Michigan Medical School · regional oral mucosa",
+      "title": "University of Michigan Medical School \u00b7 regional oral mucosa",
       "url": "https://open.umich.edu/sites/default/files/downloads/01.05.09-hist-oralcavity.pdf",
-      "section": "M1 GI Sequence · Oral Cavity and Salivary Glands · Winter2009 · PDFpage5, Oral Mucosa",
+      "section": "M1 GI Sequence \u00b7 Oral Cavity and Salivary Glands \u00b7 Winter2009 \u00b7 PDFpage5, Oral Mucosa",
       "use": "Ventral tongue is a selected nonkeratinized lining-mucosa region; dorsal tongue has specialized mucosa with papillary variation. Foliate papillae are qualified as rudimentary in humans. Use these morphological distinctions only; no copied figures, saliva measurements or taste-area map.",
       "publication": "Winter2009; University of Michigan Medical School, Department of Cell and Developmental Biology.",
       "license": "CC BY-NC-SA3.0 unless otherwise noted; third-party artwork has separate credits. No figures or passages reused; facts paraphrased.",
@@ -6773,13 +6962,72 @@
     },
     {
       "id": "tg-siu",
-      "title": "Southern Illinois University · regional oral mucosa and tongue muscle",
+      "title": "Southern Illinois University \u00b7 regional oral mucosa and tongue muscle",
       "url": "https://histology.siu.edu/erg/oralcav.htm",
-      "section": "Oral Cavity / Tongue · regional lining and skeletal muscle",
+      "section": "Oral Cavity / Tongue \u00b7 regional lining and skeletal muscle",
       "use": "Regional keratinization and absence of muscularis mucosae in oral mucosa. Tongue skeletal muscle interlaces along three axes. No universal absence of submucosa, fixed wall thickness, swallowing or clinical model.",
       "accessed": "2026-10-27",
       "retrieval": "Exact publisher response retained in the reference packet as raw/tg-siu-oral.html; reference-only.",
       "license": "No artwork/text reuse licence asserted; facts paraphrased, no copied figures or passages."
+    },
+    {
+      "id": "sg-columbia",
+      "title": "Columbia University \u00b7 major salivary glands",
+      "url": "https://histologylab.ctl.columbia.edu/lab17/major-salivary-glands/",
+      "use": "Adult parotid has serous secretory endpieces. Submandibular is mixed and mostly serous; sublingual is mixed with a strong mucous component. Secretory units drain through intercalated, striated and larger excretory ducts. Myoepithelial cells lie outside secretory cells and inside their basal lamina.",
+      "specimen": "Teaching manual; #40 parotid and #41 sublingual H&E examples. The legacy manual identifies the parotid slide as monkey or rabbit, while stating the adult-human secretory pattern. The current page does not name that slide species.",
+      "limitations": "Paraphrased general relationships only; no source-registered human microscopy, exact cell percentages, secretion rates or proof of duct continuity in the retained 3D model. Pale mucous-cell staining is preparation-sensitive.",
+      "publication": "Current page date not supplied; legacy laboratory manual directory 2009.",
+      "license": "Current site: content CC BY-SA 4.0, code GNU GPLv3. No prose or artwork copied into runtime.",
+      "accessed": "2026-10-27",
+      "retrieval": "Exact publisher HTML retained; HTTP 200.",
+      "reviewStatus": "draft",
+      "expertReviewer": null
+    },
+    {
+      "id": "sg-basel-sublingual",
+      "title": "University of Basel \u00b7 human sublingual gland",
+      "url": "https://tales.nmc.unibas.ch/en/histology-12/drusen-allgemeine-histologie-40/sublingual-gland-233",
+      "use": "Human H&E example of predominantly mucous endpieces with pale cytoplasm and basal flattened nuclei; intercalated and striated ducts are relatively few and short. Larger excretory ducts occur in connective tissue septa.",
+      "specimen": "Explicitly human sublingual gland, H&E.",
+      "limitations": "One teaching specimen, not a population measurement or atlas-registered tissue. Relative duct prominence is qualitative; do not assert complete absence of striated ducts or fixed serous/mucous proportions.",
+      "publication": "Publication and collection dates not stated.",
+      "license": "Page credits University of Basel; no explicit reusable artwork licence asserted. Facts paraphrased only.",
+      "accessed": "2026-10-27",
+      "retrieval": "Exact publisher HTML retained; HTTP 200.",
+      "reviewStatus": "draft",
+      "expertReviewer": null
+    },
+    {
+      "id": "sg-basel-submandibular",
+      "title": "University of Basel \u00b7 human submandibular gland",
+      "url": "https://tales.nmc.unibas.ch/en/histology-12/drusen-allgemeine-histologie-40/submandibular-gland-1-235",
+      "use": "Human mixed-gland example with mainly serous acini and additional mucous tubules. Lobules are separated by connective tissue septa; striated ducts lie within lobules and have basal membrane infoldings with mitochondria.",
+      "specimen": "Explicitly human submandibular gland, H&E.",
+      "limitations": "No fixed cell ratio, universal nuclear position or measured transport model. Conventional demilune appearances do not establish the living three-dimensional cell arrangement.",
+      "publication": "Publication and collection dates not stated.",
+      "license": "Page credits University of Basel; no explicit reusable artwork licence asserted. Facts paraphrased only.",
+      "accessed": "2026-10-27",
+      "retrieval": "Exact publisher HTML retained; HTTP 200.",
+      "reviewStatus": "draft",
+      "expertReviewer": null
+    },
+    {
+      "id": "sg-nidcr",
+      "title": "NIH NIDCR \u00b7 major salivary-gland locations",
+      "url": "https://www.nidcr.nih.gov/health-info/saliva-salivary-gland-disorders",
+      "use": "Three major pairs: parotid near the ear, submandibular below the jaw and sublingual beneath the tongue. These glands release saliva to the mouth through ducts; numerous minor glands also contribute.",
+      "specimen": "Public NIH educational overview; not a specific specimen.",
+      "limitations": "General location labels only. This does not identify source mesh parts, establish patent ducts or prove completeness of a selected geometry packet. No diagnosis or treatment content reused.",
+      "publication": "Page last reviewed October 2024.",
+      "license": "Government educational reference. No artwork or text passage copied; third-party rights not assumed.",
+      "accessed": "2026-10-27",
+      "retrieval": "Exact publisher HTML retained; HTTP 200.",
+      "reviewStatus": "draft",
+      "expertReviewer": null
     }
+  ],
+  "progressCompatibleVersions": [
+    "0.42.0"
   ]
 }

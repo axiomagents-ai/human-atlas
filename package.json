@@ -1,6 +1,6 @@
 {
   "name": "human-atlas",
-  "version": "0.45.0",
+  "version": "0.46.0",
   "private": true,
   "type": "module",
   "description": "Source-linked anatomy research prototype",
@@ -46,6 +46,7 @@
     "offline:build": "python scripts/build-offline.py --out tmp/offline-build",
     "check:offline": "python scripts/check-offline-server.py && node scripts/check-offline-viewer.mjs",
     "check:backup": "node scripts/check-backup.mjs",
-    "check:salivary": "node scripts/check-salivary.mjs && node scripts/check-salivary-viewer.mjs"
+    "check:salivary": "node scripts/check-salivary.mjs && node scripts/check-salivary-viewer.mjs",
+    "check:salivary-tissue": "node scripts/check-salivary-tissue.mjs"
   }
 }

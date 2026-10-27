@@ -1,6 +1,6 @@
 {
-  "release": "0.45.0",
-  "asOf": "2026-10-27",
+  "release": "0.46.0",
+  "asOf": "2026-10-28",
   "acceptedPhases": [],
   "medicalApproval": false,
   "policy": "A prototype is not an accepted phase. Work in phase order on runnable tasks; record external blockers instead of inventing sign-off. Later draft engineering can proceed after documenting an earlier external blocker, but cannot imply that earlier phase is complete.",
@@ -239,21 +239,19 @@
     }
   ],
   "lastImplementationMilestone": {
-    "release": "0.45.0",
+    "release": "0.46.0",
     "phase": 5,
-    "module": "salivary-source-audit",
-    "status": "partial_source_and_offline_view_prototype",
-    "record": "data/salivary-evidence.json",
-    "sourceObjects": 6,
-    "positions": 79452,
-    "triangles": 39470,
-    "offlineRuntimeGLBs": 53,
+    "module": "salivary-tissue",
+    "status": "partial_draft_teaching_prototype",
+    "record": "data/salivary-tissue-check.json",
+    "originalDiagrams": 3,
+    "concepts": 13,
     "browserTested": false,
     "medicalApproval": false
   },
   "nextRunnable": {
     "phase": 5,
-    "requirement": "Bounded original salivary-gland tissue concepts and guided study using the retained primary references: distinguish secretory endpieces, duct classes and myoepithelial support, without registering cells to source surfaces or inferring patent ducts. Keep all source assets full quality for offline use; actual browser/device, update/migration and scientific acceptance stay open.",
+    "requirement": "Next bounded anatomy expansion: dental and gingival source/reference audit using the retained mouth assembly first. Keep source labels and tissue concepts distinct, preserve full-quality offline assets and all open scientific/browser/device/update gates.",
     "earlierOpenGates": [
       "Complete female whole-body coverage and lumbar numbering",
       "Complete bone/joint inventory, source-role interpretation and regional acceptance",

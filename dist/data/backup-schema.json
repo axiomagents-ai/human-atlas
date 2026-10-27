@@ -1,8 +1,8 @@
 {
   "format": "human-atlas-study-backup",
   "schema": 1,
-  "compatibility": "297133591cad3e92bf3119b2580dc6a1f1ae2f553fcb6e752b20581aa98bf67c",
-  "learningVersion": "0.42.0",
+  "compatibility": "f3b72b12ba5a55681862ccd69472907f7057d46a1035834930e6eabd8f31e7d9",
+  "learningVersion": "0.46.0",
   "entries": [
     {
       "key": "human-atlas-adrenal-views-v1",
@@ -227,6 +227,15 @@
       "state": "prostate-state.js",
       "parser": "parseProstate",
       "encoder": "encodeProstate"
+    },
+    {
+      "key": "human-atlas-salivary-tissue-views-v1",
+      "label": "salivary tissue",
+      "kind": "views",
+      "data": [],
+      "state": "salivary-tissue-state.js",
+      "parser": "parseSalivaryTissue",
+      "encoder": "encodeSalivaryTissue"
     },
     {
       "key": "human-atlas-seminal-views-v1",
@@ -516,7 +525,7 @@
     },
     {
       "file": "data/learning.json",
-      "sha256": "1e77bfabcb3001186c8837c3080bc7b36c9502e3aec459cc10cec5c2a2b849ff"
+      "sha256": "f4fbfa4a245283105fca69238c9a75d4cf9bd74258035dbcc3bb4099c8061bd3"
     },
     {
       "file": "data/limb-evidence.json",
@@ -772,7 +781,7 @@
     },
     {
       "file": "learning-state.js",
-      "sha256": "b3ff0210efdca8bf34a901595be30aa32f2b99b78c93b528544c572d32cca6ba"
+      "sha256": "f4b9a737cc946c5c9ddb6bfe0229490efc8f8f2a834891da35208248e0a7525c"
     },
     {
       "file": "liver-content.js",
@@ -837,6 +846,14 @@
     {
       "file": "prostate-state.js",
       "sha256": "a7ac1d589cafaf1406b6f9a061399eb437f579388c04b0fccfd82c94600c0c65"
+    },
+    {
+      "file": "salivary-tissue-content.js",
+      "sha256": "b301e3607e74f1702708af5d1723259847dbc994bc95629397abb7e28496167a"
+    },
+    {
+      "file": "salivary-tissue-state.js",
+      "sha256": "8b29c3ea810995216a5826be0d5f0d67c2b18ca12964e93768e07c726fac6aa5"
     },
     {
       "file": "seminal-content.js",

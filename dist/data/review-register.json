@@ -1,5 +1,5 @@
 {
-  "release": "0.45.0",
+  "release": "0.46.0",
   "state": "research-prototype",
   "medical_approval": false,
   "reviewer_appointments": [],
@@ -456,6 +456,14 @@
       "reviewer": null,
       "state": "open",
       "evidence_needed": "Independently review source labels/laterality, unchanged arrays/materials/hierarchy, separate histology/specimen qualifications, and actual offline source selection/framing/browser/GPU/device/accessibility behaviour. No duct/cell registration, secretion model, complete gland anatomy or scientific acceptance inferred."
+    },
+    {
+      "id": "G57",
+      "name": "Salivary tissue concepts, guided learning and append-only progress acceptance",
+      "owner_role": "Histology/illustration reviewer and learner/target-browser tester",
+      "reviewer": null,
+      "state": "open",
+      "evidence_needed": "Review three original unscaled diagrams, selected cell/duct/basal relationships, six guided steps/four questions and real keyboard/selection/saved-view/browser/backup behaviour. Verify append-only study preservation on target browsers; no source-registered histology or medical approval claimed."
     }
   ],
   "asset_gaps": [
@@ -1711,6 +1719,18 @@
       "record": "data/salivary-evidence.json",
       "source_objects": 6,
       "offline_runtime_glbs": 53,
+      "browser_tested": false,
+      "medical_approval": false,
+      "full_system_requirement_complete": false
+    },
+    {
+      "release": "0.46.0",
+      "phase": 5,
+      "module": "salivary-tissue",
+      "status": "partial_draft_teaching_prototype",
+      "record": "data/salivary-tissue-check.json",
+      "original_diagrams": 3,
+      "concepts": 13,
       "browser_tested": false,
       "medical_approval": false,
       "full_system_requirement_complete": false

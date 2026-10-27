@@ -8,7 +8,7 @@ export async function createBackupContext(schema,learning,loadJSON,loadModule){
   const result=value.map(item=>{if(typeof item!=='string'||item.length>4096)throw Error('Invalid saved item.');if(entry.kind==='bookmarks'){if(!ids.has(item))throw Error('Unknown bookmark in '+entry.label+'.');return item;}
    if(!item.startsWith('#')||/[<>\x00-\x1f]/.test(item))throw Error('Invalid view.');const canonical=mod[entry.encoder](mod[entry.parser](item,records));if(item!==canonical)throw Error('Unrecognised or outdated view in '+entry.label+'.');return canonical;});return [...new Set(result)];}});
  }
- rules.set(LEARNING_KEY,{label:'Study marks and answers',kind:'learning',clean(value){if(!object(value)||value.version!==learning.version||!Array.isArray(value.completed)||value.completed.length>10000||!object(value.answers))throw Error('Incompatible learning progress.');
+ rules.set(LEARNING_KEY,{label:'Study marks and answers',kind:'learning',clean(value){if(!object(value)||(value.version!==learning.version&&!learning.progressCompatibleVersions?.includes(value.version))||!Array.isArray(value.completed)||value.completed.length>10000||!object(value.answers))throw Error('Incompatible learning progress.');
   if(Object.keys(value).some(k=>!['version','completed','answers'].includes(k)))throw Error('Unexpected learning field.');const result=normaliseProgress(value,learning);if(!same([...new Set(value.completed)].sort(),[...result.completed].sort())||!same(Object.entries(value.answers).sort(),Object.entries(result.answers).sort()))throw Error('Unknown study mark or answer.');return result;}});
  return {schema,learning,rules};
 }

@@ -1,0 +1,193 @@
+{
+  "tour": {
+    "id": "salivary-depth",
+    "title": "Salivary glands \u2192 endpieces \u2192 duct cells",
+    "intro": "Change representation explicitly while distinguishing secretory cells, duct classes and basal support.",
+    "steps": [
+      {
+        "id": "source",
+        "title": "Keep surfaces separate from tissue",
+        "task": "Inspect the six named source surfaces. None is a segmented duct system or microscopic cell map.",
+        "href": "salivary.html#structure=sg-female-499",
+        "sources": [
+          "sg-columbia"
+        ]
+      },
+      {
+        "id": "route",
+        "title": "Trace the selected duct relationship",
+        "task": "Follow an endpiece through intercalated and striated duct contexts toward a larger duct. Diagram lengths and branches are illustrative.",
+        "href": "salivary-tissue.html#part=sg-intercalated",
+        "sources": [
+          "sg-columbia"
+        ]
+      },
+      {
+        "id": "space",
+        "title": "Distinguish a cell from its lumen",
+        "task": "Select the white lumen space, then a serous epithelial cell. The isolated mucous-cell example is a comparison, not attached to this endpiece.",
+        "href": "salivary-tissue.html#part=sg-lumen",
+        "sources": [
+          "sg-columbia"
+        ]
+      },
+      {
+        "id": "support",
+        "title": "Locate the basal support",
+        "task": "Find the myoepithelial profile outside the secretory cells but inside the dashed basal lamina.",
+        "href": "salivary-tissue.html#part=sg-myoepithelial",
+        "sources": [
+          "sg-columbia"
+        ]
+      },
+      {
+        "id": "basal",
+        "title": "Change to a duct-cell enlargement",
+        "task": "Inspect mitochondria in basal cytoplasm between selected membrane infoldings. This is a separate duct-cell context.",
+        "href": "salivary-tissue.html#part=sg-mitochondria",
+        "sources": [
+          "sg-basel-submandibular"
+        ]
+      },
+      {
+        "id": "compare",
+        "title": "Compare gland patterns without fixed ratios",
+        "task": "Read the major-gland comparison. Sublingual tissue is predominantly mucous; duct prominence varies. No cell percentages are assigned.",
+        "href": "salivary.html#references",
+        "sources": [
+          "sg-basel-sublingual"
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "salivary-link",
+      "prompt": "Which duct class links a secretory endpiece with a striated duct?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Intercalated duct"
+        },
+        {
+          "id": "1",
+          "text": "Basal lamina"
+        },
+        {
+          "id": "2",
+          "text": "Myoepithelial cell"
+        },
+        {
+          "id": "3",
+          "text": "Connective-tissue septum"
+        }
+      ],
+      "answer": "0",
+      "explanation": "An intercalated duct provides the selected epithelial link. The drawing is a teaching relationship, not proof of a patent lumen in the source surfaces.",
+      "href": "salivary-tissue.html#part=sg-intercalated",
+      "sources": [
+        "sg-columbia"
+      ],
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.46.0"
+    },
+    {
+      "id": "salivary-basal",
+      "prompt": "Where is the selected myoepithelial profile?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Inside the secretory lumen"
+        },
+        {
+          "id": "1",
+          "text": "Outside the secretory epithelium but inside its basal lamina"
+        },
+        {
+          "id": "2",
+          "text": "Inside a mitochondrial matrix"
+        },
+        {
+          "id": "3",
+          "text": "Outside every connective-tissue septum"
+        }
+      ],
+      "answer": "1",
+      "explanation": "Myoepithelial cells occupy the basal epithelial context between secretory cells and the basal lamina. Shape and number here are illustrative.",
+      "href": "salivary-tissue.html#part=sg-myoepithelial",
+      "sources": [
+        "sg-columbia"
+      ],
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.46.0"
+    },
+    {
+      "id": "salivary-striations",
+      "prompt": "What contributes to the basal pattern in a striated duct?",
+      "options": [
+        {
+          "id": "0",
+          "text": "An empty cell with no organelles"
+        },
+        {
+          "id": "1",
+          "text": "Mucous droplets flowing outside the gland"
+        },
+        {
+          "id": "2",
+          "text": "Basal membrane infoldings with associated mitochondria"
+        },
+        {
+          "id": "3",
+          "text": "A duct entirely made of basal lamina"
+        }
+      ],
+      "answer": "2",
+      "explanation": "Membrane infoldings and mitochondria in basal cytoplasm contribute to the characteristic appearance. No measured transport or secretion rate is simulated.",
+      "href": "salivary-tissue.html#part=sg-infolding",
+      "sources": [
+        "sg-basel-submandibular"
+      ],
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.46.0"
+    },
+    {
+      "id": "salivary-pattern",
+      "prompt": "Which major gland is typically predominantly mucous?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Parotid only"
+        },
+        {
+          "id": "1",
+          "text": "All major glands have an identical fixed ratio"
+        },
+        {
+          "id": "2",
+          "text": "None of the major glands"
+        },
+        {
+          "id": "3",
+          "text": "Sublingual"
+        }
+      ],
+      "answer": "3",
+      "explanation": "Sublingual tissue is predominantly mucous. Intercalated and striated ducts may be short or inconspicuous; this does not establish their universal absence.",
+      "href": "salivary-tissue.html#part=sg-mucous-cell",
+      "sources": [
+        "sg-basel-sublingual"
+      ],
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.46.0"
+    }
+  ]
+}
