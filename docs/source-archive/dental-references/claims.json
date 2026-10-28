@@ -1,0 +1,78 @@
+[
+  {
+    "id": "enamel",
+    "label": "Enamel",
+    "claim": "Mineralized covering of the anatomical crown.",
+    "sources": [
+      "dt-leeds"
+    ],
+    "limits": "Not a separately identified tissue in an undifferentiated tooth surface mesh."
+  },
+  {
+    "id": "dentin",
+    "label": "Dentin",
+    "claim": "Forms much of the tooth beneath crown enamel and root cementum.",
+    "sources": [
+      "dt-leeds"
+    ],
+    "limits": "No fixed layer thickness, mineral percentage or source-registered tubular detail."
+  },
+  {
+    "id": "pulp",
+    "label": "Dental pulp",
+    "claim": "Central soft tissue contains blood vessels and nerves.",
+    "sources": [
+      "dt-leeds"
+    ],
+    "limits": "A surface envelope does not supply a segmented pulp chamber, canal, vessel or nerve."
+  },
+  {
+    "id": "cementum",
+    "label": "Cementum",
+    "claim": "Mineralized root covering, distinct from enamel and gingiva.",
+    "sources": [
+      "dt-leeds",
+      "dt-mcgill"
+    ],
+    "limits": "Do not equate the entire source tooth object with cementum."
+  },
+  {
+    "id": "gingiva",
+    "label": "Gingiva",
+    "claim": "Gingival mucosa includes epithelium and connective-tissue support.",
+    "sources": [
+      "dt-uzh"
+    ],
+    "limits": "Oral, sulcular and junctional epithelial contexts should not be collapsed into one universal keratinization pattern."
+  },
+  {
+    "id": "pdl",
+    "label": "Periodontal ligament",
+    "claim": "Connective-tissue attachment context between the root and socket bone.",
+    "sources": [
+      "dt-leeds",
+      "dt-mcgill",
+      "dt-nlm-periodontium"
+    ],
+    "limits": "Do not infer an identified ligament or verified attachment from source proximity."
+  },
+  {
+    "id": "alveolar-bone",
+    "label": "Alveolar bone",
+    "claim": "Bony tooth-support context, distinct from gingiva and cementum.",
+    "sources": [
+      "dt-mcgill",
+      "dt-nlm-periodontium"
+    ],
+    "limits": "A gingiva-labelled mesh is not automatically bone, ligament or complete periodontium."
+  },
+  {
+    "id": "preparation",
+    "label": "Preparation qualification",
+    "claim": "Enamel removal in a decalcified or chelated teaching section can leave a gap.",
+    "sources": [
+      "dt-mcgill"
+    ],
+    "limits": "Specific McGill preparation example, not an anatomical absence or proof that every preparation removes enamel."
+  }
+]

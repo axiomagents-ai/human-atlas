@@ -1,0 +1,50 @@
+[
+  {
+    "id": "dt-leeds",
+    "url": "https://histology.leeds.ac.uk/home/oral/mouth/",
+    "accessed": "2026-10-28",
+    "status": 200,
+    "finalUrl": "https://histology.leeds.ac.uk/home/oral/mouth/",
+    "contentType": "text/html; charset=UTF-8",
+    "retrieval": "exact publisher response",
+    "file": "raw/dt-leeds.html",
+    "bytes": 118824,
+    "sha256": "59f5d3fd04b419ed03d4a7d62b39c59d1ed081635b0bef592a01ae9d97fc4f59"
+  },
+  {
+    "id": "dt-mcgill",
+    "url": "https://audilab.bme.mcgill.ca/HA/html/oc_27_E.html",
+    "accessed": "2026-10-28",
+    "status": 200,
+    "finalUrl": "https://audilab.bme.mcgill.ca/HA/html/oc_27_E.html",
+    "contentType": "text/html",
+    "retrieval": "exact publisher response",
+    "file": "raw/dt-mcgill.html",
+    "bytes": 8097,
+    "sha256": "6297c5b6d8b6f7c175e41acede410f0b81433347c1faa809cbc44e0812f509c9"
+  },
+  {
+    "id": "dt-uzh",
+    "url": "https://e-learn.anatomy.uzh.ch/anatomie/Histologie/histo_HTML/histo_S_Verdauung/verdauung_14.html",
+    "accessed": "2026-10-28",
+    "status": 200,
+    "finalUrl": "https://e-learn.anatomy.uzh.ch/anatomie/Histologie/histo_HTML/histo_S_Verdauung/verdauung_14.html",
+    "contentType": "text/html",
+    "retrieval": "exact publisher response",
+    "file": "raw/dt-uzh.html",
+    "bytes": 5585,
+    "sha256": "94db1776b00b7e4d41573916371e2095eb291478b402ab2573a59d5c31135305"
+  },
+  {
+    "id": "dt-nlm-periodontium",
+    "url": "https://www.ncbi.nlm.nih.gov/mesh/D010519",
+    "accessed": "2026-10-28",
+    "status": 200,
+    "finalUrl": "https://www.ncbi.nlm.nih.gov/mesh/D010519",
+    "contentType": "text/html; charset=UTF-8",
+    "retrieval": "exact publisher response",
+    "file": "raw/dt-nlm-periodontium.html",
+    "bytes": 57278,
+    "sha256": "8a40c9a2d3158db2223e0cf695e6d41c28283bd7b8636b1ff12f32ff301d48cc"
+  }
+]

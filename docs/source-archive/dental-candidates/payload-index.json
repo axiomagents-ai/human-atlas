@@ -1,0 +1,106 @@
+{
+  "format": "lossless-gzip-tar-parts-v1",
+  "compressedBytes": 45301861,
+  "compressedSHA256": "51094685ef4b3514badf00b5cadbb1cfe2691b7a834efa83f5ce400c87745f99",
+  "parts": [
+    {
+      "file": "payload.tar.gz.part000",
+      "bytes": 8388608,
+      "sha256": "58b06687fd0dba6d901b7bc1282e6be0d4663d5a2131120039bf035dc1083951"
+    },
+    {
+      "file": "payload.tar.gz.part001",
+      "bytes": 8388608,
+      "sha256": "69629b7e9fdb9ae49d0266f2c25b3963ddcfbb24a11f54bb9651cbe0b1352c12"
+    },
+    {
+      "file": "payload.tar.gz.part002",
+      "bytes": 8388608,
+      "sha256": "badffec69d038cd3c38e6abd51fcbd7f95a580c679bdda19fdb926f0d20f48c7"
+    },
+    {
+      "file": "payload.tar.gz.part003",
+      "bytes": 8388608,
+      "sha256": "61715bcc61d51f33dcb21bb9447f983476d554c4aa6b777d57e7b9539a863173"
+    },
+    {
+      "file": "payload.tar.gz.part004",
+      "bytes": 8388608,
+      "sha256": "85b432556d4acda7f0806b0c8e7f084b967e27c5b078ef62495c697a04b8a44c"
+    },
+    {
+      "file": "payload.tar.gz.part005",
+      "bytes": 3358821,
+      "sha256": "ac7d65aea3037a885bc19bda6a1d26810c7de5a960d826bc14a514512e91ec10"
+    }
+  ],
+  "files": [
+    {
+      "file": "510-NORMAL.bin",
+      "bytes": 1551456,
+      "sha256": "096607292ff58e99fa0dd611d0ffca35d9bce89f1d9c7dafca44ef94c9746b08"
+    },
+    {
+      "file": "510-POSITION.bin",
+      "bytes": 1551456,
+      "sha256": "1e90c1ef0014e0601a090353e55080865c2e221d0bef9d95d3245ac33db911ce"
+    },
+    {
+      "file": "510-indices.bin",
+      "bytes": 775728,
+      "sha256": "7be22cfd67f857f87c7b2987e0377f3020c19f7f04055c927f928b1c7d71da17"
+    },
+    {
+      "file": "511-NORMAL.bin",
+      "bytes": 20587260,
+      "sha256": "d5c5f0039ceb089f5fd303cac43ebbb31fb3d9f6816ca850fdf1877cb99f3d3d"
+    },
+    {
+      "file": "511-POSITION.bin",
+      "bytes": 20587260,
+      "sha256": "61e2e453960a865cfa2d5525279690885b0ff28528a56a7760ae99203a5fca8e"
+    },
+    {
+      "file": "511-indices.bin",
+      "bytes": 8870460,
+      "sha256": "d005c3eee6bad1f11d5afd1fdc217e68427463f869987e4311353e632a8fb11f"
+    },
+    {
+      "file": "523-NORMAL.bin",
+      "bytes": 2451456,
+      "sha256": "2f5a5a4b29ffb9a2ac32bc154fe2bb1677582dce4955a69b3d540b9b5e54cdd5"
+    },
+    {
+      "file": "523-POSITION.bin",
+      "bytes": 2451456,
+      "sha256": "b9b18b0088cb8412b07e8128c7acca0bf178807dbb9fcf5af4ee0b6a6e54b5e2"
+    },
+    {
+      "file": "523-indices.bin",
+      "bytes": 1225728,
+      "sha256": "8128a6bc8b4d31cf713e615954ca6d7a326e1a9e985be709e64b7c89c883ecb9"
+    },
+    {
+      "file": "524-NORMAL.bin",
+      "bytes": 155376,
+      "sha256": "821d492d6931452b852c907119fdc8cbf2718a0061483525ce4e2d34bbcb897a"
+    },
+    {
+      "file": "524-POSITION.bin",
+      "bytes": 155376,
+      "sha256": "7b1dc5cc7144afea8e4922dca88b19d671e208eb1fdf4be8863139fbe46aa349"
+    },
+    {
+      "file": "524-indices.bin",
+      "bytes": 38844,
+      "sha256": "257c5fd02323a4818586e9b25061e0997148977ece9bf045d44f4fd72acddef8"
+    },
+    {
+      "file": "selected-source.glb",
+      "bytes": 60406864,
+      "sha256": "14808e598e8f96e5a4db8a42df9fde4a3b09c6d2e3c1c5ef28d8ac7f0a5bd0dd"
+    }
+  ],
+  "logicalManifestSHA256": "f42b60884fbfaf334256c43236b04e5148d6be22b10bff7d03412a762718b1e5",
+  "policy": "Lossless source storage to satisfy repository working-memory limits. Every original GLB/array byte is retained; no geometry reduction."
+}

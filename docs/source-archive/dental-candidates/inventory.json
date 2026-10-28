@@ -1,0 +1,138 @@
+[
+  {
+    "id": "dt-female-510",
+    "name": "Gingiva of upper jaw",
+    "sourceName": "VH_F_ginviva_of_upper_jaw",
+    "sourceConcept": "UBERON:0011601",
+    "reference": "female",
+    "side": null,
+    "jaw": "upper",
+    "group": "gingiva",
+    "sourceNode": 510,
+    "sourceMesh": 456,
+    "vertices": 129288,
+    "triangles": 64644,
+    "sourceIndexComponentType": 5125,
+    "sourceMaterialIndex": 68,
+    "bounds": [
+      [
+        -0.035287514328956604,
+        0.7050105333328247,
+        -0.019542884081602097
+      ],
+      [
+        0.02877475693821907,
+        0.7293667197227478,
+        0.03459395468235016
+      ]
+    ],
+    "ancestorTransformsAbsent": true,
+    "sourceAttributeHashes": {
+      "POSITION": "1e90c1ef0014e0601a090353e55080865c2e221d0bef9d95d3245ac33db911ce",
+      "NORMAL": "096607292ff58e99fa0dd611d0ffca35d9bce89f1d9c7dafca44ef94c9746b08",
+      "indices": "7be22cfd67f857f87c7b2987e0377f3020c19f7f04055c927f928b1c7d71da17"
+    }
+  },
+  {
+    "id": "dt-female-511",
+    "name": "Gingiva of lower jaw",
+    "sourceName": "VH_F_gingiva_of_lower_jaw",
+    "sourceConcept": "UBERON:0011602",
+    "reference": "female",
+    "side": null,
+    "jaw": "lower",
+    "group": "gingiva",
+    "sourceNode": 511,
+    "sourceMesh": 457,
+    "vertices": 1715605,
+    "triangles": 739205,
+    "sourceIndexComponentType": 5125,
+    "sourceMaterialIndex": 68,
+    "bounds": [
+      [
+        -0.044955022633075714,
+        0.6575018167495728,
+        -0.02706020325422287
+      ],
+      [
+        0.038244131952524185,
+        0.712504506111145,
+        0.033999040722846985
+      ]
+    ],
+    "ancestorTransformsAbsent": true,
+    "sourceAttributeHashes": {
+      "POSITION": "61e2e453960a865cfa2d5525279690885b0ff28528a56a7760ae99203a5fca8e",
+      "NORMAL": "d5c5f0039ceb089f5fd303cac43ebbb31fb3d9f6816ca850fdf1877cb99f3d3d",
+      "indices": "d005c3eee6bad1f11d5afd1fdc217e68427463f869987e4311353e632a8fb11f"
+    }
+  },
+  {
+    "id": "dt-female-523",
+    "name": "Lower teeth",
+    "sourceName": "VH_F_set_of_lower_jaw_teeth",
+    "sourceConcept": "UBERON:0009679",
+    "reference": "female",
+    "side": null,
+    "jaw": "lower",
+    "group": "teeth",
+    "sourceNode": 523,
+    "sourceMesh": 465,
+    "vertices": 204288,
+    "triangles": 102144,
+    "sourceIndexComponentType": 5125,
+    "sourceMaterialIndex": 71,
+    "bounds": [
+      [
+        -0.03653758764266968,
+        0.6766793727874756,
+        -0.019284123554825783
+      ],
+      [
+        0.028771743178367615,
+        0.7061315774917603,
+        0.03556700795888901
+      ]
+    ],
+    "ancestorTransformsAbsent": true,
+    "sourceAttributeHashes": {
+      "POSITION": "b9b18b0088cb8412b07e8128c7acca0bf178807dbb9fcf5af4ee0b6a6e54b5e2",
+      "NORMAL": "2f5a5a4b29ffb9a2ac32bc154fe2bb1677582dce4955a69b3d540b9b5e54cdd5",
+      "indices": "8128a6bc8b4d31cf713e615954ca6d7a326e1a9e985be709e64b7c89c883ecb9"
+    }
+  },
+  {
+    "id": "dt-female-524",
+    "name": "Upper teeth",
+    "sourceName": "VH_F_set_of_upper_jaw_teeth",
+    "sourceConcept": "UBERON:0009680",
+    "reference": "female",
+    "side": null,
+    "jaw": "upper",
+    "group": "teeth",
+    "sourceNode": 524,
+    "sourceMesh": 466,
+    "vertices": 12948,
+    "triangles": 6474,
+    "sourceIndexComponentType": 5123,
+    "sourceMaterialIndex": 71,
+    "bounds": [
+      [
+        -0.034695547074079514,
+        0.6981229782104492,
+        -0.019304294139146805
+      ],
+      [
+        0.028366966173052788,
+        0.7227439880371094,
+        0.03712763637304306
+      ]
+    ],
+    "ancestorTransformsAbsent": true,
+    "sourceAttributeHashes": {
+      "POSITION": "7b1dc5cc7144afea8e4922dca88b19d671e208eb1fdf4be8863139fbe46aa349",
+      "NORMAL": "821d492d6931452b852c907119fdc8cbf2718a0061483525ce4e2d34bbcb897a",
+      "indices": "257c5fd02323a4818586e9b25061e0997148977ece9bf045d44f4fd72acddef8"
+    }
+  }
+]

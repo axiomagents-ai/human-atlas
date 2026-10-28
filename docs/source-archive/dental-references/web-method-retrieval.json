@@ -1,0 +1,14 @@
+{
+  "date": "2026-10-28",
+  "officialSourcesOpened": [
+    "https://histology.leeds.ac.uk/home/oral/mouth/",
+    "https://audilab.bme.mcgill.ca/HA/html/oc_27_E.html",
+    "https://www.ncbi.nlm.nih.gov/mesh/D010519"
+  ],
+  "methodNotes": [
+    "UZH official page was located in search; web open returned Unicode decoding error. Exact publisher HTTP200 bytes were independently captured and read using Latin-1.",
+    "Four direct publisher requests returned HTTP200; there were no publisher/transport failures in this bounded capture.",
+    "NCBI-hosted StatPearls/InformedHealth pages were search candidates but are not used as primary reference cards.",
+    "No image, slide tile, external artwork or passage was copied into runtime."
+  ]
+}

@@ -1,5 +1,18 @@
 # Change log
 
+## Dental source checkpoint · 0.47.0
+
+28 October 2026. Four grouped female HRA source objects retain upper/lower gingiva510/511 and lower/upper teeth523/524. The exact60,406,864-byte selectedGLB preserves2,062,129positions, normals and912,467orderedtriangles, originalUInt32indices for510/511/523 andUInt16for524, hierarchy/extras and original material values. No simplification, welding, repair, tooth separation or independent registration. This54thofflineGLB preserves all53previouslocalGLBs and51hostedGLBs unchanged; source quality is not reduced for the hosted cap.
+
+The hosted dental.html register adds four exact group identities/search and a separate primary tissue comparison. The local viewer adds selection, all-four visibility, source±Zframing, orbit/zoom and canonical links. There is no per-tooth identity, numbering, verified tooth count, complete dentition or segmented enamel/dentin/pulp/cementum/periodontal attachment apparatus. Original ginviva spelling and lung_mat/Eyeball_mat source material strings remain metadata, not anatomy. Colours are display choices. Actual detailed lower-gingiva target-device performance remains open.
+
+The original19-member logical packet has128,333,030bytes and manifestSHAf42b60884fbfaf334256c43236b04e5148d6be22b10bff7d03412a762718b1e5. Repository synchronization rejected the large unpacked member, so13binarymembers are stored losslessly in6gzip/tar parts of at most8MiB; physical manifestSHA41139751942571c4ecb571b3c679f2538e0e2339e61baad80cc5e65f8b78c83d. Every original byte is reconstructed and checked; the downloadable GLB stays one full-quality file. An independent original/selection parser passes82assertions across12arrays and checks source types/material/hierarchy and indexed graph topology. Exact-coordinate teeth components are not verified tooth counts; lower gingiva has source nonmanifold/open-edge characteristics and is not repaired. No triangle-intersection or biological-join claim. Four primary reference cards retain exactHTTP200responses, specimen/encoding and preparation caveats;10reference members/202,502bytes, manifestSHA2b10b60bf8de8ee41a52de00fa37258d8c1b2039991f6b66274545ae7f2e9f3a. No copied external artwork or prose passages deployed.
+
+Separate Three.jsCPUchecks pass20routes/80visibilitycases/8actualtrianglepicks/20frames, comparing all12attribute/index arrays and original index types. These are not browser/GPU/device/scientific acceptance. Earlier browser approval-review usage-limit block remains unresolved; no workaround attempted. G58 and all58gates stay open, reviewers null, acceptedPhases empty and medicalApproval false. Learning/review-target content remains0.46.0; backup fingerprint and all38storage entries remain compatible. Totals remain32tours/162steps/124questions/1643correctioncontexts/45modules;44menuentries;femaleoverview11/50. Current custom audience revision5 preserved.
+
+Next: bounded original tooth/gingival tissue concepts and guided learning, separate from source geometry, grounded in the retained primary references.
+
+
 ## Salivary tissue checkpoint · 0.46.0
 
 28 October 2026. Three original unscaled SVG diagrams add 13 selectable tissue concepts: a selected branched endpiece/duct relationship, secretory-endpiece cross-section with an explicitly separate mucous-cell example, and a new striated-duct epithelial-cell enlargement. Myoepithelial support lies outside secretory cells but inside basal lamina; mitochondria lie in basal cytoplasm between selected membrane infoldings. Geometry, cell/branch/organelle counts, sizes and spacing are illustrative. No copied microscopy, fixed ratios, demilune artifact model, flow/transport measurements or registration inside the six source surfaces is supplied.

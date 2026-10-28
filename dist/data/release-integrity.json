@@ -1,5 +1,5 @@
 {
-  "release": "0.46.0",
+  "release": "0.47.0",
   "asOf": "2026-10-28",
   "files": [
     {
@@ -39,8 +39,8 @@
     },
     {
       "file": "app.js",
-      "bytes": 70042,
-      "sha256": "a5c1fb4fa90a2e9bb6bca0c049202d248d186f37bdb9e913f650b406b44427db"
+      "bytes": 70518,
+      "sha256": "aa4a39a4a08e073d5266285f92dafb995e7f0eb04762eef43043d2e9c109e1ec"
     },
     {
       "file": "assets/bone-tissue/genthial-2017-figure8.jpg",
@@ -635,7 +635,7 @@
     {
       "file": "data/backup-check.json",
       "bytes": 555,
-      "sha256": "13d4868ebb99e5749dcdda144b6873619c7623ab0f6e0df7cf4bc3d20c676d31"
+      "sha256": "fef69c8ffb518b1fb63a6eb7b02e4ff1cda437c9016ac1588277eff291b52870"
     },
     {
       "file": "data/backup-schema.json",
@@ -781,6 +781,31 @@
       "file": "data/deferens.json",
       "bytes": 15436,
       "sha256": "06c3c0c5c56bc9f5c52ac27a613edb48123b0ee9041fd901874c9b4d6b7ef4f0"
+    },
+    {
+      "file": "data/dental-check.json",
+      "bytes": 634,
+      "sha256": "5f211617223afead0a0dd238fe02db69a6bdf5035d8d2d44ae5531d23abe9f52"
+    },
+    {
+      "file": "data/dental-evidence.json",
+      "bytes": 2058,
+      "sha256": "f09c1a49158f354cba6f45012261553e3c11fd7a453481106b890b6599e2f785"
+    },
+    {
+      "file": "data/dental-sources.json",
+      "bytes": 4122,
+      "sha256": "191439f0bd25300a6e51b37f50262262fcdfa3370882d7b3f2dff26f81882864"
+    },
+    {
+      "file": "data/dental-viewer-check.json",
+      "bytes": 557,
+      "sha256": "37c25a72131049b779f9e91db875dbb514cf865498f81edca574af50fdf9f9c8"
+    },
+    {
+      "file": "data/dental.json",
+      "bytes": 4827,
+      "sha256": "499b0e576598ff4bfb2db3ba9d5249691ab86cb806847d36f3ebd175f4e15680"
     },
     {
       "file": "data/epididymis-browser-check.json",
@@ -1284,8 +1309,8 @@
     },
     {
       "file": "data/phase-status.json",
-      "bytes": 38697,
-      "sha256": "755048928615922ade9fb96ba880cad846ce6640c402d899e7a7490ed477b5d4"
+      "bytes": 38852,
+      "sha256": "06d8eed63f1942b58696e03b8f588efa87f5d87052694a67d470c0e9c6c20eb2"
     },
     {
       "file": "data/pituitary-browser-check.json",
@@ -1359,8 +1384,8 @@
     },
     {
       "file": "data/review-register.json",
-      "bytes": 99966,
-      "sha256": "a6f75af669f3786e82c5653c5c4736dc1fb9a829bc11ed6fd6e96c190831e060"
+      "bytes": 100965,
+      "sha256": "10fd564c71dee295bd3d145a69dd2c23c3e4bdaa642bd38496f713eb324a0308"
     },
     {
       "file": "data/review-targets.json",
@@ -1375,7 +1400,7 @@
     {
       "file": "data/runtime-retention-check.json",
       "bytes": 633,
-      "sha256": "55ff30bc32cc58509b7d31d00de92ad49fa34fce13ffad84135be250a6f1d0a2"
+      "sha256": "72078e3a90c2335da19b01842a3bc59397c64fde4945ef9674c38035cd7730a3"
     },
     {
       "file": "data/runtime-retention.json",
@@ -1893,6 +1918,16 @@
       "sha256": "0c774749d2e637e2627bbe0d5f4f43f53b9e84aca7a2ddcb3ff561a2a2927622"
     },
     {
+      "file": "dental.html",
+      "bytes": 9734,
+      "sha256": "f8a84dc7ee898050bf8326b9ba6c873ec2ffa303ec5b95cd26de6c79519f282d"
+    },
+    {
+      "file": "dental.js",
+      "bytes": 1771,
+      "sha256": "85d9508b0a32dab00b1f5684ae55d99016ad6620aaee669cc2744b0aa393d469"
+    },
+    {
       "file": "epididymis-content.js",
       "bytes": 8803,
       "sha256": "95824528070d21acfae069776cced799874f05bc83874e3c919aabeae91603c3"
@@ -2024,8 +2059,8 @@
     },
     {
       "file": "index.html",
-      "bytes": 15990,
-      "sha256": "60d279f6507c65e5a4a6b2dece9a65c48e17c235c6a0c3792bb4f719114f1384"
+      "bytes": 16139,
+      "sha256": "8d0958f85e375df2b4515f5bdb0f48a18ea19b07edb2686b89ffc48d23e4ee85"
     },
     {
       "file": "intestine-content.js",
@@ -2294,8 +2329,8 @@
     },
     {
       "file": "offline.html",
-      "bytes": 4714,
-      "sha256": "7438442217b668ccc0211215e7cfb551fc48818342b456ddbd37a06edcf97ea1"
+      "bytes": 4774,
+      "sha256": "1cd3f0efacb568295ca0a3c605f7ac8955fd34e3295d4bb2ea3939fb14a4c94b"
     },
     {
       "file": "oral-content.js",
@@ -4301,6 +4336,11 @@
       "file": "sources/hra-colon/source-primitives.json",
       "bytes": 20067,
       "sha256": "4d5f3db5cc865850745daa0c96d1f8215761bb4978a1e128e0fe8f830effb912"
+    },
+    {
+      "file": "sources/hra-dental/CREDIT.md",
+      "bytes": 1164,
+      "sha256": "6a780f2fab8a254810f01cdfc252d829a61be191d97889991af40db6e22bef2f"
     },
     {
       "file": "sources/hra-heart/baseline-0.13-assets.json",

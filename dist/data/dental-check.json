@@ -1,0 +1,21 @@
+{
+  "release": "0.47.0",
+  "status": "passed",
+  "checks": 121,
+  "localLinks": 42,
+  "sourceObjects": 4,
+  "sourcePositions": 2062129,
+  "sourceTriangles": 912467,
+  "independentOriginalSourceAssertions": 82,
+  "sourceArraysCompared": 12,
+  "referenceRecords": 4,
+  "newTours": 0,
+  "newQuestions": 0,
+  "newCorrectionContexts": 0,
+  "browserTested": false,
+  "deviceTested": false,
+  "medicalApproval": false,
+  "limitations": [
+    "Source packet hashes, independent original/selection byte checks, identity/data/static links and script syntax. Separate CPU viewer checks are not WebGL/browser/device/scientific acceptance."
+  ]
+}

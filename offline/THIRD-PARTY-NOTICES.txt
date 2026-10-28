@@ -24,7 +24,7 @@ Selected research figures: individual source licences/attribution retained in th
 Original Human Atlas teaching text/vector diagrams: CC BY4.0 as credited per module.
 Academic references are cited for facts; textbook diagrams/passages are not copied.
 
-42 runtime licence/credit records and all source/evidence manifests remain
+43 runtime licence/credit records and all source/evidence manifests remain
 included with their original terms. Salivary credit: atlas/sources/hra-salivary/CREDIT.md. The machine-readable local package manifest covers every shipped
 file except itself. Upstream source review does not approve this app. All independent
 scientific, device, accessibility, learner, operational and release acceptance gates remain open.
@@ -35,3 +35,8 @@ browser runtimes are not redistributed in this ZIP. There are no pip/npm depende
 Six major salivary gland sources: same Browne/Schlehlein2026 assembly, CC BY4.0.
 All source positions/normals/tangents/UVs/orderedindices and material values retained;
 reference claims are paraphrased, no external histology artwork bundled.
+
+Grouped dental source: same Browne/Schlehlein2026 HRA assembly, CC BY4.0.
+Four original upper/lower teeth/gingiva groups; arrays, indices, hierarchy and material
+values retained. Source naming is not individual tooth numbering or tissue segmentation.
+Credit: atlas/sources/hra-dental/CREDIT.md. No external dental illustrations copied.

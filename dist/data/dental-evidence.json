@@ -1,0 +1,36 @@
+{
+  "release": "0.47.0",
+  "scope": "Four source-labelled grouped teeth/gingiva objects, full-quality offline viewer and separate primary tissue-reference comparison; no new tissue geometry or tooth numbering.",
+  "sourceAssembly": "HRA united-female v1.10",
+  "sourceDOI": "https://doi.org/10.48539/HBM637.DWBM.744",
+  "sourceObjects": 4,
+  "positions": 2062129,
+  "triangles": 912467,
+  "selectedSourceGLB": {
+    "file": "selected-source.glb",
+    "bytes": 60406864,
+    "sha256": "14808e598e8f96e5a4db8a42df9fde4a3b09c6d2e3c1c5ef28d8ac7f0a5bd0dd",
+    "allSourceAttributesAndOrderedIndicesByteIdentical": true,
+    "sourceMaterialsPreserved": true,
+    "sourceTexturesPresent": false,
+    "selectedHierarchyPreservedWithExcludedSiblingBranches": true
+  },
+  "qualifications": [
+    "Grouped upper/lower jaw identities only; side not assigned and components are not verified tooth counts.",
+    "No separate enamel/dentin/pulp/cementum/periodontal-ligament/alveolar-bone segmentation in selected packet.",
+    "Original upper-gum object spelling ginviva and technical material names retained without anatomical inference.",
+    "Source-index/exact-coordinate topology do not establish biological joins, repair, complete tissue boundaries or nonintersection.",
+    "Detailed lower gingiva remains unchanged, including original nonmanifold/open-edge characteristics; actual device/GPU performance unverified.",
+    "No copied microscopy/illustration; preparation-related enamel gap distinguished from anatomical absence."
+  ],
+  "learningContentVersion": "0.46.0",
+  "newTours": 0,
+  "newQuestions": 0,
+  "newCorrectionContexts": 0,
+  "browserTested": false,
+  "deviceTested": false,
+  "medicalApproval": false,
+  "sourceStorage": "Lossless source gzip/tar parts. Original GLB and all12arrays reconstruct byte-for-byte; fullGLB is present in userZIP.",
+  "physicalSourceManifestSHA256": "41139751942571c4ecb571b3c679f2538e0e2339e61baad80cc5e65f8b78c83d",
+  "logicalSourceManifestSHA256": "f42b60884fbfaf334256c43236b04e5148d6be22b10bff7d03412a762718b1e5"
+}

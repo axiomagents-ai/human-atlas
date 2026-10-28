@@ -1,0 +1,102 @@
+{
+  "files": [
+    {
+      "file": "510-NORMAL.bin",
+      "bytes": 1551456,
+      "sha256": "096607292ff58e99fa0dd611d0ffca35d9bce89f1d9c7dafca44ef94c9746b08"
+    },
+    {
+      "file": "510-POSITION.bin",
+      "bytes": 1551456,
+      "sha256": "1e90c1ef0014e0601a090353e55080865c2e221d0bef9d95d3245ac33db911ce"
+    },
+    {
+      "file": "510-indices.bin",
+      "bytes": 775728,
+      "sha256": "7be22cfd67f857f87c7b2987e0377f3020c19f7f04055c927f928b1c7d71da17"
+    },
+    {
+      "file": "511-NORMAL.bin",
+      "bytes": 20587260,
+      "sha256": "d5c5f0039ceb089f5fd303cac43ebbb31fb3d9f6816ca850fdf1877cb99f3d3d"
+    },
+    {
+      "file": "511-POSITION.bin",
+      "bytes": 20587260,
+      "sha256": "61e2e453960a865cfa2d5525279690885b0ff28528a56a7760ae99203a5fca8e"
+    },
+    {
+      "file": "511-indices.bin",
+      "bytes": 8870460,
+      "sha256": "d005c3eee6bad1f11d5afd1fdc217e68427463f869987e4311353e632a8fb11f"
+    },
+    {
+      "file": "523-NORMAL.bin",
+      "bytes": 2451456,
+      "sha256": "2f5a5a4b29ffb9a2ac32bc154fe2bb1677582dce4955a69b3d540b9b5e54cdd5"
+    },
+    {
+      "file": "523-POSITION.bin",
+      "bytes": 2451456,
+      "sha256": "b9b18b0088cb8412b07e8128c7acca0bf178807dbb9fcf5af4ee0b6a6e54b5e2"
+    },
+    {
+      "file": "523-indices.bin",
+      "bytes": 1225728,
+      "sha256": "8128a6bc8b4d31cf713e615954ca6d7a326e1a9e985be709e64b7c89c883ecb9"
+    },
+    {
+      "file": "524-NORMAL.bin",
+      "bytes": 155376,
+      "sha256": "821d492d6931452b852c907119fdc8cbf2718a0061483525ce4e2d34bbcb897a"
+    },
+    {
+      "file": "524-POSITION.bin",
+      "bytes": 155376,
+      "sha256": "7b1dc5cc7144afea8e4922dca88b19d671e208eb1fdf4be8863139fbe46aa349"
+    },
+    {
+      "file": "524-indices.bin",
+      "bytes": 38844,
+      "sha256": "257c5fd02323a4818586e9b25061e0997148977ece9bf045d44f4fd72acddef8"
+    },
+    {
+      "file": "REPORT.md",
+      "bytes": 3785,
+      "sha256": "a5cd092c0b263252ca7b8d1e92b4739672ead5912d8d0bfaf455d146d9870544"
+    },
+    {
+      "file": "audit.json",
+      "bytes": 7499230,
+      "sha256": "1604a8ab327f0f1ad696f9883d6c44d29fcc049a7307006e5f072a6a260adf86"
+    },
+    {
+      "file": "audit_dental.py",
+      "bytes": 11000,
+      "sha256": "d7c2489f7aa1adba20637bc941e6987b52d3ffe174f08d15a01f434766cbbeff"
+    },
+    {
+      "file": "check_dental.py",
+      "bytes": 5775,
+      "sha256": "7d7c11e275bd996303374df1574bae73e59cd3004eeae9e5022a29310a02ff88"
+    },
+    {
+      "file": "independent-check.json",
+      "bytes": 657,
+      "sha256": "a70691121f1e9356af336704502ecbababca2b24d4b1e491f9f65df72a0a8f3b"
+    },
+    {
+      "file": "inventory.json",
+      "bytes": 3863,
+      "sha256": "a7626235326f12f8c0c748d9769bd3960ab3ec1d9ddcd9ba121d0abae83a1246"
+    },
+    {
+      "file": "selected-source.glb",
+      "bytes": 60406864,
+      "sha256": "14808e598e8f96e5a4db8a42df9fde4a3b09c6d2e3c1c5ef28d8ac7f0a5bd0dd"
+    }
+  ],
+  "manifestSelfHashExcluded": true,
+  "sourceGLBPin": "95f0c3d2f918582608692ca1139e8bdb18c147a16470e9ee9af8b276bd77c422",
+  "noGeometryReduction": true
+}

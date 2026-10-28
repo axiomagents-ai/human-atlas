@@ -1,0 +1,60 @@
+{
+  "createdOn": "2026-10-28",
+  "status": "draft",
+  "files": [
+    {
+      "file": "REPORT.md",
+      "bytes": 1965,
+      "sha256": "b7f1d328da7eb4752d6d1c89ab6acc24474bb78b3a443191f6e5ab2f2be5e5ee"
+    },
+    {
+      "file": "acquire.py",
+      "bytes": 1722,
+      "sha256": "512c5eba610525c69ab748d6f96f71bc176e7e6f0b78cde06c014c789b09d875"
+    },
+    {
+      "file": "claims.json",
+      "bytes": 2364,
+      "sha256": "800728a609fa52948df192c31798280f4e6c3387338119a37eef10006806d365"
+    },
+    {
+      "file": "dental-sources.json",
+      "bytes": 4102,
+      "sha256": "b2f0bb55514878d62dc01a248ae67a0851462e4b530bc94a18e14550f7df565d"
+    },
+    {
+      "file": "raw/dt-leeds.html",
+      "bytes": 118824,
+      "sha256": "59f5d3fd04b419ed03d4a7d62b39c59d1ed081635b0bef592a01ae9d97fc4f59"
+    },
+    {
+      "file": "raw/dt-mcgill.html",
+      "bytes": 8097,
+      "sha256": "6297c5b6d8b6f7c175e41acede410f0b81433347c1faa809cbc44e0812f509c9"
+    },
+    {
+      "file": "raw/dt-nlm-periodontium.html",
+      "bytes": 57278,
+      "sha256": "8a40c9a2d3158db2223e0cf695e6d41c28283bd7b8636b1ff12f32ff301d48cc"
+    },
+    {
+      "file": "raw/dt-uzh.html",
+      "bytes": 5585,
+      "sha256": "94db1776b00b7e4d41573916371e2095eb291478b402ab2573a59d5c31135305"
+    },
+    {
+      "file": "receipts.json",
+      "bytes": 1824,
+      "sha256": "11bec78af555e4f6094e6ae13ea924ab57c03bd93587fbe17ca802187aa924c3"
+    },
+    {
+      "file": "web-method-retrieval.json",
+      "bytes": 741,
+      "sha256": "339b0967d1b883c1a2d6a65b64ccf04dfca74ec2f9bfd9b72353422276e3dfe9"
+    }
+  ],
+  "medicalApproval": false,
+  "browserTested": false,
+  "expertReviewer": null,
+  "policy": "Exact publisher responses and independently written factual notes retained. No copied artwork or passages deployed."
+}

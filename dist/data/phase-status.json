@@ -1,5 +1,5 @@
 {
-  "release": "0.46.0",
+  "release": "0.47.0",
   "asOf": "2026-10-28",
   "acceptedPhases": [],
   "medicalApproval": false,
@@ -239,19 +239,21 @@
     }
   ],
   "lastImplementationMilestone": {
-    "release": "0.46.0",
+    "release": "0.47.0",
     "phase": 5,
-    "module": "salivary-tissue",
-    "status": "partial_draft_teaching_prototype",
-    "record": "data/salivary-tissue-check.json",
-    "originalDiagrams": 3,
-    "concepts": 13,
+    "module": "dental-source-audit",
+    "status": "partial_source_and_offline_view_prototype",
+    "record": "data/dental-evidence.json",
+    "sourceObjects": 4,
+    "positions": 2062129,
+    "triangles": 912467,
+    "offlineRuntimeGLBs": 54,
     "browserTested": false,
     "medicalApproval": false
   },
   "nextRunnable": {
     "phase": 5,
-    "requirement": "Next bounded anatomy expansion: dental and gingival source/reference audit using the retained mouth assembly first. Keep source labels and tissue concepts distinct, preserve full-quality offline assets and all open scientific/browser/device/update gates.",
+    "requirement": "Bounded original tooth and gingival tissue concepts with guided learning, grounded in the retained primary references. Keep enamel/dentin/pulp/root support and gingival contexts distinct; no source-registered cell layers, tooth numbering, diagnostic claims or geometry reduction. Preserve all open source/scientific/browser/device/update gates.",
     "earlierOpenGates": [
       "Complete female whole-body coverage and lumbar numbering",
       "Complete bone/joint inventory, source-role interpretation and regional acceptance",

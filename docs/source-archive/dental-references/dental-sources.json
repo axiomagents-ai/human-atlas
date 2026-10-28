@@ -1,0 +1,58 @@
+[
+  {
+    "id": "dt-leeds",
+    "title": "University of Leeds · mouth, lip and teeth",
+    "url": "https://histology.leeds.ac.uk/home/oral/mouth/",
+    "use": "Enamel covers the crown, while cementum covers root dentin. Dentin forms much of the tooth, and the central pulp contains vessels and nerves. Periodontal collagen bundles link the root context with alveolar bone.",
+    "specimen": "University teaching overview with adult tooth sections; no new source-registered specimen identity is inferred.",
+    "limitations": "Use qualitative tissue relationships only. Numerical composition statements, universal gingival keratinization, disease advice and source-mesh tissue segmentation are not adopted.",
+    "license": "University of Leeds copyright; no reusable illustration licence asserted. Facts paraphrased; no artwork or prose passages deployed.",
+    "retrieval": "Exact publisher HTML retained; HTTP 200, UTF-8.",
+    "accessed": "2026-10-28",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null
+  },
+  {
+    "id": "dt-uzh",
+    "title": "University of Zurich · tooth and gingiva",
+    "url": "https://e-learn.anatomy.uzh.ch/anatomie/Histologie/histo_HTML/histo_S_Verdauung/verdauung_14.html",
+    "use": "The selected gingival teaching context distinguishes stratified squamous epithelium from its broad connective-tissue lamina propria and nearby alveolar-bone periosteum.",
+    "specimen": "Zahn, Gingiva; Azan-stained teaching section. Species, donor details and collection date are not stated on this page.",
+    "limitations": "A selected section cannot assign one keratinization pattern to all oral, sulcular and junctional surfaces. It does not identify microscopic layers inside a source gingiva mesh.",
+    "license": "University of Zurich teaching source; no reusable artwork licence asserted. Facts paraphrased only.",
+    "retrieval": "Exact publisher HTML retained; HTTP 200. Latin-1 bytes decoded for reading; web-tool Unicode parsing failed, without changing retained bytes.",
+    "accessed": "2026-10-28",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null
+  },
+  {
+    "id": "dt-mcgill",
+    "title": "McGill University · tooth and gingiva section",
+    "url": "https://audilab.bme.mcgill.ca/HA/html/oc_27_E.html",
+    "use": "The tooth-and-gingiva example distinguishes dentin, root cementum, periodontal ligament and bone. Its enamel location appears as a preparation-related gap because chelation removed the enamel.",
+    "specimen": "Atlas page11.27, H&E, stated magnification×240. Species and donor details are not stated on this page.",
+    "limitations": "The missing enamel is a property of this processed section, not anatomical absence. No slide image, scale measurement, source registration or general diagnostic conclusion is reused.",
+    "license": "Atlas text/images: CC BY-NC-ND2.5 Canada, requiring acknowledgment and linking for reuse. No image or passage is copied or modified in the app; facts are paraphrased.",
+    "retrieval": "Exact publisher HTML retained; HTTP 200.",
+    "accessed": "2026-10-28",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null
+  },
+  {
+    "id": "dt-nlm-periodontium",
+    "title": "NIH/NLM MeSH · periodontium terminology",
+    "url": "https://www.ncbi.nlm.nih.gov/mesh/D010519",
+    "use": "Terminology groups four distinct support contexts: gingival soft tissue, alveolar bone, root cementum and periodontal ligament.",
+    "specimen": "NLM controlled-vocabulary record D010519; not a specimen or microscopy study.",
+    "limitations": "A vocabulary grouping does not prove that a model contains all four tissues, their attachments or a patent periodontal space. It does not validate tooth numbering.",
+    "license": "Official NLM controlled-vocabulary reference; facts paraphrased without copied artwork or passages.",
+    "retrieval": "Exact publisher HTML retained; HTTP 200, UTF-8.",
+    "accessed": "2026-10-28",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null
+  }
+]
