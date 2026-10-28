@@ -1,0 +1,132 @@
+{
+  "files": [
+    {
+      "file": "504-NORMAL.bin",
+      "bytes": 3295452,
+      "sha256": "094e9ebcb8701cbbdc2cbc71dbbd3a4ac64169a5e08d01e9571cc969b52c2fb9"
+    },
+    {
+      "file": "504-POSITION.bin",
+      "bytes": 3295452,
+      "sha256": "e025ab6ec9064422e11b042e58dbc10643e1eddd5e07a280f6ed41e7a9499024"
+    },
+    {
+      "file": "504-indices.bin",
+      "bytes": 1647684,
+      "sha256": "3e03cc77d0f2d75bc85d06f2a47dbc794e30d09471913af21774036b65fdb39b"
+    },
+    {
+      "file": "506-NORMAL.bin",
+      "bytes": 30408,
+      "sha256": "6337025038c3e103ebc1b5ff16e410611fe88ee60186c8106b060a3591186e74"
+    },
+    {
+      "file": "506-POSITION.bin",
+      "bytes": 30408,
+      "sha256": "945a72852b3e8df89c8eab8855e4dfb4a49070e684e1c7910b4e8b4ab1702716"
+    },
+    {
+      "file": "506-indices.bin",
+      "bytes": 7368,
+      "sha256": "0209d854ed6e00f4df81d233e65bac826571b25b55a4aaf24b8b76d4dc25f9b4"
+    },
+    {
+      "file": "507-NORMAL.bin",
+      "bytes": 36864,
+      "sha256": "91db107978d96ee83c7ad501accd3a7c8e02d05ebf9ecd76b0df64016864ea6c"
+    },
+    {
+      "file": "507-POSITION.bin",
+      "bytes": 36864,
+      "sha256": "ef8ea8c47e8fc243c21f92652791f0c5205660994fd8691d018d9686780a8926"
+    },
+    {
+      "file": "507-indices.bin",
+      "bytes": 8940,
+      "sha256": "aa063ecd4c951c6fb7f123559c82efc88388e6473cea371567e49191d3356502"
+    },
+    {
+      "file": "508-NORMAL.bin",
+      "bytes": 298968,
+      "sha256": "4e190ed410f79a0a008e424b7876b1b1218e1bd5e6649f2cc0e6f332836ad65c"
+    },
+    {
+      "file": "508-POSITION.bin",
+      "bytes": 298968,
+      "sha256": "8e1941e8404139751d0215e0e735303391e55f314d9bf1cd89551711ddcd2e2e"
+    },
+    {
+      "file": "508-indices.bin",
+      "bytes": 67620,
+      "sha256": "2cd59bbe0e9eae4ea208112df4a4ded96319715f35643d821fc65a4e7d816ac2"
+    },
+    {
+      "file": "519-NORMAL.bin",
+      "bytes": 1595088,
+      "sha256": "e6244f9c04d9a002b166bb5887c7bece72b3fa9215c7efe88a73e54d7315927b"
+    },
+    {
+      "file": "519-POSITION.bin",
+      "bytes": 1595088,
+      "sha256": "8e748a4d5ee0935ac4869702a39e51bb86625d7869e0f72c6de0fb6d8ddc0d1e"
+    },
+    {
+      "file": "519-indices.bin",
+      "bytes": 797544,
+      "sha256": "83bf4a1934cd5375fa9fba7cd71a66fc1b273826bd8a75ec4183a07991fc2e6a"
+    },
+    {
+      "file": "521-NORMAL.bin",
+      "bytes": 3812688,
+      "sha256": "765c5280d2f98783e78e2dd5da40dbcc7eea0987c8164e468c45093052f034be"
+    },
+    {
+      "file": "521-POSITION.bin",
+      "bytes": 3812688,
+      "sha256": "d00b1ea7bd2ab71c905286d51137c02271dd00b31eae9cade3e0235439e91951"
+    },
+    {
+      "file": "521-indices.bin",
+      "bytes": 1906344,
+      "sha256": "4ad9f0268916452431aba19df6ab99eb821ee04b0c02fbdd845e2074b5260f43"
+    },
+    {
+      "file": "REPORT.md",
+      "bytes": 2542,
+      "sha256": "993b01883c41076ce1217025a70b713eaff5fe90150e7c1feb099c0588567917"
+    },
+    {
+      "file": "audit.json",
+      "bytes": 2500667,
+      "sha256": "1f353e608fcb42a1c562f9410c92d3cef586112d18e03c5ac6d8abfd9a198b92"
+    },
+    {
+      "file": "audit_palate.py",
+      "bytes": 11072,
+      "sha256": "cef3bc147b59f6ed24c4977189afff74098091df5f331f9e156963afd2289a46"
+    },
+    {
+      "file": "check_palate.py",
+      "bytes": 5788,
+      "sha256": "455f9e9042fad09097b5bb34a70ff91930017d4799d782388edca2d37cb1d9c4"
+    },
+    {
+      "file": "independent-check.json",
+      "bytes": 657,
+      "sha256": "745c1b36e88e94a9960bbd71cc81fc6f7067d63a7c37983dee61f04e304d80c8"
+    },
+    {
+      "file": "inventory.json",
+      "bytes": 5670,
+      "sha256": "08e6f4ad42e3e43e77f46d2a9120b73a12b409f8ada6a389cfafb3c06b49aa90"
+    },
+    {
+      "file": "selected-source.glb",
+      "bytes": 22581984,
+      "sha256": "efcbe50bca44fbfbcabfb017202d164481d0a16b730b4ee24e2dda55193e4208"
+    }
+  ],
+  "manifestSelfHashExcluded": true,
+  "sourceGLBPin": "95f0c3d2f918582608692ca1139e8bdb18c147a16470e9ee9af8b276bd77c422",
+  "noGeometryReduction": true
+}

@@ -1,5 +1,5 @@
 {
-  "release": "0.48.0",
+  "release": "0.49.0",
   "asOf": "2026-10-28",
   "acceptedPhases": [],
   "medicalApproval": false,
@@ -239,19 +239,21 @@
     }
   ],
   "lastImplementationMilestone": {
-    "release": "0.48.0",
+    "release": "0.49.0",
     "phase": 5,
-    "module": "dental-tissue",
-    "status": "partial_draft_teaching_prototype",
-    "record": "data/dental-tissue-check.json",
-    "originalDiagrams": 2,
-    "concepts": 12,
+    "module": "palate-source-audit",
+    "status": "partial_source_and_offline_view_prototype",
+    "record": "data/palate-evidence.json",
+    "sourceObjects": 6,
+    "positions": 755789,
+    "triangles": 376619,
+    "offlineRuntimeGLBs": 55,
     "browserTested": false,
     "medicalApproval": false
   },
   "nextRunnable": {
     "phase": 5,
-    "requirement": "Next bounded anatomy expansion: palate and oral-lining source/reference audit using the retained mouth assembly, preserving exact names, full-quality offline geometry and all scientific/browser/device/update gates. Keep future tissue schematics separate from source surfaces.",
+    "requirement": "Bounded original palate/oral-lining tissue concepts and guided study from retained primary references. Keep regional lining/masticatory and soft-palate mucosa/core contexts distinct, without source-registered histology, uniform submucosa/keratinization, speech/swallowing simulation or clinical frenulum claims. Preserve full-quality offline source assets and all open review/device/update gates.",
     "earlierOpenGates": [
       "Complete female whole-body coverage and lumbar numbering",
       "Complete bone/joint inventory, source-role interpretation and regional acceptance",

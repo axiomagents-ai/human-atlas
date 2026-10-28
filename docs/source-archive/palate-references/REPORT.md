@@ -1,0 +1,9 @@
+# Palate and oral-lining primary-reference packet
+
+Four draft cards support a compact source register and later original tissue learning. Leeds supplies selected oral-mucosa regions; Minnesota's primary teaching description distinguishes palate parts and preparation distortion; Kuehn/Kahane's original adult histology study qualifies mucosa versus core and regional nasal lining; NLM identifies upper/lower labial frenula without clinical inference.
+
+Retrieval is deliberately method-specific. Leeds and NLM exact publisher responses succeededHTTP200. Minnesota directHTTP503 and web-open502 are failures, while primary search-index text supplies the bounded description. PubMed normalized web-open exposed the primary study/abstract, but the directHTTP200body is a reCAPTCHA challenge, not source content. That body is retained under an explicit challenge filename; no bypass was attempted. No exact UMNpage or PubMedabstract bytes are falsely claimed. web-method-retrieval.json contains paraphrased verification notes, not a manufactured publisher response.
+
+Do not equate the named hard-palate source surface with a complete underlying bony plate, or soft-palate mucosa with all palatal muscles/aponeurosis/glands. Those are source identity/completeness limits, not exclusions inferred by shape. Do not impose one oral keratinization, submucosa or minor-gland distribution everywhere. Do not apply respiratory epithelium to the entire nasal soft palate. The selected labial frenula are not the lingual frenulum or evidence of clinical restriction.
+
+No external art, histology tiles, diagrams or prose passages are deployed. Runtime use is original paraphrase only; source rights and specimen/access qualifications stay attached to cards. All content remains draft; upstream publisher review does not approve HumanAtlas. No medical/device/scientific acceptance is claimed.

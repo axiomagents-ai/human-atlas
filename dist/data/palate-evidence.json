@@ -1,0 +1,35 @@
+{
+  "release": "0.49.0",
+  "scope": "Six exact source objects and full-quality offline viewer; separate primary tissue-reference comparison, no new microscopic geometry.",
+  "sourceAssembly": "HRA united-female v1.10",
+  "sourceDOI": "https://doi.org/10.48539/HBM637.DWBM.744",
+  "sourceObjects": 6,
+  "positions": 755789,
+  "triangles": 376619,
+  "selectedSourceGLB": {
+    "file": "selected-source.glb",
+    "bytes": 22581984,
+    "sha256": "efcbe50bca44fbfbcabfb017202d164481d0a16b730b4ee24e2dda55193e4208",
+    "allSourceAttributesAndOrderedIndicesByteIdentical": true,
+    "sourceMaterialsPreserved": true,
+    "sourceTexturesPresent": false,
+    "selectedHierarchyPreservedWithExcludedSiblingBranches": true
+  },
+  "physicalSourceManifestSHA256": "cadfc870be070400aca4b0a05c9633993078ad70489c5802f61f2aa5da09ece9",
+  "logicalSourceManifestSHA256": "1ca2f14bf9f2b5dc7921d03f5f570ceae6b75521856d2722cc41b4a383630aab",
+  "sourceStorage": "19binary members retained losslessly in3gzip/tar parts of at most8MiB; original GLB rebuilt byte-identically and shipped as one file.",
+  "qualifications": [
+    "Hard-palate source label does not independently classify a bony or mucosal layer.",
+    "Soft-palate mucosa is not a whole muscular/glandular palate.",
+    "Regional epithelial/supporting-tissue facts are separate reference concepts, without registered histology or universal keratinization/submucosa.",
+    "No biological joins, intersections, complete mouth, motion, speech/swallowing or clinical frenulum assessment inferred.",
+    "Original material names/alpha values retained as metadata; teaching display colours are separate."
+  ],
+  "learningContentVersion": "0.48.0",
+  "newTours": 0,
+  "newQuestions": 0,
+  "newCorrectionContexts": 0,
+  "browserTested": false,
+  "deviceTested": false,
+  "medicalApproval": false
+}

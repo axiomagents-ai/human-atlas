@@ -1,5 +1,5 @@
 {
-  "release": "0.48.0",
+  "release": "0.49.0",
   "state": "research-prototype",
   "medical_approval": false,
   "reviewer_appointments": [],
@@ -480,6 +480,14 @@
       "reviewer": null,
       "state": "open",
       "evidence_needed": "Review generic tooth tissue/region distinctions, selected periodontal interface and separate gingival detail, preparation callout, six guided steps/four questions and actual keyboard/storage/backup/browser/device operation. Source registration, tooth numbering, diagnosis and scientific acceptance are not inferred."
+    },
+    {
+      "id": "G60",
+      "name": "Palate/oral-lining source identity, reference interpretation and local viewer acceptance",
+      "owner_role": "Oral anatomy/histology reviewer and target-browser tester",
+      "reviewer": null,
+      "state": "open",
+      "evidence_needed": "Review exact source labels and all-array/index/material/hierarchy retention, mucosa versus full-muscular-palate/bony-layer distinctions, qualified reference retrieval/specimen scope and actual local selection/framing/GPU/device/accessibility/learner operation. No registered tissue layers, complete mouth, functional motion or scientific acceptance inferred."
     }
   ],
   "asset_gaps": [
@@ -1771,6 +1779,18 @@
       "record": "data/dental-tissue-check.json",
       "original_diagrams": 2,
       "concepts": 12,
+      "browser_tested": false,
+      "medical_approval": false,
+      "full_system_requirement_complete": false
+    },
+    {
+      "release": "0.49.0",
+      "phase": 5,
+      "module": "palate-source-audit",
+      "status": "partial_source_and_offline_view_prototype",
+      "record": "data/palate-evidence.json",
+      "source_objects": 6,
+      "offline_runtime_glbs": 55,
       "browser_tested": false,
       "medical_approval": false,
       "full_system_requirement_complete": false

@@ -1,5 +1,5 @@
 {
-  "release": "0.48.0",
+  "release": "0.49.0",
   "asOf": "2026-10-28",
   "files": [
     {
@@ -635,7 +635,7 @@
     {
       "file": "data/backup-check.json",
       "bytes": 555,
-      "sha256": "89c9b328a33a7b6441f4d31e786209485d36339afa4f8f5210ab6a59d9a83f24"
+      "sha256": "b6259855bf1c54177b9cd1752d8307e65da04bf89692c06968a2f00a20ad3a90"
     },
     {
       "file": "data/backup-schema.json",
@@ -1273,6 +1273,31 @@
       "sha256": "71dff8c3bee539ff4fc0400f3869b783db5777cef24c6b11ac2e9ab09f31d552"
     },
     {
+      "file": "data/palate-check.json",
+      "bytes": 634,
+      "sha256": "0496bb2a57c72dd6fbd2366d7d056295754a7b293d75af6d79cbec67754b0b9f"
+    },
+    {
+      "file": "data/palate-evidence.json",
+      "bytes": 1831,
+      "sha256": "d804cc795505aa5446409ae101ecb4f8b18177b54b1c882abc02758925feb5b4"
+    },
+    {
+      "file": "data/palate-sources.json",
+      "bytes": 4986,
+      "sha256": "dfcc3ee075b20ffa9c88d4a0fb4d878c5167f7459b40a07ca576f2c4ad03e9f2"
+    },
+    {
+      "file": "data/palate-viewer-check.json",
+      "bytes": 558,
+      "sha256": "2fb2e85f0dffb294afe199829fa42b072c1e4802d2d96ddc423723c971a5284d"
+    },
+    {
+      "file": "data/palate.json",
+      "bytes": 6906,
+      "sha256": "5f4ef539c2961bf835ddb71e7cba857b385dd1bb50b15a7ac25fd14964252f68"
+    },
+    {
       "file": "data/pancreas-browser-check.json",
       "bytes": 1206,
       "sha256": "9cc472bd796e26bd443dff8b080dfcfa7bf8fa9e876d8c25ad4716a09f2e253f"
@@ -1314,8 +1339,8 @@
     },
     {
       "file": "data/phase-status.json",
-      "bytes": 38714,
-      "sha256": "d6cffe4a90667ff058ce1f93a38e59ace948dd94863d13a5ddbdae3ead40e5c0"
+      "bytes": 38903,
+      "sha256": "112975176c1e9b836bab63333b78bce6c0d6bf9582ab30c48b9004539bb20f29"
     },
     {
       "file": "data/pituitary-browser-check.json",
@@ -1389,8 +1414,8 @@
     },
     {
       "file": "data/review-register.json",
-      "bytes": 101937,
-      "sha256": "f8b599f6746248316b7942b18d56c6d616e97317aaedd4a918c9db41a5c6099f"
+      "bytes": 102965,
+      "sha256": "7ffc3418d4fca19b6d4377afa25edf6a9cec511df251c16e39582af2836e84ed"
     },
     {
       "file": "data/review-targets.json",
@@ -1405,7 +1430,7 @@
     {
       "file": "data/runtime-retention-check.json",
       "bytes": 633,
-      "sha256": "b64e506dd9bf74e9976b6b00c0b8001cfc77028de2207735024a4ae604e20654"
+      "sha256": "17b4aa8b00508dccdd8ef9c78ac4e9f68d4c9c7638c4a00fb959d16bee1a1af5"
     },
     {
       "file": "data/runtime-retention.json",
@@ -2094,8 +2119,8 @@
     },
     {
       "file": "index.html",
-      "bytes": 16281,
-      "sha256": "0e5f3cec3e653ca940689a6f6b376281d98fd3583d29e40a09debf2838d71626"
+      "bytes": 16433,
+      "sha256": "4e58f926ebbe76d093eecc65592cead78c7e2fe15df1fe76db5aac0e926dea99"
     },
     {
       "file": "intestine-content.js",
@@ -2364,8 +2389,8 @@
     },
     {
       "file": "offline.html",
-      "bytes": 4774,
-      "sha256": "0b9a2e22397b796074907fcd8f843985a3a182411bb4e3e01da20c1e4465a6db"
+      "bytes": 4825,
+      "sha256": "5e690777bf35fc3ca21fdc349240db2921bda25fece711746e3c8b5e25ef67ef"
     },
     {
       "file": "oral-content.js",
@@ -2431,6 +2456,16 @@
       "file": "ovary.js",
       "bytes": 17160,
       "sha256": "0b1ffecf0766bf99926b7609ed37c26b189b13c765ee24854363cfb59ef2d96e"
+    },
+    {
+      "file": "palate.html",
+      "bytes": 9823,
+      "sha256": "d3aeb6f77e9e2d711409e514780770c67fccbec8dfeb9d77c8f577cd0ad38799"
+    },
+    {
+      "file": "palate.js",
+      "bytes": 1771,
+      "sha256": "65190306c8312e5f683505266caf689f17012ac5a6914dc40ee0d176c50ab9cc"
     },
     {
       "file": "pancreas-content.js",
@@ -5061,6 +5096,11 @@
       "file": "sources/hra-ovary/source-primitives.json",
       "bytes": 6623,
       "sha256": "2fc3a89434b019e961600165463944b87be0b4315d4066dbd933d681537a669d"
+    },
+    {
+      "file": "sources/hra-palate/CREDIT.md",
+      "bytes": 1041,
+      "sha256": "9d3a5b8c14e4157078db217d784725078a595a14957b269d8bf497d8cc571562"
     },
     {
       "file": "sources/hra-pancreas/audit-summary.md",

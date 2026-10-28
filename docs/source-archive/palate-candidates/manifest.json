@@ -1,0 +1,75 @@
+{
+  "files": [
+    {
+      "file": "REPORT.md",
+      "bytes": 2542,
+      "sha256": "993b01883c41076ce1217025a70b713eaff5fe90150e7c1feb099c0588567917"
+    },
+    {
+      "file": "STORAGE.md",
+      "bytes": 1357,
+      "sha256": "2f9a22596a068dee281f00bf07aa315fc5316c44d7c4750d38d03ca3ea8b15d4"
+    },
+    {
+      "file": "audit.json",
+      "bytes": 2500667,
+      "sha256": "1f353e608fcb42a1c562f9410c92d3cef586112d18e03c5ac6d8abfd9a198b92"
+    },
+    {
+      "file": "audit_palate.py",
+      "bytes": 11072,
+      "sha256": "cef3bc147b59f6ed24c4977189afff74098091df5f331f9e156963afd2289a46"
+    },
+    {
+      "file": "check_palate.py",
+      "bytes": 5788,
+      "sha256": "455f9e9042fad09097b5bb34a70ff91930017d4799d782388edca2d37cb1d9c4"
+    },
+    {
+      "file": "independent-check.json",
+      "bytes": 657,
+      "sha256": "745c1b36e88e94a9960bbd71cc81fc6f7067d63a7c37983dee61f04e304d80c8"
+    },
+    {
+      "file": "inventory.json",
+      "bytes": 5670,
+      "sha256": "08e6f4ad42e3e43e77f46d2a9120b73a12b409f8ada6a389cfafb3c06b49aa90"
+    },
+    {
+      "file": "logical-manifest.json",
+      "bytes": 3964,
+      "sha256": "1ca2f14bf9f2b5dc7921d03f5f570ceae6b75521856d2722cc41b4a383630aab"
+    },
+    {
+      "file": "payload-index.json",
+      "bytes": 3775,
+      "sha256": "0ccc7859ce89df68f162f71ff6a563552293eb753155370aa495c8584c996bb0"
+    },
+    {
+      "file": "payload.tar.gz.part000",
+      "bytes": 8388608,
+      "sha256": "50d225f286f98b11c114bbf6ed789e399900e440b4198bc144a654a314dda66b"
+    },
+    {
+      "file": "payload.tar.gz.part001",
+      "bytes": 8388608,
+      "sha256": "713071f83736b55603773c0463c0fbf62754cb85a95e9e1d1293ae417a9a8634"
+    },
+    {
+      "file": "payload.tar.gz.part002",
+      "bytes": 102057,
+      "sha256": "96570d4233292ba1bb437687541ea35a2dc1ebcef50ac0a8202ab4697f482f75"
+    },
+    {
+      "file": "read_payload.py",
+      "bytes": 2298,
+      "sha256": "141aa141aa7882a4471bdcb194c1a3ec730606bf982ed664bfce492d3fce8b35"
+    }
+  ],
+  "manifestSelfHashExcluded": true,
+  "storage": "lossless bounded gzip/tar parts; all original logical bytes retained",
+  "logicalManifestSHA256": "1ca2f14bf9f2b5dc7921d03f5f570ceae6b75521856d2722cc41b4a383630aab",
+  "sourceGLBPin": "95f0c3d2f918582608692ca1139e8bdb18c147a16470e9ee9af8b276bd77c422",
+  "selectedGLBPin": "efcbe50bca44fbfbcabfb017202d164481d0a16b730b4ee24e2dda55193e4208",
+  "noGeometryReduction": true
+}

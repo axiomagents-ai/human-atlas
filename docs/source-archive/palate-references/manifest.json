@@ -1,0 +1,60 @@
+{
+  "release": "0.49.0",
+  "createdOn": "2026-10-28",
+  "status": "draft",
+  "files": [
+    {
+      "file": "REPORT.md",
+      "bytes": 1876,
+      "sha256": "1ffa6de7617d2f80ed8122bb83ef581cb2a69ba8ee08868fc455d5b2668d06f2"
+    },
+    {
+      "file": "acquire.py",
+      "bytes": 1996,
+      "sha256": "1024d5ab81f91d5cb4dd64bd4801b307737eb968946f69acc3f3d96d4bf6f242"
+    },
+    {
+      "file": "claims.json",
+      "bytes": 869,
+      "sha256": "5ffa29869be443881cda98cf3b977cd951865c5b50c8ad30f9f706e30c290805"
+    },
+    {
+      "file": "palate-sources.json",
+      "bytes": 4967,
+      "sha256": "28bff497f69cd6a4d70dc7fe48368d064c051b4432cd5fbf18f74f701d46ab43"
+    },
+    {
+      "file": "raw/pl-kuehn-challenge.html",
+      "bytes": 21432,
+      "sha256": "59be341184f3bf799b60b8868a7267ee3e8d84a1b7e2f8f41084c21002bb8850"
+    },
+    {
+      "file": "raw/pl-leeds.html",
+      "bytes": 118824,
+      "sha256": "59f5d3fd04b419ed03d4a7d62b39c59d1ed081635b0bef592a01ae9d97fc4f59"
+    },
+    {
+      "file": "raw/pl-nlm-frenum.html",
+      "bytes": 57225,
+      "sha256": "748fca1050d0100042403960d9ad54c54ed63f1c2330b11bee25f2c48767e326"
+    },
+    {
+      "file": "raw/pl-umn-palate-error.txt",
+      "bytes": 98,
+      "sha256": "33fbc61ad080ef68dd7a6479f8c53f1bf864dba2930567dbbc4ceb47490a1909"
+    },
+    {
+      "file": "receipts.json",
+      "bytes": 2034,
+      "sha256": "0fd8a1b297a53b2d66b6149022e81a414cd233b33bab5fa59d9671bd65941fa3"
+    },
+    {
+      "file": "web-method-retrieval.json",
+      "bytes": 1200,
+      "sha256": "ba0caf4054401468cdf4504f80c862ec31af1c8af5be2527462b4dde6b96aa47"
+    }
+  ],
+  "manifestSelfHashExcluded": true,
+  "externalArtworkDeployed": false,
+  "scientificApproval": false
+}

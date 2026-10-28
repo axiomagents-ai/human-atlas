@@ -1,4 +1,19 @@
-# Human Atlas — research prototype 0.48.0
+# Human Atlas — research prototype 0.49.0
+
+## Palate source checkpoint · 0.49.0
+
+28 October2026. Six exact female HRA surfaces retain buccal mucosa504, upper/lower lip frenula506/507, mouthfloor508, hardpalate519 and soft-palate mucosa521. The22,581,984-byte selectedGLB preserves755,789positions, normals and376,619orderedtriangles, originalUInt32/UInt16indices, hierarchy/extras and material values including originalBLENDtransparency. No geometry reduction, welding, repair or independent registration. It is the55thofflineGLB; all54previouslocal and51hostedGLBs remain unchanged.
+
+The compact hosted palate.html register adds six identities/search and a separate qualified primary-reference comparison. The local viewer supports one/all-six selection, source±Zframing, orbit/zoom and canonical links. A hard-palate surface label is not independently typed as a bone or mucosal layer; soft-palate mucosa does not supply the whole muscular/glandular palate. Lipfrenula are not clinical restriction assessments. No registered histology, uniform regional keratinization/submucosa, complete mouth, joins, nonintersection or functional swallowing/speech claim. Source material names/alpha values remain metadata, with separate teaching display materials.
+
+The13-member physical packet has19,417,063bytes, manifestSHAcadfc870be070400aca4b0a05c9633993078ad70489c5802f61f2aa5da09ece9. Nineteenbinarypayloads retain exact arrays/GLB in3losslessparts of at most8MiB. The25-member logical packet has47,682,816bytes, manifestSHA1ca2f14bf9f2b5dc7921d03f5f570ceae6b75521856d2722cc41b4a383630aab. An independent original-versus-selection parser passes121assertions/18arrays and source metadata/material/type/hierarchy checks. Source-index seams/exact-coordinate topology remain numerical qualifications, without runtime welding or biological completeness claims.
+
+Four primary references distinguish exactLeeds/NLMsuccess from indexedUMNtext after503/502failures and Kuehn1990abstract-level verification viaPubMedwebtext. DirectPubMedHTTP200was a challenge, retained as non-source content. No bypass or copied artwork/passages. Reference packet10members/210,521bytes, manifestSHA86d17b5a2b2db8e8881f152f0be926204515d456485e0cb3740427eefb7c5f3b.
+
+SeparateThree.jsCPUchecks pass28routes/168visibilitycases/12actualtrianglepicks/28frames with all18arrays/types compared. These do not establish browser/GPU/device/scientific acceptance. Earlier browser approval-review usage-limit block remains unresolved; no workaround attempted. G60 and all60gates stay open, reviewers null, acceptedPhases empty and medicalApproval false. Learning/review-target content stays0.48.0;39storageentries and current backup fingerprint remain compatible. Totals33tours/168steps/128questions/1655contexts/46modules;46menuentries;femaleoverview11/50. Current custom audience revision5 preserved.
+
+Next: bounded original palate/oral-lining tissue concepts and guided learning, separate from source geometry, with retained primary reference qualifications.
+
 
 ## Dental tissue checkpoint · 0.48.0
 

@@ -1,0 +1,206 @@
+[
+  {
+    "id": "pl-female-504",
+    "name": "Buccal mucosa",
+    "sourceName": "VH_F_buccal_mucosa",
+    "sourceConcept": "UBERON:0006956",
+    "reference": "female",
+    "side": null,
+    "region": "oral-lining",
+    "sourceNode": 504,
+    "sourceMesh": 452,
+    "vertices": 274621,
+    "triangles": 137307,
+    "sourceIndexComponentType": 5125,
+    "sourceMaterialIndex": 3,
+    "bounds": [
+      [
+        -0.07373616844415665,
+        0.6604228019714355,
+        -0.03133637458086014
+      ],
+      [
+        0.06272125244140625,
+        0.7213152647018433,
+        0.053690459579229355
+      ]
+    ],
+    "ancestorTransformsAbsent": true,
+    "sourceAttributeHashes": {
+      "POSITION": "e025ab6ec9064422e11b042e58dbc10643e1eddd5e07a280f6ed41e7a9499024",
+      "NORMAL": "094e9ebcb8701cbbdc2cbc71dbbd3a4ac64169a5e08d01e9571cc969b52c2fb9",
+      "indices": "3e03cc77d0f2d75bc85d06f2a47dbc794e30d09471913af21774036b65fdb39b"
+    },
+    "labelNote": "Exact source label and hierarchy retained. The named surface does not establish independently segmented tissue layers, complete palate musculature, biological joins or a complete mouth."
+  },
+  {
+    "id": "pl-female-506",
+    "name": "Frenulum of upper lip",
+    "sourceName": "VH_F_frenulum_of_upper_lip",
+    "sourceConcept": "UBERON:0016912",
+    "reference": "female",
+    "side": null,
+    "region": "oral-lining",
+    "sourceNode": 506,
+    "sourceMesh": 453,
+    "vertices": 2534,
+    "triangles": 1228,
+    "sourceIndexComponentType": 5123,
+    "sourceMaterialIndex": 3,
+    "bounds": [
+      [
+        -0.01069232914596796,
+        0.6872098445892334,
+        0.030317774042487144
+      ],
+      [
+        -0.002659111050888896,
+        0.6984359622001648,
+        0.03909125179052353
+      ]
+    ],
+    "ancestorTransformsAbsent": true,
+    "sourceAttributeHashes": {
+      "POSITION": "945a72852b3e8df89c8eab8855e4dfb4a49070e684e1c7910b4e8b4ab1702716",
+      "NORMAL": "6337025038c3e103ebc1b5ff16e410611fe88ee60186c8106b060a3591186e74",
+      "indices": "0209d854ed6e00f4df81d233e65bac826571b25b55a4aaf24b8b76d4dc25f9b4"
+    },
+    "labelNote": "Exact source label and hierarchy retained. The named surface does not establish independently segmented tissue layers, complete palate musculature, biological joins or a complete mouth."
+  },
+  {
+    "id": "pl-female-507",
+    "name": "Frenulum of lower lip",
+    "sourceName": "VH_F_frenulum_of_lower_lip",
+    "sourceConcept": "UBERON:0016913",
+    "reference": "female",
+    "side": null,
+    "region": "oral-lining",
+    "sourceNode": 507,
+    "sourceMesh": 454,
+    "vertices": 3072,
+    "triangles": 1490,
+    "sourceIndexComponentType": 5123,
+    "sourceMaterialIndex": 3,
+    "bounds": [
+      [
+        -0.009670295752584934,
+        0.6705955266952515,
+        0.024875525385141373
+      ],
+      [
+        -0.0012794112553820014,
+        0.6830479502677917,
+        0.036156825721263885
+      ]
+    ],
+    "ancestorTransformsAbsent": true,
+    "sourceAttributeHashes": {
+      "POSITION": "ef8ea8c47e8fc243c21f92652791f0c5205660994fd8691d018d9686780a8926",
+      "NORMAL": "91db107978d96ee83c7ad501accd3a7c8e02d05ebf9ecd76b0df64016864ea6c",
+      "indices": "aa063ecd4c951c6fb7f123559c82efc88388e6473cea371567e49191d3356502"
+    },
+    "labelNote": "Exact source label and hierarchy retained. The named surface does not establish independently segmented tissue layers, complete palate musculature, biological joins or a complete mouth."
+  },
+  {
+    "id": "pl-female-508",
+    "name": "Mouth floor",
+    "sourceName": "VH_F_mouth_floor",
+    "sourceConcept": "UBERON:0003679",
+    "reference": "female",
+    "side": null,
+    "region": "oral-lining",
+    "sourceNode": 508,
+    "sourceMesh": 455,
+    "vertices": 24914,
+    "triangles": 11270,
+    "sourceIndexComponentType": 5123,
+    "sourceMaterialIndex": 67,
+    "bounds": [
+      [
+        -0.029563941061496735,
+        0.6810177564620972,
+        -0.023161524906754494
+      ],
+      [
+        0.01909698359668255,
+        0.6940035223960876,
+        0.022272910922765732
+      ]
+    ],
+    "ancestorTransformsAbsent": true,
+    "sourceAttributeHashes": {
+      "POSITION": "8e1941e8404139751d0215e0e735303391e55f314d9bf1cd89551711ddcd2e2e",
+      "NORMAL": "4e190ed410f79a0a008e424b7876b1b1218e1bd5e6649f2cc0e6f332836ad65c",
+      "indices": "2cd59bbe0e9eae4ea208112df4a4ded96319715f35643d821fc65a4e7d816ac2"
+    },
+    "labelNote": "Exact source label and hierarchy retained. The named surface does not establish independently segmented tissue layers, complete palate musculature, biological joins or a complete mouth."
+  },
+  {
+    "id": "pl-female-519",
+    "name": "Hard palate",
+    "sourceName": "VH_F_hard_palate",
+    "sourceConcept": "UBERON:0003216",
+    "reference": "female",
+    "side": null,
+    "region": "palate",
+    "sourceNode": 519,
+    "sourceMesh": 463,
+    "vertices": 132924,
+    "triangles": 66462,
+    "sourceIndexComponentType": 5125,
+    "sourceMaterialIndex": 70,
+    "bounds": [
+      [
+        -0.03454509750008583,
+        0.7068012356758118,
+        -0.01954454369843006
+      ],
+      [
+        0.027941551059484482,
+        0.7309414744377136,
+        0.031063098460435867
+      ]
+    ],
+    "ancestorTransformsAbsent": true,
+    "sourceAttributeHashes": {
+      "POSITION": "8e748a4d5ee0935ac4869702a39e51bb86625d7869e0f72c6de0fb6d8ddc0d1e",
+      "NORMAL": "e6244f9c04d9a002b166bb5887c7bece72b3fa9215c7efe88a73e54d7315927b",
+      "indices": "83bf4a1934cd5375fa9fba7cd71a66fc1b273826bd8a75ec4183a07991fc2e6a"
+    },
+    "labelNote": "Exact source label and hierarchy retained. The named surface does not establish independently segmented tissue layers, complete palate musculature, biological joins or a complete mouth."
+  },
+  {
+    "id": "pl-female-521",
+    "name": "Mucosa of soft palate",
+    "sourceName": "VH_F_mucosa_of_soft_palate",
+    "sourceConcept": "UBERON:0005024",
+    "reference": "female",
+    "side": null,
+    "region": "palate",
+    "sourceNode": 521,
+    "sourceMesh": 464,
+    "vertices": 317724,
+    "triangles": 158862,
+    "sourceIndexComponentType": 5125,
+    "sourceMaterialIndex": 68,
+    "bounds": [
+      [
+        -0.03424781560897827,
+        0.6819025874137878,
+        -0.049188051372766495
+      ],
+      [
+        0.021112555637955666,
+        0.7311025857925415,
+        -0.009694347158074379
+      ]
+    ],
+    "ancestorTransformsAbsent": true,
+    "sourceAttributeHashes": {
+      "POSITION": "d00b1ea7bd2ab71c905286d51137c02271dd00b31eae9cade3e0235439e91951",
+      "NORMAL": "765c5280d2f98783e78e2dd5da40dbcc7eea0987c8164e468c45093052f034be",
+      "indices": "4ad9f0268916452431aba19df6ab99eb821ee04b0c02fbdd845e2074b5260f43"
+    },
+    "labelNote": "Exact source label and hierarchy retained. The named surface does not establish independently segmented tissue layers, complete palate musculature, biological joins or a complete mouth."
+  }
+]

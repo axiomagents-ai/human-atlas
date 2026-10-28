@@ -1,0 +1,59 @@
+[
+  {
+    "id": "pl-leeds",
+    "title": "University of Leeds \u00b7 oral mucosa and mobile regions",
+    "url": "https://histology.leeds.ac.uk/home/oral/mouth/",
+    "use": "Oral mucosa combines stratified squamous epithelium and connective-tissue support. Selected cheek, lip, mouth-floor and oral soft-palate regions illustrate mobile lining contexts; hard-palate oral covering is a contrasting masticatory context.",
+    "specimen": "University teaching overview; no donor, collection date or source-registered HRA specimen is inferred.",
+    "limitations": "Regional generalizations are qualitative. Do not apply one keratinization pattern, submucosal thickness or gland distribution to every oral surface. A named surface mesh does not segment epithelial/connective-tissue layers or prove the whole bony palate.",
+    "retrieval": "Exact publisher HTML retained; HTTP200.",
+    "license": "University of Leeds copyright; no reusable artwork licence asserted. Facts paraphrased only; no image or prose passage deployed.",
+    "accessed": "2026-10-28",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null
+  },
+  {
+    "id": "pl-umn-palate",
+    "title": "University of Minnesota \u00b7 MH134 palate teaching section",
+    "url": "https://cbs-histology02.oit.umn.edu/slideview/MH-134-nasal-conchae-and-palate/17-slide-1.html",
+    "use": "The palate has an anterior bony hard part and a posterior soft part. A selected sagittal teaching section distinguishes oral lining, skeletal-muscle and gland contexts; preparation can distort or disrupt the section.",
+    "specimen": "MH134 sagittal section through lower nasal cavity and palate. The indexed teaching description reports preparation distortion and partial breakage; donor/species details are not asserted here.",
+    "limitations": "Primary search-index description only in this bounded acquisition. Do not treat its selected epithelial label as uniform across all hard/soft-palate faces, infer intact tissue continuity from the damaged section or copy its imagery.",
+    "retrieval": "Primary university page verified through indexed search text; directHTTP503 and web-open502 retained/noted. No successful exact source-page HTML acquisition claimed.",
+    "license": "University teaching reference; reusable artwork terms not asserted. Facts paraphrased; no image or passage deployed.",
+    "accessed": "2026-10-28",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null
+  },
+  {
+    "id": "pl-kuehn",
+    "title": "Kuehn & Kahane \u00b7 adult soft-palate histology (1990)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/1689224/",
+    "use": "The studied adult soft palate contains mucosal, muscular and glandular components. Oral mucosa is distinct from its underlying core, and nasal epithelial appearance varies by region in the reported material. A mucosa-labelled object is not a complete soft-palate muscle model.",
+    "specimen": "Original study: ten adult cadaveric soft palates, four male and six female, sampled into histological blocks and multiple stains. The study specimens are not registered to the retained HRA assembly.",
+    "limitations": "Abstract-level primary research verification only; no full-text acquisition or quantitative layer map reused. Do not claim all nasal soft-palate lining is respiratory epithelium or infer donor/sex/population completeness from a named source surface.",
+    "retrieval": "Primary PubMed page/abstract verified by web-open normalized text. DirectHTTP200 returned a reCAPTCHA challenge, retained as non-source content; no challenge bypass attempted.",
+    "license": "Research abstract indexed by NLM; publisher rights retained. Facts paraphrased only; no figures or prose passages deployed.",
+    "publication": "Cleft Palate Journal1990;27(1):26\u201334, discussion35; PMID1689224; University of Illinois affiliation.",
+    "accessed": "2026-10-28",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null
+  },
+  {
+    "id": "pl-nlm-frenum",
+    "title": "NIH/NLM MeSH \u00b7 labial frenum terminology",
+    "url": "https://www.ncbi.nlm.nih.gov/mesh/D007742",
+    "use": "A labial frenum is an oral-mucosal connection between gingiva and the midline of the upper or lower lip. Upper and lower labial contexts are distinct from a lingual frenulum.",
+    "specimen": "Controlled-vocabulary recordD007742, not a specimen or clinical study.",
+    "limitations": "Terminology does not establish fibre composition, attachment strength, clinical restriction, motion or a treatment indication in the selected source objects. No tongue-tie/lip-tie diagnosis or procedure is taught.",
+    "retrieval": "Exact publisher HTML retained; HTTP200.",
+    "license": "Official NLM controlled-vocabulary reference. Facts paraphrased; no copied artwork or passages.",
+    "accessed": "2026-10-28",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null
+  }
+]

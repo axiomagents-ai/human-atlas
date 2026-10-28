@@ -1,0 +1,54 @@
+[
+  {
+    "id": "pl-leeds",
+    "url": "https://histology.leeds.ac.uk/home/oral/mouth/",
+    "accessed": "2026-10-28",
+    "status": 200,
+    "finalUrl": "https://histology.leeds.ac.uk/home/oral/mouth/",
+    "contentType": "text/html; charset=UTF-8",
+    "retrieval": "exact publisher response",
+    "file": "raw/pl-leeds.html",
+    "bytes": 118824,
+    "sha256": "59f5d3fd04b419ed03d4a7d62b39c59d1ed081635b0bef592a01ae9d97fc4f59",
+    "sourceContentVerified": true
+  },
+  {
+    "id": "pl-umn-palate",
+    "url": "https://cbs-histology02.oit.umn.edu/slideview/MH-134-nasal-conchae-and-palate/17-slide-1.html",
+    "accessed": "2026-10-28",
+    "status": 503,
+    "finalUrl": "https://cbs-histology02.oit.umn.edu/slideview/MH-134-nasal-conchae-and-palate/17-slide-1.html",
+    "contentType": "text/plain",
+    "retrieval": "publisher error response; not source content",
+    "file": "raw/pl-umn-palate-error.txt",
+    "bytes": 98,
+    "sha256": "33fbc61ad080ef68dd7a6479f8c53f1bf864dba2930567dbbc4ceb47490a1909",
+    "sourceContentVerified": false
+  },
+  {
+    "id": "pl-kuehn",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/1689224/",
+    "accessed": "2026-10-28",
+    "status": 200,
+    "finalUrl": "https://pubmed.ncbi.nlm.nih.gov/1689224/",
+    "contentType": "text/html; charset=utf-8",
+    "retrieval": "HTTP 200 challenge/reCAPTCHA response; not article or abstract content",
+    "file": "raw/pl-kuehn-challenge.html",
+    "bytes": 21432,
+    "sha256": "59be341184f3bf799b60b8868a7267ee3e8d84a1b7e2f8f41084c21002bb8850",
+    "sourceContentVerified": false
+  },
+  {
+    "id": "pl-nlm-frenum",
+    "url": "https://www.ncbi.nlm.nih.gov/mesh/D007742",
+    "accessed": "2026-10-28",
+    "status": 200,
+    "finalUrl": "https://www.ncbi.nlm.nih.gov/mesh/D007742",
+    "contentType": "text/html; charset=UTF-8",
+    "retrieval": "exact publisher response",
+    "file": "raw/pl-nlm-frenum.html",
+    "bytes": 57225,
+    "sha256": "748fca1050d0100042403960d9ad54c54ed63f1c2330b11bee25f2c48767e326",
+    "sourceContentVerified": true
+  }
+]

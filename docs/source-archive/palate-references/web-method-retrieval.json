@@ -1,0 +1,28 @@
+{
+  "date": "2026-10-28",
+  "policy": "Method-specific claim notes; not exact publisher response bytes. Exact direct response bodies are retained separately and classified by content, not status alone.",
+  "records": [
+    {
+      "id": "pl-umn-palate",
+      "method": "primary university search-index text",
+      "sourceURL": "https://cbs-histology02.oit.umn.edu/slideview/MH-134-nasal-conchae-and-palate/17-slide-1.html",
+      "verifiedFacts": [
+        "Sagittal lower nasal cavity/palate section",
+        "Preparation distortion/partial breakage explicitly stated",
+        "Anterior hard/bony and posterior soft/fleshy distinctions"
+      ],
+      "webOpenResult": "502BadGateway; no source body"
+    },
+    {
+      "id": "pl-kuehn",
+      "method": "primary PubMed normalized web-open text",
+      "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/1689224/",
+      "verifiedFacts": [
+        "AuthorsD.P.Kuehn/J.C.Kahane; University of Illinois",
+        "1990originalstudy; tenadultcadavericpalates",
+        "Muscular/glandular/mucosal tissue distinctions; region-varying nasal epithelium"
+      ],
+      "directResponseResult": "HTTP200reCAPTCHA challenge, not abstract content"
+    }
+  ]
+}
