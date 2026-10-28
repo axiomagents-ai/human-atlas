@@ -1,6 +1,6 @@
 {
   "name": "human-atlas",
-  "version": "0.47.0",
+  "version": "0.48.0",
   "private": true,
   "type": "module",
   "description": "Source-linked anatomy research prototype",
@@ -48,6 +48,7 @@
     "check:backup": "node scripts/check-backup.mjs",
     "check:salivary": "node scripts/check-salivary.mjs && node scripts/check-salivary-viewer.mjs",
     "check:salivary-tissue": "node scripts/check-salivary-tissue.mjs",
-    "check:dental": "node scripts/check-dental.mjs && node scripts/check-dental-viewer.mjs"
+    "check:dental": "node scripts/check-dental.mjs && node scripts/check-dental-viewer.mjs",
+    "check:dental-tissue": "node scripts/check-dental-tissue.mjs"
   }
 }

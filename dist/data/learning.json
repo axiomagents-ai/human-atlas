@@ -1,9 +1,9 @@
 {
-  "version": "0.46.0",
+  "version": "0.48.0",
   "reviewStatus": "draft",
   "medicalApproval": false,
   "browserTested": false,
-  "progressPolicy": "Study progress is local to this browser and can be exported on the backup page. Existing 0.42.0 marks/answers are retained under audited append-only compatibility; unknown versions are filtered out. Backup imports still require an exact source fingerprint.",
+  "progressPolicy": "Browser-local study marks/answers can be exported. Audited append-only updates preserve 0.42.0 and 0.46.0 browser progress. Unknown versions are filtered. Backup imports still require the exact current source fingerprint.",
   "tours": [
     {
       "id": "bone-depth",
@@ -1443,6 +1443,67 @@
           "href": "salivary.html#references",
           "sources": [
             "sg-basel-sublingual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dental-depth",
+      "title": "Tooth \u2192 tissues \u2192 root and gum support",
+      "intro": "Keep anatomical regions, tissue types and preparation findings distinct.",
+      "steps": [
+        {
+          "id": "source",
+          "title": "Keep grouped surfaces separate",
+          "task": "Read the upper/lower source labels. The groups do not establish tooth numbering or microscopic tissue layers.",
+          "href": "dental.html#structure=dt-female-523",
+          "sources": [
+            "dt-leeds"
+          ]
+        },
+        {
+          "id": "covering",
+          "title": "Compare crown and root coverings",
+          "task": "Select enamel on the anatomical crown, then cementum on the root. The visible gum margin does not define the anatomical crown.",
+          "href": "dental-tissue.html#part=dt-enamel",
+          "sources": [
+            "dt-leeds"
+          ]
+        },
+        {
+          "id": "pulp",
+          "title": "Distinguish tissue from containing space",
+          "task": "Inspect the pink pulp tissue within the tooth. Its containing space is not an additional layer or an empty normal cavity.",
+          "href": "dental-tissue.html#part=dt-pulp",
+          "sources": [
+            "dt-leeds"
+          ]
+        },
+        {
+          "id": "attachment",
+          "title": "Trace selected root support",
+          "task": "Change to the root-support enlargement. Locate cementum, periodontal ligament and alveolar bone. Ligament is tissue, not an empty gap.",
+          "href": "dental-tissue.html#part=dt-pdl",
+          "sources": [
+            "dt-mcgill"
+          ]
+        },
+        {
+          "id": "gingiva",
+          "title": "Change to gingival mucosa",
+          "task": "Compare epithelium and underlying lamina propria in the separate gum detail. Do not infer a universal keratinization or junctional attachment pattern.",
+          "href": "dental-tissue.html#part=dt-lamina-propria",
+          "sources": [
+            "dt-uzh"
+          ]
+        },
+        {
+          "id": "preparation",
+          "title": "Interpret a preparation-related gap",
+          "task": "Return to the callout: chelation removed enamel from the cited section. The original anatomical schematic shows enamel present.",
+          "href": "dental-tissue.html#part=dt-preparation",
+          "sources": [
+            "dt-mcgill"
           ]
         }
       ]
@@ -5444,6 +5505,134 @@
       "expertReviewer": null,
       "expertReviewedAt": null,
       "contentVersion": "0.46.0"
+    },
+    {
+      "id": "dental-crown",
+      "prompt": "Which tissue covers the anatomical crown?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Periodontal ligament"
+        },
+        {
+          "id": "1",
+          "text": "Enamel"
+        },
+        {
+          "id": "2",
+          "text": "Pulp"
+        },
+        {
+          "id": "3",
+          "text": "Root cementum"
+        }
+      ],
+      "answer": "1",
+      "explanation": "Enamel covers the anatomical crown. Root cementum covers root dentin; the visible gum margin does not define this anatomical division.",
+      "href": "dental-tissue.html#part=dt-enamel",
+      "sources": [
+        "dt-leeds"
+      ],
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.48.0"
+    },
+    {
+      "id": "dental-pulp",
+      "prompt": "What occupies the normal pulp space?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Only an empty cavity"
+        },
+        {
+          "id": "1",
+          "text": "An enamel shell"
+        },
+        {
+          "id": "2",
+          "text": "Soft pulp tissue with vessels and nerves"
+        },
+        {
+          "id": "3",
+          "text": "Periodontal ligament fibres only"
+        }
+      ],
+      "answer": "2",
+      "explanation": "Pulp is soft tissue within a containing space. The drawing does not map an individual root-canal or neurovascular anatomy.",
+      "href": "dental-tissue.html#part=dt-pulp",
+      "sources": [
+        "dt-leeds"
+      ],
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.48.0"
+    },
+    {
+      "id": "dental-pdl",
+      "prompt": "Which relationship is selected for periodontal ligament?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Root cementum to alveolar bone"
+        },
+        {
+          "id": "1",
+          "text": "Crown enamel directly to alveolar bone"
+        },
+        {
+          "id": "2",
+          "text": "Pulp directly to oral epithelium"
+        },
+        {
+          "id": "3",
+          "text": "Only an empty gap outside the root"
+        }
+      ],
+      "answer": "0",
+      "explanation": "Periodontal ligament is connective tissue at the root-cementum to alveolar-bone interface. The drawn fibre arrangement is illustrative.",
+      "href": "dental-tissue.html#part=dt-pdl",
+      "sources": [
+        "dt-mcgill"
+      ],
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.48.0"
+    },
+    {
+      "id": "dental-preparation",
+      "prompt": "What explains the enamel gap in the cited processed section?",
+      "options": [
+        {
+          "id": "0",
+          "text": "All living teeth lack crown enamel"
+        },
+        {
+          "id": "1",
+          "text": "It is always a normal open pulp cavity"
+        },
+        {
+          "id": "2",
+          "text": "It proves periodontal attachment is absent"
+        },
+        {
+          "id": "3",
+          "text": "A chelating agent removed enamel during preparation"
+        }
+      ],
+      "answer": "3",
+      "explanation": "The McGill section identifies enamel removal during preparation. This must not be equated with anatomical absence in the living tooth.",
+      "href": "dental-tissue.html#part=dt-preparation",
+      "sources": [
+        "dt-mcgill"
+      ],
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.48.0"
     }
   ],
   "sources": [
@@ -7025,9 +7214,66 @@
       "retrieval": "Exact publisher HTML retained; HTTP 200.",
       "reviewStatus": "draft",
       "expertReviewer": null
+    },
+    {
+      "id": "dt-leeds",
+      "title": "University of Leeds \u00b7 mouth, lip and teeth",
+      "url": "https://histology.leeds.ac.uk/home/oral/mouth/",
+      "use": "Enamel covers the crown, while cementum covers root dentin. Dentin forms much of the tooth, and the central pulp contains vessels and nerves. Periodontal collagen bundles link the root context with alveolar bone.",
+      "specimen": "University teaching overview with adult tooth sections; no new source-registered specimen identity is inferred.",
+      "limitations": "Use qualitative tissue relationships only. Numerical composition statements, universal gingival keratinization, disease advice and source-mesh tissue segmentation are not adopted.",
+      "license": "University of Leeds copyright; no reusable illustration licence asserted. Facts paraphrased; no artwork or prose passages deployed.",
+      "retrieval": "Exact publisher HTML retained; HTTP 200, UTF-8.",
+      "accessed": "2026-10-28",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null
+    },
+    {
+      "id": "dt-uzh",
+      "title": "University of Zurich \u00b7 tooth and gingiva",
+      "url": "https://e-learn.anatomy.uzh.ch/anatomie/Histologie/histo_HTML/histo_S_Verdauung/verdauung_14.html",
+      "use": "The selected gingival teaching context distinguishes stratified squamous epithelium from its broad connective-tissue lamina propria and nearby alveolar-bone periosteum.",
+      "specimen": "Zahn, Gingiva; Azan-stained teaching section. Species, donor details and collection date are not stated on this page.",
+      "limitations": "A selected section cannot assign one keratinization pattern to all oral, sulcular and junctional surfaces. It does not identify microscopic layers inside a source gingiva mesh.",
+      "license": "University of Zurich teaching source; no reusable artwork licence asserted. Facts paraphrased only.",
+      "retrieval": "Exact publisher HTML retained; HTTP 200. Latin-1 bytes decoded for reading; web-tool Unicode parsing failed, without changing retained bytes.",
+      "accessed": "2026-10-28",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null
+    },
+    {
+      "id": "dt-mcgill",
+      "title": "McGill University \u00b7 tooth and gingiva section",
+      "url": "https://audilab.bme.mcgill.ca/HA/html/oc_27_E.html",
+      "use": "The tooth-and-gingiva example distinguishes dentin, root cementum, periodontal ligament and bone. Its enamel location appears as a preparation-related gap because chelation removed the enamel.",
+      "specimen": "Atlas page11.27, H&E, stated magnification\u00d7240. Species and donor details are not stated on this page.",
+      "limitations": "The missing enamel is a property of this processed section, not anatomical absence. No slide image, scale measurement, source registration or general diagnostic conclusion is reused.",
+      "license": "Atlas text/images: CC BY-NC-ND2.5 Canada, requiring acknowledgment and linking for reuse. No image or passage is copied or modified in the app; facts are paraphrased.",
+      "retrieval": "Exact publisher HTML retained; HTTP 200.",
+      "accessed": "2026-10-28",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null
+    },
+    {
+      "id": "dt-nlm-periodontium",
+      "title": "NIH/NLM MeSH \u00b7 periodontium terminology",
+      "url": "https://www.ncbi.nlm.nih.gov/mesh/D010519",
+      "use": "Terminology groups four distinct support contexts: gingival soft tissue, alveolar bone, root cementum and periodontal ligament.",
+      "specimen": "NLM controlled-vocabulary record D010519; not a specimen or microscopy study.",
+      "limitations": "A vocabulary grouping does not prove that a model contains all four tissues, their attachments or a patent periodontal space. It does not validate tooth numbering.",
+      "license": "Official NLM controlled-vocabulary reference; facts paraphrased without copied artwork or passages.",
+      "retrieval": "Exact publisher HTML retained; HTTP 200, UTF-8.",
+      "accessed": "2026-10-28",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null
     }
   ],
   "progressCompatibleVersions": [
-    "0.42.0"
+    "0.42.0",
+    "0.46.0"
   ]
 }

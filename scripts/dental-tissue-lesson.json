@@ -1,0 +1,193 @@
+{
+  "tour": {
+    "id": "dental-depth",
+    "title": "Tooth \u2192 tissues \u2192 root and gum support",
+    "intro": "Keep anatomical regions, tissue types and preparation findings distinct.",
+    "steps": [
+      {
+        "id": "source",
+        "title": "Keep grouped surfaces separate",
+        "task": "Read the upper/lower source labels. The groups do not establish tooth numbering or microscopic tissue layers.",
+        "href": "dental.html#structure=dt-female-523",
+        "sources": [
+          "dt-leeds"
+        ]
+      },
+      {
+        "id": "covering",
+        "title": "Compare crown and root coverings",
+        "task": "Select enamel on the anatomical crown, then cementum on the root. The visible gum margin does not define the anatomical crown.",
+        "href": "dental-tissue.html#part=dt-enamel",
+        "sources": [
+          "dt-leeds"
+        ]
+      },
+      {
+        "id": "pulp",
+        "title": "Distinguish tissue from containing space",
+        "task": "Inspect the pink pulp tissue within the tooth. Its containing space is not an additional layer or an empty normal cavity.",
+        "href": "dental-tissue.html#part=dt-pulp",
+        "sources": [
+          "dt-leeds"
+        ]
+      },
+      {
+        "id": "attachment",
+        "title": "Trace selected root support",
+        "task": "Change to the root-support enlargement. Locate cementum, periodontal ligament and alveolar bone. Ligament is tissue, not an empty gap.",
+        "href": "dental-tissue.html#part=dt-pdl",
+        "sources": [
+          "dt-mcgill"
+        ]
+      },
+      {
+        "id": "gingiva",
+        "title": "Change to gingival mucosa",
+        "task": "Compare epithelium and underlying lamina propria in the separate gum detail. Do not infer a universal keratinization or junctional attachment pattern.",
+        "href": "dental-tissue.html#part=dt-lamina-propria",
+        "sources": [
+          "dt-uzh"
+        ]
+      },
+      {
+        "id": "preparation",
+        "title": "Interpret a preparation-related gap",
+        "task": "Return to the callout: chelation removed enamel from the cited section. The original anatomical schematic shows enamel present.",
+        "href": "dental-tissue.html#part=dt-preparation",
+        "sources": [
+          "dt-mcgill"
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "dental-crown",
+      "prompt": "Which tissue covers the anatomical crown?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Periodontal ligament"
+        },
+        {
+          "id": "1",
+          "text": "Enamel"
+        },
+        {
+          "id": "2",
+          "text": "Pulp"
+        },
+        {
+          "id": "3",
+          "text": "Root cementum"
+        }
+      ],
+      "answer": "1",
+      "explanation": "Enamel covers the anatomical crown. Root cementum covers root dentin; the visible gum margin does not define this anatomical division.",
+      "href": "dental-tissue.html#part=dt-enamel",
+      "sources": [
+        "dt-leeds"
+      ],
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.48.0"
+    },
+    {
+      "id": "dental-pulp",
+      "prompt": "What occupies the normal pulp space?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Only an empty cavity"
+        },
+        {
+          "id": "1",
+          "text": "An enamel shell"
+        },
+        {
+          "id": "2",
+          "text": "Soft pulp tissue with vessels and nerves"
+        },
+        {
+          "id": "3",
+          "text": "Periodontal ligament fibres only"
+        }
+      ],
+      "answer": "2",
+      "explanation": "Pulp is soft tissue within a containing space. The drawing does not map an individual root-canal or neurovascular anatomy.",
+      "href": "dental-tissue.html#part=dt-pulp",
+      "sources": [
+        "dt-leeds"
+      ],
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.48.0"
+    },
+    {
+      "id": "dental-pdl",
+      "prompt": "Which relationship is selected for periodontal ligament?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Root cementum to alveolar bone"
+        },
+        {
+          "id": "1",
+          "text": "Crown enamel directly to alveolar bone"
+        },
+        {
+          "id": "2",
+          "text": "Pulp directly to oral epithelium"
+        },
+        {
+          "id": "3",
+          "text": "Only an empty gap outside the root"
+        }
+      ],
+      "answer": "0",
+      "explanation": "Periodontal ligament is connective tissue at the root-cementum to alveolar-bone interface. The drawn fibre arrangement is illustrative.",
+      "href": "dental-tissue.html#part=dt-pdl",
+      "sources": [
+        "dt-mcgill"
+      ],
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.48.0"
+    },
+    {
+      "id": "dental-preparation",
+      "prompt": "What explains the enamel gap in the cited processed section?",
+      "options": [
+        {
+          "id": "0",
+          "text": "All living teeth lack crown enamel"
+        },
+        {
+          "id": "1",
+          "text": "It is always a normal open pulp cavity"
+        },
+        {
+          "id": "2",
+          "text": "It proves periodontal attachment is absent"
+        },
+        {
+          "id": "3",
+          "text": "A chelating agent removed enamel during preparation"
+        }
+      ],
+      "answer": "3",
+      "explanation": "The McGill section identifies enamel removal during preparation. This must not be equated with anatomical absence in the living tooth.",
+      "href": "dental-tissue.html#part=dt-preparation",
+      "sources": [
+        "dt-mcgill"
+      ],
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.48.0"
+    }
+  ]
+}

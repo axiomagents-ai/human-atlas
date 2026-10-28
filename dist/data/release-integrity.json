@@ -1,5 +1,5 @@
 {
-  "release": "0.47.0",
+  "release": "0.48.0",
   "asOf": "2026-10-28",
   "files": [
     {
@@ -449,8 +449,8 @@
     },
     {
       "file": "backup.html",
-      "bytes": 4324,
-      "sha256": "600c2d0056e63d4e2e357a4af8357e946b24301abe8618411cac9f29a008c0f8"
+      "bytes": 4345,
+      "sha256": "31d37ee38cbdf9f43c4004e6e25992b00bdf4066479033f12992302b3d844cb5"
     },
     {
       "file": "backup.js",
@@ -635,12 +635,12 @@
     {
       "file": "data/backup-check.json",
       "bytes": 555,
-      "sha256": "fef69c8ffb518b1fb63a6eb7b02e4ff1cda437c9016ac1588277eff291b52870"
+      "sha256": "89c9b328a33a7b6441f4d31e786209485d36339afa4f8f5210ab6a59d9a83f24"
     },
     {
       "file": "data/backup-schema.json",
-      "bytes": 27673,
-      "sha256": "50e95925f8157250a1602f3cc8d1ab610e5b89f5e770713936f1f60e85c76264"
+      "bytes": 28200,
+      "sha256": "6878f767044d740aaa0fd357d0431bd179cfff4984e1992ba9ea1585e42ea7fa"
     },
     {
       "file": "data/biliary-browser-check.json",
@@ -785,7 +785,7 @@
     {
       "file": "data/dental-check.json",
       "bytes": 634,
-      "sha256": "5f211617223afead0a0dd238fe02db69a6bdf5035d8d2d44ae5531d23abe9f52"
+      "sha256": "361e814b75720f6f4299d7754f4688c7645d2e5c3152a30924d212787f12c820"
     },
     {
       "file": "data/dental-evidence.json",
@@ -796,6 +796,11 @@
       "file": "data/dental-sources.json",
       "bytes": 4122,
       "sha256": "191439f0bd25300a6e51b37f50262262fcdfa3370882d7b3f2dff26f81882864"
+    },
+    {
+      "file": "data/dental-tissue-check.json",
+      "bytes": 678,
+      "sha256": "11e750c3e1a292f384b8d627cbee6e1dfc508db8b9bb7bef3bf1909958324284"
     },
     {
       "file": "data/dental-viewer-check.json",
@@ -1005,12 +1010,12 @@
     {
       "file": "data/learning-review-check.json",
       "bytes": 575,
-      "sha256": "3f9faf8f9246c251621206844ee18be4d0f9b9a72631f06e38d94f243cfc6c40"
+      "sha256": "c7b9135f3bcbf1efd54af86f7bd1be052f045ce24852defe5396f1666ecaf61b"
     },
     {
       "file": "data/learning.json",
-      "bytes": 273219,
-      "sha256": "f4fbfa4a245283105fca69238c9a75d4cf9bd74258035dbcc3bb4099c8061bd3"
+      "bytes": 283470,
+      "sha256": "6ad72d480519ba5b792f108e45f98ea9a3719df216f8f6ca878065421879c2b5"
     },
     {
       "file": "data/limb-check.json",
@@ -1309,8 +1314,8 @@
     },
     {
       "file": "data/phase-status.json",
-      "bytes": 38852,
-      "sha256": "06d8eed63f1942b58696e03b8f588efa87f5d87052694a67d470c0e9c6c20eb2"
+      "bytes": 38714,
+      "sha256": "d6cffe4a90667ff058ce1f93a38e59ace948dd94863d13a5ddbdae3ead40e5c0"
     },
     {
       "file": "data/pituitary-browser-check.json",
@@ -1384,13 +1389,13 @@
     },
     {
       "file": "data/review-register.json",
-      "bytes": 100965,
-      "sha256": "10fd564c71dee295bd3d145a69dd2c23c3e4bdaa642bd38496f713eb324a0308"
+      "bytes": 101937,
+      "sha256": "f8b599f6746248316b7942b18d56c6d616e97317aaedd4a918c9db41a5c6099f"
     },
     {
       "file": "data/review-targets.json",
-      "bytes": 357843,
-      "sha256": "76c77fa39d445194d2569b0e590c79186e398c29333534f55b0696cfd5984acc"
+      "bytes": 361852,
+      "sha256": "1cab853c26187dd986a0c248fcb8255c791a5c770aafe57d7a53a6fd435da989"
     },
     {
       "file": "data/runtime-retention-browser-check.json",
@@ -1400,7 +1405,7 @@
     {
       "file": "data/runtime-retention-check.json",
       "bytes": 633,
-      "sha256": "72078e3a90c2335da19b01842a3bc59397c64fde4945ef9674c38035cd7730a3"
+      "sha256": "b64e506dd9bf74e9976b6b00c0b8001cfc77028de2207735024a4ae604e20654"
     },
     {
       "file": "data/runtime-retention.json",
@@ -1918,9 +1923,39 @@
       "sha256": "0c774749d2e637e2627bbe0d5f4f43f53b9e84aca7a2ddcb3ff561a2a2927622"
     },
     {
+      "file": "dental-tissue-content.js",
+      "bytes": 6276,
+      "sha256": "6c6e7183af256867776fad64f7d67565b098a1677f4d6c8f4162f1a8a9ded13a"
+    },
+    {
+      "file": "dental-tissue-state.js",
+      "bytes": 602,
+      "sha256": "7b064fec7bcb5e2f3d821fabbf7827c02d24d0ad91ec71ffc61ebc12db45666e"
+    },
+    {
+      "file": "dental-tissue-support.svg",
+      "bytes": 2609,
+      "sha256": "8c8a09e10e4848f8fa40bc6c1b63d987e71759e869c5da569bd2d6b605139ecf"
+    },
+    {
+      "file": "dental-tissue-tooth.svg",
+      "bytes": 2961,
+      "sha256": "854cb4754d000bde00b47273f2d58c4a7e667fc4b3296d0e9c2b3c6d5b16c629"
+    },
+    {
+      "file": "dental-tissue.html",
+      "bytes": 5388,
+      "sha256": "baa0ae3ec7dbd18e93666cc11dd0a2ce7ddfa76357c07ba9c84786670cee4152"
+    },
+    {
+      "file": "dental-tissue.js",
+      "bytes": 4181,
+      "sha256": "f227c7fbcc768589fa1ee07f3bd3944c904809efb4782b477d675939c54a1fd3"
+    },
+    {
       "file": "dental.html",
-      "bytes": 9734,
-      "sha256": "f8a84dc7ee898050bf8326b9ba6c873ec2ffa303ec5b95cd26de6c79519f282d"
+      "bytes": 9830,
+      "sha256": "9c9a85ffe8b19bf21b63108dbf338ac7e056c60dea6213523bb58a8e339eeb41"
     },
     {
       "file": "dental.js",
@@ -2059,8 +2094,8 @@
     },
     {
       "file": "index.html",
-      "bytes": 16139,
-      "sha256": "8d0958f85e375df2b4515f5bdb0f48a18ea19b07edb2686b89ffc48d23e4ee85"
+      "bytes": 16281,
+      "sha256": "0e5f3cec3e653ca940689a6f6b376281d98fd3583d29e40a09debf2838d71626"
     },
     {
       "file": "intestine-content.js",
@@ -2330,7 +2365,7 @@
     {
       "file": "offline.html",
       "bytes": 4774,
-      "sha256": "1cd3f0efacb568295ca0a3c605f7ac8955fd34e3295d4bb2ea3939fb14a4c94b"
+      "sha256": "0b9a2e22397b796074907fcd8f843985a3a182411bb4e3e01da20c1e4465a6db"
     },
     {
       "file": "oral-content.js",

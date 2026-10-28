@@ -1,0 +1,19 @@
+{
+  "release": "0.48.0",
+  "status": "passed",
+  "routeCases": 126,
+  "labelledKeyboardDiagramTargets": 12,
+  "originalDiagrams": 2,
+  "newGuidedSteps": 6,
+  "newQuestions": 4,
+  "oldStudyStepsPreserved": 162,
+  "oldAnswersPreserved": 124,
+  "appendOnlyCompatibilityProof": "f4fbfa4a245283105fca69238c9a75d4cf9bd74258035dbcc3bb4099c8061bd3",
+  "diagramsRasterInspected": true,
+  "browserTested": false,
+  "deviceTested": false,
+  "medicalApproval": false,
+  "limitations": [
+    "State/routes, XML/target/syntax and append-only content checks plus local raster inspection. No browser interaction, download, accessibility, learner, target-device or scientific acceptance."
+  ]
+}

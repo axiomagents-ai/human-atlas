@@ -1,5 +1,5 @@
 {
-  "release": "0.47.0",
+  "release": "0.48.0",
   "state": "research-prototype",
   "medical_approval": false,
   "reviewer_appointments": [],
@@ -472,6 +472,14 @@
       "reviewer": null,
       "state": "open",
       "evidence_needed": "Review exact upper/lower grouped labels, original arrays/material/hierarchy retention, no-tooth-count/numbering inference and distinct tissue/preparation qualifications. Test actual high-detail lower-gingiva browser/GPU/device/accessibility/learner behaviour; source/CPU checks do not grant scientific or device acceptance."
+    },
+    {
+      "id": "G59",
+      "name": "Tooth and gingival tissue diagrams, learning and append-only progress acceptance",
+      "owner_role": "Dental histology/illustration reviewer and learner/target-browser tester",
+      "reviewer": null,
+      "state": "open",
+      "evidence_needed": "Review generic tooth tissue/region distinctions, selected periodontal interface and separate gingival detail, preparation callout, six guided steps/four questions and actual keyboard/storage/backup/browser/device operation. Source registration, tooth numbering, diagnosis and scientific acceptance are not inferred."
     }
   ],
   "asset_gaps": [
@@ -1751,6 +1759,18 @@
       "record": "data/dental-evidence.json",
       "source_objects": 4,
       "offline_runtime_glbs": 54,
+      "browser_tested": false,
+      "medical_approval": false,
+      "full_system_requirement_complete": false
+    },
+    {
+      "release": "0.48.0",
+      "phase": 5,
+      "module": "dental-tissue",
+      "status": "partial_draft_teaching_prototype",
+      "record": "data/dental-tissue-check.json",
+      "original_diagrams": 2,
+      "concepts": 12,
       "browser_tested": false,
       "medical_approval": false,
       "full_system_requirement_complete": false

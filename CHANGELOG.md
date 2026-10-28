@@ -1,5 +1,18 @@
 # Change log
 
+## Dental tissue checkpoint · 0.48.0
+
+28 October2026. Two original unscaled SVGdiagrams add12selectable concepts: a generic single-root tooth with enamel/crown, cementum/root, dentin and soft pulp distinctions plus a preparation callout; and separately identified root-support and gingival-mucosa enlargements. Periodontal ligament is connective tissue between root cementum and alveolar bone, distinct from gingival lamina propria. No tooth numbering, source-registered tissue cuts, fixed proportions, complete apical/canal anatomy, universal gingival keratinization or diagnostic model. The main example shows enamel present; McGill's preparation-related enamel gap is a separate qualification. No external artwork or prose passages copied.
+
+Stage/part/level selection, keyboard diagram targets, previous/next, canonical links, saved views, source support and correction drafts follow existing conventions. Sixguidedsteps/fourdraftquestions bring totals to33tours/168steps/128questions;12newtargets bring1655correctioncontexts/46modules.45atlas-menuentries. All51hosted/54offlineGLBs and lossless dental-source retention remain unchanged. Female overview11/50.
+
+Learning/review-target content advances0.48.0. Explicit append-only compatibility preserves existing0.42.0/0.46.0browser marks/answers; the full pre-update0.46.0learning snapshot proves every old tour/question/source unchanged. Unknown versions remain filtered. New backups include32saved-view modules, sixbookmarkcollections and learning,39entries total. Imports still require exact source fingerprint/current learning envelope; older exported files require their matching edition, without general migration. Keep old folders and export before updating.
+
+Both diagrams were inspected as local librsvg/cairo rasters; state/XML/route/source checks are separate from browser interaction. Earlier browser approval-review usage-limit block remains unresolved; no workaround attempted. G59 and all59gates remain open, reviewers null, acceptedPhases empty and medicalApproval false. Current custom audience revision5 preserved. Actual browser/Mac/iPad, accessibility, learner, update/backup and independent scientific acceptance remain open.
+
+Next: bounded palate and oral-lining source/reference audit in the retained mouth assembly, keeping full-quality assets offline and tissue concepts separate.
+
+
 ## Dental source checkpoint · 0.47.0
 
 28 October 2026. Four grouped female HRA source objects retain upper/lower gingiva510/511 and lower/upper teeth523/524. The exact60,406,864-byte selectedGLB preserves2,062,129positions, normals and912,467orderedtriangles, originalUInt32indices for510/511/523 andUInt16for524, hierarchy/extras and original material values. No simplification, welding, repair, tooth separation or independent registration. This54thofflineGLB preserves all53previouslocalGLBs and51hostedGLBs unchanged; source quality is not reduced for the hosted cap.

@@ -1,5 +1,5 @@
 {
-  "version": "0.46.0",
+  "version": "0.48.0",
   "modules": [
     {
       "id": "body",
@@ -10176,6 +10176,149 @@
             "sg-basel-submandibular"
           ],
           "contentVersion": "0.46.0",
+          "reviewStatus": "draft",
+          "expertReviewer": null
+        }
+      ]
+    },
+    {
+      "id": "dental-tissue",
+      "title": "Tooth and gingival tissue concepts",
+      "href": "dental-tissue.html",
+      "targets": [
+        {
+          "id": "dt-crown",
+          "name": "Anatomical crown",
+          "href": "dental-tissue.html#part=dt-crown",
+          "sources": [
+            "dt-leeds"
+          ],
+          "contentVersion": "0.48.0",
+          "reviewStatus": "draft",
+          "expertReviewer": null
+        },
+        {
+          "id": "dt-root",
+          "name": "Root",
+          "href": "dental-tissue.html#part=dt-root",
+          "sources": [
+            "dt-leeds"
+          ],
+          "contentVersion": "0.48.0",
+          "reviewStatus": "draft",
+          "expertReviewer": null
+        },
+        {
+          "id": "dt-enamel",
+          "name": "Enamel",
+          "href": "dental-tissue.html#part=dt-enamel",
+          "sources": [
+            "dt-leeds"
+          ],
+          "contentVersion": "0.48.0",
+          "reviewStatus": "draft",
+          "expertReviewer": null
+        },
+        {
+          "id": "dt-dentin",
+          "name": "Dentin",
+          "href": "dental-tissue.html#part=dt-dentin",
+          "sources": [
+            "dt-leeds"
+          ],
+          "contentVersion": "0.48.0",
+          "reviewStatus": "draft",
+          "expertReviewer": null
+        },
+        {
+          "id": "dt-pulp",
+          "name": "Pulp tissue",
+          "href": "dental-tissue.html#part=dt-pulp",
+          "sources": [
+            "dt-leeds"
+          ],
+          "contentVersion": "0.48.0",
+          "reviewStatus": "draft",
+          "expertReviewer": null
+        },
+        {
+          "id": "dt-cementum",
+          "name": "Cementum",
+          "href": "dental-tissue.html#part=dt-cementum",
+          "sources": [
+            "dt-leeds",
+            "dt-mcgill"
+          ],
+          "contentVersion": "0.48.0",
+          "reviewStatus": "draft",
+          "expertReviewer": null
+        },
+        {
+          "id": "dt-preparation",
+          "name": "Preparation-related enamel gap",
+          "href": "dental-tissue.html#part=dt-preparation",
+          "sources": [
+            "dt-mcgill"
+          ],
+          "contentVersion": "0.48.0",
+          "reviewStatus": "draft",
+          "expertReviewer": null
+        },
+        {
+          "id": "dt-root-surface",
+          "name": "Root cementum \u00b7 separate detail",
+          "href": "dental-tissue.html#part=dt-root-surface",
+          "sources": [
+            "dt-leeds",
+            "dt-mcgill"
+          ],
+          "contentVersion": "0.48.0",
+          "reviewStatus": "draft",
+          "expertReviewer": null
+        },
+        {
+          "id": "dt-pdl",
+          "name": "Periodontal ligament",
+          "href": "dental-tissue.html#part=dt-pdl",
+          "sources": [
+            "dt-leeds",
+            "dt-mcgill"
+          ],
+          "contentVersion": "0.48.0",
+          "reviewStatus": "draft",
+          "expertReviewer": null
+        },
+        {
+          "id": "dt-alveolar-bone",
+          "name": "Alveolar bone",
+          "href": "dental-tissue.html#part=dt-alveolar-bone",
+          "sources": [
+            "dt-mcgill",
+            "dt-nlm-periodontium"
+          ],
+          "contentVersion": "0.48.0",
+          "reviewStatus": "draft",
+          "expertReviewer": null
+        },
+        {
+          "id": "dt-epithelium",
+          "name": "Gingival epithelium",
+          "href": "dental-tissue.html#part=dt-epithelium",
+          "sources": [
+            "dt-uzh"
+          ],
+          "contentVersion": "0.48.0",
+          "reviewStatus": "draft",
+          "expertReviewer": null
+        },
+        {
+          "id": "dt-lamina-propria",
+          "name": "Gingival lamina propria",
+          "href": "dental-tissue.html#part=dt-lamina-propria",
+          "sources": [
+            "dt-uzh"
+          ],
+          "contentVersion": "0.48.0",
           "reviewStatus": "draft",
           "expertReviewer": null
         }

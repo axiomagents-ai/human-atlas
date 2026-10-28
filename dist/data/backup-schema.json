@@ -1,8 +1,8 @@
 {
   "format": "human-atlas-study-backup",
   "schema": 1,
-  "compatibility": "f3b72b12ba5a55681862ccd69472907f7057d46a1035834930e6eabd8f31e7d9",
-  "learningVersion": "0.46.0",
+  "compatibility": "36b26392f5ab74c0cc87ab1151869cac4d323047f529409fd5d203bd8148e424",
+  "learningVersion": "0.48.0",
   "entries": [
     {
       "key": "human-atlas-adrenal-views-v1",
@@ -79,6 +79,15 @@
       "state": "deferens-state.js",
       "parser": "parseDeferens",
       "encoder": "encodeDeferens"
+    },
+    {
+      "key": "human-atlas-dental-tissue-views-v1",
+      "label": "dental tissue",
+      "kind": "views",
+      "data": [],
+      "state": "dental-tissue-state.js",
+      "parser": "parseDentalTissue",
+      "encoder": "encodeDentalTissue"
     },
     {
       "key": "human-atlas-epididymis-views-v1",
@@ -525,7 +534,7 @@
     },
     {
       "file": "data/learning.json",
-      "sha256": "f4fbfa4a245283105fca69238c9a75d4cf9bd74258035dbcc3bb4099c8061bd3"
+      "sha256": "6ad72d480519ba5b792f108e45f98ea9a3719df216f8f6ca878065421879c2b5"
     },
     {
       "file": "data/limb-evidence.json",
@@ -746,6 +755,14 @@
     {
       "file": "deferens-state.js",
       "sha256": "29452764bdcf84587094a22dc7174c9acfa10a99a210b45612e272cada1a841a"
+    },
+    {
+      "file": "dental-tissue-content.js",
+      "sha256": "6c6e7183af256867776fad64f7d67565b098a1677f4d6c8f4162f1a8a9ded13a"
+    },
+    {
+      "file": "dental-tissue-state.js",
+      "sha256": "7b064fec7bcb5e2f3d821fabbf7827c02d24d0ad91ec71ffc61ebc12db45666e"
     },
     {
       "file": "epididymis-content.js",
