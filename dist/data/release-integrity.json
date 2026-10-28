@@ -1,5 +1,5 @@
 {
-  "release": "0.49.0",
+  "release": "0.50.0",
   "asOf": "2026-10-28",
   "files": [
     {
@@ -635,7 +635,7 @@
     {
       "file": "data/backup-check.json",
       "bytes": 555,
-      "sha256": "b6259855bf1c54177b9cd1752d8307e65da04bf89692c06968a2f00a20ad3a90"
+      "sha256": "b274612d8a1efdd90c4144d4e46296e00bd21a8f27b986bdbec925428108c170"
     },
     {
       "file": "data/backup-schema.json",
@@ -1430,7 +1430,7 @@
     {
       "file": "data/runtime-retention-check.json",
       "bytes": 633,
-      "sha256": "17b4aa8b00508dccdd8ef9c78ac4e9f68d4c9c7638c4a00fb959d16bee1a1af5"
+      "sha256": "2a0c808907735de33318efa5966ceb679c7e120bbab8b3a696b78b8b64e4ace1"
     },
     {
       "file": "data/runtime-retention.json",
@@ -2459,8 +2459,8 @@
     },
     {
       "file": "palate.html",
-      "bytes": 9823,
-      "sha256": "d3aeb6f77e9e2d711409e514780770c67fccbec8dfeb9d77c8f577cd0ad38799"
+      "bytes": 10010,
+      "sha256": "d95a441a65c9b1329213ba0e5852e37bfd34f0f23749f1ccbfc4373e4c8c88ff"
     },
     {
       "file": "palate.js",
