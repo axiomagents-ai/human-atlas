@@ -1,0 +1,58 @@
+[
+  {
+    "id": "lb-uams-thorax",
+    "title": "University of Arkansas for Medical Sciences · lobar bronchus names",
+    "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/viscera-tables/visceral-structures-of-the-thorax/",
+    "use": "The secondary-bronchus row identifies secondary as lobar, with right upper/middle/lower and left upper/lower branches. The lung row distinguishes the corresponding three right and two left lobes; lobar and segmental are different branch levels.",
+    "specimen": "University medical anatomy teaching table, not a donor-specific specimen or measured branching reconstruction.",
+    "limitations": "Use the bounded secondary-bronchus and lung identity rows only. Do not adopt fixed segment counts, the table’s incorrect inferior-lobe lingula wording, or other unrelated rows. Five named lobar bronchi plus two cartilage objects are not seven lobes or a complete airway tree. No source-registered lobe geometry or function is inferred.",
+    "retrieval": "Current primary web-open verified. One ordinary direct response is separately qualified in receipts.",
+    "license": "University teaching copyright; no artwork or prose passages deployed. Independent factual paraphrases only.",
+    "accessed": "2026-10-29",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null
+  },
+  {
+    "id": "lb-hg-lung",
+    "title": "Brelje & Sorenson Histology Guide · human lung MH139",
+    "url": "https://histologyguide.org/slideview/MH-139-lung/17-slide-1.html",
+    "use": "Selected human bronchial tissue contexts identify pseudostratified epithelium, basement membrane, lamina propria, hyaline cartilage, seromucous glands and smooth muscle. These are different tissue contexts, not one material identity.",
+    "specimen": "MH139 human lung, H&E; University of Minnesota specimen source stated by the original authors.",
+    "limitations": "The microscopy specimen is separate from HRA. Teaching navigation labels do not supply a complete wall-layer stack, and its primary/segmental/terminal bronchus terminology is not copied into the source branch taxonomy. No whole-lobar-mesh tissue typing, fixed epithelial map or tissue registration.",
+    "retrieval": "Current normalized primary web-open verified; earlier exact ordinary successful response retained with its original timestamp/hash and no repeated direct request.",
+    "license": "Brelje/Sorenson copyright; no microscopy artwork or prose passages deployed. Independent factual paraphrases only.",
+    "accessed": "2026-10-29",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null
+  },
+  {
+    "id": "lb-columbia",
+    "title": "Columbia University · intrapulmonary bronchial tissue context",
+    "url": "https://histologylab.ctl.columbia.edu/lab11/",
+    "use": "The bronchial teaching row distinguishes cartilage plates, smooth muscle, ciliated/goblet pseudostratified lining and possible glands. The linked lung-slide description explicitly identifies its cartilage-plate example as intrapulmonary.",
+    "specimen": "University teaching overview and lung-slide descriptions; species and donor are not asserted here.",
+    "limitations": "This is a selected intrapulmonary comparison, not a measured section through an HRA lobar mesh or a universal circumferential wall map. Source topology is not a plate/ring count. Regional epithelial variation is retained; no uniform airway cell inventory or function inferred.",
+    "retrieval": "Current web-open of overview and linked slide description verified; both earlier exact ordinary successful responses retained with original timestamps/hashes, without new direct attempts.",
+    "license": "University teaching copyright; no textbook/slide artwork or prose passages deployed. Independent factual paraphrases only.",
+    "accessed": "2026-10-29",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null
+  },
+  {
+    "id": "lb-leeds",
+    "title": "University of Leeds · bronchial level and tissue distinctions",
+    "url": "https://histology.leeds.ac.uk/home/respiratory/conducting/",
+    "use": "The teaching sequence distinguishes main/primary, secondary and tertiary bronchial levels. Its selected tertiary-bronchus example separately identifies smooth muscle, cartilage and submucosal glands.",
+    "specimen": "General university histology teaching page; no donor identity or specimen species asserted. The cited tissue example is tertiary, not an HRA lobar surface.",
+    "limitations": "Use branch order and selected tissue distinctions only. Do not universalize the tertiary simple-columnar statement or blanket bronchiolar goblet-cell absence, and do not transfer the tertiary image onto a lobar source mesh. No measured layer map, motion, patency, clearance or clinical interpretation.",
+    "retrieval": "Current normalized primary web-open verified. The prior ordinary direct403 response is retained with original timestamp/hash and was not retried or bypassed.",
+    "license": "University of Leeds copyright; no publisher artwork or prose passages deployed. Independent factual paraphrases only.",
+    "accessed": "2026-10-29",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null
+  }
+]

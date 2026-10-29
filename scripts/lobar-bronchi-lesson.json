@@ -1,0 +1,204 @@
+{
+  "tour": {
+    "id": "lobar-bronchi-depth",
+    "title": "Lobar bronchi → lobe names → selected tissue contexts",
+    "intro": "Six local steps distinguish seven source surfaces from lobe names and separate tissue references.",
+    "availability": "offline",
+    "steps": [
+      {
+        "id": "source",
+        "title": "Distinguish five bronchi from two cartilage objects.",
+        "task": "Seven source surfaces comprise five named lobar bronchi and two cartilage objects grouped by side. A surface count is not a lobe count, a complete branch inventory or a microscopic wall reconstruction.",
+        "href": "lobar-bronchi-study.html#source",
+        "availability": "offline",
+        "sources": [
+          "lb-uams-thorax"
+        ]
+      },
+      {
+        "id": "lobes",
+        "title": "Read lobar as secondary.",
+        "task": "The university anatomy reference identifies right upper, middle and lower lobar bronchi, and left upper and lower lobar bronchi. These are branch-level names. The diagram does not supply lung-lobe geometry, boundaries or individual anatomical variation.",
+        "href": "lobar-bronchi-study.html#lobes",
+        "availability": "offline",
+        "sources": [
+          "lb-uams-thorax"
+        ]
+      },
+      {
+        "id": "tissue",
+        "title": "Compare selected intrapulmonary tissue contexts.",
+        "task": "Columbia identifies irregular cartilage plates in an intrapulmonary bronchus, with epithelial, smooth-muscle and gland contexts in its overview. Histology Guide identifies selected bronchial epithelium, basement membrane, lamina propria, cartilage, glands and smooth muscle in human lung MH139. The separate swatches are not a complete layer map or a cut through these HRA surfaces.",
+        "href": "lobar-bronchi-study.html#tissue",
+        "availability": "offline",
+        "sources": [
+          "lb-columbia"
+        ]
+      },
+      {
+        "id": "cartilage",
+        "title": "Keep the cartilage label distinct from a tissue map.",
+        "task": "The source retains two side-grouped cartilage objects, not cartilage separately segmented for all five lobar branches. Numerical components and original material names do not identify plate counts, tissue thickness, cell types or a per-lobe distribution.",
+        "href": "lobar-bronchi-study.html#cartilage",
+        "availability": "offline",
+        "sources": [
+          "lb-hg-lung"
+        ]
+      },
+      {
+        "id": "grouping",
+        "title": "Read the original source grouping.",
+        "task": "The left and right cartilage containers are separate from their side’s lobar-bronchus containers. The two cartilage surfaces are not children assigned to individual bronchus meshes. Some source labels omit side; the retained left/right branch ancestry supplies that context without changing the original labels.",
+        "href": "lobar-bronchi-study.html#grouping",
+        "availability": "offline",
+        "sources": [
+          "lb-leeds"
+        ]
+      },
+      {
+        "id": "compare",
+        "title": "Return to the full-quality source.",
+        "task": "Select all five named bronchus surfaces and the two cartilage surfaces independently. State which facts come from exact source identity and which come from separate reference tissue. No complete tree, lung-lobe model, registered histology, motion, airflow, clearance, patency or clinical assessment is inferred.",
+        "href": "lobar-bronchi-study.html#compare",
+        "availability": "offline",
+        "sources": [
+          "lb-hg-lung"
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "lobar-bronchi-scope",
+      "prompt": "What do the seven retained surfaces represent?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Five named lobar bronchi and two side-grouped cartilage objects"
+        },
+        {
+          "id": "1",
+          "text": "Seven lung lobes"
+        },
+        {
+          "id": "2",
+          "text": "A complete bronchial tree"
+        },
+        {
+          "id": "3",
+          "text": "Seven measured cartilage plates"
+        }
+      ],
+      "answer": "0",
+      "explanation": "Five bronchus labels and two separate cartilage objects are source identities; their count does not establish lung-lobe geometry or plate counts.",
+      "href": "lobar-bronchi-study.html#source",
+      "availability": "offline",
+      "sources": [
+        "lb-uams-thorax"
+      ],
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.56.0"
+    },
+    {
+      "id": "lobar-bronchi-lobes",
+      "prompt": "Which lobar naming pattern does the anatomy reference give?",
+      "options": [
+        {
+          "id": "0",
+          "text": "A middle lobar bronchus on both sides"
+        },
+        {
+          "id": "1",
+          "text": "Right upper/middle/lower; left upper/lower"
+        },
+        {
+          "id": "2",
+          "text": "Only one lobar bronchus per lung"
+        },
+        {
+          "id": "3",
+          "text": "Only segmental branches"
+        }
+      ],
+      "answer": "1",
+      "explanation": "UAMS identifies three right and two left secondary (lobar) bronchi. This reference naming pattern is not a lobe model extracted from HRA.",
+      "href": "lobar-bronchi-study.html#lobes",
+      "availability": "offline",
+      "sources": [
+        "lb-uams-thorax"
+      ],
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.56.0"
+    },
+    {
+      "id": "lobar-bronchi-tissue",
+      "prompt": "Which selected tissue context fits the cited intrapulmonary bronchus?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Only alveolar air spaces"
+        },
+        {
+          "id": "1",
+          "text": "A uniform epithelium inferred from material colour"
+        },
+        {
+          "id": "2",
+          "text": "Irregular cartilage plates with separate epithelial, muscle and gland contexts"
+        },
+        {
+          "id": "3",
+          "text": "A measured cartilage layer registered to HRA"
+        }
+      ],
+      "answer": "2",
+      "explanation": "Columbia describes an intrapulmonary plate context and selected bronchial tissues. These remain separate references rather than a complete HRA wall segmentation.",
+      "href": "lobar-bronchi-study.html#tissue",
+      "availability": "offline",
+      "sources": [
+        "lb-columbia"
+      ],
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.56.0"
+    },
+    {
+      "id": "lobar-bronchi-grouping",
+      "prompt": "How are the two source cartilage objects grouped?",
+      "options": [
+        {
+          "id": "0",
+          "text": "One cartilage mesh under every lobe"
+        },
+        {
+          "id": "1",
+          "text": "One measured plate for each bronchus"
+        },
+        {
+          "id": "2",
+          "text": "As a complete microscopic wall stack"
+        },
+        {
+          "id": "3",
+          "text": "In separate left/right source cartilage containers"
+        }
+      ],
+      "answer": "3",
+      "explanation": "The original hierarchy keeps side cartilage containers separate from lobar-bronchus containers; it does not assign a cartilage surface to each individual lobar branch.",
+      "href": "lobar-bronchi-study.html#grouping",
+      "availability": "offline",
+      "sources": [
+        "lb-hg-lung"
+      ],
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.56.0"
+    }
+  ]
+}

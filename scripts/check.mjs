@@ -481,5 +481,10 @@ execFileSync(process.execPath,[path.join(root,'scripts/check-main-bronchi-viewer
 execFileSync(process.execPath,[path.join(root,'scripts/check-main-bronchi-learning.mjs')],{stdio:'inherit',cwd:root});
 execFileSync('python',[path.join(root,'scripts/check-main-bronchi-study.py')],{stdio:'inherit',cwd:root});
 
+execFileSync(process.execPath,[path.join(root,'scripts/check-lobar-bronchi.mjs')],{stdio:'inherit',cwd:root});
+execFileSync(process.execPath,[path.join(root,'scripts/check-lobar-bronchi-viewer.mjs')],{stdio:'inherit',cwd:root});
+execFileSync(process.execPath,[path.join(root,'scripts/check-lobar-bronchi-learning.mjs')],{stdio:'inherit',cwd:root});
+execFileSync('python',[path.join(root,'scripts/check-lobar-bronchi-study.py')],{stdio:'inherit',cwd:root});
+
 execFileSync(process.execPath,[path.join(root,'scripts/prepare-release.mjs')],{stdio:'inherit',cwd:root});
 execFileSync(process.execPath,[path.join(root,'scripts/check-release.mjs')],{stdio:'inherit',cwd:root});

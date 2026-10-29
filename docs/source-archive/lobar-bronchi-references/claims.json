@@ -1,0 +1,52 @@
+{
+  "policy": "Source identities, reference branch/lobe names and microscopic teaching contexts remain distinct. Every card is draft; no independent scientific approval.",
+  "claims": [
+    {
+      "id": "names-and-levels",
+      "supportedBy": [
+        "lb-uams-thorax",
+        "lb-leeds"
+      ],
+      "paraphrase": "Lobar is the secondary level: the standard named set has right upper/middle/lower and left upper/lower, distinct from segmental/tertiary branches."
+    },
+    {
+      "id": "selected-intrapulmonary-support",
+      "supportedBy": [
+        "lb-columbia"
+      ],
+      "paraphrase": "The cited intrapulmonary bronchus example has irregular cartilage plates, distinct from epithelial, gland and smooth-muscle contexts. The HRA cartilage objects are not segmented into counted plates."
+    },
+    {
+      "id": "selected-lining-context",
+      "supportedBy": [
+        "lb-hg-lung",
+        "lb-columbia"
+      ],
+      "paraphrase": "Selected bronchial teaching contexts identify pseudostratified epithelial lining and support; no complete epithelial/cell map is assigned to a whole lobar mesh."
+    },
+    {
+      "id": "distinct-tissue-contexts",
+      "supportedBy": [
+        "lb-hg-lung",
+        "lb-columbia",
+        "lb-leeds"
+      ],
+      "paraphrase": "Cartilage, smooth muscle and glands are different reference tissues, not one tissue extracted from a source material name."
+    },
+    {
+      "id": "source-scope",
+      "supportedBy": [
+        "lb-uams-thorax"
+      ],
+      "paraphrase": "Five bronchus-labelled surfaces plus two separately labelled cartilage objects are not seven lung lobes, a full wall inventory or a complete branching tree."
+    }
+  ],
+  "excludedClaims": [
+    "Uniform whole-lobar-mesh histology or universal epithelial/goblet-cell states",
+    "Measured rings/plates/layers or completeness from component counts",
+    "Source-registered microscopy, lobe geometry, branch angles or tissue boundaries",
+    "Fixed segment inventory from the UAMS table or its incorrect lingula row",
+    "A complete wall stack from Histology Guide teaching navigation",
+    "Airway motion, airflow, clearance, patency or clinical assessment"
+  ]
+}

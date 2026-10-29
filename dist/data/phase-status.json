@@ -1,5 +1,5 @@
 {
-  "release": "0.55.0",
+  "release": "0.56.0",
   "asOf": "2026-10-29",
   "acceptedPhases": [],
   "medicalApproval": false,
@@ -163,7 +163,8 @@
         "Dedicated esophagus study reuses the exact existing BodyParts3D FJ2563/FMA7131 and stomach context without new geometry. Independent full-array and source-index/exact-coordinate topology audits,3visibility-matched source projections and13separate original wall/epithelial targets; no source microscopy, patent lumen or functional model.",
         "Five exact high-resolution tongue objects from retained current female assembly;555960positions/normals and276246orderedtriangles preserved outside hostedruntime. Ten source-axis projections,13original papillary/taste-bud concepts and explicit limited oral coverage. No geometry simplification or newruntimeGLB.",
         "0.54: three exact tracheal source surfaces with independent array/material/hierarchy checks, local full-quality viewer and three original separate tissue concept diagrams; no complete airway or function claim.",
-        "0.55: four exact main-bronchial surfaces,14originalarrays, parent hierarchy/material values preserved; local58thGLB and three original regional tissue diagrams. No complete wall/tree or source-registered histology/function claim."
+        "0.55: four exact main-bronchial surfaces,14originalarrays, parent hierarchy/material values preserved; local58thGLB and three original regional tissue diagrams. No complete wall/tree or source-registered histology/function claim.",
+        "0.56: seven exact lobar-bronchial surfaces,23originalarrays, sideBasis and separate cartilage/lobar hierarchy retained;59thlocalGLB and three original visual/tissue diagrams. No per-lobe tissue map, whole-tree coverage or function claim."
       ]
     },
     {
@@ -208,7 +209,8 @@
         "Thirty-one guided study routes with156 explicit steps, valid source-specific study links and browser-local marks.",
         "One hundred twenty source-linked draft self-check questions with deterministic answer evaluation, explanations, related-study links and content-version progress handling. Core learning uses no AI backend.",
         "0.54: six tracheal steps/four draft questions/six correction contexts; all180 prior marks/136 answers compatible, exact0.53 snapshot retained. Current matching-edition backups cover11 local lesson/diagram source pins.",
-        "0.55: six main-bronchial study steps/four draft questions/six correction contexts; all186prior marks/140answers retained, exact0.54snapshot and matching-edition15-file local content fingerprint."
+        "0.55: six main-bronchial study steps/four draft questions/six correction contexts; all186prior marks/140answers retained, exact0.54snapshot and matching-edition15-file local content fingerprint.",
+        "0.56: six lobar-bronchial steps/four draft questions/six correction contexts;192prior marks/144answers retained, exact0.55snapshot,19-file local content fingerprint and current-edition backup roundtrip."
       ]
     },
     {
@@ -243,22 +245,22 @@
     }
   ],
   "lastImplementationMilestone": {
-    "release": "0.55.0",
+    "release": "0.56.0",
     "phase": 5,
-    "module": "main-bronchi-source-and-tissue-study",
+    "module": "lobar-bronchi-source-and-visual-tissue-study",
     "status": "partial_draft_source_teaching_and_learning_prototype",
-    "record": "data/main-bronchi-evidence.json",
-    "sourceObjects": 4,
+    "record": "data/lobar-bronchi-evidence.json",
+    "sourceObjects": 7,
     "originalDiagrams": 3,
     "guidedSteps": 6,
     "draftQuestions": 4,
-    "offlineRuntimeGLBs": 58,
+    "offlineRuntimeGLBs": 59,
     "browserTested": false,
     "medicalApproval": false
   },
   "nextRunnable": {
     "phase": 5,
-    "requirement": "Bounded lobar bronchial source/reference audit from retained exact labels: left upper/lower and right upper/middle/lower plus separately labelled lobar cartilage. Preserve full source quality and separate branch identities from tissue and function; keep earlier acceptance blockers open.",
+    "requirement": "Bounded segmental-bronchial source/reference audit from retained tertiary/segmental labels and separate segmental cartilage objects. Verify naming/branch ancestry and specimen variation; preserve exact source quality, distinct tissue/function context and all earlier acceptance blockers.",
     "earlierOpenGates": [
       "Complete female whole-body coverage and lumbar numbering",
       "Complete bone/joint inventory, source-role interpretation and regional acceptance",

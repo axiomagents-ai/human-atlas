@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "independentAssertions": 513,
+  "sourceGLBSHA256": "95f0c3d2f918582608692ca1139e8bdb18c147a16470e9ee9af8b276bd77c422",
+  "selectedGLBSHA256": "bd9f63b56fabda5b601f921a19c27a0d11e8b52acad31a0ac30b00e7a8af8b7c",
+  "objects": 7,
+  "positions": 102390,
+  "triangles": 52697,
+  "attributesCompared": 23,
+  "originalAttributeBytesMatched": true,
+  "orderedIndicesAndTypesUnchanged": true,
+  "sourceVertexColoursPreservedWherePresent": true,
+  "sourceVertexColoursAbsentOnFiveBronchusMeshes": true,
+  "lateralityGroundedInSourceBranches": true,
+  "cartilageNotAssignedToIndividualLobes": true,
+  "materialValuesAndSourceHierarchyPreserved": true,
+  "indexedAndExactCoordinateTopologyIndependentlyChecked": true,
+  "sourceAndAncestorTransformsAbsent": true,
+  "triangleIntersectionsCalculated": false,
+  "browserTested": false,
+  "scientificApproval": false
+}

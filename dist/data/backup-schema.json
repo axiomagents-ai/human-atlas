@@ -1,8 +1,8 @@
 {
   "format": "human-atlas-study-backup",
   "schema": 1,
-  "compatibility": "9031398b9f002bec955434c5d267252348273536e83f5fdce165eca94d51745d",
-  "learningVersion": "0.55.0",
+  "compatibility": "81a81de633f57ff393dc2c6138ed44fa73f8c55bfe49268c7c5f4e01da868bda",
+  "learningVersion": "0.56.0",
   "entries": [
     {
       "key": "human-atlas-adrenal-views-v1",
@@ -534,7 +534,7 @@
     },
     {
       "file": "data/learning.json",
-      "sha256": "52dd346edfe8c8eaeae54c6dd8374f7ce24de42dfd364354821098cb04eea59b"
+      "sha256": "a1b7a42252901cb2eb5a5c26a8d9be19e1119e871f093d99983669ff3174ea70"
     },
     {
       "file": "data/limb-evidence.json",
@@ -1025,6 +1025,22 @@
     {
       "file": "main-bronchi-study-support.svg",
       "sha256": "e566dd22ecc8c983ade7fdf96152903ec4884973797e9fdd6256a3b2bbefb0ff"
+    },
+    {
+      "file": "lobar-bronchi-study.html",
+      "sha256": "c594903a48f5291caf04f5b9c06960bf0dd7d287b8b7ceaa8b985cdc7b1efa66"
+    },
+    {
+      "file": "lobar-bronchi-study-lobes.svg",
+      "sha256": "9b2c2cee43cf21667999166fa04f9b51166cafb881d31dc70c222ac22546fdbb"
+    },
+    {
+      "file": "lobar-bronchi-study-tissue.svg",
+      "sha256": "dba21828361c418772997bab8b5c70d1029c6533eb211f67315c58e652c8f28c"
+    },
+    {
+      "file": "lobar-bronchi-study-grouping.svg",
+      "sha256": "f50e012d48a893b258f588dfc9a1223385040e6014d12b7ef2b087f7ddef37e3"
     }
   ]
 }

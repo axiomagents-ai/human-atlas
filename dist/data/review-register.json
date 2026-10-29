@@ -1,5 +1,5 @@
 {
-  "release": "0.55.0",
+  "release": "0.56.0",
   "state": "research-prototype",
   "medical_approval": false,
   "reviewer_appointments": [],
@@ -552,6 +552,22 @@
       "reviewer": null,
       "state": "open",
       "evidence_needed": "Actual Mac/iPad/browser/GPU selection/framing/keyboard, local progress, copy/download, current backup/update rehearsal. CPU/state/static/loopback checks do not establish learner or device acceptance."
+    },
+    {
+      "id": "G69",
+      "name": "Lobar bronchi source, side basis and tissue interpretation",
+      "owner_role": "Anatomist, histologist and medical illustrator",
+      "reviewer": null,
+      "state": "open",
+      "evidence_needed": "Independently review five named bronchi vs two cartilage objects, branch-based laterality, source containers/topology limits and tissue contexts. No per-lobe cartilage map, plate counts, complete tree/wall or function claim."
+    },
+    {
+      "id": "G70",
+      "name": "Lobar bronchi local study and target devices",
+      "owner_role": "Learning/accessibility and target-device reviewer",
+      "reviewer": null,
+      "state": "open",
+      "evidence_needed": "Actual Mac/iPad/browser/GPU/keyboard selection and framing, local progress, copy/download and matching-edition backup/update rehearsal. CPU/state/static/loopback checks do not establish acceptance."
     }
   ],
   "asset_gaps": [
@@ -1938,6 +1954,26 @@
       "release": "0.55.0",
       "phase": 8,
       "module": "main-bronchi-tissue-guided-study",
+      "status": "partial_draft_prototype",
+      "record": "data/learning-review-check.json",
+      "browser_tested": false,
+      "medical_approval": false,
+      "full_system_requirement_complete": false
+    },
+    {
+      "release": "0.56.0",
+      "phase": 5,
+      "module": "lobar-bronchi-source-audit",
+      "status": "partial_draft_prototype",
+      "record": "data/lobar-bronchi-evidence.json",
+      "browser_tested": false,
+      "medical_approval": false,
+      "full_system_requirement_complete": false
+    },
+    {
+      "release": "0.56.0",
+      "phase": 8,
+      "module": "lobar-bronchi-visual-tissue-study",
       "status": "partial_draft_prototype",
       "record": "data/learning-review-check.json",
       "browser_tested": false,

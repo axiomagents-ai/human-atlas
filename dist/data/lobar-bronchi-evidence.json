@@ -1,0 +1,34 @@
+{
+  "release": "0.56.0",
+  "scope": "Seven exact lobar-bronchial surfaces and separate visual/tissue study.",
+  "sourceAssembly": "HRA united-female v1.10",
+  "sourceDOI": "https://doi.org/10.48539/HBM637.DWBM.744",
+  "sourceObjects": 7,
+  "positions": 102390,
+  "triangles": 52697,
+  "sourceArrays": 23,
+  "selectedSourceGLB": {
+    "file": "selected-source.glb",
+    "bytes": 4401084,
+    "sha256": "bd9f63b56fabda5b601f921a19c27a0d11e8b52acad31a0ac30b00e7a8af8b7c",
+    "allSourceAttributesAndOrderedIndicesByteIdentical": true,
+    "sourceMaterialsPreserved": true,
+    "sourceTexturesPresent": false,
+    "selectedHierarchyPreservedWithExcludedSiblingBranches": true
+  },
+  "physicalSourceManifestSHA256": "e42147fad57134e53eb81af5df83d8006da54d0816143f2a6aacb60d7a7a4a2d",
+  "referenceManifestSHA256": "261e91d0510ce7cac9e508d1e853cf9afa922c6572d6b4c7745efa8edfda2376",
+  "qualifications": [
+    "Side context from exact names and948/966branch ancestry; generic labels unchanged.",
+    "Five bronchus surfaces plus two side cartilage objects; no per-lobe cartilage assignment.",
+    "All seven meshes are leaves; cartilage/lobar containers remain separate.",
+    "Components are not ring/plate counts; no complete wall/tree, registered histology or function inferred."
+  ],
+  "learningContentVersion": "0.56.0",
+  "newTours": 1,
+  "newQuestions": 4,
+  "newCorrectionContexts": 6,
+  "browserTested": false,
+  "deviceTested": false,
+  "medicalApproval": false
+}

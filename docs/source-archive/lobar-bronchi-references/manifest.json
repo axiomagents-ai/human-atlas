@@ -1,0 +1,70 @@
+{
+  "release": "0.56.0",
+  "createdOn": "2026-10-29",
+  "status": "draft",
+  "files": [
+    {
+      "file": "REPORT.md",
+      "bytes": 2415,
+      "sha256": "dd709c580e8daeb226aa493a52847f4aa549f91331ce74903317596d14c6446a"
+    },
+    {
+      "file": "acquire.py",
+      "bytes": 2330,
+      "sha256": "84bdd8ca9df98d1f51d49d44c9980782a3d65343af95b3f59cec8730dc7f42e8"
+    },
+    {
+      "file": "claims.json",
+      "bytes": 2194,
+      "sha256": "f618136d424c3492009627c31fe3e73d88f350e71bc84f157ba5acf21db4ae06"
+    },
+    {
+      "file": "lobar-bronchi-sources.json",
+      "bytes": 5339,
+      "sha256": "9418c08b4d17c0cb6cee82a63feea458ed812a279354cb426e3edf55ecf8f5fb"
+    },
+    {
+      "file": "prepare_packet.py",
+      "bytes": 12163,
+      "sha256": "a9b7a80bbae6aa81a688cf0b0e97e54b29eb2df600c4a7d99e8d3d78080e7ee8"
+    },
+    {
+      "file": "raw/lb-columbia-retained-response.html",
+      "bytes": 9334,
+      "sha256": "eb6a8b9f2da30b1f4e910995eb30422ae1cdf3495ee0ebaa9fa5fedc4c718588"
+    },
+    {
+      "file": "raw/lb-columbia-slides-retained-response.html",
+      "bytes": 11065,
+      "sha256": "0c3d11c142c4bc861b818fe3168d8fbb219c68fa9b0b23a8a5e2e25b50196043"
+    },
+    {
+      "file": "raw/lb-hg-lung-retained-response.html",
+      "bytes": 23413,
+      "sha256": "8b13f2e7b7800357b61963ff9a6f66384b7be80b8a0023dd4055d8820f40cbb6"
+    },
+    {
+      "file": "raw/lb-leeds-retained-response.html",
+      "bytes": 17,
+      "sha256": "2938e9f1284180959e33ab1718d0793a72ff6e4cdb8108c34dcd14e69446de5c"
+    },
+    {
+      "file": "raw/lb-uams-thorax-response.html",
+      "bytes": 64072,
+      "sha256": "0aa6529112d979730790ffce3c7971ba1ec3dd0de607e4773f3f61216867b082"
+    },
+    {
+      "file": "retrieval-receipts.json",
+      "bytes": 3571,
+      "sha256": "4c88c3133dac6913582802d730f1181a279e8416afa4a9a5578f9d52c7ebc107"
+    },
+    {
+      "file": "web-method-retrieval.json",
+      "bytes": 2514,
+      "sha256": "8eb373bfa41cae8c503e3cd4641f9485250665cebf4ee0304107055cb7806012"
+    }
+  ],
+  "manifestSelfHashExcluded": true,
+  "copiedArtworkDeployed": false,
+  "expertApproval": false
+}

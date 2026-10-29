@@ -1,0 +1,44 @@
+{
+  "accessed": "2026-10-29",
+  "method": "Current public primary-page web-open, plus one new ordinary UAMS exact-URL request. Earlier exact primary responses and the prior Leeds403 retained with original timestamps/hashes. No challenge bypass, repeated denied request or artwork acquisition.",
+  "observations": [
+    {
+      "id": "lb-uams-thorax",
+      "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/viscera-tables/visceral-structures-of-the-thorax/",
+      "sourceRef": "turn357view0",
+      "webOpen": "Successful primary table; lines19–23 distinguish branch levels and secondary names; line41 states right three/left two lobe names. Only bounded identity rows adopted. Incorrect lingula wording and fixed segment counts excluded."
+    },
+    {
+      "id": "lb-hg-lung",
+      "url": "https://histologyguide.org/slideview/MH-139-lung/17-slide-1.html",
+      "sourceRef": "turn354view0",
+      "webOpen": "Successful human MH139 H&E metadata and UMN source; selected bronchial tissues lines151–157. Navigation hierarchy not interpreted as complete wall map, and branch terminology not propagated."
+    },
+    {
+      "id": "lb-columbia",
+      "url": "https://histologylab.ctl.columbia.edu/lab11/",
+      "sourceRef": "turn359view1",
+      "webOpen": "Successful overview table, lines10–17: bronchial lining, plates, smooth muscle and gland contexts; regional epithelial changes remain qualified."
+    },
+    {
+      "id": "lb-columbia-slides",
+      "url": "https://histologylab.ctl.columbia.edu/lab11/respiratory-system-slides/",
+      "sourceRef": "turn355view2",
+      "webOpen": "Successful slide89 description lines12–14 explicitly labels the irregular-plate example intrapulmonary; donor/species not asserted."
+    },
+    {
+      "id": "lb-leeds",
+      "url": "https://histology.leeds.ac.uk/home/respiratory/conducting/",
+      "sourceRef": "turn359view0",
+      "webOpen": "Successful primary body: lines318–319 branch sequence,349–354 selected tertiary tissue contexts. Conflicting blanket epithelial/goblet statements are not generalized to lobar HRA."
+    }
+  ],
+  "excludedCandidates": [
+    {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs",
+      "reason": "Not used or acquired into this packet. UAMS provides direct bounded lobar identity rows; no OpenStax artwork/text redistribution is needed."
+    }
+  ],
+  "artworkDeployed": false,
+  "scientificApproval": false
+}

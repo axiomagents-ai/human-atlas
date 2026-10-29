@@ -1,0 +1,284 @@
+[
+  {
+    "id": "lb-female-950",
+    "name": "Cartilage of lobar bronchus",
+    "sourceName": "VH_F_cartilage_of_lobar_bronchus_L",
+    "sourceConcept": "FMA:62659",
+    "reference": "female",
+    "side": "left",
+    "region": "lobar-bronchi",
+    "sideBasis": {
+      "branchNode": 948,
+      "branchName": "VH_F_bronchi_L",
+      "sourceNodeName": "VH_F_cartilage_of_lobar_bronchus_L",
+      "labelContainsSide": false
+    },
+    "sourceNode": 950,
+    "sourceMesh": 780,
+    "vertices": 42713,
+    "triangles": 21358,
+    "sourceIndexComponentType": 5123,
+    "sourceMaterialIndex": 90,
+    "bounds": [
+      [
+        0.03172704949975014,
+        0.4601379930973053,
+        -0.1225099191069603
+      ],
+      [
+        0.062428463250398636,
+        0.5249245166778564,
+        -0.07802749425172806
+      ]
+    ],
+    "ancestorTransformsAbsent": true,
+    "sourceAttributeHashes": {
+      "POSITION": "dc223758c8daee73abcae2adf15c8089075e0deb8c56b1ee98047202e87a3200",
+      "NORMAL": "b8690827d497a043abc30ad5c5d4d0754cae727e1997a573dabd452aeb7d2749",
+      "COLOR_0": "113b8ed9e616b6ca5ebd8b98830a6148f59d2619d6b454f7d03e789183de37ff",
+      "indices": "b23040d36e49e023cd74bac0343a2b37daa19ffdaa6f40e3e438611e35570e0b"
+    },
+    "labelNote": "Separate cartilage object in the left source branch; its original label omits side. No per-lobe cartilage assignment or plate count. Side context is retained from VH_F_bronchi_L and the original source name; the original label is unchanged."
+  },
+  {
+    "id": "lb-female-953",
+    "name": "lobar bronchus of left lung upper lobe",
+    "sourceName": "VH_F_left_superior_lobar_bronchus",
+    "sourceConcept": "UBERON:0012065",
+    "reference": "female",
+    "side": "left",
+    "region": "lobar-bronchi",
+    "sideBasis": {
+      "branchNode": 948,
+      "branchName": "VH_F_bronchi_L",
+      "sourceNodeName": "VH_F_left_superior_lobar_bronchus",
+      "labelContainsSide": true
+    },
+    "sourceNode": 953,
+    "sourceMesh": 782,
+    "vertices": 230,
+    "triangles": 385,
+    "sourceIndexComponentType": 5123,
+    "sourceMaterialIndex": 87,
+    "bounds": [
+      [
+        0.03834778815507889,
+        0.4919605851173401,
+        -0.09665840119123459
+      ],
+      [
+        0.05924588069319725,
+        0.5266790390014648,
+        -0.07781872153282166
+      ]
+    ],
+    "ancestorTransformsAbsent": true,
+    "sourceAttributeHashes": {
+      "POSITION": "f36225af9eb6749d49f4220f968fa8074dd953c4bd95c26968cafb798aa969da",
+      "NORMAL": "06421ea734311563707f6d6c6a1661a8011c6b938a8901fe26bba253964166db",
+      "indices": "467ce9053625d738dc5258051fbbdc5727c21213b4b1fecf9a852beca4b75420"
+    },
+    "labelNote": "Exact named lobar-bronchus surface, not a complete wall, tissue layer or lung-lobe geometry. Side context is retained from VH_F_bronchi_L and the original source name; the original label is unchanged."
+  },
+  {
+    "id": "lb-female-954",
+    "name": "lobar bronchus of left lung lower lobe",
+    "sourceName": "VH_F_left_inferior_lobar_bronchus",
+    "sourceConcept": "UBERON:0012066",
+    "reference": "female",
+    "side": "left",
+    "region": "lobar-bronchi",
+    "sideBasis": {
+      "branchNode": 948,
+      "branchName": "VH_F_bronchi_L",
+      "sourceNodeName": "VH_F_left_inferior_lobar_bronchus",
+      "labelContainsSide": true
+    },
+    "sourceNode": 954,
+    "sourceMesh": 783,
+    "vertices": 323,
+    "triangles": 558,
+    "sourceIndexComponentType": 5123,
+    "sourceMaterialIndex": 87,
+    "bounds": [
+      [
+        0.03168327361345291,
+        0.45719486474990845,
+        -0.12200874090194702
+      ],
+      [
+        0.06415212154388428,
+        0.5029432773590088,
+        -0.09591689705848694
+      ]
+    ],
+    "ancestorTransformsAbsent": true,
+    "sourceAttributeHashes": {
+      "POSITION": "b4744b8c133340ad4a0b97848ed29aa8376ccd89700757802f8e0dcf52330ed2",
+      "NORMAL": "cc06d16bd718a9e0b817da1376da3e0d756bcce2371078acf706034a6cb47be6",
+      "indices": "05907797fe6e73cfb8c8538d84b14ad20b234410211877c0b7bffc0406115db3"
+    },
+    "labelNote": "Exact named lobar-bronchus surface, not a complete wall, tissue layer or lung-lobe geometry. Side context is retained from VH_F_bronchi_L and the original source name; the original label is unchanged."
+  },
+  {
+    "id": "lb-female-968",
+    "name": "Cartilage of lobar bronchus",
+    "sourceName": "VH_F_cartilage_of_lobar_bronchus_R",
+    "sourceConcept": "FMA:62659",
+    "reference": "female",
+    "side": "right",
+    "region": "lobar-bronchi",
+    "sideBasis": {
+      "branchNode": 966,
+      "branchName": "VH_F_bronchi_R",
+      "sourceNodeName": "VH_F_cartilage_of_lobar_bronchus_R",
+      "labelContainsSide": false
+    },
+    "sourceNode": 968,
+    "sourceMesh": 794,
+    "vertices": 58431,
+    "triangles": 29218,
+    "sourceIndexComponentType": 5123,
+    "sourceMaterialIndex": 92,
+    "bounds": [
+      [
+        -0.06564361602067947,
+        0.44701772928237915,
+        -0.11748271435499191
+      ],
+      [
+        -0.03522476553916931,
+        0.5209589004516602,
+        -0.06943366676568985
+      ]
+    ],
+    "ancestorTransformsAbsent": true,
+    "sourceAttributeHashes": {
+      "POSITION": "f7fc60e45b7fc13f29fc5039b1cff4cefcd6e478cdd68b04d0c519b5ab1d50b0",
+      "NORMAL": "53096a5957f8e91c00f75d41c2df5c91591495ede29c5e0c23f73b39248ccda4",
+      "COLOR_0": "fe65dccfb77e2ddc8078333f6657012adf5f8f27c7d8204a057e525622c4bcf9",
+      "indices": "1726be4154fcaabadf432fa60c5b30ef11a29ff25bf818482baca86d1e03c303"
+    },
+    "labelNote": "Separate cartilage object in the right source branch; its original label omits side. No per-lobe cartilage assignment or plate count. Side context is retained from VH_F_bronchi_R and the original source name; the original label is unchanged."
+  },
+  {
+    "id": "lb-female-971",
+    "name": "Middle lobar bronchus",
+    "sourceName": "VH_F_right_middle_lobar_bronchus",
+    "sourceConcept": "FMA:7401",
+    "reference": "female",
+    "side": "right",
+    "region": "lobar-bronchi",
+    "sideBasis": {
+      "branchNode": 966,
+      "branchName": "VH_F_bronchi_R",
+      "sourceNodeName": "VH_F_right_middle_lobar_bronchus",
+      "labelContainsSide": false
+    },
+    "sourceNode": 971,
+    "sourceMesh": 796,
+    "vertices": 153,
+    "triangles": 262,
+    "sourceIndexComponentType": 5123,
+    "sourceMaterialIndex": 87,
+    "bounds": [
+      [
+        -0.05746886134147644,
+        0.4681503176689148,
+        -0.09044376760721207
+      ],
+      [
+        -0.040106114000082016,
+        0.48362740874290466,
+        -0.06968959420919418
+      ]
+    ],
+    "ancestorTransformsAbsent": true,
+    "sourceAttributeHashes": {
+      "POSITION": "05618b3f9ab093b93b7f8cb631c40e78692cff03d5c8bf0ceb0f087590bd07d4",
+      "NORMAL": "b0e9957abf79049b78aca4b5a69aaa0381f1df85dd1bfd25ab2f7b4fa577c387",
+      "indices": "a4f41fa5ee47fc0e6853f584baacfb3e2d59487530c142af3f4efed5754ad5e7"
+    },
+    "labelNote": "Exact named lobar-bronchus surface, not a complete wall, tissue layer or lung-lobe geometry. Side context is retained from VH_F_bronchi_R and the original source name; the original label is unchanged."
+  },
+  {
+    "id": "lb-female-972",
+    "name": "Right superior lobar bronchus",
+    "sourceName": "VH_F_right_superior_lobar_bronchus",
+    "sourceConcept": "FMA:7397",
+    "reference": "female",
+    "side": "right",
+    "region": "lobar-bronchi",
+    "sideBasis": {
+      "branchNode": 966,
+      "branchName": "VH_F_bronchi_R",
+      "sourceNodeName": "VH_F_right_superior_lobar_bronchus",
+      "labelContainsSide": true
+    },
+    "sourceNode": 972,
+    "sourceMesh": 797,
+    "vertices": 141,
+    "triangles": 224,
+    "sourceIndexComponentType": 5123,
+    "sourceMaterialIndex": 87,
+    "bounds": [
+      [
+        -0.05991298705339432,
+        0.5005722045898438,
+        -0.09461556375026703
+      ],
+      [
+        -0.038516730070114136,
+        0.5192949771881104,
+        -0.07403586059808731
+      ]
+    ],
+    "ancestorTransformsAbsent": true,
+    "sourceAttributeHashes": {
+      "POSITION": "e010f9e831ddba749e348f01c295e01609adc7a26dc9edaaf6e9cac4632c6447",
+      "NORMAL": "d9822dbba57bce20600fb09d98aeb330011ca3c9199768d993039f0c93f70ce1",
+      "indices": "3ff9836324590a09351a37bc7ee941bc7cc8a4c6215a18127a210d9092089060"
+    },
+    "labelNote": "Exact named lobar-bronchus surface, not a complete wall, tissue layer or lung-lobe geometry. Side context is retained from VH_F_bronchi_R and the original source name; the original label is unchanged."
+  },
+  {
+    "id": "lb-female-973",
+    "name": "Right inferior lobar bronchus",
+    "sourceName": "VH_F_right_inferior_lobar_bronchus",
+    "sourceConcept": "FMA:7404",
+    "reference": "female",
+    "side": "right",
+    "region": "lobar-bronchi",
+    "sideBasis": {
+      "branchNode": 966,
+      "branchName": "VH_F_bronchi_R",
+      "sourceNodeName": "VH_F_right_inferior_lobar_bronchus",
+      "labelContainsSide": true
+    },
+    "sourceNode": 973,
+    "sourceMesh": 798,
+    "vertices": 399,
+    "triangles": 692,
+    "sourceIndexComponentType": 5123,
+    "sourceMaterialIndex": 87,
+    "bounds": [
+      [
+        -0.06765121966600418,
+        0.44607287645339966,
+        -0.11964567005634308
+      ],
+      [
+        -0.03537920489907265,
+        0.49078673124313354,
+        -0.0848945826292038
+      ]
+    ],
+    "ancestorTransformsAbsent": true,
+    "sourceAttributeHashes": {
+      "POSITION": "1ee01a51e3fca087debcb2a2e058ede80f4d107cb954a8f2e91d4893471e8e35",
+      "NORMAL": "970dfb6b91ca1dae3279b7fafa873d0e4eef703c56176b6b56c3639f833934b2",
+      "indices": "bd88e86e7aab8f50c4f6ba782acd1f03d4c72ace5dbedc5c2b32cfc4218ae917"
+    },
+    "labelNote": "Exact named lobar-bronchus surface, not a complete wall, tissue layer or lung-lobe geometry. Side context is retained from VH_F_bronchi_R and the original source name; the original label is unchanged."
+  }
+]

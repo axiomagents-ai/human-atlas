@@ -1,0 +1,162 @@
+{
+  "source": "Exact retained HRA lobar-bronchi source packet",
+  "files": [
+    {
+      "file": "950-COLOR_0.bin",
+      "bytes": 683408,
+      "sha256": "113b8ed9e616b6ca5ebd8b98830a6148f59d2619d6b454f7d03e789183de37ff"
+    },
+    {
+      "file": "950-NORMAL.bin",
+      "bytes": 512556,
+      "sha256": "b8690827d497a043abc30ad5c5d4d0754cae727e1997a573dabd452aeb7d2749"
+    },
+    {
+      "file": "950-POSITION.bin",
+      "bytes": 512556,
+      "sha256": "dc223758c8daee73abcae2adf15c8089075e0deb8c56b1ee98047202e87a3200"
+    },
+    {
+      "file": "950-indices.bin",
+      "bytes": 128148,
+      "sha256": "b23040d36e49e023cd74bac0343a2b37daa19ffdaa6f40e3e438611e35570e0b"
+    },
+    {
+      "file": "953-NORMAL.bin",
+      "bytes": 2760,
+      "sha256": "06421ea734311563707f6d6c6a1661a8011c6b938a8901fe26bba253964166db"
+    },
+    {
+      "file": "953-POSITION.bin",
+      "bytes": 2760,
+      "sha256": "f36225af9eb6749d49f4220f968fa8074dd953c4bd95c26968cafb798aa969da"
+    },
+    {
+      "file": "953-indices.bin",
+      "bytes": 2310,
+      "sha256": "467ce9053625d738dc5258051fbbdc5727c21213b4b1fecf9a852beca4b75420"
+    },
+    {
+      "file": "954-NORMAL.bin",
+      "bytes": 3876,
+      "sha256": "cc06d16bd718a9e0b817da1376da3e0d756bcce2371078acf706034a6cb47be6"
+    },
+    {
+      "file": "954-POSITION.bin",
+      "bytes": 3876,
+      "sha256": "b4744b8c133340ad4a0b97848ed29aa8376ccd89700757802f8e0dcf52330ed2"
+    },
+    {
+      "file": "954-indices.bin",
+      "bytes": 3348,
+      "sha256": "05907797fe6e73cfb8c8538d84b14ad20b234410211877c0b7bffc0406115db3"
+    },
+    {
+      "file": "968-COLOR_0.bin",
+      "bytes": 934896,
+      "sha256": "fe65dccfb77e2ddc8078333f6657012adf5f8f27c7d8204a057e525622c4bcf9"
+    },
+    {
+      "file": "968-NORMAL.bin",
+      "bytes": 701172,
+      "sha256": "53096a5957f8e91c00f75d41c2df5c91591495ede29c5e0c23f73b39248ccda4"
+    },
+    {
+      "file": "968-POSITION.bin",
+      "bytes": 701172,
+      "sha256": "f7fc60e45b7fc13f29fc5039b1cff4cefcd6e478cdd68b04d0c519b5ab1d50b0"
+    },
+    {
+      "file": "968-indices.bin",
+      "bytes": 175308,
+      "sha256": "1726be4154fcaabadf432fa60c5b30ef11a29ff25bf818482baca86d1e03c303"
+    },
+    {
+      "file": "971-NORMAL.bin",
+      "bytes": 1836,
+      "sha256": "b0e9957abf79049b78aca4b5a69aaa0381f1df85dd1bfd25ab2f7b4fa577c387"
+    },
+    {
+      "file": "971-POSITION.bin",
+      "bytes": 1836,
+      "sha256": "05618b3f9ab093b93b7f8cb631c40e78692cff03d5c8bf0ceb0f087590bd07d4"
+    },
+    {
+      "file": "971-indices.bin",
+      "bytes": 1572,
+      "sha256": "a4f41fa5ee47fc0e6853f584baacfb3e2d59487530c142af3f4efed5754ad5e7"
+    },
+    {
+      "file": "972-NORMAL.bin",
+      "bytes": 1692,
+      "sha256": "d9822dbba57bce20600fb09d98aeb330011ca3c9199768d993039f0c93f70ce1"
+    },
+    {
+      "file": "972-POSITION.bin",
+      "bytes": 1692,
+      "sha256": "e010f9e831ddba749e348f01c295e01609adc7a26dc9edaaf6e9cac4632c6447"
+    },
+    {
+      "file": "972-indices.bin",
+      "bytes": 1344,
+      "sha256": "3ff9836324590a09351a37bc7ee941bc7cc8a4c6215a18127a210d9092089060"
+    },
+    {
+      "file": "973-NORMAL.bin",
+      "bytes": 4788,
+      "sha256": "970dfb6b91ca1dae3279b7fafa873d0e4eef703c56176b6b56c3639f833934b2"
+    },
+    {
+      "file": "973-POSITION.bin",
+      "bytes": 4788,
+      "sha256": "1ee01a51e3fca087debcb2a2e058ede80f4d107cb954a8f2e91d4893471e8e35"
+    },
+    {
+      "file": "973-indices.bin",
+      "bytes": 4152,
+      "sha256": "bd88e86e7aab8f50c4f6ba782acd1f03d4c72ace5dbedc5c2b32cfc4218ae917"
+    },
+    {
+      "file": "README.md",
+      "bytes": 6406,
+      "sha256": "6a124357e39d38bea081ed55fac3f69522d43e2ccf8f1794d5159c6177b465b7"
+    },
+    {
+      "file": "audit.json",
+      "bytes": 375587,
+      "sha256": "103603d91013a74f05149bafdd4aca3804b2422ef13ebf53ec6c1455a8788a8f"
+    },
+    {
+      "file": "audit_lobar_bronchi.py",
+      "bytes": 11600,
+      "sha256": "e7839c9bcdddd745a147b3627a793a163f4e4d99a4c59a8291b650e58a86b555"
+    },
+    {
+      "file": "check_lobar_bronchi.py",
+      "bytes": 8772,
+      "sha256": "84b6372dc4436a9eb037f5011d96e35c4a6ac8a677696339cfce9b6b41a49cac"
+    },
+    {
+      "file": "independent-check.json",
+      "bytes": 878,
+      "sha256": "2ff1e2301bc5c8ddcb6a5a0b13ef309b6a24dc7e4e32b858c86ee51f580df7ad"
+    },
+    {
+      "file": "inventory.json",
+      "bytes": 8236,
+      "sha256": "38d5696da593ca03a0b41dbb8ed75fadfd0bbf4dea53c49f244da44c356ba257"
+    },
+    {
+      "file": "read_payload.py",
+      "bytes": 2016,
+      "sha256": "56db425844de36fd3423bbbf0ce934382c6793bebdc11432670882bd8f8f5d19"
+    },
+    {
+      "file": "selected-source.glb",
+      "bytes": 4401084,
+      "sha256": "bd9f63b56fabda5b601f921a19c27a0d11e8b52acad31a0ac30b00e7a8af8b7c"
+    }
+  ],
+  "manifestSelfHashExcluded": true,
+  "policy": "Every member pinned; original selected arrays and hierarchy retained. No scientific or browser approval."
+}
