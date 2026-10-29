@@ -1,0 +1,768 @@
+{
+  "source": "HRA united-female v1.10 retained assembly",
+  "sourceGLBSHA256": "95f0c3d2f918582608692ca1139e8bdb18c147a16470e9ee9af8b276bd77c422",
+  "sourceGLBBytes": 374505632,
+  "sourceJSONSHA256": "452bfabd8a5b3481b792fc3d3e07f4ab6ab1fd315f5cbb9d2368e8b5c46c3d08",
+  "sourceAssemblyDOI": "https://doi.org/10.48539/HBM637.DWBM.744",
+  "sourceAssemblyCreationDate": "2026-06-15",
+  "graphCreationDate": "2026-06-09",
+  "sourceCreators": [
+    "Kristen Browne",
+    "Heidi Schlehlein"
+  ],
+  "licence": "CC BY 4.0",
+  "dedicatedTracheaModelMetadataAcquired": false,
+  "sourceRootNode": 937,
+  "sourceTracheaNode": 939,
+  "objects": 3,
+  "positions": 13988,
+  "triangles": 27720,
+  "records": [
+    {
+      "sourceNode": 939,
+      "sourceMesh": 773,
+      "sourceName": "VH_F_trachea",
+      "sourceNodeRecord": {
+        "children": [
+          940,
+          941
+        ],
+        "mesh": 773,
+        "name": "VH_F_trachea",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHFTrachea",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "trachea",
+          "ontologyid": "UBERON:0003126",
+          "representation_of": "http://purl.obolibrary.org/obo/UBERON_0003126",
+          "glb_file_of_single_organs": "3d-vh-f-trachea&lf;",
+          "node_type": "mesh"
+        }
+      },
+      "sourceMeshRecord": {
+        "primitives": [
+          {
+            "attributes": {
+              "POSITION": 2433,
+              "NORMAL": 2434,
+              "COLOR_0": 2435
+            },
+            "indices": 2432,
+            "material": 87
+          }
+        ],
+        "name": "VH_F_trachea"
+      },
+      "sourceAncestors": [
+        938,
+        937,
+        890,
+        0
+      ],
+      "ancestorTransformsAbsent": true,
+      "sourceExtras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFTrachea",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "trachea",
+        "ontologyid": "UBERON:0003126",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0003126",
+        "glb_file_of_single_organs": "3d-vh-f-trachea&lf;",
+        "node_type": "mesh"
+      },
+      "sideFromExactSourceLabel": null,
+      "sourceMaterialIndex": 87,
+      "sourceMaterial": {
+        "pbrMetallicRoughness": {
+          "baseColorFactor": [
+            0.8823,
+            0.8078,
+            0.7607,
+            1.0
+          ],
+          "metallicFactor": 0.0,
+          "roughnessFactor": 0.249303535
+        },
+        "name": "mucosa_mat"
+      },
+      "positions": 1174,
+      "triangles": 2268,
+      "indexComponentType": 5123,
+      "attributes": {
+        "POSITION": {
+          "file": "939-POSITION.bin",
+          "bytes": 14088,
+          "sha256": "664bae126f2e9f927d9598b4df73d12b44159b3724e3565b61925c94dd85d7a0",
+          "sourceAccessorIndex": 2433,
+          "sourceAccessor": {
+            "bufferView": 1,
+            "byteOffset": 204456720,
+            "componentType": 5126,
+            "count": 1174,
+            "max": [
+              0.00327204634,
+              0.6237493,
+              -0.0145144863
+            ],
+            "min": [
+              -0.0210295226,
+              0.5158417,
+              -0.0911187753
+            ],
+            "type": "VEC3",
+            "name": "accessorPositions"
+          },
+          "sourceBufferView": {
+            "buffer": 0,
+            "byteOffset": 65099216,
+            "byteLength": 257305776,
+            "byteStride": 12,
+            "name": "bufferViewFloatVec3"
+          }
+        },
+        "NORMAL": {
+          "file": "939-NORMAL.bin",
+          "bytes": 14088,
+          "sha256": "bb296fbfbe8c3761deeb34235767c10ccb7970e5a66ef9ab46e31debb2d59236",
+          "sourceAccessorIndex": 2434,
+          "sourceAccessor": {
+            "bufferView": 1,
+            "byteOffset": 204470808,
+            "componentType": 5126,
+            "count": 1174,
+            "type": "VEC3",
+            "name": "accessorNormals"
+          },
+          "sourceBufferView": {
+            "buffer": 0,
+            "byteOffset": 65099216,
+            "byteLength": 257305776,
+            "byteStride": 12,
+            "name": "bufferViewFloatVec3"
+          }
+        },
+        "COLOR_0": {
+          "file": "939-COLOR_0.bin",
+          "bytes": 18784,
+          "sha256": "7d53ebfd60164fc1d51fcb328271c6dc0e9311c9a4fba9f6d0595587573af8de",
+          "sourceAccessorIndex": 2435,
+          "sourceAccessor": {
+            "bufferView": 2,
+            "byteOffset": 25622720,
+            "componentType": 5126,
+            "count": 1174,
+            "type": "VEC4",
+            "name": "accessorColors"
+          },
+          "sourceBufferView": {
+            "buffer": 0,
+            "byteOffset": 322404992,
+            "byteLength": 45775264,
+            "byteStride": 16,
+            "name": "bufferViewFloatVec4"
+          }
+        },
+        "indices": {
+          "file": "939-indices.bin",
+          "bytes": 13608,
+          "sha256": "9136dde1c329935eb1ae0efa6b7df8366df70921068c92e8c380f19aa527ca5f",
+          "sourceAccessorIndex": 2432,
+          "sourceAccessor": {
+            "bufferView": 0,
+            "byteOffset": 53474792,
+            "componentType": 5123,
+            "count": 6804,
+            "type": "SCALAR",
+            "name": "accessorIndices"
+          },
+          "sourceBufferView": {
+            "buffer": 0,
+            "byteLength": 65099216,
+            "name": "bufferViewScalar"
+          }
+        }
+      },
+      "bounds": [
+        [
+          -0.021029522642493248,
+          0.5158417224884033,
+          -0.09111877530813217
+        ],
+        [
+          0.003272046335041523,
+          0.623749315738678,
+          -0.01451448630541563
+        ]
+      ],
+      "degenerateTrianglesFloat32": 0,
+      "indexedTopology": {
+        "usedVertices": 1174,
+        "unreferencedVertices": 0,
+        "edges": 3446,
+        "boundaryEdges": 88,
+        "nonManifoldEdges": 0,
+        "components": 1,
+        "componentSizes": [
+          1174
+        ],
+        "euler": -4
+      },
+      "exactCoordinateTopology": {
+        "uniquePositions": 1174,
+        "usedVertices": 1174,
+        "unreferencedVertices": 0,
+        "edges": 3446,
+        "boundaryEdges": 88,
+        "nonManifoldEdges": 0,
+        "components": 1,
+        "componentSizes": [
+          1174
+        ],
+        "euler": -4,
+        "runtimeWelded": false
+      }
+    },
+    {
+      "sourceNode": 940,
+      "sourceMesh": 774,
+      "sourceName": "VH_F_tracheal_cartilage",
+      "sourceNodeRecord": {
+        "mesh": 774,
+        "name": "VH_F_tracheal_cartilage",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHFTrachea",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "trachea cartilage",
+          "ontologyid": "UBERON:0003604",
+          "representation_of": "http://purl.obolibrary.org/obo/UBERON_0003604",
+          "glb_file_of_single_organs": "3d-vh-f-trachea&lf;",
+          "node_type": "mesh"
+        }
+      },
+      "sourceMeshRecord": {
+        "primitives": [
+          {
+            "attributes": {
+              "POSITION": 2437,
+              "NORMAL": 2438,
+              "COLOR_0": 2439
+            },
+            "indices": 2436,
+            "material": 86
+          }
+        ],
+        "name": "VH_F_tracheal_cartilage"
+      },
+      "sourceAncestors": [
+        939,
+        938,
+        937,
+        890,
+        0
+      ],
+      "ancestorTransformsAbsent": true,
+      "sourceExtras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFTrachea",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "trachea cartilage",
+        "ontologyid": "UBERON:0003604",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0003604",
+        "glb_file_of_single_organs": "3d-vh-f-trachea&lf;",
+        "node_type": "mesh"
+      },
+      "sideFromExactSourceLabel": null,
+      "sourceMaterialIndex": 86,
+      "sourceMaterial": {
+        "pbrMetallicRoughness": {
+          "baseColorFactor": [
+            0.9333,
+            0.9215,
+            0.9137,
+            1.0
+          ],
+          "metallicFactor": 0.0,
+          "roughnessFactor": 0.249303535
+        },
+        "name": "cartilage_mat"
+      },
+      "positions": 10676,
+      "triangles": 21180,
+      "indexComponentType": 5123,
+      "attributes": {
+        "POSITION": {
+          "file": "940-POSITION.bin",
+          "bytes": 128112,
+          "sha256": "628660c97e172c80d011b03e0660a1a704e984c3d3e42adae4ce52f20d2a46de",
+          "sourceAccessorIndex": 2437,
+          "sourceAccessor": {
+            "bufferView": 1,
+            "byteOffset": 204484896,
+            "componentType": 5126,
+            "count": 10676,
+            "max": [
+              0.00290766661,
+              0.604478836,
+              -0.026637001
+            ],
+            "min": [
+              -0.0217157733,
+              0.5360574,
+              -0.0791938454
+            ],
+            "type": "VEC3",
+            "name": "accessorPositions"
+          },
+          "sourceBufferView": {
+            "buffer": 0,
+            "byteOffset": 65099216,
+            "byteLength": 257305776,
+            "byteStride": 12,
+            "name": "bufferViewFloatVec3"
+          }
+        },
+        "NORMAL": {
+          "file": "940-NORMAL.bin",
+          "bytes": 128112,
+          "sha256": "d5d1273d90aea7497e7a7dc3a652d599ba7360625faa60f44e09c5e8adf9036e",
+          "sourceAccessorIndex": 2438,
+          "sourceAccessor": {
+            "bufferView": 1,
+            "byteOffset": 204613008,
+            "componentType": 5126,
+            "count": 10676,
+            "type": "VEC3",
+            "name": "accessorNormals"
+          },
+          "sourceBufferView": {
+            "buffer": 0,
+            "byteOffset": 65099216,
+            "byteLength": 257305776,
+            "byteStride": 12,
+            "name": "bufferViewFloatVec3"
+          }
+        },
+        "COLOR_0": {
+          "file": "940-COLOR_0.bin",
+          "bytes": 170816,
+          "sha256": "7ddb7561183f52a907db241bd5f9c9ed5efee8ea617ec773cee568bb253e3436",
+          "sourceAccessorIndex": 2439,
+          "sourceAccessor": {
+            "bufferView": 2,
+            "byteOffset": 25641504,
+            "componentType": 5126,
+            "count": 10676,
+            "type": "VEC4",
+            "name": "accessorColors"
+          },
+          "sourceBufferView": {
+            "buffer": 0,
+            "byteOffset": 322404992,
+            "byteLength": 45775264,
+            "byteStride": 16,
+            "name": "bufferViewFloatVec4"
+          }
+        },
+        "indices": {
+          "file": "940-indices.bin",
+          "bytes": 127080,
+          "sha256": "49b534333e8c4a22c7a382b0c83f75441e3425a9e82afe937a8142b984133ac5",
+          "sourceAccessorIndex": 2436,
+          "sourceAccessor": {
+            "bufferView": 0,
+            "byteOffset": 53488400,
+            "componentType": 5123,
+            "count": 63540,
+            "type": "SCALAR",
+            "name": "accessorIndices"
+          },
+          "sourceBufferView": {
+            "buffer": 0,
+            "byteLength": 65099216,
+            "name": "bufferViewScalar"
+          }
+        }
+      },
+      "bounds": [
+        [
+          -0.02171577326953411,
+          0.5360574126243591,
+          -0.0791938453912735
+        ],
+        [
+          0.0029076666105538607,
+          0.6044788360595703,
+          -0.02663700096309185
+        ]
+      ],
+      "degenerateTrianglesFloat32": 6,
+      "indexedTopology": {
+        "usedVertices": 10676,
+        "unreferencedVertices": 0,
+        "edges": 31811,
+        "boundaryEdges": 90,
+        "nonManifoldEdges": 4,
+        "components": 33,
+        "componentSizes": [
+          1932,
+          1560,
+          1028,
+          716,
+          638,
+          590,
+          578,
+          524,
+          524,
+          524,
+          524,
+          518,
+          488,
+          455,
+          8,
+          6,
+          6,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "euler": 45
+      },
+      "exactCoordinateTopology": {
+        "uniquePositions": 10608,
+        "usedVertices": 10608,
+        "unreferencedVertices": 0,
+        "edges": 31737,
+        "boundaryEdges": 5,
+        "nonManifoldEdges": 33,
+        "components": 18,
+        "componentSizes": [
+          1932,
+          1560,
+          1028,
+          716,
+          638,
+          590,
+          578,
+          524,
+          524,
+          524,
+          524,
+          518,
+          488,
+          450,
+          7,
+          4,
+          2,
+          1
+        ],
+        "euler": 51,
+        "runtimeWelded": false
+      }
+    },
+    {
+      "sourceNode": 941,
+      "sourceMesh": 775,
+      "sourceName": "VH_F_carina",
+      "sourceNodeRecord": {
+        "mesh": 775,
+        "name": "VH_F_carina",
+        "extras": {
+          "currentUVSet": "map1",
+          "anatomical_structure_of": "#VHFTrachea",
+          "source_spatial_entity": "#VHFemaleOrgans",
+          "label": "carina of trachea",
+          "ontologyid": "UBERON:0006679",
+          "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006679",
+          "glb_file_of_single_organs": "3d-vh-f-trachea&lf;",
+          "node_type": "mesh"
+        }
+      },
+      "sourceMeshRecord": {
+        "primitives": [
+          {
+            "attributes": {
+              "POSITION": 2441,
+              "NORMAL": 2442,
+              "COLOR_0": 2443
+            },
+            "indices": 2440,
+            "material": 86
+          }
+        ],
+        "name": "VH_F_carina"
+      },
+      "sourceAncestors": [
+        939,
+        938,
+        937,
+        890,
+        0
+      ],
+      "ancestorTransformsAbsent": true,
+      "sourceExtras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFTrachea",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "carina of trachea",
+        "ontologyid": "UBERON:0006679",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006679",
+        "glb_file_of_single_organs": "3d-vh-f-trachea&lf;",
+        "node_type": "mesh"
+      },
+      "sideFromExactSourceLabel": null,
+      "sourceMaterialIndex": 86,
+      "sourceMaterial": {
+        "pbrMetallicRoughness": {
+          "baseColorFactor": [
+            0.9333,
+            0.9215,
+            0.9137,
+            1.0
+          ],
+          "metallicFactor": 0.0,
+          "roughnessFactor": 0.249303535
+        },
+        "name": "cartilage_mat"
+      },
+      "positions": 2138,
+      "triangles": 4272,
+      "indexComponentType": 5123,
+      "attributes": {
+        "POSITION": {
+          "file": "941-POSITION.bin",
+          "bytes": 25656,
+          "sha256": "eba42d042142071f63cb1779cb499a7eae56d7dfb8c084572bab86fb80a89e79",
+          "sourceAccessorIndex": 2441,
+          "sourceAccessor": {
+            "bufferView": 1,
+            "byteOffset": 204741120,
+            "componentType": 5126,
+            "count": 2138,
+            "max": [
+              0.00493045244,
+              0.5375711,
+              -0.07182504
+            ],
+            "min": [
+              -0.0209109522,
+              0.5149454,
+              -0.090516746
+            ],
+            "type": "VEC3",
+            "name": "accessorPositions"
+          },
+          "sourceBufferView": {
+            "buffer": 0,
+            "byteOffset": 65099216,
+            "byteLength": 257305776,
+            "byteStride": 12,
+            "name": "bufferViewFloatVec3"
+          }
+        },
+        "NORMAL": {
+          "file": "941-NORMAL.bin",
+          "bytes": 25656,
+          "sha256": "4af0ad1c5ed0abc3793a8b257c512e2cf4df1682a5dab035832232f1addadae2",
+          "sourceAccessorIndex": 2442,
+          "sourceAccessor": {
+            "bufferView": 1,
+            "byteOffset": 204766776,
+            "componentType": 5126,
+            "count": 2138,
+            "type": "VEC3",
+            "name": "accessorNormals"
+          },
+          "sourceBufferView": {
+            "buffer": 0,
+            "byteOffset": 65099216,
+            "byteLength": 257305776,
+            "byteStride": 12,
+            "name": "bufferViewFloatVec3"
+          }
+        },
+        "COLOR_0": {
+          "file": "941-COLOR_0.bin",
+          "bytes": 34208,
+          "sha256": "86beacd27fbeed70b49c8ca79d1f6c15e87693f28dfc67c5abaa755e57330102",
+          "sourceAccessorIndex": 2443,
+          "sourceAccessor": {
+            "bufferView": 2,
+            "byteOffset": 25812320,
+            "componentType": 5126,
+            "count": 2138,
+            "type": "VEC4",
+            "name": "accessorColors"
+          },
+          "sourceBufferView": {
+            "buffer": 0,
+            "byteOffset": 322404992,
+            "byteLength": 45775264,
+            "byteStride": 16,
+            "name": "bufferViewFloatVec4"
+          }
+        },
+        "indices": {
+          "file": "941-indices.bin",
+          "bytes": 25632,
+          "sha256": "2219d356f6ae95c795adfe87863b4558b3f91200901e651e66ffd953b2b7878a",
+          "sourceAccessorIndex": 2440,
+          "sourceAccessor": {
+            "bufferView": 0,
+            "byteOffset": 53615480,
+            "componentType": 5123,
+            "count": 12816,
+            "type": "SCALAR",
+            "name": "accessorIndices"
+          },
+          "sourceBufferView": {
+            "buffer": 0,
+            "byteLength": 65099216,
+            "name": "bufferViewScalar"
+          }
+        }
+      },
+      "bounds": [
+        [
+          -0.020910952240228653,
+          0.514945387840271,
+          -0.09051674604415894
+        ],
+        [
+          0.004930452443659306,
+          0.5375710725784302,
+          -0.0718250423669815
+        ]
+      ],
+      "degenerateTrianglesFloat32": 0,
+      "indexedTopology": {
+        "usedVertices": 2138,
+        "unreferencedVertices": 0,
+        "edges": 6408,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "components": 1,
+        "componentSizes": [
+          2138
+        ],
+        "euler": 2
+      },
+      "exactCoordinateTopology": {
+        "uniquePositions": 2138,
+        "usedVertices": 2138,
+        "unreferencedVertices": 0,
+        "edges": 6408,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "components": 1,
+        "componentSizes": [
+          2138
+        ],
+        "euler": 2,
+        "runtimeWelded": false
+      }
+    }
+  ],
+  "sourceHierarchy": {
+    "937": {
+      "children": [
+        938,
+        942
+      ],
+      "name": "VH_F_tracheobronchial_tree"
+    },
+    "938": {
+      "children": [
+        939
+      ],
+      "name": "VH_F_trachea_of_respiratory_system"
+    },
+    "939": {
+      "children": [
+        940,
+        941
+      ],
+      "mesh": 773,
+      "name": "VH_F_trachea",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFTrachea",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "trachea",
+        "ontologyid": "UBERON:0003126",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0003126",
+        "glb_file_of_single_organs": "3d-vh-f-trachea&lf;",
+        "node_type": "mesh"
+      }
+    },
+    "940": {
+      "mesh": 774,
+      "name": "VH_F_tracheal_cartilage",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFTrachea",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "trachea cartilage",
+        "ontologyid": "UBERON:0003604",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0003604",
+        "glb_file_of_single_organs": "3d-vh-f-trachea&lf;",
+        "node_type": "mesh"
+      }
+    },
+    "941": {
+      "mesh": 775,
+      "name": "VH_F_carina",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHFTrachea",
+        "source_spatial_entity": "#VHFemaleOrgans",
+        "label": "carina of trachea",
+        "ontologyid": "UBERON:0006679",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0006679",
+        "glb_file_of_single_organs": "3d-vh-f-trachea&lf;",
+        "node_type": "mesh"
+      }
+    }
+  },
+  "selectedSourceGLB": {
+    "file": "selected-source.glb",
+    "bytes": 730252,
+    "sha256": "c128753be1bc038613cf22996831117ed7f090e16ecd9a0577882ebed4ab0e2a",
+    "allSourceAttributesAndOrderedIndicesByteIdentical": true,
+    "sourceMaterialsPreserved": true,
+    "sourceTexturesPresent": false,
+    "selectedHierarchyPreservedWithExcludedSiblingBranches": true
+  },
+  "checks": {
+    "sourceAndCompressedPins": true,
+    "allAttributesFinite": true,
+    "allIndicesInRange": true,
+    "sourceTransformsAbsent": true,
+    "triangleIntersectionsCalculated": false,
+    "microscopicRegistration": false,
+    "functionalMotionTested": false
+  },
+  "limitations": [
+    "Three source-named trachea, tracheal cartilage and carina surfaces do not establish a complete tracheal wall, lining cells, glands, muscles, vessels or nerves.",
+    "Source names, mucosa_mat/cartilage_mat names and vertex colours do not independently establish histological layers or cell populations.",
+    "Original shared coordinates, selected parent-child hierarchy, ordered indices and all POSITION/NORMAL/COLOR_0 bytes are retained without registration, welding, reduction or repair.",
+    "The numerical indexed/exact-coordinate component counts are not cartilage ring counts. Boundary/nonmanifold counts are not biological holes or joins, and establish neither completeness, nonintersection, open lumen, patency, airflow nor clearance.",
+    "Node939 is both a mesh and parent of940/941. The selected hierarchy937/938/939/940/941 remains; unrelated937-child942 and its bronchial descendants are excluded.",
+    "No independent laterality, female population coverage, tissue registration or clinical assessment is inferred. Source glb_file_of_single_organs strings remain metadata; a dedicated trachea model and its complete metadata are not claimed acquired.",
+    "Upstream assembly review does not approve Human Atlas. Independent scientific, target-browser/device, accessibility and learner acceptance remain open."
+  ]
+}

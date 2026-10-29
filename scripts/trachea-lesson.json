@@ -1,0 +1,204 @@
+{
+  "tour": {
+    "id": "trachea-depth",
+    "title": "Trachea → lining → gland and support contexts",
+    "intro": "Six local steps connect three exact source identities to separate original tissue concepts.",
+    "availability": "offline",
+    "steps": [
+      {
+        "id": "source",
+        "title": "Begin with three source identities.",
+        "task": "The retained trachea, tracheal cartilage and carina labels identify three source surfaces. A name or material does not establish a complete wall, microscopic layer or functioning airway.",
+        "href": "trachea-study.html#source",
+        "availability": "offline",
+        "sources": [
+          "tr-hg-human"
+        ]
+      },
+      {
+        "id": "lining",
+        "title": "Separate lining from support.",
+        "task": "The selected human teaching specimen identifies respiratory epithelium above a basement membrane and lamina propria. The drawing separates these contexts; it is not a measured section or a map registered to HRA.",
+        "href": "trachea-study.html#lining",
+        "availability": "offline",
+        "sources": [
+          "tr-hg-human"
+        ]
+      },
+      {
+        "id": "cells",
+        "title": "Compare selected epithelial cells.",
+        "task": "In Columbia’s human trachea context, ciliated and goblet cells reach the lumen while basal cells remain near the base. These illustrative symbols are not a complete cell inventory, counts or ultrastructure.",
+        "href": "trachea-study.html#cells",
+        "availability": "offline",
+        "sources": [
+          "tr-columbia"
+        ]
+      },
+      {
+        "id": "support",
+        "title": "Distinguish glands, cartilage and muscle.",
+        "task": "Leeds places mixed seromucous glands in the submucosa. Hyaline cartilage and smooth trachealis are separate support contexts. The swatches do not reconstruct a complete circumferential wall or a muscle attachment map.",
+        "href": "trachea-study.html#support",
+        "availability": "offline",
+        "sources": [
+          "tr-leeds"
+        ]
+      },
+      {
+        "id": "carina",
+        "title": "Locate the carina concept.",
+        "task": "The carina is a ridge at the division between the right and left main bronchial openings. The generic branch drawing explains the term; it does not measure the source, establish an open lumen or simulate airflow.",
+        "href": "trachea-study.html#carina",
+        "availability": "offline",
+        "sources": [
+          "tr-nci-carina"
+        ]
+      },
+      {
+        "id": "compare",
+        "title": "Return to the source surfaces.",
+        "task": "Select each local 3D surface separately. Name one lining, gland or muscle context that a source label alone cannot supply. Mesh components are not cartilage ring counts. No motion, clearance, patency or clinical assessment is inferred.",
+        "href": "trachea-study.html#compare",
+        "availability": "offline",
+        "sources": [
+          "tr-hg-human"
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "trachea-basal",
+      "prompt": "Which selected cell remains near the epithelial base?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Basal cell"
+        },
+        {
+          "id": "1",
+          "text": "Ciliated cell reaching the lumen"
+        },
+        {
+          "id": "2",
+          "text": "Goblet cell reaching the lumen"
+        },
+        {
+          "id": "3",
+          "text": "Cartilage cell"
+        }
+      ],
+      "answer": "0",
+      "explanation": "Columbia’s human teaching paragraph distinguishes basal cells from the lumen-reaching ciliated and goblet cells.",
+      "href": "trachea-study.html#cells",
+      "availability": "offline",
+      "sources": [
+        "tr-columbia"
+      ],
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.54.0"
+    },
+    {
+      "id": "trachea-glands",
+      "prompt": "Where does Leeds place mixed seromucous glands?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Inside the cartilage matrix"
+        },
+        {
+          "id": "1",
+          "text": "In the submucosa"
+        },
+        {
+          "id": "2",
+          "text": "Only on the luminal surface"
+        },
+        {
+          "id": "3",
+          "text": "Inside cilia"
+        }
+      ],
+      "answer": "1",
+      "explanation": "Leeds explicitly places mixed seromucous glands in the submucosa, separate from the mucosal lining context.",
+      "href": "trachea-study.html#support",
+      "availability": "offline",
+      "sources": [
+        "tr-leeds"
+      ],
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.54.0"
+    },
+    {
+      "id": "trachea-muscle",
+      "prompt": "Which tissue describes the trachealis context?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Elastic cartilage"
+        },
+        {
+          "id": "1",
+          "text": "Skeletal vocalis muscle"
+        },
+        {
+          "id": "2",
+          "text": "Smooth muscle"
+        },
+        {
+          "id": "3",
+          "text": "Respiratory epithelium"
+        }
+      ],
+      "answer": "2",
+      "explanation": "The teaching references identify smooth trachealis muscle separately from the hyaline cartilage support context.",
+      "href": "trachea-study.html#support",
+      "availability": "offline",
+      "sources": [
+        "tr-hg-human"
+      ],
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.54.0"
+    },
+    {
+      "id": "trachea-carina",
+      "prompt": "What does the carina term identify?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Every cartilage component"
+        },
+        {
+          "id": "1",
+          "text": "A cell type"
+        },
+        {
+          "id": "2",
+          "text": "A gland duct"
+        },
+        {
+          "id": "3",
+          "text": "A ridge at the main bronchial division"
+        }
+      ],
+      "answer": "3",
+      "explanation": "NCI defines the carina as the ridge separating the main bronchial openings; a name does not establish a tissue map or patency.",
+      "href": "trachea-study.html#carina",
+      "availability": "offline",
+      "sources": [
+        "tr-nci-carina"
+      ],
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.54.0"
+    }
+  ]
+}

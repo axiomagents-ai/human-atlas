@@ -1,0 +1,58 @@
+[
+  {
+    "id": "tr-hg-human",
+    "url": "https://histologyguide.org/slideview/MH-136-trachea/17-slide-1.html",
+    "attemptedAtUTC": "2026-10-29T10:57:24.527087+00:00",
+    "status": 200,
+    "finalURL": "https://histologyguide.org/slideview/MH-136-trachea/17-slide-1.html",
+    "contentType": "text/html",
+    "bytes": 19935,
+    "sha256": "e10c1e8e8f55c6ba06f41eb7185d8b784c6d1f863f0b2c6ed5d4104b1f031cc0",
+    "file": "raw/tr-hg-human-response.html",
+    "sourceContent": true,
+    "challenge": false,
+    "contentCheck": "Expected claim-specific strings present"
+  },
+  {
+    "id": "tr-leeds",
+    "url": "https://histology.leeds.ac.uk/home/respiratory/conducting/",
+    "attemptedAtUTC": "2026-10-29T10:57:30.018946+00:00",
+    "status": 403,
+    "finalURL": "https://histology.leeds.ac.uk/home/respiratory/conducting/",
+    "contentType": "text/plain; charset=UTF-8",
+    "bytes": 17,
+    "sha256": "2938e9f1284180959e33ab1718d0793a72ff6e4cdb8108c34dcd14e69446de5c",
+    "file": "raw/tr-leeds-response.html",
+    "sourceContent": false,
+    "challenge": false,
+    "contentCheck": "Response does not establish the intended source content"
+  },
+  {
+    "id": "tr-columbia",
+    "url": "https://histologylab.ctl.columbia.edu/lab11/respiratory-system-micrographs/",
+    "attemptedAtUTC": "2026-10-29T10:57:35.153538+00:00",
+    "status": 200,
+    "finalURL": "https://histologylab.ctl.columbia.edu/lab11/respiratory-system-micrographs/",
+    "contentType": "text/html",
+    "bytes": 13064,
+    "sha256": "000587c1aa27b62d55e56972ed00aae76cfe09486381d17b6e2535e483bdb8b9",
+    "file": "raw/tr-columbia-response.html",
+    "sourceContent": true,
+    "challenge": false,
+    "contentCheck": "Expected claim-specific strings present"
+  },
+  {
+    "id": "tr-nci-carina",
+    "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/carina-of-trachea",
+    "attemptedAtUTC": "2026-10-29T10:57:39.670608+00:00",
+    "status": 200,
+    "finalURL": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/carina-of-trachea",
+    "contentType": "text/html; charset=UTF-8",
+    "bytes": 29258,
+    "sha256": "16642440474dfc4892935c36dfff8a3deed2bba4749a4427d4f6a2559bd83e28",
+    "file": "raw/tr-nci-carina-response.html",
+    "sourceContent": false,
+    "challenge": false,
+    "contentCheck": "Response does not establish the intended source content"
+  }
+]

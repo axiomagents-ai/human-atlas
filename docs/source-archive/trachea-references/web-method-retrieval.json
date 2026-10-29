@@ -1,0 +1,32 @@
+{
+  "accessed": "2026-10-29",
+  "method": "Primary public-page web-open plus one ordinary direct HTTP attempt per exact URL. No browser automation, challenge bypass or image acquisition.",
+  "observations": [
+    {
+      "id": "tr-hg-human",
+      "url": "https://histologyguide.org/slideview/MH-136-trachea/17-slide-1.html",
+      "sourceRef": "turn345view0",
+      "webOpen": "Successful primary content; human H&E specimen metadata and selected tracheal tissues checked."
+    },
+    {
+      "id": "tr-leeds",
+      "url": "https://histology.leeds.ac.uk/home/respiratory/conducting/",
+      "sourceRef": "turn346view0",
+      "webOpen": "Successful full primary content; tracheal mucosa and explicit submucosal gland placement checked."
+    },
+    {
+      "id": "tr-columbia",
+      "url": "https://histologylab.ctl.columbia.edu/lab11/respiratory-system-micrographs/",
+      "sourceRef": "turn345view2",
+      "webOpen": "Successful primary teaching content; human paragraph and separately labelled bat image distinguished."
+    },
+    {
+      "id": "tr-nci-carina",
+      "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/carina-of-trachea",
+      "sourceRef": "turn345view3",
+      "webOpen": "Successful exact definition. Dictionary terminology only, not a specimen."
+    }
+  ],
+  "artworkDeployed": false,
+  "scientificApproval": false
+}

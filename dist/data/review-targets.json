@@ -1,5 +1,5 @@
 {
-  "version": "0.53.0",
+  "version": "0.54.0",
   "modules": [
     {
       "id": "body",
@@ -110,25 +110,25 @@
         },
         {
           "id": "atlas",
-          "name": "Atlas \u00b7 C1",
+          "name": "Atlas · C1",
           "href": "index.html#body=male&layer=skeleton&scene=body&structure=atlas",
           "reference": "spine"
         },
         {
           "id": "axis",
-          "name": "Axis \u00b7 C2",
+          "name": "Axis · C2",
           "href": "index.html#body=male&layer=skeleton&scene=body&structure=axis",
           "reference": "spine"
         },
         {
           "id": "cervical",
-          "name": "Cervical vertebrae \u00b7 C3\u2013C7",
+          "name": "Cervical vertebrae · C3–C7",
           "href": "index.html#body=male&layer=skeleton&scene=body&structure=cervical",
           "reference": "spine"
         },
         {
           "id": "thoracic",
-          "name": "Thoracic vertebrae \u00b7 T1\u2013T12",
+          "name": "Thoracic vertebrae · T1–T12",
           "href": "index.html#body=male&layer=skeleton&scene=body&structure=thoracic",
           "reference": "spine"
         },
@@ -453,145 +453,145 @@
         },
         {
           "id": "bone-fma10014",
-          "name": "T9 \u00b7 Ninth thoracic vertebra",
+          "name": "T9 · Ninth thoracic vertebra",
           "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma10014",
           "reference": "spine"
         },
         {
           "id": "bone-fma10037",
-          "name": "T10 \u00b7 Tenth thoracic vertebra",
+          "name": "T10 · Tenth thoracic vertebra",
           "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma10037",
           "reference": "spine"
         },
         {
           "id": "bone-fma10059",
-          "name": "T11 \u00b7 Eleventh thoracic vertebra",
+          "name": "T11 · Eleventh thoracic vertebra",
           "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma10059",
           "reference": "spine"
         },
         {
           "id": "bone-fma10081",
-          "name": "T12 \u00b7 Twelfth thoracic vertebra",
+          "name": "T12 · Twelfth thoracic vertebra",
           "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma10081",
           "reference": "spine"
         },
         {
           "id": "bone-fma12519",
-          "name": "C1 \u00b7 Atlas",
+          "name": "C1 · Atlas",
           "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma12519",
           "reference": "spine"
         },
         {
           "id": "bone-fma12520",
-          "name": "C2 \u00b7 Axis",
+          "name": "C2 · Axis",
           "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma12520",
           "reference": "spine"
         },
         {
           "id": "bone-fma12521",
-          "name": "C3 \u00b7 Third cervical vertebra",
+          "name": "C3 · Third cervical vertebra",
           "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma12521",
           "reference": "spine"
         },
         {
           "id": "bone-fma12522",
-          "name": "C4 \u00b7 Fourth cervical vertebra",
+          "name": "C4 · Fourth cervical vertebra",
           "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma12522",
           "reference": "spine"
         },
         {
           "id": "bone-fma12523",
-          "name": "C5 \u00b7 Fifth cervical vertebra",
+          "name": "C5 · Fifth cervical vertebra",
           "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma12523",
           "reference": "spine"
         },
         {
           "id": "bone-fma12524",
-          "name": "C6 \u00b7 Sixth cervical vertebra",
+          "name": "C6 · Sixth cervical vertebra",
           "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma12524",
           "reference": "spine"
         },
         {
           "id": "bone-fma12525",
-          "name": "C7 \u00b7 Seventh cervical vertebra",
+          "name": "C7 · Seventh cervical vertebra",
           "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma12525",
           "reference": "spine"
         },
         {
           "id": "bone-fma13072",
-          "name": "L1 \u00b7 First lumbar vertebra",
+          "name": "L1 · First lumbar vertebra",
           "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma13072",
           "reference": "spine"
         },
         {
           "id": "bone-fma13073",
-          "name": "L2 \u00b7 Second lumbar vertebra",
+          "name": "L2 · Second lumbar vertebra",
           "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma13073",
           "reference": "spine"
         },
         {
           "id": "bone-fma13074",
-          "name": "L3 \u00b7 Third lumbar vertebra",
+          "name": "L3 · Third lumbar vertebra",
           "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma13074",
           "reference": "spine"
         },
         {
           "id": "bone-fma13075",
-          "name": "L4 \u00b7 Fourth lumbar vertebra",
+          "name": "L4 · Fourth lumbar vertebra",
           "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma13075",
           "reference": "spine"
         },
         {
           "id": "bone-fma13076",
-          "name": "L5 \u00b7 Fifth lumbar vertebra",
+          "name": "L5 · Fifth lumbar vertebra",
           "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma13076",
           "reference": "spine"
         },
         {
           "id": "bone-fma9165",
-          "name": "T1 \u00b7 First thoracic vertebra",
+          "name": "T1 · First thoracic vertebra",
           "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma9165",
           "reference": "spine"
         },
         {
           "id": "bone-fma9187",
-          "name": "T2 \u00b7 Second thoracic vertebra",
+          "name": "T2 · Second thoracic vertebra",
           "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma9187",
           "reference": "spine"
         },
         {
           "id": "bone-fma9209",
-          "name": "T3 \u00b7 Third thoracic vertebra",
+          "name": "T3 · Third thoracic vertebra",
           "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma9209",
           "reference": "spine"
         },
         {
           "id": "bone-fma9248",
-          "name": "T4 \u00b7 Fourth thoracic vertebra",
+          "name": "T4 · Fourth thoracic vertebra",
           "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma9248",
           "reference": "spine"
         },
         {
           "id": "bone-fma9922",
-          "name": "T5 \u00b7 Fifth thoracic vertebra",
+          "name": "T5 · Fifth thoracic vertebra",
           "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma9922",
           "reference": "spine"
         },
         {
           "id": "bone-fma9945",
-          "name": "T6 \u00b7 Sixth thoracic vertebra",
+          "name": "T6 · Sixth thoracic vertebra",
           "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma9945",
           "reference": "spine"
         },
         {
           "id": "bone-fma9968",
-          "name": "T7 \u00b7 Seventh thoracic vertebra",
+          "name": "T7 · Seventh thoracic vertebra",
           "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma9968",
           "reference": "spine"
         },
         {
           "id": "bone-fma9991",
-          "name": "T8 \u00b7 Eighth thoracic vertebra",
+          "name": "T8 · Eighth thoracic vertebra",
           "href": "index.html#body=male&layer=skeleton&scene=bones&structure=bone-fma9991",
           "reference": "spine"
         },
@@ -1528,7 +1528,7 @@
       "targets": [
         {
           "id": "lower-sacrum",
-          "name": "Sacrum \u00b7 source group",
+          "name": "Sacrum · source group",
           "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-sacrum",
           "reference": "spine"
         },
@@ -1738,169 +1738,169 @@
         },
         {
           "id": "lower-firstproxphalanxr",
-          "name": "Right toe 1 \u00b7 proximal phalanx",
+          "name": "Right toe 1 · proximal phalanx",
           "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-firstproxphalanxr",
           "reference": "leg"
         },
         {
           "id": "lower-firstproxphalanxl",
-          "name": "Left toe 1 \u00b7 proximal phalanx",
+          "name": "Left toe 1 · proximal phalanx",
           "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-firstproxphalanxl",
           "reference": "leg"
         },
         {
           "id": "lower-secondproxphalanxr",
-          "name": "Right toe 2 \u00b7 proximal phalanx",
+          "name": "Right toe 2 · proximal phalanx",
           "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-secondproxphalanxr",
           "reference": "leg"
         },
         {
           "id": "lower-secondproxphalanxl",
-          "name": "Left toe 2 \u00b7 proximal phalanx",
+          "name": "Left toe 2 · proximal phalanx",
           "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-secondproxphalanxl",
           "reference": "leg"
         },
         {
           "id": "lower-thirdproxphalanxr",
-          "name": "Right toe 3 \u00b7 proximal phalanx",
+          "name": "Right toe 3 · proximal phalanx",
           "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-thirdproxphalanxr",
           "reference": "leg"
         },
         {
           "id": "lower-thirdproxphalanxl",
-          "name": "Left toe 3 \u00b7 proximal phalanx",
+          "name": "Left toe 3 · proximal phalanx",
           "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-thirdproxphalanxl",
           "reference": "leg"
         },
         {
           "id": "lower-fourthproxphalanxr",
-          "name": "Right toe 4 \u00b7 proximal phalanx",
+          "name": "Right toe 4 · proximal phalanx",
           "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-fourthproxphalanxr",
           "reference": "leg"
         },
         {
           "id": "lower-fourthproxphalanxl",
-          "name": "Left toe 4 \u00b7 proximal phalanx",
+          "name": "Left toe 4 · proximal phalanx",
           "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-fourthproxphalanxl",
           "reference": "leg"
         },
         {
           "id": "lower-fifthproxphalanxr",
-          "name": "Right toe 5 \u00b7 proximal phalanx",
+          "name": "Right toe 5 · proximal phalanx",
           "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-fifthproxphalanxr",
           "reference": "leg"
         },
         {
           "id": "lower-fifthproxphalanxl",
-          "name": "Left toe 5 \u00b7 proximal phalanx",
+          "name": "Left toe 5 · proximal phalanx",
           "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-fifthproxphalanxl",
           "reference": "leg"
         },
         {
           "id": "lower-secondmidphalanxr",
-          "name": "Right toe 2 \u00b7 middle phalanx",
+          "name": "Right toe 2 · middle phalanx",
           "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-secondmidphalanxr",
           "reference": "leg"
         },
         {
           "id": "lower-secondmidphalanxl",
-          "name": "Left toe 2 \u00b7 middle phalanx",
+          "name": "Left toe 2 · middle phalanx",
           "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-secondmidphalanxl",
           "reference": "leg"
         },
         {
           "id": "lower-thirdmidphalanxr",
-          "name": "Right toe 3 \u00b7 middle phalanx",
+          "name": "Right toe 3 · middle phalanx",
           "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-thirdmidphalanxr",
           "reference": "leg"
         },
         {
           "id": "lower-thirdmidphalanxl",
-          "name": "Left toe 3 \u00b7 middle phalanx",
+          "name": "Left toe 3 · middle phalanx",
           "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-thirdmidphalanxl",
           "reference": "leg"
         },
         {
           "id": "lower-fourthmidphalanxr",
-          "name": "Right toe 4 \u00b7 middle phalanx",
+          "name": "Right toe 4 · middle phalanx",
           "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-fourthmidphalanxr",
           "reference": "leg"
         },
         {
           "id": "lower-fourthmidphalanxl",
-          "name": "Left toe 4 \u00b7 middle phalanx",
+          "name": "Left toe 4 · middle phalanx",
           "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-fourthmidphalanxl",
           "reference": "leg"
         },
         {
           "id": "lower-fifthmidphalanxr",
-          "name": "Right toe 5 \u00b7 middle phalanx",
+          "name": "Right toe 5 · middle phalanx",
           "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-fifthmidphalanxr",
           "reference": "leg"
         },
         {
           "id": "lower-fifthmidphalanxl",
-          "name": "Left toe 5 \u00b7 middle phalanx",
+          "name": "Left toe 5 · middle phalanx",
           "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-fifthmidphalanxl",
           "reference": "leg"
         },
         {
           "id": "lower-firstdistphalanxr",
-          "name": "Right toe 1 \u00b7 distal phalanx",
+          "name": "Right toe 1 · distal phalanx",
           "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-firstdistphalanxr",
           "reference": "leg"
         },
         {
           "id": "lower-firstdistphalanxl",
-          "name": "Left toe 1 \u00b7 distal phalanx",
+          "name": "Left toe 1 · distal phalanx",
           "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-firstdistphalanxl",
           "reference": "leg"
         },
         {
           "id": "lower-seconddistphalanxr",
-          "name": "Right toe 2 \u00b7 distal phalanx",
+          "name": "Right toe 2 · distal phalanx",
           "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-seconddistphalanxr",
           "reference": "leg"
         },
         {
           "id": "lower-seconddistphalanxl",
-          "name": "Left toe 2 \u00b7 distal phalanx",
+          "name": "Left toe 2 · distal phalanx",
           "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-seconddistphalanxl",
           "reference": "leg"
         },
         {
           "id": "lower-thirddistphalanxr",
-          "name": "Right toe 3 \u00b7 distal phalanx",
+          "name": "Right toe 3 · distal phalanx",
           "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-thirddistphalanxr",
           "reference": "leg"
         },
         {
           "id": "lower-thirddistphalanxl",
-          "name": "Left toe 3 \u00b7 distal phalanx",
+          "name": "Left toe 3 · distal phalanx",
           "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-thirddistphalanxl",
           "reference": "leg"
         },
         {
           "id": "lower-fourthdistphalanxr",
-          "name": "Right toe 4 \u00b7 distal phalanx",
+          "name": "Right toe 4 · distal phalanx",
           "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-fourthdistphalanxr",
           "reference": "leg"
         },
         {
           "id": "lower-fourthdistphalanxl",
-          "name": "Left toe 4 \u00b7 distal phalanx",
+          "name": "Left toe 4 · distal phalanx",
           "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-fourthdistphalanxl",
           "reference": "leg"
         },
         {
           "id": "lower-fifthdistphalanxr",
-          "name": "Right toe 5 \u00b7 distal phalanx",
+          "name": "Right toe 5 · distal phalanx",
           "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-fifthdistphalanxr",
           "reference": "leg"
         },
         {
           "id": "lower-fifthdistphalanxl",
-          "name": "Left toe 5 \u00b7 distal phalanx",
+          "name": "Left toe 5 · distal phalanx",
           "href": "index.html#body=female&layer=skeleton&scene=lower-body&structure=lower-fifthdistphalanxl",
           "reference": "leg"
         }
@@ -1913,19 +1913,19 @@
       "targets": [
         {
           "id": "knee-femur",
-          "name": "Femur \u00b7 regional reference",
+          "name": "Femur · regional reference",
           "href": "index.html#body=female&layer=skeleton&scene=knee&structure=knee-femur",
           "reference": null
         },
         {
           "id": "knee-tibia",
-          "name": "Tibia \u00b7 regional reference",
+          "name": "Tibia · regional reference",
           "href": "index.html#body=female&layer=skeleton&scene=knee&structure=knee-tibia",
           "reference": null
         },
         {
           "id": "knee-fibula",
-          "name": "Fibula \u00b7 regional reference",
+          "name": "Fibula · regional reference",
           "href": "index.html#body=female&layer=skeleton&scene=knee&structure=knee-fibula",
           "reference": null
         },
@@ -1943,19 +1943,19 @@
         },
         {
           "id": "knee-menisci",
-          "name": "Menisci \u00b7 grouped source object",
+          "name": "Menisci · grouped source object",
           "href": "index.html#body=female&layer=skeleton&scene=knee&structure=knee-menisci",
           "reference": null
         },
         {
           "id": "knee-anterior-cruciate-enthesis",
-          "name": "Anterior cruciate enthesis \u00b7 source patch",
+          "name": "Anterior cruciate enthesis · source patch",
           "href": "index.html#body=female&layer=skeleton&scene=knee&structure=knee-anterior-cruciate-enthesis",
           "reference": null
         },
         {
           "id": "knee-posterior-cruciate-enthesis",
-          "name": "Posterior cruciate enthesis \u00b7 source patch",
+          "name": "Posterior cruciate enthesis · source patch",
           "href": "index.html#body=female&layer=skeleton&scene=knee&structure=knee-posterior-cruciate-enthesis",
           "reference": null
         }
@@ -2133,7 +2133,7 @@
     },
     {
       "id": "bone-tissue",
-      "title": "Bone \u2192 tissue pathway",
+      "title": "Bone → tissue pathway",
       "href": "bone.html",
       "targets": [
         {
@@ -2204,7 +2204,7 @@
         },
         {
           "id": "bt-lacuna",
-          "name": "Lacuna \u00b7 space",
+          "name": "Lacuna · space",
           "href": "bone.html#stage=cell&part=bt-lacuna",
           "reference": null
         },
@@ -2216,7 +2216,7 @@
         },
         {
           "id": "bt-canaliculus",
-          "name": "Canaliculus \u00b7 channel",
+          "name": "Canaliculus · channel",
           "href": "bone.html#stage=cell&part=bt-canaliculus",
           "reference": null
         },
@@ -2440,13 +2440,13 @@
         },
         {
           "id": "open3d-obturator-anterior",
-          "name": "Obturator nerve \u00b7 anterior branch",
+          "name": "Obturator nerve · anterior branch",
           "href": "limb.html#structure=open3d-obturator-anterior",
           "reference": "open3d-lower-limb"
         },
         {
           "id": "open3d-obturator-posterior",
-          "name": "Obturator nerve \u00b7 posterior branch",
+          "name": "Obturator nerve · posterior branch",
           "href": "limb.html#structure=open3d-obturator-posterior",
           "reference": "open3d-lower-limb"
         },
@@ -2482,13 +2482,13 @@
         },
         {
           "id": "open3d-saphenous-proximal",
-          "name": "Saphenous nerve \u00b7 proximal source segment",
+          "name": "Saphenous nerve · proximal source segment",
           "href": "limb.html#structure=open3d-saphenous-proximal",
           "reference": "open3d-lower-limb"
         },
         {
           "id": "open3d-saphenous-cutaneous",
-          "name": "Saphenous nerve \u00b7 medial crural cutaneous branches",
+          "name": "Saphenous nerve · medial crural cutaneous branches",
           "href": "limb.html#structure=open3d-saphenous-cutaneous",
           "reference": "open3d-lower-limb"
         },
@@ -2572,7 +2572,7 @@
         },
         {
           "id": "open3d-biceps-long-head",
-          "name": "Biceps femoris \u00b7 long head",
+          "name": "Biceps femoris · long head",
           "href": "limb.html#structure=open3d-biceps-long-head",
           "reference": "open3d-lower-limb"
         },
@@ -2626,25 +2626,25 @@
         },
         {
           "id": "open3d-medial-meniscus",
-          "name": "Medial meniscus \u00b7 main source object",
+          "name": "Medial meniscus · main source object",
           "href": "limb.html#structure=open3d-medial-meniscus",
           "reference": "open3d-lower-limb"
         },
         {
           "id": "open3d-lateral-meniscus",
-          "name": "Lateral meniscus \u00b7 main source object",
+          "name": "Lateral meniscus · main source object",
           "href": "limb.html#structure=open3d-lateral-meniscus",
           "reference": "open3d-lower-limb"
         },
         {
           "id": "open3d-femoral-cartilage",
-          "name": "Femoral articular cartilage \u00b7 distal end",
+          "name": "Femoral articular cartilage · distal end",
           "href": "limb.html#structure=open3d-femoral-cartilage",
           "reference": "open3d-lower-limb"
         },
         {
           "id": "open3d-tibial-cartilage",
-          "name": "Tibial articular cartilage \u00b7 proximal end",
+          "name": "Tibial articular cartilage · proximal end",
           "href": "limb.html#structure=open3d-tibial-cartilage",
           "reference": "open3d-lower-limb"
         },
@@ -2910,31 +2910,31 @@
       "targets": [
         {
           "id": "upper-root-c5",
-          "name": "C5 plexus root \u00b7 source segment",
+          "name": "C5 plexus root · source segment",
           "href": "upper.html#structure=upper-root-c5",
           "reference": "open3d-upper-limb"
         },
         {
           "id": "upper-root-c6",
-          "name": "C6 plexus root \u00b7 source segment",
+          "name": "C6 plexus root · source segment",
           "href": "upper.html#structure=upper-root-c6",
           "reference": "open3d-upper-limb"
         },
         {
           "id": "upper-root-c7",
-          "name": "C7 plexus root \u00b7 source segment",
+          "name": "C7 plexus root · source segment",
           "href": "upper.html#structure=upper-root-c7",
           "reference": "open3d-upper-limb"
         },
         {
           "id": "upper-root-c8",
-          "name": "C8 plexus root \u00b7 source segment",
+          "name": "C8 plexus root · source segment",
           "href": "upper.html#structure=upper-root-c8",
           "reference": "open3d-upper-limb"
         },
         {
           "id": "upper-root-t1",
-          "name": "T1 plexus root \u00b7 source segment",
+          "name": "T1 plexus root · source segment",
           "href": "upper.html#structure=upper-root-t1",
           "reference": "open3d-upper-limb"
         },
@@ -2958,13 +2958,13 @@
         },
         {
           "id": "upper-anterior-divisions",
-          "name": "Anterior divisions \u00b7 source group",
+          "name": "Anterior divisions · source group",
           "href": "upper.html#structure=upper-anterior-divisions",
           "reference": "open3d-upper-limb"
         },
         {
           "id": "upper-posterior-divisions",
-          "name": "Posterior divisions \u00b7 source group",
+          "name": "Posterior divisions · source group",
           "href": "upper.html#structure=upper-posterior-divisions",
           "reference": "open3d-upper-limb"
         },
@@ -2988,7 +2988,7 @@
         },
         {
           "id": "upper-axillary",
-          "name": "Axillary nerve \u00b7 combined source object",
+          "name": "Axillary nerve · combined source object",
           "href": "upper.html#structure=upper-axillary",
           "reference": "open3d-upper-limb"
         },
@@ -3090,7 +3090,7 @@
         },
         {
           "id": "upper-lateral-antebrachial-cutaneous",
-          "name": "Lateral antebrachial cutaneous nerve \u00b7 source continuation",
+          "name": "Lateral antebrachial cutaneous nerve · source continuation",
           "href": "upper.html#structure=upper-lateral-antebrachial-cutaneous",
           "reference": "open3d-upper-limb"
         },
@@ -3150,13 +3150,13 @@
         },
         {
           "id": "upper-biceps-long",
-          "name": "Biceps brachii \u00b7 long head",
+          "name": "Biceps brachii · long head",
           "href": "upper.html#structure=upper-biceps-long",
           "reference": "open3d-upper-limb"
         },
         {
           "id": "upper-biceps-short",
-          "name": "Biceps brachii \u00b7 short head",
+          "name": "Biceps brachii · short head",
           "href": "upper.html#structure=upper-biceps-short",
           "reference": "open3d-upper-limb"
         },
@@ -3223,7 +3223,7 @@
         },
         {
           "id": "joint-first-rib",
-          "name": "First rib \u00b7 right",
+          "name": "First rib · right",
           "href": "joints.html#structure=joint-first-rib",
           "reference": "open3d-upper-limb"
         },
@@ -3241,7 +3241,7 @@
         },
         {
           "id": "joint-sc-capsule",
-          "name": "Sternoclavicular joint capsule \u00b7 right",
+          "name": "Sternoclavicular joint capsule · right",
           "href": "joints.html#structure=joint-sc-capsule",
           "reference": "open3d-upper-limb"
         },
@@ -3259,31 +3259,31 @@
         },
         {
           "id": "joint-ac-clavicular-cartilage",
-          "name": "AC cartilage \u00b7 clavicle side",
+          "name": "AC cartilage · clavicle side",
           "href": "joints.html#structure=joint-ac-clavicular-cartilage",
           "reference": "open3d-upper-limb"
         },
         {
           "id": "joint-ac-scapular-cartilage",
-          "name": "AC cartilage \u00b7 acromion side",
+          "name": "AC cartilage · acromion side",
           "href": "joints.html#structure=joint-ac-scapular-cartilage",
           "reference": "open3d-upper-limb"
         },
         {
           "id": "joint-sc-clavicular-cartilage",
-          "name": "SC cartilage \u00b7 clavicle side",
+          "name": "SC cartilage · clavicle side",
           "href": "joints.html#structure=joint-sc-clavicular-cartilage",
           "reference": "open3d-upper-limb"
         },
         {
           "id": "joint-sc-manubrial-cartilage",
-          "name": "SC cartilage \u00b7 manubrium side",
+          "name": "SC cartilage · manubrium side",
           "href": "joints.html#structure=joint-sc-manubrial-cartilage",
           "reference": "open3d-upper-limb"
         },
         {
           "id": "joint-first-costal-cartilage",
-          "name": "First costal cartilage \u00b7 right",
+          "name": "First costal cartilage · right",
           "href": "joints.html#structure=joint-first-costal-cartilage",
           "reference": "open3d-upper-limb"
         },
@@ -3301,7 +3301,7 @@
         },
         {
           "id": "joint-sc-disc",
-          "name": "Sternoclavicular articular disc \u00b7 right",
+          "name": "Sternoclavicular articular disc · right",
           "href": "joints.html#structure=joint-sc-disc",
           "reference": "open3d-upper-limb"
         },
@@ -3319,19 +3319,19 @@
         },
         {
           "id": "joint-coracoclavicular",
-          "name": "Coracoclavicular ligament \u00b7 continuous source object",
+          "name": "Coracoclavicular ligament · continuous source object",
           "href": "joints.html#structure=joint-coracoclavicular",
           "reference": "open3d-upper-limb"
         },
         {
           "id": "joint-costoclavicular",
-          "name": "Costoclavicular ligament \u00b7 right",
+          "name": "Costoclavicular ligament · right",
           "href": "joints.html#structure=joint-costoclavicular",
           "reference": "open3d-upper-limb"
         },
         {
           "id": "joint-interclavicular",
-          "name": "Interclavicular ligament \u00b7 supplied source portion",
+          "name": "Interclavicular ligament · supplied source portion",
           "href": "joints.html#structure=joint-interclavicular",
           "reference": "open3d-upper-limb"
         },
@@ -3368,67 +3368,67 @@
         },
         {
           "id": "ur-female-kidney-left-5",
-          "name": "Left renal pyramid \u00b7 A",
+          "name": "Left renal pyramid · A",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-kidney-left-5",
           "reference": "female"
         },
         {
           "id": "ur-female-kidney-left-6",
-          "name": "Left renal pyramid \u00b7 B",
+          "name": "Left renal pyramid · B",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-kidney-left-6",
           "reference": "female"
         },
         {
           "id": "ur-female-kidney-left-7",
-          "name": "Left renal pyramid \u00b7 C",
+          "name": "Left renal pyramid · C",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-kidney-left-7",
           "reference": "female"
         },
         {
           "id": "ur-female-kidney-left-8",
-          "name": "Left renal pyramid \u00b7 D",
+          "name": "Left renal pyramid · D",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-kidney-left-8",
           "reference": "female"
         },
         {
           "id": "ur-female-kidney-left-9",
-          "name": "Left renal pyramid \u00b7 E",
+          "name": "Left renal pyramid · E",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-kidney-left-9",
           "reference": "female"
         },
         {
           "id": "ur-female-kidney-left-10",
-          "name": "Left renal pyramid \u00b7 F",
+          "name": "Left renal pyramid · F",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-kidney-left-10",
           "reference": "female"
         },
         {
           "id": "ur-female-kidney-left-11",
-          "name": "Left renal pyramid \u00b7 G",
+          "name": "Left renal pyramid · G",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-kidney-left-11",
           "reference": "female"
         },
         {
           "id": "ur-female-kidney-left-12",
-          "name": "Left renal pyramid \u00b7 H",
+          "name": "Left renal pyramid · H",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-kidney-left-12",
           "reference": "female"
         },
         {
           "id": "ur-female-kidney-left-13",
-          "name": "Left renal pyramid \u00b7 I",
+          "name": "Left renal pyramid · I",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-kidney-left-13",
           "reference": "female"
         },
         {
           "id": "ur-female-kidney-left-14",
-          "name": "Left renal pyramid \u00b7 J",
+          "name": "Left renal pyramid · J",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-kidney-left-14",
           "reference": "female"
         },
         {
           "id": "ur-female-kidney-left-15",
-          "name": "Left renal pyramid \u00b7 K",
+          "name": "Left renal pyramid · K",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-kidney-left-15",
           "reference": "female"
         },
@@ -3470,211 +3470,211 @@
         },
         {
           "id": "ur-female-kidney-right-8",
-          "name": "Right renal pyramid \u00b7 A",
+          "name": "Right renal pyramid · A",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-kidney-right-8",
           "reference": "female"
         },
         {
           "id": "ur-female-kidney-right-9",
-          "name": "Right renal pyramid \u00b7 B",
+          "name": "Right renal pyramid · B",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-kidney-right-9",
           "reference": "female"
         },
         {
           "id": "ur-female-kidney-right-10",
-          "name": "Right renal pyramid \u00b7 C",
+          "name": "Right renal pyramid · C",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-kidney-right-10",
           "reference": "female"
         },
         {
           "id": "ur-female-kidney-right-11",
-          "name": "Right renal pyramid \u00b7 D",
+          "name": "Right renal pyramid · D",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-kidney-right-11",
           "reference": "female"
         },
         {
           "id": "ur-female-kidney-right-12",
-          "name": "Right renal pyramid \u00b7 E",
+          "name": "Right renal pyramid · E",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-kidney-right-12",
           "reference": "female"
         },
         {
           "id": "ur-female-kidney-right-13",
-          "name": "Right renal pyramid \u00b7 F",
+          "name": "Right renal pyramid · F",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-kidney-right-13",
           "reference": "female"
         },
         {
           "id": "ur-female-kidney-right-14",
-          "name": "Right renal pyramid \u00b7 G",
+          "name": "Right renal pyramid · G",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-kidney-right-14",
           "reference": "female"
         },
         {
           "id": "ur-female-kidney-right-15",
-          "name": "Right renal pyramid \u00b7 H",
+          "name": "Right renal pyramid · H",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-kidney-right-15",
           "reference": "female"
         },
         {
           "id": "ur-female-kidney-right-16",
-          "name": "Right renal pyramid \u00b7 I",
+          "name": "Right renal pyramid · I",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-kidney-right-16",
           "reference": "female"
         },
         {
           "id": "ur-female-kidney-right-17",
-          "name": "Right renal pyramid \u00b7 J",
+          "name": "Right renal pyramid · J",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-kidney-right-17",
           "reference": "female"
         },
         {
           "id": "ur-female-ureter-left-3",
-          "name": "Left minor calyx \u00b7 A",
+          "name": "Left minor calyx · A",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-left-3",
           "reference": "female"
         },
         {
           "id": "ur-female-ureter-left-4",
-          "name": "Left minor calyx \u00b7 B",
+          "name": "Left minor calyx · B",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-left-4",
           "reference": "female"
         },
         {
           "id": "ur-female-ureter-left-5",
-          "name": "Left minor calyx \u00b7 C",
+          "name": "Left minor calyx · C",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-left-5",
           "reference": "female"
         },
         {
           "id": "ur-female-ureter-left-6",
-          "name": "Left minor calyx \u00b7 D",
+          "name": "Left minor calyx · D",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-left-6",
           "reference": "female"
         },
         {
           "id": "ur-female-ureter-left-7",
-          "name": "Left minor calyx \u00b7 E",
+          "name": "Left minor calyx · E",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-left-7",
           "reference": "female"
         },
         {
           "id": "ur-female-ureter-left-8",
-          "name": "Left minor calyx \u00b7 F",
+          "name": "Left minor calyx · F",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-left-8",
           "reference": "female"
         },
         {
           "id": "ur-female-ureter-left-9",
-          "name": "Left minor calyx \u00b7 G",
+          "name": "Left minor calyx · G",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-left-9",
           "reference": "female"
         },
         {
           "id": "ur-female-ureter-left-10",
-          "name": "Left minor calyx \u00b7 H",
+          "name": "Left minor calyx · H",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-left-10",
           "reference": "female"
         },
         {
           "id": "ur-female-ureter-left-11",
-          "name": "Left minor calyx \u00b7 I",
+          "name": "Left minor calyx · I",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-left-11",
           "reference": "female"
         },
         {
           "id": "ur-female-ureter-left-12",
-          "name": "Left minor calyx \u00b7 J",
+          "name": "Left minor calyx · J",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-left-12",
           "reference": "female"
         },
         {
           "id": "ur-female-ureter-left-14",
-          "name": "Left major calyx \u00b7 A",
+          "name": "Left major calyx · A",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-left-14",
           "reference": "female"
         },
         {
           "id": "ur-female-ureter-left-15",
-          "name": "Left major calyx \u00b7 B",
+          "name": "Left major calyx · B",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-left-15",
           "reference": "female"
         },
         {
           "id": "ur-female-ureter-left-16",
-          "name": "Left major calyx \u00b7 C",
+          "name": "Left major calyx · C",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-left-16",
           "reference": "female"
         },
         {
           "id": "ur-female-ureter-left-17",
-          "name": "Left major calyx \u00b7 D",
+          "name": "Left major calyx · D",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-left-17",
           "reference": "female"
         },
         {
           "id": "ur-female-ureter-left-19",
-          "name": "Left renal papilla \u00b7 A",
+          "name": "Left renal papilla · A",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-left-19",
           "reference": "female"
         },
         {
           "id": "ur-female-ureter-left-20",
-          "name": "Left renal papilla \u00b7 B",
+          "name": "Left renal papilla · B",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-left-20",
           "reference": "female"
         },
         {
           "id": "ur-female-ureter-left-21",
-          "name": "Left renal papilla \u00b7 C",
+          "name": "Left renal papilla · C",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-left-21",
           "reference": "female"
         },
         {
           "id": "ur-female-ureter-left-22",
-          "name": "Left renal papilla \u00b7 D",
+          "name": "Left renal papilla · D",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-left-22",
           "reference": "female"
         },
         {
           "id": "ur-female-ureter-left-23",
-          "name": "Left renal papilla \u00b7 E",
+          "name": "Left renal papilla · E",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-left-23",
           "reference": "female"
         },
         {
           "id": "ur-female-ureter-left-24",
-          "name": "Left renal papilla \u00b7 F",
+          "name": "Left renal papilla · F",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-left-24",
           "reference": "female"
         },
         {
           "id": "ur-female-ureter-left-25",
-          "name": "Left renal papilla \u00b7 G",
+          "name": "Left renal papilla · G",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-left-25",
           "reference": "female"
         },
         {
           "id": "ur-female-ureter-left-26",
-          "name": "Left renal papilla \u00b7 H",
+          "name": "Left renal papilla · H",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-left-26",
           "reference": "female"
         },
         {
           "id": "ur-female-ureter-left-27",
-          "name": "Left renal papilla \u00b7 I",
+          "name": "Left renal papilla · I",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-left-27",
           "reference": "female"
         },
         {
           "id": "ur-female-ureter-left-28",
-          "name": "Left renal papilla \u00b7 J",
+          "name": "Left renal papilla · J",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-left-28",
           "reference": "female"
         },
         {
           "id": "ur-female-ureter-left-29",
-          "name": "Left renal papilla \u00b7 K",
+          "name": "Left renal papilla · K",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-left-29",
           "reference": "female"
         },
@@ -3692,139 +3692,139 @@
         },
         {
           "id": "ur-female-ureter-right-3",
-          "name": "Right minor calyx \u00b7 A",
+          "name": "Right minor calyx · A",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-right-3",
           "reference": "female"
         },
         {
           "id": "ur-female-ureter-right-4",
-          "name": "Right minor calyx \u00b7 B",
+          "name": "Right minor calyx · B",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-right-4",
           "reference": "female"
         },
         {
           "id": "ur-female-ureter-right-5",
-          "name": "Right minor calyx \u00b7 C",
+          "name": "Right minor calyx · C",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-right-5",
           "reference": "female"
         },
         {
           "id": "ur-female-ureter-right-6",
-          "name": "Right minor calyx \u00b7 D",
+          "name": "Right minor calyx · D",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-right-6",
           "reference": "female"
         },
         {
           "id": "ur-female-ureter-right-7",
-          "name": "Right minor calyx \u00b7 E",
+          "name": "Right minor calyx · E",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-right-7",
           "reference": "female"
         },
         {
           "id": "ur-female-ureter-right-8",
-          "name": "Right minor calyx \u00b7 F",
+          "name": "Right minor calyx · F",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-right-8",
           "reference": "female"
         },
         {
           "id": "ur-female-ureter-right-9",
-          "name": "Right minor calyx \u00b7 G",
+          "name": "Right minor calyx · G",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-right-9",
           "reference": "female"
         },
         {
           "id": "ur-female-ureter-right-10",
-          "name": "Right minor calyx \u00b7 H",
+          "name": "Right minor calyx · H",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-right-10",
           "reference": "female"
         },
         {
           "id": "ur-female-ureter-right-11",
-          "name": "Right minor calyx \u00b7 I",
+          "name": "Right minor calyx · I",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-right-11",
           "reference": "female"
         },
         {
           "id": "ur-female-ureter-right-12",
-          "name": "Right minor calyx \u00b7 J",
+          "name": "Right minor calyx · J",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-right-12",
           "reference": "female"
         },
         {
           "id": "ur-female-ureter-right-14",
-          "name": "Right major calyx \u00b7 A",
+          "name": "Right major calyx · A",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-right-14",
           "reference": "female"
         },
         {
           "id": "ur-female-ureter-right-15",
-          "name": "Right major calyx \u00b7 B",
+          "name": "Right major calyx · B",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-right-15",
           "reference": "female"
         },
         {
           "id": "ur-female-ureter-right-16",
-          "name": "Right major calyx \u00b7 C",
+          "name": "Right major calyx · C",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-right-16",
           "reference": "female"
         },
         {
           "id": "ur-female-ureter-right-18",
-          "name": "Right renal papilla \u00b7 A",
+          "name": "Right renal papilla · A",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-right-18",
           "reference": "female"
         },
         {
           "id": "ur-female-ureter-right-19",
-          "name": "Right renal papilla \u00b7 B",
+          "name": "Right renal papilla · B",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-right-19",
           "reference": "female"
         },
         {
           "id": "ur-female-ureter-right-20",
-          "name": "Right renal papilla \u00b7 C",
+          "name": "Right renal papilla · C",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-right-20",
           "reference": "female"
         },
         {
           "id": "ur-female-ureter-right-21",
-          "name": "Right renal papilla \u00b7 D",
+          "name": "Right renal papilla · D",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-right-21",
           "reference": "female"
         },
         {
           "id": "ur-female-ureter-right-22",
-          "name": "Right renal papilla \u00b7 E",
+          "name": "Right renal papilla · E",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-right-22",
           "reference": "female"
         },
         {
           "id": "ur-female-ureter-right-23",
-          "name": "Right renal papilla \u00b7 F",
+          "name": "Right renal papilla · F",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-right-23",
           "reference": "female"
         },
         {
           "id": "ur-female-ureter-right-24",
-          "name": "Right renal papilla \u00b7 G",
+          "name": "Right renal papilla · G",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-right-24",
           "reference": "female"
         },
         {
           "id": "ur-female-ureter-right-25",
-          "name": "Right renal papilla \u00b7 H",
+          "name": "Right renal papilla · H",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-right-25",
           "reference": "female"
         },
         {
           "id": "ur-female-ureter-right-26",
-          "name": "Right renal papilla \u00b7 I",
+          "name": "Right renal papilla · I",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-right-26",
           "reference": "female"
         },
         {
           "id": "ur-female-ureter-right-27",
-          "name": "Right renal papilla \u00b7 J",
+          "name": "Right renal papilla · J",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-ureter-right-27",
           "reference": "female"
         },
@@ -3842,7 +3842,7 @@
         },
         {
           "id": "ur-female-bladder-1",
-          "name": "Bladder surface \u00b7 source dome",
+          "name": "Bladder surface · source dome",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-bladder-1",
           "reference": "female"
         },
@@ -3854,7 +3854,7 @@
         },
         {
           "id": "ur-female-bladder-3",
-          "name": "Bladder surface \u00b7 source base",
+          "name": "Bladder surface · source base",
           "href": "urinary.html#stage=organs&reference=female&structure=ur-female-bladder-3",
           "reference": "female"
         },
@@ -3902,109 +3902,109 @@
         },
         {
           "id": "ur-male-kidney-left-8",
-          "name": "Left renal papilla \u00b7 A",
+          "name": "Left renal papilla · A",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-left-8",
           "reference": "male"
         },
         {
           "id": "ur-male-kidney-left-9",
-          "name": "Left renal papilla \u00b7 B",
+          "name": "Left renal papilla · B",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-left-9",
           "reference": "male"
         },
         {
           "id": "ur-male-kidney-left-10",
-          "name": "Left renal papilla \u00b7 C",
+          "name": "Left renal papilla · C",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-left-10",
           "reference": "male"
         },
         {
           "id": "ur-male-kidney-left-11",
-          "name": "Left renal papilla \u00b7 D",
+          "name": "Left renal papilla · D",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-left-11",
           "reference": "male"
         },
         {
           "id": "ur-male-kidney-left-12",
-          "name": "Left renal papilla \u00b7 E",
+          "name": "Left renal papilla · E",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-left-12",
           "reference": "male"
         },
         {
           "id": "ur-male-kidney-left-13",
-          "name": "Left renal papilla \u00b7 F",
+          "name": "Left renal papilla · F",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-left-13",
           "reference": "male"
         },
         {
           "id": "ur-male-kidney-left-14",
-          "name": "Left renal papilla \u00b7 G",
+          "name": "Left renal papilla · G",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-left-14",
           "reference": "male"
         },
         {
           "id": "ur-male-kidney-left-15",
-          "name": "Left renal papilla \u00b7 H",
+          "name": "Left renal papilla · H",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-left-15",
           "reference": "male"
         },
         {
           "id": "ur-male-kidney-left-16",
-          "name": "Left renal papilla \u00b7 I",
+          "name": "Left renal papilla · I",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-left-16",
           "reference": "male"
         },
         {
           "id": "ur-male-kidney-left-18",
-          "name": "Left renal pyramid \u00b7 A",
+          "name": "Left renal pyramid · A",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-left-18",
           "reference": "male"
         },
         {
           "id": "ur-male-kidney-left-19",
-          "name": "Left renal pyramid \u00b7 B",
+          "name": "Left renal pyramid · B",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-left-19",
           "reference": "male"
         },
         {
           "id": "ur-male-kidney-left-20",
-          "name": "Left renal pyramid \u00b7 C",
+          "name": "Left renal pyramid · C",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-left-20",
           "reference": "male"
         },
         {
           "id": "ur-male-kidney-left-21",
-          "name": "Left renal pyramid \u00b7 D",
+          "name": "Left renal pyramid · D",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-left-21",
           "reference": "male"
         },
         {
           "id": "ur-male-kidney-left-22",
-          "name": "Left renal pyramid \u00b7 E",
+          "name": "Left renal pyramid · E",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-left-22",
           "reference": "male"
         },
         {
           "id": "ur-male-kidney-left-23",
-          "name": "Left renal pyramid \u00b7 F",
+          "name": "Left renal pyramid · F",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-left-23",
           "reference": "male"
         },
         {
           "id": "ur-male-kidney-left-24",
-          "name": "Left renal pyramid \u00b7 G",
+          "name": "Left renal pyramid · G",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-left-24",
           "reference": "male"
         },
         {
           "id": "ur-male-kidney-left-25",
-          "name": "Left renal pyramid \u00b7 H",
+          "name": "Left renal pyramid · H",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-left-25",
           "reference": "male"
         },
         {
           "id": "ur-male-kidney-left-26",
-          "name": "Left renal pyramid \u00b7 I",
+          "name": "Left renal pyramid · I",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-left-26",
           "reference": "male"
         },
@@ -4022,121 +4022,121 @@
         },
         {
           "id": "ur-male-kidney-right-5",
-          "name": "Right renal papilla \u00b7 J",
+          "name": "Right renal papilla · J",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-right-5",
           "reference": "male"
         },
         {
           "id": "ur-male-kidney-right-6",
-          "name": "Right renal papilla \u00b7 I",
+          "name": "Right renal papilla · I",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-right-6",
           "reference": "male"
         },
         {
           "id": "ur-male-kidney-right-7",
-          "name": "Right renal papilla \u00b7 H",
+          "name": "Right renal papilla · H",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-right-7",
           "reference": "male"
         },
         {
           "id": "ur-male-kidney-right-8",
-          "name": "Right renal papilla \u00b7 G",
+          "name": "Right renal papilla · G",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-right-8",
           "reference": "male"
         },
         {
           "id": "ur-male-kidney-right-9",
-          "name": "Right renal papilla \u00b7 F",
+          "name": "Right renal papilla · F",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-right-9",
           "reference": "male"
         },
         {
           "id": "ur-male-kidney-right-10",
-          "name": "Right renal papilla \u00b7 E",
+          "name": "Right renal papilla · E",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-right-10",
           "reference": "male"
         },
         {
           "id": "ur-male-kidney-right-11",
-          "name": "Right renal papilla \u00b7 D",
+          "name": "Right renal papilla · D",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-right-11",
           "reference": "male"
         },
         {
           "id": "ur-male-kidney-right-12",
-          "name": "Right renal papilla \u00b7 C",
+          "name": "Right renal papilla · C",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-right-12",
           "reference": "male"
         },
         {
           "id": "ur-male-kidney-right-13",
-          "name": "Right renal papilla \u00b7 B",
+          "name": "Right renal papilla · B",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-right-13",
           "reference": "male"
         },
         {
           "id": "ur-male-kidney-right-14",
-          "name": "Right renal papilla \u00b7 A",
+          "name": "Right renal papilla · A",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-right-14",
           "reference": "male"
         },
         {
           "id": "ur-male-kidney-right-16",
-          "name": "Right renal pyramid \u00b7 A",
+          "name": "Right renal pyramid · A",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-right-16",
           "reference": "male"
         },
         {
           "id": "ur-male-kidney-right-17",
-          "name": "Right renal pyramid \u00b7 B",
+          "name": "Right renal pyramid · B",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-right-17",
           "reference": "male"
         },
         {
           "id": "ur-male-kidney-right-18",
-          "name": "Right renal pyramid \u00b7 C",
+          "name": "Right renal pyramid · C",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-right-18",
           "reference": "male"
         },
         {
           "id": "ur-male-kidney-right-19",
-          "name": "Right renal pyramid \u00b7 D",
+          "name": "Right renal pyramid · D",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-right-19",
           "reference": "male"
         },
         {
           "id": "ur-male-kidney-right-20",
-          "name": "Right renal pyramid \u00b7 E",
+          "name": "Right renal pyramid · E",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-right-20",
           "reference": "male"
         },
         {
           "id": "ur-male-kidney-right-21",
-          "name": "Right renal pyramid \u00b7 F",
+          "name": "Right renal pyramid · F",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-right-21",
           "reference": "male"
         },
         {
           "id": "ur-male-kidney-right-22",
-          "name": "Right renal pyramid \u00b7 G",
+          "name": "Right renal pyramid · G",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-right-22",
           "reference": "male"
         },
         {
           "id": "ur-male-kidney-right-23",
-          "name": "Right renal pyramid \u00b7 H",
+          "name": "Right renal pyramid · H",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-right-23",
           "reference": "male"
         },
         {
           "id": "ur-male-kidney-right-24",
-          "name": "Right renal pyramid \u00b7 I",
+          "name": "Right renal pyramid · I",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-right-24",
           "reference": "male"
         },
         {
           "id": "ur-male-kidney-right-25",
-          "name": "Right renal pyramid \u00b7 J",
+          "name": "Right renal pyramid · J",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-kidney-right-25",
           "reference": "male"
         },
@@ -4160,73 +4160,73 @@
         },
         {
           "id": "ur-male-ureter-left-4",
-          "name": "Left major calyx \u00b7 A",
+          "name": "Left major calyx · A",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-ureter-left-4",
           "reference": "male"
         },
         {
           "id": "ur-male-ureter-left-5",
-          "name": "Left major calyx \u00b7 B",
+          "name": "Left major calyx · B",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-ureter-left-5",
           "reference": "male"
         },
         {
           "id": "ur-male-ureter-left-6",
-          "name": "Left major calyx \u00b7 C",
+          "name": "Left major calyx · C",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-ureter-left-6",
           "reference": "male"
         },
         {
           "id": "ur-male-ureter-left-8",
-          "name": "Left minor calyx \u00b7 A",
+          "name": "Left minor calyx · A",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-ureter-left-8",
           "reference": "male"
         },
         {
           "id": "ur-male-ureter-left-9",
-          "name": "Left minor calyx \u00b7 B",
+          "name": "Left minor calyx · B",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-ureter-left-9",
           "reference": "male"
         },
         {
           "id": "ur-male-ureter-left-10",
-          "name": "Left minor calyx \u00b7 C",
+          "name": "Left minor calyx · C",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-ureter-left-10",
           "reference": "male"
         },
         {
           "id": "ur-male-ureter-left-11",
-          "name": "Left minor calyx \u00b7 D",
+          "name": "Left minor calyx · D",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-ureter-left-11",
           "reference": "male"
         },
         {
           "id": "ur-male-ureter-left-12",
-          "name": "Left minor calyx \u00b7 E",
+          "name": "Left minor calyx · E",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-ureter-left-12",
           "reference": "male"
         },
         {
           "id": "ur-male-ureter-left-13",
-          "name": "Left minor calyx \u00b7 F",
+          "name": "Left minor calyx · F",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-ureter-left-13",
           "reference": "male"
         },
         {
           "id": "ur-male-ureter-left-14",
-          "name": "Left minor calyx \u00b7 G",
+          "name": "Left minor calyx · G",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-ureter-left-14",
           "reference": "male"
         },
         {
           "id": "ur-male-ureter-left-15",
-          "name": "Left minor calyx \u00b7 H",
+          "name": "Left minor calyx · H",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-ureter-left-15",
           "reference": "male"
         },
         {
           "id": "ur-male-ureter-left-16",
-          "name": "Left minor calyx \u00b7 I",
+          "name": "Left minor calyx · I",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-ureter-left-16",
           "reference": "male"
         },
@@ -4238,67 +4238,67 @@
         },
         {
           "id": "ur-male-ureter-right-3",
-          "name": "Right major calyx \u00b7 A",
+          "name": "Right major calyx · A",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-ureter-right-3",
           "reference": "male"
         },
         {
           "id": "ur-male-ureter-right-4",
-          "name": "Right major calyx \u00b7 B",
+          "name": "Right major calyx · B",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-ureter-right-4",
           "reference": "male"
         },
         {
           "id": "ur-male-ureter-right-6",
-          "name": "Right minor calyx \u00b7 A",
+          "name": "Right minor calyx · A",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-ureter-right-6",
           "reference": "male"
         },
         {
           "id": "ur-male-ureter-right-7",
-          "name": "Right minor calyx \u00b7 B",
+          "name": "Right minor calyx · B",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-ureter-right-7",
           "reference": "male"
         },
         {
           "id": "ur-male-ureter-right-8",
-          "name": "Right minor calyx \u00b7 C",
+          "name": "Right minor calyx · C",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-ureter-right-8",
           "reference": "male"
         },
         {
           "id": "ur-male-ureter-right-9",
-          "name": "Right minor calyx \u00b7 D",
+          "name": "Right minor calyx · D",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-ureter-right-9",
           "reference": "male"
         },
         {
           "id": "ur-male-ureter-right-10",
-          "name": "Right minor calyx \u00b7 E",
+          "name": "Right minor calyx · E",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-ureter-right-10",
           "reference": "male"
         },
         {
           "id": "ur-male-ureter-right-11",
-          "name": "Right minor calyx \u00b7 F",
+          "name": "Right minor calyx · F",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-ureter-right-11",
           "reference": "male"
         },
         {
           "id": "ur-male-ureter-right-12",
-          "name": "Right minor calyx \u00b7 G",
+          "name": "Right minor calyx · G",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-ureter-right-12",
           "reference": "male"
         },
         {
           "id": "ur-male-ureter-right-13",
-          "name": "Right minor calyx \u00b7 H",
+          "name": "Right minor calyx · H",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-ureter-right-13",
           "reference": "male"
         },
         {
           "id": "ur-male-ureter-right-14",
-          "name": "Right minor calyx \u00b7 I",
+          "name": "Right minor calyx · I",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-ureter-right-14",
           "reference": "male"
         },
@@ -4322,7 +4322,7 @@
         },
         {
           "id": "ur-male-bladder-2",
-          "name": "Bladder surface \u00b7 source dome",
+          "name": "Bladder surface · source dome",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-bladder-2",
           "reference": "male"
         },
@@ -4340,7 +4340,7 @@
         },
         {
           "id": "ur-male-bladder-7",
-          "name": "Bladder surface \u00b7 source base",
+          "name": "Bladder surface · source base",
           "href": "urinary.html#stage=organs&reference=male&structure=ur-male-bladder-7",
           "reference": "male"
         },
@@ -4389,31 +4389,31 @@
         },
         {
           "id": "ht-female-papillary-anterior",
-          "name": "Papillary surface \u00b7 source anterior",
+          "name": "Papillary surface · source anterior",
           "href": "heart.html#stage=anatomy&reference=female&structure=ht-female-papillary-anterior",
           "reference": "female"
         },
         {
           "id": "ht-female-papillary-anterolateral",
-          "name": "Papillary surface \u00b7 source anterolateral",
+          "name": "Papillary surface · source anterolateral",
           "href": "heart.html#stage=anatomy&reference=female&structure=ht-female-papillary-anterolateral",
           "reference": "female"
         },
         {
           "id": "ht-female-papillary-septal",
-          "name": "Papillary surface \u00b7 source septal",
+          "name": "Papillary surface · source septal",
           "href": "heart.html#stage=anatomy&reference=female&structure=ht-female-papillary-septal",
           "reference": "female"
         },
         {
           "id": "ht-female-papillary-posterior",
-          "name": "Papillary surface \u00b7 source posterior",
+          "name": "Papillary surface · source posterior",
           "href": "heart.html#stage=anatomy&reference=female&structure=ht-female-papillary-posterior",
           "reference": "female"
         },
         {
           "id": "ht-female-papillary-posteromedial",
-          "name": "Papillary surface \u00b7 source posteromedial",
+          "name": "Papillary surface · source posteromedial",
           "href": "heart.html#stage=anatomy&reference=female&structure=ht-female-papillary-posteromedial",
           "reference": "female"
         },
@@ -4467,31 +4467,31 @@
         },
         {
           "id": "ht-male-papillary-anterior",
-          "name": "Papillary surface \u00b7 source anterior",
+          "name": "Papillary surface · source anterior",
           "href": "heart.html#stage=anatomy&reference=male&structure=ht-male-papillary-anterior",
           "reference": "male"
         },
         {
           "id": "ht-male-papillary-anterolateral",
-          "name": "Papillary surface \u00b7 source anterolateral",
+          "name": "Papillary surface · source anterolateral",
           "href": "heart.html#stage=anatomy&reference=male&structure=ht-male-papillary-anterolateral",
           "reference": "male"
         },
         {
           "id": "ht-male-papillary-septal",
-          "name": "Papillary surface \u00b7 source septal",
+          "name": "Papillary surface · source septal",
           "href": "heart.html#stage=anatomy&reference=male&structure=ht-male-papillary-septal",
           "reference": "male"
         },
         {
           "id": "ht-male-papillary-posterior",
-          "name": "Papillary surface \u00b7 source posterior",
+          "name": "Papillary surface · source posterior",
           "href": "heart.html#stage=anatomy&reference=male&structure=ht-male-papillary-posterior",
           "reference": "male"
         },
         {
           "id": "ht-male-papillary-posteromedial",
-          "name": "Papillary surface \u00b7 source posteromedial",
+          "name": "Papillary surface · source posteromedial",
           "href": "heart.html#stage=anatomy&reference=male&structure=ht-male-papillary-posteromedial",
           "reference": "male"
         },
@@ -5056,7 +5056,7 @@
         },
         {
           "id": "lu-male-16",
-          "name": "Source segment surface \u00b7 unresolved identity",
+          "name": "Source segment surface · unresolved identity",
           "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-16",
           "reference": "male"
         },
@@ -5146,7 +5146,7 @@
         },
         {
           "id": "lu-male-37",
-          "name": "Trachea \u00b7 source name only",
+          "name": "Trachea · source name only",
           "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-37",
           "reference": "male"
         },
@@ -5260,7 +5260,7 @@
         },
         {
           "id": "lu-male-63",
-          "name": "Left lingular bronchus \u00b7 source name only",
+          "name": "Left lingular bronchus · source name only",
           "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-63",
           "reference": "male"
         },
@@ -5368,19 +5368,19 @@
         },
         {
           "id": "lu-male-84",
-          "name": "Source airway \u00b7 apical-name conflict",
+          "name": "Source airway · apical-name conflict",
           "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-84",
           "reference": "male"
         },
         {
           "id": "lu-male-85",
-          "name": "Source airway \u00b7 anterior-basal-name conflict",
+          "name": "Source airway · anterior-basal-name conflict",
           "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-85",
           "reference": "male"
         },
         {
           "id": "lu-male-86",
-          "name": "Bronchus \u00b7 unspecified source object",
+          "name": "Bronchus · unspecified source object",
           "href": "lungs.html#stage=anatomy&reference=male&structure=lu-male-86",
           "reference": "male"
         },
@@ -5434,19 +5434,19 @@
         },
         {
           "id": "lu-s-ventilation",
-          "name": "Ventilation \u00b7 air movement",
+          "name": "Ventilation · air movement",
           "href": "lungs.html#stage=exchange&part=lu-s-ventilation",
           "reference": null
         },
         {
           "id": "lu-s-diffusion",
-          "name": "Diffusion \u00b7 gas transfer",
+          "name": "Diffusion · gas transfer",
           "href": "lungs.html#stage=exchange&part=lu-s-diffusion",
           "reference": null
         },
         {
           "id": "lu-s-perfusion",
-          "name": "Perfusion \u00b7 blood movement",
+          "name": "Perfusion · blood movement",
           "href": "lungs.html#stage=exchange&part=lu-s-perfusion",
           "reference": null
         }
@@ -5519,25 +5519,25 @@
         },
         {
           "id": "lv-female-14",
-          "name": "Left anterolateral segment \u00b7 source name only",
+          "name": "Left anterolateral segment · source name only",
           "href": "liver.html#stage=anatomy&reference=female&structure=lv-female-14",
           "reference": "female"
         },
         {
           "id": "lv-female-15",
-          "name": "Left superomedial segment \u00b7 source name only",
+          "name": "Left superomedial segment · source name only",
           "href": "liver.html#stage=anatomy&reference=female&structure=lv-female-15",
           "reference": "female"
         },
         {
           "id": "lv-female-17",
-          "name": "Left superomedial segment1 \u00b7 source name only",
+          "name": "Left superomedial segment1 · source name only",
           "href": "liver.html#stage=anatomy&reference=female&structure=lv-female-17",
           "reference": "female"
         },
         {
           "id": "lv-female-18",
-          "name": "Left inferomedial segment \u00b7 source name only",
+          "name": "Left inferomedial segment · source name only",
           "href": "liver.html#stage=anatomy&reference=female&structure=lv-female-18",
           "reference": "female"
         },
@@ -5549,25 +5549,25 @@
         },
         {
           "id": "lv-female-21",
-          "name": "Right anterosuperior segment \u00b7 source name only",
+          "name": "Right anterosuperior segment · source name only",
           "href": "liver.html#stage=anatomy&reference=female&structure=lv-female-21",
           "reference": "female"
         },
         {
           "id": "lv-female-22",
-          "name": "Right posteroinferior segment \u00b7 source name only",
+          "name": "Right posteroinferior segment · source name only",
           "href": "liver.html#stage=anatomy&reference=female&structure=lv-female-22",
           "reference": "female"
         },
         {
           "id": "lv-female-23",
-          "name": "Right posterosuperior segment \u00b7 source name only",
+          "name": "Right posterosuperior segment · source name only",
           "href": "liver.html#stage=anatomy&reference=female&structure=lv-female-23",
           "reference": "female"
         },
         {
           "id": "lv-female-24",
-          "name": "Right anteroinferior segment \u00b7 source name only",
+          "name": "Right anteroinferior segment · source name only",
           "href": "liver.html#stage=anatomy&reference=female&structure=lv-female-24",
           "reference": "female"
         },
@@ -5681,49 +5681,49 @@
         },
         {
           "id": "lv-male-14",
-          "name": "Right posteroinferior segment \u00b7 source name only",
+          "name": "Right posteroinferior segment · source name only",
           "href": "liver.html#stage=anatomy&reference=male&structure=lv-male-14",
           "reference": "male"
         },
         {
           "id": "lv-male-15",
-          "name": "Right posterosuperior segment \u00b7 source name only",
+          "name": "Right posterosuperior segment · source name only",
           "href": "liver.html#stage=anatomy&reference=male&structure=lv-male-15",
           "reference": "male"
         },
         {
           "id": "lv-male-16",
-          "name": "Right anterosuperior segment \u00b7 source name only",
+          "name": "Right anterosuperior segment · source name only",
           "href": "liver.html#stage=anatomy&reference=male&structure=lv-male-16",
           "reference": "male"
         },
         {
           "id": "lv-male-17",
-          "name": "Right anteroinferior segment \u00b7 source name only",
+          "name": "Right anteroinferior segment · source name only",
           "href": "liver.html#stage=anatomy&reference=male&structure=lv-male-17",
           "reference": "male"
         },
         {
           "id": "lv-male-20",
-          "name": "Left anterolateral segment \u00b7 source name only",
+          "name": "Left anterolateral segment · source name only",
           "href": "liver.html#stage=anatomy&reference=male&structure=lv-male-20",
           "reference": "male"
         },
         {
           "id": "lv-male-21",
-          "name": "Left posterolateral segment \u00b7 source name only",
+          "name": "Left posterolateral segment · source name only",
           "href": "liver.html#stage=anatomy&reference=male&structure=lv-male-21",
           "reference": "male"
         },
         {
           "id": "lv-male-23",
-          "name": "Left superiomedial segment \u00b7 source name only",
+          "name": "Left superiomedial segment · source name only",
           "href": "liver.html#stage=anatomy&reference=male&structure=lv-male-23",
           "reference": "male"
         },
         {
           "id": "lv-male-24",
-          "name": "Left inferomedial segment \u00b7 source name only",
+          "name": "Left inferomedial segment · source name only",
           "href": "liver.html#stage=anatomy&reference=male&structure=lv-male-24",
           "reference": "male"
         },
@@ -5964,13 +5964,13 @@
         },
         {
           "id": "pc-s-beta",
-          "name": "Beta cell \u00b7 insulin",
+          "name": "Beta cell · insulin",
           "href": "pancreas.html#stage=micro&part=pc-s-beta",
           "reference": null
         },
         {
           "id": "pc-s-alpha",
-          "name": "Alpha cell \u00b7 glucagon",
+          "name": "Alpha cell · glucagon",
           "href": "pancreas.html#stage=micro&part=pc-s-alpha",
           "reference": null
         },
@@ -5995,7 +5995,7 @@
       "targets": [
         {
           "id": "si-female-2",
-          "name": "Superior part of duodenum \u00b7 qualified source",
+          "name": "Superior part of duodenum · qualified source",
           "href": "intestine.html#stage=anatomy&reference=female&structure=si-female-2",
           "reference": "female"
         },
@@ -6085,7 +6085,7 @@
         },
         {
           "id": "si-male-8",
-          "name": "Superior part of duodenum \u00b7 qualified source",
+          "name": "Superior part of duodenum · qualified source",
           "href": "intestine.html#stage=anatomy&reference=male&structure=si-male-8",
           "reference": "male"
         },
@@ -6103,7 +6103,7 @@
         },
         {
           "id": "si-male-11",
-          "name": "Duodenal papilla \u00b7 qualified source",
+          "name": "Duodenal papilla · qualified source",
           "href": "intestine.html#stage=anatomy&reference=male&structure=si-male-11",
           "reference": "male"
         },
@@ -6332,7 +6332,7 @@
         },
         {
           "id": "co-s-colonocyte",
-          "name": "Absorptive cell \u00b7 colonocyte",
+          "name": "Absorptive cell · colonocyte",
           "href": "colon.html#stage=micro&part=co-s-colonocyte",
           "reference": null
         },
@@ -6423,7 +6423,7 @@
         },
         {
           "id": "st-s-mucus",
-          "name": "Mucus\u2013bicarbonate protection",
+          "name": "Mucus–bicarbonate protection",
           "href": "stomach.html#stage=micro&part=st-s-mucus",
           "reference": null
         },
@@ -6447,7 +6447,7 @@
         },
         {
           "id": "st-s-pepsinogen",
-          "name": "Pepsinogen \u2192 pepsin context",
+          "name": "Pepsinogen → pepsin context",
           "href": "stomach.html#stage=micro&part=st-s-pepsinogen",
           "reference": null
         },
@@ -6762,7 +6762,7 @@
         },
         {
           "id": "ln-female-7",
-          "name": "Unresolved vascular aggregate \u00b7 Yao_blood_vasculature",
+          "name": "Unresolved vascular aggregate · Yao_blood_vasculature",
           "href": "lymph.html#stage=anatomy&reference=female&structure=ln-female-7",
           "reference": "female"
         },
@@ -6804,7 +6804,7 @@
         },
         {
           "id": "ln-male-7",
-          "name": "Unresolved vascular aggregate \u00b7 Yao_blood_vasculature",
+          "name": "Unresolved vascular aggregate · Yao_blood_vasculature",
           "href": "lymph.html#stage=anatomy&reference=male&structure=ln-male-7",
           "reference": "male"
         },
@@ -6987,7 +6987,7 @@
     },
     {
       "id": "thyroid",
-      "title": "Thyroid concepts \u00b7 source geometry gap",
+      "title": "Thyroid concepts · source geometry gap",
       "href": "thyroid.html",
       "targets": [
         {
@@ -7247,241 +7247,241 @@
       "targets": [
         {
           "id": "br-female-11",
-          "name": "Left putamen \u00b7 left atlas object",
+          "name": "Left putamen · left atlas object",
           "href": "brain.html#stage=anatomy&reference=female&structure=br-female-11",
           "reference": "female"
         },
         {
           "id": "br-female-52",
-          "name": "Corpus callosum \u00b7 left atlas object",
+          "name": "Corpus callosum · left atlas object",
           "href": "brain.html#stage=anatomy&reference=female&structure=br-female-52",
           "reference": "female"
         },
         {
           "id": "br-female-65",
-          "name": "Precentral gyrus \u00b7 left atlas object",
+          "name": "Precentral gyrus · left atlas object",
           "href": "brain.html#stage=anatomy&reference=female&structure=br-female-65",
           "reference": "female"
         },
         {
           "id": "br-female-66",
-          "name": "Superior frontal gyrus \u00b7 left atlas object",
+          "name": "Superior frontal gyrus · left atlas object",
           "href": "brain.html#stage=anatomy&reference=female&structure=br-female-66",
           "reference": "female"
         },
         {
           "id": "br-female-77",
-          "name": "Postcentral gyrus \u00b7 left atlas object",
+          "name": "Postcentral gyrus · left atlas object",
           "href": "brain.html#stage=anatomy&reference=female&structure=br-female-77",
           "reference": "female"
         },
         {
           "id": "br-female-83",
-          "name": "Superior temporal gyrus \u00b7 left atlas object",
+          "name": "Superior temporal gyrus · left atlas object",
           "href": "brain.html#stage=anatomy&reference=female&structure=br-female-83",
           "reference": "female"
         },
         {
           "id": "br-female-92",
-          "name": "Cuneus cortex \u00b7 left atlas object",
+          "name": "Cuneus cortex · left atlas object",
           "href": "brain.html#stage=anatomy&reference=female&structure=br-female-92",
           "reference": "female"
         },
         {
           "id": "br-female-112",
-          "name": "Superior colliculus \u00b7 left atlas object",
+          "name": "Superior colliculus · left atlas object",
           "href": "brain.html#stage=anatomy&reference=female&structure=br-female-112",
           "reference": "female"
         },
         {
           "id": "br-female-119",
-          "name": "Pontine tegmentum \u00b7 left atlas object",
+          "name": "Pontine tegmentum · left atlas object",
           "href": "brain.html#stage=anatomy&reference=female&structure=br-female-119",
           "reference": "female"
         },
         {
           "id": "br-female-147",
-          "name": "Right putamen \u00b7 right atlas object",
+          "name": "Right putamen · right atlas object",
           "href": "brain.html#stage=anatomy&reference=female&structure=br-female-147",
           "reference": "female"
         },
         {
           "id": "br-female-186",
-          "name": "Corpus callosum \u00b7 right atlas object",
+          "name": "Corpus callosum · right atlas object",
           "href": "brain.html#stage=anatomy&reference=female&structure=br-female-186",
           "reference": "female"
         },
         {
           "id": "br-female-199",
-          "name": "Precentral gyrus \u00b7 right atlas object",
+          "name": "Precentral gyrus · right atlas object",
           "href": "brain.html#stage=anatomy&reference=female&structure=br-female-199",
           "reference": "female"
         },
         {
           "id": "br-female-200",
-          "name": "Superior frontal gyrus \u00b7 right atlas object",
+          "name": "Superior frontal gyrus · right atlas object",
           "href": "brain.html#stage=anatomy&reference=female&structure=br-female-200",
           "reference": "female"
         },
         {
           "id": "br-female-211",
-          "name": "Postcentral gyrus \u00b7 right atlas object",
+          "name": "Postcentral gyrus · right atlas object",
           "href": "brain.html#stage=anatomy&reference=female&structure=br-female-211",
           "reference": "female"
         },
         {
           "id": "br-female-217",
-          "name": "Superior temporal gyrus \u00b7 right atlas object",
+          "name": "Superior temporal gyrus · right atlas object",
           "href": "brain.html#stage=anatomy&reference=female&structure=br-female-217",
           "reference": "female"
         },
         {
           "id": "br-female-226",
-          "name": "Cuneus cortex \u00b7 right atlas object",
+          "name": "Cuneus cortex · right atlas object",
           "href": "brain.html#stage=anatomy&reference=female&structure=br-female-226",
           "reference": "female"
         },
         {
           "id": "br-female-247",
-          "name": "Superior colliculus \u00b7 right atlas object",
+          "name": "Superior colliculus · right atlas object",
           "href": "brain.html#stage=anatomy&reference=female&structure=br-female-247",
           "reference": "female"
         },
         {
           "id": "br-female-255",
-          "name": "Pontine tegmentum \u00b7 right atlas object",
+          "name": "Pontine tegmentum · right atlas object",
           "href": "brain.html#stage=anatomy&reference=female&structure=br-female-255",
           "reference": "female"
         },
         {
           "id": "br-female-274",
-          "name": "Hypothalamus \u00b7 left atlas object",
+          "name": "Hypothalamus · left atlas object",
           "href": "brain.html#stage=anatomy&reference=female&structure=br-female-274",
           "reference": "female"
         },
         {
           "id": "br-female-275",
-          "name": "Hypothalamus \u00b7 right atlas object",
+          "name": "Hypothalamus · right atlas object",
           "href": "brain.html#stage=anatomy&reference=female&structure=br-female-275",
           "reference": "female"
         },
         {
           "id": "br-male-10",
-          "name": "Left putamen \u00b7 left atlas object",
+          "name": "Left putamen · left atlas object",
           "href": "brain.html#stage=anatomy&reference=male&structure=br-male-10",
           "reference": "male"
         },
         {
           "id": "br-male-51",
-          "name": "Corpus callosum \u00b7 left atlas object",
+          "name": "Corpus callosum · left atlas object",
           "href": "brain.html#stage=anatomy&reference=male&structure=br-male-51",
           "reference": "male"
         },
         {
           "id": "br-male-64",
-          "name": "Precentral gyrus \u00b7 left atlas object",
+          "name": "Precentral gyrus · left atlas object",
           "href": "brain.html#stage=anatomy&reference=male&structure=br-male-64",
           "reference": "male"
         },
         {
           "id": "br-male-65",
-          "name": "Superior frontal gyrus \u00b7 left atlas object",
+          "name": "Superior frontal gyrus · left atlas object",
           "href": "brain.html#stage=anatomy&reference=male&structure=br-male-65",
           "reference": "male"
         },
         {
           "id": "br-male-76",
-          "name": "Postcentral gyrus \u00b7 left atlas object",
+          "name": "Postcentral gyrus · left atlas object",
           "href": "brain.html#stage=anatomy&reference=male&structure=br-male-76",
           "reference": "male"
         },
         {
           "id": "br-male-82",
-          "name": "Superior temporal gyrus \u00b7 left atlas object",
+          "name": "Superior temporal gyrus · left atlas object",
           "href": "brain.html#stage=anatomy&reference=male&structure=br-male-82",
           "reference": "male"
         },
         {
           "id": "br-male-91",
-          "name": "Cuneus cortex \u00b7 left atlas object",
+          "name": "Cuneus cortex · left atlas object",
           "href": "brain.html#stage=anatomy&reference=male&structure=br-male-91",
           "reference": "male"
         },
         {
           "id": "br-male-111",
-          "name": "Superior colliculus \u00b7 left atlas object",
+          "name": "Superior colliculus · left atlas object",
           "href": "brain.html#stage=anatomy&reference=male&structure=br-male-111",
           "reference": "male"
         },
         {
           "id": "br-male-118",
-          "name": "Pontine tegmentum \u00b7 left atlas object",
+          "name": "Pontine tegmentum · left atlas object",
           "href": "brain.html#stage=anatomy&reference=male&structure=br-male-118",
           "reference": "male"
         },
         {
           "id": "br-male-146",
-          "name": "Right putamen \u00b7 right atlas object",
+          "name": "Right putamen · right atlas object",
           "href": "brain.html#stage=anatomy&reference=male&structure=br-male-146",
           "reference": "male"
         },
         {
           "id": "br-male-185",
-          "name": "Corpus callosum \u00b7 right atlas object",
+          "name": "Corpus callosum · right atlas object",
           "href": "brain.html#stage=anatomy&reference=male&structure=br-male-185",
           "reference": "male"
         },
         {
           "id": "br-male-198",
-          "name": "Precentral gyrus \u00b7 right atlas object",
+          "name": "Precentral gyrus · right atlas object",
           "href": "brain.html#stage=anatomy&reference=male&structure=br-male-198",
           "reference": "male"
         },
         {
           "id": "br-male-199",
-          "name": "Superior frontal gyrus \u00b7 right atlas object",
+          "name": "Superior frontal gyrus · right atlas object",
           "href": "brain.html#stage=anatomy&reference=male&structure=br-male-199",
           "reference": "male"
         },
         {
           "id": "br-male-210",
-          "name": "Postcentral gyrus \u00b7 right atlas object",
+          "name": "Postcentral gyrus · right atlas object",
           "href": "brain.html#stage=anatomy&reference=male&structure=br-male-210",
           "reference": "male"
         },
         {
           "id": "br-male-216",
-          "name": "Superior temporal gyrus \u00b7 right atlas object",
+          "name": "Superior temporal gyrus · right atlas object",
           "href": "brain.html#stage=anatomy&reference=male&structure=br-male-216",
           "reference": "male"
         },
         {
           "id": "br-male-225",
-          "name": "Cuneus cortex \u00b7 right atlas object",
+          "name": "Cuneus cortex · right atlas object",
           "href": "brain.html#stage=anatomy&reference=male&structure=br-male-225",
           "reference": "male"
         },
         {
           "id": "br-male-246",
-          "name": "Superior colliculus \u00b7 right atlas object",
+          "name": "Superior colliculus · right atlas object",
           "href": "brain.html#stage=anatomy&reference=male&structure=br-male-246",
           "reference": "male"
         },
         {
           "id": "br-male-254",
-          "name": "Pontine tegmentum \u00b7 right atlas object",
+          "name": "Pontine tegmentum · right atlas object",
           "href": "brain.html#stage=anatomy&reference=male&structure=br-male-254",
           "reference": "male"
         },
         {
           "id": "br-male-273",
-          "name": "Hypothalamus \u00b7 left atlas object",
+          "name": "Hypothalamus · left atlas object",
           "href": "brain.html#stage=anatomy&reference=male&structure=br-male-273",
           "reference": "male"
         },
         {
           "id": "br-male-274",
-          "name": "Hypothalamus \u00b7 right atlas object",
+          "name": "Hypothalamus · right atlas object",
           "href": "brain.html#stage=anatomy&reference=male&structure=br-male-274",
           "reference": "male"
         },
@@ -7708,7 +7708,7 @@
     },
     {
       "id": "adenovirus",
-      "title": "Adenovirus D37 \u00b7 an attachment example",
+      "title": "Adenovirus D37 · an attachment example",
       "href": "molecular.html#entry=adenovirus",
       "targets": [
         {
@@ -7842,7 +7842,7 @@
         },
         {
           "id": "lung-diffusion",
-          "name": "Which process transfers oxygen across the air\u2013blood interface?",
+          "name": "Which process transfers oxygen across the air–blood interface?",
           "href": "learn.html#mode=practice&question=lung-diffusion",
           "reference": null
         },
@@ -8118,7 +8118,7 @@
         },
         {
           "id": "adrenal-control",
-          "name": "Which input\u2013output pairing fits the medulla?",
+          "name": "Which input–output pairing fits the medulla?",
           "href": "learn.html#mode=practice&question=adrenal-control",
           "reference": null
         },
@@ -8142,7 +8142,7 @@
         },
         {
           "id": "pituitary-tsh",
-          "name": "Which anterior cell\u2013output pairing is correct?",
+          "name": "Which anterior cell–output pairing is correct?",
           "href": "learn.html#mode=practice&question=pituitary-tsh",
           "reference": null
         },
@@ -8179,355 +8179,355 @@
       "targets": [
         {
           "id": "sc-female-1",
-          "name": "C1 cord segment \u00b7 female",
+          "name": "C1 cord segment · female",
           "href": "spinal.html#structure=sc-female-1",
           "reference": "hra-spinal-female"
         },
         {
           "id": "sc-female-2",
-          "name": "C2 cord segment \u00b7 female",
+          "name": "C2 cord segment · female",
           "href": "spinal.html#structure=sc-female-2",
           "reference": "hra-spinal-female"
         },
         {
           "id": "sc-female-3",
-          "name": "C3 cord segment \u00b7 female",
+          "name": "C3 cord segment · female",
           "href": "spinal.html#structure=sc-female-3",
           "reference": "hra-spinal-female"
         },
         {
           "id": "sc-female-4",
-          "name": "C4 cord segment \u00b7 female",
+          "name": "C4 cord segment · female",
           "href": "spinal.html#structure=sc-female-4",
           "reference": "hra-spinal-female"
         },
         {
           "id": "sc-female-5",
-          "name": "C5 cord segment \u00b7 female",
+          "name": "C5 cord segment · female",
           "href": "spinal.html#structure=sc-female-5",
           "reference": "hra-spinal-female"
         },
         {
           "id": "sc-female-6",
-          "name": "C6 cord segment \u00b7 female",
+          "name": "C6 cord segment · female",
           "href": "spinal.html#structure=sc-female-6",
           "reference": "hra-spinal-female"
         },
         {
           "id": "sc-female-7",
-          "name": "C7 cord segment \u00b7 female",
+          "name": "C7 cord segment · female",
           "href": "spinal.html#structure=sc-female-7",
           "reference": "hra-spinal-female"
         },
         {
           "id": "sc-female-8",
-          "name": "C8 cord segment \u00b7 female",
+          "name": "C8 cord segment · female",
           "href": "spinal.html#structure=sc-female-8",
           "reference": "hra-spinal-female"
         },
         {
           "id": "sc-female-9",
-          "name": "T1 cord segment \u00b7 female",
+          "name": "T1 cord segment · female",
           "href": "spinal.html#structure=sc-female-9",
           "reference": "hra-spinal-female"
         },
         {
           "id": "sc-female-10",
-          "name": "T2 cord segment \u00b7 female",
+          "name": "T2 cord segment · female",
           "href": "spinal.html#structure=sc-female-10",
           "reference": "hra-spinal-female"
         },
         {
           "id": "sc-female-11",
-          "name": "T3 cord segment \u00b7 female",
+          "name": "T3 cord segment · female",
           "href": "spinal.html#structure=sc-female-11",
           "reference": "hra-spinal-female"
         },
         {
           "id": "sc-female-12",
-          "name": "T4 cord segment \u00b7 female",
+          "name": "T4 cord segment · female",
           "href": "spinal.html#structure=sc-female-12",
           "reference": "hra-spinal-female"
         },
         {
           "id": "sc-female-13",
-          "name": "T5 cord segment \u00b7 female",
+          "name": "T5 cord segment · female",
           "href": "spinal.html#structure=sc-female-13",
           "reference": "hra-spinal-female"
         },
         {
           "id": "sc-female-16",
-          "name": "T6 cord segment \u00b7 female",
+          "name": "T6 cord segment · female",
           "href": "spinal.html#structure=sc-female-16",
           "reference": "hra-spinal-female"
         },
         {
           "id": "sc-female-14",
-          "name": "T7 cord segment \u00b7 female",
+          "name": "T7 cord segment · female",
           "href": "spinal.html#structure=sc-female-14",
           "reference": "hra-spinal-female"
         },
         {
           "id": "sc-female-15",
-          "name": "T8 cord segment \u00b7 female",
+          "name": "T8 cord segment · female",
           "href": "spinal.html#structure=sc-female-15",
           "reference": "hra-spinal-female"
         },
         {
           "id": "sc-female-17",
-          "name": "T9 cord segment \u00b7 female",
+          "name": "T9 cord segment · female",
           "href": "spinal.html#structure=sc-female-17",
           "reference": "hra-spinal-female"
         },
         {
           "id": "sc-female-18",
-          "name": "T10 cord segment \u00b7 female",
+          "name": "T10 cord segment · female",
           "href": "spinal.html#structure=sc-female-18",
           "reference": "hra-spinal-female"
         },
         {
           "id": "sc-female-19",
-          "name": "T11 cord segment \u00b7 female",
+          "name": "T11 cord segment · female",
           "href": "spinal.html#structure=sc-female-19",
           "reference": "hra-spinal-female"
         },
         {
           "id": "sc-female-20",
-          "name": "T12 cord segment \u00b7 female",
+          "name": "T12 cord segment · female",
           "href": "spinal.html#structure=sc-female-20",
           "reference": "hra-spinal-female"
         },
         {
           "id": "sc-female-21",
-          "name": "L1 cord segment \u00b7 female",
+          "name": "L1 cord segment · female",
           "href": "spinal.html#structure=sc-female-21",
           "reference": "hra-spinal-female"
         },
         {
           "id": "sc-female-22",
-          "name": "L2 cord segment \u00b7 female",
+          "name": "L2 cord segment · female",
           "href": "spinal.html#structure=sc-female-22",
           "reference": "hra-spinal-female"
         },
         {
           "id": "sc-female-23",
-          "name": "L3 cord segment \u00b7 female",
+          "name": "L3 cord segment · female",
           "href": "spinal.html#structure=sc-female-23",
           "reference": "hra-spinal-female"
         },
         {
           "id": "sc-female-24",
-          "name": "L4 cord segment \u00b7 female",
+          "name": "L4 cord segment · female",
           "href": "spinal.html#structure=sc-female-24",
           "reference": "hra-spinal-female"
         },
         {
           "id": "sc-female-25",
-          "name": "L5 cord segment \u00b7 female",
+          "name": "L5 cord segment · female",
           "href": "spinal.html#structure=sc-female-25",
           "reference": "hra-spinal-female"
         },
         {
           "id": "sc-female-26",
-          "name": "S1 cord segment \u00b7 female",
+          "name": "S1 cord segment · female",
           "href": "spinal.html#structure=sc-female-26",
           "reference": "hra-spinal-female"
         },
         {
           "id": "sc-female-27",
-          "name": "S2 cord segment \u00b7 female",
+          "name": "S2 cord segment · female",
           "href": "spinal.html#structure=sc-female-27",
           "reference": "hra-spinal-female"
         },
         {
           "id": "sc-female-28",
-          "name": "S3 cord segment \u00b7 female",
+          "name": "S3 cord segment · female",
           "href": "spinal.html#structure=sc-female-28",
           "reference": "hra-spinal-female"
         },
         {
           "id": "sc-female-29",
-          "name": "S4 cord segment \u00b7 female",
+          "name": "S4 cord segment · female",
           "href": "spinal.html#structure=sc-female-29",
           "reference": "hra-spinal-female"
         },
         {
           "id": "sc-male-1",
-          "name": "C1 cord segment \u00b7 male",
+          "name": "C1 cord segment · male",
           "href": "spinal.html#structure=sc-male-1",
           "reference": "hra-spinal-male"
         },
         {
           "id": "sc-male-2",
-          "name": "C2 cord segment \u00b7 male",
+          "name": "C2 cord segment · male",
           "href": "spinal.html#structure=sc-male-2",
           "reference": "hra-spinal-male"
         },
         {
           "id": "sc-male-3",
-          "name": "C3 cord segment \u00b7 male",
+          "name": "C3 cord segment · male",
           "href": "spinal.html#structure=sc-male-3",
           "reference": "hra-spinal-male"
         },
         {
           "id": "sc-male-4",
-          "name": "C4 cord segment \u00b7 male",
+          "name": "C4 cord segment · male",
           "href": "spinal.html#structure=sc-male-4",
           "reference": "hra-spinal-male"
         },
         {
           "id": "sc-male-5",
-          "name": "C5 cord segment \u00b7 male",
+          "name": "C5 cord segment · male",
           "href": "spinal.html#structure=sc-male-5",
           "reference": "hra-spinal-male"
         },
         {
           "id": "sc-male-6",
-          "name": "C6 cord segment \u00b7 male",
+          "name": "C6 cord segment · male",
           "href": "spinal.html#structure=sc-male-6",
           "reference": "hra-spinal-male"
         },
         {
           "id": "sc-male-7",
-          "name": "C7 cord segment \u00b7 male",
+          "name": "C7 cord segment · male",
           "href": "spinal.html#structure=sc-male-7",
           "reference": "hra-spinal-male"
         },
         {
           "id": "sc-male-8",
-          "name": "C8 cord segment \u00b7 male",
+          "name": "C8 cord segment · male",
           "href": "spinal.html#structure=sc-male-8",
           "reference": "hra-spinal-male"
         },
         {
           "id": "sc-male-9",
-          "name": "T1 cord segment \u00b7 male",
+          "name": "T1 cord segment · male",
           "href": "spinal.html#structure=sc-male-9",
           "reference": "hra-spinal-male"
         },
         {
           "id": "sc-male-10",
-          "name": "T2 cord segment \u00b7 male",
+          "name": "T2 cord segment · male",
           "href": "spinal.html#structure=sc-male-10",
           "reference": "hra-spinal-male"
         },
         {
           "id": "sc-male-11",
-          "name": "T3 cord segment \u00b7 male",
+          "name": "T3 cord segment · male",
           "href": "spinal.html#structure=sc-male-11",
           "reference": "hra-spinal-male"
         },
         {
           "id": "sc-male-12",
-          "name": "T4 cord segment \u00b7 male",
+          "name": "T4 cord segment · male",
           "href": "spinal.html#structure=sc-male-12",
           "reference": "hra-spinal-male"
         },
         {
           "id": "sc-male-13",
-          "name": "T5 cord segment \u00b7 male",
+          "name": "T5 cord segment · male",
           "href": "spinal.html#structure=sc-male-13",
           "reference": "hra-spinal-male"
         },
         {
           "id": "sc-male-14",
-          "name": "T6 cord segment \u00b7 male",
+          "name": "T6 cord segment · male",
           "href": "spinal.html#structure=sc-male-14",
           "reference": "hra-spinal-male"
         },
         {
           "id": "sc-male-15",
-          "name": "T7 cord segment \u00b7 male",
+          "name": "T7 cord segment · male",
           "href": "spinal.html#structure=sc-male-15",
           "reference": "hra-spinal-male"
         },
         {
           "id": "sc-male-16",
-          "name": "T8 cord segment \u00b7 male",
+          "name": "T8 cord segment · male",
           "href": "spinal.html#structure=sc-male-16",
           "reference": "hra-spinal-male"
         },
         {
           "id": "sc-male-17",
-          "name": "T9 cord segment \u00b7 male",
+          "name": "T9 cord segment · male",
           "href": "spinal.html#structure=sc-male-17",
           "reference": "hra-spinal-male"
         },
         {
           "id": "sc-male-18",
-          "name": "T10 cord segment \u00b7 male",
+          "name": "T10 cord segment · male",
           "href": "spinal.html#structure=sc-male-18",
           "reference": "hra-spinal-male"
         },
         {
           "id": "sc-male-19",
-          "name": "T11 cord segment \u00b7 male",
+          "name": "T11 cord segment · male",
           "href": "spinal.html#structure=sc-male-19",
           "reference": "hra-spinal-male"
         },
         {
           "id": "sc-male-20",
-          "name": "T12 cord segment \u00b7 male",
+          "name": "T12 cord segment · male",
           "href": "spinal.html#structure=sc-male-20",
           "reference": "hra-spinal-male"
         },
         {
           "id": "sc-male-21",
-          "name": "L1 cord segment \u00b7 male",
+          "name": "L1 cord segment · male",
           "href": "spinal.html#structure=sc-male-21",
           "reference": "hra-spinal-male"
         },
         {
           "id": "sc-male-22",
-          "name": "L2 cord segment \u00b7 male",
+          "name": "L2 cord segment · male",
           "href": "spinal.html#structure=sc-male-22",
           "reference": "hra-spinal-male"
         },
         {
           "id": "sc-male-23",
-          "name": "L3 cord segment \u00b7 male",
+          "name": "L3 cord segment · male",
           "href": "spinal.html#structure=sc-male-23",
           "reference": "hra-spinal-male"
         },
         {
           "id": "sc-male-24",
-          "name": "L4 cord segment \u00b7 male",
+          "name": "L4 cord segment · male",
           "href": "spinal.html#structure=sc-male-24",
           "reference": "hra-spinal-male"
         },
         {
           "id": "sc-male-25",
-          "name": "L5 cord segment \u00b7 male",
+          "name": "L5 cord segment · male",
           "href": "spinal.html#structure=sc-male-25",
           "reference": "hra-spinal-male"
         },
         {
           "id": "sc-male-26",
-          "name": "S1 cord segment \u00b7 male",
+          "name": "S1 cord segment · male",
           "href": "spinal.html#structure=sc-male-26",
           "reference": "hra-spinal-male"
         },
         {
           "id": "sc-male-27",
-          "name": "S2 cord segment \u00b7 male",
+          "name": "S2 cord segment · male",
           "href": "spinal.html#structure=sc-male-27",
           "reference": "hra-spinal-male"
         },
         {
           "id": "sc-male-28",
-          "name": "S3 cord segment \u00b7 male",
+          "name": "S3 cord segment · male",
           "href": "spinal.html#structure=sc-male-28",
           "reference": "hra-spinal-male"
         },
         {
           "id": "sc-male-29",
-          "name": "S4 cord segment \u00b7 male",
+          "name": "S4 cord segment · male",
           "href": "spinal.html#structure=sc-male-29",
           "reference": "hra-spinal-male"
         },
         {
           "id": "sc-male-30",
-          "name": "S5 cord segment \u00b7 male",
+          "name": "S5 cord segment · male",
           "href": "spinal.html#structure=sc-male-30",
           "reference": "hra-spinal-male"
         },
@@ -8563,7 +8563,7 @@
         },
         {
           "id": "sc-s-dorsal-root",
-          "name": "Dorsal root \u00b7 sensory entry",
+          "name": "Dorsal root · sensory entry",
           "href": "spinal.html#stage=micro&part=sc-s-dorsal-root",
           "reference": "yale-spinal-cord"
         },
@@ -8575,7 +8575,7 @@
         },
         {
           "id": "sc-s-ventral-root",
-          "name": "Ventral root \u00b7 motor exit",
+          "name": "Ventral root · motor exit",
           "href": "spinal.html#stage=micro&part=sc-s-ventral-root",
           "reference": "yale-spinal-cord"
         },
@@ -8654,7 +8654,7 @@
         },
         {
           "id": "ut-female-u-4",
-          "name": "Unidentified uterus-file object \u00b7 node 4",
+          "name": "Unidentified uterus-file object · node 4",
           "href": "uterus.html#structure=ut-female-u-4",
           "reference": "hra-uterus"
         },
@@ -9004,7 +9004,7 @@
         },
         {
           "id": "te-s-junction",
-          "name": "Sertoli\u2013Sertoli junction",
+          "name": "Sertoli–Sertoli junction",
           "href": "testis.html#stage=micro&part=te-s-junction",
           "reference": "leeds-sertoli-boundary"
         },
@@ -9052,7 +9052,7 @@
         },
         {
           "id": "testis-junction",
-          "name": "What forms the principal epithelial blood\u2013testis barrier in this concept?",
+          "name": "What forms the principal epithelial blood–testis barrier in this concept?",
           "href": "learn.html#mode=practice&question=testis-junction",
           "reference": null
         },
@@ -9440,7 +9440,7 @@
         },
         {
           "id": "pr-male-12",
-          "name": "Unidentified object \u00b7 VH_M_prostate_duct_L",
+          "name": "Unidentified object · VH_M_prostate_duct_L",
           "href": "prostate.html#structure=pr-male-12",
           "reference": "hra-prostate"
         },
@@ -9609,7 +9609,7 @@
       "targets": [
         {
           "id": "ur-male-1",
-          "name": "Unidentified object \u00b7 VH_M_other_urethra",
+          "name": "Unidentified object · VH_M_other_urethra",
           "href": "urethra.html#structure=ur-male-1",
           "reference": "hra-urethra"
         },
@@ -9839,7 +9839,7 @@
         },
         {
           "id": "fs-female-1005",
-          "name": "Source-labelled manubrium \u00b7 identifier conflict",
+          "name": "Source-labelled manubrium · identifier conflict",
           "href": "sternum.html#reference=female&structure=fs-female-1005",
           "reference": "female"
         }
@@ -10266,7 +10266,7 @@
         },
         {
           "id": "dt-root-surface",
-          "name": "Root cementum \u00b7 separate detail",
+          "name": "Root cementum · separate detail",
           "href": "dental-tissue.html#part=dt-root-surface",
           "sources": [
             "dt-leeds",
@@ -10326,7 +10326,7 @@
     },
     {
       "id": "palate-study",
-      "title": "Palate and oral-lining tissue study \u00b7 downloadable",
+      "title": "Palate and oral-lining tissue study · downloadable",
       "href": "palate-study.html",
       "availability": "offline",
       "targets": [
@@ -10406,7 +10406,7 @@
     },
     {
       "id": "larynx-study",
-      "title": "Larynx tissue concepts \u00b7 downloadable",
+      "title": "Larynx tissue concepts · downloadable",
       "href": "larynx-study.html",
       "availability": "offline",
       "targets": [
@@ -10483,6 +10483,92 @@
           "expertReviewer": null
         }
       ]
+    },
+    {
+      "id": "trachea-study",
+      "title": "Trachea tissue study",
+      "availability": "offline",
+      "targets": [
+        {
+          "id": "source",
+          "name": "Begin with three source identities.",
+          "href": "trachea-study.html#source",
+          "availability": "offline",
+          "sources": [
+            "tr-hg-human"
+          ],
+          "reviewStatus": "draft",
+          "expertReviewer": null,
+          "expertReviewedAt": null,
+          "contentVersion": "0.54.0"
+        },
+        {
+          "id": "lining",
+          "name": "Separate lining from support.",
+          "href": "trachea-study.html#lining",
+          "availability": "offline",
+          "sources": [
+            "tr-hg-human"
+          ],
+          "reviewStatus": "draft",
+          "expertReviewer": null,
+          "expertReviewedAt": null,
+          "contentVersion": "0.54.0"
+        },
+        {
+          "id": "cells",
+          "name": "Compare selected epithelial cells.",
+          "href": "trachea-study.html#cells",
+          "availability": "offline",
+          "sources": [
+            "tr-columbia"
+          ],
+          "reviewStatus": "draft",
+          "expertReviewer": null,
+          "expertReviewedAt": null,
+          "contentVersion": "0.54.0"
+        },
+        {
+          "id": "support",
+          "name": "Distinguish glands, cartilage and muscle.",
+          "href": "trachea-study.html#support",
+          "availability": "offline",
+          "sources": [
+            "tr-leeds"
+          ],
+          "reviewStatus": "draft",
+          "expertReviewer": null,
+          "expertReviewedAt": null,
+          "contentVersion": "0.54.0"
+        },
+        {
+          "id": "carina",
+          "name": "Locate the carina concept.",
+          "href": "trachea-study.html#carina",
+          "availability": "offline",
+          "sources": [
+            "tr-nci-carina"
+          ],
+          "reviewStatus": "draft",
+          "expertReviewer": null,
+          "expertReviewedAt": null,
+          "contentVersion": "0.54.0"
+        },
+        {
+          "id": "compare",
+          "name": "Return to the source surfaces.",
+          "href": "trachea-study.html#compare",
+          "availability": "offline",
+          "sources": [
+            "tr-hg-human"
+          ],
+          "reviewStatus": "draft",
+          "expertReviewer": null,
+          "expertReviewedAt": null,
+          "contentVersion": "0.54.0"
+        }
+      ],
+      "href": "trachea-study.html"
     }
   ]
 }

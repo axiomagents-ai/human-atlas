@@ -1,0 +1,19 @@
+{
+  "release": "0.54.0",
+  "status": "passed",
+  "checks": 149,
+  "localLinks": 57,
+  "sourceObjects": 3,
+  "sourcePositions": 13988,
+  "sourceTriangles": 27720,
+  "sourceArrays": 12,
+  "sourceAssertions": 247,
+  "referenceRecords": 4,
+  "learningVersion": "0.54.0",
+  "browserTested": false,
+  "deviceTested": false,
+  "medicalApproval": false,
+  "limitations": [
+    "Source/array/identity/script/static-link checks only. CPU loader/visibility/picking checks are separate from WebGL/browser, actual device, accessibility, learner or scientific acceptance."
+  ]
+}

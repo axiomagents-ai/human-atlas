@@ -466,5 +466,15 @@ execFileSync(process.execPath,[path.join(root,'scripts/check-palate.mjs')],{stdi
 execFileSync(process.execPath,[path.join(root,'scripts/check-palate-viewer.mjs')],{stdio:'inherit',cwd:root});
 execFileSync(process.execPath,[path.join(root,'scripts/check-backup.mjs')],{stdio:'inherit',cwd:root});
 execFileSync(process.execPath,[path.join(root,'scripts/check-runtime-retention.mjs')],{stdio:'inherit',cwd:root});
+execFileSync(process.execPath,[path.join(root,'scripts/check-larynx.mjs')],{stdio:'inherit',cwd:root});
+execFileSync(process.execPath,[path.join(root,'scripts/check-larynx-viewer.mjs')],{stdio:'inherit',cwd:root});
+execFileSync(process.execPath,[path.join(root,'scripts/check-larynx-learning.mjs')],{stdio:'inherit',cwd:root});
+execFileSync(process.execPath,[path.join(root,'scripts/check-palate-learning.mjs')],{stdio:'inherit',cwd:root});
+execFileSync(process.execPath,[path.join(root,'scripts/check-trachea.mjs')],{stdio:'inherit',cwd:root});
+execFileSync(process.execPath,[path.join(root,'scripts/check-trachea-viewer.mjs')],{stdio:'inherit',cwd:root});
+execFileSync(process.execPath,[path.join(root,'scripts/check-trachea-learning.mjs')],{stdio:'inherit',cwd:root});
+execFileSync('python',[path.join(root,'scripts/check-larynx-study.py')],{stdio:'inherit',cwd:root});
+execFileSync('python',[path.join(root,'scripts/check-trachea-study.py')],{stdio:'inherit',cwd:root});
+
 execFileSync(process.execPath,[path.join(root,'scripts/prepare-release.mjs')],{stdio:'inherit',cwd:root});
 execFileSync(process.execPath,[path.join(root,'scripts/check-release.mjs')],{stdio:'inherit',cwd:root});

@@ -14,7 +14,7 @@ for p in sorted((R/'offline').glob('*')):
 for p in sorted((R/'offline/app').glob('*')):
  if p.is_file():shutil.copy2(p,atlas/p.name)
 # Edition marker comes from the package builder, not a hostname probe.
-for edition_page in ['learn.html','review.html','larynx.html']:
+for edition_page in ['learn.html','review.html','larynx.html','trachea.html']:
  p=atlas/edition_page;p.write_text(p.read_text().replace('<head>','<head><meta name="human-atlas-edition" content="offline">',1))
 source=R/'docs/source-archive/hra-oral/hra-tongue/selected-source.glb';raw=source.read_bytes();assert len(raw)==16646736 and H(raw)=='33d747da33bd2c647b268e554e4489b6cea20ae702a428488ecc766a7ff54de4';file=atlas/'assets/offline-tongue-source.glb';file.write_bytes(raw)
 asset={'file':'assets/offline-tongue-source.glb','bytes':len(raw),'sha256':H(raw),'objects':5,'positions':555960,'triangles':276246,'source':'hra-oral','changes':'No array/geometry/index/material-value changes in retained source GLB; local viewer uses teaching display materials.'}
@@ -33,7 +33,10 @@ assets.append(palate_asset);(atlas/'data/assets.json').write_text(json.dumps(ass
 larynx_raw=(R/'docs/source-archive/larynx-candidates/selected-source.glb').read_bytes();assert len(larynx_raw)==464844 and H(larynx_raw)=='3bc878a60860573c266de7f43f54adbd903272827ebc95808fe7e487f1890e3b';(atlas/'assets/offline-larynx-source.glb').write_bytes(larynx_raw)
 larynx_asset={'file':'assets/offline-larynx-source.glb','bytes':len(larynx_raw),'sha256':H(larynx_raw),'objects':7,'positions':8761,'triangles':17491,'source':'hra-larynx','changes':'Exact position/normal/COLOR_0/orderedUInt16index bytes, hierarchy and material values; teaching display materials only.'}
 assets.append(larynx_asset);(atlas/'data/assets.json').write_text(json.dumps(assets,indent=2)+'\n')
-local={'release':version,'edition':'portable-offline-prototype','nativeApplication':False,'requirements':['Python3.10+','Modern browser; WebGL2 for3D'],'coreAssetsLocal':True,'externalConnectionsPolicy':"connect-src 'self'",'citationsRequireInternet':True,'tongueAsset':asset,'salivaryAsset':salivary_asset,'dentalAsset':dental_asset,'palateAsset':palate_asset,'larynxAsset':larynx_asset,'browserTested':False,'deviceTested':False,'medicalApproval':False};(atlas/'data/offline-edition.json').write_text(json.dumps(local,indent=2)+'\n')
+trachea_raw=(R/'docs/source-archive/trachea-candidates/selected-source.glb').read_bytes();assert len(trachea_raw)==730252 and H(trachea_raw)=='c128753be1bc038613cf22996831117ed7f090e16ecd9a0577882ebed4ab0e2a';(atlas/'assets/offline-trachea-source.glb').write_bytes(trachea_raw)
+trachea_asset={'file':'assets/offline-trachea-source.glb','bytes':len(trachea_raw),'sha256':H(trachea_raw),'objects':3,'positions':13988,'triangles':27720,'source':'hra-trachea','changes':'Exact arrays, source index types, hierarchy and material values; separate teaching materials only.'}
+assets.append(trachea_asset);(atlas/'data/assets.json').write_text(json.dumps(assets,indent=2)+'\n')
+local={'release':version,'edition':'portable-offline-prototype','nativeApplication':False,'requirements':['Python3.10+','Modern browser; WebGL2 for3D'],'coreAssetsLocal':True,'externalConnectionsPolicy':"connect-src 'self'",'citationsRequireInternet':True,'tongueAsset':asset,'salivaryAsset':salivary_asset,'dentalAsset':dental_asset,'palateAsset':palate_asset,'larynxAsset':larynx_asset,'tracheaAsset':trachea_asset,'browserTested':False,'deviceTested':False,'medicalApproval':False};(atlas/'data/offline-edition.json').write_text(json.dumps(local,indent=2)+'\n')
 # The downloaded runtime adds a local-only navigation link; the hosted page remains a projection study.
 p=atlas/'oral.html';s=p.read_text();s=s.replace('</footer>','<p><a href="offline-tongue.html">Open full-quality local3Dsource →</a></p></footer>');p.write_text(s)
 head=subprocess.check_output(['git','rev-parse','HEAD'],cwd=R,text=True).strip();dirty=bool(subprocess.check_output(['git','status','--porcelain'],cwd=R,text=True).strip());files=[]
@@ -41,7 +44,7 @@ for p in sorted(root.rglob('*')):
  if p.is_symlink():raise ValueError('No symlinks in output.')
  if not p.is_file():continue
  raw=p.read_bytes();files.append({'file':str(p.relative_to(root)),'bytes':len(raw),'sha256':H(raw)})
-manifest={'release':version,'sourceCommit':head,'sourceTreeDirtyAtBuild':dirty,'edition':'portable-offline-prototype','runtimeModelGLBs':56,'baseRuntimeModelGLBs':51,'additionalExactTongueGLB':asset,'additionalExactSalivaryGLB':salivary_asset,'additionalExactDentalGLB':dental_asset,'additionalExactPalateGLB':palate_asset,'additionalExactLarynxGLB':larynx_asset,'files':files,'manifestSelfHashExcluded':True,'browserTested':False,'medicalApproval':False};(root/'package-manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
+manifest={'release':version,'sourceCommit':head,'sourceTreeDirtyAtBuild':dirty,'edition':'portable-offline-prototype','runtimeModelGLBs':57,'baseRuntimeModelGLBs':51,'additionalExactTongueGLB':asset,'additionalExactSalivaryGLB':salivary_asset,'additionalExactDentalGLB':dental_asset,'additionalExactPalateGLB':palate_asset,'additionalExactLarynxGLB':larynx_asset,'additionalExactTracheaGLB':trachea_asset,'files':files,'manifestSelfHashExcluded':True,'browserTested':False,'medicalApproval':False};(root/'package-manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
 archive=out/(name+'.zip')
 with zipfile.ZipFile(archive,'x',compression=zipfile.ZIP_DEFLATED,compresslevel=6) as z:
  for p in sorted(root.rglob('*')):

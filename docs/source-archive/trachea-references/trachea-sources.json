@@ -1,0 +1,58 @@
+[
+  {
+    "id": "tr-hg-human",
+    "title": "Brelje & Sorenson Histology Guide \u00b7 human trachea MH136",
+    "url": "https://histologyguide.org/slideview/MH-136-trachea/17-slide-1.html",
+    "use": "Human teaching context distinguishes pseudostratified ciliated/goblet lining, basement membrane and lamina propria from hyaline cartilage and smooth trachealis muscle.",
+    "specimen": "MH136 human trachea, H&E; University of Minnesota specimen source identified by the original authors.",
+    "limitations": "The teaching tree groups glands under lamina propria. Do not treat that navigation tree as a complete wall-layer map; use Leeds for the explicit submucosal gland distinction. Not registered to HRA surfaces.",
+    "retrieval": "Exact ordinary direct-response HTML and successful web-open verified separately; see receipts.",
+    "license": "Brelje/Sorenson copyright. No artwork reuse asserted; independent factual paraphrases only, no slide imagery or prose passages deployed.",
+    "accessed": "2026-10-29",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null
+  },
+  {
+    "id": "tr-leeds",
+    "title": "University of Leeds \u00b7 tracheal mucosa and submucosa",
+    "url": "https://histology.leeds.ac.uk/home/respiratory/conducting/",
+    "use": "The tracheal mucosa comprises epithelium and lamina propria; mixed seromucous glands are identified in the submucosa. Hyaline cartilage and smooth trachealis muscle are different tissue contexts.",
+    "specimen": "University histology teaching page; no donor identity or specimen species asserted here.",
+    "limitations": "Use the tracheal tissue distinctions only. No numerical ring count, function simulation or complete HRA wall segmentation inferred.",
+    "retrieval": "Successful normalized web-open primary content; direct response qualification retained in receipts. No access-control bypass.",
+    "license": "University of Leeds copyright. No publisher artwork or prose passages deployed; independent factual paraphrases only.",
+    "accessed": "2026-10-29",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null
+  },
+  {
+    "id": "tr-columbia",
+    "title": "Columbia University \u00b7 human tracheal lining cell context",
+    "url": "https://histologylab.ctl.columbia.edu/lab11/respiratory-system-micrographs/",
+    "use": "The human trachea paragraph distinguishes ciliated and goblet cells reaching the lumen from basal cells restricted to the basal region.",
+    "specimen": "Human paragraph cites Ross and Pawlina, Histology, fifth edition, 2006. The separately labelled tracheal-lining electron micrograph is bat.",
+    "limitations": "Do not present the bat micrograph as human or copy textbook artwork. The three named cell types are a bounded teaching comparison, not a complete cell inventory or an HRA cellular segmentation.",
+    "retrieval": "Exact ordinary direct-response HTML and successful web-open verified separately; see receipts.",
+    "license": "University/textbook teaching copyright; no artwork reuse asserted. Facts paraphrased only; no micrographs or prose passages deployed.",
+    "accessed": "2026-10-29",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null
+  },
+  {
+    "id": "tr-nci-carina",
+    "title": "National Cancer Institute \u00b7 carina of trachea",
+    "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/carina-of-trachea",
+    "use": "Terminology identifies the ridge at the tracheal division separating the openings of the two main bronchi.",
+    "specimen": "Dictionary definition, not a specimen or registered section.",
+    "limitations": "A carina-labelled source surface does not establish bronchial lumen patency, airflow, mucociliary clearance, wall layers or a clinical assessment.",
+    "retrieval": "Exact definition verified through normalized web-open. A direct HTTP200 application shell is non-source if it lacks the definition; receipts distinguish status from content.",
+    "license": "No publisher artwork or prose passages deployed; independent factual paraphrase only.",
+    "accessed": "2026-10-29",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null
+  }
+]

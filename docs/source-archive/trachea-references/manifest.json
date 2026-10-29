@@ -1,0 +1,65 @@
+{
+  "release": "0.54.0",
+  "createdOn": "2026-10-29",
+  "status": "draft",
+  "files": [
+    {
+      "file": "REPORT.md",
+      "bytes": 781,
+      "sha256": "4ea1474794101374dadc724828405ad6f9e4b26be323600344f67cf86b000a96"
+    },
+    {
+      "file": "acquire.py",
+      "bytes": 2156,
+      "sha256": "2634c64f7a1d1e6b598be7f36308c73cd35ebfd1c066c602b51cba34bba8624b"
+    },
+    {
+      "file": "claims.json",
+      "bytes": 944,
+      "sha256": "233a3b755cbb3310dec6f453a77d40502387aa401de887fb4347fd0316654468"
+    },
+    {
+      "file": "prepare_packet.py",
+      "bytes": 7382,
+      "sha256": "d8e8490322955627a649606a08ee588b1c9f727ca8085bffcc4b188be6bdd767"
+    },
+    {
+      "file": "raw/tr-columbia-response.html",
+      "bytes": 13064,
+      "sha256": "000587c1aa27b62d55e56972ed00aae76cfe09486381d17b6e2535e483bdb8b9"
+    },
+    {
+      "file": "raw/tr-hg-human-response.html",
+      "bytes": 19935,
+      "sha256": "e10c1e8e8f55c6ba06f41eb7185d8b784c6d1f863f0b2c6ed5d4104b1f031cc0"
+    },
+    {
+      "file": "raw/tr-leeds-response.html",
+      "bytes": 17,
+      "sha256": "2938e9f1284180959e33ab1718d0793a72ff6e4cdb8108c34dcd14e69446de5c"
+    },
+    {
+      "file": "raw/tr-nci-carina-response.html",
+      "bytes": 29258,
+      "sha256": "16642440474dfc4892935c36dfff8a3deed2bba4749a4427d4f6a2559bd83e28"
+    },
+    {
+      "file": "retrieval-receipts.json",
+      "bytes": 2381,
+      "sha256": "a0b7ecb78c1a189614041d744dc06419de3c17c7c2cbbfbf8c1b697c22833d16"
+    },
+    {
+      "file": "trachea-sources.json",
+      "bytes": 4256,
+      "sha256": "5040969562ca949a0052234e8e63c1351fefb60b76d32834569e7d4a38529688"
+    },
+    {
+      "file": "web-method-retrieval.json",
+      "bytes": 1368,
+      "sha256": "5cbfc0ce60346fd4ca421028370c96779a82f1902fd910a2ef90cee9970c90e5"
+    }
+  ],
+  "manifestSelfHashExcluded": true,
+  "copiedArtworkDeployed": false,
+  "expertApproval": false
+}

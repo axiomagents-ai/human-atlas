@@ -1,5 +1,5 @@
 {
-  "release": "0.53.0",
+  "release": "0.54.0",
   "state": "research-prototype",
   "medical_approval": false,
   "reviewer_appointments": [],
@@ -520,6 +520,22 @@
       "reviewer": null,
       "state": "open",
       "evidence_needed": "Actual browser/Mac/iPad route, question, keyboard, storage, correction context, backup import/export and update rehearsal. Source/pure-state/package checks do not establish learner acceptance."
+    },
+    {
+      "id": "G65",
+      "name": "Trachea source and tissue interpretation",
+      "owner_role": "Anatomist, histologist and medical illustrator",
+      "reviewer": null,
+      "state": "open",
+      "evidence_needed": "Independently review three source roles, parent/child identity, topology limits, selected tissue diagrams and reference species/layer qualifications. No completeness, ring counts, registered histology or function inferred."
+    },
+    {
+      "id": "G66",
+      "name": "Trachea local study and target devices",
+      "owner_role": "Learning/accessibility and target-device reviewer",
+      "reviewer": null,
+      "state": "open",
+      "evidence_needed": "Actual Mac/iPad/browser/GPU keyboard, source selection, framing, local learning storage, download/clipboard and matching-edition backup/update rehearsal. CPU/static/loopback checks do not establish acceptance."
     }
   ],
   "asset_gaps": [
@@ -1868,6 +1884,26 @@
       "record": "data/learning-review-check.json",
       "guided_steps": 6,
       "draft_questions": 4,
+      "browser_tested": false,
+      "medical_approval": false,
+      "full_system_requirement_complete": false
+    },
+    {
+      "release": "0.54.0",
+      "phase": 5,
+      "module": "trachea-source-audit",
+      "status": "partial_draft_prototype",
+      "record": "data/trachea-evidence.json",
+      "browser_tested": false,
+      "medical_approval": false,
+      "full_system_requirement_complete": false
+    },
+    {
+      "release": "0.54.0",
+      "phase": 8,
+      "module": "trachea-tissue-guided-study",
+      "status": "partial_draft_prototype",
+      "record": "data/learning-review-check.json",
       "browser_tested": false,
       "medical_approval": false,
       "full_system_requirement_complete": false

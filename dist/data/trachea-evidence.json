@@ -1,0 +1,35 @@
+{
+  "release": "0.54.0",
+  "scope": "Three exact tracheal surfaces and separate tissue concepts; draft source audit and guided study.",
+  "sourceAssembly": "HRA united-female v1.10",
+  "sourceDOI": "https://doi.org/10.48539/HBM637.DWBM.744",
+  "sourceObjects": 3,
+  "positions": 13988,
+  "triangles": 27720,
+  "selectedSourceGLB": {
+    "file": "selected-source.glb",
+    "bytes": 730252,
+    "sha256": "c128753be1bc038613cf22996831117ed7f090e16ecd9a0577882ebed4ab0e2a",
+    "allSourceAttributesAndOrderedIndicesByteIdentical": true,
+    "sourceMaterialsPreserved": true,
+    "sourceTexturesPresent": false,
+    "selectedHierarchyPreservedWithExcludedSiblingBranches": true
+  },
+  "physicalSourceManifestSHA256": "7a0362e2906d246b548b81bca436f974b539a5dc17a066d8b2d605476ca67e1a",
+  "referenceManifestSHA256": "42624d8cd0173259c99e8f70e3e4952da3dac8d4e9bf80309a0904d5901ce6e1",
+  "sourceStorage": "All12 arrays and selected GLB below8MiB. Recreated container metadata differs from interrupted lost draft, not from a released asset.",
+  "qualifications": [
+    "Source trachea label; material mucosa_mat does not establish a complete wall, segmented lining cells, glands or muscle.",
+    "Source cartilage label; numerical components are not cartilage ring counts or proof of whole support completeness.",
+    "Source carina label; no microscopic tissue map, open lumen, airflow or clinical inference.",
+    "Components are not cartilage ring counts. Original topology retained unrepaired.",
+    "No complete wall, registered histology, motion, clearance, patency or clinical interpretation."
+  ],
+  "learningContentVersion": "0.54.0",
+  "newTours": 1,
+  "newQuestions": 4,
+  "newCorrectionContexts": 6,
+  "browserTested": false,
+  "deviceTested": false,
+  "medicalApproval": false
+}

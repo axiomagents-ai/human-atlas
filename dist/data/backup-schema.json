@@ -1,8 +1,8 @@
 {
   "format": "human-atlas-study-backup",
   "schema": 1,
-  "compatibility": "3a469439e1a91e1c5c529beeaf62e5fdebbdd12b222d20e8c11a761675add3d9",
-  "learningVersion": "0.53.0",
+  "compatibility": "2ec1a8e6e36a59a8ee48dbff537556bf4e5ea4b643dfa34b767d8ecfe3fbdc67",
+  "learningVersion": "0.54.0",
   "entries": [
     {
       "key": "human-atlas-adrenal-views-v1",
@@ -534,7 +534,7 @@
     },
     {
       "file": "data/learning.json",
-      "sha256": "6ec7603fc36c3c318d0e20a0850d322549b3edf8648572143563830d8f7455d1"
+      "sha256": "1bf876b3c04b6be12fffacbbc54f6ca2ee4823bdf313b20c12b60c75c4ffc845"
     },
     {
       "file": "data/limb-evidence.json",
@@ -993,6 +993,22 @@
     {
       "file": "larynx-study-fold.svg",
       "sha256": "3aab3b697e7b4f4aea2f6824fa63a026f2f767dadf43ad0ba4f257209640c6b2"
+    },
+    {
+      "file": "trachea-study.html",
+      "sha256": "1a9e330f262c70f44e442759208ad76ec43f06aa9ed4053e21904ad34f47f16c"
+    },
+    {
+      "file": "trachea-study-lining.svg",
+      "sha256": "f1f505dbe4c2d9e6f68cd65057ce460f964d6cad249e57d77aec2faf36d1320d"
+    },
+    {
+      "file": "trachea-study-support.svg",
+      "sha256": "fadf936bc71c368ba723efc31b029d36786786d9338ff05c72b4689f2ac6ecd5"
+    },
+    {
+      "file": "trachea-study-context.svg",
+      "sha256": "bacdbfece76b7669b8fafd125115bd35bd0d110d730fb1ca6f71247b8079d3ee"
     }
   ]
 }

@@ -15,7 +15,7 @@ const files=new Set(['learning-state.js','data/learning.json']);
 function add(f){if(files.has(f))return;files.add(f);if(f.endsWith('.js'))for(const m of read(f).toString().matchAll(/from ['"]\.\/([^'"]+)['"]/g))add(m[1]);}
 for(const e of entries){for(const f of e.data)add(f);if(e.state)add(e.state);for(const f of e.data){const evidence=f.replace('.json','-evidence.json');if(fs.existsSync('dist/'+evidence))add(evidence);}}
 const sourceFiles=[...files].sort().map(file=>({file,sha256:crypto.createHash('sha256').update(read(file)).digest('hex')}));
-const offlineSourceFiles=['palate-study.html','palate-study-lining.svg','palate-study-support.svg','larynx-study.html','larynx-study-cartilage.svg','larynx-study-epiglottis.svg','larynx-study-fold.svg'].map(file=>({file,sha256:crypto.createHash('sha256').update(fs.readFileSync('offline/app/'+file)).digest('hex')}));
+const offlineSourceFiles=['palate-study.html','palate-study-lining.svg','palate-study-support.svg','larynx-study.html','larynx-study-cartilage.svg','larynx-study-epiglottis.svg','larynx-study-fold.svg','trachea-study.html','trachea-study-lining.svg','trachea-study-support.svg','trachea-study-context.svg'].map(file=>({file,sha256:crypto.createHash('sha256').update(fs.readFileSync('offline/app/'+file)).digest('hex')}));
 const compatibility=crypto.createHash('sha256').update(JSON.stringify({entries,sourceFiles,offlineSourceFiles})).digest('hex');
 fs.writeFileSync('dist/data/backup-schema.json',JSON.stringify({format:'human-atlas-study-backup',schema:1,compatibility,learningVersion:JSON.parse(read('data/learning.json')).version,entries,sourceFiles,offlineSourceFiles},null,2)+'\n');
 console.log(JSON.stringify({entries:entries.length,compatibility}));
