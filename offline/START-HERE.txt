@@ -1,4 +1,4 @@
-HUMAN ATLAS · PORTABLE OFFLINE RESEARCH PROTOTYPE 0.52
+HUMAN ATLAS · PORTABLE OFFLINE RESEARCH PROTOTYPE 0.53
 
 1. Extract the whole ZIP into a folder on your computer. Keep every file together.
 2. Install Python 3.10 or newer if it is not already available, and use a modern browser.
@@ -31,8 +31,8 @@ Before updating: export a backup, keep the old atlas folder, extract the new ZIP
 a separate folder, stop the old launcher and use the same browser/profile/port.
 Import requires the same learning version and source fingerprint. Keep matching old
 editions for older backups; automatic migration and updating are not implemented.
-Existing browser progress from learning versions 0.42, 0.46 and 0.48 is preserved by this
-append-only update. The palate route adds six marks and four saved practice answers.
+Existing browser progress from learning versions 0.42, 0.46, 0.48 and 0.51 is preserved by this
+append-only update. Palate and larynx routes each include six marks and four saved practice answers.
 This compatibility applies to browser progress; older exported backups still need their
 matching edition. Close other atlas tabs before updating or restoring.
 Keep port8765 for a stable local origin. A different port has separate browser storage.

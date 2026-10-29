@@ -1,5 +1,5 @@
 {
-  "version": "0.51.0",
+  "version": "0.53.0",
   "reviewStatus": "draft",
   "medicalApproval": false,
   "browserTested": false,
@@ -1572,6 +1572,74 @@
           "availability": "offline",
           "sources": [
             "pl-leeds"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "larynx-depth",
+      "title": "Larynx \u2192 cartilage \u2192 covering and vocal-fold tissues",
+      "intro": "Six local study steps keep selected tissue concepts separate from exact cartilage source surfaces.",
+      "availability": "offline",
+      "steps": [
+        {
+          "id": "source",
+          "title": "Begin with the source label.",
+          "task": "Seven retained surfaces identify named cartilages. A label and display colour do not identify every microscopic tissue inside a mesh. Read the source register, then compare these separate teaching concepts.",
+          "href": "larynx-study.html#source",
+          "availability": "offline",
+          "sources": [
+            "lx-sato-2025"
+          ]
+        },
+        {
+          "id": "cartilage",
+          "title": "Compare cartilage contexts.",
+          "task": "The cited adult tissue study distinguishes elastic cartilage at the arytenoid vocal-process tip from epiglottic elastic cartilage, within a regionally mixed arytenoid context. The diagram compares selected concepts; it does not map those boundaries onto an HRA mesh.",
+          "href": "larynx-study.html#cartilage",
+          "availability": "offline",
+          "sources": [
+            "lx-sato-2025"
+          ]
+        },
+        {
+          "id": "covering",
+          "title": "Separate epiglottic support from covering.",
+          "task": "In the selected human epiglottis specimen, elastic cartilage provides a support context while epithelium and lamina propria form mucosal covering contexts. An epiglottic-cartilage surface is not the whole epiglottis, its glands or its mucosal faces.",
+          "href": "larynx-study.html#covering",
+          "availability": "offline",
+          "sources": [
+            "lx-hg-epiglottis"
+          ]
+        },
+        {
+          "id": "regional",
+          "title": "Follow a selected epithelial transition.",
+          "task": "The teaching specimen identifies squamous lining in selected lingual and posterior regions, with posterior transition to respiratory epithelium. Read the separated context swatches; do not apply one epithelial type to every epiglottic surface.",
+          "href": "larynx-study.html#regional",
+          "availability": "offline",
+          "sources": [
+            "lx-hg-epiglottis"
+          ]
+        },
+        {
+          "id": "fold",
+          "title": "Change to selected vocal-fold tissues.",
+          "task": "The cited human larynx section distinguishes squamous covering in the selected true-vocal-fold region, connective-tissue vocal ligament and underlying skeletal vocalis muscle. This separate conceptual arrangement is not a complete fold layer stack or a vibrating model.",
+          "href": "larynx-study.html#fold",
+          "availability": "offline",
+          "sources": [
+            "lx-hg-larynx"
+          ]
+        },
+        {
+          "id": "compare",
+          "title": "Return to the cartilage source.",
+          "task": "Open the local 3D source, identify one named cartilage, and name a covering or vocal-fold tissue that its surface does not supply. No measured layers, histology registration, phonation, swallowing or clinical assessment is reconstructed here.",
+          "href": "larynx-study.html#compare",
+          "availability": "offline",
+          "sources": [
+            "lx-hg-larynx"
           ]
         }
       ]
@@ -5833,6 +5901,138 @@
       "expertReviewer": null,
       "expertReviewedAt": null,
       "contentVersion": "0.51.0"
+    },
+    {
+      "id": "larynx-arytenoid",
+      "prompt": "Which arytenoid claim is supported by the cited study?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Every whole arytenoid is one uniform hyaline tissue"
+        },
+        {
+          "id": "1",
+          "text": "Every whole arytenoid is one uniform elastic tissue"
+        },
+        {
+          "id": "2",
+          "text": "Elastic cartilage occurs at the vocal-process tip in a regional context"
+        },
+        {
+          "id": "3",
+          "text": "Display colour proves its cell type"
+        }
+      ],
+      "answer": "2",
+      "explanation": "The study identifies elastic cartilage at the vocal-process tip within a regional arytenoid context. Its five adult specimens are not registered to the HRA surfaces.",
+      "href": "larynx-study.html#cartilage",
+      "availability": "offline",
+      "sources": [
+        "lx-sato-2025"
+      ],
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.53.0"
+    },
+    {
+      "id": "larynx-covering",
+      "prompt": "Which belongs to mucosal covering rather than the cartilage-support identity?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Stratified squamous epithelium in the selected region"
+        },
+        {
+          "id": "1",
+          "text": "A source material name alone"
+        },
+        {
+          "id": "2",
+          "text": "A triangle index count"
+        },
+        {
+          "id": "3",
+          "text": "A whole cartilage surface without tissue layers"
+        }
+      ],
+      "answer": "0",
+      "explanation": "The selected epithelium is a covering context. A cartilage-only surface does not supply epithelium, lamina propria or a complete epiglottis.",
+      "href": "larynx-study.html#covering",
+      "availability": "offline",
+      "sources": [
+        "lx-hg-epiglottis"
+      ],
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.53.0"
+    },
+    {
+      "id": "larynx-transition",
+      "prompt": "What does the selected posterior epiglottis context show?",
+      "options": [
+        {
+          "id": "0",
+          "text": "One uniform lining on every epiglottic surface"
+        },
+        {
+          "id": "1",
+          "text": "Only an empty gap outside cartilage"
+        },
+        {
+          "id": "2",
+          "text": "No distinction between support and covering"
+        },
+        {
+          "id": "3",
+          "text": "A transition from squamous to respiratory epithelium"
+        }
+      ],
+      "answer": "3",
+      "explanation": "The cited human teaching specimen describes a posterior epithelial transition. This does not establish a universal regional map or a measured boundary in HRA.",
+      "href": "larynx-study.html#regional",
+      "availability": "offline",
+      "sources": [
+        "lx-hg-epiglottis"
+      ],
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.53.0"
+    },
+    {
+      "id": "larynx-fold",
+      "prompt": "Which tissues are distinguished in the selected true-vocal-fold context?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Only thyroid cartilage"
+        },
+        {
+          "id": "1",
+          "text": "Squamous covering, vocal ligament and skeletal vocalis muscle"
+        },
+        {
+          "id": "2",
+          "text": "Only epiglottic cartilage"
+        },
+        {
+          "id": "3",
+          "text": "Only an empty lumen"
+        }
+      ],
+      "answer": "1",
+      "explanation": "The selected teaching region distinguishes covering, a connective-tissue vocal ligament and underlying skeletal vocalis muscle. The drawing is not a complete fold layer map or a phonation simulation.",
+      "href": "larynx-study.html#fold",
+      "availability": "offline",
+      "sources": [
+        "lx-hg-larynx"
+      ],
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.53.0"
     }
   ],
   "sources": [
@@ -7527,11 +7727,55 @@
       "reviewStatus": "draft",
       "expertReviewer": null,
       "expertReviewedAt": null
+    },
+    {
+      "id": "lx-hg-epiglottis",
+      "title": "Brelje & Sorenson Histology Guide \u00b7 human epiglottis MH038/039",
+      "url": "https://histologyguide.org/slideview/MH-038-039-epiglottis/17-slide-1.html",
+      "use": "The human teaching specimen distinguishes an elastic-cartilage support from mucosal coverings. Selected lingual and posterior regions show squamous lining; posterior lining transitions to respiratory epithelium.",
+      "specimen": "Human epiglottis MH038/039; H&E and Verhoeff, Zenker formaldehyde; University of Minnesota specimen source stated by the original authors.",
+      "limitations": "An epiglottic-cartilage mesh does not include the whole epiglottis or segment its epithelium, lamina propria or glands. Do not apply one epithelial type to every surface or register this slide to HRA.",
+      "retrieval": "Exact original-author public HTML retained; HTTP200 and web-open success. University-host attempts returned503/502 and are retained separately.",
+      "license": "Brelje/Sorenson copyright; no reusable artwork terms asserted. Facts paraphrased only; no slide imagery deployed.",
+      "accessed": "2026-10-29",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null
+    },
+    {
+      "id": "lx-hg-larynx",
+      "title": "Brelje & Sorenson Histology Guide \u00b7 human larynx MH135",
+      "url": "https://histologyguide.org/slideview/MH-135-larynx/17-slide-1.html",
+      "use": "The selected true vocal-fold region distinguishes squamous covering, connective-tissue vocal ligament and underlying skeletal vocalis muscle. Other selected laryngeal regions have respiratory epithelium.",
+      "specimen": "Human larynx MH135, H&E, Zenker formaldehyde; University of Minnesota specimen source stated by the original authors.",
+      "limitations": "Cartilage surfaces do not supply these vocal-fold tissues, a whole laryngeal lining map or phonation. The teaching page itself qualifies respiratory versus squamous coverage regionally; avoid a uniform whole-fold epithelial claim.",
+      "retrieval": "Exact original-author public HTML retained; HTTP200 and web-open success. University-host attempts returned503/502 and are retained separately.",
+      "license": "Brelje/Sorenson copyright; no reusable artwork terms asserted. Facts paraphrased only; no slide imagery deployed.",
+      "accessed": "2026-10-29",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null
+    },
+    {
+      "id": "lx-sato-2025",
+      "title": "Sato et al. \u00b7 regional arytenoid elastic cartilage (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11705496/",
+      "use": "The paper distinguishes hyaline thyroid/cricoid support, elastic epiglottic cartilage and mixed arytenoid regions. Elastic cartilage at the vocal-process tip differs from epiglottic elastic cartilage; the discussion describes extension toward the arytenoid apex.",
+      "specimen": "Five adult human autopsy larynges, three male/two female; mean46.4\u00b19.1years; transmission electron microscopy and within-larynx comparisons.",
+      "limitations": "Small original tissue study, not registered to HRA. No regional tissue boundaries, mechanics or microscopic cell counts can be assigned to the whole arytenoid mesh. Broad exclusivity wording in methods is not adopted.",
+      "retrieval": "Ordinary directHTTP200 yielded exact full article HTML; web-open instead returned a challenge. PubMed abstract also verified. No challenge bypass attempted.",
+      "license": "Article states CC BY-NC-ND4.0. No figures or passages copied into the app; independent factual paraphrases only.",
+      "publication": "Laryngoscope Investigative Otolaryngology10:e70071; DOI10.1002/lio2.70071; PMID39780856.",
+      "accessed": "2026-10-29",
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null
     }
   ],
   "progressCompatibleVersions": [
     "0.42.0",
     "0.46.0",
-    "0.48.0"
+    "0.48.0",
+    "0.51.0"
   ]
 }

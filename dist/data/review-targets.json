@@ -1,5 +1,5 @@
 {
-  "version": "0.51.0",
+  "version": "0.53.0",
   "modules": [
     {
       "id": "body",
@@ -10399,6 +10399,86 @@
             "pl-leeds"
           ],
           "contentVersion": "0.51.0",
+          "reviewStatus": "draft",
+          "expertReviewer": null
+        }
+      ]
+    },
+    {
+      "id": "larynx-study",
+      "title": "Larynx tissue concepts \u00b7 downloadable",
+      "href": "larynx-study.html",
+      "availability": "offline",
+      "targets": [
+        {
+          "id": "source",
+          "name": "Begin with the source label.",
+          "href": "larynx-study.html#source",
+          "availability": "offline",
+          "sources": [
+            "lx-sato-2025"
+          ],
+          "contentVersion": "0.53.0",
+          "reviewStatus": "draft",
+          "expertReviewer": null
+        },
+        {
+          "id": "cartilage",
+          "name": "Compare cartilage contexts.",
+          "href": "larynx-study.html#cartilage",
+          "availability": "offline",
+          "sources": [
+            "lx-sato-2025"
+          ],
+          "contentVersion": "0.53.0",
+          "reviewStatus": "draft",
+          "expertReviewer": null
+        },
+        {
+          "id": "covering",
+          "name": "Separate epiglottic support from covering.",
+          "href": "larynx-study.html#covering",
+          "availability": "offline",
+          "sources": [
+            "lx-hg-epiglottis"
+          ],
+          "contentVersion": "0.53.0",
+          "reviewStatus": "draft",
+          "expertReviewer": null
+        },
+        {
+          "id": "regional",
+          "name": "Follow a selected epithelial transition.",
+          "href": "larynx-study.html#regional",
+          "availability": "offline",
+          "sources": [
+            "lx-hg-epiglottis"
+          ],
+          "contentVersion": "0.53.0",
+          "reviewStatus": "draft",
+          "expertReviewer": null
+        },
+        {
+          "id": "fold",
+          "name": "Change to selected vocal-fold tissues.",
+          "href": "larynx-study.html#fold",
+          "availability": "offline",
+          "sources": [
+            "lx-hg-larynx"
+          ],
+          "contentVersion": "0.53.0",
+          "reviewStatus": "draft",
+          "expertReviewer": null
+        },
+        {
+          "id": "compare",
+          "name": "Return to the cartilage source.",
+          "href": "larynx-study.html#compare",
+          "availability": "offline",
+          "sources": [
+            "lx-hg-larynx"
+          ],
+          "contentVersion": "0.53.0",
           "reviewStatus": "draft",
           "expertReviewer": null
         }

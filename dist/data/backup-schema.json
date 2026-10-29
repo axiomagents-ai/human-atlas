@@ -1,8 +1,8 @@
 {
   "format": "human-atlas-study-backup",
   "schema": 1,
-  "compatibility": "c1536683b46cdc5a4272c419f1efd6f6ebb6fceac70ff34154507f8e580e8cf4",
-  "learningVersion": "0.51.0",
+  "compatibility": "3a469439e1a91e1c5c529beeaf62e5fdebbdd12b222d20e8c11a761675add3d9",
+  "learningVersion": "0.53.0",
   "entries": [
     {
       "key": "human-atlas-adrenal-views-v1",
@@ -534,7 +534,7 @@
     },
     {
       "file": "data/learning.json",
-      "sha256": "3f66c1866bea3a6cb110a505ec5106645cc2beebc81fc94e933176e5d3925fea"
+      "sha256": "6ec7603fc36c3c318d0e20a0850d322549b3edf8648572143563830d8f7455d1"
     },
     {
       "file": "data/limb-evidence.json",
@@ -977,6 +977,22 @@
     {
       "file": "palate-study-support.svg",
       "sha256": "026e66f4616275b33af651b3c37aa8edbd9432486479fb9eacf3e08f34eb3d2f"
+    },
+    {
+      "file": "larynx-study.html",
+      "sha256": "0c27350556311c3cb518d68111d912f8fa4b4fc0351405ae16b3f08f3eee1d8b"
+    },
+    {
+      "file": "larynx-study-cartilage.svg",
+      "sha256": "e32fa708084d60e9888ff72bc83d0a9f4a370f07361ce566f3ea8e6f6f32e648"
+    },
+    {
+      "file": "larynx-study-epiglottis.svg",
+      "sha256": "f17efe036f6dbbf7d725b4d9f74b427f575cfa706bbb25b6966f4e30bc7db131"
+    },
+    {
+      "file": "larynx-study-fold.svg",
+      "sha256": "3aab3b697e7b4f4aea2f6824fa63a026f2f767dadf43ad0ba4f257209640c6b2"
     }
   ]
 }

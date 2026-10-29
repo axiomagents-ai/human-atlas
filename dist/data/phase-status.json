@@ -1,5 +1,5 @@
 {
-  "release": "0.52.0",
+  "release": "0.53.0",
   "asOf": "2026-10-29",
   "acceptedPhases": [],
   "medicalApproval": false,
@@ -239,21 +239,21 @@
     }
   ],
   "lastImplementationMilestone": {
-    "release": "0.52.0",
+    "release": "0.53.0",
     "phase": 5,
-    "module": "larynx-source-audit",
-    "status": "partial_source_and_offline_view_prototype",
-    "record": "data/larynx-evidence.json",
-    "sourceObjects": 7,
-    "positions": 8761,
-    "triangles": 17491,
+    "module": "larynx-tissue-and-guided-study",
+    "status": "partial_draft_teaching_and_learning_prototype",
+    "record": "data/learning-review-check.json",
+    "originalDiagrams": 3,
+    "guidedSteps": 6,
+    "draftQuestions": 4,
     "offlineRuntimeGLBs": 56,
     "browserTested": false,
     "medicalApproval": false
   },
   "nextRunnable": {
     "phase": 5,
-    "requirement": "Bounded original laryngeal tissue concept diagrams and guided study using retained primary references. Keep cartilage regions, epiglottic covering and vocal-fold tissues distinct; no source-registered histology or phonation/swallowing simulation. Preserve full-quality offline assets and all earlier acceptance blockers.",
+    "requirement": "Bounded tracheal source/reference audit against retained exact labels, keeping cartilage/airway surfaces distinct from microscopic lining and function. Preserve full-quality offline assets, existing progress compatibility and all earlier acceptance blockers.",
     "earlierOpenGates": [
       "Complete female whole-body coverage and lumbar numbering",
       "Complete bone/joint inventory, source-role interpretation and regional acceptance",

@@ -1,5 +1,5 @@
 {
-  "release": "0.52.0",
+  "release": "0.53.0",
   "state": "research-prototype",
   "medical_approval": false,
   "reviewer_appointments": [],
@@ -504,6 +504,22 @@
       "reviewer": null,
       "state": "open",
       "evidence_needed": "Independent review of seven identities/paired sides, source edge qualification, cartilage-region and mucosal/vocal-fold distinctions, source/material/vertex-colour interpretation and actual browser/Mac/iPad/keyboard/learner behaviour."
+    },
+    {
+      "id": "G63",
+      "name": "Laryngeal tissue concept diagrams",
+      "owner_role": "Laryngeal histologist and medical illustrator",
+      "reviewer": null,
+      "state": "open",
+      "evidence_needed": "Review regional cartilage distinctions, epiglottic support/covering and selected vocal-fold tissues, diagram omissions, specimen limits and no source registration/function claims."
+    },
+    {
+      "id": "G64",
+      "name": "Laryngeal guided study and offline progress",
+      "owner_role": "Learning/accessibility and target-device reviewer",
+      "reviewer": null,
+      "state": "open",
+      "evidence_needed": "Actual browser/Mac/iPad route, question, keyboard, storage, correction context, backup import/export and update rehearsal. Source/pure-state/package checks do not establish learner acceptance."
     }
   ],
   "asset_gaps": [
@@ -1829,6 +1845,29 @@
       "record": "data/larynx-evidence.json",
       "source_objects": 7,
       "offline_runtime_glbs": 56,
+      "browser_tested": false,
+      "medical_approval": false,
+      "full_system_requirement_complete": false
+    },
+    {
+      "release": "0.53.0",
+      "phase": 5,
+      "module": "larynx-tissue",
+      "status": "partial_draft_teaching_prototype",
+      "record": "data/larynx-sources.json",
+      "original_diagrams": 3,
+      "browser_tested": false,
+      "medical_approval": false,
+      "full_system_requirement_complete": false
+    },
+    {
+      "release": "0.53.0",
+      "phase": 8,
+      "module": "larynx-guided-study",
+      "status": "partial_draft_learning_prototype",
+      "record": "data/learning-review-check.json",
+      "guided_steps": 6,
+      "draft_questions": 4,
       "browser_tested": false,
       "medical_approval": false,
       "full_system_requirement_complete": false

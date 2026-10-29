@@ -37,9 +37,12 @@ with tempfile.TemporaryDirectory(prefix='atlas-offline-verify-') as tmp:
   assert '<meta name="human-atlas-edition" content="offline">' in (root/'atlas'/page).read_text()
  schema=json.load(open(root/'atlas/data/backup-schema.json'))
  for item in schema['offlineSourceFiles']:assert H((root/'atlas'/item['file']).read_bytes())==item['sha256']
- learning=json.load(open(root/'atlas/data/learning.json'));assert learning['version']=='0.51.0'
+ learning=json.load(open(root/'atlas/data/learning.json'));assert learning['version']=='0.53.0'
  tour=next(t for t in learning['tours'] if t['id']=='palate-depth');assert len(tour['steps'])==6
  for item in tour['steps']:
+  file,fragment=item['href'].split('#');assert 'id="'+fragment+'"' in (root/'atlas'/file).read_text()
+ larynx_tour=next(t for t in learning['tours'] if t['id']=='larynx-depth');assert len(larynx_tour['steps'])==6
+ for item in larynx_tour['steps']:
   file,fragment=item['href'].split('#');assert 'id="'+fragment+'"' in (root/'atlas'/file).read_text()
  # Every model is a self-contained GLB, so active buffer/image resources need no CDN or decoder.
  import struct
