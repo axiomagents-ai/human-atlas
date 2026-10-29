@@ -1,0 +1,204 @@
+{
+  "tour": {
+    "id": "palate-depth",
+    "title": "Oral lining \u2192 palate support \u2192 source limits",
+    "intro": "Six steps in the downloadable edition keep teaching diagrams separate from retained surfaces.",
+    "availability": "offline",
+    "steps": [
+      {
+        "id": "covering",
+        "title": "Begin at the covering",
+        "task": "Compare stratified squamous epithelium with the underlying connective-tissue lamina propria in the first diagram. Colours are teaching choices.",
+        "href": "palate-study.html#covering",
+        "availability": "offline",
+        "sources": [
+          "pl-leeds"
+        ]
+      },
+      {
+        "id": "regional",
+        "title": "Compare selected regions",
+        "task": "Read the mobile-lining and masticatory comparison. Do not assign one keratinization pattern, thickness or submucosal map to every oral region.",
+        "href": "palate-study.html#regional",
+        "availability": "offline",
+        "sources": [
+          "pl-leeds"
+        ]
+      },
+      {
+        "id": "hard",
+        "title": "Separate covering from support",
+        "task": "Compare the hard-palate concept with the retained source label. The source surface is not independently typed as bone or a mucosal layer.",
+        "href": "palate-study.html#hard",
+        "availability": "offline",
+        "sources": [
+          "pl-umn-palate"
+        ]
+      },
+      {
+        "id": "soft",
+        "title": "Separate mucosa from whole-palate core",
+        "task": "Read the separate soft-palate panel. Its oral covering is distinct from muscle/gland contexts; nasal epithelial appearance varies by region in the cited study.",
+        "href": "palate-study.html#soft",
+        "availability": "offline",
+        "sources": [
+          "pl-kuehn"
+        ]
+      },
+      {
+        "id": "fold",
+        "title": "Keep labial and lingual names distinct",
+        "task": "Read the labial-frenum definition. A lip-to-gingiva mucosal connection does not establish fibre composition, restriction or a treatment indication.",
+        "href": "palate-study.html#fold",
+        "availability": "offline",
+        "sources": [
+          "pl-nlm-frenum"
+        ]
+      },
+      {
+        "id": "source",
+        "title": "Return to the source comparison",
+        "task": "Open the local 3D palate study from the lesson. Name one source identity and one tissue property that source geometry does not establish.",
+        "href": "palate-study.html#source",
+        "availability": "offline",
+        "sources": [
+          "pl-leeds"
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "palate-lamina",
+      "prompt": "What supports the epithelial covering in the oral-mucosa concept?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Lamina propria"
+        },
+        {
+          "id": "1",
+          "text": "Only an empty space"
+        },
+        {
+          "id": "2",
+          "text": "Crown enamel"
+        },
+        {
+          "id": "3",
+          "text": "A labelled tendon"
+        }
+      ],
+      "answer": "0",
+      "explanation": "Lamina propria is connective-tissue support in this concept. The diagram does not assign a universal deeper submucosa.",
+      "href": "palate-study.html#covering",
+      "availability": "offline",
+      "sources": [
+        "pl-leeds"
+      ],
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.51.0"
+    },
+    {
+      "id": "palate-hard-label",
+      "prompt": "What does the HRA hard-palate surface label establish?",
+      "options": [
+        {
+          "id": "0",
+          "text": "A complete histological layer map"
+        },
+        {
+          "id": "1",
+          "text": "A source identity, without independently typed tissue layers"
+        },
+        {
+          "id": "2",
+          "text": "Verified bone thickness"
+        },
+        {
+          "id": "3",
+          "text": "A measured epithelial thickness"
+        }
+      ],
+      "answer": "1",
+      "explanation": "The retained label supplies source identity. The surface has not been independently classified as a particular bone or mucosal layer.",
+      "href": "palate-study.html#hard",
+      "availability": "offline",
+      "sources": [
+        "pl-umn-palate"
+      ],
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.51.0"
+    },
+    {
+      "id": "palate-soft-core",
+      "prompt": "Does a soft-palate mucosa object supply the whole muscular core?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Yes, including all muscle arrangements"
+        },
+        {
+          "id": "1",
+          "text": "Yes, including registered gland counts"
+        },
+        {
+          "id": "2",
+          "text": "No; mucosa is distinct from underlying core anatomy"
+        },
+        {
+          "id": "3",
+          "text": "Only when its display colour is changed"
+        }
+      ],
+      "answer": "2",
+      "explanation": "A mucosal surface is distinct from the whole soft palate and its muscular/glandular components. The separate concept is not a source-registered tissue cut.",
+      "href": "palate-study.html#soft",
+      "availability": "offline",
+      "sources": [
+        "pl-kuehn"
+      ],
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.51.0"
+    },
+    {
+      "id": "palate-frenum",
+      "prompt": "Can a labial-frenum mesh diagnose restriction?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Yes, from its name alone"
+        },
+        {
+          "id": "1",
+          "text": "Yes, from a material name"
+        },
+        {
+          "id": "2",
+          "text": "Yes, from the display colour"
+        },
+        {
+          "id": "3",
+          "text": "No; surface identity does not establish clinical restriction"
+        }
+      ],
+      "answer": "3",
+      "explanation": "Labial-frenum terminology identifies an oral-mucosal connection. It does not establish attachment strength, restriction or a treatment indication.",
+      "href": "palate-study.html#fold",
+      "availability": "offline",
+      "sources": [
+        "pl-nlm-frenum"
+      ],
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.51.0"
+    }
+  ]
+}

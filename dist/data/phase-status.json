@@ -1,6 +1,6 @@
 {
-  "release": "0.49.0",
-  "asOf": "2026-10-28",
+  "release": "0.51.0",
+  "asOf": "2026-10-29",
   "acceptedPhases": [],
   "medicalApproval": false,
   "policy": "A prototype is not an accepted phase. Work in phase order on runnable tasks; record external blockers instead of inventing sign-off. Later draft engineering can proceed after documenting an earlier external blocker, but cannot imply that earlier phase is complete.",
@@ -239,21 +239,20 @@
     }
   ],
   "lastImplementationMilestone": {
-    "release": "0.49.0",
+    "release": "0.51.0",
     "phase": 5,
-    "module": "palate-source-audit",
-    "status": "partial_source_and_offline_view_prototype",
-    "record": "data/palate-evidence.json",
-    "sourceObjects": 6,
-    "positions": 755789,
-    "triangles": 376619,
+    "module": "palate-study-progress",
+    "status": "partial_draft_learning_prototype",
+    "record": "data/learning-review-check.json",
+    "guidedSteps": 6,
+    "draftQuestions": 4,
     "offlineRuntimeGLBs": 55,
     "browserTested": false,
     "medicalApproval": false
   },
   "nextRunnable": {
     "phase": 5,
-    "requirement": "Bounded original palate/oral-lining tissue concepts and guided study from retained primary references. Keep regional lining/masticatory and soft-palate mucosa/core contexts distinct, without source-registered histology, uniform submucosa/keratinization, speech/swallowing simulation or clinical frenulum claims. Preserve full-quality offline source assets and all open review/device/update gates.",
+    "requirement": "Bounded larynx source/reference audit against retained exact labels. Keep surface/cartilage source identities separate from tissue and phonation concepts; preserve full-quality offline assets and all earlier open acceptance blockers.",
     "earlierOpenGates": [
       "Complete female whole-body coverage and lumbar numbering",
       "Complete bone/joint inventory, source-role interpretation and regional acceptance",

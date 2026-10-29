@@ -1,6 +1,6 @@
 {
-  "release": "0.50.0",
-  "asOf": "2026-10-28",
+  "release": "0.51.0",
+  "asOf": "2026-10-29",
   "files": [
     {
       "file": "adrenal-content.js",
@@ -635,12 +635,12 @@
     {
       "file": "data/backup-check.json",
       "bytes": 555,
-      "sha256": "b274612d8a1efdd90c4144d4e46296e00bd21a8f27b986bdbec925428108c170"
+      "sha256": "33b102b9b5cc15339ceb3b94ef5e259daa6f29fefad34f7b8cf21f3d80c70580"
     },
     {
       "file": "data/backup-schema.json",
-      "bytes": 28200,
-      "sha256": "6878f767044d740aaa0fd357d0431bd179cfff4984e1992ba9ea1585e42ea7fa"
+      "bytes": 28636,
+      "sha256": "7b25f14cc140254de975de30e930bdd428331a9b867c44122d409a21fe3d9fcd"
     },
     {
       "file": "data/biliary-browser-check.json",
@@ -1010,12 +1010,12 @@
     {
       "file": "data/learning-review-check.json",
       "bytes": 575,
-      "sha256": "c7b9135f3bcbf1efd54af86f7bd1be052f045ce24852defe5396f1666ecaf61b"
+      "sha256": "b1c017b6b3fcabcba49ed0e36fd091d8688bbfdca0dd3568ed986dd7066c3f4d"
     },
     {
       "file": "data/learning.json",
-      "bytes": 283470,
-      "sha256": "6ad72d480519ba5b792f108e45f98ea9a3719df216f8f6ca878065421879c2b5"
+      "bytes": 295161,
+      "sha256": "3f66c1866bea3a6cb110a505ec5106645cc2beebc81fc94e933176e5d3925fea"
     },
     {
       "file": "data/limb-check.json",
@@ -1275,7 +1275,7 @@
     {
       "file": "data/palate-check.json",
       "bytes": 634,
-      "sha256": "0496bb2a57c72dd6fbd2366d7d056295754a7b293d75af6d79cbec67754b0b9f"
+      "sha256": "19442a9d51d92724efde4061804a82443789926166b7d7e8095e9996c498515a"
     },
     {
       "file": "data/palate-evidence.json",
@@ -1339,8 +1339,8 @@
     },
     {
       "file": "data/phase-status.json",
-      "bytes": 38903,
-      "sha256": "112975176c1e9b836bab63333b78bce6c0d6bf9582ab30c48b9004539bb20f29"
+      "bytes": 38712,
+      "sha256": "027b18f7e0e9fb041af6ed1c9c002c4f69d1e18eb27404ea6bdff6d648783b64"
     },
     {
       "file": "data/pituitary-browser-check.json",
@@ -1414,13 +1414,13 @@
     },
     {
       "file": "data/review-register.json",
-      "bytes": 102965,
-      "sha256": "7ffc3418d4fca19b6d4377afa25edf6a9cec511df251c16e39582af2836e84ed"
+      "bytes": 103786,
+      "sha256": "66a0a23cd3660cbb602a9bcf44e0b0b52fe083df5ef8d771bba54e637964451b"
     },
     {
       "file": "data/review-targets.json",
-      "bytes": 361852,
-      "sha256": "1cab853c26187dd986a0c248fcb8255c791a5c770aafe57d7a53a6fd435da989"
+      "bytes": 364151,
+      "sha256": "5de7250041919aec0e4a8428458bbf36c0b6ae8e959be9f6a59653807185b0f6"
     },
     {
       "file": "data/runtime-retention-browser-check.json",
@@ -2194,13 +2194,13 @@
     },
     {
       "file": "learn.html",
-      "bytes": 2679,
-      "sha256": "102e7af167301325a94c79e28cdd3961c55e6a3c0e088948cbd8ec1f689111dd"
+      "bytes": 2847,
+      "sha256": "ba14ca1b7d56f28ff4ba1fa9dc278103af17a8424460ddabe9b0e3c00b8b1b48"
     },
     {
       "file": "learning-state.js",
-      "bytes": 1390,
-      "sha256": "f4b9a737cc946c5c9ddb6bfe0229490efc8f8f2a834891da35208248e0a7525c"
+      "bytes": 1794,
+      "sha256": "26691ff3d2119229af4fb501cbd4772f69f3293394ca5639b2da59801e8136b7"
     },
     {
       "file": "learning.css",
@@ -2209,8 +2209,8 @@
     },
     {
       "file": "learning.js",
-      "bytes": 6498,
-      "sha256": "9db251b365af82c775b6059a816e773d17482d821b240c8630b42ce7000959de"
+      "bytes": 7621,
+      "sha256": "bc05ce55a79c5aa9eee404b32ceb183c77a7f79e408f4ceb4cd9de0da60ce48e"
     },
     {
       "file": "limb-state.js",
@@ -2604,8 +2604,8 @@
     },
     {
       "file": "review-state.js",
-      "bytes": 1484,
-      "sha256": "4fcb92cfe6f269788d111b78789155dce50b51f380031348e8be582af3c23e29"
+      "bytes": 1573,
+      "sha256": "ad10db9ab494e2db4c517cf16616f584466762666e9a5fe147b9c518b449cb48"
     },
     {
       "file": "review.css",
@@ -2619,8 +2619,8 @@
     },
     {
       "file": "review.js",
-      "bytes": 5322,
-      "sha256": "a8d48ffb44a8b9de4b188d22ccdfff78b58ceeaefd169595e30ba31a029a04d4"
+      "bytes": 5601,
+      "sha256": "e200c9b4d96448e720a6a530e0f8c540cda0849b8efba81bc3651a93be5a59dc"
     },
     {
       "file": "salivary-tissue-content.js",

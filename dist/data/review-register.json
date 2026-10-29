@@ -1,5 +1,5 @@
 {
-  "release": "0.49.0",
+  "release": "0.51.0",
   "state": "research-prototype",
   "medical_approval": false,
   "reviewer_appointments": [],
@@ -488,6 +488,14 @@
       "reviewer": null,
       "state": "open",
       "evidence_needed": "Review exact source labels and all-array/index/material/hierarchy retention, mucosa versus full-muscular-palate/bony-layer distinctions, qualified reference retrieval/specimen scope and actual local selection/framing/GPU/device/accessibility/learner operation. No registered tissue layers, complete mouth, functional motion or scientific acceptance inferred."
+    },
+    {
+      "id": "G61",
+      "name": "Palate tissue concepts and offline study integration",
+      "owner_role": "Histologist and learning/accessibility reviewer",
+      "reviewer": null,
+      "state": "open",
+      "evidence_needed": "Review regional oral mucosa, support abstractions and source limits; actual browser/Mac/iPad study, progress, correction context, backup import/export and update rehearsal. User-reported launch.py success is a single launcher observation, not full acceptance."
     }
   ],
   "asset_gaps": [
@@ -1791,6 +1799,16 @@
       "record": "data/palate-evidence.json",
       "source_objects": 6,
       "offline_runtime_glbs": 55,
+      "browser_tested": false,
+      "medical_approval": false,
+      "full_system_requirement_complete": false
+    },
+    {
+      "release": "0.51.0",
+      "phase": 5,
+      "module": "palate-study-progress",
+      "status": "partial_draft_learning_prototype",
+      "record": "data/learning-review-check.json",
       "browser_tested": false,
       "medical_approval": false,
       "full_system_requirement_complete": false

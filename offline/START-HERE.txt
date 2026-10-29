@@ -1,4 +1,4 @@
-HUMAN ATLAS · PORTABLE OFFLINE RESEARCH PROTOTYPE 0.50
+HUMAN ATLAS · PORTABLE OFFLINE RESEARCH PROTOTYPE 0.51
 
 1. Extract the whole ZIP into a folder on your computer. Keep every file together.
 2. Install Python 3.10 or newer if it is not already available, and use a modern browser.
@@ -6,12 +6,15 @@ HUMAN ATLAS · PORTABLE OFFLINE RESEARCH PROTOTYPE 0.50
 3. Mac: open Start-Mac.command. Linux: run Start-Linux.sh. Windows: open Start-Windows.cmd.
    If your system does not launch the script, open a terminal in this folder and run:
    python3 launch.py
+   Start-Mac.command is a shell script; to run it in Terminal use: bash Start-Mac.command
+   Use Python only with launch.py, not with the .command file.
    On Windows, use: py -3 launch.py
 4. The launcher checks the included files and opens http://127.0.0.1:8765/offline-home.html.
    Keep its terminal window open. Press Control+C in that window to stop.
 
 Core study pages, models, diagrams, research images and molecular files are included.
-The full-resolution tongue and six salivary-gland sources have dedicated local 3D pages. No geometry is reduced
+The full-resolution tongue, six salivary glands, grouped dental sources and six palate/lining
+sources have dedicated local 3D pages. No geometry is reduced
 for this package. The browser must support WebGL2 for 3D; text and diagrams remain local.
 Source/reference links and the original full assembly download still require internet.
 They are optional outbound links, not automatically downloaded study dependencies.
@@ -28,6 +31,10 @@ Before updating: export a backup, keep the old atlas folder, extract the new ZIP
 a separate folder, stop the old launcher and use the same browser/profile/port.
 Import requires the same learning version and source fingerprint. Keep matching old
 editions for older backups; automatic migration and updating are not implemented.
+Existing browser progress from learning versions 0.42, 0.46 and 0.48 is preserved by this
+append-only update. The palate route adds six marks and four saved practice answers.
+This compatibility applies to browser progress; older exported backups still need their
+matching edition. Close other atlas tabs before updating or restoring.
 Keep port8765 for a stable local origin. A different port has separate browser storage.
 You can choose another port with: python3 launch.py --port 8766
 Check files without starting the server: python3 launch.py --verify-only

@@ -1,5 +1,5 @@
 {
-  "version": "0.48.0",
+  "version": "0.51.0",
   "modules": [
     {
       "id": "body",
@@ -10319,6 +10319,86 @@
             "dt-uzh"
           ],
           "contentVersion": "0.48.0",
+          "reviewStatus": "draft",
+          "expertReviewer": null
+        }
+      ]
+    },
+    {
+      "id": "palate-study",
+      "title": "Palate and oral-lining tissue study \u00b7 downloadable",
+      "href": "palate-study.html",
+      "availability": "offline",
+      "targets": [
+        {
+          "id": "covering",
+          "name": "Begin at the covering",
+          "href": "palate-study.html#covering",
+          "availability": "offline",
+          "sources": [
+            "pl-leeds"
+          ],
+          "contentVersion": "0.51.0",
+          "reviewStatus": "draft",
+          "expertReviewer": null
+        },
+        {
+          "id": "regional",
+          "name": "Compare selected regions",
+          "href": "palate-study.html#regional",
+          "availability": "offline",
+          "sources": [
+            "pl-leeds"
+          ],
+          "contentVersion": "0.51.0",
+          "reviewStatus": "draft",
+          "expertReviewer": null
+        },
+        {
+          "id": "hard",
+          "name": "Separate covering from support",
+          "href": "palate-study.html#hard",
+          "availability": "offline",
+          "sources": [
+            "pl-umn-palate"
+          ],
+          "contentVersion": "0.51.0",
+          "reviewStatus": "draft",
+          "expertReviewer": null
+        },
+        {
+          "id": "soft",
+          "name": "Separate mucosa from whole-palate core",
+          "href": "palate-study.html#soft",
+          "availability": "offline",
+          "sources": [
+            "pl-kuehn"
+          ],
+          "contentVersion": "0.51.0",
+          "reviewStatus": "draft",
+          "expertReviewer": null
+        },
+        {
+          "id": "fold",
+          "name": "Keep labial and lingual names distinct",
+          "href": "palate-study.html#fold",
+          "availability": "offline",
+          "sources": [
+            "pl-nlm-frenum"
+          ],
+          "contentVersion": "0.51.0",
+          "reviewStatus": "draft",
+          "expertReviewer": null
+        },
+        {
+          "id": "source",
+          "name": "Return to the source comparison",
+          "href": "palate-study.html#source",
+          "availability": "offline",
+          "sources": [
+            "pl-leeds"
+          ],
+          "contentVersion": "0.51.0",
           "reviewStatus": "draft",
           "expertReviewer": null
         }

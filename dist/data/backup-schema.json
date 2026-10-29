@@ -1,8 +1,8 @@
 {
   "format": "human-atlas-study-backup",
   "schema": 1,
-  "compatibility": "36b26392f5ab74c0cc87ab1151869cac4d323047f529409fd5d203bd8148e424",
-  "learningVersion": "0.48.0",
+  "compatibility": "c1536683b46cdc5a4272c419f1efd6f6ebb6fceac70ff34154507f8e580e8cf4",
+  "learningVersion": "0.51.0",
   "entries": [
     {
       "key": "human-atlas-adrenal-views-v1",
@@ -534,7 +534,7 @@
     },
     {
       "file": "data/learning.json",
-      "sha256": "6ad72d480519ba5b792f108e45f98ea9a3719df216f8f6ca878065421879c2b5"
+      "sha256": "3f66c1866bea3a6cb110a505ec5106645cc2beebc81fc94e933176e5d3925fea"
     },
     {
       "file": "data/limb-evidence.json",
@@ -798,7 +798,7 @@
     },
     {
       "file": "learning-state.js",
-      "sha256": "f4b9a737cc946c5c9ddb6bfe0229490efc8f8f2a834891da35208248e0a7525c"
+      "sha256": "26691ff3d2119229af4fb501cbd4772f69f3293394ca5639b2da59801e8136b7"
     },
     {
       "file": "liver-content.js",
@@ -963,6 +963,20 @@
     {
       "file": "vagina-state.js",
       "sha256": "22b634548d71cf60b36c52fe9216c06d7cbbb78696372998b0e8493543769c8c"
+    }
+  ],
+  "offlineSourceFiles": [
+    {
+      "file": "palate-study.html",
+      "sha256": "6ad4dc72d9936cb2303ab94fae95a30dc977be94f629c5e40fda5677f23a104d"
+    },
+    {
+      "file": "palate-study-lining.svg",
+      "sha256": "8b65913b975f7928422df94458532255c19f99ad5a412af3f2e536352788138a"
+    },
+    {
+      "file": "palate-study-support.svg",
+      "sha256": "026e66f4616275b33af651b3c37aa8edbd9432486479fb9eacf3e08f34eb3d2f"
     }
   ]
 }
