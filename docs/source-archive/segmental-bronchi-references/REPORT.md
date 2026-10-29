@@ -1,0 +1,11 @@
+# Segmental bronchial reference packet
+
+Four primary cards support a bounded naming comparison, a region-versus-airway distinction and separate tissue examples. Original source labels stay unchanged. The He2022 CT cohort is separate from HRA; variation does not diagnose a variant in the source specimen. Its B1+2 and B4/B5 notation is presented as another naming context. Numerical inconsistencies are unresolved, so no percentages, subtype inventory or clinical guidance are adopted.
+
+Texas Tech supplies the bounded receiving-region definition and lingular context. A lung region is not the same structure as its serving bronchus: no region border or volume is recovered from an airway surface. Histology Guide MH139 is human H&E with an identified UMN source; Columbia's selected intrapulmonary example has separate tissue contexts. Neither is registered onto HRA. Navigation and regional teaching statements do not establish a complete wall, a universal lining or a fixed whole-mesh cell inventory.
+
+The packet preserves three earlier successful exact teaching responses and one historical denied Leeds403 with their original timestamps/hashes. Leeds is excluded as an active card and was not retried. Two new ordinary exact responses establish publisher and Texas Tech content. Current normalized primary web retrieval succeeds for the publisher, Histology Guide and Columbia pages. Texas Tech's current web-open timed out once; cached search and the exact direct200 body are qualified separately. No PMC request, challenge bypass, alternate access retry or artwork acquisition occurs in this restoration.
+
+Independent factual paraphrases only are used in the app. No external microscopy, patient or publisher artwork and no prose passages are deployed. All cards remain draft with null expert identity/date. Browser/device, independent scientific and learner acceptance remain open.
+
+acquire.py reuses completed receipts and copies pinned historical responses; only a missing new receipt permits a single ordinary exact-URL request. prepare_packet.py recreates cards/qualifications and seals all members except the manifest itself. check_packet.py independently verifies pinned bytes, exact folder membership, expected card identities and receipt bounds. Run scripts with PYTHONDONTWRITEBYTECODE=1.

@@ -1,6 +1,6 @@
 {
   "name": "human-atlas",
-  "version": "0.56.0",
+  "version": "0.57.0",
   "private": true,
   "type": "module",
   "description": "Source-linked anatomy research prototype",
@@ -59,6 +59,8 @@
     "check:main-bronchi": "node scripts/check-main-bronchi.mjs && node scripts/check-main-bronchi-viewer.mjs",
     "check:main-bronchi-study": "python3 scripts/check-main-bronchi-study.py && node scripts/check-main-bronchi-learning.mjs",
     "check:lobar-bronchi": "node scripts/check-lobar-bronchi.mjs && node scripts/check-lobar-bronchi-viewer.mjs",
-    "check:lobar-bronchi-study": "python3 scripts/check-lobar-bronchi-study.py && node scripts/check-lobar-bronchi-learning.mjs"
+    "check:lobar-bronchi-study": "python3 scripts/check-lobar-bronchi-study.py && node scripts/check-lobar-bronchi-learning.mjs",
+    "check:segmental-bronchi": "node scripts/check-segmental-bronchi.mjs && node scripts/check-segmental-bronchi-viewer.mjs",
+    "check:segmental-bronchi-study": "python3 scripts/check-segmental-bronchi-study.py && node scripts/check-segmental-bronchi-learning.mjs"
   }
 }

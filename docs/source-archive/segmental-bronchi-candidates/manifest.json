@@ -1,0 +1,67 @@
+{
+  "source": "Exact retained HRA segmental-bronchi source packet",
+  "files": [
+    {
+      "file": "README.md",
+      "bytes": 9114,
+      "sha256": "e2f110a4a54cdb5ae03e551b6f2e84734d2d58d475f65b14f29900d1c80ab44c"
+    },
+    {
+      "file": "audit.json",
+      "bytes": 1399708,
+      "sha256": "fb6fd9b7b0fdbabf8f8bd605df059d72ca7b3d09a56b3d9c112713a371dd0f8b"
+    },
+    {
+      "file": "audit_segmental_bronchi.py",
+      "bytes": 11975,
+      "sha256": "19b0d01f8c0b0738ac81445a94a1ea1268ef4f88ad4f279bde8d7c301c975c33"
+    },
+    {
+      "file": "check_segmental_bronchi.py",
+      "bytes": 10060,
+      "sha256": "bc3a882da5bf2b8858dc820c652f72ce79012cc2092766e0cf403f96ad8f2aef"
+    },
+    {
+      "file": "independent-check.json",
+      "bytes": 896,
+      "sha256": "7aa1c0f8c2344319c0083245a36f6cbcf56ac173ac347ac024db2cdda3303bfe"
+    },
+    {
+      "file": "inventory.json",
+      "bytes": 25485,
+      "sha256": "c502675f9d77d744e2fdb1b12b4b7f9290b693e5c565a60de05edae4217d4508"
+    },
+    {
+      "file": "logical-manifest.json",
+      "bytes": 11830,
+      "sha256": "8091c82f6f50a75790af4f5e1bef23b1d22196b5f0c0a0021eab6e38086225d6"
+    },
+    {
+      "file": "pack_source.py",
+      "bytes": 3026,
+      "sha256": "a6081e39f4f14f0b9671a6ea76be72c15e6c797acd94b3a848681b31ebbaa9a6"
+    },
+    {
+      "file": "payload-index.json",
+      "bytes": 10997,
+      "sha256": "319768f33c179754621503d097a3cb6f6fa4d6f392252b89f13248dd87c4fe00"
+    },
+    {
+      "file": "payload.tar.gz.part000",
+      "bytes": 8000000,
+      "sha256": "36b202bb0a4af6e1e21fbcf6eb7494755fe7652e85e6e4f8185384cd2476251d"
+    },
+    {
+      "file": "payload.tar.gz.part001",
+      "bytes": 5636594,
+      "sha256": "df848d6296649bc567823943d59bd3e0a33dfecdb3f1a92cd8e37fe0dc85b6e2"
+    },
+    {
+      "file": "read_payload.py",
+      "bytes": 2984,
+      "sha256": "5c5484baf6e928b22a2d5ce41d12f1b0e788fca6322595dd204719a0d0f1b1f5"
+    }
+  ],
+  "manifestSelfHashExcluded": true,
+  "policy": "Every physical member pinned;69 exact original binary members retained in lossless chunks. No scientific or browser approval."
+}

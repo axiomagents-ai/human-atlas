@@ -1,0 +1,862 @@
+[
+  {
+    "id": "sg-female-951",
+    "name": "Cartilage of segmental bronchus",
+    "sourceName": "VH_F_cartilage_of_tertiary_bronchus_L",
+    "sourceConcept": "FMA:62662",
+    "reference": "female",
+    "side": "left",
+    "region": "segmental-bronchi",
+    "sideBasis": {
+      "branchNode": 948,
+      "branchName": "VH_F_bronchi_L",
+      "sourceNodeName": "VH_F_cartilage_of_tertiary_bronchus_L",
+      "labelContainsSide": false
+    },
+    "sourceNode": 951,
+    "sourceMesh": 781,
+    "vertices": 176693,
+    "triangles": 88352,
+    "sourceIndexComponentType": 5125,
+    "sourceMaterialIndex": 91,
+    "bounds": [
+      [
+        0.03594781085848808,
+        0.42842382192611694,
+        -0.1359124779701233
+      ],
+      [
+        0.09707042574882507,
+        0.5570398569107056,
+        -0.02228950522840023
+      ]
+    ],
+    "ancestorTransformsAbsent": true,
+    "sourceAttributeHashes": {
+      "POSITION": "708d57e88cc6a2de23bd05f779b89e65521f6d6efb9190dde6a0704a9b8300af",
+      "NORMAL": "66b58f8c2797173b3020f000fbc682a44fef57f0b27c8ca47c42b36a5a1d15be",
+      "COLOR_0": "4ae405a280546424c2899ce9d42cce0cc2beb24bbd0c29979a85ce0ffe7a1ccf",
+      "indices": "53bd98ccdfab7d2c2226ad1eb0615bebbd0eb43cfdd456f703c8f9a0f945d375"
+    }
+  },
+  {
+    "id": "sg-female-956",
+    "name": "Left anterior basal segmental bronchus",
+    "sourceName": "VH_F_left_anterior_basal_bronchus",
+    "sourceConcept": "FMA:7506",
+    "reference": "female",
+    "side": "left",
+    "region": "segmental-bronchi",
+    "sideBasis": {
+      "branchNode": 948,
+      "branchName": "VH_F_bronchi_L",
+      "sourceNodeName": "VH_F_left_anterior_basal_bronchus",
+      "labelContainsSide": true
+    },
+    "sourceNode": 956,
+    "sourceMesh": 784,
+    "vertices": 215,
+    "triangles": 395,
+    "sourceIndexComponentType": 5123,
+    "sourceMaterialIndex": 87,
+    "bounds": [
+      [
+        0.060768213123083115,
+        0.44813162088394165,
+        -0.11772327125072479
+      ],
+      [
+        0.08514270931482315,
+        0.4694838523864746,
+        -0.10563094913959503
+      ]
+    ],
+    "ancestorTransformsAbsent": true,
+    "sourceAttributeHashes": {
+      "POSITION": "dd3f0b48bf04b668f7af051b08e759ab5290f984e1aef05b8fc481afcf02af14",
+      "NORMAL": "f20d4210fcd71c817f411071396493cf628a3e11261e6d911146ba458059f86b",
+      "indices": "be2de101f17c8363115367788bc4fe560f190d805f49561cddd89c3cb4f742d0"
+    }
+  },
+  {
+    "id": "sg-female-957",
+    "name": "Superior lingular bronchus",
+    "sourceName": "VH_F_left_lingula_superior_bronchus",
+    "sourceConcept": "FMA:7430",
+    "reference": "female",
+    "side": "left",
+    "region": "segmental-bronchi",
+    "sideBasis": {
+      "branchNode": 948,
+      "branchName": "VH_F_bronchi_L",
+      "sourceNodeName": "VH_F_left_lingula_superior_bronchus",
+      "labelContainsSide": false
+    },
+    "sourceNode": 957,
+    "sourceMesh": 785,
+    "vertices": 558,
+    "triangles": 1052,
+    "sourceIndexComponentType": 5123,
+    "sourceMaterialIndex": 87,
+    "bounds": [
+      [
+        0.04280218482017517,
+        0.49728402495384216,
+        -0.09149699658155441
+      ],
+      [
+        0.0870806872844696,
+        0.5167308449745178,
+        -0.022516533732414246
+      ]
+    ],
+    "ancestorTransformsAbsent": true,
+    "sourceAttributeHashes": {
+      "POSITION": "14eac5df6866f4243bc8ff60549de38e0073c63d123a462ac6aa279cecf2f37d",
+      "NORMAL": "62492404d912ac99f1ffc4c7eeaef37148c665719d1052e68edf516105c3196d",
+      "indices": "2a7d498ee1c408062e703c6bb236fa6d756482479ba390b21efc890d4cfe1547"
+    }
+  },
+  {
+    "id": "sg-female-958",
+    "name": "Left apical segmental bronchus",
+    "sourceName": "VH_F_left_apical_bronchus",
+    "sourceConcept": "FMA:7426",
+    "reference": "female",
+    "side": "left",
+    "region": "segmental-bronchi",
+    "sideBasis": {
+      "branchNode": 948,
+      "branchName": "VH_F_bronchi_L",
+      "sourceNodeName": "VH_F_left_apical_bronchus",
+      "labelContainsSide": true
+    },
+    "sourceNode": 958,
+    "sourceMesh": 786,
+    "vertices": 152,
+    "triangles": 270,
+    "sourceIndexComponentType": 5123,
+    "sourceMaterialIndex": 87,
+    "bounds": [
+      [
+        0.035433296114206314,
+        0.5229247808456421,
+        -0.10336282849311829
+      ],
+      [
+        0.05521854758262634,
+        0.5481997728347778,
+        -0.08132803440093994
+      ]
+    ],
+    "ancestorTransformsAbsent": true,
+    "sourceAttributeHashes": {
+      "POSITION": "a2bfc2aec1c320afa0ff84d70af2c64bb087dcfb30b0d1a66a170dd0f0c05d4a",
+      "NORMAL": "fe9d4e7f28e9fed3f8f767627ec1ae74255b7b6a8d415612d5861b115d156b18",
+      "indices": "f32792c4696029a4eab2326c9c3e088aecb042e171d8522cb0b760f94dc4cc00"
+    }
+  },
+  {
+    "id": "sg-female-959",
+    "name": "Left posterior basal segmental bronchus",
+    "sourceName": "VH_F_left_posterior_basal_bronchus",
+    "sourceConcept": "FMA:7508",
+    "reference": "female",
+    "side": "left",
+    "region": "segmental-bronchi",
+    "sideBasis": {
+      "branchNode": 948,
+      "branchName": "VH_F_bronchi_L",
+      "sourceNodeName": "VH_F_left_posterior_basal_bronchus",
+      "labelContainsSide": true
+    },
+    "sourceNode": 959,
+    "sourceMesh": 787,
+    "vertices": 404,
+    "triangles": 750,
+    "sourceIndexComponentType": 5123,
+    "sourceMaterialIndex": 87,
+    "bounds": [
+      [
+        0.04236235097050667,
+        0.42795348167419434,
+        -0.13587437570095062
+      ],
+      [
+        0.06720204651355743,
+        0.47470685839653015,
+        -0.11437913775444031
+      ]
+    ],
+    "ancestorTransformsAbsent": true,
+    "sourceAttributeHashes": {
+      "POSITION": "21dcfd9403ae98a577e91396bbb7b22e2a09aa9c369b79befcbd949895747af4",
+      "NORMAL": "d548b365609ee94330fb52878efe9fb3d4eb64ac05ffa24ff63d90c182a4db98",
+      "indices": "d9ecd27339d48f6df25d39795da48a2c38ee14a7536d0c10f85dc2e1bfd92beb"
+    }
+  },
+  {
+    "id": "sg-female-960",
+    "name": "Left medial basal segmental bronchus",
+    "sourceName": "VH_F_left_medial_basal_bronchus",
+    "sourceConcept": "FMA:7505",
+    "reference": "female",
+    "side": "left",
+    "region": "segmental-bronchi",
+    "sideBasis": {
+      "branchNode": 948,
+      "branchName": "VH_F_bronchi_L",
+      "sourceNodeName": "VH_F_left_medial_basal_bronchus",
+      "labelContainsSide": true
+    },
+    "sourceNode": 960,
+    "sourceMesh": 788,
+    "vertices": 206,
+    "triangles": 377,
+    "sourceIndexComponentType": 5123,
+    "sourceMaterialIndex": 87,
+    "bounds": [
+      [
+        0.05809339880943298,
+        0.4655614495277405,
+        -0.10494723170995712
+      ],
+      [
+        0.0848616510629654,
+        0.4793684780597687,
+        -0.09438104182481766
+      ]
+    ],
+    "ancestorTransformsAbsent": true,
+    "sourceAttributeHashes": {
+      "POSITION": "3a08a7398d6b4facb8cb61fa864af294e8d210ae0e6b3357cc639b718d883c14",
+      "NORMAL": "2aa115c5ed6f8e99eb58ade8507a32b91b7da598c71b0b82f9a975d7b7a06086",
+      "indices": "76476d0b24e0e3da1433bdbe04740d5ef3f642194beaf056665f95c36acfb321"
+    }
+  },
+  {
+    "id": "sg-female-961",
+    "name": "Left superior segmental bronchus",
+    "sourceName": "VH_F_left_superior_bronchus",
+    "sourceConcept": "FMA:7504",
+    "reference": "female",
+    "side": "left",
+    "region": "segmental-bronchi",
+    "sideBasis": {
+      "branchNode": 948,
+      "branchName": "VH_F_bronchi_L",
+      "sourceNodeName": "VH_F_left_superior_bronchus",
+      "labelContainsSide": true
+    },
+    "sourceNode": 961,
+    "sourceMesh": 789,
+    "vertices": 329,
+    "triangles": 610,
+    "sourceIndexComponentType": 5123,
+    "sourceMaterialIndex": 87,
+    "bounds": [
+      [
+        0.03866788372397423,
+        0.48714250326156616,
+        -0.12979288399219513
+      ],
+      [
+        0.0697442963719368,
+        0.5131397247314453,
+        -0.11052051186561584
+      ]
+    ],
+    "ancestorTransformsAbsent": true,
+    "sourceAttributeHashes": {
+      "POSITION": "b1f440ef1d1012f1c776701cf59a783cafb1b53f4370220d066848e70402cfa7",
+      "NORMAL": "9967dba4cac4388e3597d5c6e531e1925464bcec6d1aca77efa1c3b04913b10e",
+      "indices": "02819d9245c90cfe4b75ec72172629d336edbf7fa5e4af91c816e8e48d2f8b88"
+    }
+  },
+  {
+    "id": "sg-female-962",
+    "name": "Left anterior segmental bronchus",
+    "sourceName": "VH_F_left_anterior_bronchus",
+    "sourceConcept": "FMA:7428",
+    "reference": "female",
+    "side": "left",
+    "region": "segmental-bronchi",
+    "sideBasis": {
+      "branchNode": 948,
+      "branchName": "VH_F_bronchi_L",
+      "sourceNodeName": "VH_F_left_anterior_bronchus",
+      "labelContainsSide": true
+    },
+    "sourceNode": 962,
+    "sourceMesh": 790,
+    "vertices": 289,
+    "triangles": 530,
+    "sourceIndexComponentType": 5123,
+    "sourceMaterialIndex": 87,
+    "bounds": [
+      [
+        0.03561701625585556,
+        0.519569456577301,
+        -0.08630320429801941
+      ],
+      [
+        0.06196414306759834,
+        0.5387988686561584,
+        -0.038027066737413406
+      ]
+    ],
+    "ancestorTransformsAbsent": true,
+    "sourceAttributeHashes": {
+      "POSITION": "291d73044b9cced85f9a120fbb3e6cce0625bf355f4052572e9b5210f316c06f",
+      "NORMAL": "6c7b669ec368958848df2820d5cb54799ca132b2710e35a568262154b47cdc4f",
+      "indices": "2fd37ad3fb071748cb112498fe163337db439b6f03ce5dc59ec72de45864a048"
+    }
+  },
+  {
+    "id": "sg-female-963",
+    "name": "Left posterior segmental bronchus",
+    "sourceName": "VH_F_left_posterior_bronchus",
+    "sourceConcept": "FMA:7427",
+    "reference": "female",
+    "side": "left",
+    "region": "segmental-bronchi",
+    "sideBasis": {
+      "branchNode": 948,
+      "branchName": "VH_F_bronchi_L",
+      "sourceNodeName": "VH_F_left_posterior_bronchus",
+      "labelContainsSide": true
+    },
+    "sourceNode": 963,
+    "sourceMesh": 791,
+    "vertices": 356,
+    "triangles": 666,
+    "sourceIndexComponentType": 5123,
+    "sourceMaterialIndex": 87,
+    "bounds": [
+      [
+        0.04528168588876724,
+        0.5161606669425964,
+        -0.10972876101732254
+      ],
+      [
+        0.07904832065105438,
+        0.5570983290672302,
+        -0.08831968158483505
+      ]
+    ],
+    "ancestorTransformsAbsent": true,
+    "sourceAttributeHashes": {
+      "POSITION": "b764690de505214d1d8411335f41a2df42820a676e5e184956e72f8775a8e871",
+      "NORMAL": "c437f467b94e338d779909a5596727fb74db6ad8516ff192bd10ce052da837f1",
+      "indices": "c41c3d4e6827bbfc66f870acb84d2af25d3ba9491dfca4aa7b8a1b83f8ef2a8f"
+    }
+  },
+  {
+    "id": "sg-female-964",
+    "name": "Left lateral basal segmental bronchus",
+    "sourceName": "VH_F_left_lateral_basal_bronchus",
+    "sourceConcept": "FMA:7507",
+    "reference": "female",
+    "side": "left",
+    "region": "segmental-bronchi",
+    "sideBasis": {
+      "branchNode": 948,
+      "branchName": "VH_F_bronchi_L",
+      "sourceNodeName": "VH_F_left_lateral_basal_bronchus",
+      "labelContainsSide": true
+    },
+    "sourceNode": 964,
+    "sourceMesh": 792,
+    "vertices": 274,
+    "triangles": 510,
+    "sourceIndexComponentType": 5123,
+    "sourceMaterialIndex": 87,
+    "bounds": [
+      [
+        0.054956965148448944,
+        0.4272184371948242,
+        -0.12304288893938065
+      ],
+      [
+        0.08530740439891815,
+        0.4607420563697815,
+        -0.1088220551609993
+      ]
+    ],
+    "ancestorTransformsAbsent": true,
+    "sourceAttributeHashes": {
+      "POSITION": "a39143a9b8822dad9458c7147ca52fc4820eadb389faf9fa7bf67689619058ea",
+      "NORMAL": "b6c646e8a8202e331b7fe7d1512a679cf168ed2def5c78f9ee330f786e1d276f",
+      "indices": "3dbf7e36cb5707ad563c705d0cd0c285735f3ab06ed453836b8abaf6098118ca"
+    }
+  },
+  {
+    "id": "sg-female-965",
+    "name": "Inferior lingular bronchus",
+    "sourceName": "VH_F_left_lingula_inferior_bronchi",
+    "sourceConcept": "FMA:7431",
+    "reference": "female",
+    "side": "left",
+    "region": "segmental-bronchi",
+    "sideBasis": {
+      "branchNode": 948,
+      "branchName": "VH_F_bronchi_L",
+      "sourceNodeName": "VH_F_left_lingula_inferior_bronchi",
+      "labelContainsSide": false
+    },
+    "sourceNode": 965,
+    "sourceMesh": 793,
+    "vertices": 580,
+    "triangles": 1055,
+    "sourceIndexComponentType": 5123,
+    "sourceMaterialIndex": 87,
+    "bounds": [
+      [
+        0.05478694662451744,
+        0.4691263735294342,
+        -0.09779228270053864
+      ],
+      [
+        0.09962470829486847,
+        0.4981834292411804,
+        -0.05300150439143181
+      ]
+    ],
+    "ancestorTransformsAbsent": true,
+    "sourceAttributeHashes": {
+      "POSITION": "6a4318532c0b06a3d56ad2b1b7ee868573a811c5705db26575a168b2434517c4",
+      "NORMAL": "83bda64078b459f66081f15e5a9f01681fa6ab037d0f803fb94c88624e03e513",
+      "indices": "e96a983b21f34a1519a5201a792271e7f5349cbddf221ebc6347f0c07b1f6098"
+    }
+  },
+  {
+    "id": "sg-female-969",
+    "name": "Cartilage of segmental bronchus",
+    "sourceName": "VH_F_cartilage_of_tertiary_bronchus_R",
+    "sourceConcept": "FMA:62662",
+    "reference": "female",
+    "side": "right",
+    "region": "segmental-bronchi",
+    "sideBasis": {
+      "branchNode": 966,
+      "branchName": "VH_F_bronchi_R",
+      "sourceNodeName": "VH_F_cartilage_of_tertiary_bronchus_R",
+      "labelContainsSide": false
+    },
+    "sourceNode": 969,
+    "sourceMesh": 795,
+    "vertices": 211565,
+    "triangles": 105786,
+    "sourceIndexComponentType": 5125,
+    "sourceMaterialIndex": 93,
+    "bounds": [
+      [
+        -0.10196447372436523,
+        0.4281967878341675,
+        -0.132783442735672
+      ],
+      [
+        -0.03556331247091293,
+        0.5490112900733948,
+        -0.022554416209459305
+      ]
+    ],
+    "ancestorTransformsAbsent": true,
+    "sourceAttributeHashes": {
+      "POSITION": "5fb50208c2ae193660f0869f2adf6e259ea7f4d693439e0c34373a13de0f84f3",
+      "NORMAL": "be25f7578d998d24d5898c2e255ad33b765ee909dcd7eb640c78e30d73430324",
+      "COLOR_0": "40f5855fbd3d2f0ace3e90c189c35d1b44dd5ed2c318d427b1ed1de0ba1b9ef7",
+      "indices": "cd32b8210a10d79c4669aa6ebf167e0f6889d653dfda06dfcabaa4886e1fa35f"
+    }
+  },
+  {
+    "id": "sg-female-975",
+    "name": "Right anterior segmental bronchus",
+    "sourceName": "VH_F_right_anterior_bronchus",
+    "sourceConcept": "FMA:7400",
+    "reference": "female",
+    "side": "right",
+    "region": "segmental-bronchi",
+    "sideBasis": {
+      "branchNode": 966,
+      "branchName": "VH_F_bronchi_R",
+      "sourceNodeName": "VH_F_right_anterior_bronchus",
+      "labelContainsSide": true
+    },
+    "sourceNode": 975,
+    "sourceMesh": 799,
+    "vertices": 629,
+    "triangles": 1197,
+    "sourceIndexComponentType": 5123,
+    "sourceMaterialIndex": 87,
+    "bounds": [
+      [
+        -0.08080656826496124,
+        0.4741233289241791,
+        -0.07866348326206207
+      ],
+      [
+        -0.03608158603310585,
+        0.5096675753593445,
+        -0.022258231416344643
+      ]
+    ],
+    "ancestorTransformsAbsent": true,
+    "sourceAttributeHashes": {
+      "POSITION": "a5fc29d36eb01d9cfba9874df4e17c31f9aa1f03156ebb780d028b07f3b0f27f",
+      "NORMAL": "d7c9dd5ea44eb49c8cef649459e9b886c025ce109fcda3590e36f0ad4a6dd019",
+      "indices": "9bbceeec387c326b4b0d08407c0e324ac3cc03773c716086ede6fb495e3c9bfc"
+    }
+  },
+  {
+    "id": "sg-female-976",
+    "name": "Right lateral basal segmental bronchus",
+    "sourceName": "VH_F_right_lateral_basal_bronchus",
+    "sourceConcept": "FMA:7419",
+    "reference": "female",
+    "side": "right",
+    "region": "segmental-bronchi",
+    "sideBasis": {
+      "branchNode": 966,
+      "branchName": "VH_F_bronchi_R",
+      "sourceNodeName": "VH_F_right_lateral_basal_bronchus",
+      "labelContainsSide": true
+    },
+    "sourceNode": 976,
+    "sourceMesh": 800,
+    "vertices": 204,
+    "triangles": 376,
+    "sourceIndexComponentType": 5123,
+    "sourceMaterialIndex": 87,
+    "bounds": [
+      [
+        -0.10138192027807236,
+        0.441160649061203,
+        -0.11629321426153183
+      ],
+      [
+        -0.06280985474586487,
+        0.4590352475643158,
+        -0.09739920496940613
+      ]
+    ],
+    "ancestorTransformsAbsent": true,
+    "sourceAttributeHashes": {
+      "POSITION": "2458edd9b5726d6ba073e92ba5246bf1efeecfff856f36d92666f7b109b69eb8",
+      "NORMAL": "77af8983e64229190a8f517f857cec5eebb05325b4ec4ed7f2c80d29c1ad4432",
+      "indices": "322c3d2db2cefd7b3428ef859e72ec72d9894c3bb55ca212b4688dc82716fb28"
+    }
+  },
+  {
+    "id": "sg-female-977",
+    "name": "Lateral segmental bronchus",
+    "sourceName": "VH_F_right_lateral_bronchus",
+    "sourceConcept": "FMA:7402",
+    "reference": "female",
+    "side": "right",
+    "region": "segmental-bronchi",
+    "sideBasis": {
+      "branchNode": 966,
+      "branchName": "VH_F_bronchi_R",
+      "sourceNodeName": "VH_F_right_lateral_bronchus",
+      "labelContainsSide": false
+    },
+    "sourceNode": 977,
+    "sourceMesh": 801,
+    "vertices": 251,
+    "triangles": 458,
+    "sourceIndexComponentType": 5123,
+    "sourceMaterialIndex": 87,
+    "bounds": [
+      [
+        -0.08294948190450668,
+        0.4660564363002777,
+        -0.0847158432006836
+      ],
+      [
+        -0.05380804464221001,
+        0.4818361699581146,
+        -0.05932919308543205
+      ]
+    ],
+    "ancestorTransformsAbsent": true,
+    "sourceAttributeHashes": {
+      "POSITION": "5914322a181109bf732d5d8d007d686eee8f0a1cf48a06927e7d93764edf4be0",
+      "NORMAL": "18e2c8d3eaaab40ee25f13a2895067e98e2492973c37e63f8a75d8e0cb8b4777",
+      "indices": "2858d2c5fcfb3439aa488d933422631a487f753cc5f55513fceb3419a1c144f8"
+    }
+  },
+  {
+    "id": "sg-female-978",
+    "name": "Medial segmental bronchus",
+    "sourceName": "VH_F_right_medial_bronchus",
+    "sourceConcept": "FMA:7403",
+    "reference": "female",
+    "side": "right",
+    "region": "segmental-bronchi",
+    "sideBasis": {
+      "branchNode": 966,
+      "branchName": "VH_F_bronchi_R",
+      "sourceNodeName": "VH_F_right_medial_bronchus",
+      "labelContainsSide": false
+    },
+    "sourceNode": 978,
+    "sourceMesh": 802,
+    "vertices": 327,
+    "triangles": 612,
+    "sourceIndexComponentType": 5123,
+    "sourceMaterialIndex": 87,
+    "bounds": [
+      [
+        -0.056315939873456955,
+        0.44550588726997375,
+        -0.0724664032459259
+      ],
+      [
+        -0.04150764271616936,
+        0.4740588366985321,
+        -0.034266673028469086
+      ]
+    ],
+    "ancestorTransformsAbsent": true,
+    "sourceAttributeHashes": {
+      "POSITION": "650e85c9026df5363a333f86e2dbaac111670e8593eeb708bef74a02b4e1fe8c",
+      "NORMAL": "0339a382b2bbfc5172c385e80190b4f18d4ed0b706d9bacfbe558bc4311b1fe8",
+      "indices": "7566518364c865368b3c412e189854057ad8e9ad995811e77f108000b7475671"
+    }
+  },
+  {
+    "id": "sg-female-979",
+    "name": "Right medial basal segmental bronchus",
+    "sourceName": "VH_F_right_medial_basal_bronchus",
+    "sourceConcept": "FMA:7417",
+    "reference": "female",
+    "side": "right",
+    "region": "segmental-bronchi",
+    "sideBasis": {
+      "branchNode": 966,
+      "branchName": "VH_F_bronchi_R",
+      "sourceNodeName": "VH_F_right_medial_basal_bronchus",
+      "labelContainsSide": true
+    },
+    "sourceNode": 979,
+    "sourceMesh": 803,
+    "vertices": 259,
+    "triangles": 474,
+    "sourceIndexComponentType": 5123,
+    "sourceMaterialIndex": 87,
+    "bounds": [
+      [
+        -0.059623848646879196,
+        0.4452601671218872,
+        -0.09825166314840317
+      ],
+      [
+        -0.032049380242824554,
+        0.46868857741355896,
+        -0.07031335681676865
+      ]
+    ],
+    "ancestorTransformsAbsent": true,
+    "sourceAttributeHashes": {
+      "POSITION": "74fcd589a07611944148239162e1f18c96efea9a854ce7d1ccdc7439ad52709f",
+      "NORMAL": "ce765691c603018d46f2487f5df898ce2b6b9ea3c4cf7497637d6372b3d258c5",
+      "indices": "2db54c4c8b5a929383631485891110414d01b4a28f01c7c9bbdfdc6f23e37a6f"
+    }
+  },
+  {
+    "id": "sg-female-980",
+    "name": "Right posterior basal segmental bronchus",
+    "sourceName": "VH_F_right_posterior_basal_bronchus",
+    "sourceConcept": "FMA:7420",
+    "reference": "female",
+    "side": "right",
+    "region": "segmental-bronchi",
+    "sideBasis": {
+      "branchNode": 966,
+      "branchName": "VH_F_bronchi_R",
+      "sourceNodeName": "VH_F_right_posterior_basal_bronchus",
+      "labelContainsSide": true
+    },
+    "sourceNode": 980,
+    "sourceMesh": 804,
+    "vertices": 279,
+    "triangles": 522,
+    "sourceIndexComponentType": 5123,
+    "sourceMaterialIndex": 87,
+    "bounds": [
+      [
+        -0.07960357517004013,
+        0.4269462823867798,
+        -0.13441087305545807
+      ],
+      [
+        -0.05099719017744064,
+        0.4511975049972534,
+        -0.1082187220454216
+      ]
+    ],
+    "ancestorTransformsAbsent": true,
+    "sourceAttributeHashes": {
+      "POSITION": "f3ca5b5a44f098e0d272a59abd8af8ad65a1e687bd6efee94207753d491f2e45",
+      "NORMAL": "e59361cec6dd247b89081c21523c052505d81844d68dcf0ed7bee57a7b82dc73",
+      "indices": "49e2e4189585ab4a61516887199dc1c8937454fc93158c8f05169e257b4db6be"
+    }
+  },
+  {
+    "id": "sg-female-981",
+    "name": "Right posterior segmental bronchus",
+    "sourceName": "VH_F_right_posterior_bronchus",
+    "sourceConcept": "FMA:7399",
+    "reference": "female",
+    "side": "right",
+    "region": "segmental-bronchi",
+    "sideBasis": {
+      "branchNode": 966,
+      "branchName": "VH_F_bronchi_R",
+      "sourceNodeName": "VH_F_right_posterior_bronchus",
+      "labelContainsSide": true
+    },
+    "sourceNode": 981,
+    "sourceMesh": 805,
+    "vertices": 442,
+    "triangles": 832,
+    "sourceIndexComponentType": 5123,
+    "sourceMaterialIndex": 87,
+    "bounds": [
+      [
+        -0.09208492189645767,
+        0.50197833776474,
+        -0.11469057947397232
+      ],
+      [
+        -0.0477975495159626,
+        0.5336627960205078,
+        -0.08136621117591858
+      ]
+    ],
+    "ancestorTransformsAbsent": true,
+    "sourceAttributeHashes": {
+      "POSITION": "7f4be804eb2cdf245302f9ae01425820b6844ea75632377b444bcd92be991005",
+      "NORMAL": "a59f9d5c7861ee1be3350826538da2476abbdeaded0b259e67745f8e54b7a526",
+      "indices": "4b31674be1518d0a9c23716741c16987a61735f729890c0c7a28823fd9f28187"
+    }
+  },
+  {
+    "id": "sg-female-982",
+    "name": "Right superior segmental bronchus",
+    "sourceName": "VH_F_right_superior_bronchus",
+    "sourceConcept": "FMA:7416",
+    "reference": "female",
+    "side": "right",
+    "region": "segmental-bronchi",
+    "sideBasis": {
+      "branchNode": 966,
+      "branchName": "VH_F_bronchi_R",
+      "sourceNodeName": "VH_F_right_superior_bronchus",
+      "labelContainsSide": true
+    },
+    "sourceNode": 982,
+    "sourceMesh": 806,
+    "vertices": 377,
+    "triangles": 708,
+    "sourceIndexComponentType": 5123,
+    "sourceMaterialIndex": 87,
+    "bounds": [
+      [
+        -0.07410977780818939,
+        0.4757656455039978,
+        -0.12013804912567139
+      ],
+      [
+        -0.043248917907476425,
+        0.49395862221717834,
+        -0.088727205991745
+      ]
+    ],
+    "ancestorTransformsAbsent": true,
+    "sourceAttributeHashes": {
+      "POSITION": "151f1cf5b8a054afbbdffb448c2432fa9f65c96d36a47923e3dd133f0542ef6b",
+      "NORMAL": "b1892ebafbf9fbd02850cf019a2ce72df3f17a3f443f5d4d5784fc8ff0724d98",
+      "indices": "fc6411e47b30bb1ac352e27a66d1637809e4871c7f183b6b0f470e655127926b"
+    }
+  },
+  {
+    "id": "sg-female-983",
+    "name": "Right apical segmental bronchus",
+    "sourceName": "VH_F_right_apical_bronchus",
+    "sourceConcept": "FMA:7398",
+    "reference": "female",
+    "side": "right",
+    "region": "segmental-bronchi",
+    "sideBasis": {
+      "branchNode": 966,
+      "branchName": "VH_F_bronchi_R",
+      "sourceNodeName": "VH_F_right_apical_bronchus",
+      "labelContainsSide": true
+    },
+    "sourceNode": 983,
+    "sourceMesh": 807,
+    "vertices": 677,
+    "triangles": 1270,
+    "sourceIndexComponentType": 5123,
+    "sourceMaterialIndex": 87,
+    "bounds": [
+      [
+        -0.08362416923046112,
+        0.5074713230133057,
+        -0.09242017567157745
+      ],
+      [
+        -0.051334235817193985,
+        0.5508858561515808,
+        -0.04371896758675575
+      ]
+    ],
+    "ancestorTransformsAbsent": true,
+    "sourceAttributeHashes": {
+      "POSITION": "fda277fb464e9ef32a9d920ac1120f4674c3f59cd1560ec96678c888b088c43a",
+      "NORMAL": "405ff1ddc89b10297984a654641940d39ad499c1d7a928fc589758bc647f337a",
+      "indices": "fed3af3a280dd0a2b8daf31378a638581c5a724f7ee6c89cea3d494966f98a35"
+    }
+  },
+  {
+    "id": "sg-female-984",
+    "name": "Right anterior basal segmental bronchus",
+    "sourceName": "VH_F_right_anterior_basal_bronchus",
+    "sourceConcept": "FMA:7418",
+    "reference": "female",
+    "side": "right",
+    "region": "segmental-bronchi",
+    "sideBasis": {
+      "branchNode": 966,
+      "branchName": "VH_F_bronchi_R",
+      "sourceNodeName": "VH_F_right_anterior_basal_bronchus",
+      "labelContainsSide": true
+    },
+    "sourceNode": 984,
+    "sourceMesh": 808,
+    "vertices": 441,
+    "triangles": 834,
+    "sourceIndexComponentType": 5123,
+    "sourceMaterialIndex": 87,
+    "bounds": [
+      [
+        -0.10355702042579651,
+        0.44381940364837646,
+        -0.09870206564664841
+      ],
+      [
+        -0.05717630311846733,
+        0.46617943048477173,
+        -0.06041755527257919
+      ]
+    ],
+    "ancestorTransformsAbsent": true,
+    "sourceAttributeHashes": {
+      "POSITION": "a9f4215e29bb245ad9ac5b5f5fa17049e6ab00845df8eee361cf0281bd5c1baf",
+      "NORMAL": "5030631a5e371b2a7a96c21d2911452994454c1ecff41ce6137cec3a4c7faed0",
+      "indices": "796f519879805929e8d9b5ea197fbd159a2db560e78730d760680ae5311b13e8"
+    }
+  }
+]

@@ -1,3 +1,7 @@
+# 0.57.0 — Segmental bronchi
+
+22 exactsource surfaces, mixedindex types andsourcehierarchy; fourqualifiedprimarycards; threeoriginaldiagrams, sixlocalstepsandfourdraftquestions. Append-only198marks/148answers andmatching-editionbackups preserved. Independent sourcecomparison1,843assertions; allpreviousanatomy/mediaqualityretained. No acceptedphase/medical/deviceapproval. See docs/phase-5-segmental-bronchi.md.
+
 # Change log
 
 ## Lobar bronchi source audit and visual study · 0.56.0
@@ -823,3 +827,5 @@ Connected the eye reference to a retinal layer map, a rod-cell map and an experi
 ## 0.1.0 — 20 October 2026
 
 Initial private body explorer: source-derived male and partial female skin/skeleton views, 50 candidate entries, a nine-component eye sample, search, selection, source records, bookmarks and review gates.
+
+0.57 also corrects older main/lobar local-viewer import maps: they referred to nonexistent four/seven renderer modules. Both now resolve the retained Three.js runtime. Static checks cover all nine local viewer import maps and packaged dependency paths; actual browser execution remains open.

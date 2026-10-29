@@ -1,4 +1,4 @@
-HUMAN ATLAS · PORTABLE OFFLINE RESEARCH PROTOTYPE 0.56
+HUMAN ATLAS · PORTABLE OFFLINE RESEARCH PROTOTYPE 0.57
 
 1. Extract the whole ZIP into a folder on your computer. Keep every file together.
 2. Install Python 3.10 or newer if it is not already available, and use a modern browser.
@@ -31,8 +31,8 @@ Before updating: export a backup, keep the old atlas folder, extract the new ZIP
 a separate folder, stop the old launcher and use the same browser/profile/port.
 Import requires the same learning version and source fingerprint. Keep matching old
 editions for older backups; automatic migration and updating are not implemented.
-Existing browser progress from learning versions 0.42, 0.46, 0.48, 0.51, 0.53, 0.54 and 0.55 is preserved by this
-append-only update. Palate, larynx, trachea, main-bronchi and lobar-bronchi routes each include six marks and four saved practice answers.
+Existing browser progress from learning versions 0.42, 0.46, 0.48, 0.51, 0.53, 0.54, 0.55 and 0.56 is preserved by this
+append-only update. Palate, larynx, trachea, main-bronchi, lobar-bronchi and segmental-bronchi routes each include six marks and four saved practice answers.
 This compatibility applies to browser progress; older exported backups still need their
 matching edition. Close other atlas tabs before updating or restoring.
 Keep port8765 for a stable local origin. A different port has separate browser storage.
@@ -47,3 +47,5 @@ All lessons/content remain drafts; upstream source reviewers have not approved t
 Existing validation receipts describe the base hosted research build and their own scope.
 package-manifest.json covers this downloaded runtime and local-only additions; neither
 checksum records nor a successful local server check provide scientific/browser approval.
+
+0.57 adds segmental-bronchi local3D and six-step visualstudy. Existing0.56 browser progress is explicitly compatible; export before updating, retain the old folder, stop its launcher and close other tabs. Keep the same browser/profile/port. Old exported backups still require their matching edition.

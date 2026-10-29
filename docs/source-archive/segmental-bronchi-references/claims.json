@@ -1,0 +1,51 @@
+{
+  "policy": "Original HRA labels and source surfaces, external bronchial naming schemes, receiving lung territories and microscopic tissue examples remain separate. All four cards are draft; no independent scientific approval.",
+  "claims": [
+    {
+      "id": "naming-contexts",
+      "supportedBy": [
+        "sg-variation"
+      ],
+      "paraphrase": "The published B1+2 and B4/B5 scheme is a separate naming context, not permission to merge or renumber retained source labels."
+    },
+    {
+      "id": "variation-scope",
+      "supportedBy": [
+        "sg-variation"
+      ],
+      "paraphrase": "A selected CT-based surgical cohort demonstrates branching variation; it does not diagnose the HRA specimen or establish universal source counts."
+    },
+    {
+      "id": "region-versus-surface",
+      "supportedBy": [
+        "sg-ttuhsc"
+      ],
+      "paraphrase": "A receiving lung region and the bronchus serving it are different kinds of structure. Retained airway surfaces do not supply region borders or volume."
+    },
+    {
+      "id": "lingular-context",
+      "supportedBy": [
+        "sg-variation",
+        "sg-ttuhsc"
+      ],
+      "paraphrase": "Superior and inferior lingular names are distinguished in the external references. Source labels are retained independently."
+    },
+    {
+      "id": "selected-intrapulmonary-tissues",
+      "supportedBy": [
+        "sg-hg-lung",
+        "sg-columbia"
+      ],
+      "paraphrase": "Selected lining, cartilage, gland and smooth-muscle examples are distinct tissue contexts; none is a complete HRA wall map."
+    }
+  ],
+  "excludedClaims": [
+    "Universal segment counts or source-specimen variant diagnosis",
+    "Renaming, merging or renumbering HRA labels against the external study",
+    "Paper percentages, subtype inventory or clinical recommendations",
+    "Receiving territory borders/volumes from airway surfaces",
+    "Uniform whole-mesh histology, complete wall layers or fixed cell map",
+    "Topology counts as biological rings, plates, holes, branches or functional joins",
+    "Source-registered microscopy, airflow, clearance, patency or motion"
+  ]
+}

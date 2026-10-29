@@ -1,0 +1,80 @@
+{
+  "release": "0.57.0",
+  "createdOn": "2026-10-29",
+  "status": "draft",
+  "files": [
+    {
+      "file": "REPORT.md",
+      "bytes": 2306,
+      "sha256": "43e255eea2cd6efa685e4a63b761cd8ddbca3fe89a100f97497294cf0d5ec49e"
+    },
+    {
+      "file": "acquire.py",
+      "bytes": 2974,
+      "sha256": "18ae5c1643cd0a655f3fb79da3d9d30b79a40cc6bd9a193b831587d1a63b7335"
+    },
+    {
+      "file": "check_packet.py",
+      "bytes": 2089,
+      "sha256": "a7b394d5e4c3f60e3d0cac84b4ef24024eedf97dc93d24b3d46322b7e64b3544"
+    },
+    {
+      "file": "claims.json",
+      "bytes": 2137,
+      "sha256": "d15ea8725dc911491703d6995f108c1fb59c16666ee87dc4819fa94db48e101f"
+    },
+    {
+      "file": "prepare_packet.py",
+      "bytes": 12034,
+      "sha256": "76b85552220bdf71d29aa2e7be079650886fe9f58aa5a5088b0249ec4832553f"
+    },
+    {
+      "file": "raw/sg-columbia-retained-response.html",
+      "bytes": 9334,
+      "sha256": "eb6a8b9f2da30b1f4e910995eb30422ae1cdf3495ee0ebaa9fa5fedc4c718588"
+    },
+    {
+      "file": "raw/sg-columbia-slides-retained-response.html",
+      "bytes": 11065,
+      "sha256": "0c3d11c142c4bc861b818fe3168d8fbb219c68fa9b0b23a8a5e2e25b50196043"
+    },
+    {
+      "file": "raw/sg-hg-lung-retained-response.html",
+      "bytes": 23413,
+      "sha256": "8b13f2e7b7800357b61963ff9a6f66384b7be80b8a0023dd4055d8820f40cbb6"
+    },
+    {
+      "file": "raw/sg-leeds-excluded-retained-response.html",
+      "bytes": 17,
+      "sha256": "2938e9f1284180959e33ab1718d0793a72ff6e4cdb8108c34dcd14e69446de5c"
+    },
+    {
+      "file": "raw/sg-ttuhsc-response.html",
+      "bytes": 85787,
+      "sha256": "ee9781d424d025f0ac4a4877c1120dccd578c3eb410d8c75997e93a979d26a56"
+    },
+    {
+      "file": "raw/sg-variation-response.html",
+      "bytes": 98524,
+      "sha256": "a9aa9a7c23c48693e9e2ec44649a07656ea2e23d34e80ed272e75ad694a41683"
+    },
+    {
+      "file": "retrieval-receipts.json",
+      "bytes": 4208,
+      "sha256": "1199341e78390072ac408a801e38f6c20232a6a26b824410a5d94561f9b6407a"
+    },
+    {
+      "file": "segmental-bronchi-sources.json",
+      "bytes": 5373,
+      "sha256": "b8cebb44d9739e032470820bbe2e08d38d0ed5404523531acbb220079dc1998f"
+    },
+    {
+      "file": "web-method-retrieval.json",
+      "bytes": 2552,
+      "sha256": "f2ed9905f98d4e013f2506fe88100b998c09b8033b174603b853e02146bb23f1"
+    }
+  ],
+  "manifestSelfHashExcluded": true,
+  "copiedArtworkDeployed": false,
+  "expertApproval": false
+}

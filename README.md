@@ -1,4 +1,14 @@
-# Human Atlas — research prototype 0.56.0
+# Human Atlas — research prototype 0.57.0
+
+## Segmental bronchi source audit and visual study · 0.57.0
+
+The offline edition adds 20 exact airway surfaces and two separate cartilage objects, preserving all 68 original arrays, mixed UInt32/UInt16 indices, materials and source hierarchy. Three original diagrams and six guided steps distinguish source labels, a separate study’s nomenclature, receiving lung regions and selected tissue references. Four new questions remain drafts. This source inventory is not a universal human segment count.
+
+Independent source comparison passes 1,843 assertions. Shared-loader CPU checks pass 92 routes, 2,024 visibility cases, 44 actual triangle picks and 92 frames. All 198 previous study marks and 148 answers are preserved by explicit progress compatibility; current-edition backup roundtrip checks pass. There are now 39 tours, 204 steps, 152 draft questions and 60 local models. Existing anatomy/media quality remains unchanged.
+
+The main-bronchi and lobar-bronchi local pages also correct import-map names that referred to nonexistent renderer files. Static source and package checks cover the bundled dependencies. Actual browser, GPU, device, accessibility, learner and scientific acceptance remain open; no phase or medical approval is claimed. See [the source and verification record](docs/phase-5-segmental-bronchi.md).
+
+Next: pulmonary trunk and left/right pulmonary arteries, pairing a bounded source audit with a separate visual/tissue lesson.
 
 ## Lobar bronchi source audit and visual study · 0.56.0
 

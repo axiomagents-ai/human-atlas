@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "independentAssertions": 1843,
+  "sourceGLBSHA256": "95f0c3d2f918582608692ca1139e8bdb18c147a16470e9ee9af8b276bd77c422",
+  "selectedGLBSHA256": "f5415376f251cdef7805752a665bf4cc0f9217b75d6f0bb8b3ff881329f461f6",
+  "objects": 22,
+  "positions": 395507,
+  "triangles": 207636,
+  "attributesCompared": 68,
+  "originalAttributeBytesMatched": true,
+  "orderedIndicesAndTypesUnchanged": true,
+  "sourceVertexColoursPreservedWherePresent": true,
+  "sourceVertexColoursAbsentOnTwentyAirwayMeshes": true,
+  "lateralityGroundedInSourceBranches": true,
+  "cartilageNotAssignedToIndividualAirwaysOrTerritories": true,
+  "materialValuesAndSourceHierarchyPreserved": true,
+  "indexedAndExactCoordinateTopologyIndependentlyChecked": true,
+  "sourceAndAncestorTransformsAbsent": true,
+  "triangleIntersectionsCalculated": false,
+  "browserTested": false,
+  "scientificApproval": false
+}
