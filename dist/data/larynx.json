@@ -1,0 +1,247 @@
+[
+  {
+    "id": "lx-female-929",
+    "name": "Right arytenoid cartilage",
+    "sourceName": "VH_F_arytenoid_cartilage_R",
+    "sourceConcept": "FMA:55113",
+    "reference": "female",
+    "side": "right",
+    "region": "larynx-cartilage",
+    "sourceNode": 929,
+    "sourceMesh": 766,
+    "vertices": 1194,
+    "triangles": 2384,
+    "sourceIndexComponentType": 5123,
+    "sourceMaterialIndex": 86,
+    "bounds": [
+      [
+        -0.02082591876387596,
+        0.6236683130264282,
+        -0.034804534167051315
+      ],
+      [
+        -0.010645807720720768,
+        0.6421954035758972,
+        -0.02213609591126442
+      ]
+    ],
+    "ancestorTransformsAbsent": true,
+    "sourceAttributeHashes": {
+      "POSITION": "4dd42863fa3ecb8f66c885adad309f34852442a2a4009ea15c47640d74e48caa",
+      "NORMAL": "c3f2e169c810f88a608b251f5013a97b0a0c988aeeb6d2c70e54a13f8b2ecb38",
+      "COLOR_0": "90abbb907a2841d979461ac4709918c8fa8c3eaff65c6856073e9bb9e9445788",
+      "indices": "bbade6cb2cfd67170b409816354d13ade1f2b666fc9c9140433b163fa07c56a9"
+    },
+    "labelNote": "Exact source cartilage surface. The name does not segment microscopic cartilage type, mucosa, muscle or a functioning joint. Original vertex colours/material values are retained separately from teaching display colours."
+  },
+  {
+    "id": "lx-female-930",
+    "name": "Left arytenoid cartilage",
+    "sourceName": "VH_F_arytenoid_cartilage_L",
+    "sourceConcept": "FMA:55114",
+    "reference": "female",
+    "side": "left",
+    "region": "larynx-cartilage",
+    "sourceNode": 930,
+    "sourceMesh": 767,
+    "vertices": 1202,
+    "triangles": 2400,
+    "sourceIndexComponentType": 5123,
+    "sourceMaterialIndex": 86,
+    "bounds": [
+      [
+        -0.007341011427342892,
+        0.6235314607620239,
+        -0.0356949083507061
+      ],
+      [
+        0.0029133318457752466,
+        0.642242968082428,
+        -0.02274462580680847
+      ]
+    ],
+    "ancestorTransformsAbsent": true,
+    "sourceAttributeHashes": {
+      "POSITION": "68f2287a01516a4e15f4910bdc527c434dc4e54b901307ea0f238436ddf1aa80",
+      "NORMAL": "f293d3fe47394f8e4a5d61d25cf6121221f8d6201d1f9a5c1da4718128a42f3d",
+      "COLOR_0": "1de9631b1d4a207b50d48fbb339bcc621cc53b432bfb9b0482a444914ddf56cf",
+      "indices": "d9806a1ae93cec791e807f50c23ee1a2b48f3eb15afd237af7d641505da335f2"
+    },
+    "labelNote": "Exact source cartilage surface. The name does not segment microscopic cartilage type, mucosa, muscle or a functioning joint. Original vertex colours/material values are retained separately from teaching display colours."
+  },
+  {
+    "id": "lx-female-931",
+    "name": "epiglottic cartilage",
+    "sourceName": "VH_F_epiglotic_cartilage",
+    "sourceConcept": "UBERON:0001742",
+    "reference": "female",
+    "side": null,
+    "region": "larynx-cartilage",
+    "sourceNode": 931,
+    "sourceMesh": 768,
+    "vertices": 1699,
+    "triangles": 3394,
+    "sourceIndexComponentType": 5123,
+    "sourceMaterialIndex": 86,
+    "bounds": [
+      [
+        -0.02042362652719021,
+        0.6320664286613464,
+        -0.024910401552915573
+      ],
+      [
+        -0.00028138933703303337,
+        0.6638761758804321,
+        -0.013833414763212204
+      ]
+    ],
+    "ancestorTransformsAbsent": true,
+    "sourceAttributeHashes": {
+      "POSITION": "9196e96f0cda3e1d51903334bb4ede8e5d4eefcb264e3b46f58a0fec35873826",
+      "NORMAL": "f612513a9619b0cc67642a43ef7d0148b197a4d80cce0d3b0dcd60214805434c",
+      "COLOR_0": "d2091f1a7465ae160e916b18fc7d5ca02ffb9a90145d31b31f84dfb3eaf33169",
+      "indices": "a220f43ce1afe204f91f062a5513c917c02e65a13923e57b4c5b99436d97ce8b"
+    },
+    "labelNote": "Exact source cartilage surface. The name does not segment microscopic cartilage type, mucosa, muscle or a functioning joint. Original vertex colours/material values are retained separately from teaching display colours."
+  },
+  {
+    "id": "lx-female-932",
+    "name": "cricoid cartilage",
+    "sourceName": "VH_F_cricoid_cartilage",
+    "sourceConcept": "UBERON:0002375",
+    "reference": "female",
+    "side": null,
+    "region": "larynx-cartilage",
+    "sourceNode": 932,
+    "sourceMesh": 769,
+    "vertices": 1705,
+    "triangles": 3403,
+    "sourceIndexComponentType": 5123,
+    "sourceMaterialIndex": 86,
+    "bounds": [
+      [
+        -0.02562427520751953,
+        0.6034976840019226,
+        -0.04334082826972008
+      ],
+      [
+        0.005571345333009958,
+        0.6300026774406433,
+        -0.01865709014236927
+      ]
+    ],
+    "ancestorTransformsAbsent": true,
+    "sourceAttributeHashes": {
+      "POSITION": "66d1ba72fa38fc33d15ec9b27b9e0be34a23f26fb4b7bf8a801034721f9ed79a",
+      "NORMAL": "8a446d416de51565afd3b23f3bfc48b8eace4a6ed5a5aa02fd31beb38a2152b5",
+      "COLOR_0": "55cf170d1210a5b4e500a75f3b113b53f57b491659601c6d9d83b1855b352a96",
+      "indices": "374ac5e4e57b6bcab2e141d69aa0bc3cdf58fdeaf79d7e11be8692d56f0e11a8"
+    },
+    "labelNote": "Exact source cartilage surface. The name does not segment microscopic cartilage type, mucosa, muscle or a functioning joint. Original vertex colours/material values are retained separately from teaching display colours. The original indexed surface has nine boundary edges; these remain unrepaired and do not establish an anatomical opening."
+  },
+  {
+    "id": "lx-female-933",
+    "name": "thyroid cartilage",
+    "sourceName": "VH_F_thyroid_cartilage",
+    "sourceConcept": "UBERON:0001738",
+    "reference": "female",
+    "side": null,
+    "region": "larynx-cartilage",
+    "sourceNode": 933,
+    "sourceMesh": 770,
+    "vertices": 2282,
+    "triangles": 4560,
+    "sourceIndexComponentType": 5123,
+    "sourceMaterialIndex": 86,
+    "bounds": [
+      [
+        -0.032583486288785934,
+        0.6148540377616882,
+        -0.038249507546424866
+      ],
+      [
+        0.013877064920961857,
+        0.6621696352958679,
+        -0.003279566764831543
+      ]
+    ],
+    "ancestorTransformsAbsent": true,
+    "sourceAttributeHashes": {
+      "POSITION": "be8fb15a46143c7ccb05c02155b088bc0ad1796c5630146a6b148a24517e9985",
+      "NORMAL": "f6150b0a96d1a4b7d317f4f8cb7260ee2a63aaf41ab94379232840d148d9860f",
+      "COLOR_0": "9e05f45e1059317f32143389e5b4f206097884497265f7df1cec9627d167f76c",
+      "indices": "0b166ccee5b5cbf17c901b868b29cc5b72077f206f5360ab457cdd3aa4d90fa5"
+    },
+    "labelNote": "Exact source cartilage surface. The name does not segment microscopic cartilage type, mucosa, muscle or a functioning joint. Original vertex colours/material values are retained separately from teaching display colours."
+  },
+  {
+    "id": "lx-female-935",
+    "name": "Left corniculate cartilage",
+    "sourceName": "VH_F_corniculate_cartilage_L",
+    "sourceConcept": "FMA:55116",
+    "reference": "female",
+    "side": "left",
+    "region": "larynx-cartilage",
+    "sourceNode": 935,
+    "sourceMesh": 771,
+    "vertices": 289,
+    "triangles": 574,
+    "sourceIndexComponentType": 5123,
+    "sourceMaterialIndex": 86,
+    "bounds": [
+      [
+        -0.00662040151655674,
+        0.6408898830413818,
+        -0.028556326404213905
+      ],
+      [
+        -0.0028344844467937946,
+        0.6464930772781372,
+        -0.024673590436577797
+      ]
+    ],
+    "ancestorTransformsAbsent": true,
+    "sourceAttributeHashes": {
+      "POSITION": "17b164ebaf33fba4788828cd1b34239c68d007d39b6c25d80e5af6a991c7a5e5",
+      "NORMAL": "5ec980e642cedf84a8100cd8d609e64f6ae947478044990cb93b329ea9a8238a",
+      "COLOR_0": "e143afbe19ceafb17078cfbe5c06c8b84899b0fdbb5c3e7c0272ef63c6c107e0",
+      "indices": "f034b9a935cd30a0f8d748a91d6d1a78a45b1e9ffc621dc1680043a44a9c4697"
+    },
+    "labelNote": "Exact source cartilage surface. The name does not segment microscopic cartilage type, mucosa, muscle or a functioning joint. Original vertex colours/material values are retained separately from teaching display colours."
+  },
+  {
+    "id": "lx-female-936",
+    "name": "Right corniculate cartilage",
+    "sourceName": "VH_F_corniculate_cartilage_R",
+    "sourceConcept": "FMA:55115",
+    "reference": "female",
+    "side": "right",
+    "region": "larynx-cartilage",
+    "sourceNode": 936,
+    "sourceMesh": 772,
+    "vertices": 390,
+    "triangles": 776,
+    "sourceIndexComponentType": 5123,
+    "sourceMaterialIndex": 86,
+    "bounds": [
+      [
+        -0.01545556727796793,
+        0.6415830254554749,
+        -0.026812629774212837
+      ],
+      [
+        -0.009255951270461082,
+        0.6471678018569946,
+        -0.022259755060076714
+      ]
+    ],
+    "ancestorTransformsAbsent": true,
+    "sourceAttributeHashes": {
+      "POSITION": "7b8d4663b2c3cac1eaff3d69056d7553e105758f56ba90324e5aeff5cb1fa242",
+      "NORMAL": "e42de051229011446382cfc29e55f04a33b8ef8d88c7bb1f4b561cd361f2eb8f",
+      "COLOR_0": "2c79482c90d441b0ecd6dc08878d47df6478bb411e12f27ff699dec3eab5a06f",
+      "indices": "e47c4a5eede3b1ac8e0085ade044f12c2f45bb62880c752835b3e9f645e74998"
+    },
+    "labelNote": "Exact source cartilage surface. The name does not segment microscopic cartilage type, mucosa, muscle or a functioning joint. Original vertex colours/material values are retained separately from teaching display colours."
+  }
+]

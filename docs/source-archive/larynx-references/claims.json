@@ -1,0 +1,30 @@
+[
+  {
+    "id": "source-identities",
+    "sources": [
+      "lx-umich"
+    ],
+    "claim": "Selected cartilage identities do not establish a complete laryngoskeleton; cuneiforms are not supplied by these seven source objects."
+  },
+  {
+    "id": "cartilage-types",
+    "sources": [
+      "lx-sato-2025"
+    ],
+    "claim": "Laryngeal cartilage contexts are not uniformly hyaline; arytenoid tissue is regionally mixed."
+  },
+  {
+    "id": "epiglottic-core",
+    "sources": [
+      "lx-hg-epiglottis"
+    ],
+    "claim": "Epiglottic cartilage support is distinct from mucosal surfaces and their regional epithelial transition."
+  },
+  {
+    "id": "vocal-fold-context",
+    "sources": [
+      "lx-hg-larynx"
+    ],
+    "claim": "Vocal-fold epithelium, connective ligament and skeletal muscle are separate tissue contexts absent from the selected cartilage surfaces."
+  }
+]

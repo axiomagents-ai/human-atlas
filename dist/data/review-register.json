@@ -1,5 +1,5 @@
 {
-  "release": "0.51.0",
+  "release": "0.52.0",
   "state": "research-prototype",
   "medical_approval": false,
   "reviewer_appointments": [],
@@ -496,6 +496,14 @@
       "reviewer": null,
       "state": "open",
       "evidence_needed": "Review regional oral mucosa, support abstractions and source limits; actual browser/Mac/iPad study, progress, correction context, backup import/export and update rehearsal. User-reported launch.py success is a single launcher observation, not full acceptance."
+    },
+    {
+      "id": "G62",
+      "name": "Laryngeal cartilage source and tissue-reference interpretation",
+      "owner_role": "Laryngeal anatomist / histologist and target-device reviewer",
+      "reviewer": null,
+      "state": "open",
+      "evidence_needed": "Independent review of seven identities/paired sides, source edge qualification, cartilage-region and mucosal/vocal-fold distinctions, source/material/vertex-colour interpretation and actual browser/Mac/iPad/keyboard/learner behaviour."
     }
   ],
   "asset_gaps": [
@@ -1809,6 +1817,18 @@
       "module": "palate-study-progress",
       "status": "partial_draft_learning_prototype",
       "record": "data/learning-review-check.json",
+      "browser_tested": false,
+      "medical_approval": false,
+      "full_system_requirement_complete": false
+    },
+    {
+      "release": "0.52.0",
+      "phase": 5,
+      "module": "larynx-source-audit",
+      "status": "partial_source_and_offline_view_prototype",
+      "record": "data/larynx-evidence.json",
+      "source_objects": 7,
+      "offline_runtime_glbs": 56,
       "browser_tested": false,
       "medical_approval": false,
       "full_system_requirement_complete": false

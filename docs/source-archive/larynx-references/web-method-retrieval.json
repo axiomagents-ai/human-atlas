@@ -1,0 +1,44 @@
+{
+  "accessed": "2026-10-29",
+  "method": "Internet search2 then search1 verification and web-open, plus ordinary direct HTTP acquisition. No browser automation or challenge bypass.",
+  "observations": [
+    {
+      "url": "https://sites.google.com/a/umich.edu/bluelink/curricula/anatomy-403/respiratory-system/respiratory-los",
+      "webOpen": "Successful normalized primary content; structure identity list checked. Uniform-hyaline sentence rejected.",
+      "sourceRef": "turn331view3"
+    },
+    {
+      "url": "https://histologyguide.org/slideview/MH-038-039-epiglottis/17-slide-1.html",
+      "webOpen": "Successful original-author primary page with explicit human specimen/stain/source metadata.",
+      "sourceRef": "turn332view1"
+    },
+    {
+      "url": "https://histologyguide.org/slideview/MH-135-larynx/17-slide-1.html",
+      "webOpen": "Successful original-author primary page with explicit human specimen/stain/source metadata.",
+      "sourceRef": "turn332view2"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11705496/",
+      "webOpen": "Challenge page only; not article evidence.",
+      "sourceRef": "turn331view2",
+      "directHTTP": "Independent ordinary direct attempt200 returned the complete article; saved exact bytes verified for title, methods, results/discussion and licence."
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39780856/",
+      "webOpen": "Successful bibliographic and abstract primary research record.",
+      "sourceRef": "turn332view0"
+    },
+    {
+      "url": "https://cbs-histology02.oit.umn.edu/slideview/MH-038-039-epiglottis/17-slide-1.html",
+      "webOpen": "502 failure; not a successful acquisition.",
+      "sourceRef": "turn331view0"
+    },
+    {
+      "url": "https://cbs-histology02.oit.umn.edu/slideview/MH-135-larynx/17-slide-1.html",
+      "webOpen": "502 failure; not a successful acquisition.",
+      "sourceRef": "turn331view1"
+    }
+  ],
+  "artworkDeployed": false,
+  "scientificApproval": false
+}

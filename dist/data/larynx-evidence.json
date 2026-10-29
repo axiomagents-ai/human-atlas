@@ -1,0 +1,36 @@
+{
+  "release": "0.52.0",
+  "scope": "Seven exact laryngeal cartilage surfaces, full-quality local 3D and separate qualified primary-reference context.",
+  "sourceAssembly": "HRA united-female v1.10",
+  "sourceDOI": "https://doi.org/10.48539/HBM637.DWBM.744",
+  "sourceObjects": 7,
+  "positions": 8761,
+  "triangles": 17491,
+  "selectedSourceGLB": {
+    "file": "selected-source.glb",
+    "bytes": 464844,
+    "sha256": "3bc878a60860573c266de7f43f54adbd903272827ebc95808fe7e487f1890e3b",
+    "allSourceAttributesAndOrderedIndicesByteIdentical": true,
+    "sourceMaterialsPreserved": true,
+    "sourceTexturesPresent": false,
+    "selectedHierarchyPreservedWithExcludedSiblingBranches": true
+  },
+  "physicalSourceManifestSHA256": "2d602ad0856a9f232a667741da744b97e5c08b1c22fd3eb2ffda4f1c96f04006",
+  "referenceManifestSHA256": "130b8272bb02da81e34fdb90212c03f4ab70b64b3519c38d788e5d7c6f4df984",
+  "sourceStorage": "Original selected GLB and all28 attribute/index arrays retained directly, every source member below8MiB.",
+  "qualifications": [
+    "Source names retain paired sides, without microscopic cartilage-region segmentation.",
+    "Epiglottic cartilage is not a whole epiglottis or its mucosal faces.",
+    "Vocal-fold epithelium, ligament and muscle are separate reference concepts, not supplied meshes.",
+    "Cricoid original nine indexed boundary edges remain unrepaired, without biological-opening inference.",
+    "No cuneiform surface, complete cartilage/soft-tissue inventory, joints, nonintersection, motion, phonation, swallowing or clinical assessment inferred.",
+    "Original colours/materials retained; teaching display colours are separate."
+  ],
+  "learningContentVersion": "0.51.0",
+  "newTours": 0,
+  "newQuestions": 0,
+  "newCorrectionContexts": 0,
+  "browserTested": false,
+  "deviceTested": false,
+  "medicalApproval": false
+}

@@ -1,6 +1,6 @@
 {
   "name": "human-atlas",
-  "version": "0.51.0",
+  "version": "0.52.0",
   "private": true,
   "type": "module",
   "description": "Source-linked anatomy research prototype",
@@ -51,6 +51,7 @@
     "check:dental": "node scripts/check-dental.mjs && node scripts/check-dental-viewer.mjs",
     "check:dental-tissue": "node scripts/check-dental-tissue.mjs",
     "check:palate": "node scripts/check-palate.mjs && node scripts/check-palate-viewer.mjs",
-    "check:palate-study": "python scripts/check-palate-study.py && node scripts/check-palate-learning.mjs"
+    "check:palate-study": "python scripts/check-palate-study.py && node scripts/check-palate-learning.mjs",
+    "check:larynx": "node scripts/check-larynx.mjs && node scripts/check-larynx-viewer.mjs"
   }
 }

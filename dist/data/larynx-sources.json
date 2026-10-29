@@ -1,0 +1,59 @@
+[
+  {
+    "id": "lx-umich",
+    "title": "University of Michigan BlueLink \u00b7 laryngoskeleton identities",
+    "url": "https://sites.google.com/a/umich.edu/bluelink/curricula/anatomy-403/respiratory-system/respiratory-los",
+    "use": "The teaching list distinguishes unpaired thyroid, cricoid and epiglottic cartilages from paired arytenoid and corniculate cartilages. It also lists cuneiforms, which are not among these seven selected HRA surfaces.",
+    "specimen": "University anatomy learning objectives; not a donor-specific specimen or registered histology section.",
+    "limitations": "Use the identity list only. Its blanket description of laryngeal cartilages as hyaline is excluded because the primary tissue references establish elastic and mixed regional contexts. No source-verified joints or movement inferred.",
+    "retrieval": "Exact primary teaching HTML retained; HTTP200 and web-open success.",
+    "license": "University teaching copyright; no artwork reuse asserted. Facts paraphrased, no images or prose passages deployed.",
+    "accessed": "2026-10-29",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null
+  },
+  {
+    "id": "lx-hg-epiglottis",
+    "title": "Brelje & Sorenson Histology Guide \u00b7 human epiglottis MH038/039",
+    "url": "https://histologyguide.org/slideview/MH-038-039-epiglottis/17-slide-1.html",
+    "use": "The human teaching specimen distinguishes an elastic-cartilage support from mucosal coverings. Selected lingual and posterior regions show squamous lining; posterior lining transitions to respiratory epithelium.",
+    "specimen": "Human epiglottis MH038/039; H&E and Verhoeff, Zenker formaldehyde; University of Minnesota specimen source stated by the original authors.",
+    "limitations": "An epiglottic-cartilage mesh does not include the whole epiglottis or segment its epithelium, lamina propria or glands. Do not apply one epithelial type to every surface or register this slide to HRA.",
+    "retrieval": "Exact original-author public HTML retained; HTTP200 and web-open success. University-host attempts returned503/502 and are retained separately.",
+    "license": "Brelje/Sorenson copyright; no reusable artwork terms asserted. Facts paraphrased only; no slide imagery deployed.",
+    "accessed": "2026-10-29",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null
+  },
+  {
+    "id": "lx-hg-larynx",
+    "title": "Brelje & Sorenson Histology Guide \u00b7 human larynx MH135",
+    "url": "https://histologyguide.org/slideview/MH-135-larynx/17-slide-1.html",
+    "use": "The selected true vocal-fold region distinguishes squamous covering, connective-tissue vocal ligament and underlying skeletal vocalis muscle. Other selected laryngeal regions have respiratory epithelium.",
+    "specimen": "Human larynx MH135, H&E, Zenker formaldehyde; University of Minnesota specimen source stated by the original authors.",
+    "limitations": "Cartilage surfaces do not supply these vocal-fold tissues, a whole laryngeal lining map or phonation. The teaching page itself qualifies respiratory versus squamous coverage regionally; avoid a uniform whole-fold epithelial claim.",
+    "retrieval": "Exact original-author public HTML retained; HTTP200 and web-open success. University-host attempts returned503/502 and are retained separately.",
+    "license": "Brelje/Sorenson copyright; no reusable artwork terms asserted. Facts paraphrased only; no slide imagery deployed.",
+    "accessed": "2026-10-29",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null
+  },
+  {
+    "id": "lx-sato-2025",
+    "title": "Sato et al. \u00b7 regional arytenoid elastic cartilage (2025)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11705496/",
+    "use": "The paper distinguishes hyaline thyroid/cricoid support, elastic epiglottic cartilage and mixed arytenoid regions. Elastic cartilage at the vocal-process tip differs from epiglottic elastic cartilage; the discussion describes extension toward the arytenoid apex.",
+    "specimen": "Five adult human autopsy larynges, three male/two female; mean46.4\u00b19.1years; transmission electron microscopy and within-larynx comparisons.",
+    "limitations": "Small original tissue study, not registered to HRA. No regional tissue boundaries, mechanics or microscopic cell counts can be assigned to the whole arytenoid mesh. Broad exclusivity wording in methods is not adopted.",
+    "retrieval": "Ordinary directHTTP200 yielded exact full article HTML; web-open instead returned a challenge. PubMed abstract also verified. No challenge bypass attempted.",
+    "license": "Article states CC BY-NC-ND4.0. No figures or passages copied into the app; independent factual paraphrases only.",
+    "publication": "Laryngoscope Investigative Otolaryngology10:e70071; DOI10.1002/lio2.70071; PMID39780856.",
+    "accessed": "2026-10-29",
+    "reviewStatus": "draft",
+    "expertReviewer": null,
+    "expertReviewedAt": null
+  }
+]

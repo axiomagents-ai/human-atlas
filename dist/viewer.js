@@ -116,7 +116,7 @@ export class AtlasViewer {
         o.userData.atlasId=sourceId;
         o.userData.ghost=index>0;
         o.userData.context=sourceId==='context-skeleton';
-        if(o.geometry.attributes.color)o.geometry.deleteAttribute('color');
+        if(o.geometry.attributes.color&&!this.preserveSourceColor)o.geometry.deleteAttribute('color');
         const old=Array.isArray(o.material)?o.material:[o.material];old.forEach(m=>m.dispose());
         let color = layer==='skin'?0xc5b7a1:0xd8c7a7;
         if(scene==='knee')color=KNEE_COLOURS[o.userData.tissue]||color;
