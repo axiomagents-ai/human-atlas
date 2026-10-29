@@ -14,8 +14,8 @@ for p in sorted((R/'offline').glob('*')):
 for p in sorted((R/'offline/app').glob('*')):
  if p.is_file():shutil.copy2(p,atlas/p.name)
 # Edition marker comes from the package builder, not a hostname probe.
-for name in ['learn.html','review.html']:
- p=atlas/name;p.write_text(p.read_text().replace('<head>','<head><meta name="human-atlas-edition" content="offline">',1))
+for edition_page in ['learn.html','review.html']:
+ p=atlas/edition_page;p.write_text(p.read_text().replace('<head>','<head><meta name="human-atlas-edition" content="offline">',1))
 source=R/'docs/source-archive/hra-oral/hra-tongue/selected-source.glb';raw=source.read_bytes();assert len(raw)==16646736 and H(raw)=='33d747da33bd2c647b268e554e4489b6cea20ae702a428488ecc766a7ff54de4';file=atlas/'assets/offline-tongue-source.glb';file.write_bytes(raw)
 asset={'file':'assets/offline-tongue-source.glb','bytes':len(raw),'sha256':H(raw),'objects':5,'positions':555960,'triangles':276246,'source':'hra-oral','changes':'No array/geometry/index/material-value changes in retained source GLB; local viewer uses teaching display materials.'}
 assets=J(atlas/'data/assets.json');assets.append(asset);(atlas/'data/assets.json').write_text(json.dumps(assets,indent=2)+'\n')
