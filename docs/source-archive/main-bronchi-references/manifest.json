@@ -1,0 +1,70 @@
+{
+  "release": "0.55.0",
+  "createdOn": "2026-10-29",
+  "status": "draft",
+  "files": [
+    {
+      "file": "REPORT.md",
+      "bytes": 1668,
+      "sha256": "e4a674dfff4bdafd75cd5ed8792c421c3a5bcf08ff0b6f0c58c2bfe3ea3fbed0"
+    },
+    {
+      "file": "acquire.py",
+      "bytes": 2487,
+      "sha256": "3308dd4642e4ec43107b14728195abacecdc4be4cbbba2801ba194876fbbc7d5"
+    },
+    {
+      "file": "claims.json",
+      "bytes": 2075,
+      "sha256": "9131f30b8395b204b2c38b1bccf9de04c911a7e9bf31bfed4991687bfd6ec2a2"
+    },
+    {
+      "file": "main-bronchi-sources.json",
+      "bytes": 5278,
+      "sha256": "5cf49c4840ea15dc99978d56994611ad1630d3af77a3c8f48b2e32ffe7eaffe5"
+    },
+    {
+      "file": "prepare_packet.py",
+      "bytes": 10915,
+      "sha256": "64d3e83a160a11cc6ae60bb1310511c01ef3eb789362ac769d2ab93e02161414"
+    },
+    {
+      "file": "raw/mb-columbia-response.html",
+      "bytes": 9334,
+      "sha256": "eb6a8b9f2da30b1f4e910995eb30422ae1cdf3495ee0ebaa9fa5fedc4c718588"
+    },
+    {
+      "file": "raw/mb-columbia-slides-response.html",
+      "bytes": 11065,
+      "sha256": "0c3d11c142c4bc861b818fe3168d8fbb219c68fa9b0b23a8a5e2e25b50196043"
+    },
+    {
+      "file": "raw/mb-digital-main-response.html",
+      "bytes": 40508,
+      "sha256": "20c6c637c7112f4f68193806f71cfe473022bad41ed755a1b37d8092a1b1d69a"
+    },
+    {
+      "file": "raw/mb-hg-lung-response.html",
+      "bytes": 23413,
+      "sha256": "8b13f2e7b7800357b61963ff9a6f66384b7be80b8a0023dd4055d8820f40cbb6"
+    },
+    {
+      "file": "raw/mb-leeds-retained-403.html",
+      "bytes": 17,
+      "sha256": "2938e9f1284180959e33ab1718d0793a72ff6e4cdb8108c34dcd14e69446de5c"
+    },
+    {
+      "file": "retrieval-receipts.json",
+      "bytes": 3081,
+      "sha256": "9a5d10cb613679d399cb7d1fcbe602c4365b108a3ecb47c0bd877770e23e2f92"
+    },
+    {
+      "file": "web-method-retrieval.json",
+      "bytes": 2070,
+      "sha256": "9544522b2b9bc15271fc1281f7341e2eeabaff85d8206f1661ad01c3271f9b16"
+    }
+  ],
+  "manifestSelfHashExcluded": true,
+  "copiedArtworkDeployed": false,
+  "expertApproval": false
+}

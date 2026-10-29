@@ -1,0 +1,204 @@
+{
+  "tour": {
+    "id": "main-bronchi-depth",
+    "title": "Main bronchi → lining → regional support contexts",
+    "intro": "Six local steps distinguish four source surfaces from regional tissue concepts.",
+    "availability": "offline",
+    "steps": [
+      {
+        "id": "source",
+        "title": "Read four exact source labels.",
+        "task": "The right and left main bronchi each retain a separate cartilage-labelled child surface. These four objects do not supply a complete bronchial tree, microscopic wall layers or a functioning airway.",
+        "href": "main-bronchi-study.html#source",
+        "availability": "offline",
+        "sources": [
+          "mb-leeds"
+        ]
+      },
+      {
+        "id": "scope",
+        "title": "Keep source identities and branch levels distinct.",
+        "task": "Main bronchi lead to lobar and then segmental branches in the reference teaching sequence. The original source has other bronchial branches, excluded from this bounded selection. The diagram identifies four selected objects; its layout is not an anatomical orientation or measured branching map.",
+        "href": "main-bronchi-study.html#scope",
+        "availability": "offline",
+        "sources": [
+          "mb-leeds"
+        ]
+      },
+      {
+        "id": "lining",
+        "title": "Separate a selected lining context.",
+        "task": "Digital Histology describes an extrapulmonary trachea/primary-bronchus context with ciliated pseudostratified lining, goblet cells, basement membrane, lamina propria and mixed submucosal glands. The mucosal/submucosal boundary is described as indistinct; these drawing bands are conceptual, not measured layers on an HRA surface.",
+        "href": "main-bronchi-study.html#lining",
+        "availability": "offline",
+        "sources": [
+          "mb-digital-main"
+        ]
+      },
+      {
+        "id": "support",
+        "title": "Change region before comparing cartilage.",
+        "task": "The cited extrapulmonary teaching context describes cartilage rings. Once bronchi enter the lung, the reference describes irregular cartilage plates. This regional comparison does not type every part of a whole main-bronchus mesh or turn mesh components into ring counts.",
+        "href": "main-bronchi-study.html#support",
+        "availability": "offline",
+        "sources": [
+          "mb-digital-main"
+        ]
+      },
+      {
+        "id": "bronchiole",
+        "title": "Compare a separate bronchiolar context.",
+        "task": "Columbia distinguishes bronchioles by the absence of cartilage and glands, with regional epithelial changes. Histology Guide’s human lung specimen also describes changing bronchiolar epithelium. These are separate teaching contexts, not bronchioles reconstructed from the main-bronchus surfaces.",
+        "href": "main-bronchi-study.html#bronchiole",
+        "availability": "offline",
+        "sources": [
+          "mb-columbia"
+        ]
+      },
+      {
+        "id": "compare",
+        "title": "Return to the full-quality source.",
+        "task": "Select each main bronchus and each cartilage surface independently. Name a tissue or distal branch that is outside this selected geometry. No source-registered section, complete wall, ciliary motion, clearance, airflow, patency or clinical assessment is inferred.",
+        "href": "main-bronchi-study.html#compare",
+        "availability": "offline",
+        "sources": [
+          "mb-hg-lung"
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "main-bronchi-scope",
+      "prompt": "What is retained in this bounded source selection?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Right and left main bronchi, each with a cartilage-labelled surface"
+        },
+        {
+          "id": "1",
+          "text": "Every bronchiole and alveolus"
+        },
+        {
+          "id": "2",
+          "text": "A complete microscopic airway wall"
+        },
+        {
+          "id": "3",
+          "text": "A measured airflow simulation"
+        }
+      ],
+      "answer": "0",
+      "explanation": "The four exact source identities remain distinct from omitted distal branches and microscopic teaching contexts.",
+      "href": "main-bronchi-study.html#scope",
+      "availability": "offline",
+      "sources": [
+        "mb-leeds"
+      ],
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.55.0"
+    },
+    {
+      "id": "main-bronchi-regional",
+      "prompt": "Which cartilage comparison is supported by the regional reference?",
+      "options": [
+        {
+          "id": "0",
+          "text": "Every airway has the same plates"
+        },
+        {
+          "id": "1",
+          "text": "Extrapulmonary rings compared with intrapulmonary irregular plates"
+        },
+        {
+          "id": "2",
+          "text": "Mesh components measure ring counts"
+        },
+        {
+          "id": "3",
+          "text": "Cartilage is the epithelial lining"
+        }
+      ],
+      "answer": "1",
+      "explanation": "Digital Histology distinguishes extrapulmonary support from intrapulmonary plates; this is not a uniform tissue map registered to HRA.",
+      "href": "main-bronchi-study.html#support",
+      "availability": "offline",
+      "sources": [
+        "mb-digital-main"
+      ],
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.55.0"
+    },
+    {
+      "id": "main-bronchi-bronchiole",
+      "prompt": "Which distinction does Columbia give for bronchioles?",
+      "options": [
+        {
+          "id": "0",
+          "text": "A complete set of cartilage rings"
+        },
+        {
+          "id": "1",
+          "text": "Glands replacing the epithelium"
+        },
+        {
+          "id": "2",
+          "text": "No cartilage and no glands"
+        },
+        {
+          "id": "3",
+          "text": "One uniform epithelial type throughout"
+        }
+      ],
+      "answer": "2",
+      "explanation": "Columbia’s comparison distinguishes bronchioles from bronchi by the absence of cartilage and glands, with regional changes in epithelium.",
+      "href": "main-bronchi-study.html#bronchiole",
+      "availability": "offline",
+      "sources": [
+        "mb-columbia"
+      ],
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.55.0"
+    },
+    {
+      "id": "main-bronchi-lining",
+      "prompt": "How should bronchiolar epithelial descriptions be read?",
+      "options": [
+        {
+          "id": "0",
+          "text": "As a uniform lining for all airways"
+        },
+        {
+          "id": "1",
+          "text": "As proof of cell counts in HRA"
+        },
+        {
+          "id": "2",
+          "text": "As a registered section through the main-bronchus mesh"
+        },
+        {
+          "id": "3",
+          "text": "As regional teaching contexts that change along smaller airways"
+        }
+      ],
+      "answer": "3",
+      "explanation": "The human lung teaching specimen describes changing bronchiolar epithelial contexts, not a universal whole-mesh cell map.",
+      "href": "main-bronchi-study.html#bronchiole",
+      "availability": "offline",
+      "sources": [
+        "mb-hg-lung"
+      ],
+      "reviewStatus": "draft",
+      "expertReviewer": null,
+      "expertReviewedAt": null,
+      "contentVersion": "0.55.0"
+    }
+  ]
+}

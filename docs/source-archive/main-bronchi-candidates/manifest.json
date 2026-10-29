@@ -1,0 +1,115 @@
+{
+  "files": [
+    {
+      "file": "944-NORMAL.bin",
+      "bytes": 2520,
+      "sha256": "7cd1da91a8029d51999d69141809052b780b31f493c3b55ceb67163053b1523e"
+    },
+    {
+      "file": "944-POSITION.bin",
+      "bytes": 2520,
+      "sha256": "c9a073365746e444f2e81036be2affb5cc72a5319ae99222bcb467ebdbb91b96"
+    },
+    {
+      "file": "944-indices.bin",
+      "bytes": 2244,
+      "sha256": "1259d50eaff1076c2040e7beaac1f9d6d3a31812de6205b7b586b333afc9f87e"
+    },
+    {
+      "file": "945-COLOR_0.bin",
+      "bytes": 571312,
+      "sha256": "4de2a8e7b12800dd25ab223dcdef4d1cb52a4f417bb550772e486f46ec31ca89"
+    },
+    {
+      "file": "945-NORMAL.bin",
+      "bytes": 428484,
+      "sha256": "d2303d73978b26467e18ae5fab0c05aecca98e7ca86a51b298ec375e2994d723"
+    },
+    {
+      "file": "945-POSITION.bin",
+      "bytes": 428484,
+      "sha256": "3dca43397ffec85ae720829af59026e2d43ee4817b9386dca50d7181054f3de1"
+    },
+    {
+      "file": "945-indices.bin",
+      "bytes": 107124,
+      "sha256": "27c2253040d26522b5896b6a4c19a2d9ef1ab5f4ed5c094ecfbe5e3d1a8bd4de"
+    },
+    {
+      "file": "946-NORMAL.bin",
+      "bytes": 3276,
+      "sha256": "ab76dee67427bf119be114b8e399b2e88435883804fd8d15267f6d02dd6ab7df"
+    },
+    {
+      "file": "946-POSITION.bin",
+      "bytes": 3276,
+      "sha256": "5a0a2f76ef721816e8128cc41d1118c064994c3c380d374995a4ab38499e687d"
+    },
+    {
+      "file": "946-indices.bin",
+      "bytes": 2970,
+      "sha256": "14de00aebeba771eedbc19e0ae5643515b7496c7f60b9ff5a44fdcb365fa30bb"
+    },
+    {
+      "file": "947-COLOR_0.bin",
+      "bytes": 484320,
+      "sha256": "fa5f552628c2426c394e95bb4d564a2f3dfb022e770bb1e7917c69bb698e08f6"
+    },
+    {
+      "file": "947-NORMAL.bin",
+      "bytes": 363240,
+      "sha256": "23b819a0b3e3696c3d8cd4427a5d080c2c5908954ac53c635227703ee18683e7"
+    },
+    {
+      "file": "947-POSITION.bin",
+      "bytes": 363240,
+      "sha256": "10532389b1df6c7a57b1814b40a8102ffd0f2428d756dea96cbc1c90c5c8e658"
+    },
+    {
+      "file": "947-indices.bin",
+      "bytes": 90852,
+      "sha256": "c2936cfb2f02602bb01e6a76746e91decdc313333ac3f14c1a95d66c1f391341"
+    },
+    {
+      "file": "README.md",
+      "bytes": 5222,
+      "sha256": "3ba6ee9f6a7c49ad2bb0d915f7ea34277248d8dc0083b7764990aa04442ee167"
+    },
+    {
+      "file": "audit.json",
+      "bytes": 242148,
+      "sha256": "5a7b37187bd0d902684ed9a45813e61b8609aa4b00f567e161fed9ff36151032"
+    },
+    {
+      "file": "audit_main_bronchi.py",
+      "bytes": 10947,
+      "sha256": "7e212964fb2077e46ebfa6b77a037883e38e24d4f95bc9446c5a6e55804585d7"
+    },
+    {
+      "file": "check_main_bronchi.py",
+      "bytes": 8329,
+      "sha256": "9099ce39c352917f1cb92c9e39bc3e1e547cacf111265559c6423762be9ef58c"
+    },
+    {
+      "file": "independent-check.json",
+      "bytes": 782,
+      "sha256": "296ebe81c499b16ae12d6c638f549a92bb75fd3acbf77718535e829c782a6ec4"
+    },
+    {
+      "file": "inventory.json",
+      "bytes": 4019,
+      "sha256": "7c023ab2f2d91bfb53bddb7f698d8536dfa9b1738014e09b2a6d661eec8308b5"
+    },
+    {
+      "file": "read_payload.py",
+      "bytes": 2015,
+      "sha256": "63e0cd2bba7cd87b9ca61dcce5148c5bfba06db2063a87b09bf410ec324652cf"
+    },
+    {
+      "file": "selected-source.glb",
+      "bytes": 2859608,
+      "sha256": "647953d1d88d55e9c84a68b9f711fa4288e06deda97e58b48c33e0fb2bcfe809"
+    }
+  ],
+  "policy": "Exact physical packet members; manifest excludes itself and bytecode caches. Pin this manifest hash independently."
+}

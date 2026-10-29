@@ -476,5 +476,10 @@ execFileSync(process.execPath,[path.join(root,'scripts/check-trachea-learning.mj
 execFileSync('python',[path.join(root,'scripts/check-larynx-study.py')],{stdio:'inherit',cwd:root});
 execFileSync('python',[path.join(root,'scripts/check-trachea-study.py')],{stdio:'inherit',cwd:root});
 
+execFileSync(process.execPath,[path.join(root,'scripts/check-main-bronchi.mjs')],{stdio:'inherit',cwd:root});
+execFileSync(process.execPath,[path.join(root,'scripts/check-main-bronchi-viewer.mjs')],{stdio:'inherit',cwd:root});
+execFileSync(process.execPath,[path.join(root,'scripts/check-main-bronchi-learning.mjs')],{stdio:'inherit',cwd:root});
+execFileSync('python',[path.join(root,'scripts/check-main-bronchi-study.py')],{stdio:'inherit',cwd:root});
+
 execFileSync(process.execPath,[path.join(root,'scripts/prepare-release.mjs')],{stdio:'inherit',cwd:root});
 execFileSync(process.execPath,[path.join(root,'scripts/check-release.mjs')],{stdio:'inherit',cwd:root});

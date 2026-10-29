@@ -1,0 +1,36 @@
+{
+  "release": "0.55.0",
+  "scope": "Four exact main-bronchial surfaces and separate regional tissue study.",
+  "sourceAssembly": "HRA united-female v1.10",
+  "sourceDOI": "https://doi.org/10.48539/HBM637.DWBM.744",
+  "sourceObjects": 4,
+  "positions": 66460,
+  "triangles": 33865,
+  "sourceArrays": 14,
+  "selectedSourceGLB": {
+    "file": "selected-source.glb",
+    "bytes": 2859608,
+    "sha256": "647953d1d88d55e9c84a68b9f711fa4288e06deda97e58b48c33e0fb2bcfe809",
+    "allSourceAttributesAndOrderedIndicesByteIdentical": true,
+    "sourceMaterialsPreserved": true,
+    "sourceTexturesPresent": false,
+    "selectedHierarchyPreservedWithExcludedSiblingBranches": true
+  },
+  "physicalSourceManifestSHA256": "85a2e72b4d1c0199aee2053cd011e702c85db5c50d8a9ca04778e0bab60e9a43",
+  "referenceManifestSHA256": "1081030f2ec6967e6ce3147f7b068ec4d5f804b6b610abd84d127f50552d24f5",
+  "qualifications": [
+    "Exact right main-bronchus source label; sparse whole-surface geometry is not a complete wall or a microscopic lining segmentation.",
+    "Right cartilage-labelled child surface; original colour/emissive material retained. Components are not ring or plate counts.",
+    "Exact left main-bronchus source label; no complete distal tree or uniform tissue type inferred.",
+    "Left cartilage-labelled child surface; original colour/emissive material retained. Components are not ring or plate counts.",
+    "Only cartilage945/947 has COLOR_0; no attributes manufactured.",
+    "Components are not ring/plate counts. No complete tree, uniform histology, tissue registration or function inferred."
+  ],
+  "learningContentVersion": "0.55.0",
+  "newTours": 1,
+  "newQuestions": 4,
+  "newCorrectionContexts": 6,
+  "browserTested": false,
+  "deviceTested": false,
+  "medicalApproval": false
+}

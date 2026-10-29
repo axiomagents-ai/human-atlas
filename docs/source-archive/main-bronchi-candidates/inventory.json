@@ -1,0 +1,136 @@
+[
+  {
+    "id": "mb-female-944",
+    "name": "Right Main Bronchus",
+    "sourceName": "VH_F_right_main_bronchus",
+    "sourceConcept": "UBERON:0002177",
+    "reference": "female",
+    "side": "right",
+    "region": "main-bronchi",
+    "sourceNode": 944,
+    "sourceMesh": 776,
+    "vertices": 210,
+    "triangles": 374,
+    "sourceIndexComponentType": 5123,
+    "sourceMaterialIndex": 87,
+    "bounds": [
+      [
+        -0.0465373657643795,
+        0.48094412684440613,
+        -0.10177753865718842
+      ],
+      [
+        -0.010999024845659733,
+        0.5332576036453247,
+        -0.07388007640838623
+      ]
+    ],
+    "ancestorTransformsAbsent": true,
+    "sourceAttributeHashes": {
+      "POSITION": "c9a073365746e444f2e81036be2affb5cc72a5319ae99222bcb467ebdbb91b96",
+      "NORMAL": "7cd1da91a8029d51999d69141809052b780b31f493c3b55ceb67163053b1523e",
+      "indices": "1259d50eaff1076c2040e7beaac1f9d6d3a31812de6205b7b586b333afc9f87e"
+    }
+  },
+  {
+    "id": "mb-female-945",
+    "name": "Cartilage of right main bronchus",
+    "sourceName": "VH_F_cartilage_of_main_bronchus_R",
+    "sourceConcept": "FMA:13143",
+    "reference": "female",
+    "side": "right",
+    "region": "main-bronchi",
+    "sourceNode": 945,
+    "sourceMesh": 777,
+    "vertices": 35707,
+    "triangles": 17854,
+    "sourceIndexComponentType": 5123,
+    "sourceMaterialIndex": 88,
+    "bounds": [
+      [
+        -0.044529709964990616,
+        0.4810422360897064,
+        -0.10199782997369766
+      ],
+      [
+        -0.01115112192928791,
+        0.5319393277168274,
+        -0.07393630594015121
+      ]
+    ],
+    "ancestorTransformsAbsent": true,
+    "sourceAttributeHashes": {
+      "POSITION": "3dca43397ffec85ae720829af59026e2d43ee4817b9386dca50d7181054f3de1",
+      "NORMAL": "d2303d73978b26467e18ae5fab0c05aecca98e7ca86a51b298ec375e2994d723",
+      "COLOR_0": "4de2a8e7b12800dd25ab223dcdef4d1cb52a4f417bb550772e486f46ec31ca89",
+      "indices": "27c2253040d26522b5896b6a4c19a2d9ef1ab5f4ed5c094ecfbe5e3d1a8bd4de"
+    }
+  },
+  {
+    "id": "mb-female-946",
+    "name": "Left Main Bronchus",
+    "sourceName": "VH_F_left_main_bronchus",
+    "sourceConcept": "UBERON:0002178",
+    "reference": "female",
+    "side": "left",
+    "region": "main-bronchi",
+    "sourceNode": 946,
+    "sourceMesh": 778,
+    "vertices": 273,
+    "triangles": 495,
+    "sourceIndexComponentType": 5123,
+    "sourceMaterialIndex": 87,
+    "bounds": [
+      [
+        -0.0068596284836530685,
+        0.4909159243106842,
+        -0.10442360490560532
+      ],
+      [
+        0.046276114881038666,
+        0.535576581954956,
+        -0.07333506643772125
+      ]
+    ],
+    "ancestorTransformsAbsent": true,
+    "sourceAttributeHashes": {
+      "POSITION": "5a0a2f76ef721816e8128cc41d1118c064994c3c380d374995a4ab38499e687d",
+      "NORMAL": "ab76dee67427bf119be114b8e399b2e88435883804fd8d15267f6d02dd6ab7df",
+      "indices": "14de00aebeba771eedbc19e0ae5643515b7496c7f60b9ff5a44fdcb365fa30bb"
+    }
+  },
+  {
+    "id": "mb-female-947",
+    "name": "Cartilage of left main bronchus",
+    "sourceName": "VH_F_cartilage_of_main_bronchus_L",
+    "sourceConcept": "FMA:13144",
+    "reference": "female",
+    "side": "left",
+    "region": "main-bronchi",
+    "sourceNode": 947,
+    "sourceMesh": 779,
+    "vertices": 30270,
+    "triangles": 15142,
+    "sourceIndexComponentType": 5123,
+    "sourceMaterialIndex": 89,
+    "bounds": [
+      [
+        -0.002182638505473733,
+        0.49073827266693115,
+        -0.10265914350748062
+      ],
+      [
+        0.045744914561510086,
+        0.5354741811752319,
+        -0.07580356299877167
+      ]
+    ],
+    "ancestorTransformsAbsent": true,
+    "sourceAttributeHashes": {
+      "POSITION": "10532389b1df6c7a57b1814b40a8102ffd0f2428d756dea96cbc1c90c5c8e658",
+      "NORMAL": "23b819a0b3e3696c3d8cd4427a5d080c2c5908954ac53c635227703ee18683e7",
+      "COLOR_0": "fa5f552628c2426c394e95bb4d564a2f3dfb022e770bb1e7917c69bb698e08f6",
+      "indices": "c2936cfb2f02602bb01e6a76746e91decdc313333ac3f14c1a95d66c1f391341"
+    }
+  }
+]

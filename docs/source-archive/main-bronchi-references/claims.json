@@ -1,0 +1,51 @@
+{
+  "policy": "Selected teaching contexts are separate from exact HRA source identities. No claim is a registered histology map or independent medical approval.",
+  "claims": [
+    {
+      "id": "levels",
+      "supportedBy": [
+        "mb-leeds"
+      ],
+      "paraphrase": "Two main bronchial branches precede secondary and tertiary levels. The four selected HRA surfaces do not include a complete bronchial tree."
+    },
+    {
+      "id": "regional-support",
+      "supportedBy": [
+        "mb-digital-main"
+      ],
+      "paraphrase": "Distinguish extrapulmonary main-bronchus ring support from intrapulmonary plate support; do not assign an intrapulmonary section to an entire main-bronchus mesh."
+    },
+    {
+      "id": "selected-lining",
+      "supportedBy": [
+        "mb-digital-main",
+        "mb-hg-lung"
+      ],
+      "paraphrase": "Selected bronchial contexts distinguish pseudostratified ciliated/goblet epithelium and supporting tissues; no uniform whole-surface cell map is inferred."
+    },
+    {
+      "id": "distinct-tissues",
+      "supportedBy": [
+        "mb-hg-lung",
+        "mb-leeds"
+      ],
+      "paraphrase": "Cartilage, smooth muscle and glands are distinct reference contexts, not one tissue supplied by a source material name."
+    },
+    {
+      "id": "bronchiole-comparison",
+      "supportedBy": [
+        "mb-columbia",
+        "mb-leeds"
+      ],
+      "paraphrase": "Bronchioles lack wall cartilage and glands in the selected teaching comparison, while smooth muscle and regionally changing epithelium remain distinct contexts."
+    }
+  ],
+  "excludedClaims": [
+    "Uniform epithelial state throughout all main bronchi or bronchioles",
+    "One complete layer stack extracted from a teaching navigation tree",
+    "Numerical cartilage-ring or whole-branch counts from components",
+    "Clinical interpretation, patency, flow, clearance, motion or airway mechanics",
+    "Human/specimen status inferred from a university slide-collection credit alone",
+    "An HRA source surface registered to any cited microscopy specimen"
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "name": "human-atlas",
-  "version": "0.54.0",
+  "version": "0.55.0",
   "private": true,
   "type": "module",
   "description": "Source-linked anatomy research prototype",
@@ -55,6 +55,8 @@
     "check:larynx": "node scripts/check-larynx.mjs && node scripts/check-larynx-viewer.mjs",
     "check:larynx-study": "python scripts/check-larynx-study.py && node scripts/check-larynx-learning.mjs",
     "check:trachea": "node scripts/check-trachea.mjs && node scripts/check-trachea-viewer.mjs",
-    "check:trachea-study": "python3 scripts/check-trachea-study.py && node scripts/check-trachea-learning.mjs"
+    "check:trachea-study": "python3 scripts/check-trachea-study.py && node scripts/check-trachea-learning.mjs",
+    "check:main-bronchi": "node scripts/check-main-bronchi.mjs && node scripts/check-main-bronchi-viewer.mjs",
+    "check:main-bronchi-study": "python3 scripts/check-main-bronchi-study.py && node scripts/check-main-bronchi-learning.mjs"
   }
 }
