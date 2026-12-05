@@ -1,5 +1,7 @@
 # Human Atlas — research prototype 0.57.0
 
+[Browse all 60 saved revisions and their Git tags](VERSIONS.md).
+
 ## Segmental bronchi source audit and visual study · 0.57.0
 
 The offline edition adds 20 exact airway surfaces and two separate cartilage objects, preserving all 68 original arrays, mixed UInt32/UInt16 indices, materials and source hierarchy. Three original diagrams and six guided steps distinguish source labels, a separate study’s nomenclature, receiving lung regions and selected tissue references. Four new questions remain drafts. This source inventory is not a universal human segment count.
